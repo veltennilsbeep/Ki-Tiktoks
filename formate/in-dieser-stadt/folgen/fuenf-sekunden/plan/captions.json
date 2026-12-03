@@ -1,0 +1,662 @@
+[
+ {
+  "text": "IN DIESER",
+  "start": 0.0,
+  "end": 0.425,
+  "hide": 0.445
+ },
+ {
+  "text": "STADT GILT",
+  "start": 0.445,
+  "end": 0.98,
+  "hide": 1.0
+ },
+ {
+  "text": "DIE",
+  "start": 1.0,
+  "end": 1.165,
+  "hide": 1.185
+ },
+ {
+  "text": "FÜNF-SEKUNDEN-REGEL",
+  "start": 1.185,
+  "end": 2.214,
+  "hide": 2.246
+ },
+ {
+  "text": "FÜR ALLES",
+  "start": 2.246,
+  "end": 2.991,
+  "hide": 3.046
+ },
+ {
+  "text": "WAS LÄNGER",
+  "start": 3.046,
+  "end": 3.458,
+  "hide": 3.478
+ },
+ {
+  "text": "ALS FÜNF",
+  "start": 3.478,
+  "end": 3.817,
+  "hide": 3.837
+ },
+ {
+  "text": "SEKUNDEN AM",
+  "start": 3.837,
+  "end": 4.357,
+  "hide": 4.377
+ },
+ {
+  "text": "BODEN LIEGT",
+  "start": 4.377,
+  "end": 5.04,
+  "hide": 5.06
+ },
+ {
+  "text": "VERSINKT IM",
+  "start": 5.06,
+  "end": 5.52,
+  "hide": 5.54
+ },
+ {
+  "text": "PFLASTER",
+  "start": 5.54,
+  "end": 5.939,
+  "hide": 5.994
+ },
+ {
+  "text": "FÄLLT DEIN",
+  "start": 5.994,
+  "end": 6.302,
+  "hide": 6.322
+ },
+ {
+  "text": "BRÖTCHEN RUNTER",
+  "start": 6.322,
+  "end": 7.14,
+  "hide": 7.16
+ },
+ {
+  "text": "SAGST DU",
+  "start": 7.16,
+  "end": 7.48,
+  "hide": 7.5
+ },
+ {
+  "text": "HIER NICHT",
+  "start": 7.5,
+  "end": 7.796,
+  "hide": 7.816
+ },
+ {
+  "text": "GLÜCK GEHABT",
+  "start": 7.816,
+  "end": 8.407,
+  "hide": 8.438
+ },
+ {
+  "text": "DU SAGST",
+  "start": 8.438,
+  "end": 8.94,
+  "hide": 8.96
+ },
+ {
+  "text": "TSCHÜSS",
+  "start": 8.96,
+  "end": 9.348,
+  "hide": 9.402
+ },
+ {
+  "text": "UNSER TORWART",
+  "start": 9.402,
+  "end": 9.993,
+  "hide": 10.013
+ },
+ {
+  "text": "HAT SICH",
+  "start": 10.013,
+  "end": 10.316,
+  "hide": 10.336
+ },
+ {
+  "text": "EINMAL NACH",
+  "start": 10.336,
+  "end": 10.819,
+  "hide": 10.839
+ },
+ {
+  "text": "DEM BALL",
+  "start": 10.839,
+  "end": 11.106,
+  "hide": 11.126
+ },
+ {
+  "text": "GEWORFEN",
+  "start": 11.126,
+  "end": 11.582,
+  "hide": 11.613
+ },
+ {
+  "text": "SEITDEM HABEN",
+  "start": 11.613,
+  "end": 12.094,
+  "hide": 12.114
+ },
+ {
+  "text": "WIR KEINEN",
+  "start": 12.114,
+  "end": 12.514,
+  "hide": 12.534
+ },
+ {
+  "text": "TORWART",
+  "start": 12.534,
+  "end": 12.981,
+  "hide": 13.036
+ },
+ {
+  "text": "NACHTS KLAPPERT",
+  "start": 13.036,
+  "end": 13.675,
+  "hide": 13.695
+ },
+ {
+  "text": "UNTER DEN",
+  "start": 13.695,
+  "end": 14.024,
+  "hide": 14.044
+ },
+ {
+  "text": "GULLYDECKELN",
+  "start": 14.044,
+  "end": 14.606,
+  "hide": 14.626
+ },
+ {
+  "text": "EIN EIMER",
+  "start": 14.626,
+  "end": 15.133,
+  "hide": 15.165
+ },
+ {
+  "text": "KEINER SCHAUT",
+  "start": 15.165,
+  "end": 15.647,
+  "hide": 15.667
+ },
+ {
+  "text": "NACH",
+  "start": 15.667,
+  "end": 15.915,
+  "hide": 15.97
+ },
+ {
+  "text": "UND ICH",
+  "start": 15.97,
+  "end": 16.331,
+  "hide": 16.363
+ },
+ {
+  "text": "ICH FALLE",
+  "start": 16.363,
+  "end": 16.744,
+  "hide": 16.764
+ },
+ {
+  "text": "JEDEN TAG",
+  "start": 16.764,
+  "end": 17.29,
+  "hide": 17.31
+ },
+ {
+  "text": "HIN",
+  "start": 17.31,
+  "end": 17.511,
+  "hide": 17.543
+ },
+ {
+  "text": "ABER NACH",
+  "start": 17.543,
+  "end": 17.887,
+  "hide": 17.907
+ },
+ {
+  "text": "VIER SEKUNDEN",
+  "start": 17.907,
+  "end": 18.469,
+  "hide": 18.489
+ },
+ {
+  "text": "STEH ICH",
+  "start": 18.489,
+  "end": 18.76,
+  "hide": 18.78
+ },
+ {
+  "text": "WIEDER",
+  "start": 18.78,
+  "end": 19.031,
+  "hide": 19.086
+ },
+ {
+  "text": "MATS FÄLLT",
+  "start": 19.086,
+  "end": 19.699,
+  "hide": 19.719
+ },
+ {
+  "text": "NIE",
+  "start": 19.719,
+  "end": 19.882,
+  "hide": 19.913
+ },
+ {
+  "text": "MEIN BESTER",
+  "start": 19.913,
+  "end": 20.378,
+  "hide": 20.398
+ },
+ {
+  "text": "FREUND",
+  "start": 20.398,
+  "end": 20.683,
+  "hide": 20.715
+ },
+ {
+  "text": "ER ZIEHT",
+  "start": 20.715,
+  "end": 20.935,
+  "hide": 20.955
+ },
+ {
+  "text": "MICH IMMER",
+  "start": 20.955,
+  "end": 21.391,
+  "hide": 21.411
+ },
+ {
+  "text": "HOCH",
+  "start": 21.411,
+  "end": 21.689,
+  "hide": 21.743
+ },
+ {
+  "text": "BIS DIENSTAG",
+  "start": 21.743,
+  "end": 22.329,
+  "hide": 22.36
+ },
+ {
+  "text": "ICH BIN",
+  "start": 22.36,
+  "end": 22.561,
+  "hide": 22.581
+ },
+ {
+  "text": "GESTOLPERT",
+  "start": 22.581,
+  "end": 23.285,
+  "hide": 23.305
+ },
+ {
+  "text": "MATS HAT",
+  "start": 23.305,
+  "end": 23.702,
+  "hide": 23.722
+ },
+ {
+  "text": "MICH",
+  "start": 23.722,
+  "end": 23.849,
+  "hide": 23.869
+ },
+ {
+  "text": "HOCHGEZOGEN",
+  "start": 23.869,
+  "end": 24.408,
+  "hide": 24.44
+ },
+ {
+  "text": "UND IST",
+  "start": 24.44,
+  "end": 24.783,
+  "hide": 24.803
+ },
+ {
+  "text": "SELBST GEFALLEN",
+  "start": 24.803,
+  "end": 25.429,
+  "hide": 25.483
+ },
+ {
+  "text": "ICH WAR",
+  "start": 25.483,
+  "end": 25.756,
+  "hide": 25.776
+ },
+ {
+  "text": "IN VIER",
+  "start": 25.776,
+  "end": 26.048,
+  "hide": 26.068
+ },
+ {
+  "text": "SEKUNDEN OBEN",
+  "start": 26.068,
+  "end": 26.747,
+  "hide": 26.779
+ },
+ {
+  "text": "ER NICHT",
+  "start": 26.779,
+  "end": 27.221,
+  "hide": 27.253
+ },
+ {
+  "text": "NUR SEINE",
+  "start": 27.253,
+  "end": 27.62,
+  "hide": 27.64
+ },
+ {
+  "text": "MÜTZE HAB",
+  "start": 27.64,
+  "end": 28.008,
+  "hide": 28.028
+ },
+ {
+  "text": "ICH ERWISCHT",
+  "start": 28.028,
+  "end": 28.478,
+  "hide": 28.533
+ },
+ {
+  "text": "NACHTS HAB",
+  "start": 28.533,
+  "end": 28.941,
+  "hide": 28.961
+ },
+ {
+  "text": "ICH MICH",
+  "start": 28.961,
+  "end": 29.155,
+  "hide": 29.175
+ },
+ {
+  "text": "AUFS PFLASTER",
+  "start": 29.175,
+  "end": 29.761,
+  "hide": 29.781
+ },
+ {
+  "text": "GELEGT",
+  "start": 29.781,
+  "end": 30.209,
+  "hide": 30.409
+ },
+ {
+  "text": "EINS",
+  "start": 30.409,
+  "end": 30.828,
+  "hide": 31.028
+ },
+ {
+  "text": "ZWEI",
+  "start": 31.028,
+  "end": 31.465,
+  "hide": 31.665
+ },
+ {
+  "text": "DREI",
+  "start": 31.665,
+  "end": 32.046,
+  "hide": 32.246
+ },
+ {
+  "text": "VIER",
+  "start": 32.246,
+  "end": 32.679,
+  "hide": 32.879
+ },
+ {
+  "text": "FÜNF",
+  "start": 32.879,
+  "end": 33.319,
+  "hide": 33.428
+ },
+ {
+  "text": "UNTER DER",
+  "start": 33.428,
+  "end": 33.741,
+  "hide": 33.761
+ },
+ {
+  "text": "STADT IST",
+  "start": 33.761,
+  "end": 34.147,
+  "hide": 34.167
+ },
+ {
+  "text": "EIN KELLER",
+  "start": 34.167,
+  "end": 34.636,
+  "hide": 34.668
+ },
+ {
+  "text": "EIN RIESIGER",
+  "start": 34.668,
+  "end": 35.334,
+  "hide": 35.354
+ },
+ {
+  "text": "HAUSMEISTER",
+  "start": 35.354,
+  "end": 35.948,
+  "hide": 35.968
+ },
+ {
+  "text": "SPERRT ALLES",
+  "start": 35.968,
+  "end": 36.525,
+  "hide": 36.545
+ },
+ {
+  "text": "IN REGALE",
+  "start": 36.545,
+  "end": 37.139,
+  "hide": 37.171
+ },
+ {
+  "text": "BRÖTCHEN",
+  "start": 37.171,
+  "end": 37.708,
+  "hide": 37.74
+ },
+ {
+  "text": "DEN TORWART",
+  "start": 37.74,
+  "end": 38.387,
+  "hide": 38.419
+ },
+ {
+  "text": "MATS",
+  "start": 38.419,
+  "end": 38.796,
+  "hide": 38.851
+ },
+ {
+  "text": "DANN SAH",
+  "start": 38.851,
+  "end": 39.268,
+  "hide": 39.288
+ },
+ {
+  "text": "ER MICH",
+  "start": 39.288,
+  "end": 39.656,
+  "hide": 39.688
+ },
+ {
+  "text": "ICH FIEL",
+  "start": 39.688,
+  "end": 39.948,
+  "hide": 39.968
+ },
+ {
+  "text": "IHM VOR",
+  "start": 39.968,
+  "end": 40.229,
+  "hide": 40.249
+ },
+ {
+  "text": "DIE FÜSSE",
+  "start": 40.249,
+  "end": 40.692,
+  "hide": 40.724
+ },
+ {
+  "text": "ABSICHTLICH",
+  "start": 40.724,
+  "end": 41.354,
+  "hide": 41.409
+ },
+ {
+  "text": "ER STOLPERTE",
+  "start": 41.409,
+  "end": 42.106,
+  "hide": 42.138
+ },
+ {
+  "text": "ICH WAR",
+  "start": 42.138,
+  "end": 42.341,
+  "hide": 42.361
+ },
+ {
+  "text": "IN VIER",
+  "start": 42.361,
+  "end": 42.713,
+  "hide": 42.733
+ },
+ {
+  "text": "SEKUNDEN OBEN",
+  "start": 42.733,
+  "end": 43.469,
+  "hide": 43.501
+ },
+ {
+  "text": "ER WAR",
+  "start": 43.501,
+  "end": 43.771,
+  "hide": 43.791
+ },
+ {
+  "text": "ZU GROSS",
+  "start": 43.791,
+  "end": 44.237,
+  "hide": 44.269
+ },
+ {
+  "text": "DER BODEN",
+  "start": 44.269,
+  "end": 44.736,
+  "hide": 44.756
+ },
+ {
+  "text": "HAT IHN",
+  "start": 44.756,
+  "end": 44.945,
+  "hide": 44.965
+ },
+ {
+  "text": "BEHALTEN",
+  "start": 44.965,
+  "end": 45.385,
+  "hide": 45.44
+ },
+ {
+  "text": "NUR SEINEN",
+  "start": 45.44,
+  "end": 45.819,
+  "hide": 45.839
+ },
+ {
+  "text": "SCHLÜSSEL HAB",
+  "start": 45.839,
+  "end": 46.254,
+  "hide": 46.274
+ },
+ {
+  "text": "ICH ERWISCHT",
+  "start": 46.274,
+  "end": 46.749,
+  "hide": 46.803
+ },
+ {
+  "text": "WIR SIND",
+  "start": 46.803,
+  "end": 47.119,
+  "hide": 47.139
+ },
+ {
+  "text": "ALLE DURCH",
+  "start": 47.139,
+  "end": 47.48,
+  "hide": 47.5
+ },
+ {
+  "text": "DEN GULLY",
+  "start": 47.5,
+  "end": 47.912,
+  "hide": 47.932
+ },
+ {
+  "text": "RAUS",
+  "start": 47.932,
+  "end": 48.281,
+  "hide": 48.335
+ },
+ {
+  "text": "UND ICH",
+  "start": 48.335,
+  "end": 48.73,
+  "hide": 48.75
+ },
+ {
+  "text": "LEG MICH",
+  "start": 48.75,
+  "end": 49.06,
+  "hide": 49.08
+ },
+ {
+  "text": "JEDEN MORGEN",
+  "start": 49.08,
+  "end": 49.867,
+  "hide": 49.887
+ },
+ {
+  "text": "HIN",
+  "start": 49.887,
+  "end": 49.925,
+  "hide": 49.945
+ },
+ {
+  "text": "FÜNF SEKUNDEN",
+  "start": 49.945,
+  "end": 50.658,
+  "hide": 50.69
+ },
+ {
+  "text": "SCHNELLSTER WEG",
+  "start": 50.69,
+  "end": 51.324,
+  "hide": 51.344
+ },
+ {
+  "text": "ZUR SCHULE",
+  "start": 51.344,
+  "end": 51.914,
+  "hide": 52.264
+ }
+]

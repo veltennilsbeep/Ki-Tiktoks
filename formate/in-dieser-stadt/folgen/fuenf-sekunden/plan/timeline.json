@@ -1,0 +1,1360 @@
+{
+ "provisional": false,
+ "tempo": 1.1,
+ "duration": 52.92,
+ "audio": 52.023,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt gilt die Fünf-Sekunden-Regel.",
+   "start": 0.0,
+   "end": 2.214,
+   "f0": 0,
+   "f1": 66,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.091
+    },
+    {
+     "w": "dieser",
+     "start": 0.111,
+     "end": 0.425
+    },
+    {
+     "w": "Stadt",
+     "start": 0.445,
+     "end": 0.721
+    },
+    {
+     "w": "gilt",
+     "start": 0.741,
+     "end": 0.98
+    },
+    {
+     "w": "die",
+     "start": 1.0,
+     "end": 1.165
+    },
+    {
+     "w": "Fünf-Sekunden-Regel.",
+     "start": 1.185,
+     "end": 2.214
+    }
+   ]
+  },
+  {
+   "text": "Für alles.",
+   "start": 2.246,
+   "end": 2.991,
+   "f0": 67,
+   "f1": 90,
+   "words": [
+    {
+     "w": "Für",
+     "start": 2.246,
+     "end": 2.599
+    },
+    {
+     "w": "alles.",
+     "start": 2.619,
+     "end": 2.991
+    }
+   ]
+  },
+  {
+   "text": "Was länger als fünf Sekunden am Boden liegt, versinkt im Pflaster.",
+   "start": 3.046,
+   "end": 5.939,
+   "f0": 91,
+   "f1": 178,
+   "words": [
+    {
+     "w": "Was",
+     "start": 3.046,
+     "end": 3.206
+    },
+    {
+     "w": "länger",
+     "start": 3.226,
+     "end": 3.458
+    },
+    {
+     "w": "als",
+     "start": 3.478,
+     "end": 3.601
+    },
+    {
+     "w": "fünf",
+     "start": 3.621,
+     "end": 3.817
+    },
+    {
+     "w": "Sekunden",
+     "start": 3.837,
+     "end": 4.249
+    },
+    {
+     "w": "am",
+     "start": 4.269,
+     "end": 4.357
+    },
+    {
+     "w": "Boden",
+     "start": 4.377,
+     "end": 4.609
+    },
+    {
+     "w": "liegt,",
+     "start": 4.629,
+     "end": 5.04
+    },
+    {
+     "w": "versinkt",
+     "start": 5.06,
+     "end": 5.4
+    },
+    {
+     "w": "im",
+     "start": 5.42,
+     "end": 5.52
+    },
+    {
+     "w": "Pflaster.",
+     "start": 5.54,
+     "end": 5.939
+    }
+   ]
+  },
+  {
+   "text": "Fällt dein Brötchen runter, sagst du hier nicht Glück gehabt.",
+   "start": 5.994,
+   "end": 8.407,
+   "f0": 180,
+   "f1": 252,
+   "words": [
+    {
+     "w": "Fällt",
+     "start": 5.994,
+     "end": 6.156
+    },
+    {
+     "w": "dein",
+     "start": 6.176,
+     "end": 6.302
+    },
+    {
+     "w": "Brötchen",
+     "start": 6.322,
+     "end": 6.703
+    },
+    {
+     "w": "runter,",
+     "start": 6.723,
+     "end": 7.14
+    },
+    {
+     "w": "sagst",
+     "start": 7.16,
+     "end": 7.359
+    },
+    {
+     "w": "du",
+     "start": 7.379,
+     "end": 7.48
+    },
+    {
+     "w": "hier",
+     "start": 7.5,
+     "end": 7.626
+    },
+    {
+     "w": "nicht",
+     "start": 7.646,
+     "end": 7.796
+    },
+    {
+     "w": "Glück",
+     "start": 7.816,
+     "end": 8.015
+    },
+    {
+     "w": "gehabt.",
+     "start": 8.035,
+     "end": 8.407
+    }
+   ]
+  },
+  {
+   "text": "Du sagst tschüss.",
+   "start": 8.438,
+   "end": 9.348,
+   "f0": 253,
+   "f1": 280,
+   "words": [
+    {
+     "w": "Du",
+     "start": 8.438,
+     "end": 8.516
+    },
+    {
+     "w": "sagst",
+     "start": 8.536,
+     "end": 8.94
+    },
+    {
+     "w": "tschüss.",
+     "start": 8.96,
+     "end": 9.348
+    }
+   ]
+  },
+  {
+   "text": "Unser Torwart hat sich einmal nach dem Ball geworfen.",
+   "start": 9.402,
+   "end": 11.582,
+   "f0": 282,
+   "f1": 347,
+   "words": [
+    {
+     "w": "Unser",
+     "start": 9.402,
+     "end": 9.598
+    },
+    {
+     "w": "Torwart",
+     "start": 9.618,
+     "end": 9.993
+    },
+    {
+     "w": "hat",
+     "start": 10.013,
+     "end": 10.101
+    },
+    {
+     "w": "sich",
+     "start": 10.121,
+     "end": 10.316
+    },
+    {
+     "w": "einmal",
+     "start": 10.336,
+     "end": 10.651
+    },
+    {
+     "w": "nach",
+     "start": 10.671,
+     "end": 10.819
+    },
+    {
+     "w": "dem",
+     "start": 10.839,
+     "end": 10.963
+    },
+    {
+     "w": "Ball",
+     "start": 10.983,
+     "end": 11.106
+    },
+    {
+     "w": "geworfen.",
+     "start": 11.126,
+     "end": 11.582
+    }
+   ]
+  },
+  {
+   "text": "Seitdem haben wir keinen Torwart.",
+   "start": 11.613,
+   "end": 12.981,
+   "f0": 348,
+   "f1": 389,
+   "words": [
+    {
+     "w": "Seitdem",
+     "start": 11.613,
+     "end": 11.935
+    },
+    {
+     "w": "haben",
+     "start": 11.955,
+     "end": 12.094
+    },
+    {
+     "w": "wir",
+     "start": 12.114,
+     "end": 12.207
+    },
+    {
+     "w": "keinen",
+     "start": 12.227,
+     "end": 12.514
+    },
+    {
+     "w": "Torwart.",
+     "start": 12.534,
+     "end": 12.981
+    }
+   ]
+  },
+  {
+   "text": "Nachts klappert unter den Gullydeckeln ein Eimer.",
+   "start": 13.036,
+   "end": 15.133,
+   "f0": 391,
+   "f1": 454,
+   "words": [
+    {
+     "w": "Nachts",
+     "start": 13.036,
+     "end": 13.287
+    },
+    {
+     "w": "klappert",
+     "start": 13.307,
+     "end": 13.675
+    },
+    {
+     "w": "unter",
+     "start": 13.695,
+     "end": 13.869
+    },
+    {
+     "w": "den",
+     "start": 13.889,
+     "end": 14.024
+    },
+    {
+     "w": "Gullydeckeln",
+     "start": 14.044,
+     "end": 14.606
+    },
+    {
+     "w": "ein",
+     "start": 14.626,
+     "end": 14.761
+    },
+    {
+     "w": "Eimer.",
+     "start": 14.781,
+     "end": 15.133
+    }
+   ]
+  },
+  {
+   "text": "Keiner schaut nach.",
+   "start": 15.165,
+   "end": 15.915,
+   "f0": 455,
+   "f1": 477,
+   "words": [
+    {
+     "w": "Keiner",
+     "start": 15.165,
+     "end": 15.432
+    },
+    {
+     "w": "schaut",
+     "start": 15.452,
+     "end": 15.647
+    },
+    {
+     "w": "nach.",
+     "start": 15.667,
+     "end": 15.915
+    }
+   ]
+  },
+  {
+   "text": "Und ich?",
+   "start": 15.97,
+   "end": 16.331,
+   "f0": 479,
+   "f1": 490,
+   "words": [
+    {
+     "w": "Und",
+     "start": 15.97,
+     "end": 16.092
+    },
+    {
+     "w": "ich?",
+     "start": 16.112,
+     "end": 16.331
+    }
+   ]
+  },
+  {
+   "text": "Ich falle jeden Tag hin.",
+   "start": 16.363,
+   "end": 17.511,
+   "f0": 491,
+   "f1": 525,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 16.363,
+     "end": 16.489
+    },
+    {
+     "w": "falle",
+     "start": 16.509,
+     "end": 16.744
+    },
+    {
+     "w": "jeden",
+     "start": 16.764,
+     "end": 17.108
+    },
+    {
+     "w": "Tag",
+     "start": 17.128,
+     "end": 17.29
+    },
+    {
+     "w": "hin.",
+     "start": 17.31,
+     "end": 17.511
+    }
+   ]
+  },
+  {
+   "text": "Aber nach vier Sekunden steh ich wieder.",
+   "start": 17.543,
+   "end": 19.031,
+   "f0": 526,
+   "f1": 571,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 17.543,
+     "end": 17.669
+    },
+    {
+     "w": "nach",
+     "start": 17.689,
+     "end": 17.887
+    },
+    {
+     "w": "vier",
+     "start": 17.907,
+     "end": 17.996
+    },
+    {
+     "w": "Sekunden",
+     "start": 18.016,
+     "end": 18.469
+    },
+    {
+     "w": "steh",
+     "start": 18.489,
+     "end": 18.615
+    },
+    {
+     "w": "ich",
+     "start": 18.635,
+     "end": 18.76
+    },
+    {
+     "w": "wieder.",
+     "start": 18.78,
+     "end": 19.031
+    }
+   ]
+  },
+  {
+   "text": "Mats fällt nie.",
+   "start": 19.086,
+   "end": 19.882,
+   "f0": 573,
+   "f1": 596,
+   "words": [
+    {
+     "w": "Mats",
+     "start": 19.086,
+     "end": 19.401
+    },
+    {
+     "w": "fällt",
+     "start": 19.421,
+     "end": 19.699
+    },
+    {
+     "w": "nie.",
+     "start": 19.719,
+     "end": 19.882
+    }
+   ]
+  },
+  {
+   "text": "Mein bester Freund.",
+   "start": 19.913,
+   "end": 20.683,
+   "f0": 597,
+   "f1": 620,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 19.913,
+     "end": 20.066
+    },
+    {
+     "w": "bester",
+     "start": 20.086,
+     "end": 20.378
+    },
+    {
+     "w": "Freund.",
+     "start": 20.398,
+     "end": 20.683
+    }
+   ]
+  },
+  {
+   "text": "Er zieht mich immer hoch.",
+   "start": 20.715,
+   "end": 21.689,
+   "f0": 621,
+   "f1": 651,
+   "words": [
+    {
+     "w": "Er",
+     "start": 20.715,
+     "end": 20.783
+    },
+    {
+     "w": "zieht",
+     "start": 20.803,
+     "end": 20.935
+    },
+    {
+     "w": "mich",
+     "start": 20.955,
+     "end": 21.239
+    },
+    {
+     "w": "immer",
+     "start": 21.259,
+     "end": 21.391
+    },
+    {
+     "w": "hoch.",
+     "start": 21.411,
+     "end": 21.689
+    }
+   ]
+  },
+  {
+   "text": "Bis Dienstag.",
+   "start": 21.743,
+   "end": 22.329,
+   "f0": 652,
+   "f1": 670,
+   "words": [
+    {
+     "w": "Bis",
+     "start": 21.743,
+     "end": 21.887
+    },
+    {
+     "w": "Dienstag.",
+     "start": 21.907,
+     "end": 22.329
+    }
+   ]
+  },
+  {
+   "text": "Ich bin gestolpert, Mats hat mich hochgezogen.",
+   "start": 22.36,
+   "end": 24.408,
+   "f0": 671,
+   "f1": 732,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 22.36,
+     "end": 22.451
+    },
+    {
+     "w": "bin",
+     "start": 22.471,
+     "end": 22.561
+    },
+    {
+     "w": "gestolpert,",
+     "start": 22.581,
+     "end": 23.285
+    },
+    {
+     "w": "Mats",
+     "start": 23.305,
+     "end": 23.579
+    },
+    {
+     "w": "hat",
+     "start": 23.599,
+     "end": 23.702
+    },
+    {
+     "w": "mich",
+     "start": 23.722,
+     "end": 23.849
+    },
+    {
+     "w": "hochgezogen.",
+     "start": 23.869,
+     "end": 24.408
+    }
+   ]
+  },
+  {
+   "text": "Und ist selbst gefallen.",
+   "start": 24.44,
+   "end": 25.429,
+   "f0": 733,
+   "f1": 763,
+   "words": [
+    {
+     "w": "Und",
+     "start": 24.44,
+     "end": 24.565
+    },
+    {
+     "w": "ist",
+     "start": 24.585,
+     "end": 24.783
+    },
+    {
+     "w": "selbst",
+     "start": 24.803,
+     "end": 25.073
+    },
+    {
+     "w": "gefallen.",
+     "start": 25.093,
+     "end": 25.429
+    }
+   ]
+  },
+  {
+   "text": "Ich war in vier Sekunden oben.",
+   "start": 25.483,
+   "end": 26.747,
+   "f0": 764,
+   "f1": 802,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 25.483,
+     "end": 25.609
+    },
+    {
+     "w": "war",
+     "start": 25.629,
+     "end": 25.756
+    },
+    {
+     "w": "in",
+     "start": 25.776,
+     "end": 25.902
+    },
+    {
+     "w": "vier",
+     "start": 25.922,
+     "end": 26.048
+    },
+    {
+     "w": "Sekunden",
+     "start": 26.068,
+     "end": 26.487
+    },
+    {
+     "w": "oben.",
+     "start": 26.507,
+     "end": 26.747
+    }
+   ]
+  },
+  {
+   "text": "Er nicht.",
+   "start": 26.779,
+   "end": 27.221,
+   "f0": 803,
+   "f1": 817,
+   "words": [
+    {
+     "w": "Er",
+     "start": 26.779,
+     "end": 26.941
+    },
+    {
+     "w": "nicht.",
+     "start": 26.961,
+     "end": 27.221
+    }
+   ]
+  },
+  {
+   "text": "Nur seine Mütze hab ich erwischt.",
+   "start": 27.253,
+   "end": 28.478,
+   "f0": 818,
+   "f1": 854,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 27.253,
+     "end": 27.409
+    },
+    {
+     "w": "seine",
+     "start": 27.429,
+     "end": 27.62
+    },
+    {
+     "w": "Mütze",
+     "start": 27.64,
+     "end": 27.867
+    },
+    {
+     "w": "hab",
+     "start": 27.887,
+     "end": 28.008
+    },
+    {
+     "w": "ich",
+     "start": 28.028,
+     "end": 28.113
+    },
+    {
+     "w": "erwischt.",
+     "start": 28.133,
+     "end": 28.478
+    }
+   ]
+  },
+  {
+   "text": "Nachts hab ich mich aufs Pflaster gelegt.",
+   "start": 28.533,
+   "end": 30.209,
+   "f0": 856,
+   "f1": 906,
+   "words": [
+    {
+     "w": "Nachts",
+     "start": 28.533,
+     "end": 28.798
+    },
+    {
+     "w": "hab",
+     "start": 28.818,
+     "end": 28.941
+    },
+    {
+     "w": "ich",
+     "start": 28.961,
+     "end": 29.036
+    },
+    {
+     "w": "mich",
+     "start": 29.056,
+     "end": 29.155
+    },
+    {
+     "w": "aufs",
+     "start": 29.175,
+     "end": 29.416
+    },
+    {
+     "w": "Pflaster",
+     "start": 29.436,
+     "end": 29.761
+    },
+    {
+     "w": "gelegt.",
+     "start": 29.781,
+     "end": 30.209
+    }
+   ]
+  },
+  {
+   "text": "Eins.",
+   "start": 30.409,
+   "end": 30.828,
+   "f0": 912,
+   "f1": 925,
+   "words": [
+    {
+     "w": "Eins.",
+     "start": 30.409,
+     "end": 30.828
+    }
+   ]
+  },
+  {
+   "text": "Zwei.",
+   "start": 31.028,
+   "end": 31.465,
+   "f0": 931,
+   "f1": 944,
+   "words": [
+    {
+     "w": "Zwei.",
+     "start": 31.028,
+     "end": 31.465
+    }
+   ]
+  },
+  {
+   "text": "Drei.",
+   "start": 31.665,
+   "end": 32.046,
+   "f0": 950,
+   "f1": 961,
+   "words": [
+    {
+     "w": "Drei.",
+     "start": 31.665,
+     "end": 32.046
+    }
+   ]
+  },
+  {
+   "text": "Vier.",
+   "start": 32.246,
+   "end": 32.679,
+   "f0": 967,
+   "f1": 980,
+   "words": [
+    {
+     "w": "Vier.",
+     "start": 32.246,
+     "end": 32.679
+    }
+   ]
+  },
+  {
+   "text": "Fünf.",
+   "start": 32.879,
+   "end": 33.319,
+   "f0": 986,
+   "f1": 1000,
+   "words": [
+    {
+     "w": "Fünf.",
+     "start": 32.879,
+     "end": 33.319
+    }
+   ]
+  },
+  {
+   "text": "Unter der Stadt ist ein Keller.",
+   "start": 33.428,
+   "end": 34.636,
+   "f0": 1003,
+   "f1": 1039,
+   "words": [
+    {
+     "w": "Unter",
+     "start": 33.428,
+     "end": 33.63
+    },
+    {
+     "w": "der",
+     "start": 33.65,
+     "end": 33.741
+    },
+    {
+     "w": "Stadt",
+     "start": 33.761,
+     "end": 33.999
+    },
+    {
+     "w": "ist",
+     "start": 34.019,
+     "end": 34.147
+    },
+    {
+     "w": "ein",
+     "start": 34.167,
+     "end": 34.294
+    },
+    {
+     "w": "Keller.",
+     "start": 34.314,
+     "end": 34.636
+    }
+   ]
+  },
+  {
+   "text": "Ein riesiger Hausmeister sperrt alles in Regale.",
+   "start": 34.668,
+   "end": 37.139,
+   "f0": 1040,
+   "f1": 1114,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 34.668,
+     "end": 34.864
+    },
+    {
+     "w": "riesiger",
+     "start": 34.884,
+     "end": 35.334
+    },
+    {
+     "w": "Hausmeister",
+     "start": 35.354,
+     "end": 35.948
+    },
+    {
+     "w": "sperrt",
+     "start": 35.968,
+     "end": 36.345
+    },
+    {
+     "w": "alles",
+     "start": 36.365,
+     "end": 36.525
+    },
+    {
+     "w": "in",
+     "start": 36.545,
+     "end": 36.706
+    },
+    {
+     "w": "Regale.",
+     "start": 36.726,
+     "end": 37.139
+    }
+   ]
+  },
+  {
+   "text": "Brötchen.",
+   "start": 37.171,
+   "end": 37.708,
+   "f0": 1115,
+   "f1": 1131,
+   "words": [
+    {
+     "w": "Brötchen.",
+     "start": 37.171,
+     "end": 37.708
+    }
+   ]
+  },
+  {
+   "text": "Den Torwart.",
+   "start": 37.74,
+   "end": 38.387,
+   "f0": 1132,
+   "f1": 1152,
+   "words": [
+    {
+     "w": "Den",
+     "start": 37.74,
+     "end": 37.842
+    },
+    {
+     "w": "Torwart.",
+     "start": 37.862,
+     "end": 38.387
+    }
+   ]
+  },
+  {
+   "text": "Mats.",
+   "start": 38.419,
+   "end": 38.796,
+   "f0": 1153,
+   "f1": 1164,
+   "words": [
+    {
+     "w": "Mats.",
+     "start": 38.419,
+     "end": 38.796
+    }
+   ]
+  },
+  {
+   "text": "Dann sah er mich.",
+   "start": 38.851,
+   "end": 39.656,
+   "f0": 1166,
+   "f1": 1190,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 38.851,
+     "end": 39.049
+    },
+    {
+     "w": "sah",
+     "start": 39.069,
+     "end": 39.268
+    },
+    {
+     "w": "er",
+     "start": 39.288,
+     "end": 39.378
+    },
+    {
+     "w": "mich.",
+     "start": 39.398,
+     "end": 39.656
+    }
+   ]
+  },
+  {
+   "text": "Ich fiel ihm vor die Füße.",
+   "start": 39.688,
+   "end": 40.692,
+   "f0": 1191,
+   "f1": 1221,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 39.688,
+     "end": 39.808
+    },
+    {
+     "w": "fiel",
+     "start": 39.828,
+     "end": 39.948
+    },
+    {
+     "w": "ihm",
+     "start": 39.968,
+     "end": 40.089
+    },
+    {
+     "w": "vor",
+     "start": 40.109,
+     "end": 40.229
+    },
+    {
+     "w": "die",
+     "start": 40.249,
+     "end": 40.334
+    },
+    {
+     "w": "Füße.",
+     "start": 40.354,
+     "end": 40.692
+    }
+   ]
+  },
+  {
+   "text": "Absichtlich.",
+   "start": 40.724,
+   "end": 41.354,
+   "f0": 1222,
+   "f1": 1241,
+   "words": [
+    {
+     "w": "Absichtlich.",
+     "start": 40.724,
+     "end": 41.354
+    }
+   ]
+  },
+  {
+   "text": "Er stolperte.",
+   "start": 41.409,
+   "end": 42.106,
+   "f0": 1242,
+   "f1": 1263,
+   "words": [
+    {
+     "w": "Er",
+     "start": 41.409,
+     "end": 41.599
+    },
+    {
+     "w": "stolperte.",
+     "start": 41.619,
+     "end": 42.106
+    }
+   ]
+  },
+  {
+   "text": "Ich war in vier Sekunden oben.",
+   "start": 42.138,
+   "end": 43.469,
+   "f0": 1264,
+   "f1": 1304,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 42.138,
+     "end": 42.23
+    },
+    {
+     "w": "war",
+     "start": 42.25,
+     "end": 42.341
+    },
+    {
+     "w": "in",
+     "start": 42.361,
+     "end": 42.565
+    },
+    {
+     "w": "vier",
+     "start": 42.585,
+     "end": 42.713
+    },
+    {
+     "w": "Sekunden",
+     "start": 42.733,
+     "end": 43.16
+    },
+    {
+     "w": "oben.",
+     "start": 43.18,
+     "end": 43.469
+    }
+   ]
+  },
+  {
+   "text": "Er war zu groß.",
+   "start": 43.501,
+   "end": 44.237,
+   "f0": 1305,
+   "f1": 1327,
+   "words": [
+    {
+     "w": "Er",
+     "start": 43.501,
+     "end": 43.582
+    },
+    {
+     "w": "war",
+     "start": 43.602,
+     "end": 43.771
+    },
+    {
+     "w": "zu",
+     "start": 43.791,
+     "end": 43.884
+    },
+    {
+     "w": "groß.",
+     "start": 43.904,
+     "end": 44.237
+    }
+   ]
+  },
+  {
+   "text": "Der Boden hat ihn behalten.",
+   "start": 44.269,
+   "end": 45.385,
+   "f0": 1328,
+   "f1": 1362,
+   "words": [
+    {
+     "w": "Der",
+     "start": 44.269,
+     "end": 44.423
+    },
+    {
+     "w": "Boden",
+     "start": 44.443,
+     "end": 44.736
+    },
+    {
+     "w": "hat",
+     "start": 44.756,
+     "end": 44.84
+    },
+    {
+     "w": "ihn",
+     "start": 44.86,
+     "end": 44.945
+    },
+    {
+     "w": "behalten.",
+     "start": 44.965,
+     "end": 45.385
+    }
+   ]
+  },
+  {
+   "text": "Nur seinen Schlüssel hab ich erwischt.",
+   "start": 45.44,
+   "end": 46.749,
+   "f0": 1363,
+   "f1": 1402,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 45.44,
+     "end": 45.565
+    },
+    {
+     "w": "seinen",
+     "start": 45.585,
+     "end": 45.819
+    },
+    {
+     "w": "Schlüssel",
+     "start": 45.839,
+     "end": 46.146
+    },
+    {
+     "w": "hab",
+     "start": 46.166,
+     "end": 46.254
+    },
+    {
+     "w": "ich",
+     "start": 46.274,
+     "end": 46.363
+    },
+    {
+     "w": "erwischt.",
+     "start": 46.383,
+     "end": 46.749
+    }
+   ]
+  },
+  {
+   "text": "Wir sind alle durch den Gully raus.",
+   "start": 46.803,
+   "end": 48.281,
+   "f0": 1404,
+   "f1": 1448,
+   "words": [
+    {
+     "w": "Wir",
+     "start": 46.803,
+     "end": 46.903
+    },
+    {
+     "w": "sind",
+     "start": 46.923,
+     "end": 47.119
+    },
+    {
+     "w": "alle",
+     "start": 47.139,
+     "end": 47.3
+    },
+    {
+     "w": "durch",
+     "start": 47.32,
+     "end": 47.48
+    },
+    {
+     "w": "den",
+     "start": 47.5,
+     "end": 47.624
+    },
+    {
+     "w": "Gully",
+     "start": 47.644,
+     "end": 47.912
+    },
+    {
+     "w": "raus.",
+     "start": 47.932,
+     "end": 48.281
+    }
+   ]
+  },
+  {
+   "text": "Und ich leg mich jeden Morgen hin.",
+   "start": 48.335,
+   "end": 49.925,
+   "f0": 1450,
+   "f1": 1498,
+   "words": [
+    {
+     "w": "Und",
+     "start": 48.335,
+     "end": 48.437
+    },
+    {
+     "w": "ich",
+     "start": 48.457,
+     "end": 48.73
+    },
+    {
+     "w": "leg",
+     "start": 48.75,
+     "end": 48.877
+    },
+    {
+     "w": "mich",
+     "start": 48.897,
+     "end": 49.06
+    },
+    {
+     "w": "jeden",
+     "start": 49.08,
+     "end": 49.353
+    },
+    {
+     "w": "Morgen",
+     "start": 49.373,
+     "end": 49.867
+    },
+    {
+     "w": "hin.",
+     "start": 49.887,
+     "end": 49.925
+    }
+   ]
+  },
+  {
+   "text": "Fünf Sekunden.",
+   "start": 49.945,
+   "end": 50.658,
+   "f0": 1498,
+   "f1": 1520,
+   "words": [
+    {
+     "w": "Fünf",
+     "start": 49.945,
+     "end": 50.142
+    },
+    {
+     "w": "Sekunden.",
+     "start": 50.162,
+     "end": 50.658
+    }
+   ]
+  },
+  {
+   "text": "Schnellster Weg zur Schule.",
+   "start": 50.69,
+   "end": 51.914,
+   "f0": 1521,
+   "f1": 1557,
+   "words": [
+    {
+     "w": "Schnellster",
+     "start": 50.69,
+     "end": 51.123
+    },
+    {
+     "w": "Weg",
+     "start": 51.143,
+     "end": 51.324
+    },
+    {
+     "w": "zur",
+     "start": 51.344,
+     "end": 51.463
+    },
+    {
+     "w": "Schule.",
+     "start": 51.483,
+     "end": 51.914
+    }
+   ]
+  }
+ ]
+}
