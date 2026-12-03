@@ -1,0 +1,11 @@
+Achtung, dein Hotel brennt! Wie überlebst du?
+
+Du wachst mitten in der Nacht auf. Der Rauchmelder piept, der Flur ist voller Rauch und Du bist im zwölften Stock eines Hotels.
+
+Option 1: Du öffnest deine Zimmertür. Rechts lodern Flammen im Flur. Du rennst nach links zum Fahrstuhl doch auch dort brennt es schon. Du schaust dich um. Das Feuer kommt von allen Seiten.
+
+Option 2: Du kletterst vom Balkon am Wasserrohr nach unten. Erst sieht es gut aus. Dann lösen sich die lockeren Schrauben. Das Rohr kracht von der Wand, und du stürzt mit ihm nach unten.
+
+Option 3: Du machst die Bettwäsche im Bad nass und stopfst sie an den Türspalt damit das Feuer nicht ins Zimmer gelangt. Dann rufst du die Feuerwehr und wartest. Dreißig Minuten später kommt die Feuerwehr in dein Zimmer und rettet dich.
+
+Was hättest du getan?

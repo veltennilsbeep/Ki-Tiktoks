@@ -1,0 +1,6 @@
+# Credits – Hotelbrand
+- Voice-over: ElevenLabs, Stimme „Daniel – Corporate Narration“ (eleven_multilingual_v2, Tempo 1.0)
+- Musik: „Fallen Down (more comforting)“ – Undertale (von Ian ausgewählt, urheberrechtlich geschützt)
+- Soundeffekte: Mixkit (mixkit.co, Mixkit License) – u. a. Feuer (1327, 1328, 1330, 1331, 1333, 1335, 1343, 1345), Fahrstuhl (112), Sirene Feuerwehr (1645), Waschbecken (1819, 1879), Atmen (379, 2232), Metall (2980, 3158, 820, 835), Tür (189), Uhr (1063), Telefon (1354, 1393), Cartoon-Fall (395), Einsturz (2958), Schiebetür (1523), Piepton (988); Pixabay/Mixkit-Bibliothek „Sound effects“ (impact_big, whoosh_*, riser, heartbeat, gasp_male, room_tone, run_indoor, steps_boots, door_slam)
+- Texturen & Modelle: Poly Haven (CC0) – oak_wood_planks, dirty_carpet, painted_plaster_wall, dark_wood, ceiling_interior, cotton_jersey, poly_wool_herringbone, marble_01, anti_skid_tiles, white_plaster_02/_rough_01, metal_plate(_02), rusty_metal_02, concrete_tile_facade, concrete_wall_001, granite_tile, concrete_pavers, asphalt_02, brick_wall_02, aerial_grass_rock, bark_platanus, knitted_fleece, denim_fabric, fabric_leather_01; Modelle side_table_01, modern_arm_chair_01, coffee_table_round_01, potted_plant_02; HDRI brown_photostudio_02
+- Figuren: Polygonmensch (Ians Grundmodell man.fbx), Held aus dem Zug-/Tornado-Video
