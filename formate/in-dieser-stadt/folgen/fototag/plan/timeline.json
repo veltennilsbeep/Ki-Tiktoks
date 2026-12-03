@@ -1,0 +1,1407 @@
+{
+ "provisional": false,
+ "tempo": 1.12,
+ "duration": 60.05,
+ "audio": 59.147,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt lächelt im Oktober niemand.",
+   "start": 0.0,
+   "end": 2.25,
+   "f0": 0,
+   "f1": 68,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.127
+    },
+    {
+     "w": "dieser",
+     "start": 0.147,
+     "end": 0.422
+    },
+    {
+     "w": "Stadt",
+     "start": 0.442,
+     "end": 0.753
+    },
+    {
+     "w": "lächelt",
+     "start": 0.773,
+     "end": 1.085
+    },
+    {
+     "w": "im",
+     "start": 1.105,
+     "end": 1.232
+    },
+    {
+     "w": "Oktober",
+     "start": 1.252,
+     "end": 1.748
+    },
+    {
+     "w": "niemand.",
+     "start": 1.768,
+     "end": 2.25
+    }
+   ]
+  },
+  {
+   "text": "Dann ist Fototag.",
+   "start": 2.303,
+   "end": 3.549,
+   "f0": 69,
+   "f1": 106,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 2.303,
+     "end": 2.645
+    },
+    {
+     "w": "ist",
+     "start": 2.665,
+     "end": 2.935
+    },
+    {
+     "w": "Fototag.",
+     "start": 2.955,
+     "end": 3.549
+    }
+   ]
+  },
+  {
+   "text": "Herr Klick fotografiert jede Klasse.",
+   "start": 3.581,
+   "end": 5.284,
+   "f0": 107,
+   "f1": 159,
+   "words": [
+    {
+     "w": "Herr",
+     "start": 3.581,
+     "end": 3.766
+    },
+    {
+     "w": "Klick",
+     "start": 3.786,
+     "end": 4.005
+    },
+    {
+     "w": "fotografiert",
+     "start": 4.025,
+     "end": 4.655
+    },
+    {
+     "w": "jede",
+     "start": 4.675,
+     "end": 4.929
+    },
+    {
+     "w": "Klasse.",
+     "start": 4.949,
+     "end": 5.284
+    }
+   ]
+  },
+  {
+   "text": "Und wer am breitesten lächelt, verschwindet.",
+   "start": 5.315,
+   "end": 7.279,
+   "f0": 159,
+   "f1": 218,
+   "words": [
+    {
+     "w": "Und",
+     "start": 5.315,
+     "end": 5.379
+    },
+    {
+     "w": "wer",
+     "start": 5.399,
+     "end": 5.487
+    },
+    {
+     "w": "am",
+     "start": 5.507,
+     "end": 5.704
+    },
+    {
+     "w": "breitesten",
+     "start": 5.724,
+     "end": 6.209
+    },
+    {
+     "w": "lächelt,",
+     "start": 6.229,
+     "end": 6.765
+    },
+    {
+     "w": "verschwindet.",
+     "start": 6.785,
+     "end": 7.279
+    }
+   ]
+  },
+  {
+   "text": "Ins Foto.",
+   "start": 7.31,
+   "end": 7.813,
+   "f0": 219,
+   "f1": 234,
+   "words": [
+    {
+     "w": "Ins",
+     "start": 7.31,
+     "end": 7.743
+    },
+    {
+     "w": "Foto.",
+     "start": 7.763,
+     "end": 7.813
+    }
+   ]
+  },
+  {
+   "text": "Jedes Mal einer.",
+   "start": 7.844,
+   "end": 8.956,
+   "f0": 235,
+   "f1": 269,
+   "words": [
+    {
+     "w": "Jedes",
+     "start": 7.844,
+     "end": 8.263
+    },
+    {
+     "w": "Mal",
+     "start": 8.283,
+     "end": 8.628
+    },
+    {
+     "w": "einer.",
+     "start": 8.648,
+     "end": 8.956
+    }
+   ]
+  },
+  {
+   "text": "Die Bilder hängen im Rathausflur.",
+   "start": 9.009,
+   "end": 10.502,
+   "f0": 270,
+   "f1": 315,
+   "words": [
+    {
+     "w": "Die",
+     "start": 9.009,
+     "end": 9.097
+    },
+    {
+     "w": "Bilder",
+     "start": 9.117,
+     "end": 9.421
+    },
+    {
+     "w": "hängen",
+     "start": 9.441,
+     "end": 9.637
+    },
+    {
+     "w": "im",
+     "start": 9.657,
+     "end": 9.818
+    },
+    {
+     "w": "Rathausflur.",
+     "start": 9.838,
+     "end": 10.502
+    }
+   ]
+  },
+  {
+   "text": "Manche winken noch.",
+   "start": 10.533,
+   "end": 11.352,
+   "f0": 316,
+   "f1": 341,
+   "words": [
+    {
+     "w": "Manche",
+     "start": 10.533,
+     "end": 10.83
+    },
+    {
+     "w": "winken",
+     "start": 10.85,
+     "end": 11.146
+    },
+    {
+     "w": "noch.",
+     "start": 11.166,
+     "end": 11.352
+    }
+   ]
+  },
+  {
+   "text": "Deshalb guckt hier jeder grimmig.",
+   "start": 11.405,
+   "end": 13.109,
+   "f0": 342,
+   "f1": 393,
+   "words": [
+    {
+     "w": "Deshalb",
+     "start": 11.405,
+     "end": 11.784
+    },
+    {
+     "w": "guckt",
+     "start": 11.804,
+     "end": 12.037
+    },
+    {
+     "w": "hier",
+     "start": 12.057,
+     "end": 12.254
+    },
+    {
+     "w": "jeder",
+     "start": 12.274,
+     "end": 12.689
+    },
+    {
+     "w": "grimmig.",
+     "start": 12.709,
+     "end": 13.109
+    }
+   ]
+  },
+  {
+   "text": "Der Eiswagen macht Pause.",
+   "start": 13.14,
+   "end": 14.31,
+   "f0": 394,
+   "f1": 429,
+   "words": [
+    {
+     "w": "Der",
+     "start": 13.14,
+     "end": 13.257
+    },
+    {
+     "w": "Eiswagen",
+     "start": 13.277,
+     "end": 13.737
+    },
+    {
+     "w": "macht",
+     "start": 13.757,
+     "end": 13.942
+    },
+    {
+     "w": "Pause.",
+     "start": 13.962,
+     "end": 14.31
+    }
+   ]
+  },
+  {
+   "text": "Witze sind verboten.",
+   "start": 14.341,
+   "end": 15.456,
+   "f0": 430,
+   "f1": 464,
+   "words": [
+    {
+     "w": "Witze",
+     "start": 14.341,
+     "end": 14.712
+    },
+    {
+     "w": "sind",
+     "start": 14.732,
+     "end": 14.962
+    },
+    {
+     "w": "verboten.",
+     "start": 14.982,
+     "end": 15.456
+    }
+   ]
+  },
+  {
+   "text": "Und auf Omas Geburtstagsfoto guckt sogar die Torte böse.",
+   "start": 15.488,
+   "end": 18.331,
+   "f0": 465,
+   "f1": 550,
+   "words": [
+    {
+     "w": "Und",
+     "start": 15.488,
+     "end": 15.586
+    },
+    {
+     "w": "auf",
+     "start": 15.606,
+     "end": 15.728
+    },
+    {
+     "w": "Omas",
+     "start": 15.748,
+     "end": 16.013
+    },
+    {
+     "w": "Geburtstagsfoto",
+     "start": 16.033,
+     "end": 16.939
+    },
+    {
+     "w": "guckt",
+     "start": 16.959,
+     "end": 17.117
+    },
+    {
+     "w": "sogar",
+     "start": 17.137,
+     "end": 17.367
+    },
+    {
+     "w": "die",
+     "start": 17.387,
+     "end": 17.545
+    },
+    {
+     "w": "Torte",
+     "start": 17.565,
+     "end": 17.972
+    },
+    {
+     "w": "böse.",
+     "start": 17.992,
+     "end": 18.331
+    }
+   ]
+  },
+  {
+   "text": "Nur einer lächelt immer.",
+   "start": 18.384,
+   "end": 19.63,
+   "f0": 552,
+   "f1": 589,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 18.384,
+     "end": 18.661
+    },
+    {
+     "w": "einer",
+     "start": 18.681,
+     "end": 19.031
+    },
+    {
+     "w": "lächelt",
+     "start": 19.051,
+     "end": 19.587
+    },
+    {
+     "w": "immer.",
+     "start": 19.607,
+     "end": 19.63
+    }
+   ]
+  },
+  {
+   "text": "Herr Klick.",
+   "start": 19.65,
+   "end": 20.078,
+   "f0": 590,
+   "f1": 602,
+   "words": [
+    {
+     "w": "Herr",
+     "start": 19.65,
+     "end": 19.8
+    },
+    {
+     "w": "Klick.",
+     "start": 19.82,
+     "end": 20.078
+    }
+   ]
+  },
+  {
+   "text": "Und ich?",
+   "start": 20.132,
+   "end": 20.506,
+   "f0": 604,
+   "f1": 615,
+   "words": [
+    {
+     "w": "Und",
+     "start": 20.132,
+     "end": 20.237
+    },
+    {
+     "w": "ich?",
+     "start": 20.257,
+     "end": 20.506
+    }
+   ]
+  },
+  {
+   "text": "Ich blinzle.",
+   "start": 20.537,
+   "end": 21.106,
+   "f0": 616,
+   "f1": 633,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 20.537,
+     "end": 20.673
+    },
+    {
+     "w": "blinzle.",
+     "start": 20.693,
+     "end": 21.106
+    }
+   ]
+  },
+  {
+   "text": "Auf jedem Foto.",
+   "start": 21.137,
+   "end": 22.051,
+   "f0": 634,
+   "f1": 662,
+   "words": [
+    {
+     "w": "Auf",
+     "start": 21.137,
+     "end": 21.271
+    },
+    {
+     "w": "jedem",
+     "start": 21.291,
+     "end": 21.656
+    },
+    {
+     "w": "Foto.",
+     "start": 21.676,
+     "end": 22.051
+    }
+   ]
+  },
+  {
+   "text": "Alle nennen mich Blinzel-Ben.",
+   "start": 22.082,
+   "end": 23.464,
+   "f0": 662,
+   "f1": 704,
+   "words": [
+    {
+     "w": "Alle",
+     "start": 22.082,
+     "end": 22.282
+    },
+    {
+     "w": "nennen",
+     "start": 22.302,
+     "end": 22.538
+    },
+    {
+     "w": "mich",
+     "start": 22.558,
+     "end": 22.794
+    },
+    {
+     "w": "Blinzel-Ben.",
+     "start": 22.814,
+     "end": 23.464
+    }
+   ]
+  },
+  {
+   "text": "Mama hat's mir beigebracht.",
+   "start": 23.517,
+   "end": 24.577,
+   "f0": 706,
+   "f1": 737,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 23.517,
+     "end": 23.769
+    },
+    {
+     "w": "hat's",
+     "start": 23.789,
+     "end": 23.905
+    },
+    {
+     "w": "mir",
+     "start": 23.925,
+     "end": 24.04
+    },
+    {
+     "w": "beigebracht.",
+     "start": 24.06,
+     "end": 24.577
+    }
+   ]
+  },
+  {
+   "text": "Vor ihrem Taschenspiegel.",
+   "start": 24.608,
+   "end": 25.582,
+   "f0": 738,
+   "f1": 767,
+   "words": [
+    {
+     "w": "Vor",
+     "start": 24.608,
+     "end": 24.699
+    },
+    {
+     "w": "ihrem",
+     "start": 24.719,
+     "end": 24.921
+    },
+    {
+     "w": "Taschenspiegel.",
+     "start": 24.941,
+     "end": 25.582
+    }
+   ]
+  },
+  {
+   "text": "Wer die Augen zu hat, zählt nicht.",
+   "start": 25.613,
+   "end": 27.224,
+   "f0": 768,
+   "f1": 817,
+   "words": [
+    {
+     "w": "Wer",
+     "start": 25.613,
+     "end": 25.73
+    },
+    {
+     "w": "die",
+     "start": 25.75,
+     "end": 25.867
+    },
+    {
+     "w": "Augen",
+     "start": 25.887,
+     "end": 26.21
+    },
+    {
+     "w": "zu",
+     "start": 26.23,
+     "end": 26.347
+    },
+    {
+     "w": "hat,",
+     "start": 26.367,
+     "end": 26.621
+    },
+    {
+     "w": "zählt",
+     "start": 26.641,
+     "end": 26.895
+    },
+    {
+     "w": "nicht.",
+     "start": 26.915,
+     "end": 27.224
+    }
+   ]
+  },
+  {
+   "text": "Dieses Jahr hat es Emil erwischt.",
+   "start": 27.277,
+   "end": 28.803,
+   "f0": 818,
+   "f1": 864,
+   "words": [
+    {
+     "w": "Dieses",
+     "start": 27.277,
+     "end": 27.482
+    },
+    {
+     "w": "Jahr",
+     "start": 27.502,
+     "end": 27.706
+    },
+    {
+     "w": "hat",
+     "start": 27.726,
+     "end": 27.893
+    },
+    {
+     "w": "es",
+     "start": 27.913,
+     "end": 28.08
+    },
+    {
+     "w": "Emil",
+     "start": 28.1,
+     "end": 28.38
+    },
+    {
+     "w": "erwischt.",
+     "start": 28.4,
+     "end": 28.803
+    }
+   ]
+  },
+  {
+   "text": "Meinen besten Freund.",
+   "start": 28.834,
+   "end": 29.805,
+   "f0": 865,
+   "f1": 894,
+   "words": [
+    {
+     "w": "Meinen",
+     "start": 28.834,
+     "end": 29.157
+    },
+    {
+     "w": "besten",
+     "start": 29.177,
+     "end": 29.475
+    },
+    {
+     "w": "Freund.",
+     "start": 29.495,
+     "end": 29.805
+    }
+   ]
+  },
+  {
+   "text": "Er stand neben mir.",
+   "start": 29.837,
+   "end": 30.685,
+   "f0": 895,
+   "f1": 921,
+   "words": [
+    {
+     "w": "Er",
+     "start": 29.837,
+     "end": 29.887
+    },
+    {
+     "w": "stand",
+     "start": 29.906,
+     "end": 30.166
+    },
+    {
+     "w": "neben",
+     "start": 30.186,
+     "end": 30.655
+    },
+    {
+     "w": "mir.",
+     "start": 30.675,
+     "end": 30.685
+    }
+   ]
+  },
+  {
+   "text": "Nachts schlich ich zu seinem Bild.",
+   "start": 30.705,
+   "end": 32.155,
+   "f0": 921,
+   "f1": 965,
+   "words": [
+    {
+     "w": "Nachts",
+     "start": 30.705,
+     "end": 31.082
+    },
+    {
+     "w": "schlich",
+     "start": 31.102,
+     "end": 31.335
+    },
+    {
+     "w": "ich",
+     "start": 31.355,
+     "end": 31.479
+    },
+    {
+     "w": "zu",
+     "start": 31.499,
+     "end": 31.624
+    },
+    {
+     "w": "seinem",
+     "start": 31.644,
+     "end": 31.841
+    },
+    {
+     "w": "Bild.",
+     "start": 31.861,
+     "end": 32.155
+    }
+   ]
+  },
+  {
+   "text": "Mama stand schon da.",
+   "start": 32.186,
+   "end": 33.072,
+   "f0": 966,
+   "f1": 992,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 32.186,
+     "end": 32.402
+    },
+    {
+     "w": "stand",
+     "start": 32.422,
+     "end": 32.65
+    },
+    {
+     "w": "schon",
+     "start": 32.67,
+     "end": 32.827
+    },
+    {
+     "w": "da.",
+     "start": 32.847,
+     "end": 33.072
+    }
+   ]
+  },
+  {
+   "text": "Vor einem Foto von neunzehnhundertsechsundneunzig.",
+   "start": 33.103,
+   "end": 35.477,
+   "f0": 993,
+   "f1": 1064,
+   "words": [
+    {
+     "w": "Vor",
+     "start": 33.103,
+     "end": 33.227
+    },
+    {
+     "w": "einem",
+     "start": 33.247,
+     "end": 33.443
+    },
+    {
+     "w": "Foto",
+     "start": 33.463,
+     "end": 33.804
+    },
+    {
+     "w": "von",
+     "start": 33.824,
+     "end": 33.984
+    },
+    {
+     "w": "neunzehnhundertsechsundneunzig.",
+     "start": 34.004,
+     "end": 35.477
+    }
+   ]
+  },
+  {
+   "text": "Darauf: Anni.",
+   "start": 35.53,
+   "end": 36.349,
+   "f0": 1066,
+   "f1": 1090,
+   "words": [
+    {
+     "w": "Darauf:",
+     "start": 35.53,
+     "end": 36.034
+    },
+    {
+     "w": "Anni.",
+     "start": 36.054,
+     "end": 36.349
+    }
+   ]
+  },
+  {
+   "text": "Mamas beste Freundin.",
+   "start": 36.38,
+   "end": 37.483,
+   "f0": 1091,
+   "f1": 1124,
+   "words": [
+    {
+     "w": "Mamas",
+     "start": 36.38,
+     "end": 36.776
+    },
+    {
+     "w": "beste",
+     "start": 36.796,
+     "end": 37.026
+    },
+    {
+     "w": "Freundin.",
+     "start": 37.046,
+     "end": 37.483
+    }
+   ]
+  },
+  {
+   "text": "Mama hatte damals geblinzelt.",
+   "start": 37.514,
+   "end": 38.824,
+   "f0": 1125,
+   "f1": 1165,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 37.514,
+     "end": 37.734
+    },
+    {
+     "w": "hatte",
+     "start": 37.754,
+     "end": 37.949
+    },
+    {
+     "w": "damals",
+     "start": 37.969,
+     "end": 38.271
+    },
+    {
+     "w": "geblinzelt.",
+     "start": 38.291,
+     "end": 38.824
+    }
+   ]
+  },
+  {
+   "text": "Anni stand neben ihr.",
+   "start": 38.855,
+   "end": 39.873,
+   "f0": 1166,
+   "f1": 1196,
+   "words": [
+    {
+     "w": "Anni",
+     "start": 38.855,
+     "end": 39.126
+    },
+    {
+     "w": "stand",
+     "start": 39.146,
+     "end": 39.416
+    },
+    {
+     "w": "neben",
+     "start": 39.436,
+     "end": 39.706
+    },
+    {
+     "w": "ihr.",
+     "start": 39.726,
+     "end": 39.873
+    }
+   ]
+  },
+  {
+   "text": "Beim großen Stadtfoto stand ich ganz vorne.",
+   "start": 39.926,
+   "end": 42.001,
+   "f0": 1198,
+   "f1": 1260,
+   "words": [
+    {
+     "w": "Beim",
+     "start": 39.926,
+     "end": 40.073
+    },
+    {
+     "w": "großen",
+     "start": 40.093,
+     "end": 40.429
+    },
+    {
+     "w": "Stadtfoto",
+     "start": 40.449,
+     "end": 40.998
+    },
+    {
+     "w": "stand",
+     "start": 41.018,
+     "end": 41.212
+    },
+    {
+     "w": "ich",
+     "start": 41.232,
+     "end": 41.39
+    },
+    {
+     "w": "ganz",
+     "start": 41.41,
+     "end": 41.675
+    },
+    {
+     "w": "vorne.",
+     "start": 41.695,
+     "end": 42.001
+    }
+   ]
+  },
+  {
+   "text": "Herr Klick hob die Kamera.",
+   "start": 42.032,
+   "end": 43.176,
+   "f0": 1261,
+   "f1": 1295,
+   "words": [
+    {
+     "w": "Herr",
+     "start": 42.032,
+     "end": 42.189
+    },
+    {
+     "w": "Klick",
+     "start": 42.209,
+     "end": 42.436
+    },
+    {
+     "w": "hob",
+     "start": 42.456,
+     "end": 42.648
+    },
+    {
+     "w": "die",
+     "start": 42.668,
+     "end": 42.754
+    },
+    {
+     "w": "Kamera.",
+     "start": 42.774,
+     "end": 43.176
+    }
+   ]
+  },
+  {
+   "text": "Diesmal hab ich die Augen aufgelassen.",
+   "start": 43.229,
+   "end": 44.823,
+   "f0": 1297,
+   "f1": 1345,
+   "words": [
+    {
+     "w": "Diesmal",
+     "start": 43.229,
+     "end": 43.642
+    },
+    {
+     "w": "hab",
+     "start": 43.662,
+     "end": 43.751
+    },
+    {
+     "w": "ich",
+     "start": 43.771,
+     "end": 43.859
+    },
+    {
+     "w": "die",
+     "start": 43.879,
+     "end": 44.003
+    },
+    {
+     "w": "Augen",
+     "start": 44.023,
+     "end": 44.292
+    },
+    {
+     "w": "aufgelassen.",
+     "start": 44.312,
+     "end": 44.823
+    }
+   ]
+  },
+  {
+   "text": "Und Mamas Spiegel hochgehalten.",
+   "start": 44.854,
+   "end": 46.296,
+   "f0": 1346,
+   "f1": 1389,
+   "words": [
+    {
+     "w": "Und",
+     "start": 44.854,
+     "end": 45.008
+    },
+    {
+     "w": "Mamas",
+     "start": 45.028,
+     "end": 45.321
+    },
+    {
+     "w": "Spiegel",
+     "start": 45.341,
+     "end": 45.669
+    },
+    {
+     "w": "hochgehalten.",
+     "start": 45.689,
+     "end": 46.296
+    }
+   ]
+  },
+  {
+   "text": "Blitz.",
+   "start": 46.35,
+   "end": 46.711,
+   "f0": 1390,
+   "f1": 1401,
+   "words": [
+    {
+     "w": "Blitz.",
+     "start": 46.35,
+     "end": 46.711
+    }
+   ]
+  },
+  {
+   "text": "Herr Klick hat sich selbst fotografiert.",
+   "start": 46.742,
+   "end": 48.337,
+   "f0": 1402,
+   "f1": 1450,
+   "words": [
+    {
+     "w": "Herr",
+     "start": 46.742,
+     "end": 46.828
+    },
+    {
+     "w": "Klick",
+     "start": 46.848,
+     "end": 47.075
+    },
+    {
+     "w": "hat",
+     "start": 47.095,
+     "end": 47.192
+    },
+    {
+     "w": "sich",
+     "start": 47.212,
+     "end": 47.357
+    },
+    {
+     "w": "selbst",
+     "start": 47.377,
+     "end": 47.686
+    },
+    {
+     "w": "fotografiert.",
+     "start": 47.706,
+     "end": 48.337
+    }
+   ]
+  },
+  {
+   "text": "Mit dem breitesten Lächeln der Stadt.",
+   "start": 48.368,
+   "end": 50.148,
+   "f0": 1451,
+   "f1": 1504,
+   "words": [
+    {
+     "w": "Mit",
+     "start": 48.368,
+     "end": 48.471
+    },
+    {
+     "w": "dem",
+     "start": 48.491,
+     "end": 48.618
+    },
+    {
+     "w": "breitesten",
+     "start": 48.638,
+     "end": 49.318
+    },
+    {
+     "w": "Lächeln",
+     "start": 49.338,
+     "end": 49.649
+    },
+    {
+     "w": "der",
+     "start": 49.669,
+     "end": 49.87
+    },
+    {
+     "w": "Stadt.",
+     "start": 49.89,
+     "end": 50.148
+    }
+   ]
+  },
+  {
+   "text": "Jetzt hängt er im Flur.",
+   "start": 50.202,
+   "end": 51.142,
+   "f0": 1506,
+   "f1": 1534,
+   "words": [
+    {
+     "w": "Jetzt",
+     "start": 50.202,
+     "end": 50.435
+    },
+    {
+     "w": "hängt",
+     "start": 50.455,
+     "end": 50.652
+    },
+    {
+     "w": "er",
+     "start": 50.672,
+     "end": 50.761
+    },
+    {
+     "w": "im",
+     "start": 50.781,
+     "end": 50.906
+    },
+    {
+     "w": "Flur.",
+     "start": 50.926,
+     "end": 51.142
+    }
+   ]
+  },
+  {
+   "text": "Und alle anderen sind zurück.",
+   "start": 51.173,
+   "end": 52.42,
+   "f0": 1535,
+   "f1": 1573,
+   "words": [
+    {
+     "w": "Und",
+     "start": 51.173,
+     "end": 51.362
+    },
+    {
+     "w": "alle",
+     "start": 51.382,
+     "end": 51.571
+    },
+    {
+     "w": "anderen",
+     "start": 51.591,
+     "end": 51.885
+    },
+    {
+     "w": "sind",
+     "start": 51.905,
+     "end": 52.094
+    },
+    {
+     "w": "zurück.",
+     "start": 52.114,
+     "end": 52.42
+    }
+   ]
+  },
+  {
+   "text": "Emil.",
+   "start": 52.451,
+   "end": 52.912,
+   "f0": 1574,
+   "f1": 1587,
+   "words": [
+    {
+     "w": "Emil.",
+     "start": 52.451,
+     "end": 52.912
+    }
+   ]
+  },
+  {
+   "text": "Anni.",
+   "start": 52.943,
+   "end": 53.289,
+   "f0": 1588,
+   "f1": 1599,
+   "words": [
+    {
+     "w": "Anni.",
+     "start": 52.943,
+     "end": 53.289
+    }
+   ]
+  },
+  {
+   "text": "Immer noch zwölf.",
+   "start": 53.321,
+   "end": 54.116,
+   "f0": 1600,
+   "f1": 1623,
+   "words": [
+    {
+     "w": "Immer",
+     "start": 53.321,
+     "end": 53.518
+    },
+    {
+     "w": "noch",
+     "start": 53.538,
+     "end": 53.736
+    },
+    {
+     "w": "zwölf.",
+     "start": 53.756,
+     "end": 54.116
+    }
+   ]
+  },
+  {
+   "text": "Mama hat sie nicht mehr losgelassen.",
+   "start": 54.17,
+   "end": 55.539,
+   "f0": 1625,
+   "f1": 1666,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 54.17,
+     "end": 54.436
+    },
+    {
+     "w": "hat",
+     "start": 54.456,
+     "end": 54.579
+    },
+    {
+     "w": "sie",
+     "start": 54.599,
+     "end": 54.698
+    },
+    {
+     "w": "nicht",
+     "start": 54.718,
+     "end": 54.829
+    },
+    {
+     "w": "mehr",
+     "start": 54.849,
+     "end": 55.008
+    },
+    {
+     "w": "losgelassen.",
+     "start": 55.028,
+     "end": 55.539
+    }
+   ]
+  },
+  {
+   "text": "Und auf dem neuen Stadtfoto lachen alle.",
+   "start": 55.592,
+   "end": 57.398,
+   "f0": 1668,
+   "f1": 1722,
+   "words": [
+    {
+     "w": "Und",
+     "start": 55.592,
+     "end": 55.713
+    },
+    {
+     "w": "auf",
+     "start": 55.733,
+     "end": 55.855
+    },
+    {
+     "w": "dem",
+     "start": 55.875,
+     "end": 55.961
+    },
+    {
+     "w": "neuen",
+     "start": 55.981,
+     "end": 56.244
+    },
+    {
+     "w": "Stadtfoto",
+     "start": 56.264,
+     "end": 56.845
+    },
+    {
+     "w": "lachen",
+     "start": 56.865,
+     "end": 57.375
+    },
+    {
+     "w": "alle.",
+     "start": 57.395,
+     "end": 57.398
+    }
+   ]
+  },
+  {
+   "text": "Ich auch.",
+   "start": 57.418,
+   "end": 57.86,
+   "f0": 1723,
+   "f1": 1736,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 57.418,
+     "end": 57.587
+    },
+    {
+     "w": "auch.",
+     "start": 57.607,
+     "end": 57.86
+    }
+   ]
+  },
+  {
+   "text": "Mit offenen Augen.",
+   "start": 57.891,
+   "end": 59.04,
+   "f0": 1737,
+   "f1": 1771,
+   "words": [
+    {
+     "w": "Mit",
+     "start": 57.891,
+     "end": 58.027
+    },
+    {
+     "w": "offenen",
+     "start": 58.047,
+     "end": 58.496
+    },
+    {
+     "w": "Augen.",
+     "start": 58.516,
+     "end": 59.04
+    }
+   ]
+  }
+ ]
+}
