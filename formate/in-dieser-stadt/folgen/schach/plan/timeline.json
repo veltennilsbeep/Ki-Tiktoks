@@ -1,0 +1,1342 @@
+{
+ "provisional": false,
+ "tempo": 1.12,
+ "duration": 63.17,
+ "audio": 62.269,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt lebt jede Familie auf einer Schachfigur.",
+   "start": 0.0,
+   "end": 2.946,
+   "f0": 0,
+   "f1": 88,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.125
+    },
+    {
+     "w": "dieser",
+     "start": 0.145,
+     "end": 0.416
+    },
+    {
+     "w": "Stadt",
+     "start": 0.436,
+     "end": 0.779
+    },
+    {
+     "w": "lebt",
+     "start": 0.799,
+     "end": 1.141
+    },
+    {
+     "w": "jede",
+     "start": 1.161,
+     "end": 1.432
+    },
+    {
+     "w": "Familie",
+     "start": 1.452,
+     "end": 1.94
+    },
+    {
+     "w": "auf",
+     "start": 1.96,
+     "end": 2.085
+    },
+    {
+     "w": "einer",
+     "start": 2.105,
+     "end": 2.303
+    },
+    {
+     "w": "Schachfigur.",
+     "start": 2.323,
+     "end": 2.946
+    }
+   ]
+  },
+  {
+   "text": "Wenn sich eine Figur bewegt, bebt die ganze Stadt.",
+   "start": 2.977,
+   "end": 5.612,
+   "f0": 89,
+   "f1": 168,
+   "words": [
+    {
+     "w": "Wenn",
+     "start": 2.977,
+     "end": 3.077
+    },
+    {
+     "w": "sich",
+     "start": 3.097,
+     "end": 3.246
+    },
+    {
+     "w": "eine",
+     "start": 3.266,
+     "end": 3.463
+    },
+    {
+     "w": "Figur",
+     "start": 3.483,
+     "end": 3.752
+    },
+    {
+     "w": "bewegt,",
+     "start": 3.772,
+     "end": 4.475
+    },
+    {
+     "w": "bebt",
+     "start": 4.495,
+     "end": 4.8
+    },
+    {
+     "w": "die",
+     "start": 4.82,
+     "end": 5.017
+    },
+    {
+     "w": "ganze",
+     "start": 5.037,
+     "end": 5.27
+    },
+    {
+     "w": "Stadt.",
+     "start": 5.29,
+     "end": 5.612
+    }
+   ]
+  },
+  {
+   "text": "Wird sie geschlagen, verschwindet die ganze Stadt mit ihr.",
+   "start": 5.643,
+   "end": 8.117,
+   "f0": 169,
+   "f1": 244,
+   "words": [
+    {
+     "w": "Wird",
+     "start": 5.643,
+     "end": 5.801
+    },
+    {
+     "w": "sie",
+     "start": 5.821,
+     "end": 5.979
+    },
+    {
+     "w": "geschlagen,",
+     "start": 5.999,
+     "end": 6.654
+    },
+    {
+     "w": "verschwindet",
+     "start": 6.674,
+     "end": 7.151
+    },
+    {
+     "w": "die",
+     "start": 7.171,
+     "end": 7.293
+    },
+    {
+     "w": "ganze",
+     "start": 7.313,
+     "end": 7.506
+    },
+    {
+     "w": "Stadt",
+     "start": 7.526,
+     "end": 7.791
+    },
+    {
+     "w": "mit",
+     "start": 7.811,
+     "end": 7.933
+    },
+    {
+     "w": "ihr.",
+     "start": 7.953,
+     "end": 8.117
+    }
+   ]
+  },
+  {
+   "text": "Wir lebten auf einem schwarzen Bauern.",
+   "start": 8.17,
+   "end": 9.781,
+   "f0": 245,
+   "f1": 293,
+   "words": [
+    {
+     "w": "Wir",
+     "start": 8.17,
+     "end": 8.322
+    },
+    {
+     "w": "lebten",
+     "start": 8.342,
+     "end": 8.63
+    },
+    {
+     "w": "auf",
+     "start": 8.65,
+     "end": 8.767
+    },
+    {
+     "w": "einem",
+     "start": 8.787,
+     "end": 8.973
+    },
+    {
+     "w": "schwarzen",
+     "start": 8.993,
+     "end": 9.385
+    },
+    {
+     "w": "Bauern.",
+     "start": 9.405,
+     "end": 9.781
+    }
+   ]
+  },
+  {
+   "text": "Direkt neben uns stand die Stadt des schwarzen Springers.",
+   "start": 9.812,
+   "end": 12.438,
+   "f0": 294,
+   "f1": 373,
+   "words": [
+    {
+     "w": "Direkt",
+     "start": 9.812,
+     "end": 10.084
+    },
+    {
+     "w": "neben",
+     "start": 10.104,
+     "end": 10.376
+    },
+    {
+     "w": "uns",
+     "start": 10.396,
+     "end": 10.704
+    },
+    {
+     "w": "stand",
+     "start": 10.724,
+     "end": 10.886
+    },
+    {
+     "w": "die",
+     "start": 10.906,
+     "end": 11.032
+    },
+    {
+     "w": "Stadt",
+     "start": 11.052,
+     "end": 11.287
+    },
+    {
+     "w": "des",
+     "start": 11.307,
+     "end": 11.433
+    },
+    {
+     "w": "schwarzen",
+     "start": 11.453,
+     "end": 11.981
+    },
+    {
+     "w": "Springers.",
+     "start": 12.001,
+     "end": 12.438
+    }
+   ]
+  },
+  {
+   "text": "Jedes Mal, wenn der Springer einen L-förmigen Zug machte, bebten unsere Häuser.",
+   "start": 12.469,
+   "end": 16.37,
+   "f0": 374,
+   "f1": 491,
+   "words": [
+    {
+     "w": "Jedes",
+     "start": 12.469,
+     "end": 12.84
+    },
+    {
+     "w": "Mal,",
+     "start": 12.86,
+     "end": 12.994
+    },
+    {
+     "w": "wenn",
+     "start": 13.014,
+     "end": 13.161
+    },
+    {
+     "w": "der",
+     "start": 13.181,
+     "end": 13.374
+    },
+    {
+     "w": "Springer",
+     "start": 13.394,
+     "end": 13.623
+    },
+    {
+     "w": "einen",
+     "start": 13.643,
+     "end": 13.943
+    },
+    {
+     "w": "L-förmigen",
+     "start": 13.963,
+     "end": 14.619
+    },
+    {
+     "w": "Zug",
+     "start": 14.639,
+     "end": 14.867
+    },
+    {
+     "w": "machte,",
+     "start": 14.887,
+     "end": 15.436
+    },
+    {
+     "w": "bebten",
+     "start": 15.456,
+     "end": 15.671
+    },
+    {
+     "w": "unsere",
+     "start": 15.691,
+     "end": 15.991
+    },
+    {
+     "w": "Häuser.",
+     "start": 16.011,
+     "end": 16.37
+    }
+   ]
+  },
+  {
+   "text": "Die Leute nannten ihn rücksichtslos.",
+   "start": 16.402,
+   "end": 18.139,
+   "f0": 492,
+   "f1": 544,
+   "words": [
+    {
+     "w": "Die",
+     "start": 16.402,
+     "end": 16.478
+    },
+    {
+     "w": "Leute",
+     "start": 16.498,
+     "end": 16.767
+    },
+    {
+     "w": "nannten",
+     "start": 16.787,
+     "end": 17.055
+    },
+    {
+     "w": "ihn",
+     "start": 17.075,
+     "end": 17.307
+    },
+    {
+     "w": "rücksichtslos.",
+     "start": 17.327,
+     "end": 18.139
+    }
+   ]
+  },
+  {
+   "text": "Dann rückte die weiße Dame immer näher.",
+   "start": 18.192,
+   "end": 20.078,
+   "f0": 546,
+   "f1": 602,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 18.192,
+     "end": 18.484
+    },
+    {
+     "w": "rückte",
+     "start": 18.504,
+     "end": 18.693
+    },
+    {
+     "w": "die",
+     "start": 18.713,
+     "end": 18.831
+    },
+    {
+     "w": "weiße",
+     "start": 18.851,
+     "end": 19.178
+    },
+    {
+     "w": "Dame",
+     "start": 19.198,
+     "end": 19.525
+    },
+    {
+     "w": "immer",
+     "start": 19.545,
+     "end": 19.768
+    },
+    {
+     "w": "näher.",
+     "start": 19.788,
+     "end": 20.078
+    }
+   ]
+  },
+  {
+   "text": "Sie stand diagonal zu unserem Bauern.",
+   "start": 20.11,
+   "end": 21.899,
+   "f0": 603,
+   "f1": 657,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 20.11,
+     "end": 20.281
+    },
+    {
+     "w": "stand",
+     "start": 20.301,
+     "end": 20.497
+    },
+    {
+     "w": "diagonal",
+     "start": 20.517,
+     "end": 21.072
+    },
+    {
+     "w": "zu",
+     "start": 21.092,
+     "end": 21.216
+    },
+    {
+     "w": "unserem",
+     "start": 21.236,
+     "end": 21.539
+    },
+    {
+     "w": "Bauern.",
+     "start": 21.559,
+     "end": 21.899
+    }
+   ]
+  },
+  {
+   "text": "Noch ein Zug und sie konnte uns schlagen.",
+   "start": 21.93,
+   "end": 23.647,
+   "f0": 658,
+   "f1": 709,
+   "words": [
+    {
+     "w": "Noch",
+     "start": 21.93,
+     "end": 22.09
+    },
+    {
+     "w": "ein",
+     "start": 22.11,
+     "end": 22.307
+    },
+    {
+     "w": "Zug",
+     "start": 22.327,
+     "end": 22.632
+    },
+    {
+     "w": "und",
+     "start": 22.652,
+     "end": 22.74
+    },
+    {
+     "w": "sie",
+     "start": 22.76,
+     "end": 22.848
+    },
+    {
+     "w": "konnte",
+     "start": 22.868,
+     "end": 23.1
+    },
+    {
+     "w": "uns",
+     "start": 23.12,
+     "end": 23.209
+    },
+    {
+     "w": "schlagen.",
+     "start": 23.229,
+     "end": 23.647
+    }
+   ]
+  },
+  {
+   "text": "Alle wollten fliehen.",
+   "start": 23.7,
+   "end": 24.593,
+   "f0": 711,
+   "f1": 738,
+   "words": [
+    {
+     "w": "Alle",
+     "start": 23.7,
+     "end": 23.896
+    },
+    {
+     "w": "wollten",
+     "start": 23.916,
+     "end": 24.255
+    },
+    {
+     "w": "fliehen.",
+     "start": 24.275,
+     "end": 24.593
+    }
+   ]
+  },
+  {
+   "text": "Aber ich sah mir das alte Schachbrett im Rathaus an.",
+   "start": 24.624,
+   "end": 26.936,
+   "f0": 739,
+   "f1": 808,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 24.624,
+     "end": 24.784
+    },
+    {
+     "w": "ich",
+     "start": 24.804,
+     "end": 24.892
+    },
+    {
+     "w": "sah",
+     "start": 24.912,
+     "end": 25.036
+    },
+    {
+     "w": "mir",
+     "start": 25.056,
+     "end": 25.215
+    },
+    {
+     "w": "das",
+     "start": 25.235,
+     "end": 25.395
+    },
+    {
+     "w": "alte",
+     "start": 25.415,
+     "end": 25.646
+    },
+    {
+     "w": "Schachbrett",
+     "start": 25.666,
+     "end": 26.114
+    },
+    {
+     "w": "im",
+     "start": 26.134,
+     "end": 26.257
+    },
+    {
+     "w": "Rathaus",
+     "start": 26.277,
+     "end": 26.76
+    },
+    {
+     "w": "an.",
+     "start": 26.78,
+     "end": 26.936
+    }
+   ]
+  },
+  {
+   "text": "Bei jedem Zug der Dame war der Springer nur ein Feld näher an sie herangesprungen.",
+   "start": 26.967,
+   "end": 30.976,
+   "f0": 809,
+   "f1": 929,
+   "words": [
+    {
+     "w": "Bei",
+     "start": 26.967,
+     "end": 27.123
+    },
+    {
+     "w": "jedem",
+     "start": 27.143,
+     "end": 27.476
+    },
+    {
+     "w": "Zug",
+     "start": 27.496,
+     "end": 27.723
+    },
+    {
+     "w": "der",
+     "start": 27.743,
+     "end": 27.864
+    },
+    {
+     "w": "Dame",
+     "start": 27.884,
+     "end": 28.216
+    },
+    {
+     "w": "war",
+     "start": 28.236,
+     "end": 28.357
+    },
+    {
+     "w": "der",
+     "start": 28.377,
+     "end": 28.499
+    },
+    {
+     "w": "Springer",
+     "start": 28.519,
+     "end": 28.851
+    },
+    {
+     "w": "nur",
+     "start": 28.871,
+     "end": 29.133
+    },
+    {
+     "w": "ein",
+     "start": 29.153,
+     "end": 29.38
+    },
+    {
+     "w": "Feld",
+     "start": 29.4,
+     "end": 29.698
+    },
+    {
+     "w": "näher",
+     "start": 29.718,
+     "end": 29.98
+    },
+    {
+     "w": "an",
+     "start": 30.0,
+     "end": 30.085
+    },
+    {
+     "w": "sie",
+     "start": 30.105,
+     "end": 30.191
+    },
+    {
+     "w": "herangesprungen.",
+     "start": 30.211,
+     "end": 30.976
+    }
+   ]
+  },
+  {
+   "text": "Die Dame war jedes Mal zurückgewichen.",
+   "start": 31.007,
+   "end": 32.767,
+   "f0": 930,
+   "f1": 983,
+   "words": [
+    {
+     "w": "Die",
+     "start": 31.007,
+     "end": 31.069
+    },
+    {
+     "w": "Dame",
+     "start": 31.089,
+     "end": 31.389
+    },
+    {
+     "w": "war",
+     "start": 31.409,
+     "end": 31.602
+    },
+    {
+     "w": "jedes",
+     "start": 31.622,
+     "end": 31.993
+    },
+    {
+     "w": "Mal",
+     "start": 32.013,
+     "end": 32.147
+    },
+    {
+     "w": "zurückgewichen.",
+     "start": 32.167,
+     "end": 32.767
+    }
+   ]
+  },
+  {
+   "text": "Da verstand ich: Der Springer war nicht planlos herumgesprungen.",
+   "start": 32.821,
+   "end": 35.779,
+   "f0": 985,
+   "f1": 1073,
+   "words": [
+    {
+     "w": "Da",
+     "start": 32.821,
+     "end": 32.921
+    },
+    {
+     "w": "verstand",
+     "start": 32.941,
+     "end": 33.356
+    },
+    {
+     "w": "ich:",
+     "start": 33.376,
+     "end": 33.648
+    },
+    {
+     "w": "Der",
+     "start": 33.668,
+     "end": 33.769
+    },
+    {
+     "w": "Springer",
+     "start": 33.789,
+     "end": 34.203
+    },
+    {
+     "w": "war",
+     "start": 34.223,
+     "end": 34.348
+    },
+    {
+     "w": "nicht",
+     "start": 34.368,
+     "end": 34.638
+    },
+    {
+     "w": "planlos",
+     "start": 34.658,
+     "end": 35.073
+    },
+    {
+     "w": "herumgesprungen.",
+     "start": 35.093,
+     "end": 35.779
+    }
+   ]
+  },
+  {
+   "text": "Er hatte die Dame die ganze Zeit von uns ferngehalten.",
+   "start": 35.811,
+   "end": 38.441,
+   "f0": 1074,
+   "f1": 1153,
+   "words": [
+    {
+     "w": "Er",
+     "start": 35.811,
+     "end": 35.931
+    },
+    {
+     "w": "hatte",
+     "start": 35.951,
+     "end": 36.142
+    },
+    {
+     "w": "die",
+     "start": 36.162,
+     "end": 36.248
+    },
+    {
+     "w": "Dame",
+     "start": 36.268,
+     "end": 36.564
+    },
+    {
+     "w": "die",
+     "start": 36.584,
+     "end": 36.705
+    },
+    {
+     "w": "ganze",
+     "start": 36.725,
+     "end": 37.127
+    },
+    {
+     "w": "Zeit",
+     "start": 37.147,
+     "end": 37.408
+    },
+    {
+     "w": "von",
+     "start": 37.428,
+     "end": 37.549
+    },
+    {
+     "w": "uns",
+     "start": 37.569,
+     "end": 37.69
+    },
+    {
+     "w": "ferngehalten.",
+     "start": 37.71,
+     "end": 38.441
+    }
+   ]
+  },
+  {
+   "text": "Jetzt stand sie direkt vor unserem Bauern.",
+   "start": 38.495,
+   "end": 40.466,
+   "f0": 1155,
+   "f1": 1214,
+   "words": [
+    {
+     "w": "Jetzt",
+     "start": 38.495,
+     "end": 38.857
+    },
+    {
+     "w": "stand",
+     "start": 38.877,
+     "end": 39.031
+    },
+    {
+     "w": "sie",
+     "start": 39.051,
+     "end": 39.17
+    },
+    {
+     "w": "direkt",
+     "start": 39.19,
+     "end": 39.587
+    },
+    {
+     "w": "vor",
+     "start": 39.607,
+     "end": 39.726
+    },
+    {
+     "w": "unserem",
+     "start": 39.746,
+     "end": 40.039
+    },
+    {
+     "w": "Bauern.",
+     "start": 40.059,
+     "end": 40.466
+    }
+   ]
+  },
+  {
+   "text": "Alle rannten in die Keller.",
+   "start": 40.497,
+   "end": 41.547,
+   "f0": 1215,
+   "f1": 1246,
+   "words": [
+    {
+     "w": "Alle",
+     "start": 40.497,
+     "end": 40.662
+    },
+    {
+     "w": "rannten",
+     "start": 40.682,
+     "end": 40.959
+    },
+    {
+     "w": "in",
+     "start": 40.979,
+     "end": 41.033
+    },
+    {
+     "w": "die",
+     "start": 41.053,
+     "end": 41.182
+    },
+    {
+     "w": "Keller.",
+     "start": 41.202,
+     "end": 41.547
+    }
+   ]
+  },
+  {
+   "text": "Ich blieb am Fenster und sah, wie der Springer zum letzten Mal sprang.",
+   "start": 41.578,
+   "end": 44.829,
+   "f0": 1247,
+   "f1": 1345,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 41.578,
+     "end": 41.704
+    },
+    {
+     "w": "blieb",
+     "start": 41.724,
+     "end": 41.921
+    },
+    {
+     "w": "am",
+     "start": 41.941,
+     "end": 42.067
+    },
+    {
+     "w": "Fenster",
+     "start": 42.087,
+     "end": 42.503
+    },
+    {
+     "w": "und",
+     "start": 42.523,
+     "end": 42.648
+    },
+    {
+     "w": "sah,",
+     "start": 42.668,
+     "end": 42.914
+    },
+    {
+     "w": "wie",
+     "start": 42.934,
+     "end": 43.011
+    },
+    {
+     "w": "der",
+     "start": 43.031,
+     "end": 43.302
+    },
+    {
+     "w": "Springer",
+     "start": 43.322,
+     "end": 43.592
+    },
+    {
+     "w": "zum",
+     "start": 43.612,
+     "end": 43.81
+    },
+    {
+     "w": "letzten",
+     "start": 43.83,
+     "end": 44.282
+    },
+    {
+     "w": "Mal",
+     "start": 44.302,
+     "end": 44.464
+    },
+    {
+     "w": "sprang.",
+     "start": 44.484,
+     "end": 44.829
+    }
+   ]
+  },
+  {
+   "text": "genau auf das Feld der Dame.",
+   "start": 44.86,
+   "end": 46.373,
+   "f0": 1346,
+   "f1": 1391,
+   "words": [
+    {
+     "w": "genau",
+     "start": 44.86,
+     "end": 45.329
+    },
+    {
+     "w": "auf",
+     "start": 45.349,
+     "end": 45.469
+    },
+    {
+     "w": "das",
+     "start": 45.489,
+     "end": 45.679
+    },
+    {
+     "w": "Feld",
+     "start": 45.699,
+     "end": 45.888
+    },
+    {
+     "w": "der",
+     "start": 45.908,
+     "end": 46.028
+    },
+    {
+     "w": "Dame.",
+     "start": 46.048,
+     "end": 46.373
+    }
+   ]
+  },
+  {
+   "text": "Die weiße Dame verschwand.",
+   "start": 46.427,
+   "end": 47.621,
+   "f0": 1393,
+   "f1": 1429,
+   "words": [
+    {
+     "w": "Die",
+     "start": 46.427,
+     "end": 46.564
+    },
+    {
+     "w": "weiße",
+     "start": 46.584,
+     "end": 46.82
+    },
+    {
+     "w": "Dame",
+     "start": 46.84,
+     "end": 47.111
+    },
+    {
+     "w": "verschwand.",
+     "start": 47.131,
+     "end": 47.621
+    }
+   ]
+  },
+  {
+   "text": "Ihre Stadt auch.",
+   "start": 47.653,
+   "end": 48.455,
+   "f0": 1430,
+   "f1": 1454,
+   "words": [
+    {
+     "w": "Ihre",
+     "start": 47.653,
+     "end": 47.87
+    },
+    {
+     "w": "Stadt",
+     "start": 47.89,
+     "end": 48.14
+    },
+    {
+     "w": "auch.",
+     "start": 48.16,
+     "end": 48.455
+    }
+   ]
+  },
+  {
+   "text": "Als die Menschen aus dem Keller kamen, stand unsere Stadt noch.",
+   "start": 48.508,
+   "end": 51.235,
+   "f0": 1455,
+   "f1": 1537,
+   "words": [
+    {
+     "w": "Als",
+     "start": 48.508,
+     "end": 48.574
+    },
+    {
+     "w": "die",
+     "start": 48.594,
+     "end": 48.684
+    },
+    {
+     "w": "Menschen",
+     "start": 48.704,
+     "end": 48.978
+    },
+    {
+     "w": "aus",
+     "start": 48.998,
+     "end": 49.125
+    },
+    {
+     "w": "dem",
+     "start": 49.145,
+     "end": 49.272
+    },
+    {
+     "w": "Keller",
+     "start": 49.292,
+     "end": 49.566
+    },
+    {
+     "w": "kamen,",
+     "start": 49.586,
+     "end": 50.11
+    },
+    {
+     "w": "stand",
+     "start": 50.13,
+     "end": 50.404
+    },
+    {
+     "w": "unsere",
+     "start": 50.424,
+     "end": 50.771
+    },
+    {
+     "w": "Stadt",
+     "start": 50.791,
+     "end": 51.223
+    },
+    {
+     "w": "noch.",
+     "start": 51.243,
+     "end": 51.235
+    }
+   ]
+  },
+  {
+   "text": "Und auf dem Feld neben uns sah ich die Lichter des Springers.",
+   "start": 51.255,
+   "end": 54.172,
+   "f0": 1538,
+   "f1": 1625,
+   "words": [
+    {
+     "w": "Und",
+     "start": 51.255,
+     "end": 51.378
+    },
+    {
+     "w": "auf",
+     "start": 51.398,
+     "end": 51.52
+    },
+    {
+     "w": "dem",
+     "start": 51.54,
+     "end": 51.662
+    },
+    {
+     "w": "Feld",
+     "start": 51.682,
+     "end": 51.946
+    },
+    {
+     "w": "neben",
+     "start": 51.966,
+     "end": 52.23
+    },
+    {
+     "w": "uns",
+     "start": 52.25,
+     "end": 52.657
+    },
+    {
+     "w": "sah",
+     "start": 52.677,
+     "end": 52.87
+    },
+    {
+     "w": "ich",
+     "start": 52.89,
+     "end": 53.012
+    },
+    {
+     "w": "die",
+     "start": 53.032,
+     "end": 53.19
+    },
+    {
+     "w": "Lichter",
+     "start": 53.21,
+     "end": 53.545
+    },
+    {
+     "w": "des",
+     "start": 53.565,
+     "end": 53.794
+    },
+    {
+     "w": "Springers.",
+     "start": 53.814,
+     "end": 54.172
+    }
+   ]
+  },
+  {
+   "text": "Seine Häuser waren genauso beschädigt wie unsere.",
+   "start": 54.203,
+   "end": 56.517,
+   "f0": 1626,
+   "f1": 1696,
+   "words": [
+    {
+     "w": "Seine",
+     "start": 54.203,
+     "end": 54.428
+    },
+    {
+     "w": "Häuser",
+     "start": 54.448,
+     "end": 54.743
+    },
+    {
+     "w": "waren",
+     "start": 54.763,
+     "end": 55.092
+    },
+    {
+     "w": "genauso",
+     "start": 55.112,
+     "end": 55.547
+    },
+    {
+     "w": "beschädigt",
+     "start": 55.567,
+     "end": 56.001
+    },
+    {
+     "w": "wie",
+     "start": 56.021,
+     "end": 56.141
+    },
+    {
+     "w": "unsere.",
+     "start": 56.161,
+     "end": 56.517
+    }
+   ]
+  },
+  {
+   "text": "Monatelang hatten wir sie für rücksichtslos gehalten.",
+   "start": 56.57,
+   "end": 59.018,
+   "f0": 1697,
+   "f1": 1771,
+   "words": [
+    {
+     "w": "Monatelang",
+     "start": 56.57,
+     "end": 57.277
+    },
+    {
+     "w": "hatten",
+     "start": 57.297,
+     "end": 57.495
+    },
+    {
+     "w": "wir",
+     "start": 57.515,
+     "end": 57.64
+    },
+    {
+     "w": "sie",
+     "start": 57.66,
+     "end": 57.785
+    },
+    {
+     "w": "für",
+     "start": 57.805,
+     "end": 57.93
+    },
+    {
+     "w": "rücksichtslos",
+     "start": 57.95,
+     "end": 58.584
+    },
+    {
+     "w": "gehalten.",
+     "start": 58.604,
+     "end": 59.018
+    }
+   ]
+  },
+  {
+   "text": "Dabei hatten sie bei jedem Erdbeben versucht, uns zu beschützen.",
+   "start": 59.049,
+   "end": 62.161,
+   "f0": 1771,
+   "f1": 1865,
+   "words": [
+    {
+     "w": "Dabei",
+     "start": 59.049,
+     "end": 59.316
+    },
+    {
+     "w": "hatten",
+     "start": 59.336,
+     "end": 59.531
+    },
+    {
+     "w": "sie",
+     "start": 59.551,
+     "end": 59.674
+    },
+    {
+     "w": "bei",
+     "start": 59.694,
+     "end": 59.818
+    },
+    {
+     "w": "jedem",
+     "start": 59.838,
+     "end": 60.248
+    },
+    {
+     "w": "Erdbeben",
+     "start": 60.268,
+     "end": 60.858
+    },
+    {
+     "w": "versucht,",
+     "start": 60.878,
+     "end": 61.276
+    },
+    {
+     "w": "uns",
+     "start": 61.296,
+     "end": 61.395
+    },
+    {
+     "w": "zu",
+     "start": 61.415,
+     "end": 61.539
+    },
+    {
+     "w": "beschützen.",
+     "start": 61.559,
+     "end": 62.161
+    }
+   ]
+  }
+ ]
+}

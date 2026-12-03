@@ -1,0 +1,100 @@
+// Eigenes Gesichter-Set im Decal-Stil (512x512, transparent)
+// Jedes Gesicht = base (Augen, Brauen, Extras) + mouth (geschlossen) + talk (offener Mund im selben Ausdruck)
+import * as THREE from 'three';
+
+const INK = '#1a1614', TONGUE = '#e0605f', TEETH = '#ffffff';
+function eye(x, cx, cy, rx = 22, ry = 36, look = [5, -6]) {
+  x.fillStyle = INK; x.beginPath(); x.ellipse(cx, cy, rx, ry, 0, 0, 7); x.fill();
+  x.fillStyle = '#fff'; x.beginPath(); x.ellipse(cx + look[0], cy + look[1] - ry * 0.3, rx * 0.36, ry * 0.26, 0, 0, 7); x.fill();
+  x.beginPath(); x.arc(cx - rx * 0.35, cy + ry * 0.45, rx * 0.15, 0, 7); x.fill();
+}
+function brow(x, x0, y0, x1, y1, w = 12) { x.strokeStyle = INK; x.lineWidth = w; x.lineCap = 'round'; x.beginPath(); x.moveTo(x0, y0); x.quadraticCurveTo((x0 + x1) / 2, Math.min(y0, y1) - 6, x1, y1); x.stroke(); }
+function blush(x, a = 0.28) { x.fillStyle = `rgba(235,110,110,${a})`; [[150, 300], [362, 300]].forEach(([cx, cy]) => { x.beginPath(); x.ellipse(cx, cy, 34, 18, 0, 0, 7); x.fill(); }); }
+function stroke(x, w = 14) { x.strokeStyle = INK; x.lineWidth = w; x.lineCap = 'round'; x.lineJoin = 'round'; }
+function bigEyes(x, y = 220, r = 44, iris = 15) { [196, 316].forEach(cx => { x.fillStyle = '#fff'; x.beginPath(); x.ellipse(cx, y, r * 0.82, r, 0, 0, 7); x.fill(); x.strokeStyle = INK; x.lineWidth = 7; x.stroke(); x.fillStyle = INK; x.beginPath(); x.arc(cx, y + 6, iris, 0, 7); x.fill(); }); }
+function drop(x, cx, cy) { x.fillStyle = '#9fd6ff'; x.beginPath(); x.moveTo(cx, cy); x.quadraticCurveTo(cx + 22, cy + 44, cx, cy + 56); x.quadraticCurveTo(cx - 22, cy + 44, cx, cy); x.fill(); }
+
+// --- Mundformen ---
+// Offener lachender Mund (D-Form) mit Zähnen + Zunge
+function openSmile(x, cy = 300, w = 80, h = 80) {
+  x.fillStyle = INK; x.beginPath(); x.moveTo(256 - w, cy); x.quadraticCurveTo(256, cy + 10, 256 + w, cy); x.quadraticCurveTo(256 + w * 0.9, cy + h * 1.3, 256, cy + h * 1.3); x.quadraticCurveTo(256 - w * 0.9, cy + h * 1.3, 256 - w, cy); x.fill();
+  x.fillStyle = TEETH; x.beginPath(); x.moveTo(256 - w + 12, cy + 7); x.quadraticCurveTo(256, cy + 15, 256 + w - 12, cy + 7); x.lineTo(256 + w - 18, cy + 30); x.quadraticCurveTo(256, cy + 36, 256 - w + 18, cy + 30); x.fill();
+  x.fillStyle = TONGUE; x.beginPath(); x.ellipse(256, cy + h * 1.08, w * 0.5, h * 0.22, 0, 0, 7); x.fill();
+}
+// Ovaler offener Mund
+function openO(x, cy = 345, rx = 30, ry = 40, tongue = true) { x.fillStyle = INK; x.beginPath(); x.ellipse(256, cy, rx, ry, 0, 0, 7); x.fill(); if (tongue) { x.fillStyle = TONGUE; x.beginPath(); x.ellipse(256, cy + ry * 0.55, rx * 0.6, ry * 0.3, 0, 0, 7); x.fill(); } }
+// Offener Mund mit Mundwinkeln nach unten (Schimpfen, Weinen)
+function openFrown(x, cy = 350, w = 62, h = 48) {
+  x.fillStyle = INK; x.beginPath(); x.moveTo(256 - w, cy + h * 0.6); x.quadraticCurveTo(256, cy - h, 256 + w, cy + h * 0.6); x.quadraticCurveTo(256, cy + h * 0.9, 256 - w, cy + h * 0.6); x.fill();
+  x.fillStyle = TEETH; x.beginPath(); x.moveTo(256 - w * 0.6, cy - h * 0.05); x.quadraticCurveTo(256, cy - h * 0.62, 256 + w * 0.6, cy - h * 0.05); x.lineTo(256 + w * 0.5, cy + h * 0.1); x.quadraticCurveTo(256, cy - h * 0.35, 256 - w * 0.5, cy + h * 0.1); x.fill();
+}
+// Schiefer offener Mund (cool, schelmisch)
+function openSide(x, cy = 320) {
+  x.fillStyle = INK; x.beginPath(); x.moveTo(204, cy + 6); x.quadraticCurveTo(270, cy + 20, 320, cy - 14); x.quadraticCurveTo(300, cy + 62, 240, cy + 46); x.quadraticCurveTo(212, cy + 36, 204, cy + 6); x.fill();
+  x.fillStyle = TONGUE; x.beginPath(); x.ellipse(262, cy + 40, 26, 9, -0.25, 0, 7); x.fill();
+}
+
+const FACES = {
+  smile: { base(x) { eye(x, 196, 220); eye(x, 316, 220); blush(x, 0.18); },
+    mouth(x) { stroke(x); x.beginPath(); x.arc(256, 280, 70, 0.22 * Math.PI, 0.78 * Math.PI); x.stroke(); },
+    talk(x) { openSmile(x, 312, 58, 46); } },
+  grin: { base(x) { eye(x, 196, 210, 22, 34); eye(x, 316, 210, 22, 34); blush(x, 0.25); },
+    mouth(x) { openSmile(x, 290, 90, 70); },
+    talk(x) { openSmile(x, 290, 84, 92); } },
+  scared: { base(x) { bigEyes(x, 220, 44, 13); brow(x, 150, 160, 226, 138); brow(x, 362, 160, 286, 138); drop(x, 380, 140); },
+    mouth(x) { openO(x, 345, 30, 40, false); },
+    talk(x) { openO(x, 350, 38, 54); } },
+  angry: { base(x) { eye(x, 196, 230, 20, 28, [4, -2]); eye(x, 316, 230, 20, 28, [4, -2]); stroke(x, 16); x.beginPath(); x.moveTo(150, 168); x.lineTo(232, 198); x.moveTo(362, 168); x.lineTo(280, 198); x.stroke();
+      x.strokeStyle = '#c0392b'; x.lineWidth = 7; x.beginPath(); x.moveTo(372, 110); x.lineTo(392, 130); x.moveTo(392, 110); x.lineTo(372, 130); x.stroke(); },
+    mouth(x) { stroke(x, 13); x.beginPath(); x.arc(256, 380, 60, 1.2 * Math.PI, 1.8 * Math.PI); x.stroke(); },
+    talk(x) { openFrown(x, 352, 66, 52); } },
+  cool: { base(x) { x.fillStyle = INK; x.beginPath(); x.roundRect(130, 186, 112, 64, [8, 8, 30, 30]); x.roundRect(270, 186, 112, 64, [8, 8, 30, 30]); x.fill();
+      x.fillRect(236, 196, 40, 12); x.fillRect(110, 190, 26, 10); x.fillRect(376, 190, 26, 10);
+      x.fillStyle = 'rgba(255,255,255,0.55)'; x.beginPath(); x.moveTo(150, 200); x.lineTo(176, 200); x.lineTo(152, 232); x.fill(); x.beginPath(); x.moveTo(290, 200); x.lineTo(316, 200); x.lineTo(292, 232); x.fill(); },
+    mouth(x) { stroke(x, 13); x.beginPath(); x.moveTo(204, 330); x.quadraticCurveTo(270, 344, 318, 312); x.stroke(); },
+    talk(x) { openSide(x, 320); } },
+  cry: { base(x) { stroke(x, 12); x.beginPath(); x.arc(196, 222, 26, 1.1 * Math.PI, 1.9 * Math.PI); x.moveTo(342, 222); x.arc(316, 222, 26, 1.1 * Math.PI, 1.9 * Math.PI); x.stroke();
+      brow(x, 160, 168, 226, 152, 10); brow(x, 352, 168, 286, 152, 10);
+      x.fillStyle = 'rgba(120,190,255,0.9)'; [[180, 234], [330, 234]].forEach(([cx, cy]) => { x.beginPath(); x.roundRect(cx - 12, cy, 26, 150, 13); x.fill(); }); },
+    mouth(x) { x.fillStyle = INK; x.beginPath(); x.moveTo(206, 360); x.quadraticCurveTo(256, 300, 306, 360); x.quadraticCurveTo(256, 344, 206, 360); x.fill(); },
+    talk(x) { openFrown(x, 345, 56, 56); } },
+  smirk: { base(x) { eye(x, 196, 222, 20, 32); eye(x, 316, 222, 20, 32); brow(x, 160, 170, 226, 168, 11); brow(x, 290, 150, 356, 140, 11); },
+    mouth(x) { stroke(x, 13); x.beginPath(); x.moveTo(200, 330); x.quadraticCurveTo(270, 340, 320, 300); x.stroke(); x.beginPath(); x.moveTo(312, 292); x.lineTo(330, 306); x.stroke(); },
+    talk(x) { openSide(x, 316); } },
+  shocked: { base(x) { bigEyes(x, 216, 44, 15); brow(x, 150, 140, 236, 130); brow(x, 362, 140, 276, 130); },
+    mouth(x) { openO(x, 350, 38, 50); },
+    talk(x) { openO(x, 340, 30, 30); } }, // beim Sprechen klappt der Mund kurz kleiner zusammen
+  wink: { base(x) { eye(x, 196, 220); stroke(x, 12); x.beginPath(); x.moveTo(288, 226); x.quadraticCurveTo(316, 204, 344, 226); x.stroke(); blush(x, 0.3); },
+    mouth(x) { stroke(x, 14); x.beginPath(); x.arc(256, 282, 64, 0.2 * Math.PI, 0.8 * Math.PI); x.stroke(); x.fillStyle = TONGUE; x.beginPath(); x.ellipse(266, 346, 18, 20, 0.2, 0, Math.PI); x.fill(); },
+    talk(x) { openSmile(x, 310, 56, 46); } },
+  nervous: { base(x) { eye(x, 196, 222, 20, 30, [-6, -4]); eye(x, 316, 222, 20, 30, [-6, -4]); brow(x, 160, 160, 226, 172, 10); brow(x, 352, 160, 286, 172, 10); drop(x, 390, 150);
+      x.strokeStyle = 'rgba(255,255,255,0.8)'; x.lineWidth = 4; x.beginPath(); x.moveTo(384, 180); x.lineTo(382, 196); x.stroke(); },
+    mouth(x) { stroke(x, 11); x.beginPath(); x.moveTo(186, 340); for (let i = 0; i <= 6; i++) x.lineTo(186 + i * 23.3, i % 2 ? 326 : 344); x.stroke(); },
+    talk(x) { x.fillStyle = INK; x.beginPath(); x.roundRect(196, 318, 120, 50, 22); x.fill(); x.fillStyle = TEETH; x.fillRect(206, 322, 100, 12); x.fillRect(206, 352, 100, 12); } },
+};
+export const FACE_NAMES = Object.keys(FACES);
+
+const cache = new Map();
+/** faceTex(kind, talking=false) – Textur wird gecacht, damit Umschalten pro Frame nichts kostet */
+export function faceTex(kind = 'smile', talking = false) {
+  const key = kind + (talking ? ':talk' : ''); if (cache.has(key)) return cache.get(key);
+  const c = document.createElement('canvas'); c.width = c.height = 512; const x = c.getContext('2d');
+  x.translate(256, 270); x.scale(1.38, 1.38); x.translate(-256, -270);
+  const f = FACES[kind] || FACES.smile; f.base(x); (talking ? f.talk : f.mouth)(x);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; cache.set(key, t); return t;
+}
+
+/**
+ * Sprech-Animation: Mund wechselt zwischen zu und offen, Ausdruck bleibt.
+ * lines: [[start, end], ...] in Sekunden (aus den Wort-Zeitstempeln der Stimme).
+ * Rhythmus ~7 Wechsel/s mit leichter, seeded Unregelmäßigkeit; kurz vor Satzende Mund zu.
+ */
+export function isMouthOpen(t, lines, seed = 1) {
+  for (const [a, b] of lines) {
+    if (t < a || t > b - 0.06) continue;
+    const k = Math.floor((t - a) * 7.5);
+    const h = Math.sin((k + 1) * 12.9898 * seed + seed * 78.233) * 43758.5453; const r = h - Math.floor(h);
+    return k % 2 === 0 ? r > 0.15 : r > 0.8; // meist abwechselnd, manchmal zweimal offen/zu
+  }
+  return false;
+}

@@ -1,0 +1,7 @@
+Szene 1 – Die Stadt auf dem Schachbrett ("In dieser Stadt lebt jede Familie …"): weite Eröffnung, riesige Hand verschiebt Figur, Häuser beben; geschlagene Figur wird samt Stadt vom Brett genommen; Zoom auf die Bauernstadt.
+Szene 2 – Der Springer macht die Häuser beben ("Wir lebten auf einem schwarzen Bauern …"): MC und Nia auf einem Dach, Springer springt, Fenster klirren, Ziegel fallen, Bewohner zeigen genervt/ängstlich auf die Springer-Stadt.
+Szene 3 – Die Dame rückt näher ("Dann rückte die weiße Dame …"): Dame zieht diagonal näher; Bewohner zeigen auf die Dame, packen, laufen Richtung Keller.
+Szene 4 – Das Muster auf dem Brett ("Alle wollten fliehen …"): Bewohner strömen aus dem Rathaus, MC bleibt am Brett/der eingezeichneten Zugfolge, Nia wartet ungeduldig am Ausgang.
+Szene 5 – Die Erkenntnis ("Da verstand ich …"): Nahaufnahme Brett, Springer-Züge als Bedrohungslinie zur Dame; MC schaut zur Springer-Stadt, Angst weicht Erkenntnis.
+Szene 6 – Der letzte Zug ("Jetzt stand sie direkt vor unserem Bauern …"): Dame diagonal neben Bauer; Bewohner in die Keller; MC am Fenster; Springer springt legal auf das Feld der Dame; Dame und Stadt verschwinden.
+Szene 7 – Die Springer-Stadt ("Als ich aus dem Keller kam …"): Nia kommt aus dem Keller (MC war am Fenster, kommt dazu); Bauernstadt steht; beschädigte Springer-Stadt; Springer-Bewohner an Fenstern; Abschluss auf Springer und geretteter Bauernstadt.

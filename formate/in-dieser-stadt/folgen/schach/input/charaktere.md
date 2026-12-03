@@ -1,0 +1,5 @@
+- Main Character / Erzähler: Roblox-Kind mit dunkelblauem Kapuzenpullover, heller Hose und einer kleinen Umhängetasche. Aufmerksam und neugierig.
+- Nia, Freundin und Nachbarin (Look laut Ian: rotbrauner Pferdeschwanz, senfgelbes Karohemd über dunklem Shirt, Jeans). Praktisch und vorsichtig.
+- Bewohner der Springer-Stadt: im Hintergrund, an Fenstern/auf Dächern; beschädigte Häuser am Ende.
+- Bewohner der Damen-Stadt: kleine Silhouetten und Lichter.
+- Statisten: Roblox-Bewohner in beiden Städten.
