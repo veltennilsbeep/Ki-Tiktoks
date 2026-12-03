@@ -1,0 +1,48 @@
+import sys; sys.path.insert(0, '/home/claude/fun/scripts')
+from mixlib import *
+DUR = 68.6; OFF = 2.80
+B = Bus(DUR); MUS = Bus(DUR); V = Bus(DUR)
+vo = dec(A + 'vo_p1_cut.wav'); V.put(vo[s(OFF - 0.04):], 0.0, 1.0, fin=0.0, fout=0.02)
+# Spieluhr (Level-Musik): ab Ankunft; bei Blaus Verschwinden leiert sie stärker, bei „Ich komme!“ Tape-Stop
+mb = norm(dec(A + 'musicbox.wav'), rms_db=-20)
+seg1 = mb[s(2):s(2 + 32.85)]; MUS.put(seg1, 0.2, 0.52, fin=0.8, fout=0.05)
+mbw = norm(dec(A + 'musicbox.wav', af='asetrate=48000*0.86,aresample=48000,lowpass=f=2500'), rms_db=-20)
+seg2 = tapestop(mbw[s(10):s(10 + 54.0 - 32.85)], 0.5); MUS.put(seg2, 32.85, 0.45, fin=0.05, fout=0.01)
+# Hauptmusik ab „Ich komme!“
+mm = norm(dec(A + 'music_main.mp3'), rms_db=-20)
+MUS.put(mm[s(40):], 54.05, 0.5, fin=0.15, fout=1.5, dur=DUR - 54.05)
+# Raumton
+rt = sfx('room_tone.mp3'); 
+for t0 in range(0, 69, 12): B.put(rt, t0, 0.22, fin=0.4, fout=0.4, dur=12.3)
+# Fahrstuhl
+B.put(sfx('mixkit_112.mp3'), 0.0, 0.35, dur=1.4, fout=0.4); B.put(sfx('mixkit_1534.mp3'), 0.1, 0.6, dur=1.0, fout=0.1)
+B.put(sfx('mixkit_1124.mp3'), 3.62, 0.9); B.put(sfx('mixkit_2364.mp3'), 3.62, 0.25)
+st = sfx('steps_boots.mp3', rms_db=-26)
+for t0 in [4.9, 13.95, 15.5]: B.put(st, t0, 0.3, dur=2.0, fout=0.4)
+# Tröte, Tür, Partygoers
+B.put(sfx('mixkit_527.mp3'), 13.88, 0.75); B.put(sfx('mixkit_195.mp3'), 14.75, 0.5, dur=1.2)
+ms = sfx('mixkit_534.mp3', rms_db=-24); B.put(ms, 15.4, 0.4, dur=4.4, fin=0.3, fout=0.6)
+B.put(sfx('mixkit_773.mp3'), 18.9, 0.55); B.put(sfx('mixkit_2873.mp3'), 21.68, 0.35)
+B.put(sfx('mixkit_2240.mp3'), 19.8, 0.25, dur=3.0, fout=0.8)
+B.put(sfx('mixkit_414.mp3'), 26.6, 0.18, dur=1.2, fout=0.4)
+B.put(sfx('mixkit_2381.mp3'), 28.9, 0.35, dur=0.8)
+B.put(sfx('mixkit_1495.mp3'), 30.35, 0.6); B.put(sfx('mixkit_565.mp3'), 30.45, 0.5)
+B.put(sfx('mixkit_1455.mp3'), 32.85, 0.5, dur=0.9); B.put(sfx('mixkit_2585.mp3'), 33.4, 0.4); B.put(sfx('mixkit_3005.mp3'), 33.45, 0.7); B.put(sfx('mixkit_1687.mp3'), 33.42, 0.3, fout=0.8)
+B.put(sfx('mixkit_489.mp3'), 33.7, 0.25, dur=3.0, fin=0.2, fout=1.0)
+B.put(sfx('mixkit_973.mp3'), 37.2, 0.55)
+B.put(sfx('heartbeat.mp3'), 39.5, 0.35, dur=9, fin=0.4, fout=1.0)
+B.put(sfx('run_indoor.mp3'), 40.7, 0.55, dur=8.6, fin=0.05, fout=0.6)
+pg = sfx('mixkit_1975.mp3', rms_db=-22)
+for t0 in [44.6, 45.4, 46.2, 47.0, 47.8]: B.put(pg, t0, 0.25, dur=0.7, fout=0.2)
+B.put(sfx('run_indoor.mp3'), 48.2, 0.5, dur=3.0, fin=0.05, fout=0.5, offset=4)
+B.put(sfx('mixkit_2381.mp3'), 51.7, 0.45, dur=1.0); B.put(sfx('bodyfall.mp3'), 52.62, 0.5); B.put(sfx('door_slam.mp3'), 52.62, 0.3)
+B.put(sfx('mixkit_727.mp3'), 54.1, 0.7); B.put(sfx('mixkit_565.mp3'), 54.15, 0.4)
+B.put(sfx('mixkit_2232.mp3'), 54.7, 0.45, dur=4.0, fin=0.3, fout=0.8)
+for i, t0 in enumerate([56.4, 57.1, 57.8, 58.5, 59.2]): B.put(pg, t0, 0.25 + i * 0.1, dur=0.7, fout=0.2)
+B.put(sfx('mixkit_2381.mp3'), 57.2, 0.25, dur=1.2, fout=0.4)
+B.put(sfx('mixkit_2381.mp3'), 60.8, 0.4, dur=1.4, fout=0.4)
+B.put(sfx('riser.mp3'), 61.6, 0.45, dur=2.2, fin=0.4)
+B.put(sfx('mixkit_195.mp3'), 63.1, 0.55, dur=1.5); B.put(sfx('mixkit_773.mp3'), 64.05, 0.6)
+B.put(sfx('mixkit_2873.mp3'), 65.3, 0.35); B.put(sfx('mixkit_565.mp3'), 66.2, 0.6)
+master(V.x, B.x, MUS.x, A + 'mix_fun1.wav')
+print('ok')

@@ -1,0 +1,11 @@
+# Fertige Renders und Zwischendateien bleiben lokal
+*.mp4
+*.mov
+*.wav
+out/
+frames/
+node_modules/
+__pycache__/
+*.pyc
+zugangsdaten*
+.env
