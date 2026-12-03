@@ -1,0 +1,66 @@
+﻿OK voiceover
+OK sfx wind 36
+OK sfx storm 36
+OK sfx snow 2
+OK sfx winter 3
+OK sfx footsteps 35
+OK sfx walking 24
+OK sfx running 15
+OK sfx bear 0
+OK sfx animals 36
+OK sfx growl 14
+OK sfx monster 36
+OK sfx beast 9
+OK sfx radio 29
+OK sfx static 36
+OK sfx walkie-talkie 0
+OK sfx beep 11
+OK sfx interference 1
+OK sfx door 24
+OK sfx creak 4
+OK sfx wood 23
+OK sfx scratch 12
+OK sfx knock 0
+OK sfx horror 31
+OK sfx suspense 24
+OK sfx chair 1
+OK sfx cabin 0
+OK sfx whoosh 20
+OK sfx car 33
+OK sfx engine 36
+OK sfx fire 28
+OK sfx breath 24
+OK sfx cold 3
+OK textur snow_02 2k
+OK textur snow_field_aerial 2k
+OK textur snow_01 1k
+OK textur snow_03 1k
+OK textur snow_floor 1k
+OK textur rough_wood 1k
+OK textur weathered_plank_siding 1k
+OK textur raw_plank_wall 1k
+OK textur roof_planks 1k
+OK textur old_wood_floor 1k
+OK textur rough_pine_door 1k
+OK textur pine_bark 1k
+OK textur knotted_pine_bark 1k
+OK textur wood_plank_wall 1k
+OK textur rock_face_01 1k
+OK modell Rockingchair_01
+OK modell vintage_radio_transceiver
+OK modell WoodenTable_01
+OK modell vintage_oil_lamp
+OK modell barrel_stove
+OK modell wooden_axe
+OK modell fir_tree_01
+OK modell pine_tree_01
+OK modell fir_sapling
+OK modell pine_sapling_medium
+OK modell dead_tree_trunk_02
+OK modell tree_stump_02
+OK modell rock_moss_set_02
+OK modell wooden_stool_01
+OK modell wooden_bucket_02
+OK modell wooden_crate_02
+OK modell wooden_lantern_01
+OK modell wooden_bookshelf_worn

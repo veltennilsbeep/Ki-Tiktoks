@@ -1,0 +1,58 @@
+﻿OK voiceover
+OK sfx sea 31
+OK sfx ocean 12
+OK sfx waves 16
+OK sfx water 36
+OK sfx splash 12
+OK sfx beach 5
+OK sfx seagull 0
+OK sfx birds 36
+OK sfx siren 17
+OK sfx alarm 33
+OK sfx underwater 3
+OK sfx bubbles 18
+OK sfx wind 36
+OK sfx crowd 36
+OK sfx scream 18
+OK sfx people 20
+OK sfx running 15
+OK sfx footsteps 35
+OK sfx digging 3
+OK sfx sand 3
+OK sfx wood 23
+OK sfx crack 0
+OK sfx cartoon 36
+OK sfx whoosh 20
+OK sfx camera 12
+OK sfx impact 36
+OK sfx rumble 12
+OK sfx swoosh 36
+OK sfx summer 5
+OK textur coast_sand_01 1k
+OK textur damp_beach_sand 1k
+OK textur white_stucco 1k
+OK textur herringbone_pavement 1k
+OK textur sparse_grass 1k
+OK textur leafy_grass 1k
+OK textur seaside_rock 1k
+OK textur blue_painted_planks 1k
+OK textur fabric_pattern_05 1k
+OK textur stone_tiles 1k
+OK textur rock_face_03 1k
+OK textur coast_sand_01 2k
+OK textur damp_beach_sand 2k
+OK modell island_tree_01
+OK modell island_tree_02
+OK modell lifebuoy
+OK modell rusted_spade_01
+OK modell street_lamp_01
+OK modell coast_rocks_01
+OK modell coast_land_rocks_02
+OK modell sand_rocks_small_01
+OK modell shrub_02
+OK modell grass_medium_01
+OK modell outdoor_table_chair_set_01
+OK modell plastic_monobloc_chair_01
+OK modell wooden_crate_01
+OK modell boulder_01
+OK modell painted_wooden_bench
