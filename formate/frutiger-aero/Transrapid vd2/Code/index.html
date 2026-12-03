@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Aero Probebild</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  canvas { display: block; }
+  .caption {
+    position: absolute; left: 50%; bottom: 430px; transform: translateX(-50%);
+    width: 880px; padding: 34px 44px; box-sizing: border-box; border-radius: 60px;
+    font-family: "Nunito", "Open Sans", "Fira Sans", "DejaVu Sans", sans-serif;
+    font-weight: 800; font-size: 62px; line-height: 1.15; text-align: center; color: #fff;
+    text-shadow: 0 3px 10px rgba(0, 60, 120, .55);
+    background: linear-gradient(180deg, rgba(120,210,255,.75) 0%, rgba(30,140,230,.72) 48%, rgba(10,100,200,.78) 52%, rgba(40,170,240,.75) 100%);
+    border: 3px solid rgba(255,255,255,.85);
+    box-shadow: 0 18px 40px rgba(0,50,110,.35), inset 0 2px 0 rgba(255,255,255,.9);
+  }
+  .caption::before {
+    content: ""; position: absolute; left: 24px; right: 24px; top: 6px; height: 44%;
+    border-radius: 50px 50px 30px 30px;
+    background: linear-gradient(180deg, rgba(255,255,255,.75), rgba(255,255,255,.05));
+  }
+  .caption span { position: relative; }
+  .tag {
+    position: absolute; left: 70px; top: 150px; padding: 14px 30px; border-radius: 40px;
+    font-family: "Nunito", "Open Sans", "Fira Sans", sans-serif; font-weight: 800; font-size: 38px; color: #0a5a2a;
+    background: linear-gradient(180deg, #e9ffd8 0%, #9ee86a 50%, #6fd23e 52%, #b6f58a 100%);
+    border: 3px solid rgba(255,255,255,.9); box-shadow: 0 10px 24px rgba(30,90,20,.3);
+  }
+  .tag.grey { color: #2b3440; background: linear-gradient(180deg, #f2f4f6 0%, #c3cad2 50%, #a9b2bc 52%, #d6dbe0 100%); }
+  .caption.grey { background: linear-gradient(180deg, rgba(190,200,212,.8) 0%, rgba(110,124,140,.78) 48%, rgba(85,98,114,.82) 52%, rgba(140,152,166,.8) 100%); }
+  .callout {
+    position: absolute; transform: translate(-50%, -50%); padding: 14px 26px; border-radius: 34px; white-space: nowrap;
+    font-family: "Nunito", "Open Sans", "Fira Sans", sans-serif; font-weight: 800; font-size: 34px; line-height: 1.15; text-align: center; color: #fff;
+    text-shadow: 0 2px 6px rgba(0,60,120,.5);
+    background: linear-gradient(180deg, rgba(140,220,255,.85) 0%, rgba(40,150,235,.85) 48%, rgba(15,110,210,.88) 52%, rgba(50,175,245,.85) 100%);
+    border: 3px solid rgba(255,255,255,.9); box-shadow: 0 10px 24px rgba(0,50,110,.3), inset 0 2px 0 rgba(255,255,255,.9);
+  }
+  .callout small { display: block; font-size: 25px; font-weight: 700; opacity: .95; }
+  .topic {
+    position: absolute; left: 50%; top: 96px; transform: translateX(-50%); padding: 12px 34px; border-radius: 40px; white-space: nowrap;
+    font-family: "Nunito", "Open Sans", "Fira Sans", sans-serif; font-weight: 800; font-size: 40px; color: #fff; text-shadow: 0 2px 6px rgba(0,60,120,.55);
+    background: linear-gradient(180deg, rgba(150,225,255,.55) 0%, rgba(40,150,235,.5) 48%, rgba(15,110,210,.55) 52%, rgba(60,180,245,.5) 100%);
+    border: 3px solid rgba(255,255,255,.85); box-shadow: 0 10px 24px rgba(0,50,110,.25), inset 0 2px 0 rgba(255,255,255,.9); backdrop-filter: blur(6px);
+  }
+  .tag { left: 50% !important; top: 186px !important; transform: translateX(-50%); font-size: 30px !important; padding: 8px 24px !important; white-space: nowrap; }
+  .subs { position: absolute; left: 60px; right: 60px; bottom: 470px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .word {
+    position: relative; padding: 10px 24px 12px; border-radius: 30px;
+    font-family: "Nunito", "Open Sans", "Fira Sans", sans-serif; font-weight: 900; font-size: 64px; line-height: 1.05; color: #fff;
+    text-shadow: 0 3px 8px rgba(0,50,110,.6);
+    background: linear-gradient(180deg, rgba(140,220,255,.62) 0%, rgba(40,150,235,.6) 48%, rgba(12,105,205,.66) 52%, rgba(50,175,245,.62) 100%);
+    border: 3px solid rgba(255,255,255,.9); box-shadow: 0 12px 26px rgba(0,50,110,.3), inset 0 2px 0 rgba(255,255,255,.9);
+    transform-origin: 50% 80%;
+  }
+  .word::before { content: ""; position: absolute; left: 12px; right: 12px; top: 4px; height: 42%; border-radius: 24px 24px 14px 14px; background: linear-gradient(180deg, rgba(255,255,255,.7), rgba(255,255,255,.04)); }
+  .word span { position: relative; }
+  .word.hl { background: linear-gradient(180deg, rgba(225,255,200,.75) 0%, rgba(110,215,60,.72) 48%, rgba(70,185,35,.78) 52%, rgba(140,230,90,.72) 100%); }
+  .subs.grey .word { background: linear-gradient(180deg, rgba(200,208,218,.7) 0%, rgba(120,132,148,.68) 48%, rgba(90,102,118,.72) 52%, rgba(150,160,174,.7) 100%); }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="stage">
+  <div class="topic" id="topic"></div>
+  <div class="tag" id="tag"></div>
+  <div class="subs" id="subs"></div>
+</div>
+<script type="module">
+  // Standbilder: ?shot=…   Video: ?seg=… (&video=1) – Szene, Tag und Untertitel kommen aus timeline.json
+  const q = new URLSearchParams(location.search);
+  const SEGS = {
+    hook:     { scene: 'trasse',   file: './trasse.js', tag: '' },
+    vision:   { scene: 'trasse',   file: './trasse.js', tag: '' },
+    trick:    { scene: 'trasse',   file: './trasse.js', tag: 'Transrapid · so funktioniert er' },
+    labor:    { scene: 'labor',    file: './scene.js',  tag: [[0, '1984 · Teststrecke Emsland'], [8.6, '2007 · 1,85 Mrd. € geplant']] },
+    nebel:    { scene: 'nebel',    file: './trasse.js', tag: '22.09.2006 · Lathen', grey: true },
+    bruch:    { scene: 'bruch',    file: './scene.js',  tag: [[0, '2007 · München'], [5.7, 'März 2008 · 3,4 Mrd. €']], grey: true },
+    shanghai: { scene: 'shanghai', file: './trasse.js', tag: 'Seit 2004 · Shanghai' },
+  };
+  const TL = await (await fetch('./timeline.json')).json();
+  const segName = q.get('seg') || 'hook';
+  const S = SEGS[segName]; const SEG = TL.segments.find((s) => s.name === segName);
+  window.__seg = SEG; window.__segName = segName;
+  if (!q.get('shot')) { const u = new URL(location.href); }
+  window.__sceneName = S.scene;
+  const tag = document.getElementById('tag');
+  const TAGS = Array.isArray(S.tag) ? S.tag : [[0, S.tag]]; if (S.tag) tag.textContent = TAGS[0][1]; else tag.remove();
+  window.__setTag = (t) => { if (!S.tag) return; let cur = TAGS[0][1]; TAGS.forEach(([dt, txt]) => { if (t - SEG.start >= dt) cur = txt; }); tag.textContent = cur; };
+  if (S.grey) tag.classList.add('grey');
+  document.getElementById('topic').textContent = 'Der Zug, der schweben sollte';
+  // Wort-für-Wort-Untertitel: jedes Wort ploppt in seiner eigenen Glasbox auf (max. 3 Wörter pro Gruppe)
+  const subs = document.getElementById('subs'); if (S.grey) subs.classList.add('grey');
+  const words = TL.words;
+  const groups = []; let cur = [];
+  words.forEach((x, i) => { cur.push(x); const next = words[i + 1]; if (cur.length === 3 || /[.,!?–:]$/.test(x.w) || !next || next.t - x.t > 0.9) { groups.push(cur); cur = []; } });
+  const KEY = new Set(['10', '10.', 'schweben.', 'Zukunft', '45', 'Magnete', 'Zentimeter', 'Magnetfeld', '1984', 'Transrapid', 'Million', '1,85', '2006', '23', 'Versagen,', 'protestiert,', '2008', '3,4', 'Notbremse.', 'Shanghai.', '2004', '431', 'km/h.', 'Ironie:', 'Deutschland.', 'reingesetzt?']);
+  const GREY = (t) => t >= TL.segments.find((s) => s.name === 'nebel').start && t < TL.segments.find((s) => s.name === 'shanghai').start;
+  const crackT = TL.segments.find((s) => s.name === 'nebel').start;
+  const svgNS = 'http://www.w3.org/2000/svg'; const crack = document.createElementNS(svgNS, 'svg'); crack.setAttribute('width', 1080); crack.setAttribute('height', 1920); crack.style.cssText = 'position:absolute;left:0;top:0;pointer-events:none;opacity:0';
+  { let sd = 7; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647; let d = '';
+    const br = (x, y, a, l, k) => { if (k > 5 || l < 14) return; const x2 = x + Math.cos(a) * l, y2 = y + Math.sin(a) * l; d += `M${x.toFixed(1)} ${y.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}`; br(x2, y2, a + (r() - 0.5) * 0.8, l * 0.78, k + 1); if (r() > 0.45) br(x2, y2, a + (r() > 0.5 ? 0.9 : -0.9), l * 0.55, k + 1); };
+    for (let i = 0; i < 11; i++) br(560, 860, i / 11 * Math.PI * 2 + r() * 0.3, 150 + r() * 120, 0);
+    crack.innerHTML = `<path d="${d}" stroke="rgba(0,30,60,.35)" stroke-width="9" fill="none" stroke-linecap="round"/><path d="${d}" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>`; }
+  document.getElementById('stage').appendChild(crack);
+  window.__updateSubs = (t) => {
+    if (window.__setTag) window.__setTag(t);
+    { const u = t - crackT; crack.style.opacity = u < 0 ? 0 : u < 0.06 ? 1 : Math.max(0, 1 - (u - 0.5) / 0.7); }
+    const still = t >= 99; if (still) t = (SEG.start + SEG.end) / 2;
+    const gi = groups.findLastIndex((gr) => gr[0].t <= t); const g = groups[Math.max(gi, 0)];
+    const last = g[g.length - 1]; const hide = !still && (gi < 0 || t > last.t + 1.6);
+    subs.classList.toggle('grey', GREY(t));
+    subs.innerHTML = ''; if (hide) return;
+    g.forEach((x) => { const age = t - x.t; if (age < 0) return;
+      const d = document.createElement('div'); d.className = 'word' + (KEY.has(x.w) ? ' hl' : ''); d.innerHTML = `<span>${x.w}</span>`;
+      const u = Math.min(Math.max(age / 0.2, 0), 1); const c1 = 1.70158, c3 = c1 + 1; const sc = 0.55 + 0.45 * (1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2));
+      d.style.transform = `scale(${sc}) translateY(${(1 - u) * 18}px)`; d.style.opacity = Math.min(1, age / 0.08);
+      subs.appendChild(d); });
+  };
+  await import(S.file);
+</script>
+</body>
+</html>
