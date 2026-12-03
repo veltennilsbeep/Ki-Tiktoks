@@ -1,0 +1,11 @@
+# Annahmen (Schneesturm)
+- Einstieg (Format-Pflicht): zuerst die Gefahr – verschneite Tannen im Schneesturm, die Kamera zieht zurück und fährt hinunter zur Hauptfigur, die allein im Sturm steht (Vorgriff); Ankunft bei „Wie überlebst du?“. Danach beginnt die Geschichte ruhig mit der Wandergruppe.
+- Licht: am Anfang tiefe, warme Nachmittagssonne im Gegenlicht; der Sturm macht alles kühl und grau; ab dem Funkgerät dämmert es draußen, damit die Lampen der Gruppe sichtbar werden.
+- Reihenfolge der Gruppe: Rot (vorne), Türkis, Hauptfigur (gelb), Blau (hinten). Alle tragen Mütze, Rucksack mit Funkgerät in der Seitentasche; die drei Wanderer haben Stirnlampen.
+- Hauptfigur: dieselbe Figur wie im Zug-/Tornado-Video (gelbe Jacke, dunkle Hose, dunkle Haare), ergänzt um rote Strickmütze, Handschuhe, Winterstiefel und Rucksack.
+- Tür: geht nach innen auf (deine Entscheidung) – er räumt die Wehe weg und drückt sie auf; am Ende drückt die Gruppe sie von außen auf.
+- Hütte: In der Hütte brennt schwach eine Öllampe (unheimlich: niemand da, aber Licht an). Das ist das „Licht“, das die Gruppe sieht.
+- Schaukelstuhl = Poly-Haven-Schaukelstuhl in der Nordost-Ecke; Karte mit rotem Kreis hängt über dem Tisch, darunter das Funkgerät.
+- „Scheinwerfer“ = starke Stirn-/Handlampen der Gruppe (keine Fahrzeuge).
+- Funkspruch „Wir sehen dein Licht!“: gleicher Sprecher, nur dieser Satz mit Funkfilter (deine Entscheidung).
+- Hinweis „Nur Unterhaltung – keine echten Überlebenstipps.“ nur am Ende (deine Entscheidung), oben im Bild.
