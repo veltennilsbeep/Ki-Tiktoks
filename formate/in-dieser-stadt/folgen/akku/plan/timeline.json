@@ -1,0 +1,1361 @@
+{
+ "provisional": false,
+ "tempo": 1.12,
+ "duration": 54.92,
+ "audio": 54.02,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt hat jeder einen Akku über dem Kopf.",
+   "start": 0.0,
+   "end": 2.409,
+   "f0": 0,
+   "f1": 72,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.05
+    },
+    {
+     "w": "dieser",
+     "start": 0.058,
+     "end": 0.283
+    },
+    {
+     "w": "Stadt",
+     "start": 0.303,
+     "end": 0.576
+    },
+    {
+     "w": "hat",
+     "start": 0.596,
+     "end": 0.87
+    },
+    {
+     "w": "jeder",
+     "start": 0.89,
+     "end": 1.237
+    },
+    {
+     "w": "einen",
+     "start": 1.257,
+     "end": 1.457
+    },
+    {
+     "w": "Akku",
+     "start": 1.477,
+     "end": 1.677
+    },
+    {
+     "w": "über",
+     "start": 1.697,
+     "end": 1.897
+    },
+    {
+     "w": "dem",
+     "start": 1.917,
+     "end": 2.007
+    },
+    {
+     "w": "Kopf.",
+     "start": 2.027,
+     "end": 2.409
+    }
+   ]
+  },
+  {
+   "text": "Jeden Morgen wachen alle mit hundert Prozent auf.",
+   "start": 2.44,
+   "end": 4.784,
+   "f0": 73,
+   "f1": 144,
+   "words": [
+    {
+     "w": "Jeden",
+     "start": 2.44,
+     "end": 2.707
+    },
+    {
+     "w": "Morgen",
+     "start": 2.727,
+     "end": 2.993
+    },
+    {
+     "w": "wachen",
+     "start": 3.013,
+     "end": 3.352
+    },
+    {
+     "w": "alle",
+     "start": 3.372,
+     "end": 3.603
+    },
+    {
+     "w": "mit",
+     "start": 3.623,
+     "end": 3.746
+    },
+    {
+     "w": "hundert",
+     "start": 3.766,
+     "end": 4.069
+    },
+    {
+     "w": "Prozent",
+     "start": 4.089,
+     "end": 4.499
+    },
+    {
+     "w": "auf.",
+     "start": 4.519,
+     "end": 4.784
+    }
+   ]
+  },
+  {
+   "text": "Und jedes Mal, wenn du lachst, kostet das ein Prozent.",
+   "start": 4.815,
+   "end": 7.226,
+   "f0": 144,
+   "f1": 217,
+   "words": [
+    {
+     "w": "Und",
+     "start": 4.815,
+     "end": 4.877
+    },
+    {
+     "w": "jedes",
+     "start": 4.897,
+     "end": 5.123
+    },
+    {
+     "w": "Mal,",
+     "start": 5.143,
+     "end": 5.298
+    },
+    {
+     "w": "wenn",
+     "start": 5.318,
+     "end": 5.403
+    },
+    {
+     "w": "du",
+     "start": 5.423,
+     "end": 5.509
+    },
+    {
+     "w": "lachst,",
+     "start": 5.529,
+     "end": 6.012
+    },
+    {
+     "w": "kostet",
+     "start": 6.032,
+     "end": 6.351
+    },
+    {
+     "w": "das",
+     "start": 6.371,
+     "end": 6.527
+    },
+    {
+     "w": "ein",
+     "start": 6.547,
+     "end": 6.773
+    },
+    {
+     "w": "Prozent.",
+     "start": 6.793,
+     "end": 7.226
+    }
+   ]
+  },
+  {
+   "text": "Deshalb sind Witze hier teuer.",
+   "start": 7.279,
+   "end": 8.555,
+   "f0": 218,
+   "f1": 257,
+   "words": [
+    {
+     "w": "Deshalb",
+     "start": 7.279,
+     "end": 7.522
+    },
+    {
+     "w": "sind",
+     "start": 7.542,
+     "end": 7.71
+    },
+    {
+     "w": "Witze",
+     "start": 7.73,
+     "end": 8.024
+    },
+    {
+     "w": "hier",
+     "start": 8.044,
+     "end": 8.199
+    },
+    {
+     "w": "teuer.",
+     "start": 8.219,
+     "end": 8.555
+    }
+   ]
+  },
+  {
+   "text": "Ein Flachwitz kostet ein Prozent.",
+   "start": 8.586,
+   "end": 10.319,
+   "f0": 258,
+   "f1": 310,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 8.586,
+     "end": 8.745
+    },
+    {
+     "w": "Flachwitz",
+     "start": 8.765,
+     "end": 9.281
+    },
+    {
+     "w": "kostet",
+     "start": 9.301,
+     "end": 9.71
+    },
+    {
+     "w": "ein",
+     "start": 9.73,
+     "end": 9.925
+    },
+    {
+     "w": "Prozent.",
+     "start": 9.945,
+     "end": 10.319
+    }
+   ]
+  },
+  {
+   "text": "Ein richtig guter fünf.",
+   "start": 10.351,
+   "end": 11.789,
+   "f0": 311,
+   "f1": 354,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 10.351,
+     "end": 10.584
+    },
+    {
+     "w": "richtig",
+     "start": 10.604,
+     "end": 10.874
+    },
+    {
+     "w": "guter",
+     "start": 10.894,
+     "end": 11.453
+    },
+    {
+     "w": "fünf.",
+     "start": 11.473,
+     "end": 11.789
+    }
+   ]
+  },
+  {
+   "text": "Onkel Bernd ist letzte Woche bei einer Comedyshow auf null gefallen.",
+   "start": 11.82,
+   "end": 14.846,
+   "f0": 355,
+   "f1": 445,
+   "words": [
+    {
+     "w": "Onkel",
+     "start": 11.82,
+     "end": 12.08
+    },
+    {
+     "w": "Bernd",
+     "start": 12.1,
+     "end": 12.36
+    },
+    {
+     "w": "ist",
+     "start": 12.38,
+     "end": 12.499
+    },
+    {
+     "w": "letzte",
+     "start": 12.519,
+     "end": 12.779
+    },
+    {
+     "w": "Woche",
+     "start": 12.799,
+     "end": 13.024
+    },
+    {
+     "w": "bei",
+     "start": 13.044,
+     "end": 13.128
+    },
+    {
+     "w": "einer",
+     "start": 13.148,
+     "end": 13.338
+    },
+    {
+     "w": "Comedyshow",
+     "start": 13.358,
+     "end": 13.932
+    },
+    {
+     "w": "auf",
+     "start": 13.952,
+     "end": 14.107
+    },
+    {
+     "w": "null",
+     "start": 14.127,
+     "end": 14.387
+    },
+    {
+     "w": "gefallen.",
+     "start": 14.407,
+     "end": 14.846
+    }
+   ]
+  },
+  {
+   "text": "Seitdem schläft er am Brunnen.",
+   "start": 14.878,
+   "end": 16.068,
+   "f0": 446,
+   "f1": 482,
+   "words": [
+    {
+     "w": "Seitdem",
+     "start": 14.878,
+     "end": 15.249
+    },
+    {
+     "w": "schläft",
+     "start": 15.269,
+     "end": 15.505
+    },
+    {
+     "w": "er",
+     "start": 15.525,
+     "end": 15.615
+    },
+    {
+     "w": "am",
+     "start": 15.635,
+     "end": 15.762
+    },
+    {
+     "w": "Brunnen.",
+     "start": 15.782,
+     "end": 16.068
+    }
+   ]
+  },
+  {
+   "text": "Ich wache jeden Morgen mit einem Prozent auf.",
+   "start": 16.121,
+   "end": 18.117,
+   "f0": 484,
+   "f1": 544,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 16.121,
+     "end": 16.207
+    },
+    {
+     "w": "wache",
+     "start": 16.227,
+     "end": 16.488
+    },
+    {
+     "w": "jeden",
+     "start": 16.508,
+     "end": 16.734
+    },
+    {
+     "w": "Morgen",
+     "start": 16.754,
+     "end": 17.05
+    },
+    {
+     "w": "mit",
+     "start": 17.07,
+     "end": 17.191
+    },
+    {
+     "w": "einem",
+     "start": 17.211,
+     "end": 17.437
+    },
+    {
+     "w": "Prozent",
+     "start": 17.457,
+     "end": 17.858
+    },
+    {
+     "w": "auf.",
+     "start": 17.878,
+     "end": 18.117
+    }
+   ]
+  },
+  {
+   "text": "Seit meiner Geburt.",
+   "start": 18.148,
+   "end": 18.939,
+   "f0": 544,
+   "f1": 568,
+   "words": [
+    {
+     "w": "Seit",
+     "start": 18.148,
+     "end": 18.287
+    },
+    {
+     "w": "meiner",
+     "start": 18.307,
+     "end": 18.507
+    },
+    {
+     "w": "Geburt.",
+     "start": 18.527,
+     "end": 18.939
+    }
+   ]
+  },
+  {
+   "text": "Ich hab noch nie gelacht.",
+   "start": 18.97,
+   "end": 19.84,
+   "f0": 569,
+   "f1": 595,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 18.97,
+     "end": 19.057
+    },
+    {
+     "w": "hab",
+     "start": 19.077,
+     "end": 19.164
+    },
+    {
+     "w": "noch",
+     "start": 19.184,
+     "end": 19.342
+    },
+    {
+     "w": "nie",
+     "start": 19.362,
+     "end": 19.448
+    },
+    {
+     "w": "gelacht.",
+     "start": 19.468,
+     "end": 19.84
+    }
+   ]
+  },
+  {
+   "text": "Nur Mama hat immer hundert.",
+   "start": 19.871,
+   "end": 21.095,
+   "f0": 596,
+   "f1": 633,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 19.871,
+     "end": 20.028
+    },
+    {
+     "w": "Mama",
+     "start": 20.048,
+     "end": 20.347
+    },
+    {
+     "w": "hat",
+     "start": 20.367,
+     "end": 20.489
+    },
+    {
+     "w": "immer",
+     "start": 20.509,
+     "end": 20.667
+    },
+    {
+     "w": "hundert.",
+     "start": 20.687,
+     "end": 21.095
+    }
+   ]
+  },
+  {
+   "text": "Sie lacht für uns beide.",
+   "start": 21.127,
+   "end": 22.05,
+   "f0": 634,
+   "f1": 662,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 21.127,
+     "end": 21.255
+    },
+    {
+     "w": "lacht",
+     "start": 21.275,
+     "end": 21.441
+    },
+    {
+     "w": "für",
+     "start": 21.461,
+     "end": 21.553
+    },
+    {
+     "w": "uns",
+     "start": 21.573,
+     "end": 21.776
+    },
+    {
+     "w": "beide.",
+     "start": 21.796,
+     "end": 22.05
+    }
+   ]
+  },
+  {
+   "text": "Doch eines Nachts wache ich auf.",
+   "start": 22.104,
+   "end": 23.583,
+   "f0": 663,
+   "f1": 707,
+   "words": [
+    {
+     "w": "Doch",
+     "start": 22.104,
+     "end": 22.321
+    },
+    {
+     "w": "eines",
+     "start": 22.341,
+     "end": 22.593
+    },
+    {
+     "w": "Nachts",
+     "start": 22.613,
+     "end": 22.933
+    },
+    {
+     "w": "wache",
+     "start": 22.953,
+     "end": 23.136
+    },
+    {
+     "w": "ich",
+     "start": 23.156,
+     "end": 23.272
+    },
+    {
+     "w": "auf.",
+     "start": 23.292,
+     "end": 23.583
+    }
+   ]
+  },
+  {
+   "text": "Mama sitzt an meinem Bett.",
+   "start": 23.615,
+   "end": 24.671,
+   "f0": 708,
+   "f1": 740,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 23.615,
+     "end": 23.81
+    },
+    {
+     "w": "sitzt",
+     "start": 23.83,
+     "end": 24.062
+    },
+    {
+     "w": "an",
+     "start": 24.082,
+     "end": 24.17
+    },
+    {
+     "w": "meinem",
+     "start": 24.19,
+     "end": 24.421
+    },
+    {
+     "w": "Bett.",
+     "start": 24.441,
+     "end": 24.671
+    }
+   ]
+  },
+  {
+   "text": "Ein Kabel geht aus ihrem Rücken.",
+   "start": 24.702,
+   "end": 26.016,
+   "f0": 741,
+   "f1": 780,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 24.702,
+     "end": 24.827
+    },
+    {
+     "w": "Kabel",
+     "start": 24.847,
+     "end": 25.189
+    },
+    {
+     "w": "geht",
+     "start": 25.209,
+     "end": 25.333
+    },
+    {
+     "w": "aus",
+     "start": 25.353,
+     "end": 25.478
+    },
+    {
+     "w": "ihrem",
+     "start": 25.498,
+     "end": 25.695
+    },
+    {
+     "w": "Rücken.",
+     "start": 25.715,
+     "end": 26.016
+    }
+   ]
+  },
+  {
+   "text": "In meinen.",
+   "start": 26.047,
+   "end": 26.554,
+   "f0": 781,
+   "f1": 797,
+   "words": [
+    {
+     "w": "In",
+     "start": 26.047,
+     "end": 26.178
+    },
+    {
+     "w": "meinen.",
+     "start": 26.198,
+     "end": 26.554
+    }
+   ]
+  },
+  {
+   "text": "Ihre hundert Prozent?",
+   "start": 26.586,
+   "end": 27.6,
+   "f0": 798,
+   "f1": 828,
+   "words": [
+    {
+     "w": "Ihre",
+     "start": 26.586,
+     "end": 26.81
+    },
+    {
+     "w": "hundert",
+     "start": 26.83,
+     "end": 27.09
+    },
+    {
+     "w": "Prozent?",
+     "start": 27.11,
+     "end": 27.6
+    }
+   ]
+  },
+  {
+   "text": "Ein Aufkleber.",
+   "start": 27.631,
+   "end": 28.291,
+   "f0": 829,
+   "f1": 849,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 27.631,
+     "end": 27.758
+    },
+    {
+     "w": "Aufkleber.",
+     "start": 27.778,
+     "end": 28.291
+    }
+   ]
+  },
+  {
+   "text": "Darunter: zwei.",
+   "start": 28.322,
+   "end": 29.262,
+   "f0": 850,
+   "f1": 878,
+   "words": [
+    {
+     "w": "Darunter:",
+     "start": 28.322,
+     "end": 28.9
+    },
+    {
+     "w": "zwei.",
+     "start": 28.92,
+     "end": 29.262
+    }
+   ]
+  },
+  {
+   "text": "Sie hat mir jede Nacht ihren Strom gegeben.",
+   "start": 29.293,
+   "end": 31.139,
+   "f0": 879,
+   "f1": 934,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 29.293,
+     "end": 29.42
+    },
+    {
+     "w": "hat",
+     "start": 29.44,
+     "end": 29.566
+    },
+    {
+     "w": "mir",
+     "start": 29.586,
+     "end": 29.676
+    },
+    {
+     "w": "jede",
+     "start": 29.696,
+     "end": 29.932
+    },
+    {
+     "w": "Nacht",
+     "start": 29.952,
+     "end": 30.189
+    },
+    {
+     "w": "ihren",
+     "start": 30.209,
+     "end": 30.372
+    },
+    {
+     "w": "Strom",
+     "start": 30.392,
+     "end": 30.738
+    },
+    {
+     "w": "gegeben.",
+     "start": 30.758,
+     "end": 31.139
+    }
+   ]
+  },
+  {
+   "text": "Aber warum sind wir so leer?",
+   "start": 31.192,
+   "end": 32.463,
+   "f0": 936,
+   "f1": 974,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 31.192,
+     "end": 31.457
+    },
+    {
+     "w": "warum",
+     "start": 31.477,
+     "end": 31.706
+    },
+    {
+     "w": "sind",
+     "start": 31.726,
+     "end": 31.873
+    },
+    {
+     "w": "wir",
+     "start": 31.893,
+     "end": 31.991
+    },
+    {
+     "w": "so",
+     "start": 32.011,
+     "end": 32.133
+    },
+    {
+     "w": "leer?",
+     "start": 32.153,
+     "end": 32.463
+    }
+   ]
+  },
+  {
+   "text": "Ich bin dem Kabel unter unserem Haus gefolgt.",
+   "start": 32.494,
+   "end": 34.406,
+   "f0": 975,
+   "f1": 1032,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 32.494,
+     "end": 32.616
+    },
+    {
+     "w": "bin",
+     "start": 32.636,
+     "end": 32.758
+    },
+    {
+     "w": "dem",
+     "start": 32.778,
+     "end": 32.899
+    },
+    {
+     "w": "Kabel",
+     "start": 32.919,
+     "end": 33.289
+    },
+    {
+     "w": "unter",
+     "start": 33.309,
+     "end": 33.431
+    },
+    {
+     "w": "unserem",
+     "start": 33.451,
+     "end": 33.714
+    },
+    {
+     "w": "Haus",
+     "start": 33.734,
+     "end": 33.962
+    },
+    {
+     "w": "gefolgt.",
+     "start": 33.982,
+     "end": 34.406
+    }
+   ]
+  },
+  {
+   "text": "Bis zum Kirchturm.",
+   "start": 34.437,
+   "end": 35.306,
+   "f0": 1033,
+   "f1": 1059,
+   "words": [
+    {
+     "w": "Bis",
+     "start": 34.437,
+     "end": 34.586
+    },
+    {
+     "w": "zum",
+     "start": 34.606,
+     "end": 34.802
+    },
+    {
+     "w": "Kirchturm.",
+     "start": 34.822,
+     "end": 35.306
+    }
+   ]
+  },
+  {
+   "text": "Der Kirchturm hat ein Auge.",
+   "start": 35.337,
+   "end": 36.614,
+   "f0": 1060,
+   "f1": 1098,
+   "words": [
+    {
+     "w": "Der",
+     "start": 35.337,
+     "end": 35.421
+    },
+    {
+     "w": "Kirchturm",
+     "start": 35.441,
+     "end": 35.975
+    },
+    {
+     "w": "hat",
+     "start": 35.995,
+     "end": 36.113
+    },
+    {
+     "w": "ein",
+     "start": 36.133,
+     "end": 36.252
+    },
+    {
+     "w": "Auge.",
+     "start": 36.272,
+     "end": 36.614
+    }
+   ]
+  },
+  {
+   "text": "Und tausend Kabel.",
+   "start": 36.645,
+   "end": 37.728,
+   "f0": 1099,
+   "f1": 1132,
+   "words": [
+    {
+     "w": "Und",
+     "start": 36.645,
+     "end": 36.839
+    },
+    {
+     "w": "tausend",
+     "start": 36.859,
+     "end": 37.302
+    },
+    {
+     "w": "Kabel.",
+     "start": 37.322,
+     "end": 37.728
+    }
+   ]
+  },
+  {
+   "text": "In jedes Haus der Stadt.",
+   "start": 37.76,
+   "end": 38.893,
+   "f0": 1133,
+   "f1": 1167,
+   "words": [
+    {
+     "w": "In",
+     "start": 37.76,
+     "end": 37.884
+    },
+    {
+     "w": "jedes",
+     "start": 37.904,
+     "end": 38.208
+    },
+    {
+     "w": "Haus",
+     "start": 38.228,
+     "end": 38.46
+    },
+    {
+     "w": "der",
+     "start": 38.48,
+     "end": 38.569
+    },
+    {
+     "w": "Stadt.",
+     "start": 38.589,
+     "end": 38.893
+    }
+   ]
+  },
+  {
+   "text": "Jedes Lachen fließt zu ihm.",
+   "start": 38.925,
+   "end": 40.408,
+   "f0": 1168,
+   "f1": 1212,
+   "words": [
+    {
+     "w": "Jedes",
+     "start": 38.925,
+     "end": 39.303
+    },
+    {
+     "w": "Lachen",
+     "start": 39.323,
+     "end": 39.592
+    },
+    {
+     "w": "fließt",
+     "start": 39.612,
+     "end": 39.954
+    },
+    {
+     "w": "zu",
+     "start": 39.974,
+     "end": 40.171
+    },
+    {
+     "w": "ihm.",
+     "start": 40.191,
+     "end": 40.408
+    }
+   ]
+  },
+  {
+   "text": "Wer ihm zu nah kommt, wird leergesaugt.",
+   "start": 40.439,
+   "end": 42.315,
+   "f0": 1213,
+   "f1": 1269,
+   "words": [
+    {
+     "w": "Wer",
+     "start": 40.439,
+     "end": 40.528
+    },
+    {
+     "w": "ihm",
+     "start": 40.548,
+     "end": 40.708
+    },
+    {
+     "w": "zu",
+     "start": 40.728,
+     "end": 40.853
+    },
+    {
+     "w": "nah",
+     "start": 40.873,
+     "end": 41.07
+    },
+    {
+     "w": "kommt,",
+     "start": 41.09,
+     "end": 41.467
+    },
+    {
+     "w": "wird",
+     "start": 41.487,
+     "end": 41.648
+    },
+    {
+     "w": "leergesaugt.",
+     "start": 41.668,
+     "end": 42.315
+    }
+   ]
+  },
+  {
+   "text": "Aber bei mir gibt es nichts zu holen.",
+   "start": 42.346,
+   "end": 43.936,
+   "f0": 1270,
+   "f1": 1318,
+   "words": [
+    {
+     "w": "Aber",
+     "start": 42.346,
+     "end": 42.561
+    },
+    {
+     "w": "bei",
+     "start": 42.581,
+     "end": 42.73
+    },
+    {
+     "w": "mir",
+     "start": 42.75,
+     "end": 42.898
+    },
+    {
+     "w": "gibt",
+     "start": 42.918,
+     "end": 43.033
+    },
+    {
+     "w": "es",
+     "start": 43.053,
+     "end": 43.167
+    },
+    {
+     "w": "nichts",
+     "start": 43.187,
+     "end": 43.437
+    },
+    {
+     "w": "zu",
+     "start": 43.457,
+     "end": 43.571
+    },
+    {
+     "w": "holen.",
+     "start": 43.591,
+     "end": 43.936
+    }
+   ]
+  },
+  {
+   "text": "Also bin ich hochgestiegen.",
+   "start": 43.967,
+   "end": 45.091,
+   "f0": 1319,
+   "f1": 1353,
+   "words": [
+    {
+     "w": "Also",
+     "start": 43.967,
+     "end": 44.139
+    },
+    {
+     "w": "bin",
+     "start": 44.159,
+     "end": 44.254
+    },
+    {
+     "w": "ich",
+     "start": 44.274,
+     "end": 44.369
+    },
+    {
+     "w": "hochgestiegen.",
+     "start": 44.389,
+     "end": 45.091
+    }
+   ]
+  },
+  {
+   "text": "Und hab den Stecker gezogen.",
+   "start": 45.122,
+   "end": 46.267,
+   "f0": 1354,
+   "f1": 1388,
+   "words": [
+    {
+     "w": "Und",
+     "start": 45.122,
+     "end": 45.244
+    },
+    {
+     "w": "hab",
+     "start": 45.264,
+     "end": 45.386
+    },
+    {
+     "w": "den",
+     "start": 45.406,
+     "end": 45.527
+    },
+    {
+     "w": "Stecker",
+     "start": 45.547,
+     "end": 45.811
+    },
+    {
+     "w": "gezogen.",
+     "start": 45.831,
+     "end": 46.267
+    }
+   ]
+  },
+  {
+   "text": "Am nächsten Morgen hatte jeder fünfzig Prozent.",
+   "start": 46.321,
+   "end": 48.577,
+   "f0": 1390,
+   "f1": 1457,
+   "words": [
+    {
+     "w": "Am",
+     "start": 46.321,
+     "end": 46.408
+    },
+    {
+     "w": "nächsten",
+     "start": 46.428,
+     "end": 46.728
+    },
+    {
+     "w": "Morgen",
+     "start": 46.748,
+     "end": 47.083
+    },
+    {
+     "w": "hatte",
+     "start": 47.103,
+     "end": 47.332
+    },
+    {
+     "w": "jeder",
+     "start": 47.352,
+     "end": 47.688
+    },
+    {
+     "w": "fünfzig",
+     "start": 47.708,
+     "end": 48.079
+    },
+    {
+     "w": "Prozent.",
+     "start": 48.099,
+     "end": 48.577
+    }
+   ]
+  },
+  {
+   "text": "Auch Mama.",
+   "start": 48.608,
+   "end": 49.091,
+   "f0": 1458,
+   "f1": 1473,
+   "words": [
+    {
+     "w": "Auch",
+     "start": 48.608,
+     "end": 48.766
+    },
+    {
+     "w": "Mama.",
+     "start": 48.786,
+     "end": 49.091
+    }
+   ]
+  },
+  {
+   "text": "Auch ich.",
+   "start": 49.123,
+   "end": 49.637,
+   "f0": 1474,
+   "f1": 1489,
+   "words": [
+    {
+     "w": "Auch",
+     "start": 49.123,
+     "end": 49.395
+    },
+    {
+     "w": "ich.",
+     "start": 49.415,
+     "end": 49.637
+    }
+   ]
+  },
+  {
+   "text": "Und zum ersten Mal in meinem Leben hab ich gelacht.",
+   "start": 49.669,
+   "end": 52.05,
+   "f0": 1490,
+   "f1": 1562,
+   "words": [
+    {
+     "w": "Und",
+     "start": 49.669,
+     "end": 49.791
+    },
+    {
+     "w": "zum",
+     "start": 49.811,
+     "end": 50.005
+    },
+    {
+     "w": "ersten",
+     "start": 50.025,
+     "end": 50.362
+    },
+    {
+     "w": "Mal",
+     "start": 50.382,
+     "end": 50.576
+    },
+    {
+     "w": "in",
+     "start": 50.596,
+     "end": 50.683
+    },
+    {
+     "w": "meinem",
+     "start": 50.703,
+     "end": 50.933
+    },
+    {
+     "w": "Leben",
+     "start": 50.953,
+     "end": 51.218
+    },
+    {
+     "w": "hab",
+     "start": 51.238,
+     "end": 51.432
+    },
+    {
+     "w": "ich",
+     "start": 51.452,
+     "end": 51.611
+    },
+    {
+     "w": "gelacht.",
+     "start": 51.631,
+     "end": 52.05
+    }
+   ]
+  },
+  {
+   "text": "Neunundvierzig.",
+   "start": 52.081,
+   "end": 52.926,
+   "f0": 1562,
+   "f1": 1588,
+   "words": [
+    {
+     "w": "Neunundvierzig.",
+     "start": 52.081,
+     "end": 52.926
+    }
+   ]
+  },
+  {
+   "text": "Hat sich gelohnt.",
+   "start": 52.957,
+   "end": 53.913,
+   "f0": 1589,
+   "f1": 1617,
+   "words": [
+    {
+     "w": "Hat",
+     "start": 52.957,
+     "end": 53.084
+    },
+    {
+     "w": "sich",
+     "start": 53.104,
+     "end": 53.304
+    },
+    {
+     "w": "gelohnt.",
+     "start": 53.324,
+     "end": 53.913
+    }
+   ]
+  }
+ ]
+}
