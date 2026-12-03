@@ -1,0 +1,32 @@
+name: Downloader
+# Lädt Dateien, die die Cloud-Umgebung nicht erreicht (ElevenLabs, Poly Haven, Mixkit, Pixabay),
+# und legt sie ins Repository. Auslöser: ein Auftrag in downloads/auftraege/*.json
+on:
+  push:
+    paths:
+      - 'downloads/auftraege/**.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: downloader
+  cancel-in-progress: false
+
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aufträge abarbeiten
+        run: python3 downloads/downloader.py
+      - name: Ergebnis committen
+        run: |
+          git config user.name "downloader-bot"
+          git config user.email "downloader-bot@users.noreply.github.com"
+          git add -A formate shared downloads
+          if git diff --cached --quiet; then echo "nichts zu tun"; exit 0; fi
+          git commit -m "Downloader: Dateien geladen"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
