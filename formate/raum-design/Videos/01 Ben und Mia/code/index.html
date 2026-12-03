@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;src:url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:P;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2);font-weight:700}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:P}
+canvas{position:absolute;left:0;top:0}
+#ui{position:absolute;inset:0;pointer-events:none}
+#label{position:absolute;left:0;right:0;top:600px;text-align:center;font-weight:800;font-size:92px;color:#fff;-webkit-text-stroke:12px #1d1d22;paint-order:stroke fill;opacity:0;white-space:nowrap}
+#sub{position:absolute;left:0;right:0;top:1290px;text-align:center;font-weight:800;font-size:96px;color:#fff;-webkit-text-stroke:13px #1d1d22;paint-order:stroke fill;white-space:nowrap}
+#list{position:absolute;left:50px;top:140px;background:rgba(255,255,255,.9);border-radius:26px;padding:20px 28px;box-shadow:0 10px 30px rgba(0,0,0,.18);opacity:0;transform-origin:0 0}
+.item{font-weight:700;font-size:38px;color:#26262c;display:flex;align-items:center;gap:16px;line-height:1.5}
+.box{width:36px;height:36px;border:5px solid #26262c;border-radius:9px;box-sizing:border-box;position:relative;background:#fff}
+.box i{position:absolute;inset:-5px;border-radius:9px;background:#34c46a;transform:scale(0)}
+.box i:after{content:"";position:absolute;left:10px;top:3px;width:10px;height:19px;border:solid #fff;border-width:0 6px 6px 0;transform:rotate(45deg)}
+#x{position:absolute;left:0;right:0;top:760px;text-align:center;font-weight:800;font-size:420px;color:#ff3b3b;-webkit-text-stroke:16px #1d1d22;paint-order:stroke fill;transform:scale(0)}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="ui">
+  <div id="list">
+    <div class="item"><div class="box"><i id="c0"></i></div>Mias Bett</div>
+    <div class="item"><div class="box"><i id="c1"></i></div>Bens Bett</div>
+    <div class="item"><div class="box"><i id="c2"></i></div>2 Kleiderschränke</div>
+    <div class="item"><div class="box"><i id="c3"></i></div>Zockertisch</div>
+    <div class="item"><div class="box"><i id="c4"></i></div>Bens Schreibtisch</div>
+    <div class="item"><div class="box"><i id="c5"></i></div>Schlagzeug</div>
+  </div>
+  <div id="x">✕</div>
+  <div id="label"></div>
+  <div id="sub"></div>
+</div>
+<script type="module" src="scene.js"></script>
+</body></html>

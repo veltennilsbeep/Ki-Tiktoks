@@ -1,0 +1,59 @@
+{
+ "holz_hell": [
+  {
+   "diff": "plywood_diff.jpg",
+   "nor": "plywood_nor.jpg",
+   "rough": "plywood_rough.jpg"
+  },
+  {
+   "diff": "oak_veneer_01_diff.jpg",
+   "nor": "oak_veneer_01_nor.jpg",
+   "rough": "oak_veneer_01_rough.jpg"
+  },
+  {
+   "diff": "wood_table_001_diff.jpg",
+   "nor": "wood_table_001_nor.jpg",
+   "rough": "wood_table_001_rough.jpg"
+  }
+ ],
+ "holz_dunkel": [
+  {
+   "diff": "kitchen_wood_diff.jpg",
+   "nor": "kitchen_wood_nor.jpg",
+   "rough": "kitchen_wood_rough.jpg"
+  },
+  {
+   "diff": "dark_wood_diff.jpg",
+   "nor": "dark_wood_nor.jpg",
+   "rough": "dark_wood_rough.jpg"
+  }
+ ],
+ "boden": [
+  {
+   "diff": "laminate_floor_02_diff.jpg",
+   "nor": "laminate_floor_02_nor.jpg",
+   "rough": "laminate_floor_02_rough.jpg"
+  }
+ ],
+ "putz": [
+  {
+   "diff": "painted_plaster_wall_diff.jpg",
+   "nor": "painted_plaster_wall_nor.jpg",
+   "rough": "painted_plaster_wall_rough.jpg"
+  }
+ ],
+ "stoff": [
+  {
+   "nor": "fabric_pattern_05_nor.jpg",
+   "rough": "fabric_pattern_05_rough.jpg"
+  },
+  {
+   "nor": "fabric_pattern_07_nor.jpg",
+   "rough": "fabric_pattern_07_rough.jpg"
+  },
+  {
+   "nor": "denmin_fabric_02_nor.jpg",
+   "rough": "denmin_fabric_02_rough.jpg"
+  }
+ ]
+}

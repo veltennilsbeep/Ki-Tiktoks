@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;src:url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2);font-weight:800}
+@font-face{font-family:P;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2);font-weight:700}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:P}
+canvas{position:absolute;left:0;top:0}
+#ui{position:absolute;inset:0;pointer-events:none}
+#size{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:800;font-size:96px;color:#fff;-webkit-text-stroke:12px #1d1d22;paint-order:stroke fill;opacity:0}
+#list{position:absolute;left:60px;top:150px;background:rgba(255,255,255,.9);border-radius:28px;padding:24px 32px;box-shadow:0 10px 30px rgba(0,0,0,.18);opacity:0}
+.item{font-weight:700;font-size:44px;color:#26262c;display:flex;align-items:center;gap:20px;line-height:1.55}
+.box{width:42px;height:42px;border:5px solid #26262c;border-radius:10px;box-sizing:border-box;position:relative;background:#fff}
+.box i{position:absolute;inset:-5px;border-radius:10px;background:#34c46a;transform:scale(0)}
+.box i:after{content:"";position:absolute;left:12px;top:4px;width:12px;height:22px;border:solid #fff;border-width:0 7px 7px 0;transform:rotate(45deg)}
+#title{position:absolute;left:0;right:0;top:1480px;text-align:center;font-weight:800;font-size:130px;color:#fff;-webkit-text-stroke:14px #1d1d22;paint-order:stroke fill;transform:scale(0)}
+#area{position:absolute;left:0;right:0;top:1650px;text-align:center;font-weight:800;font-size:60px;color:#fff;-webkit-text-stroke:9px #1d1d22;paint-order:stroke fill;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="ui">
+  <div id="size">2,60 × 1,80 m</div>
+  <div id="list">
+    <div class="item"><div class="box"><i id="c0"></i></div>Bett</div>
+    <div class="item"><div class="box"><i id="c1"></i></div>Kleiderschrank</div>
+    <div class="item"><div class="box"><i id="c2"></i></div>Schreibtisch</div>
+  </div>
+  <div id="title">PASST.</div>
+  <div id="area">4,7 m² · 3 Möbel</div>
+</div>
+<script type="module" src="scene.js"></script>
+</body></html>
