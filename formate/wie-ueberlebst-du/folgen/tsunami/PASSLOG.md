@@ -1,0 +1,8 @@
+# PASSLOG – Tsunami
+Pass 0: Erster Gesamtdurchlauf (Kontaktbogen alle 1,2 s). Welle zu blass/flach, Einhorn-Ring zu groß, Intro-Kreisfahrt zeigte Himmel, Option 2 nach dem Aufprall nur Türkisfläche, Option 3 Held kam zu spät oben an.
+Pass 1 – Komposition: Hook = Wellengesicht in Bild 1, Reißschwenk zum Helden; Kreisfahrt seitlich→hinter ihn (Welle im Rücken). Horizont-Welle mit zweiter tiefer Einstellung vom trockenen Meeresboden. Handy-Bild entlang der Bildschirm-Normalen (Live-Kamera sichtbar). Treppen-Kamera nie im Boden. Brett weg aus dem Vordergrund beim Graben. Schlusskarte über den Kopf des Helden.
+Pass 2 – Licht: Sonne weiter nach links (weniger Blendung bei Blicken aufs Meer), Bloom-Schwelle hoch, Sonnenschein im Himmel reduziert. Welle: Rücken/Gesicht dunkel, nur dünne Lippe leuchtet türkis (Gegenlicht), Kamm weiß.
+Pass 3 – Lücken: Glas des Cafés spiegelt statt beige, Sand-Zonen weicher (nasser Streifen am Ufer), Grube oval statt „Sarg“, Wasser in der Grube ohne Schaumdeckel, Welle bricht nach dem Aufprall zusammen (kein „Inneres der Welle“ mehr), Flutfront steiler.
+Pass 4 – Details/Tiefe: Möwen kreisen, zappelnder Fisch auf dem Meeresboden, Seesterne/Muscheln/Algen, Strandbesucher mit Gesichtern und Frisuren, Landzungen rahmen die Bucht, Häuser auf dem Hügel.
+Pass 5 – Polish: Gischt-/Schaumbrocken halb so groß und leicht durchscheinend, Siren-Lichtkegel entfernt, zu lange Untertitel werden verkleinert, Schlusspose erleichtertes Schulterzucken.
+Bekannte Grenzen: Welle ist ein stilisiertes facettiertes Profil (keine Simulation); Menge verdeckt in Option 3 teilweise den Bildrand; Grubenrand leicht gestuft.
