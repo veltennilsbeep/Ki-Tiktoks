@@ -1,0 +1,32 @@
+# KI-TikToks – Arbeitsregeln für Claude
+
+Ians Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shorts). Ian spricht Deutsch, locker, duzt.
+
+## Aufbau
+- `formate/<format>/` – ein Ordner pro Format, Struktur wie in Ians Original-Ordner `D:\Projekte\Ki Tiktoks\`.
+  - `folgen/<name>/` – komplette, lauffähige Projekte (src, lib/three, assets, scripts, plan, audio), aus den früheren `*_projekt.zip`.
+  - übrige Unterordner (z. B. `Videos/06 Elefant/code`, `Superfest vd5/Code`, `level3/`) – Code und Audio älterer Folgen.
+- `shared/sound-effects/` – gemeinsame SFX-Bibliothek (Mixkit/Pixabay, nach Folge sortiert). Zuerst hier suchen.
+- `shared/texturen-3d/` – Poly-Haven-Modelle, -Texturen, HDRIs (`models/`, `textures/`, `hdri/`, `lib/`).
+
+| Ordner | Format | Skills |
+|---|---|---|
+| wie-ueberlebst-du | „Wie überlebst du?“ | wie-ueberlebst-du-format, wie-ueberlebst-du-video |
+| backrooms | Backrooms (Fahrstuhl) | backrooms-skript, backrooms-format, backrooms-fahrstuhl |
+| in-dieser-stadt | „In dieser Stadt“ + „Meine Schule liegt …“ (Roblox) | in-dieser-stadt-*, roblox-schule-* |
+| tier-doku | Tier-Doku | tier-doku-skript, tier-doku-video |
+| frutiger-aero | Frutiger Aero / Zukunft | aero-zukunft-skript, aero-zukunft-video |
+| erfindungen | Erfindungen bauen | erfindungen-skript, erfindungen-video |
+| raum-design | Raum Design | raumdesign-skript, raumdesign-video |
+| twitch-papierkorb-clipbot | Twitch-Clips → Shorts (läuft lokal auf Ians PC) | twitch-papierkorb-clips |
+
+## Regeln
+- Neue Folge = neuer Ordner `formate/<format>/folgen/<name>/`. Als Vorlage die neueste Folge desselben Formats kopieren.
+- Nie committen: `.mp4`, `.wav`, `out/`, `frames/`, Zugangsdaten. Einzeldateien müssen unter 95 MB bleiben (GitHub-Grenze).
+- Soundeffekte nie mit ElevenLabs erzeugen (Skill keine-elevenlabs-sfx).
+- Vor jedem Upload mehrere Prüfdurchgänge: Standbilder ziehen und ansehen (Hook in den ersten 1–2 s, Licht, kein Flackern, Untertitel lesbar), Ton (Pegel, Sprache verständlich, Musik nicht zu laut).
+- Fertiges Video: wenn Ians PC erreichbar ist, nach `D:\Projekte\Ki Tiktoks\<Format-Ordner>\…` schreiben. Hochladen/Planen über den Metricool-Connector.
+
+## Grenzen der Cloud-Umgebung
+- Die Shell erreicht GitHub und npm/pip, aber NICHT ElevenLabs-Downloads, Poly Haven, Mixkit, Pixabay. Deshalb liegen Assets hier im Repository.
+- Nicht im Repository (über 95 MB, liegen nur auf Ians PC): Backrooms-Rohmodelle `arachnid-character.zip`, `async-backrooms-hazmat.zip`, `Yasu's_Backrooms_Material_Pack_v1.0.zip`; `Erfindungen bauen Format\3D Objekte\Blender.zip`; Poly-Haven-Bäume `fir_tree_01`, `pine_sapling_medium`, `pine_tree_01` (.bin).
