@@ -1,0 +1,1320 @@
+{
+ "provisional": false,
+ "tempo": 1.12,
+ "duration": 56.25,
+ "audio": 55.345,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt hat jeder eine Glückszahl über dem Kopf.",
+   "start": 0.0,
+   "end": 2.691,
+   "f0": 0,
+   "f1": 81,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.05
+    },
+    {
+     "w": "dieser",
+     "start": 0.046,
+     "end": 0.359
+    },
+    {
+     "w": "Stadt",
+     "start": 0.379,
+     "end": 0.691
+    },
+    {
+     "w": "hat",
+     "start": 0.711,
+     "end": 0.95
+    },
+    {
+     "w": "jeder",
+     "start": 0.97,
+     "end": 1.282
+    },
+    {
+     "w": "eine",
+     "start": 1.302,
+     "end": 1.504
+    },
+    {
+     "w": "Glückszahl",
+     "start": 1.524,
+     "end": 2.058
+    },
+    {
+     "w": "über",
+     "start": 2.078,
+     "end": 2.205
+    },
+    {
+     "w": "dem",
+     "start": 2.225,
+     "end": 2.316
+    },
+    {
+     "w": "Kopf.",
+     "start": 2.336,
+     "end": 2.691
+    }
+   ]
+  },
+  {
+   "text": "Jedes Mal, wenn du Glück hast, geht sie hoch.",
+   "start": 2.745,
+   "end": 4.625,
+   "f0": 82,
+   "f1": 139,
+   "words": [
+    {
+     "w": "Jedes",
+     "start": 2.745,
+     "end": 3.04
+    },
+    {
+     "w": "Mal,",
+     "start": 3.06,
+     "end": 3.249
+    },
+    {
+     "w": "wenn",
+     "start": 3.269,
+     "end": 3.389
+    },
+    {
+     "w": "du",
+     "start": 3.409,
+     "end": 3.494
+    },
+    {
+     "w": "Glück",
+     "start": 3.514,
+     "end": 3.704
+    },
+    {
+     "w": "hast,",
+     "start": 3.724,
+     "end": 4.019
+    },
+    {
+     "w": "geht",
+     "start": 4.039,
+     "end": 4.159
+    },
+    {
+     "w": "sie",
+     "start": 4.179,
+     "end": 4.299
+    },
+    {
+     "w": "hoch.",
+     "start": 4.319,
+     "end": 4.625
+    }
+   ]
+  },
+  {
+   "text": "Nie runter.",
+   "start": 4.656,
+   "end": 5.316,
+   "f0": 140,
+   "f1": 159,
+   "words": [
+    {
+     "w": "Nie",
+     "start": 4.656,
+     "end": 4.924
+    },
+    {
+     "w": "runter.",
+     "start": 4.944,
+     "end": 5.316
+    }
+   ]
+  },
+  {
+   "text": "Wer viel hat, kriegt beim Bäcker die Brötchen umsonst.",
+   "start": 5.369,
+   "end": 7.81,
+   "f0": 161,
+   "f1": 234,
+   "words": [
+    {
+     "w": "Wer",
+     "start": 5.369,
+     "end": 5.49
+    },
+    {
+     "w": "viel",
+     "start": 5.51,
+     "end": 5.77
+    },
+    {
+     "w": "hat,",
+     "start": 5.79,
+     "end": 6.086
+    },
+    {
+     "w": "kriegt",
+     "start": 6.106,
+     "end": 6.296
+    },
+    {
+     "w": "beim",
+     "start": 6.316,
+     "end": 6.472
+    },
+    {
+     "w": "Bäcker",
+     "start": 6.492,
+     "end": 6.752
+    },
+    {
+     "w": "die",
+     "start": 6.772,
+     "end": 6.857
+    },
+    {
+     "w": "Brötchen",
+     "start": 6.877,
+     "end": 7.208
+    },
+    {
+     "w": "umsonst.",
+     "start": 7.228,
+     "end": 7.81
+    }
+   ]
+  },
+  {
+   "text": "Kevin aus meiner Klasse hat neunhundertneunundneunzig.",
+   "start": 7.863,
+   "end": 10.277,
+   "f0": 236,
+   "f1": 308,
+   "words": [
+    {
+     "w": "Kevin",
+     "start": 7.863,
+     "end": 8.067
+    },
+    {
+     "w": "aus",
+     "start": 8.087,
+     "end": 8.178
+    },
+    {
+     "w": "meiner",
+     "start": 8.198,
+     "end": 8.402
+    },
+    {
+     "w": "Klasse",
+     "start": 8.422,
+     "end": 8.774
+    },
+    {
+     "w": "hat",
+     "start": 8.794,
+     "end": 8.96
+    },
+    {
+     "w": "neunhundertneunundneunzig.",
+     "start": 8.98,
+     "end": 10.277
+    }
+   ]
+  },
+  {
+   "text": "Er findet jeden Morgen zwei Euro.",
+   "start": 10.309,
+   "end": 11.922,
+   "f0": 309,
+   "f1": 358,
+   "words": [
+    {
+     "w": "Er",
+     "start": 10.309,
+     "end": 10.395
+    },
+    {
+     "w": "findet",
+     "start": 10.415,
+     "end": 10.713
+    },
+    {
+     "w": "jeden",
+     "start": 10.733,
+     "end": 11.055
+    },
+    {
+     "w": "Morgen",
+     "start": 11.075,
+     "end": 11.278
+    },
+    {
+     "w": "zwei",
+     "start": 11.298,
+     "end": 11.596
+    },
+    {
+     "w": "Euro.",
+     "start": 11.616,
+     "end": 11.922
+    }
+   ]
+  },
+  {
+   "text": "Ich hab null.",
+   "start": 11.975,
+   "end": 12.591,
+   "f0": 359,
+   "f1": 378,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 11.975,
+     "end": 12.096
+    },
+    {
+     "w": "hab",
+     "start": 12.116,
+     "end": 12.307
+    },
+    {
+     "w": "null.",
+     "start": 12.327,
+     "end": 12.591
+    }
+   ]
+  },
+  {
+   "text": "Seit meiner Geburt.",
+   "start": 12.622,
+   "end": 13.454,
+   "f0": 379,
+   "f1": 404,
+   "words": [
+    {
+     "w": "Seit",
+     "start": 12.622,
+     "end": 12.823
+    },
+    {
+     "w": "meiner",
+     "start": 12.843,
+     "end": 13.043
+    },
+    {
+     "w": "Geburt.",
+     "start": 13.063,
+     "end": 13.454
+    }
+   ]
+  },
+  {
+   "text": "Mein Brot fällt immer auf die Marmeladenseite.",
+   "start": 13.507,
+   "end": 15.589,
+   "f0": 405,
+   "f1": 468,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 13.507,
+     "end": 13.663
+    },
+    {
+     "w": "Brot",
+     "start": 13.683,
+     "end": 14.015
+    },
+    {
+     "w": "fällt",
+     "start": 14.035,
+     "end": 14.226
+    },
+    {
+     "w": "immer",
+     "start": 14.246,
+     "end": 14.507
+    },
+    {
+     "w": "auf",
+     "start": 14.527,
+     "end": 14.613
+    },
+    {
+     "w": "die",
+     "start": 14.633,
+     "end": 14.683
+    },
+    {
+     "w": "Marmeladenseite.",
+     "start": 14.703,
+     "end": 15.589
+    }
+   ]
+  },
+  {
+   "text": "Das letzte Brötchen ist immer gerade weg.",
+   "start": 15.62,
+   "end": 17.493,
+   "f0": 469,
+   "f1": 525,
+   "words": [
+    {
+     "w": "Das",
+     "start": 15.62,
+     "end": 15.744
+    },
+    {
+     "w": "letzte",
+     "start": 15.764,
+     "end": 16.033
+    },
+    {
+     "w": "Brötchen",
+     "start": 16.053,
+     "end": 16.393
+    },
+    {
+     "w": "ist",
+     "start": 16.413,
+     "end": 16.718
+    },
+    {
+     "w": "immer",
+     "start": 16.738,
+     "end": 16.898
+    },
+    {
+     "w": "gerade",
+     "start": 16.918,
+     "end": 17.259
+    },
+    {
+     "w": "weg.",
+     "start": 17.279,
+     "end": 17.493
+    }
+   ]
+  },
+  {
+   "text": "Nur Oma hält zu mir.",
+   "start": 17.546,
+   "end": 18.686,
+   "f0": 526,
+   "f1": 561,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 17.546,
+     "end": 17.814
+    },
+    {
+     "w": "Oma",
+     "start": 17.834,
+     "end": 18.137
+    },
+    {
+     "w": "hält",
+     "start": 18.157,
+     "end": 18.281
+    },
+    {
+     "w": "zu",
+     "start": 18.301,
+     "end": 18.461
+    },
+    {
+     "w": "mir.",
+     "start": 18.481,
+     "end": 18.686
+    }
+   ]
+  },
+  {
+   "text": "Sie hat tausend.",
+   "start": 18.717,
+   "end": 19.542,
+   "f0": 562,
+   "f1": 586,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 18.717,
+     "end": 18.84
+    },
+    {
+     "w": "hat",
+     "start": 18.86,
+     "end": 19.054
+    },
+    {
+     "w": "tausend.",
+     "start": 19.074,
+     "end": 19.542
+    }
+   ]
+  },
+  {
+   "text": "Die höchste Zahl der Stadt.",
+   "start": 19.573,
+   "end": 20.698,
+   "f0": 587,
+   "f1": 621,
+   "words": [
+    {
+     "w": "Die",
+     "start": 19.573,
+     "end": 19.661
+    },
+    {
+     "w": "höchste",
+     "start": 19.681,
+     "end": 20.02
+    },
+    {
+     "w": "Zahl",
+     "start": 20.04,
+     "end": 20.272
+    },
+    {
+     "w": "der",
+     "start": 20.292,
+     "end": 20.38
+    },
+    {
+     "w": "Stadt.",
+     "start": 20.4,
+     "end": 20.698
+    }
+   ]
+  },
+  {
+   "text": "Trotzdem tropft ihr Dach.",
+   "start": 20.752,
+   "end": 21.908,
+   "f0": 623,
+   "f1": 657,
+   "words": [
+    {
+     "w": "Trotzdem",
+     "start": 20.752,
+     "end": 21.182
+    },
+    {
+     "w": "tropft",
+     "start": 21.202,
+     "end": 21.505
+    },
+    {
+     "w": "ihr",
+     "start": 21.525,
+     "end": 21.632
+    },
+    {
+     "w": "Dach.",
+     "start": 21.652,
+     "end": 21.908
+    }
+   ]
+  },
+  {
+   "text": "Seit Jahren.",
+   "start": 21.939,
+   "end": 22.631,
+   "f0": 658,
+   "f1": 679,
+   "words": [
+    {
+     "w": "Seit",
+     "start": 21.939,
+     "end": 22.143
+    },
+    {
+     "w": "Jahren.",
+     "start": 22.163,
+     "end": 22.631
+    }
+   ]
+  },
+  {
+   "text": "Glück ist wie eine Keksdose, sagt Oma.",
+   "start": 22.684,
+   "end": 24.919,
+   "f0": 681,
+   "f1": 748,
+   "words": [
+    {
+     "w": "Glück",
+     "start": 22.684,
+     "end": 22.985
+    },
+    {
+     "w": "ist",
+     "start": 23.005,
+     "end": 23.199
+    },
+    {
+     "w": "wie",
+     "start": 23.219,
+     "end": 23.306
+    },
+    {
+     "w": "eine",
+     "start": 23.326,
+     "end": 23.555
+    },
+    {
+     "w": "Keksdose,",
+     "start": 23.575,
+     "end": 24.339
+    },
+    {
+     "w": "sagt",
+     "start": 24.359,
+     "end": 24.625
+    },
+    {
+     "w": "Oma.",
+     "start": 24.645,
+     "end": 24.919
+    }
+   ]
+  },
+  {
+   "text": "Irgendwann ist sie leer.",
+   "start": 24.95,
+   "end": 25.942,
+   "f0": 748,
+   "f1": 778,
+   "words": [
+    {
+     "w": "Irgendwann",
+     "start": 24.95,
+     "end": 25.406
+    },
+    {
+     "w": "ist",
+     "start": 25.426,
+     "end": 25.552
+    },
+    {
+     "w": "sie",
+     "start": 25.572,
+     "end": 25.698
+    },
+    {
+     "w": "leer.",
+     "start": 25.718,
+     "end": 25.942
+    }
+   ]
+  },
+  {
+   "text": "Beim Stadtfest drehte Kevin am großen Glücksrad.",
+   "start": 26.076,
+   "end": 28.386,
+   "f0": 782,
+   "f1": 852,
+   "words": [
+    {
+     "w": "Beim",
+     "start": 26.076,
+     "end": 26.265
+    },
+    {
+     "w": "Stadtfest",
+     "start": 26.285,
+     "end": 26.823
+    },
+    {
+     "w": "drehte",
+     "start": 26.843,
+     "end": 27.102
+    },
+    {
+     "w": "Kevin",
+     "start": 27.122,
+     "end": 27.381
+    },
+    {
+     "w": "am",
+     "start": 27.401,
+     "end": 27.521
+    },
+    {
+     "w": "großen",
+     "start": 27.541,
+     "end": 27.8
+    },
+    {
+     "w": "Glücksrad.",
+     "start": 27.82,
+     "end": 28.386
+    }
+   ]
+  },
+  {
+   "text": "Hauptgewinn.",
+   "start": 28.494,
+   "end": 29.078,
+   "f0": 855,
+   "f1": 872,
+   "words": [
+    {
+     "w": "Hauptgewinn.",
+     "start": 28.494,
+     "end": 29.078
+    }
+   ]
+  },
+  {
+   "text": "Seine Zahl: tausend.",
+   "start": 29.109,
+   "end": 30.378,
+   "f0": 873,
+   "f1": 911,
+   "words": [
+    {
+     "w": "Seine",
+     "start": 29.109,
+     "end": 29.337
+    },
+    {
+     "w": "Zahl:",
+     "start": 29.357,
+     "end": 29.815
+    },
+    {
+     "w": "tausend.",
+     "start": 29.835,
+     "end": 30.378
+    }
+   ]
+  },
+  {
+   "text": "Dann riss das Rad los.",
+   "start": 30.432,
+   "end": 31.644,
+   "f0": 913,
+   "f1": 949,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 30.432,
+     "end": 30.641
+    },
+    {
+     "w": "riss",
+     "start": 30.661,
+     "end": 30.87
+    },
+    {
+     "w": "das",
+     "start": 30.89,
+     "end": 31.138
+    },
+    {
+     "w": "Rad",
+     "start": 31.158,
+     "end": 31.329
+    },
+    {
+     "w": "los.",
+     "start": 31.349,
+     "end": 31.644
+    }
+   ]
+  },
+  {
+   "text": "Es rollte direkt auf Oma zu.",
+   "start": 31.697,
+   "end": 33.233,
+   "f0": 951,
+   "f1": 997,
+   "words": [
+    {
+     "w": "Es",
+     "start": 31.697,
+     "end": 31.882
+    },
+    {
+     "w": "rollte",
+     "start": 31.902,
+     "end": 32.224
+    },
+    {
+     "w": "direkt",
+     "start": 32.244,
+     "end": 32.565
+    },
+    {
+     "w": "auf",
+     "start": 32.585,
+     "end": 32.702
+    },
+    {
+     "w": "Oma",
+     "start": 32.722,
+     "end": 32.975
+    },
+    {
+     "w": "zu.",
+     "start": 32.995,
+     "end": 33.233
+    }
+   ]
+  },
+  {
+   "text": "Sie kam nicht weg.",
+   "start": 33.264,
+   "end": 33.983,
+   "f0": 998,
+   "f1": 1019,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 33.264,
+     "end": 33.355
+    },
+    {
+     "w": "kam",
+     "start": 33.375,
+     "end": 33.59
+    },
+    {
+     "w": "nicht",
+     "start": 33.61,
+     "end": 33.801
+    },
+    {
+     "w": "weg.",
+     "start": 33.821,
+     "end": 33.983
+    }
+   ]
+  },
+  {
+   "text": "Da hab ich's verstanden.",
+   "start": 34.117,
+   "end": 35.097,
+   "f0": 1024,
+   "f1": 1053,
+   "words": [
+    {
+     "w": "Da",
+     "start": 34.117,
+     "end": 34.309
+    },
+    {
+     "w": "hab",
+     "start": 34.329,
+     "end": 34.415
+    },
+    {
+     "w": "ich's",
+     "start": 34.435,
+     "end": 34.592
+    },
+    {
+     "w": "verstanden.",
+     "start": 34.612,
+     "end": 35.097
+    }
+   ]
+  },
+  {
+   "text": "Die Zahl zeigt kein Glück.",
+   "start": 35.129,
+   "end": 36.432,
+   "f0": 1054,
+   "f1": 1093,
+   "words": [
+    {
+     "w": "Die",
+     "start": 35.129,
+     "end": 35.283
+    },
+    {
+     "w": "Zahl",
+     "start": 35.303,
+     "end": 35.563
+    },
+    {
+     "w": "zeigt",
+     "start": 35.583,
+     "end": 35.885
+    },
+    {
+     "w": "kein",
+     "start": 35.905,
+     "end": 36.095
+    },
+    {
+     "w": "Glück.",
+     "start": 36.115,
+     "end": 36.432
+    }
+   ]
+  },
+  {
+   "text": "Sie zeigt verbrauchtes Glück.",
+   "start": 36.463,
+   "end": 37.798,
+   "f0": 1094,
+   "f1": 1134,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 36.463,
+     "end": 36.55
+    },
+    {
+     "w": "zeigt",
+     "start": 36.57,
+     "end": 36.837
+    },
+    {
+     "w": "verbrauchtes",
+     "start": 36.857,
+     "end": 37.481
+    },
+    {
+     "w": "Glück.",
+     "start": 37.501,
+     "end": 37.798
+    }
+   ]
+  },
+  {
+   "text": "Jeder kriegt tausend.",
+   "start": 37.83,
+   "end": 38.87,
+   "f0": 1135,
+   "f1": 1166,
+   "words": [
+    {
+     "w": "Jeder",
+     "start": 37.83,
+     "end": 38.132
+    },
+    {
+     "w": "kriegt",
+     "start": 38.152,
+     "end": 38.418
+    },
+    {
+     "w": "tausend.",
+     "start": 38.438,
+     "end": 38.87
+    }
+   ]
+  },
+  {
+   "text": "Und ich hatte noch alle.",
+   "start": 38.924,
+   "end": 39.93,
+   "f0": 1168,
+   "f1": 1198,
+   "words": [
+    {
+     "w": "Und",
+     "start": 38.924,
+     "end": 39.049
+    },
+    {
+     "w": "ich",
+     "start": 39.069,
+     "end": 39.267
+    },
+    {
+     "w": "hatte",
+     "start": 39.287,
+     "end": 39.485
+    },
+    {
+     "w": "noch",
+     "start": 39.505,
+     "end": 39.63
+    },
+    {
+     "w": "alle.",
+     "start": 39.65,
+     "end": 39.93
+    }
+   ]
+  },
+  {
+   "text": "Ich bin vor Oma gesprungen.",
+   "start": 39.984,
+   "end": 41.21,
+   "f0": 1200,
+   "f1": 1236,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 39.984,
+     "end": 40.105
+    },
+    {
+     "w": "bin",
+     "start": 40.125,
+     "end": 40.247
+    },
+    {
+     "w": "vor",
+     "start": 40.267,
+     "end": 40.459
+    },
+    {
+     "w": "Oma",
+     "start": 40.479,
+     "end": 40.743
+    },
+    {
+     "w": "gesprungen.",
+     "start": 40.763,
+     "end": 41.21
+    }
+   ]
+  },
+  {
+   "text": "Das Rad traf einen Gullydeckel, sprang über uns und landete im Brunnen.",
+   "start": 41.263,
+   "end": 44.854,
+   "f0": 1238,
+   "f1": 1346,
+   "words": [
+    {
+     "w": "Das",
+     "start": 41.263,
+     "end": 41.386
+    },
+    {
+     "w": "Rad",
+     "start": 41.406,
+     "end": 41.707
+    },
+    {
+     "w": "traf",
+     "start": 41.727,
+     "end": 41.921
+    },
+    {
+     "w": "einen",
+     "start": 41.941,
+     "end": 42.17
+    },
+    {
+     "w": "Gullydeckel,",
+     "start": 42.19,
+     "end": 42.955
+    },
+    {
+     "w": "sprang",
+     "start": 42.975,
+     "end": 43.311
+    },
+    {
+     "w": "über",
+     "start": 43.331,
+     "end": 43.632
+    },
+    {
+     "w": "uns",
+     "start": 43.652,
+     "end": 43.81
+    },
+    {
+     "w": "und",
+     "start": 43.83,
+     "end": 43.953
+    },
+    {
+     "w": "landete",
+     "start": 43.973,
+     "end": 44.381
+    },
+    {
+     "w": "im",
+     "start": 44.401,
+     "end": 44.559
+    },
+    {
+     "w": "Brunnen.",
+     "start": 44.579,
+     "end": 44.854
+    }
+   ]
+  },
+  {
+   "text": "Meine Zahl?",
+   "start": 44.908,
+   "end": 45.51,
+   "f0": 1347,
+   "f1": 1365,
+   "words": [
+    {
+     "w": "Meine",
+     "start": 44.908,
+     "end": 45.144
+    },
+    {
+     "w": "Zahl?",
+     "start": 45.164,
+     "end": 45.51
+    }
+   ]
+  },
+  {
+   "text": "Hundert.",
+   "start": 45.618,
+   "end": 46.05,
+   "f0": 1369,
+   "f1": 1382,
+   "words": [
+    {
+     "w": "Hundert.",
+     "start": 45.618,
+     "end": 46.05
+    }
+   ]
+  },
+  {
+   "text": "Auf einen Schlag.",
+   "start": 46.082,
+   "end": 46.986,
+   "f0": 1382,
+   "f1": 1410,
+   "words": [
+    {
+     "w": "Auf",
+     "start": 46.082,
+     "end": 46.25
+    },
+    {
+     "w": "einen",
+     "start": 46.27,
+     "end": 46.552
+    },
+    {
+     "w": "Schlag.",
+     "start": 46.572,
+     "end": 46.986
+    }
+   ]
+  },
+  {
+   "text": "Oma hat geweint.",
+   "start": 47.039,
+   "end": 47.92,
+   "f0": 1411,
+   "f1": 1438,
+   "words": [
+    {
+     "w": "Oma",
+     "start": 47.039,
+     "end": 47.319
+    },
+    {
+     "w": "hat",
+     "start": 47.339,
+     "end": 47.469
+    },
+    {
+     "w": "geweint.",
+     "start": 47.489,
+     "end": 47.92
+    }
+   ]
+  },
+  {
+   "text": "Ihr Glück hat sie in meiner ersten Nacht verbraucht.",
+   "start": 48.054,
+   "end": 50.235,
+   "f0": 1442,
+   "f1": 1507,
+   "words": [
+    {
+     "w": "Ihr",
+     "start": 48.054,
+     "end": 48.243
+    },
+    {
+     "w": "Glück",
+     "start": 48.263,
+     "end": 48.523
+    },
+    {
+     "w": "hat",
+     "start": 48.543,
+     "end": 48.662
+    },
+    {
+     "w": "sie",
+     "start": 48.682,
+     "end": 48.767
+    },
+    {
+     "w": "in",
+     "start": 48.787,
+     "end": 48.872
+    },
+    {
+     "w": "meiner",
+     "start": 48.892,
+     "end": 49.152
+    },
+    {
+     "w": "ersten",
+     "start": 49.172,
+     "end": 49.501
+    },
+    {
+     "w": "Nacht",
+     "start": 49.521,
+     "end": 49.781
+    },
+    {
+     "w": "verbraucht.",
+     "start": 49.801,
+     "end": 50.235
+    }
+   ]
+  },
+  {
+   "text": "Ich kam zu früh.",
+   "start": 50.266,
+   "end": 51.069,
+   "f0": 1508,
+   "f1": 1532,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 50.266,
+     "end": 50.388
+    },
+    {
+     "w": "kam",
+     "start": 50.408,
+     "end": 50.601
+    },
+    {
+     "w": "zu",
+     "start": 50.621,
+     "end": 50.743
+    },
+    {
+     "w": "früh.",
+     "start": 50.763,
+     "end": 51.069
+    }
+   ]
+  },
+  {
+   "text": "Jetzt bin ich dran.",
+   "start": 51.122,
+   "end": 51.994,
+   "f0": 1534,
+   "f1": 1560,
+   "words": [
+    {
+     "w": "Jetzt",
+     "start": 51.122,
+     "end": 51.389
+    },
+    {
+     "w": "bin",
+     "start": 51.409,
+     "end": 51.533
+    },
+    {
+     "w": "ich",
+     "start": 51.553,
+     "end": 51.748
+    },
+    {
+     "w": "dran.",
+     "start": 51.768,
+     "end": 51.994
+    }
+   ]
+  },
+  {
+   "text": "Und Kevin?",
+   "start": 52.048,
+   "end": 52.532,
+   "f0": 1561,
+   "f1": 1576,
+   "words": [
+    {
+     "w": "Und",
+     "start": 52.048,
+     "end": 52.16
+    },
+    {
+     "w": "Kevin?",
+     "start": 52.18,
+     "end": 52.532
+    }
+   ]
+  },
+  {
+   "text": "Dem fällt jetzt jedes Brot auf die Marmeladenseite.",
+   "start": 52.563,
+   "end": 55.238,
+   "f0": 1577,
+   "f1": 1657,
+   "words": [
+    {
+     "w": "Dem",
+     "start": 52.563,
+     "end": 52.731
+    },
+    {
+     "w": "fällt",
+     "start": 52.751,
+     "end": 52.956
+    },
+    {
+     "w": "jetzt",
+     "start": 52.976,
+     "end": 53.257
+    },
+    {
+     "w": "jedes",
+     "start": 53.277,
+     "end": 53.709
+    },
+    {
+     "w": "Brot",
+     "start": 53.729,
+     "end": 54.009
+    },
+    {
+     "w": "auf",
+     "start": 54.029,
+     "end": 54.122
+    },
+    {
+     "w": "die",
+     "start": 54.142,
+     "end": 54.197
+    },
+    {
+     "w": "Marmeladenseite.",
+     "start": 54.217,
+     "end": 55.238
+    }
+   ]
+  }
+ ]
+}
