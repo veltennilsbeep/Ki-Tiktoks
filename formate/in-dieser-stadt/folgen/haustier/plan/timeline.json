@@ -1,0 +1,1342 @@
+{
+ "provisional": false,
+ "tempo": 1.12,
+ "duration": 57.48,
+ "audio": 56.578,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "In dieser Stadt wird jeder, der weint, zu seinem Haustier.",
+   "start": 0.013,
+   "end": 2.686,
+   "f0": 0,
+   "f1": 81,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.013,
+     "end": 0.182
+    },
+    {
+     "w": "dieser",
+     "start": 0.202,
+     "end": 0.418
+    },
+    {
+     "w": "Stadt",
+     "start": 0.438,
+     "end": 0.666
+    },
+    {
+     "w": "wird",
+     "start": 0.686,
+     "end": 0.914
+    },
+    {
+     "w": "jeder,",
+     "start": 0.934,
+     "end": 1.197
+    },
+    {
+     "w": "der",
+     "start": 1.217,
+     "end": 1.409
+    },
+    {
+     "w": "weint,",
+     "start": 1.429,
+     "end": 1.787
+    },
+    {
+     "w": "zu",
+     "start": 1.807,
+     "end": 1.905
+    },
+    {
+     "w": "seinem",
+     "start": 1.925,
+     "end": 2.152
+    },
+    {
+     "w": "Haustier.",
+     "start": 2.172,
+     "end": 2.686
+    }
+   ]
+  },
+  {
+   "text": "Eine Träne reicht.",
+   "start": 2.717,
+   "end": 3.668,
+   "f0": 82,
+   "f1": 110,
+   "words": [
+    {
+     "w": "Eine",
+     "start": 2.717,
+     "end": 2.979
+    },
+    {
+     "w": "Träne",
+     "start": 2.999,
+     "end": 3.261
+    },
+    {
+     "w": "reicht.",
+     "start": 3.281,
+     "end": 3.668
+    }
+   ]
+  },
+  {
+   "text": "Zurück geht es nur mit einem echten Lächeln.",
+   "start": 3.699,
+   "end": 5.742,
+   "f0": 111,
+   "f1": 172,
+   "words": [
+    {
+     "w": "Zurück",
+     "start": 3.699,
+     "end": 4.024
+    },
+    {
+     "w": "geht",
+     "start": 4.044,
+     "end": 4.239
+    },
+    {
+     "w": "es",
+     "start": 4.259,
+     "end": 4.393
+    },
+    {
+     "w": "nur",
+     "start": 4.413,
+     "end": 4.56
+    },
+    {
+     "w": "mit",
+     "start": 4.58,
+     "end": 4.727
+    },
+    {
+     "w": "einem",
+     "start": 4.747,
+     "end": 4.989
+    },
+    {
+     "w": "echten",
+     "start": 5.009,
+     "end": 5.346
+    },
+    {
+     "w": "Lächeln.",
+     "start": 5.366,
+     "end": 5.742
+    }
+   ]
+  },
+  {
+   "text": "Zwiebeln gibt es hier nur unterm Ladentisch.",
+   "start": 5.773,
+   "end": 7.778,
+   "f0": 173,
+   "f1": 233,
+   "words": [
+    {
+     "w": "Zwiebeln",
+     "start": 5.773,
+     "end": 6.224
+    },
+    {
+     "w": "gibt",
+     "start": 6.244,
+     "end": 6.389
+    },
+    {
+     "w": "es",
+     "start": 6.409,
+     "end": 6.506
+    },
+    {
+     "w": "hier",
+     "start": 6.526,
+     "end": 6.671
+    },
+    {
+     "w": "nur",
+     "start": 6.691,
+     "end": 6.848
+    },
+    {
+     "w": "unterm",
+     "start": 6.868,
+     "end": 7.131
+    },
+    {
+     "w": "Ladentisch.",
+     "start": 7.151,
+     "end": 7.778
+    }
+   ]
+  },
+  {
+   "text": "Auf der letzten Hochzeit sagte der Bräutigam Ja zu einem Wellensittich.",
+   "start": 7.809,
+   "end": 11.06,
+   "f0": 234,
+   "f1": 332,
+   "words": [
+    {
+     "w": "Auf",
+     "start": 7.809,
+     "end": 7.873
+    },
+    {
+     "w": "der",
+     "start": 7.893,
+     "end": 7.982
+    },
+    {
+     "w": "letzten",
+     "start": 8.002,
+     "end": 8.273
+    },
+    {
+     "w": "Hochzeit",
+     "start": 8.293,
+     "end": 8.746
+    },
+    {
+     "w": "sagte",
+     "start": 8.766,
+     "end": 9.001
+    },
+    {
+     "w": "der",
+     "start": 9.021,
+     "end": 9.11
+    },
+    {
+     "w": "Bräutigam",
+     "start": 9.13,
+     "end": 9.655
+    },
+    {
+     "w": "Ja",
+     "start": 9.675,
+     "end": 9.946
+    },
+    {
+     "w": "zu",
+     "start": 9.966,
+     "end": 10.091
+    },
+    {
+     "w": "einem",
+     "start": 10.111,
+     "end": 10.31
+    },
+    {
+     "w": "Wellensittich.",
+     "start": 10.33,
+     "end": 11.06
+    }
+   ]
+  },
+  {
+   "text": "Und ich?",
+   "start": 11.092,
+   "end": 11.478,
+   "f0": 333,
+   "f1": 344,
+   "words": [
+    {
+     "w": "Und",
+     "start": 11.092,
+     "end": 11.465
+    },
+    {
+     "w": "ich?",
+     "start": 11.485,
+     "end": 11.478
+    }
+   ]
+  },
+  {
+   "text": "Ich weine ständig.",
+   "start": 11.498,
+   "end": 12.409,
+   "f0": 345,
+   "f1": 372,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 11.498,
+     "end": 11.652
+    },
+    {
+     "w": "weine",
+     "start": 11.672,
+     "end": 12.037
+    },
+    {
+     "w": "ständig.",
+     "start": 12.057,
+     "end": 12.409
+    }
+   ]
+  },
+  {
+   "text": "Sogar bei Werbung mit Hundewelpen.",
+   "start": 12.44,
+   "end": 13.911,
+   "f0": 373,
+   "f1": 417,
+   "words": [
+    {
+     "w": "Sogar",
+     "start": 12.44,
+     "end": 12.664
+    },
+    {
+     "w": "bei",
+     "start": 12.684,
+     "end": 12.81
+    },
+    {
+     "w": "Werbung",
+     "start": 12.83,
+     "end": 13.103
+    },
+    {
+     "w": "mit",
+     "start": 13.123,
+     "end": 13.322
+    },
+    {
+     "w": "Hundewelpen.",
+     "start": 13.342,
+     "end": 13.911
+    }
+   ]
+  },
+  {
+   "text": "Dann bin ich ein Golden Retriever.",
+   "start": 13.942,
+   "end": 15.351,
+   "f0": 418,
+   "f1": 461,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 13.942,
+     "end": 14.131
+    },
+    {
+     "w": "bin",
+     "start": 14.151,
+     "end": 14.236
+    },
+    {
+     "w": "ich",
+     "start": 14.256,
+     "end": 14.34
+    },
+    {
+     "w": "ein",
+     "start": 14.36,
+     "end": 14.619
+    },
+    {
+     "w": "Golden",
+     "start": 14.639,
+     "end": 14.863
+    },
+    {
+     "w": "Retriever.",
+     "start": 14.883,
+     "end": 15.351
+    }
+   ]
+  },
+  {
+   "text": "Dann haben wir zwei Hunde.",
+   "start": 15.382,
+   "end": 16.396,
+   "f0": 461,
+   "f1": 492,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 15.382,
+     "end": 15.508
+    },
+    {
+     "w": "haben",
+     "start": 15.528,
+     "end": 15.702
+    },
+    {
+     "w": "wir",
+     "start": 15.722,
+     "end": 15.836
+    },
+    {
+     "w": "zwei",
+     "start": 15.856,
+     "end": 16.091
+    },
+    {
+     "w": "Hunde.",
+     "start": 16.111,
+     "end": 16.396
+    }
+   ]
+  },
+  {
+   "text": "Alle nennen mich Heulsuse.",
+   "start": 16.427,
+   "end": 17.756,
+   "f0": 493,
+   "f1": 533,
+   "words": [
+    {
+     "w": "Alle",
+     "start": 16.427,
+     "end": 16.656
+    },
+    {
+     "w": "nennen",
+     "start": 16.676,
+     "end": 16.869
+    },
+    {
+     "w": "mich",
+     "start": 16.889,
+     "end": 17.118
+    },
+    {
+     "w": "Heulsuse.",
+     "start": 17.138,
+     "end": 17.756
+    }
+   ]
+  },
+  {
+   "text": "Nur Mila nicht.",
+   "start": 17.787,
+   "end": 18.514,
+   "f0": 534,
+   "f1": 555,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 17.787,
+     "end": 17.944
+    },
+    {
+     "w": "Mila",
+     "start": 17.964,
+     "end": 18.229
+    },
+    {
+     "w": "nicht.",
+     "start": 18.249,
+     "end": 18.514
+    }
+   ]
+  },
+  {
+   "text": "Meine Schwester.",
+   "start": 18.545,
+   "end": 19.095,
+   "f0": 556,
+   "f1": 573,
+   "words": [
+    {
+     "w": "Meine",
+     "start": 18.545,
+     "end": 18.688
+    },
+    {
+     "w": "Schwester.",
+     "start": 18.708,
+     "end": 19.095
+    }
+   ]
+  },
+  {
+   "text": "Fünf.",
+   "start": 19.126,
+   "end": 19.495,
+   "f0": 574,
+   "f1": 585,
+   "words": [
+    {
+     "w": "Fünf.",
+     "start": 19.126,
+     "end": 19.495
+    }
+   ]
+  },
+  {
+   "text": "Hat noch nie geweint.",
+   "start": 19.526,
+   "end": 20.564,
+   "f0": 586,
+   "f1": 617,
+   "words": [
+    {
+     "w": "Hat",
+     "start": 19.526,
+     "end": 19.649
+    },
+    {
+     "w": "noch",
+     "start": 19.669,
+     "end": 19.862
+    },
+    {
+     "w": "nie",
+     "start": 19.882,
+     "end": 20.076
+    },
+    {
+     "w": "geweint.",
+     "start": 20.096,
+     "end": 20.564
+    }
+   ]
+  },
+  {
+   "text": "Sie lacht nur, wenn ich als Hund wedle.",
+   "start": 20.595,
+   "end": 22.243,
+   "f0": 618,
+   "f1": 667,
+   "words": [
+    {
+     "w": "Sie",
+     "start": 20.595,
+     "end": 20.722
+    },
+    {
+     "w": "lacht",
+     "start": 20.742,
+     "end": 21.015
+    },
+    {
+     "w": "nur,",
+     "start": 21.035,
+     "end": 21.209
+    },
+    {
+     "w": "wenn",
+     "start": 21.229,
+     "end": 21.344
+    },
+    {
+     "w": "ich",
+     "start": 21.364,
+     "end": 21.454
+    },
+    {
+     "w": "als",
+     "start": 21.474,
+     "end": 21.673
+    },
+    {
+     "w": "Hund",
+     "start": 21.693,
+     "end": 21.929
+    },
+    {
+     "w": "wedle.",
+     "start": 21.949,
+     "end": 22.243
+    }
+   ]
+  },
+  {
+   "text": "Dann kam die Kirmes.",
+   "start": 22.274,
+   "end": 23.447,
+   "f0": 668,
+   "f1": 703,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 22.274,
+     "end": 22.538
+    },
+    {
+     "w": "kam",
+     "start": 22.558,
+     "end": 22.823
+    },
+    {
+     "w": "die",
+     "start": 22.843,
+     "end": 22.929
+    },
+    {
+     "w": "Kirmes.",
+     "start": 22.949,
+     "end": 23.447
+    }
+   ]
+  },
+  {
+   "text": "Mila wollte in die Geisterbahn.",
+   "start": 23.479,
+   "end": 24.843,
+   "f0": 704,
+   "f1": 745,
+   "words": [
+    {
+     "w": "Mila",
+     "start": 23.479,
+     "end": 23.76
+    },
+    {
+     "w": "wollte",
+     "start": 23.78,
+     "end": 23.994
+    },
+    {
+     "w": "in",
+     "start": 24.014,
+     "end": 24.095
+    },
+    {
+     "w": "die",
+     "start": 24.115,
+     "end": 24.195
+    },
+    {
+     "w": "Geisterbahn.",
+     "start": 24.215,
+     "end": 24.843
+    }
+   ]
+  },
+  {
+   "text": "Allein.",
+   "start": 24.874,
+   "end": 25.318,
+   "f0": 746,
+   "f1": 760,
+   "words": [
+    {
+     "w": "Allein.",
+     "start": 24.874,
+     "end": 25.318
+    }
+   ]
+  },
+  {
+   "text": "Der Wagen kam leer zurück.",
+   "start": 25.349,
+   "end": 26.517,
+   "f0": 760,
+   "f1": 796,
+   "words": [
+    {
+     "w": "Der",
+     "start": 25.349,
+     "end": 25.43
+    },
+    {
+     "w": "Wagen",
+     "start": 25.45,
+     "end": 25.7
+    },
+    {
+     "w": "kam",
+     "start": 25.72,
+     "end": 25.902
+    },
+    {
+     "w": "leer",
+     "start": 25.922,
+     "end": 26.105
+    },
+    {
+     "w": "zurück.",
+     "start": 26.125,
+     "end": 26.517
+    }
+   ]
+  },
+  {
+   "text": "Alle suchten ein Mädchen.",
+   "start": 26.549,
+   "end": 27.833,
+   "f0": 796,
+   "f1": 835,
+   "words": [
+    {
+     "w": "Alle",
+     "start": 26.549,
+     "end": 26.755
+    },
+    {
+     "w": "suchten",
+     "start": 26.775,
+     "end": 27.208
+    },
+    {
+     "w": "ein",
+     "start": 27.228,
+     "end": 27.359
+    },
+    {
+     "w": "Mädchen.",
+     "start": 27.379,
+     "end": 27.833
+    }
+   ]
+  },
+  {
+   "text": "Vor der Geisterbahn lag ihr Haargummi.",
+   "start": 27.865,
+   "end": 29.605,
+   "f0": 836,
+   "f1": 888,
+   "words": [
+    {
+     "w": "Vor",
+     "start": 27.865,
+     "end": 27.99
+    },
+    {
+     "w": "der",
+     "start": 28.01,
+     "end": 28.099
+    },
+    {
+     "w": "Geisterbahn",
+     "start": 28.119,
+     "end": 28.753
+    },
+    {
+     "w": "lag",
+     "start": 28.773,
+     "end": 28.898
+    },
+    {
+     "w": "ihr",
+     "start": 28.918,
+     "end": 29.08
+    },
+    {
+     "w": "Haargummi.",
+     "start": 29.1,
+     "end": 29.605
+    }
+   ]
+  },
+  {
+   "text": "Daneben winzige Pfotenspuren.",
+   "start": 29.636,
+   "end": 31.463,
+   "f0": 889,
+   "f1": 944,
+   "words": [
+    {
+     "w": "Daneben",
+     "start": 29.636,
+     "end": 30.254
+    },
+    {
+     "w": "winzige",
+     "start": 30.274,
+     "end": 30.715
+    },
+    {
+     "w": "Pfotenspuren.",
+     "start": 30.735,
+     "end": 31.463
+    }
+   ]
+  },
+  {
+   "text": "Um Mitternacht zieht die Kirmes weiter.",
+   "start": 31.495,
+   "end": 33.062,
+   "f0": 945,
+   "f1": 992,
+   "words": [
+    {
+     "w": "Um",
+     "start": 31.495,
+     "end": 31.616
+    },
+    {
+     "w": "Mitternacht",
+     "start": 31.636,
+     "end": 32.075
+    },
+    {
+     "w": "zieht",
+     "start": 32.095,
+     "end": 32.252
+    },
+    {
+     "w": "die",
+     "start": 32.272,
+     "end": 32.358
+    },
+    {
+     "w": "Kirmes",
+     "start": 32.378,
+     "end": 32.711
+    },
+    {
+     "w": "weiter.",
+     "start": 32.731,
+     "end": 33.062
+    }
+   ]
+  },
+  {
+   "text": "Zum ersten Mal wollte ich weinen.",
+   "start": 33.093,
+   "end": 34.696,
+   "f0": 993,
+   "f1": 1041,
+   "words": [
+    {
+     "w": "Zum",
+     "start": 33.093,
+     "end": 33.294
+    },
+    {
+     "w": "ersten",
+     "start": 33.314,
+     "end": 33.663
+    },
+    {
+     "w": "Mal",
+     "start": 33.683,
+     "end": 33.959
+    },
+    {
+     "w": "wollte",
+     "start": 33.979,
+     "end": 34.254
+    },
+    {
+     "w": "ich",
+     "start": 34.274,
+     "end": 34.401
+    },
+    {
+     "w": "weinen.",
+     "start": 34.421,
+     "end": 34.696
+    }
+   ]
+  },
+  {
+   "text": "Es ging ganz leicht.",
+   "start": 34.727,
+   "end": 35.599,
+   "f0": 1042,
+   "f1": 1068,
+   "words": [
+    {
+     "w": "Es",
+     "start": 34.727,
+     "end": 34.91
+    },
+    {
+     "w": "ging",
+     "start": 34.93,
+     "end": 35.011
+    },
+    {
+     "w": "ganz",
+     "start": 35.031,
+     "end": 35.247
+    },
+    {
+     "w": "leicht.",
+     "start": 35.267,
+     "end": 35.599
+    }
+   ]
+  },
+  {
+   "text": "Als Hund riecht die Kirmes nach allem gleichzeitig.",
+   "start": 35.63,
+   "end": 38.016,
+   "f0": 1069,
+   "f1": 1140,
+   "words": [
+    {
+     "w": "Als",
+     "start": 35.63,
+     "end": 35.824
+    },
+    {
+     "w": "Hund",
+     "start": 35.844,
+     "end": 36.11
+    },
+    {
+     "w": "riecht",
+     "start": 36.13,
+     "end": 36.348
+    },
+    {
+     "w": "die",
+     "start": 36.368,
+     "end": 36.431
+    },
+    {
+     "w": "Kirmes",
+     "start": 36.451,
+     "end": 36.799
+    },
+    {
+     "w": "nach",
+     "start": 36.819,
+     "end": 37.037
+    },
+    {
+     "w": "allem",
+     "start": 37.057,
+     "end": 37.251
+    },
+    {
+     "w": "gleichzeitig.",
+     "start": 37.271,
+     "end": 38.016
+    }
+   ]
+  },
+  {
+   "text": "Zuckerwatte.",
+   "start": 38.047,
+   "end": 38.696,
+   "f0": 1141,
+   "f1": 1161,
+   "words": [
+    {
+     "w": "Zuckerwatte.",
+     "start": 38.047,
+     "end": 38.696
+    }
+   ]
+  },
+  {
+   "text": "Bratwurst.",
+   "start": 38.727,
+   "end": 39.374,
+   "f0": 1162,
+   "f1": 1181,
+   "words": [
+    {
+     "w": "Bratwurst.",
+     "start": 38.727,
+     "end": 39.374
+    }
+   ]
+  },
+  {
+   "text": "Und ganz leise nach Mila.",
+   "start": 39.405,
+   "end": 40.83,
+   "f0": 1182,
+   "f1": 1225,
+   "words": [
+    {
+     "w": "Und",
+     "start": 39.405,
+     "end": 39.596
+    },
+    {
+     "w": "ganz",
+     "start": 39.616,
+     "end": 39.877
+    },
+    {
+     "w": "leise",
+     "start": 39.897,
+     "end": 40.263
+    },
+    {
+     "w": "nach",
+     "start": 40.283,
+     "end": 40.473
+    },
+    {
+     "w": "Mila.",
+     "start": 40.493,
+     "end": 40.83
+    }
+   ]
+  },
+  {
+   "text": "Meine Nase führte mich zur Losbude.",
+   "start": 40.861,
+   "end": 42.54,
+   "f0": 1226,
+   "f1": 1276,
+   "words": [
+    {
+     "w": "Meine",
+     "start": 40.861,
+     "end": 41.091
+    },
+    {
+     "w": "Nase",
+     "start": 41.111,
+     "end": 41.413
+    },
+    {
+     "w": "führte",
+     "start": 41.433,
+     "end": 41.674
+    },
+    {
+     "w": "mich",
+     "start": 41.694,
+     "end": 41.805
+    },
+    {
+     "w": "zur",
+     "start": 41.825,
+     "end": 41.984
+    },
+    {
+     "w": "Losbude.",
+     "start": 42.004,
+     "end": 42.54
+    }
+   ]
+  },
+  {
+   "text": "Unter hundert Teddys zitterte ein Hamster.",
+   "start": 42.571,
+   "end": 44.695,
+   "f0": 1277,
+   "f1": 1341,
+   "words": [
+    {
+     "w": "Unter",
+     "start": 42.571,
+     "end": 42.841
+    },
+    {
+     "w": "hundert",
+     "start": 42.861,
+     "end": 43.203
+    },
+    {
+     "w": "Teddys",
+     "start": 43.223,
+     "end": 43.71
+    },
+    {
+     "w": "zitterte",
+     "start": 43.73,
+     "end": 44.145
+    },
+    {
+     "w": "ein",
+     "start": 44.165,
+     "end": 44.29
+    },
+    {
+     "w": "Hamster.",
+     "start": 44.31,
+     "end": 44.695
+    }
+   ]
+  },
+  {
+   "text": "Die Teddys flogen schon in den Lastwagen.",
+   "start": 44.726,
+   "end": 46.426,
+   "f0": 1342,
+   "f1": 1393,
+   "words": [
+    {
+     "w": "Die",
+     "start": 44.726,
+     "end": 44.845
+    },
+    {
+     "w": "Teddys",
+     "start": 44.865,
+     "end": 45.26
+    },
+    {
+     "w": "flogen",
+     "start": 45.28,
+     "end": 45.467
+    },
+    {
+     "w": "schon",
+     "start": 45.487,
+     "end": 45.675
+    },
+    {
+     "w": "in",
+     "start": 45.695,
+     "end": 45.745
+    },
+    {
+     "w": "den",
+     "start": 45.764,
+     "end": 45.883
+    },
+    {
+     "w": "Lastwagen.",
+     "start": 45.903,
+     "end": 46.426
+    }
+   ]
+  },
+  {
+   "text": "Ich hab sie rausgeholt.",
+   "start": 46.457,
+   "end": 47.389,
+   "f0": 1394,
+   "f1": 1422,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 46.457,
+     "end": 46.544
+    },
+    {
+     "w": "hab",
+     "start": 46.564,
+     "end": 46.651
+    },
+    {
+     "w": "sie",
+     "start": 46.671,
+     "end": 46.793
+    },
+    {
+     "w": "rausgeholt.",
+     "start": 46.813,
+     "end": 47.389
+    }
+   ]
+  },
+  {
+   "text": "Und gewedelt.",
+   "start": 47.42,
+   "end": 48.195,
+   "f0": 1423,
+   "f1": 1446,
+   "words": [
+    {
+     "w": "Und",
+     "start": 47.42,
+     "end": 47.615
+    },
+    {
+     "w": "gewedelt.",
+     "start": 47.635,
+     "end": 48.195
+    }
+   ]
+  },
+  {
+   "text": "Mila hat gelächelt.",
+   "start": 48.226,
+   "end": 49.192,
+   "f0": 1447,
+   "f1": 1476,
+   "words": [
+    {
+     "w": "Mila",
+     "start": 48.226,
+     "end": 48.565
+    },
+    {
+     "w": "hat",
+     "start": 48.585,
+     "end": 48.709
+    },
+    {
+     "w": "gelächelt.",
+     "start": 48.729,
+     "end": 49.192
+    }
+   ]
+  },
+  {
+   "text": "Ich auch.",
+   "start": 49.223,
+   "end": 49.679,
+   "f0": 1477,
+   "f1": 1490,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 49.223,
+     "end": 49.417
+    },
+    {
+     "w": "auch.",
+     "start": 49.437,
+     "end": 49.679
+    }
+   ]
+  },
+  {
+   "text": "Puff.",
+   "start": 49.711,
+   "end": 50.01,
+   "f0": 1491,
+   "f1": 1500,
+   "words": [
+    {
+     "w": "Puff.",
+     "start": 49.711,
+     "end": 50.01
+    }
+   ]
+  },
+  {
+   "text": "Wir waren wieder wir.",
+   "start": 50.041,
+   "end": 50.999,
+   "f0": 1501,
+   "f1": 1530,
+   "words": [
+    {
+     "w": "Wir",
+     "start": 50.041,
+     "end": 50.164
+    },
+    {
+     "w": "waren",
+     "start": 50.184,
+     "end": 50.449
+    },
+    {
+     "w": "wieder",
+     "start": 50.469,
+     "end": 50.734
+    },
+    {
+     "w": "wir.",
+     "start": 50.754,
+     "end": 50.999
+    }
+   ]
+  },
+  {
+   "text": "Mama und Papa haben vor Erleichterung geweint.",
+   "start": 51.03,
+   "end": 53.24,
+   "f0": 1531,
+   "f1": 1597,
+   "words": [
+    {
+     "w": "Mama",
+     "start": 51.03,
+     "end": 51.3
+    },
+    {
+     "w": "und",
+     "start": 51.32,
+     "end": 51.517
+    },
+    {
+     "w": "Papa",
+     "start": 51.537,
+     "end": 51.806
+    },
+    {
+     "w": "haben",
+     "start": 51.826,
+     "end": 52.023
+    },
+    {
+     "w": "vor",
+     "start": 52.043,
+     "end": 52.241
+    },
+    {
+     "w": "Erleichterung",
+     "start": 52.261,
+     "end": 52.856
+    },
+    {
+     "w": "geweint.",
+     "start": 52.876,
+     "end": 53.24
+    }
+   ]
+  },
+  {
+   "text": "Heulsuse sagt jetzt keiner mehr.",
+   "start": 53.271,
+   "end": 54.916,
+   "f0": 1598,
+   "f1": 1647,
+   "words": [
+    {
+     "w": "Heulsuse",
+     "start": 53.271,
+     "end": 53.912
+    },
+    {
+     "w": "sagt",
+     "start": 53.932,
+     "end": 54.156
+    },
+    {
+     "w": "jetzt",
+     "start": 54.176,
+     "end": 54.365
+    },
+    {
+     "w": "keiner",
+     "start": 54.385,
+     "end": 54.678
+    },
+    {
+     "w": "mehr.",
+     "start": 54.698,
+     "end": 54.916
+    }
+   ]
+  },
+  {
+   "text": "Nur noch Spürnase.",
+   "start": 54.947,
+   "end": 56.47,
+   "f0": 1648,
+   "f1": 1694,
+   "words": [
+    {
+     "w": "Nur",
+     "start": 54.947,
+     "end": 55.142
+    },
+    {
+     "w": "noch",
+     "start": 55.162,
+     "end": 55.533
+    },
+    {
+     "w": "Spürnase.",
+     "start": 55.553,
+     "end": 56.47
+    }
+   ]
+  }
+ ]
+}
