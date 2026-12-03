@@ -1,0 +1,8 @@
+# Prüfprotokoll – Insel-Folge
+
+1. **Komposition/Kamera:** Kontaktblatt aller 92 Einstellungen (Mittelbild) geprüft. Korrigiert: Kameras in Figuren (Stifte, Treppe, Lio, Büro), Frau Petersen von hinten, „so groß wie die Tafel“ ohne Auge (Auge an das vordere Fenster verlegt), Klassen-Seilszene (Seil läuft jetzt über eine Umlenkrolle, Kinder in einer Reihe, Gesichter sichtbar). Schnittlängen: max. 1,88 s, Ø 1,35 s, keine über 2,0 s.
+2. **Licht:** Grusel-Modi (Unwetter, dunkles Unterwasserlicht im Klassenzimmer, Dämmerung, Unterwasser) – Gesichter in allen Nahaufnahmen lesbar, nie ganz schwarz. Unterwasser-Nebel von 0,028 auf 0,012 reduziert, weil die Schildkröte sonst verschwand.
+3. **Weltfehler:** `add(...).transform`-Check leer. Fensterlöcher und -rahmen waren gespiegelt (Wand um 90° gedreht) – korrigiert. Wasser vor den Fenstern zweischichtig (nah durchsichtig, fern dicht), damit das Auge sichtbar bleibt. Türrahmen im Flur war eine volle Platte – durch Leisten ersetzt.
+4. **Details/Tiefe:** Sepia-Foto war wegen eigenem Shader + logarithmischem Tiefenpuffer unsichtbar – jetzt als gebackene Canvas-Textur. Rückseiten-Kamera zeigte auf die falsche Seite – korrigiert. Stifte bewegten sich in Weltkoordinaten statt lokal – korrigiert.
+5. **Figuren/Sync:** Kopf der Schildkröte: Hals zeigt jetzt ins Wasser, Gesicht schaut zum Turm; Augen sitzen flach auf der Kopfseite. Bedrohung vor der Wahrheit nur in Teilen (Auge, Kopf-Oberseite), ganz erst im Schlussbild.
+6. **Polish:** Spot-Check des Vollrenders in 720×1280 (Bilder 30, 200, 1990). Untertitel + Titel „MEINE SCHULE LIEGT / AUF EINER INSEL …“ (gelb) gerendert.
