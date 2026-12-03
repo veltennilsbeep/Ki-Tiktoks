@@ -147,12 +147,12 @@ const SPOOL2 = SPOOL.clone(); scene.add(SPOOL2); SPOOL2.traverse(o => { if (o.is
 
 // ================================================================ STUFE 1: Röstgabel, Glut
 const FK = grp(); // Gabel (lokal: Zinken zeigen +x)
-const WB = growTube(polyCurve([V(0.095, 0, -0.012), V(0.0, 0, -0.012), V(-0.03, 0, -0.0016), V(-0.17, 0, -0.0016)], 0.012), 120, 0.0016, forkWire, FK);
-const WA = growTube(polyCurve([V(0.095, 0, 0.012), V(0.0, 0, 0.012), V(-0.03, 0, 0.0016), V(-0.17, 0, 0.0016)], 0.012), 120, 0.0016, forkWire, FK);
+const HP = polyCurve([V(0.095, 0, -0.012), V(0.0, 0, -0.012), V(-0.03, 0, -0.0016), V(-0.166, 0, -0.0016), V(-0.1715, 0, 0), V(-0.166, 0, 0.0016), V(-0.03, 0, 0.0016), V(0.0, 0, 0.012), V(0.095, 0, 0.012)], 0.012);
+const WH = growTube(HP, 320, 0.0016, forkWire, FK);
+const BENDS = (() => { const out = []; let prev = HP.getPointAt(0).x; let minX = 1, uMin = 0; for (let i = 1; i <= 600; i++) { const u = i / 600, x = HP.getPointAt(u).x; if (prev > 0.0 && x <= 0.0) out.push(u); if (prev < 0.0 && x >= 0.0) out.push(u); if (x < minX) { minX = x; uMin = u; } prev = x; } return [out[0], uMin, out[1]]; })();
 const WC = growTube(new THREE.CatmullRomCurve3(Array.from({ length: 161 }, (_, i) => { const u = i / 160; const a = u * Math.PI * 2 * 5.5; return V(-0.17 - u * 0.045, Math.cos(a) * 0.0135, Math.sin(a) * 0.0135); })), 300, 0.0016, forkWire, FK);
 const HANDLE = grp(FK); { const h = mk(new THREE.CylinderGeometry(0.012, 0.0125, 0.2, 18), woodMC, HANDLE, -0.27, 0, 0); h.rotation.z = Math.PI / 2; const cap = mk(new THREE.SphereGeometry(0.0125, 16, 10), woodDarkC, HANDLE, -0.37, 0, 0); const hole = mk(new THREE.TorusGeometry(0.006, 0.002, 8, 16), ironM, HANDLE, -0.385, 0, 0); hole.rotation.y = Math.PI / 2; }
-glowify(HANDLE); [WA, WB, WC].forEach(w => w.userData.noGlow = true);
-const TIPS = [V(0.095, 0, 0.012), V(0.095, 0, -0.012)];
+glowify(HANDLE);
 const BR1 = makeBread(); // aufgespießt: Brotebene senkrecht zu den Zinken
 // Glutschale
 const BOWL = grp(); { const pts = []; for (let i = 0; i <= 12; i++) { const u = i / 12; pts.push(new THREE.Vector2(0.03 + 0.11 * Math.sin(u * Math.PI / 2), 0.075 * (1 - Math.cos(u * Math.PI / 2)))); } pts.push(new THREE.Vector2(0.145, 0.078)); pts.push(new THREE.Vector2(0.137, 0.076)); for (let i = 12; i >= 0; i--) { const u = i / 12; pts.push(new THREE.Vector2(0.022 + 0.11 * Math.sin(u * Math.PI / 2), 0.008 + 0.07 * (1 - Math.cos(u * Math.PI / 2)))); }
@@ -221,7 +221,7 @@ const JUMP = mk(new THREE.BufferGeometry(), clothM, scene); JUMP.castShadow = fa
 const BR5 = makeBread();
 const RODX = 0.112;
 const GUIDE = mk(new THREE.CylinderGeometry(0.0028, 0.0028, 0.19, 12), chrome, scene); GUIDE.castShadow = false;
-const CARR = grp(); { const blk = mk(RB(0.016, 0.026, 0.022, 0.003), steel, CARR, RODX, 0.0, 0); const arm = mk(RB(0.055, 0.004, 0.006, 0.001), steel, CARR, RODX - 0.034, -0.004, 0); for (const z of [-0.008, 0.008]) { const tr = rod(chrome, 0.0012, CARR); setRod(tr, V(-0.06, -0.004, z), V(RODX - 0.006, -0.004, z)); } for (let i = 0; i < 7; i++) { const tr = rod(chrome, 0.001, CARR); setRod(tr, V(-0.058 + i * 0.019, -0.004, -0.009), V(-0.058 + i * 0.019, -0.004, 0.009)); } const lipB = mk(RB(0.012, 0.003, 0.008, 0.001), steel, CARR, RODX, -0.0145, 0.01); }
+const CARR = grp(); { const blk = mk(RB(0.016, 0.026, 0.022, 0.003), steel, CARR, RODX, 0.0, 0); const arm = mk(RB(0.055, 0.004, 0.006, 0.001), steel, CARR, RODX - 0.034, -0.004, 0); for (const z of [-0.008, 0.008]) { const tr = rod(chrome, 0.0012, CARR); setRod(tr, V(-0.06, -0.004, z), V(RODX - 0.006, -0.004, z)); } for (let i = 0; i < 7; i++) { const tr = rod(chrome, 0.001, CARR); setRod(tr, V(-0.058 + i * 0.019, -0.004, -0.009), V(-0.058 + i * 0.019, -0.004, 0.009)); } const lipB = mk(RB(0.012, 0.003, 0.012, 0.001), mustard, CARR, RODX, 0.0145, 0.014); }
 glowify(CARR);
 const SPRING = mk(new THREE.BufferGeometry(), steel, scene); SPRING.castShadow = false;
 const SPRING_G = { userData: { glowM: [] } }; SPRING.material = SPRING.material.clone(); SPRING_G.userData.glowM = [SPRING.material];
@@ -229,11 +229,13 @@ function setSpring(y0, y1, u) { SPRING.geometry.dispose(); const n = 16, pts = [
 const ANCHOR = mk(RB(0.02, 0.006, 0.02, 0.002), steel, scene); ANCHOR.castShadow = false;
 const LEVER = grp(); { const arm = mk(RB(0.06, 0.006, 0.008, 0.002), steel, LEVER, 0.03, 0, 0); const knob = mk(RB(0.026, 0.016, 0.03, 0.006), mustard, LEVER, 0.066, 0, 0); } glowify(LEVER);
 const LEVER_SCREW = makeScrew(0.008, 0.003, zinc); scene.add(LEVER_SCREW);
-const HOOK = grp(); { mk(new THREE.CylinderGeometry(0.0035, 0.0035, 0.006, 12), steel, HOOK).rotation.x = Math.PI / 2; mk(RB(0.004, 0.036, 0.003, 0.001), steel, HOOK, 0, 0.018, 0); mk(RB(0.008, 0.003, 0.003, 0.001), steel, HOOK, -0.003, 0.0345, 0); } glowify(HOOK);
-const HOOK_P = V(RODX + 0.002, 0.004, 0.018);
-const BIMET = grp(); const BISEG = []; { let par = BIMET; for (let i = 0; i < 6; i++) { const sgm = grp(par, 0, i === 0 ? 0 : 0.009, 0); mk(new THREE.BoxGeometry(0.008, 0.0092, 0.0012), copper, sgm, 0, 0.0045, 0.0006); mk(new THREE.BoxGeometry(0.008, 0.0092, 0.0012), zinc, sgm, 0, 0.0045, -0.0006); BISEG.push(sgm); par = sgm; } } glowify(BIMET);
+const HOOK = grp(); { mk(new THREE.CylinderGeometry(0.0032, 0.0032, 0.008, 14), chrome, HOOK).rotation.x = Math.PI / 2; mk(RB(0.0035, 0.0175, 0.003, 0.001), steel, HOOK, 0, 0.00875, 0); mk(RB(0.0195, 0.0032, 0.003, 0.001), steel, HOOK, -0.0085, 0.0165, 0); mk(RB(0.006, 0.004, 0.007, 0.001), steel, HOOK, -0.015, 0.013, 0.0); mk(RB(0.0035, 0.018, 0.003, 0.001), steel, HOOK, 0, -0.009, 0); mk(RB(0.0045, 0.0045, 0.0045, 0.0012), mustard, HOOK, 0.0015, -0.0175, 0); } glowify(HOOK);
+const HOOK_P = V(RODX + 0.018, 0.04, 0.018);
+const BIMET = grp(); const BISEG = []; { let par = BIMET; mk(RB(0.012, 0.008, 0.012, 0.0015), steel, BIMET, 0.002, 0.0, 0); for (let i = 0; i < 4; i++) { const sgm = grp(par, 0, i === 0 ? 0.004 : 0.007, 0); mk(new THREE.BoxGeometry(0.0014, i === 0 ? 0.0074 : 0.0072, 0.008), copper, sgm, 0.0007, 0.0035, 0); mk(new THREE.BoxGeometry(0.0014, i === 0 ? 0.0071 : 0.0069, 0.0079), zinc, sgm, -0.0007, 0.0035, 0); BISEG.push(sgm); par = sgm; } } glowify(BIMET);
 const BIMET_SCREW = makeScrew(0.006, 0.003, zinc); scene.add(BIMET_SCREW);
-const BIMET_P = V(RODX + 0.026, 0.004, 0.018);
+const BIMET_P = V(RODX + 0.0255, 0.004, 0.018);
+const bendAt = t => { const a = Math.pow(seg(t, 69.4, 72.22), 2.5) * (t < 72.6 ? 1 : 1 - eIO(seg(t, 72.6, 73.4))); const b = (t >= 74.2 && t < 77.65) ? Math.pow(seg(t, 74.9, 76.36), 2.5) * (1 - eIO(seg(t, 76.5, 77.2))) : 0; return Math.max(a, b); };
+const latchAt = t => -0.47 * cl((bendAt(t) - 0.22) / 0.78);
 // Gehäuse
 const HOUSE = grp(); const HPARTS = [];
 const vents = (w, h) => procMat({ base: '#d9dde2', spots: 3000, spotSize: 0.8, strength: 0.5, rough: 0.2, metal: 1, seed: 81, extra: (g, W, H, hg) => { for (let i = 0; i < 9; i++) { const x = W * 0.12 + i * W * 0.085; g.fillStyle = '#15171a'; g.beginPath(); g.roundRect(x, H * 0.62, W * 0.035, H * 0.3, 8); g.fill(); hg.fillStyle = '#000'; hg.beginPath(); hg.roundRect(x, H * 0.62, W * 0.035, H * 0.3, 8); hg.fill(); } } });
@@ -313,25 +315,46 @@ function apply(t) {
   if (t < T.s2 + 1.6) stage1(t);
   if (t >= T.s2 + 0.6 && t < T.s5 + 1.0) plateStage(t);
   if (t >= T.s5) stage5(t);
-  if (t >= 23.75 && t < T.pay) cables(t);
+  if (t >= 23.75) cables(t);
 }
 
 // ---------------------------------------------------------------- STUFE 1
 const FKP = V(-0.065, 0.30, 0);
 function stage1(t) {
-  FK.visible = true; const rot = eIO(seg(t, 3.75, 4.35)); FK.position.copy(V(0, 0.42, 0).lerp(FKP, rot)); FK.rotation.set(0, 0, Math.PI / 2 * (1 - rot)); FK.updateWorldMatrix(true, true);
-  // Drahtrolle fliegt ein, Draht wird gebogen (Zange folgt der Spitze)
-  SPOOL.visible = t < 2.3; SPOOL.position.copy(fly(t, 0.0, 0.5, V(0.4, 0.75, -0.2), V(0.05, 0.56, -0.04), 0.8, 0.05)); SPOOL.rotation.set(Math.PI / 2, 0, t * 4);
-  if (t > 1.9) SPOOL.position.add(V(0.5, 0.3, -0.2).multiplyScalar(eIn(seg(t, 1.9, 2.3))));
-  const uB = eIO(seg(t, 0.25, 1.15)), uA = eIO(seg(t, 1.0, 1.85)), uC = eIO(seg(t, 2.6, 3.8));
-  grow(WB, uB); grow(WA, uA); grow(WC, uC);
-  if (t > 0.2 && t < 1.95) { PLIERS.visible = true; const cur = t < 1.08 ? WB : WA; const u = t < 1.08 ? uB : uA; const p = W2(FK).clone(); const lp = cur.userData.curve.getPointAt(Math.max(0.001, Math.min(1, u))); const wp = lp.clone().applyMatrix4(FK.matrixWorld); const inK = 1 - eOut(seg(t, 0.2, 0.35)) + eIn(seg(t, 1.8, 1.95)); PLIERS.position.copy(wp).add(V(0.012 + inK * 0.15, 0.0, 0.014 + inK * 0.1)); PLIERS.rotation.set(-1.2, 0.4, 0.9); setPliers(PLIERS, 0.3 + 0.3 * Math.abs(Math.sin(t * 9))); }
-  if (t > 1.65 && t < 2.25) { CUTTER.visible = true; const wp = V(-0.17, 0, 0).applyMatrix4(FK.matrixWorld); const inK = 1 - eOut(seg(t, 1.65, 1.82)) + eIn(seg(t, 2.05, 2.25)); CUTTER.position.copy(wp).add(V(0.01 + inK * 0.12, 0.0, 0.02 + inK * 0.1)); CUTTER.rotation.set(-1.3, -0.6, 1.6); setPliers(CUTTER, t < 1.92 ? 0.8 : 0.05 + 0.7 * seg(t, 2.0, 2.1)); }
-  // Holzstiel fliegt ein, Draht wickelt sich rum
-  HANDLE.visible = t >= 2.1; HANDLE.position.copy(fly(t, 2.1, 2.6, V(-0.35, 0.12, 0.15), V(0, 0, 0), 0.8, 0.02)); HANDLE.rotation.set((1 - eBk(seg(t, 2.1, 2.6))) * 2.5, 0, 0);
-  if (t > 2.45 && t < 4.0) { PLIERS.visible = true; const lp = WC.userData.curve.getPointAt(Math.max(0.001, uC)); const wp = lp.clone().applyMatrix4(FK.matrixWorld); const inK = 1 - eOut(seg(t, 2.45, 2.65)) + eIn(seg(t, 3.8, 4.0)); PLIERS.position.copy(wp).add(V(0.016 + inK * 0.15, 0, 0.014 + inK * 0.1)); PLIERS.rotation.set(-1.2, 0.2, 1.1 + uC * 0.3); setPliers(PLIERS, 0.2 + 0.25 * Math.abs(Math.sin(t * 11))); }
-  // Brot wird aufgespießt (entlang der Zinken)
-  BR1.visible = t >= 4.1; BR1.position.copy(fly(t, 4.1, 5.3, V(0.32, 0.42, 0.05), V(0, 0.30, 0), 0.6, 0.02)); BR1.quaternion.copy(E(0, Math.PI / 2, 0));
+  stage1a(t); if (t >= 4.45 && t < 16.4) { FK.updateWorldMatrix(true, false); BR1.visible = true; BR1.position.copy(V(brX1(t), 0, 0).applyMatrix4(FK.matrixWorld)); BR1.quaternion.copy(FK.quaternion).multiply(E(0, Math.PI / 2, 0)); }
+}
+const brX1 = t => lerp(0.42, 0.065, eOut(seg(t, 4.45, 5.3)));
+function stage1a(t) {
+  FK.visible = true; const rot = eIO(seg(t, 3.95, 4.45)); FK.position.copy(V(0, 0.42, 0).lerp(FKP, rot)); FK.rotation.set(0, 0, Math.PI / 2 * (1 - rot)); FK.updateWorldMatrix(true, true);
+  // Draht kommt aus der Rolle: Rolle fährt an der wachsenden Spitze entlang, Zange biegt an den drei Knickstellen
+  const DRAW = [0.2, 1.8]; const uH = eIO(seg(t, DRAW[0], DRAW[1])); grow(WH, uH); const uC = eIO(seg(t, 2.6, 3.7)); grow(WC, uC);
+  FK.updateWorldMatrix(true, false); const toW = p => p.clone().applyMatrix4(FK.matrixWorld); const dirW = d => d.clone().applyQuaternion(FK.quaternion);
+  const tAt = u => { let a = DRAW[0], b = DRAW[1]; for (let i = 0; i < 30; i++) { const m = (a + b) / 2; if (eIO(seg(m, DRAW[0], DRAW[1])) < u) a = m; else b = m; } return (a + b) / 2; };
+  const spoolOn = (curve, u) => { const uu = Math.max(0.0005, Math.min(0.9995, u)); const lp = curve.getPointAt(uu); const tip = toW(lp); const tg = dirW(curve.getTangentAt(uu)).normalize(); tip.add(tg.multiplyScalar(0.026)); if (curve === WC.userData.curve) tip.add(dirW(V(0, lp.y, lp.z).normalize()).multiplyScalar(0.03)); return tip; };
+  if (t < 4.25) { SPOOL.visible = true; let sp; const startP = spoolOn(HP, 0), endP = spoolOn(HP, 1), wrapS = spoolOn(WC.userData.curve, 0), wrapE = spoolOn(WC.userData.curve, 1);
+    if (t < DRAW[0]) sp = fly(t, -0.3, DRAW[0], startP.clone().add(V(0.35, 0.25, -0.1)), startP, 0.6, 0.03);
+    else if (t < DRAW[1]) sp = spoolOn(HP, uH);
+    else if (t < 2.6) { const u = eIO(seg(t, 2.0, 2.55)); sp = endP.clone().lerp(wrapS, u).add(V(0, 0, 0.06 * Math.sin(u * Math.PI))); }
+    else if (t < 3.7) sp = spoolOn(WC.userData.curve, uC);
+    else sp = wrapE.clone().add(V(0.4, -0.1, 0.2).multiplyScalar(eIn(seg(t, 3.85, 4.25))));
+    SPOOL.position.copy(sp); const arc = uH * 0.53 + uC * 0.5; SPOOL.rotation.set(0, 0, Math.PI / 2); SPOOL.rotateY(-arc / 0.017); }
+  // Zange: fliegt ein, biegt nacheinander an den drei Knicken (ohne Sprünge), fliegt raus
+  if (t > 0.05 && t < 2.2) { PLIERS.visible = true; PLIERS.rotation.set(-1.25, 0.35, 0.95); const tb = BENDS.map(tAt); const P = BENDS.map(u => toW(HP.getPointAt(u)));
+    const jaw = V(-0.03, 0, 0).applyEuler(PLIERS.rotation); const at = p => p.clone().sub(jaw).add(V(0, 0, 0.004));
+    const sq = (tt, t0) => { const a = seg(tt, t0 - 0.06, t0 + 0.04), b = seg(tt, t0 + 0.16, t0 + 0.26); return 0.35 - 0.3 * eIO(a) * (1 - eIO(b)); };
+    let pos;
+    if (t < tb[0] - 0.12) pos = fly(t, 0.05, tb[0] - 0.12, at(P[0]).add(V(0.25, 0.1, 0.2)), at(P[0]), 0.7, 0.02);
+    else if (t < tb[0] + 0.26) pos = at(P[0]);
+    else if (t < tb[1] - 0.1) pos = at(P[0]).lerp(at(P[1]), eIO(seg(t, tb[0] + 0.26, tb[1] - 0.1)));
+    else if (t < tb[1] + 0.26) pos = at(P[1]);
+    else if (t < tb[2] - 0.1) pos = at(P[1]).lerp(at(P[2]), eIO(seg(t, tb[1] + 0.26, tb[2] - 0.1)));
+    else pos = at(P[2]).add(V(0.25, 0.1, 0.2).multiplyScalar(eIn(seg(t, tb[2] + 0.3, 2.2))));
+    PLIERS.position.copy(pos); setPliers(PLIERS, Math.min(sq(t, tb[0]), sq(t, tb[1]), sq(t, tb[2]))); }
+  // Seitenschneider: knipst den Draht an der Rolle ab (Ende der Gabel, dann Ende der Wicklung)
+  const snip = (t0, p) => { if (t < t0 - 0.25 || t > t0 + 0.35) return; CUTTER.visible = true; CUTTER.rotation.set(-1.3, -0.5, 1.6); const jaw = V(-0.03, 0, 0).applyEuler(CUTTER.rotation); const inK = 1 - eOut(seg(t, t0 - 0.25, t0 - 0.05)) + eIn(seg(t, t0 + 0.15, t0 + 0.35)); CUTTER.position.copy(p).sub(jaw).add(V(0.18, 0.06, 0.15).multiplyScalar(inK)); setPliers(CUTTER, t < t0 ? 0.6 : 0.05 + 0.5 * seg(t, t0 + 0.1, t0 + 0.2)); };
+  snip(1.9, toW(HP.getPointAt(0.995))); snip(3.75, toW(WC.userData.curve.getPointAt(0.995)));
+  // Holzstiel gleitet von unten auf den Schaft, dann wird der Draht drumgewickelt
+  HANDLE.visible = t >= 2.05; HANDLE.position.set(-0.3 * (1 - eOut(seg(t, 2.05, 2.55))), 0, 0); HANDLE.rotation.set(0, 0, 0);
   // Gabel bleibt still, Brot ist bei x=0
   // Glutschale kommt von unten, Glut glimmt auf
   BOWL.visible = t >= 5.4; BOWL.position.copy(fly(t, 5.4, 6.4, V(0.0, -0.35, 0.1), V(0, 0, 0), 0.8, 0)); const glow = eOut(seg(t, 6.2, 7.2)) * (1 - eIO(seg(t, 15.0, 15.8)));
@@ -343,9 +366,9 @@ function stage1(t) {
   if (t >= 10.3 && t < 16.0) smokeAt(SMOKE, 0, 12, t, V(0, 0.25, 0), 10.3, 15.0, 0.03, 0.22, '#45454a', 0.32);
   if (t >= 6.6 && t < 14.8) for (let k = 0; k < 10; k++) { const s = SPARKS[k]; const per = 1.3; const ph = ((t - 6.6) / per + k / 10) % 1; s.visible = true; s.position.set(Math.sin(k * 2.7) * 0.08, 0.07 + ph * 0.22, Math.cos(k * 1.9) * 0.06 + Math.sin(ph * 6 + k) * 0.01); s.scale.setScalar((1 - ph) * 1.1 * glow); }
   // Griff zittert, Funken springen zum Stiel
-  if (t >= 12.9 && t < 14.9) { const k = bump(t, 12.9, 14.9); FK.position.add(V(0, Math.sin(t * 61) * 0.0025 * k, Math.sin(t * 47) * 0.002 * k)); FK.rotation.x = Math.sin(t * 53) * 0.02 * k; BR1.position.add(V(0, Math.sin(t * 61) * 0.0025 * k, Math.sin(t * 47) * 0.002 * k)); sparkBurst(t, 13.1, V(-0.2, 0.24, 0.0), 10, 0.2, 0.7, 12); }
+  if (t >= 12.9 && t < 14.9) { const k = bump(t, 12.9, 14.9); FK.position.add(V(0, Math.sin(t * 61) * 0.0025 * k, Math.sin(t * 47) * 0.002 * k)); FK.rotation.x = Math.sin(t * 53) * 0.02 * k; sparkBurst(t, 13.1, V(-0.2, 0.24, 0.0), 10, 0.2, 0.7, 12); }
   // Feuer weg: Gabel + Brot fliegen weg, Schale sinkt nach unten
-  if (t >= T.s2) { const u = eIn(seg(t, 15.2, 16.1)); FK.position.add(V(-0.6, 0.5, -0.3).multiplyScalar(u)); FK.rotation.z = u * 1.5; BR1.position.add(V(-0.6, 0.5, -0.3).multiplyScalar(u)); BOWL.position.y -= 0.6 * eIn(seg(t, 15.5, 16.4)); if (t > 16.4) { FK.visible = false; BR1.visible = false; BOWL.visible = false; } if (t < 15.6) smokeAt(SMOKE, 12, 10, t, V(0, 0.1, 0), 15.0, 15.5, 0.05, 0.35, '#8d8d92', 0.4); }
+  if (t >= T.s2) { const u = eIn(seg(t, 15.2, 16.1)); FK.position.add(V(-0.6, 0.5, -0.3).multiplyScalar(u)); FK.rotation.z = u * 1.5; BOWL.position.y -= 0.6 * eIn(seg(t, 15.5, 16.4)); if (t > 16.4) { FK.visible = false; BOWL.visible = false; } if (t < 15.6) smokeAt(SMOKE, 12, 10, t, V(0, 0.1, 0), 15.0, 15.5, 0.05, 0.35, '#8d8d92', 0.4); }
 }
 
   // Kabel (Stecker am Boden)
@@ -431,8 +454,8 @@ function stage4(t) {
 // ---------------------------------------------------------------- STUFE 5 + Payoff + Held
 const C_UP = 0.095, C_DN = 0.035;
 function carriageY(t) { let y = C_UP; if (t < 61.2) return null; y = lerp(0.03, C_UP, eIO(seg(t, 61.3, 62.0)));
-  if (t >= 64.2) y = lerp(C_UP, C_DN, eIO(seg(t, 64.2, 64.9))); if (t >= 72.25) y = lerp(C_DN, C_UP, eOut(seg(t, 72.25, 72.4)));
-  if (t >= 74.2 && t < 76.36) y = C_DN; if (t >= 76.36 && t < T.hero) y = lerp(C_DN, C_UP, eOut(seg(t, 76.36, 76.48))); return y; }
+  if (t >= 64.2) y = lerp(C_UP, C_DN, eIO(seg(t, 64.2, 64.9))); if (t >= 72.22) y = lerp(C_DN, C_UP, eOut(seg(t, 72.22, 72.37)));
+  if (t >= 74.2 && t < 76.36) y = lerp(C_UP, C_DN, eIO(seg(t, 74.3, 74.75))); if (t >= 76.36 && t < T.hero) y = lerp(C_DN, C_UP, eOut(seg(t, 76.36, 76.48))); return y; }
 function stage5(t) {
   const pay = t >= T.pay && t < T.hero;
   // zweite Heizplatte, Jumper
@@ -447,7 +470,7 @@ function stage5(t) {
   // Brot
   BR5.visible = t >= 58.15; let bp = fly(t, 58.15, 58.8, V(0, 0.45, 0), V(0, 0.105, 0), 0.5, 0); let bq = E(0, 0, 0);
   if (cy !== null) bp.y = Math.max(bp.y, cy + 0.062);
-  if (t >= 72.25 && t < 73.6) { const u = seg(t, 72.25, 73.55); const yb = C_UP + 0.062; const peak = 0.33; const yy = u < 0.45 ? lerp(C_DN + 0.062, peak, eOut(u / 0.45)) : lerp(peak, yb, eIn((u - 0.45) / 0.55)); bp.y = yy; bq = E(eIO(u) * Math.PI * 2, 0, 0); }
+  if (t >= 72.22 && t < 73.6) { const u = seg(t, 72.22, 73.55); const yb = C_UP + 0.062; const peak = 0.33; const yy = u < 0.45 ? lerp(C_DN + 0.062, peak, eOut(u / 0.45)) : lerp(peak, yb, eIn((u - 0.45) / 0.55)); bp.y = yy; bq = E(eIO(u) * Math.PI * 2, 0, 0); }
   if (t >= 76.36 && t < T.hero) { const u = seg(t, 76.36, 77.1); bp.y = cy + 0.062 + Math.sin(u * Math.PI) * 0.05; }
   BR5.position.copy(bp); BR5.quaternion.copy(bq); const bro = eIO(seg(t, 59.2, 61.0)) * 0.35 + eIO(seg(t, 65.0, 72.2)) * 0.25; setB(BR5, bro, bro);
   // Führungsstange, Schlitten, Feder, Anker
@@ -459,12 +482,12 @@ function stage5(t) {
   if (t >= 63.45) { LEVER.visible = true; LEVER.position.set(RODX + 0.008 + 0.25 * (1 - eBk(seg(t, 63.45, 63.8))), (cy || C_UP), 0); }
   screwIn(LEVER_SCREW, 63.8, 0.3, V(RODX + 0.016, (cy || C_UP) + 0.004, 0), V(0, 1, 0), 0.01, 6); if (t > 64.15) LEVER_SCREW.position.y = (cy || C_UP) + 0.004 + 0.0;
   if (t >= 63.75 && t < 64.25) { DRIVER.visible = true; const inK = 1 - eOut(seg(t, 63.75, 63.85)) + eIn(seg(t, 64.1, 64.25)); DRIVER.position.set(RODX + 0.016, (cy || C_UP) + 0.006 + inK * 0.2, 0); DRIVER.quaternion.copy(E(0, -t * 30, 0)); }
-  // Haken
-  if (t >= 64.9) { HOOK.visible = true; HOOK.position.copy(fly(t, 64.9, 65.25, HOOK_P.clone().add(V(0.1, -0.05, 0.15)), HOOK_P, 0.8, 0.02)); const eng = eBk(seg(t, 65.2, 65.45), 2); const rel = eIO(seg(t, 71.3, 71.75)) * (t < 74.0 ? 1 : 0); HOOK.rotation.set(0, 0, 0.5 * (1 - eng) - 0.55 * rel + (pay && t >= 76.2 ? -0.55 * eIO(seg(t, 76.2, 76.36)) : 0)); }
-  // Bimetall
-  if (t >= 66.6) { BIMET.visible = true; BIMET.position.copy(fly(t, 66.6, 67.0, BIMET_P.clone().add(V(0.15, 0.1, 0.1)), BIMET_P, 0.8, 0.02)); const bend = eIO(seg(t, 69.4, 71.4)) * (t < 72.6 ? 1 : 1 - eIO(seg(t, 72.6, 73.4))) + (pay ? 0.9 * seg(t, 74.2, 76.3) * (1 - seg(t, 76.4, 77.0)) : 0); BISEG.forEach((s2, i) => s2.rotation.z = i ? bend * 0.2 : 0); }
-  screwIn(BIMET_SCREW, 67.05, 0.3, BIMET_P.clone().add(V(0, 0.0045, 0.0025)), V(0, 0, 1), 0.01, 6);
-  if (t >= 67.0 && t < 67.45) { DRIVER.visible = true; const inK = 1 - eOut(seg(t, 67.0, 67.1)) + eIn(seg(t, 67.3, 67.45)); DRIVER.position.copy(BIMET_P).add(V(0, 0.0045, 0.012 + inK * 0.2)); DRIVER.quaternion.copy(qFromTo(V(0, 1, 0), V(0, 0, 1))).multiply(E(0, -t * 30, 0)); }
+  // Haken (Rastklinke): fliegt offen ein, schnappt über die Nase des Schlittens; das Bimetall drückt den unteren Arm weg
+  if (t >= 64.9) { HOOK.visible = true; HOOK.position.copy(fly(t, 64.9, 65.2, HOOK_P.clone().add(V(0.12, -0.03, 0.12)), HOOK_P, 0.8, 0.02)); const inPay = t >= 74.2 && t < 77.65; const eng = eBk(seg(t, 65.22, 65.42), 1.6); const payOpen = inPay ? 1 - eBk(seg(t, 74.75, 74.9), 1.6) : 0; HOOK.rotation.set(0, 0, -0.5 * (1 - eng) - 0.5 * payOpen + latchAt(t)); }
+  // Bimetall: Kupfer (rechts) dehnt sich stärker → Streifen biegt sich nach links gegen den Hakenarm
+  if (t >= 66.6) { BIMET.visible = true; BIMET.position.copy(fly(t, 66.6, 67.0, BIMET_P.clone().add(V(0.15, 0.1, 0.1)), BIMET_P, 0.8, 0.02)); const bend = bendAt(t); BISEG.forEach(s2 => s2.rotation.z = bend * 0.42); }
+  screwIn(BIMET_SCREW, 67.05, 0.3, BIMET_P.clone().add(V(0.002, 0.0, 0.0062)), V(0, 0, 1), 0.01, 6);
+  if (t >= 67.0 && t < 67.45) { DRIVER.visible = true; const inK = 1 - eOut(seg(t, 67.0, 67.1)) + eIn(seg(t, 67.3, 67.45)); DRIVER.position.copy(BIMET_P).add(V(0.002, 0.0, 0.0065 + inK * 0.2)); DRIVER.quaternion.copy(qFromTo(V(0, 1, 0), V(0, 0, 1))).multiply(E(0, -t * 30, 0)); }
   // Gehäuse fliegt Blech für Blech zusammen (72.35–74.1)
   if (t >= 72.35) { HOUSE.visible = true; HPARTS.forEach((o, i) => { const t0 = 72.35 + i * 0.075; o.visible = t >= t0; const u = seg(t, t0, t0 + 0.42); o.position.copy(o.userData.from.clone().lerp(o.userData.home, eBk(u, 0.9))); const rf = o.userData.rf; const k = 1 - eBk(u, 0.9); o.rotation.set(rf[0] * k + (o === DIAL ? Math.PI / 2 : 0), rf[1] * k, rf[2] * k); });
     DIAL.rotation.y = 0; }
@@ -475,14 +498,14 @@ function stage5(t) {
 function heroSpin(t) { return t >= T.hero ? (t - T.hero) * 0.35 : 0; }
 
 // ================================================================ GLOW (genanntes Teil leuchtet)
-const GLOWS = [[HANDLE, 2.3, 3.9], [PLATE, 19.6, 21.4], [PLATE, 21.5, 23.0], [CLAMPS[0], 25.0, 26.2], [CLAMPS[1], 25.0, 26.2], [GRID, 40.3, 41.6], [DOORS[0], 48.9, 49.9], [DOORS[1], 48.9, 49.9], [PLATE2, 57.4, 58.6], [CARR, 61.6, 62.6], [SPRING_G, 62.8, 63.4], [LEVER, 63.8, 64.6], [HOOK, 65.3, 66.3], [BIMET, 67.2, 68.6]];
+const GLOWS = [[HANDLE, 2.3, 3.9], [PLATE, 19.6, 21.4], [PLATE, 21.5, 23.0], [CLAMPS[0], 25.0, 26.2], [CLAMPS[1], 25.0, 26.2], [GRID, 40.3, 41.6], [DOORS[0], 48.9, 49.9], [DOORS[1], 48.9, 49.9], [PLATE2, 57.4, 58.6], [CARR, 61.6, 62.6], [SPRING_G, 62.8, 63.4], [LEVER, 63.8, 64.6], [HOOK, 65.3, 66.3], [BIMET, 67.2, 68.6], [HOOK, 71.4, 72.3], [CARR, 71.9, 72.6]];
 function glowAt(t) { const acc = new Map(); GLOWS.forEach(([g, a, b]) => { const k = Math.sin(seg(t, a, b) * Math.PI); acc.set(g, Math.max(acc.get(g) || 0, k)); }); acc.forEach((k, g) => setGlow(g, k)); }
 
 // ================================================================ KAMERA (eine durchgehende Fahrt)
 const K = (t, p, tg, f) => ({ t, p, tg, f });
 const KEYS = [
-  K(0.0, [0.20, 0.56, 0.74], [0.0, 0.44, 0], 46), K(0.9, [0.12, 0.45, 0.50], [0.0, 0.38, 0], 44), K(1.9, [-0.10, 0.40, 0.48], [0.0, 0.34, 0], 44),
-  K(2.9, [0.14, 0.27, 0.28], [0.0, 0.25, 0], 38), K(3.9, [0.22, 0.46, 0.58], [-0.03, 0.33, 0], 46), K(5.0, [0.36, 0.40, 0.42], [0.0, 0.29, 0], 42),
+  K(0.0, [0.20, 0.56, 0.74], [0.0, 0.44, 0], 46), K(0.9, [0.12, 0.47, 0.60], [0.0, 0.40, 0], 46), K(1.9, [-0.10, 0.45, 0.58], [0.0, 0.39, 0], 46),
+  K(2.9, [-0.06, 0.29, 0.34], [0.0, 0.25, 0], 40), K(3.9, [0.22, 0.46, 0.58], [-0.03, 0.33, 0], 46), K(5.0, [0.36, 0.40, 0.42], [0.0, 0.29, 0], 42),
   K(6.3, [0.34, 0.30, 0.75], [0.0, 0.17, 0], 46), K(7.6, [0.18, 0.16, 0.62], [0.0, 0.20, 0], 44), K(9.0, [-0.25, 0.22, 0.55], [0.0, 0.21, 0], 42),
   K(10.4, [0.12, 0.24, 0.38], [0.0, 0.25, 0], 38), K(12.0, [0.24, 0.34, 0.45], [-0.02, 0.26, 0], 40), K(13.3, [-0.16, 0.42, 0.40], [-0.2, 0.30, 0], 42),
   K(14.6, [-0.08, 0.62, 0.72], [-0.05, 0.25, 0], 48),
@@ -495,13 +518,13 @@ const KEYS = [
   K(39.0, [0.26, 0.06, 0.55], [0.0, 0.12, 0], 46), K(40.1, [0.34, 0.28, 0.48], [0.0, 0.10, 0], 44), K(41.0, [0.30, 0.22, 0.12], [0.07, 0.15, 0.04], 38),
   K(41.9, [0.20, 0.24, 0.45], [0.0, 0.11, 0.02], 42), K(43.5, [0.40, 0.20, 0.22], [0.0, 0.11, 0.02], 40), K(45.2, [0.10, 0.44, 0.44], [0.0, 0.18, 0.02], 44), K(46.8, [0.04, 0.22, 0.42], [0.0, 0.11, 0.02], 42),
   K(48.2, [0.34, 0.25, 0.46], [0.0, 0.10, 0], 44), K(49.4, [0.14, 0.34, 0.36], [0.0, 0.15, 0.03], 40), K(50.6, [0.46, 0.20, 0.30], [0.0, 0.08, 0], 44), K(52.2, [0.40, 0.30, -0.16], [0.0, 0.09, 0], 44),
-  K(53.3, [0.30, 0.25, 0.40], [0.0, 0.10, 0], 42), K(54.35, [0.31, 0.26, 0.42], [0.70, 0.22, 0.05], 46), K(54.8, [0.31, 0.26, 0.42], [0.72, 0.22, 0.06], 46), K(55.75, [0.16, 0.22, 0.34], [0.0, 0.12, 0], 40), K(56.4, [0.18, 0.24, 0.38], [0.0, 0.12, 0], 42),
+  K(53.3, [0.30, 0.25, 0.40], [0.0, 0.10, 0], 42), K(54.6, [0.20, 0.22, 0.36], [0.0, 0.11, 0.03], 40), K(55.75, [0.12, 0.19, 0.29], [0.0, 0.11, 0.035], 38), K(56.4, [0.18, 0.24, 0.38], [0.0, 0.12, 0], 42),
   K(57.3, [0.30, 0.55, 0.60], [0.0, 0.12, 0], 48), K(58.6, [0.25, 0.30, 0.40], [0.0, 0.12, 0], 42), K(60.2, [-0.20, 0.25, 0.38], [0.0, 0.11, 0], 42),
   K(61.6, [0.30, 0.05, 0.36], [0.06, 0.07, 0], 42), K(62.8, [0.32, 0.22, 0.22], [0.1, 0.14, 0], 38), K(64.0, [0.40, 0.18, 0.18], [0.13, 0.08, 0], 38),
-  K(65.4, [0.24, 0.06, 0.19], [0.115, 0.035, 0.02], 34), K(66.8, [0.28, 0.08, 0.20], [0.135, 0.04, 0.02], 34), K(69.0, [0.22, 0.11, 0.24], [0.13, 0.045, 0.02], 34), K(71.0, [0.20, 0.07, 0.20], [0.125, 0.04, 0.02], 32),
-  K(72.2, [0.34, 0.12, 0.45], [0.05, 0.12, 0], 42), K(73.0, [0.34, 0.30, 0.60], [0.0, 0.22, 0], 46), K(73.9, [0.40, 0.34, 0.70], [0.02, 0.12, 0], 46),
-  Object.assign(K(74.2, [-0.06, 0.50, 0.75], [0.05, 0.12, -0.05], 54), { pay: 1 }), Object.assign(K(75.5, [0.04, 0.50, 0.74], [0.15, 0.14, -0.1], 54), { pay: 1 }), Object.assign(K(76.6, [-0.04, 0.47, 0.70], [0.04, 0.13, 0], 52), { pay: 1 }), Object.assign(K(77.5, [-0.03, 0.46, 0.68], [0.04, 0.13, 0], 52), { pay: 1 }),
-  K(77.65, [0.60, 0.36, 0.86], [0.03, 0.11, 0], 42), K(79.6, [0.32, 0.31, 0.86], [0.03, 0.11, 0], 40), K(81.8, [0.12, 0.28, 0.80], [0.03, 0.11, 0], 40),
+  K(65.4, [0.24, 0.06, 0.19], [0.115, 0.035, 0.02], 34), K(66.8, [0.28, 0.08, 0.20], [0.135, 0.04, 0.02], 34), K(69.0, [0.22, 0.11, 0.24], [0.13, 0.045, 0.02], 34), K(71.0, [0.18, 0.06, 0.20], [0.127, 0.042, 0.018], 32), K(71.9, [0.17, 0.065, 0.21], [0.125, 0.048, 0.018], 32),
+  K(72.6, [0.34, 0.14, 0.48], [0.05, 0.13, 0], 42), K(73.2, [0.34, 0.30, 0.62], [0.0, 0.21, 0], 46), K(73.9, [0.40, 0.34, 0.72], [0.02, 0.12, 0], 46),
+  K(74.9, [-0.10, 0.55, 0.90], [0.08, 0.12, -0.06], 54), K(75.8, [0.02, 0.55, 0.88], [0.16, 0.14, -0.1], 54), K(76.7, [-0.04, 0.52, 0.82], [0.04, 0.13, 0], 52), K(77.35, [-0.03, 0.50, 0.80], [0.04, 0.13, 0], 52),
+  K(78.4, [0.55, 0.36, 0.86], [0.03, 0.11, 0], 42), K(80.0, [0.32, 0.31, 0.86], [0.03, 0.11, 0], 40), K(81.8, [0.12, 0.28, 0.80], [0.03, 0.11, 0], 40),
 ];
 function mono(xs, ys) { const n = xs.length, d = [], m = new Array(n).fill(0); for (let i = 0; i < n - 1; i++) d.push((ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]));
   for (let i = 1; i < n - 1; i++) { if (d[i - 1] * d[i] <= 0) m[i] = 0; else { const w1 = 2 * (xs[i + 1] - xs[i]) + (xs[i] - xs[i - 1]), w2 = (xs[i + 1] - xs[i]) + 2 * (xs[i] - xs[i - 1]); m[i] = (w1 + w2) / (w1 / d[i - 1] + w2 / d[i]); } }
@@ -511,12 +534,12 @@ function buildCam(keys) { const CH = { t: [], tx: [], ty: [], tz: [], ld: [], az
     CH.t.push(k.t); CH.tx.push(G.x); CH.ty.push(G.y); CH.tz.push(G.z); CH.ld.push(Math.log(dd)); CH.az.push(az); CH.el.push(Math.asin(dv.y / dd)); CH.fov.push(k.f); });
   const F = {}; ['tx', 'ty', 'tz', 'ld', 'az', 'el', 'fov'].forEach(c => F[c] = mono(CH.t, CH[c]));
   return t => { const G = V(F.tx(t), F.ty(t), F.tz(t)); const dd = Math.exp(F.ld(t)), az = F.az(t), el = F.el(t); return { pos: G.clone().add(V(Math.cos(az) * Math.cos(el) * dd, Math.sin(el) * dd, Math.sin(az) * Math.cos(el) * dd)), tg: G, fov: F.fov(t) }; }; }
-const CAM_MAIN = buildCam(KEYS.filter(k => !k.pay && k.t < T.pay)), CAM_PAY = buildCam(KEYS.filter(k => k.pay)), CAM_HERO = buildCam(KEYS.filter(k => k.t >= T.hero));
-function camRaw(t) { let c; if (t < T.pay) c = CAM_MAIN(t); else if (t < T.hero) c = CAM_PAY(t); else c = CAM_HERO(t);
+const CAM_ALL = buildCam(KEYS);
+function camRaw(t) { const c = CAM_ALL(t);
   const pos = c.pos.clone(); pos.x += Math.sin(t * 0.9) * 0.002; pos.y += Math.sin(t * 1.3 + 1) * 0.0015; if (t >= T.pay && t < T.hero) pos.y += Math.sin(t * 3.0) * 0.002; if (pos.y < 0.02) pos.y = 0.02;
   return { pos, tg: c.tg, fov: c.fov }; }
 const GW = []; for (let k = -6; k <= 6; k++) GW.push([k * 0.06, Math.exp(-0.5 * Math.pow(k * 0.06 / 0.16, 2))]);
-function camAt(t) { const P = V(0, 0, 0), Tg = V(0, 0, 0); let f = 0, ws = 0; const zone = t < T.pay ? 0 : t < T.hero ? 1 : 2; const lo = [0, T.pay, T.hero][zone], hi = [T.pay - 0.001, T.hero - 0.001, window.DURATION][zone];
+function camAt(t) { const P = V(0, 0, 0), Tg = V(0, 0, 0); let f = 0, ws = 0; const lo = 0, hi = window.DURATION;
   for (const [dt, w] of GW) { const tt = Math.min(hi, Math.max(lo, t + dt)); const c = camRaw(tt); P.addScaledVector(c.pos, w); Tg.addScaledVector(c.tg, w); f += c.fov * w; ws += w; }
   return { pos: P.multiplyScalar(1 / ws).toArray(), t: Tg.multiplyScalar(1 / ws).toArray(), fov: f / ws }; }
 
@@ -545,38 +568,50 @@ function overlay(t) {
     if (t >= 31.84 && t < 33.0) { const k = eBk(seg(t, 31.84, 32.0), 2); g.save(); g.translate(w / 2, 1350); g.rotate(-0.12); g.scale(1.6 - 0.6 * k, 1.6 - 0.6 * k); g.globalAlpha = Math.min(1, k * 1.5) * (1 - seg(t, 32.7, 33.0)); txt(g, 'KNACK!', 0, 0, 120, '#ff5a3c'); g.restore(); }
     if (t >= 36.1 && t < 38.4) { const a = seg(t, 36.1, 36.4) * (1 - seg(t, 38.1, 38.4)); clockOv(g, w - 190, 300, 80, (t - 36.1) * 40, a, 'JAHRE'); }
     if (t >= 46.88 && t < 47.75) { const k = eBk(seg(t, 46.88, 47.05), 2); g.save(); g.globalAlpha = 0.35 * bump(t, 46.88, 47.6); g.fillStyle = '#ff3a1a'; g.fillRect(0, 0, w, h); g.restore(); g.save(); g.translate(w / 2, 1350); g.rotate(0.1); g.scale(1.6 - 0.6 * k, 1.6 - 0.6 * k); g.globalAlpha = Math.min(1, k * 1.5) * (1 - seg(t, 47.5, 47.75)); txt(g, 'AUTSCH!', 0, 0, 120, '#ffd21a'); g.restore(); }
+    if (t >= 53.8 && t < 56.6) { const a = seg(t, 53.8, 54.1) * (1 - seg(t, 56.3, 56.6)); clockOv(g, w - 190, 300, 80, (t - 53.8) * 30, a, 'KURZ WEG'); }
     if (t >= 41.8 && t < 44.0) { const a = seg(t, 41.8, 42.1) * (1 - seg(t, 43.7, 44.0)); pill(g, w / 2, 1450, 'NUR EINE SEITE', a, '#ffd21a', 56); }
     if (t >= 59.0 && t < 61.0) { const a = seg(t, 59.0, 59.3) * (1 - seg(t, 60.7, 61.0)); pill(g, w / 2, 1450, 'BEIDE SEITEN', a, '#ffd21a', 56); }
     if (t >= 65.4 && t < 66.4) { const a = seg(t, 65.4, 65.5) * (1 - seg(t, 66.1, 66.4)); pill(g, w / 2, 520, 'KLICK', a, '#ffffff', 64); }
+    if (t >= 72.15 && t < 72.9) { const a = seg(t, 72.15, 72.25) * (1 - seg(t, 72.6, 72.9)); const P = proj(V(RODX, 0.12, 0), w, h); g.save(); g.globalAlpha = a; arrow(g, P[0] + 90, P[1] + 120, P[0] + 90, P[1] - 140, '#ffd21a', 16); g.restore(); }
     if (t >= 67.3 && t < 69.2) { const a = seg(t, 67.3, 67.6) * (1 - seg(t, 68.9, 69.2)); pill(g, w / 2, 520, 'BIMETALL', a, '#ffd21a', 62); }
     if (t >= 68.6 && t < 71.4) { const a = seg(t, 68.6, 68.9) * (1 - seg(t, 71.1, 71.4)); heatArrows(g, proj(BIMET_P.clone().add(V(0, 0.03, 0)), w, h).map((v, i) => i ? v : v + 40), a, t, 2, 110, '#ff8a2a', -1); }
     // Lichtblitz (Übergang Payoff hin und zurück)
-    const fl = Math.max(Math.sin(seg(t, T.pay - 0.45, T.pay + 0.45) * Math.PI), Math.sin(seg(t, T.hero - 0.45, T.hero + 0.45) * Math.PI));
+    const fl = 0;
     if (fl > 0) { const gr = g.createRadialGradient(w / 2, h * 0.45, 10, w / 2, h * 0.45, h * 0.9); gr.addColorStop(0, `rgba(255,252,236,${fl})`); gr.addColorStop(1, `rgba(255,246,214,${fl * 0.85})`); g.fillStyle = gr; g.fillRect(0, 0, w, h); }
   };
 }
 
 // ================================================================ PRO FRAME
+// Welt: 0 = Cyan-Studio, 1 = Küche. Übergang = Überblendung zweier Renders mit identischer Kamera (Toaster bleibt stehen, nur die Welt wechselt)
+const KBG = new THREE.Color('#f2e6cf');
+function setWorld(k) { const kit = k > 0.5; if (curT > 77.35) { const v = kit; PLUG.visible = v; CAB.forEach(c => c.visible = v); } KITCHEN.visible = kit; scene.background = kit ? KBG : BG; ground.visible = !kit;
+  key.intensity = kit ? 0 : 22; rim.intensity = kit ? 0 : 22; fill.intensity = kit ? 0 : 0.4; hemi.intensity = kit ? 0 : 0.45;
+  sunK.intensity = kit ? 2.2 : 0; kHemi.intensity = kit ? 0.8 : 0; scene.environmentIntensity = kit ? 0.5 : 0.32; bokeh.uniforms.aperture.value = kit ? 0.0012 : 0.0035; }
+const worldMix = t => t < 73.95 ? 0 : t < 74.85 ? sm(seg(t, 73.95, 74.85)) : t < 77.35 ? 1 : 1 - sm(seg(t, 77.35, 78.25));
 window.frameCfg = t => {
   apply(t);
   glowAt(t);
-  const pay = t >= T.pay && t < T.hero, hero = t >= T.hero;
-  // Payoff/Held: Kabel, Stecker, Jumper weg (Gehäuse zu)
-  if (t >= T.pay) { PLUG.visible = false; CAB.forEach(c => c.visible = false); }
-  if (t >= T.hero || pay) { [HOUSE, BR5, CARR, LEVER, PLATE, PLATE2, HOOK, BIMET, GUIDE, ANCHOR].forEach(o => o.visible = true); }
-  // Heldendrehung: ganzes Gerät dreht sich (Gruppe simuliert über Wurzel-Rotation)
-  const spin = heroSpin(t); ROOTSPIN.rotation.y = spin;
-  KITCHEN.visible = pay; scene.background = pay ? null : BG; if (pay) scene.background = new THREE.Color('#f2e6cf');
-  ground.visible = !pay;
+  const kitT = t >= 73.95 && t < 78.25;
+  if (t >= T.pay) { [HOUSE, BR5, CARR, LEVER, PLATE, PLATE2, HOOK, BIMET, GUIDE, ANCHOR].forEach(o => o.visible = true); }
+  ROOTSPIN.rotation.y = heroSpin(t);
   const cam = camAt(t); const tg = V(...cam.t);
-  key.intensity = pay ? 0 : 22; rim.intensity = pay ? 0 : 22; fill.intensity = pay ? 0 : 0.4; hemi.intensity = pay ? 0 : 0.45;
   key.position.copy(tg).add(V(-0.9, 1.3, 1.2)); key.target.position.copy(tg); rim.position.copy(tg).add(V(1.1, 0.8, -1.1)); rim.target.position.copy(tg); fill.position.copy(tg).add(V(1, 0.8, 1.5)); fill.target.position.copy(tg);
-  sunK.intensity = pay ? 2.2 : 0; kHemi.intensity = pay ? 0.8 : 0; scene.environmentIntensity = pay ? 0.5 : 0.32; sunK.position.set(-1.4, 1.6, -0.9); sunK.target.position.set(0, 0, 0);
-  if (pay) { const pour = seg(t, 74.4, 76.0); STREAM.visible = t > 74.45 && t < 76.0; const top = 0.3 - 0.0, bot = 0.0165 + 0.004 + 0.05 * pour; STREAM.scale.y = Math.max(0.001, top - bot - 0.02); STREAM.position.y = (top - 0.02 + bot) / 2; COFFEE_LIQ.scale.y = Math.max(0.001, 0.05 * pour + 0.002); COFFEE_LIQ.position.y = 0.006 + COFFEE_LIQ.scale.y / 2;
-    STEAM.forEach((s, i) => { const ph = ((t - 74.2) * 0.45 + i / STEAM.length) % 1; s.position.copy(W2(CUP, Math.sin(i * 2.1) * 0.01, 0.07 + ph * 0.16, Math.cos(i * 1.3) * 0.01 + Math.sin(ph * 5 + i) * 0.01)); s.scale.setScalar(0.03 * (0.6 + ph * 2)); s.material.opacity = 0.3 * Math.sin(ph * Math.PI) * seg(t, 74.6, 75.4); }); }
-  bokeh.uniforms.focus.value = V(...cam.pos).distanceTo(tg); bokeh.uniforms.aperture.value = pay ? 0.0012 : 0.0035;
-  return { pos: cam.pos, t: cam.t, fov: cam.fov, overlay: overlay(t) };
+  sunK.position.set(-1.4, 1.6, -0.9); sunK.target.position.set(0, 0, 0);
+  if (kitT) { const pour = seg(t, 74.9, 76.4); STREAM.visible = t > 74.95 && t < 76.4; const top = 0.3, bot = 0.0165 + 0.004 + 0.05 * pour; STREAM.scale.y = Math.max(0.001, top - bot - 0.02); STREAM.position.y = (top - 0.02 + bot) / 2; COFFEE_LIQ.scale.y = Math.max(0.001, 0.05 * pour + 0.002); COFFEE_LIQ.position.y = 0.006 + COFFEE_LIQ.scale.y / 2;
+    STEAM.forEach((s, i) => { const ph = ((t - 74.2) * 0.45 + i / STEAM.length) % 1; s.position.copy(W2(CUP, Math.sin(i * 2.1) * 0.01, 0.07 + ph * 0.16, Math.cos(i * 1.3) * 0.01 + Math.sin(ph * 5 + i) * 0.01)); s.scale.setScalar(0.03 * (0.6 + ph * 2)); s.material.opacity = 0.3 * Math.sin(ph * Math.PI) * seg(t, 75.0, 75.8); }); }
+  bokeh.uniforms.focus.value = V(...cam.pos).distanceTo(tg);
+  const m = worldMix(t); setWorld(m);
+  return { pos: cam.pos, t: cam.t, fov: cam.fov, overlay: overlay(t), mix: m };
 };
+// eigenes renderAt mit Welt-Überblendung
+{ const W = 1080, H = 1920; const oA = document.createElement('canvas'); oA.width = W; oA.height = H; const gA = oA.getContext('2d'); const oB = document.createElement('canvas'); oB.width = W; oB.height = H; const gB = oB.getContext('2d');
+  const draw = (k, ctx) => { setWorld(k); scene.updateMatrixWorld(true); composer.render(); ctx.filter = window.GRADE || 'none'; ctx.globalAlpha = 1; ctx.drawImage(renderer.domElement, 0, 0); ctx.filter = 'none'; };
+  window.renderAt = (cfg) => { camera.fov = cfg.fov || 50; camera.updateProjectionMatrix(); camera.position.fromArray(cfg.pos); camera.up.set(0, 1, 0); camera.lookAt(new THREE.Vector3(...cfg.t));
+    const m = cfg.mix || 0;
+    if (m <= 0.002) draw(0, gA); else if (m >= 0.998) draw(1, gA);
+    else { draw(0, gA); draw(1, gB); gA.globalAlpha = m; gA.drawImage(oB, 0, 0); gA.globalAlpha = 1; setWorld(m); }
+    if (cfg.overlay) cfg.overlay(gA, W, H);
+    return oA.toDataURL('image/jpeg', 0.92); }; }
 // Wurzel für die Heldendrehung: alle Toaster-Teile hängen am ROOTSPIN
 const ROOTSPIN = grp(); [PLATE, PLATE2, BR5, GUIDE, CARR, SPRING, ANCHOR, LEVER, LEVER_SCREW, HOOK, BIMET, BIMET_SCREW, HOUSE, JUMP].forEach(o => ROOTSPIN.attach(o));
 window.CAMDBG = camAt;
