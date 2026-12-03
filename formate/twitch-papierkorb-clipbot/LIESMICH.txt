@@ -1,0 +1,20 @@
+CLIPBOT - Kurzanleitung
+
+HINTERGRUND-MODUS (empfohlen):
+  Einmal waechter_einrichten.bat doppelklicken. Danach laeuft der Clipbot
+  unsichtbar im Hintergrund und startet automatisch mit Windows.
+  Claude schickt ihm Auftraege ueber die Datei auftrag.txt - dein Bildschirm
+  wird dafuer nicht benutzt. Einfach Claude sagen: "mach 14 Videos".
+  Was er gerade macht, steht in status.txt. Beenden: waechter_stoppen.bat
+
+Auftraege (eine Zeile in auftrag.txt, falls du es selbst machen willst):
+  vorbereiten 14   -> 14 Clips laden, Untertitel, Schnitt
+  rendern          -> vorbereitete Clips fertig machen (Hooks aus warteschlange\hooks.json)
+  automatisch 2    -> 2 Videos komplett ohne Claude (Hook = Twitch-Titel)
+
+OHNE HINTERGRUND-MODUS:
+  start.bat (2 Videos), 14_videos.bat (14 Videos), vorbereiten_14.bat + rendern.bat
+
+Musik: Ordner "musik" (verstoerend = No I'm Not a Human, lustig = Ts Pmo, ruhig = Gymnopedie)
+Zu jedem Video gibt es eine .txt mit Titel und Beschreibung zum Kopieren.
+Streamer aendern: streamer.txt. Einstellungen: oben in clipbot.py.

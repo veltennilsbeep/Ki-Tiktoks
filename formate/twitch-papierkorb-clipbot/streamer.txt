@@ -1,0 +1,32 @@
+# Twitch-Namen (so wie in der Adresse twitch.tv/NAME), einer pro Zeile.
+# Alles hinter # wird ignoriert. Falsche Namen meldet das Skript beim Start.
+trymacs
+papaplatte
+eligella
+noreax
+letshugotv
+castcrafter
+montanablack88
+knossi
+handofblood
+revedtv
+stegi
+rewinside
+zarbex
+mckytv
+unsympathischtv
+rumathra
+sidneyeweka
+eliasn97
+gronkh
+inscope21
+bastighg
+tolkin
+dhalucard
+xrohat
+wichtiger
+abugoku9999
+trilluxe
+staiy
+shurjoka
+filow
