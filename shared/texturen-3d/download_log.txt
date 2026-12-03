@@ -1,0 +1,21 @@
+﻿OK     textur leaves_forest_ground
+OK     textur forest_ground_04
+OK     textur rocks_ground_02
+OK     textur aerial_grass_rock
+OK     textur coast_sand_rocks_02
+OK     textur bark_platanus
+OK     textur japanese_camphor_bark
+OK     textur rusty_metal_02
+FEHLT  fabric_pattern_07 Diffuse
+OK     textur fabric_pattern_07
+OK     textur rubber_tiles
+OK     textur brown_planks_03
+FEHLER textur painted_metal_02 : Der Remoteserver hat einen Fehler zurückgegeben: (404) Nicht gefunden.
+OK     modell dead_tree_trunk
+OK     modell tree_stump_01
+OK     modell fern_02
+OK     modell rock_moss_set_01
+OK     modell shrub_01
+OK     hdri brown_photostudio_02
+OK     npm three 0.187.0
+OK     npm n8ao 2.1.0
