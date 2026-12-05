@@ -25,10 +25,9 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 ## Feste Entscheidung von Nils (05.12.2026) – gilt dauerhaft
 - **„Wie überlebst du?“-Videos werden NIE wieder produziert.** Kamen schlecht an, Nils findet sie selbst nicht gut. Skills wie-ueberlebst-du-format/-video nicht mehr verwenden, keine neuen Folgen, keine Themenvorschläge dafür.
 - Der Kanal (Metricool-Brand 8268711, TikTok @ueberlebens_quiz, YouTube „Wie überlebst du“) wird umbenannt und ist jetzt **Testkanal für ein Erfindungs-/„Wie funktioniert das?“-Format**. Vorbild-Daten: das Toaster-Video („Wir erfinden den Toaster nach“, 03.12.) lief auf dem Kanal okay (265 TikTok-Views, 22 Likes, 3 Shares – besser interagiert als die Überlebens-Videos).
-- Testphase: **zwei Stile parallel** testen, dann nach Zahlen entscheiden (oder ganz neu orientieren):
-  1. Stil nach Nils’ Instagram-Beispielen (instagram.com/p/DgNncIuxUZg, /p/DeoeR6dAacz, /p/Dgd3pwvysUe – aus der Cloud nicht abrufbar, Beschreibung von Nils nötig).
-  2. Zack-D.-Films-Stil (3D-Erklärclips mit blauem Hintergrund).
-- Konzept ist noch offen – bis Nils es festlegt, für diesen Kanal nichts automatisch produzieren.
+- **Entscheidung 05.12. (später am Tag):** Der Kanal macht **nur noch Erfindungen im Toaster-Stil** („Zack-D.-Films-Stil“ = blauer/Cyan-Hintergrund, Format `erfindungen`, Skills erfindungen-skript/-video). Täglich 1 Video, fertig bis 14 Uhr, Nils schaut bis 18 Uhr drüber, ohne Einwand wird um 18 Uhr für TikTok + YouTube eingeplant.
+- Den Stil aus Nils’ Beispielvideos (EngineeredWithin, „How does a drill work“: Pixel-Art-3D, Schnitt auf den Beat, ohne Stimme; Instagram /p/DgNncIuxUZg, /p/DeoeR6dAacz, /p/Dgd3pwvysUe) nutzt Nils evtl. später auf einem anderen Kanal – nicht hier.
+- Jedes Video soll besser werden als das vorige (Zahlen im Lernlog `formate/erfindungen/LERNLOG.md`).
 
 ## Regeln
 - Neue Folge = neuer Ordner `formate/<format>/folgen/<name>/`. Als Vorlage die neueste Folge desselben Formats kopieren.

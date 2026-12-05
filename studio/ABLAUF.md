@@ -14,8 +14,9 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 | Format-Ordner | Videos/Tag | Metricool-Brand | Netzwerke | Skills |
 |---|---|---|---|---|
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
+| erfindungen | 1 | 8268711 (Kanal ehem. „Wie überlebst du“, wird umbenannt) | tiktok, youtube | erfindungen-skript, erfindungen-video |
 
-Pausiert: 8268711 (ehem. wieueberlebstdu) – „Wie überlebst du?“ eingestellt (05.12.), wird Erfindungs-Testkanal mit 2 Stilen, Konzept folgt (siehe CLAUDE.md). Bis dahin keine Produktion.
+Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube), 8579241 Ronblox (nur tiktok).
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)

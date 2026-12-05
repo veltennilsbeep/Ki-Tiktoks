@@ -1,0 +1,18 @@
+# Lernlog: erfindungen (Kanal Brand 8268711, TikTok @ueberlebens_quiz + YouTube)
+
+## Zahlen pro Video
+| Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
+|---|---|---|---|---|---|---|
+| 03.12. | #08 Toaster (82 s) | TikTok | 265 | noch nicht da | noch nicht da | 22 Likes, 3 Shares, 0 Kommentare (Stand 05.12.) |
+| 03.12. | #08 Toaster (82 s) | YouTube | ? | 49 s von 82 s (60 %) | 66,7 % weitergeschaut | Zahlen von Nils (YouTube Studio) |
+
+## Erkenntnisse
+- 05.12. (Nils): Toaster „ganz okay“ – Weiterschau 66,7 % (Ziel ≥ 70 %), Ø 49 s von 1:22 (60 %, Ziel ≥ 80 %). Mehr geht, aber Richtung stimmt.
+- Hebel für #09: kürzer (66 s statt 82 s), Stufen knapper, Witz-Einblendungen, neuer Payoff-Ort.
+
+## Nils’ Feedback
+- 05.12.: Kanal bleibt bei Erfindungen im blauen Toaster-Stil. Von Video zu Video verbessern, Variation reinbringen.
+
+## Skill-Vorschläge (noch nicht gespeichert)
+- erfindungen-video: Zack-Bühne liegt in `shared/pipeline-erfindungen/` (render_video.mjs nutzt /opt/pw-browsers, `npm i three@0.170 playwright-core` in /tmp/work/scene). Kamera-Abstände im Hochformat: ganzes Objekt (~0,2 m) braucht ~0,5–0,7 m Abstand bei fov 42–46.
+- erfindungen-video: `glowify()` klont Materialien – Teile, deren Material pro Frame geändert wird (Hitze, Röntgen), mit `userData.noGlow = true` markieren.
