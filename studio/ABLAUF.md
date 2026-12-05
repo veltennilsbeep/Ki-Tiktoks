@@ -13,9 +13,9 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 ## Aktive Formate (hier ändern, um hochzufahren)
 | Format-Ordner | Videos/Tag | Metricool-Brand | Netzwerke | Skills |
 |---|---|---|---|---|
-| wie-ueberlebst-du | 1 | 8268711 (wieueberlebstdu) | tiktok, youtube | wie-ueberlebst-du-format, wie-ueberlebst-du-video |
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
 
+Pausiert: 8268711 (ehem. wieueberlebstdu) – „Wie überlebst du?“ eingestellt (05.12.), wird Erfindungs-Testkanal mit 2 Stilen, Konzept folgt (siehe CLAUDE.md). Bis dahin keine Produktion.
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube), 8579241 Ronblox (nur tiktok).
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)

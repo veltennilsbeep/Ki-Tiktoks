@@ -13,7 +13,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 
 | Ordner | Format | Skills |
 |---|---|---|
-| wie-ueberlebst-du | „Wie überlebst du?“ | wie-ueberlebst-du-format, wie-ueberlebst-du-video |
+| wie-ueberlebst-du | **eingestellt** (Kanal wird zum Erfindungs-/„Wie funktioniert das?“-Kanal, siehe unten) | – (alte Skills nicht mehr benutzen) |
 | backrooms | Backrooms (Fahrstuhl) | backrooms-skript, backrooms-format, backrooms-fahrstuhl |
 | in-dieser-stadt | „In dieser Stadt“ + „Meine Schule liegt …“ (Roblox) | in-dieser-stadt-*, roblox-schule-* |
 | tier-doku | Tier-Doku | tier-doku-skript, tier-doku-video |
@@ -21,6 +21,14 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 | erfindungen | Erfindungen bauen | erfindungen-skript, erfindungen-video |
 | raum-design | Raum Design | raumdesign-skript, raumdesign-video |
 | twitch-papierkorb-clipbot | Twitch-Clips → Shorts (läuft lokal auf Nils’ PC) | twitch-papierkorb-clips |
+
+## Feste Entscheidung von Nils (05.12.2026) – gilt dauerhaft
+- **„Wie überlebst du?“-Videos werden NIE wieder produziert.** Kamen schlecht an, Nils findet sie selbst nicht gut. Skills wie-ueberlebst-du-format/-video nicht mehr verwenden, keine neuen Folgen, keine Themenvorschläge dafür.
+- Der Kanal (Metricool-Brand 8268711, TikTok @ueberlebens_quiz, YouTube „Wie überlebst du“) wird umbenannt und ist jetzt **Testkanal für ein Erfindungs-/„Wie funktioniert das?“-Format**. Vorbild-Daten: das Toaster-Video („Wir erfinden den Toaster nach“, 03.12.) lief auf dem Kanal okay (265 TikTok-Views, 22 Likes, 3 Shares – besser interagiert als die Überlebens-Videos).
+- Testphase: **zwei Stile parallel** testen, dann nach Zahlen entscheiden (oder ganz neu orientieren):
+  1. Stil nach Nils’ Instagram-Beispielen (instagram.com/p/DgNncIuxUZg, /p/DeoeR6dAacz, /p/Dgd3pwvysUe – aus der Cloud nicht abrufbar, Beschreibung von Nils nötig).
+  2. Zack-D.-Films-Stil (3D-Erklärclips mit blauem Hintergrund).
+- Konzept ist noch offen – bis Nils es festlegt, für diesen Kanal nichts automatisch produzieren.
 
 ## Regeln
 - Neue Folge = neuer Ordner `formate/<format>/folgen/<name>/`. Als Vorlage die neueste Folge desselben Formats kopieren.
