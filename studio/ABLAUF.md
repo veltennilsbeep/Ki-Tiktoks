@@ -22,7 +22,8 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 - **Ians Regel:** Haben die letzten 2 ähnlichen Videos eines Formats klar schlechte Wiedergabedauer/Weiterschau-Rate → kräftig umbauen (Hook, Thema, Tempo, Länge, Einstieg). Je näher an den Zielwerten, desto kleiner die Änderung. Viralität braucht oft mehrere gute Videos in Folge – gute Werte bei wenig Views ≠ schlecht.
 
 ## Start jedes Laufs
-1. `add_repo` für beide Repos (push), klonen (`--depth 1`), `CLAUDE.md` lesen, git user `Claude` / `noreply@anthropic.com`.
+1. Beide Repos liegen in geplanten Sitzungen meist schon unter `/home/claude/` (dann `git pull`). Sonst `add_repo` (push) und klonen. `CLAUDE.md` lesen, git user `Claude` / `noreply@anthropic.com`.
+   Artifact-Werkzeuge heißen je nach Sitzung `Artifact`/`ArtifactData` oder `mcp__claude-artifacts__*` – per ToolSearch suchen. Die Umgebung hat nur 2 CPU-Kerne: Renderzeiten großzügig planen, Testbilder klein halten.
 2. Commit-Nachrichten enden mit den Attributionszeilen aus dem System-Hinweis der Sitzung.
 3. Push immer mit `git -c push.negotiate=true push`; bei Ablehnung `git fetch --depth=20 origin main` + `git rebase origin/main` (nur eigene Commits) und erneut pushen.
 
@@ -51,7 +52,7 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 9. Dashboard aktualisieren (D), Nachricht an Ian: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
 
 ## C) Upload (18:00)
-1. Feedback lesen: `db_list` auf Collection `feedback` des Dashboards. Nur heutige Video-IDs zählen.
+1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen.
 2. Video ohne Feedback oder `passt` → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
 3. Video mit `aendern` → Ians Text umsetzen, neu rendern, beide Prüfdurchgänge, dann wie 2 einplanen (Status während der Arbeit `geaendert`). Ians Feedback ins LERNLOG; dauerhafte Regeln zusätzlich unter „Skill-Vorschläge“ ins LERNLOG schreiben (Skills kann nur ein Chat mit Ian speichern).
 4. Optional: Ist Ians PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
@@ -59,5 +60,5 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 
 ## D) Dashboard aktualisieren
 1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
-2. `get_artifact` → aktuelle Version. `publish_files` mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
+2. Artifact lesen → aktuelle Version. Veröffentlichen aus Dateien (`Artifact` bzw. `publish_files`) mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
 3. `index.html` nie ändern (Ian nutzt die Knöpfe „Passt“/„Ändern“).
