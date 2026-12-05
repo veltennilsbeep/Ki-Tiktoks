@@ -28,7 +28,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 - Soundeffekte nie mit ElevenLabs erzeugen (Skill keine-elevenlabs-sfx).
 - Vor jedem Upload mehrere Prüfdurchgänge: Standbilder ziehen und ansehen (Hook in den ersten 1–2 s, Licht, kein Flackern, Untertitel lesbar), Ton (Pegel, Sprache verständlich, Musik nicht zu laut).
 - Fertiges Video: MP4 ins öffentliche Repo `veltennilsbeep/ki-tiktoks-uploads` (`videos/<id>.mp4`), Raw-URL an Metricool. Hochladen/Planen nur über den Metricool-Connector.
-- **Tagesroutine, Dashboard, Feedback:** siehe `studio/ABLAUF.md`. Lernlog pro Format: `formate/<format>/LERNLOG.md`.
+- **Tagesroutine, Dashboard, Feedback:** siehe `studio/ABLAUF.md`. **Spricht Nils im Chat über ein Video oder Format → Abschnitt E dort.** Lernlog pro Format: `formate/<format>/LERNLOG.md`.
 
 ## Grenzen der Cloud-Umgebung
 - Die Shell erreicht GitHub und npm/pip, aber NICHT ElevenLabs-Downloads, Poly Haven, Mixkit, Pixabay. Deshalb liegen Assets hier im Repository.

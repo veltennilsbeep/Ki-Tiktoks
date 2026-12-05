@@ -5,10 +5,9 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 
 ## Feste Daten
 - **Repos:** `veltennilsbeep/ki-tiktoks` (privat, Arbeit) und `veltennilsbeep/ki-tiktoks-uploads` (öffentlich, nur fertige MP4s für Metricool).
-- **Dashboard:** Artifact „Nils Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`. Datenbank des Dashboards:
-  - `feedback/<video-id>`: `entscheidung` = `passt`|`aendern`, `text`, `zeit`, von Claude: `antwort`, `antwort_zeit`.
-  - `notizen/<format-ordner>` und `notizen/allgemein`: Nils’ Nachrichten an Claude (`text`, `zeit`, `gelesen`), von Claude: `antwort`, `antwort_zeit`.
-  - **Jeder Lauf** liest zu Beginn `notizen` (und C zusätzlich `feedback`). Ungelesene Notizen (`gelesen: false`) berücksichtigen, die Umsetzung im Lernlog festhalten und im selben Dokument `antwort` (kurz, ehrlich: was du daraus machst oder warum nicht), `antwort_zeit` und `gelesen: true` setzen – `text` dabei unverändert lassen. Analyse beantwortet `allgemein` und alle Formate, Produktion nur ihr eigenes Format.
+- **Dashboard:** Artifact „Nils Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`.
+  Datenbank-Collection `feedback/<video-id>`: `entscheidung` = `stopp` (Knopf „Nicht hochladen“) | `passt` (wieder freigegeben) | `im_chat` (im Chat mit Nils geändert, neue Version liegt bereit), `text`, `zeit`.
+  **Nils gibt Feedback im Chat, nicht auf der Seite.** Es gibt keine Notiz-Felder mehr (`notizen` ignorieren).
 - **Zeitzone:** Europe/Warsaw. Datum `JJJJ-MM-TT` immer in dieser Zeitzone bestimmen.
 
 ## Aktive Formate (hier ändern, um hochzufahren)
@@ -55,9 +54,9 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 9. Dashboard aktualisieren (D), Nachricht an Nils: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
 
 ## C) Upload (18:00)
-1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen.
-2. Video ohne Feedback oder `passt` → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
-3. Video mit `aendern` → Nils’ Text umsetzen, neu rendern, beide Prüfdurchgänge, dann wie 2 einplanen (Status während der Arbeit `geaendert`). Nils’ Feedback ins LERNLOG; dauerhafte Regeln zusätzlich unter „Skill-Vorschläge“ ins LERNLOG schreiben (Skills kann nur ein Chat mit Nils speichern).
+1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen. Außerdem `studio/tage/<datum>/*.json` frisch pullen – ein Chat kann ein Video schon geändert haben.
+2. Video ohne Feedback, mit `passt` oder `im_chat` (dann die neue Version aus der JSON-Datei) → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
+3. Video mit `stopp` → nicht einplanen, Status `gestoppt`. Im Lernlog vermerken.
 4. Optional: Ist Nils’ PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
 5. Dashboard aktualisieren (D), kurze Nachricht an Nils (was eingeplant ist, wann).
 
@@ -65,3 +64,11 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
 2. Artifact lesen → aktuelle Version. Veröffentlichen aus Dateien (`Artifact` bzw. `publish_files`) mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
 3. `index.html` nie ändern (Nils nutzt die Knöpfe „Passt“/„Ändern“).
+
+## E) Wenn Nils im Chat über ein Video spricht
+Nils kopiert auf dem Dashboard „Nils Studio – Video <id> (…): “ in einen Chat und sagt, was anders sein soll – oder beschreibt das Video frei.
+1. Beide Repos holen (add_repo + klonen, falls nicht da), `CLAUDE.md`, diese Datei und das LERNLOG des Formats lesen.
+2. Video finden: `studio/tage/<datum>/<format>.json` (ID, Folgen-Ordner). Ansehen: finales MP4 aus dem Uploads-Repo (`videos/<id>.mp4`) holen und Standbilder/Kontaktblatt ziehen.
+3. Mit Nils klären, umsetzen, neu rendern, beide Prüfdurchgänge. Neue Version unter derselben `<id>` ins Uploads-Repo, Vorschau neu, JSON (`was_neu`, `pruefung`) aktualisieren, Dashboard (D) neu veröffentlichen, in der Dashboard-Datenbank `feedback/<id>` auf `entscheidung: im_chat` setzen.
+4. Ist es schon nach 18 Uhr und das Video bereits in Metricool eingeplant: den geplanten Post mit `updateScheduledPost` auf die neue Version umstellen (nach Nils’ Okay).
+5. Was Nils fürs Format künftig will: ins LERNLOG (Abschnitt „Nils’ Feedback“), dauerhafte Regeln zusätzlich als Skill-Änderung vorschlagen (Karte), und bei Bedarf `studio/ABLAUF.md`/Plan anpassen. So greifen es die automatischen Läufe ab dem nächsten Tag auf.
