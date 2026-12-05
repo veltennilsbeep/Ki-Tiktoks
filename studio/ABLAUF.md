@@ -22,8 +22,10 @@ Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Sti
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
 
 ## Musik (seit 05.12.)
-- YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). **TikTok:** normale Lautstärke, dort gibt es keine Probleme – v2 läuft auf TikTok. **YouTube:** nur die leise Version. Ronblox-Videos daher als zwei getrennte Metricool-Posts einplanen (TikTok normaler Mix, YouTube leiser Mix). Nie dasselbe Video zweimal auf TikTok. Test YouTube: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
+- YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). **Nils (05.12. 16:59):** Ab jetzt nur noch **eine** Version mit leiser Musik (-26 LUFS) und dieselbe Datei auf TikTok und YouTube – kein extra lauter TikTok-Export. Test YouTube: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
 - Für alle anderen Formate: lizenzfreie Musik bevorzugen (Artlist, Mixkit, YouTube Audio Library). Keine weiteren Game-/Film-Soundtracks neu einführen.
+
+- **Immer das komplette Projekt der finalen Version committen** (Mix-Skript, geschnittene Stimme, Timeline, SFX-Liste). Beim Nebelwald v3 fehlte das, deshalb ließ sich die Musik dort nicht nachträglich leiser machen.
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
 - YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
