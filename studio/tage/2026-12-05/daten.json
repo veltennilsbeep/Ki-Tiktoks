@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-05",
- "stand": "20:25 – Chat mit Nils",
- "zusammenfassung": "Föhn geht heute 20:00 auf ron.films raus (Nils im Chat). Nächste Erfindung „Kamera“ ist fertig und für So 06.12. 10:00 eingeplant. Pinguin bleibt gestoppt, Nebelwald kommt morgen 16:00. Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere.",
+ "stand": "22:35 – Chat mit Nils",
+ "zusammenfassung": "Föhn geht heute 20:00 auf ron.films raus (Nils im Chat). Nächste Erfindung „Kamera“ ist fertig und für So 06.12. 10:00 eingeplant. Pinguin bleibt gestoppt, Nebelwald kommt morgen 16:00. Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Kamera v2 (22:35): Musik nach Nils’ Wunsch leiser, jetzt 12 dB unter der Stimme.",
  "kanaele": [
   {
    "name": "Tier Architekt",
@@ -154,11 +154,13 @@
     "Optik statt Motor/Wind: Schuhkarton-Lochkamera → Lupe → Asphaltplatte (1826) → Film + Federverschluss (1888) → Bildsensor (1975)",
     "Kerze aus Stufe 1 kommt im Payoff zurück: Kerzen auf dem Geburtstagskuchen werden geknipst, bevor sie ausgepustet werden",
     "Röntgen-Strahlen zeigen, warum das Bild auf dem Kopf steht; Makro auf die Sensor-Pixel mit Helligkeitszahlen",
-    "Nur dezente weiße Labels, Video endet 0,2 s nach dem letzten Wort"
+    "Nur dezente weiße Labels, Video endet 0,2 s nach dem letzten Wort",
+    "v2 nach Nils’ Feedback (05.12. 22:30): Musik leiser – jetzt 12 dB unter der Stimme (−28 statt real −23,4 LUFS), Bild unverändert"
    ],
    "pruefung": [
     "Durchgang 1 (Standbilder je Stufe): Projektion auf dem Backpapier unsichtbar (glowify klonte das Material) → behoben; Kamera viel zu nah (Karton füllte das Bild) → Abstände ×2,1; Sensor vom schwarzen Rahmen verdeckt → nach vorn gesetzt; Lupengriff ragte in den Tisch → seitlich; Kamera-Check: 1 Drehung mit 203°/s bei 20,5 s → Zwischen-Key, danach 0 Funde",
-    "Durchgang 2 (fertiges MP4, 1 Bild/s): alle Stufen lesbar, 0 Schwarzbilder, Ton −15,1 LUFS, Spitze −1,6 dBFS, 67,1 s (letztes Wort 66,9 s), 44 MB"
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): alle Stufen lesbar, 0 Schwarzbilder, Ton −15,1 LUFS, Spitze −1,6 dBFS, 67,1 s (letztes Wort 66,9 s), 44 MB",
+    "v2 (Ton): Stimme −16,1 LUFS, Musik −27,9 LUFS (Abstand 12 dB, vorher ~7), Gesamt −15,5 LUFS, Spitze −2,3 dBFS, Länge 67,1 s, Bildspur 1:1 übernommen"
    ],
    "status": "eingeplant",
    "geplant_fuer": "06.12. 10:00 · TikTok + YouTube (Metricool-Post 455708826)",

@@ -45,6 +45,15 @@ os.makedirs(OUT, exist_ok=True); open(OUT + 'filter.txt', 'w').write(';'.join(fl
 subprocess.run(args + ['-filter_complex_script', OUT + 'filter.txt', '-map', '[sfx]', '-c:a', 'pcm_s16le', OUT + 'sfx.wav'], check=True)
 VO = R + 'formate/erfindungen/Audio 10 Kamera/voiceover.mp3'
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', VO, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo', OUT + 'vo_n.wav'], check=True)
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', R + 'formate/erfindungen/Musik/It s Not Me.mp3', '-af', f"loudnorm=I=-25:TP=-3,aresample=44100,aformat=channel_layouts=stereo,atrim=0:{DUR},volume='if(gt(t,64.3),1.5,1)':eval=frame,afade=t=out:st={DUR - 0.3}:d=0.3", OUT + 'mus.wav'], check=True)
+# Musik: fest 12 LU unter der Stimme (Stimme -16 LUFS -> Musik -28 LUFS, gemessen auf der fertigen Musikspur).
+# v2 06.12.: vorher loudnorm I=-25 einstufig -> real -23,4 LUFS (nur ~7 LU unter der Stimme), Nils: zu laut.
+VO_LUFS = -16; MUSIK_UNTER_STIMME = 12
+def lufs(f):
+    o = subprocess.run(['ffmpeg', '-nostats', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float([l for l in o.splitlines() if ' I:' in l][-1].split()[1])
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', R + 'formate/erfindungen/Musik/It s Not Me.mp3', '-af', f"aresample=44100,aformat=channel_layouts=stereo,atrim=0:{DUR}", OUT + 'mus_raw.wav'], check=True)
+gain = (VO_LUFS - MUSIK_UNTER_STIMME) - lufs(OUT + 'mus_raw.wav')
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT + 'mus_raw.wav', '-af', f"volume={gain:.2f}dB,volume='if(gt(t,64.3),1.5,1)':eval=frame,afade=t=out:st={DUR - 0.3}:d=0.3", OUT + 'mus.wav'], check=True)
+print('Musik', round(lufs(OUT + 'mus.wav'), 1), 'LUFS, Stimme', round(lufs(OUT + 'vo_n.wav'), 1), 'LUFS')
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT + 'vo_n.wav', '-i', OUT + 'mus.wav', '-i', OUT + 'sfx.wav', '-filter_complex', f'[0:a]apad=whole_dur={DUR}[v];[v][1:a][2:a]amix=inputs=3:normalize=0,alimiter=limit=0.95,atrim=0:{DUR}[a]', '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', OUT + 'final_audio.m4a'], check=True)
 print('mixed', len(E), 'events')
