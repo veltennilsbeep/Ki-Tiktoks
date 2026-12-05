@@ -118,7 +118,7 @@ const SPARKS = []; for (let i = 0; i < 24; i++) { const s = mk(new THREE.SphereG
 
 // ======================================================================= #09 FÖHN – Zeiten (Wortzeiten aus Scribe)
 const T = { s2: 11.0, s3: 25.5, s4: 38.9, s5: 50.1, pay: 58.65, hero: 63.4 };
-window.DURATION = 67.6;
+window.DURATION = 66.3; // endet mit dem letzten Wort (Nils, 05.12.)
 const Y0 = 0.2;                    // Achshöhe des Föhns, Blasrichtung +x
 const ROOT = grp(null); scene.add(ROOT); // alle Föhn-Teile (für Payoff-Drehung + Heldenshot)
 const P0 = V(0, Y0, 0);
@@ -423,11 +423,12 @@ const proj = (p, w, h) => { const q = p.clone().project(camera); return [(q.x + 
 const txt = (g, s, x, y, size, col = '#fff', align = 'center') => { g.save(); g.font = `900 ${size}px "DejaVu Sans", sans-serif`; g.textAlign = align; g.textBaseline = 'middle'; g.lineWidth = size * 0.16; g.strokeStyle = 'rgba(0,0,0,0.75)'; g.strokeText(s, x, y); g.fillStyle = col; g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 10; g.fillText(s, x, y); g.restore(); };
 function arrow(g, x0, y0, x1, y1, col, wd = 14) { const a = Math.atan2(y1 - y0, x1 - x0); g.save(); g.strokeStyle = col; g.fillStyle = col; g.lineWidth = wd; g.lineCap = 'round'; g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 8; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1 - Math.cos(a) * wd * 1.6, y1 - Math.sin(a) * wd * 1.6); g.stroke(); g.beginPath(); g.moveTo(x1, y1); g.lineTo(x1 - Math.cos(a - 0.5) * wd * 3, y1 - Math.sin(a - 0.5) * wd * 3); g.lineTo(x1 - Math.cos(a + 0.5) * wd * 3, y1 - Math.sin(a + 0.5) * wd * 3); g.fill(); g.restore(); }
 function pill(g, x, y, s, a, col = '#ffd21a', size = 54) { g.save(); g.globalAlpha = a; g.font = `900 ${size}px "DejaVu Sans", sans-serif`; const w = g.measureText(s).width + 60; g.fillStyle = 'rgba(6,30,48,0.72)'; g.beginPath(); g.roundRect(x - w / 2, y - size * 0.85, w, size * 1.7, 24); g.fill(); g.restore(); g.save(); g.globalAlpha = a; txt(g, s, x, y + 2, size, col); g.restore(); }
-function clockOv(g, x, y, r, ang, a, label) { g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(6,30,48,0.72)'; g.beginPath(); g.arc(x, y, r + 14, 0, 7); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.arc(x, y, r, 0, 7); g.stroke(); g.lineCap = 'round'; g.lineWidth = 9; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.sin(ang / 12) * r * 0.5, y - Math.cos(ang / 12) * r * 0.5); g.stroke(); g.strokeStyle = '#ffd21a'; g.lineWidth = 6; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.sin(ang) * r * 0.8, y - Math.cos(ang) * r * 0.8); g.stroke(); g.restore(); g.save(); g.globalAlpha = a; txt(g, label, x, y + r + 60, 48, '#ffd21a'); g.restore(); }
+function clockOv(g, x, y, r, ang, a, label) { g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(6,30,48,0.72)'; g.beginPath(); g.arc(x, y, r + 14, 0, 7); g.fill(); g.strokeStyle = '#fff'; g.lineWidth = 8; g.beginPath(); g.arc(x, y, r, 0, 7); g.stroke(); g.lineCap = 'round'; g.lineWidth = 9; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.sin(ang / 12) * r * 0.5, y - Math.cos(ang / 12) * r * 0.5); g.stroke(); g.strokeStyle = '#ffd21a'; g.lineWidth = 6; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.sin(ang) * r * 0.8, y - Math.cos(ang) * r * 0.8); g.stroke(); g.restore(); g.save(); g.globalAlpha = a; txt(g, label, x, y + r + 60, 44, '#ffffff'); g.restore(); }
 function heatArrows(g, P, a, t, n = 3, len = 120, col = '#ff8a2a', dir = -1) { g.save(); g.globalAlpha = a; for (let i = 0; i < n; i++) { const k = (t * 1.6 + i / n) % 1; const x = P[0] + (i - (n - 1) / 2) * 70; const y0 = P[1] - dir * 10 + dir * k * 30; arrow(g, x, y0, x, y0 + dir * (len - 30 * Math.sin(k * Math.PI)), col, 11); } g.restore(); }
 
 // ================================================================ OVERLAYS
 const STAGES = [[0, 1, 'PAPPFÄCHER', ''], [T.s2, 2, 'MOTOR + PROPELLER', '1882'], [T.s3, 3, 'HEIZDRAHT', '1920'], [T.s4, 4, 'GEHÄUSE + GRIFF', ''], [T.s5, 5, 'ÜBERHITZUNGSSCHUTZ', '']];
+function label(g, x, y, s, a) { g.save(); g.globalAlpha = a * 0.92; g.font = '600 40px "DejaVu Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; const w = g.measureText(s).width + 44; g.fillStyle = 'rgba(8,24,36,0.42)'; g.beginPath(); g.roundRect(x - w / 2, y - 32, w, 64, 32); g.fill(); g.fillStyle = '#ffffff'; g.fillText(s, x, y + 1); g.restore(); }
 function snow(g, x, y, r, a) { g.save(); g.globalAlpha = a; g.strokeStyle = '#bfe9ff'; g.lineWidth = 9; g.lineCap = 'round'; g.shadowColor = 'rgba(0,0,0,0.6)'; g.shadowBlur = 8; for (let i = 0; i < 3; i++) { const an = i * Math.PI / 3; g.beginPath(); g.moveTo(x - Math.cos(an) * r, y - Math.sin(an) * r); g.lineTo(x + Math.cos(an) * r, y + Math.sin(an) * r); g.stroke(); } g.restore(); }
 function bang(g, s, t, t0, t1, col, rot = -0.1, y = 1350) { if (t < t0 || t >= t1) return; const k = eBk(seg(t, t0, t0 + 0.16), 2); g.save(); g.translate(1080 / 2, y); g.rotate(rot); g.scale(1.6 - 0.6 * k, 1.6 - 0.6 * k); g.globalAlpha = Math.min(1, k * 1.5) * (1 - seg(t, t1 - 0.25, t1)); txt(g, s, 0, 0, 120, col); g.restore(); }
 const fade = (t, a, b, f = 0.25) => seg(t, a, a + f) * (1 - seg(t, b - f, b));
@@ -441,27 +442,19 @@ function overlay(t) {
       g.font = '900 60px "DejaVu Sans", sans-serif'; g.fillStyle = '#ffd21a'; g.shadowColor = 'rgba(0,0,0,0.7)'; g.shadowBlur = 12; g.fillText(tx, 0, 2); g.font = '800 32px "DejaVu Sans", sans-serif'; g.fillStyle = '#fff'; g.fillText(s[2], 0, 60); if (s[3]) { g.fillStyle = 'rgba(255,255,255,0.75)'; g.fillText('  ·  ' + s[3], g.measureText(s[2]).width, 60); } g.restore();
       if (t >= T.s2) { g.save(); g.font = '700 26px "DejaVu Sans", sans-serif'; g.fillStyle = 'rgba(255,255,255,0.8)'; g.shadowColor = 'rgba(0,0,0,0.8)'; g.shadowBlur = 8; g.fillText('Bitte nicht nachbauen.', 48, 410); g.restore(); } }
     // Stufe 1
-    { const a = fade(t, 7.75, 9.0); if (a > 0) { pill(g, w / 2, 1450, 'KALT', a, '#bfe9ff', 64); snow(g, w / 2 - 150, 1452, 34, a); snow(g, w / 2 + 150, 1452, 34, a); } }
     { const a = fade(t, 9.15, 10.95); if (a > 0) clockOv(g, w - 190, 300, 80, (t - 9.15) * 6, a, '1 MIN'); }
-    bang(g, 'ARM TOT.', t, 10.0, 11.0, '#ffd21a', -0.08);
     // Stufe 2
-    { const a = fade(t, 14.7, 15.9); if (a > 0) pill(g, w / 2, 520, 'ELEKTROMOTOR', a, '#ffd21a', 58); }
-    { const a = fade(t, 18.9, 20.2); if (a > 0) pill(g, w / 2, 520, 'STROM', a, '#ffe066', 62); }
-    { const a = fade(t, 24.4, 25.5); if (a > 0) { pill(g, w / 2, 1450, 'EISKALT', a, '#bfe9ff', 64); snow(g, w / 2 - 195, 1452, 34, a); snow(g, w / 2 + 195, 1452, 34, a); } }
+    { const a = fade(t, 14.7, 15.9); if (a > 0) label(g, w / 2, 520, 'ELEKTROMOTOR', a); }
+    { const a = fade(t, 18.9, 20.2); if (a > 0) label(g, w / 2, 520, 'STROM', a); }
     // Stufe 3
-    { const a = fade(t, 26.6, 27.6); if (a > 0) pill(g, w / 2, 520, 'NICKEL-CHROM', a, '#ffd21a', 58); }
-    { const a = fade(t, 29.2, 30.4); if (a > 0) pill(g, w / 2, 520, 'GLIMMER', a, '#ffd21a', 62); }
-    { const a = fade(t, 33.7, 35.9); if (a > 0) { pill(g, w / 2, 1450, 'HEISS', a, '#ff8a2a', 64); } }
-    bang(g, 'ZIEP!', t, 37.7, 38.7, '#ff5a3c', 0.1);
+    { const a = fade(t, 26.6, 27.6); if (a > 0) label(g, w / 2, 520, 'NICKEL-CHROM', a); }
+    { const a = fade(t, 29.2, 30.4); if (a > 0) label(g, w / 2, 520, 'GLIMMER', a); }
     // Stufe 4
-    { const a = fade(t, 41.95, 42.9); if (a > 0) pill(g, w / 2, 520, 'GITTER', a, '#ffd21a', 62); }
-    { const a = fade(t, 44.25, 45.2); if (a > 0) pill(g, w / 2, 520, 'SCHALTER', a, '#ffd21a', 62); }
-    if (t >= 47.0 && t < 50.1) { const a = fade(t, 47.0, 50.1); g.save(); g.globalAlpha = 0.1 * a * (0.8 + 0.2 * Math.sin(t * 10)); g.fillStyle = '#ff3a1a'; g.fillRect(0, 0, w, h); g.restore(); pill(g, w / 2, 1450, 'HITZESTAU!', a, '#ff6a3c', 64); }
+    { const a = fade(t, 41.95, 42.9); if (a > 0) label(g, w / 2, 520, 'GITTER', a); }
+    { const a = fade(t, 44.25, 45.2); if (a > 0) label(g, w / 2, 520, 'SCHALTER', a); }
     // Stufe 5
-    { const a = fade(t, 51.5, 52.8); if (a > 0) pill(g, w / 2, 520, 'BIMETALL', a, '#ffd21a', 62); }
+    { const a = fade(t, 51.5, 52.8); if (a > 0) label(g, w / 2, 520, 'BIMETALL', a); }
     { const a = fade(t, 53.4, 55.4); if (a > 0) heatArrows(g, proj(V(0.058, Y0 + 0.0, 0), w, h), a, t, 2, 110, '#ff8a2a', -1); }
-    { const a = fade(t, 55.45, 57.0); if (a > 0) pill(g, w / 2, 1450, 'STROM AUS', a, '#ffffff', 60); }
-    { const a = fade(t, 57.6, 58.6); if (a > 0) pill(g, w / 2, 1450, 'WIEDER AN', a, '#ffe066', 60); }
   };
 }
 

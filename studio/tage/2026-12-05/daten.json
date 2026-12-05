@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-05",
- "stand": "12:10 – Tier-Doku (Elefant statt Pinguin)",
+ "stand": "12:55 – Föhn v2 nach Nils’ Feedback",
  "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Neu: Der Kanal „Wie überlebst du“ macht ab heute Erfindungen im Toaster-Stil – erstes Video: der Föhn.",
  "kanaele": [
   {
@@ -99,16 +99,17 @@
    "id": "2026-12-05-erfindungen-foehn",
    "format": "Erfindungen (Kanal ehem. Wie überlebst du)",
    "titel": "Wir erfinden den Föhn nach",
-   "dauer": "68 s",
+   "dauer": "66 s",
    "was_neu": [
-    "Kürzer: 68 s statt 82 s (Toaster) – Ziel höhere Wiedergabequote",
-    "Knappere Stufen (je 11–14 s), Hook ab Bild 1: Pappe faltet sich",
-    "Witz-Einblendungen (ARM TOT., ZIEP!, HITZESTAU!) und Röntgenblick ins Gehäuse",
-    "Neuer Payoff-Ort: Bad – der beschlagene Spiegel wird freigepustet"
+    "Kürzer: 66 s statt 82 s (Toaster), endet direkt mit dem letzten Wort",
+    "Hook ab Bild 1: Pappe faltet sich",
+    "v2 nach Nils’ Feedback: keine bunten Comic-Einblendungen mehr, nur dezente weiße Bauteil-Labels",
+    "Röntgenblick ins Gehäuse, neuer Payoff-Ort: Bad – der beschlagene Spiegel wird freigepustet"
    ],
    "pruefung": [
     "Durchgang 1 (Kontaktbögen je Abschnitt): Handtuch wurde nicht gezeichnet (veraltete Grenzbox) → behoben; ~1 s fast leeres Bild bei 12 s (Motor kam zu spät) → Motor fliegt früher ein; Kamera-Check ohne Ruck",
-    "Durchgang 2 (fertiges MP4, 1 Bild/s): Stufen, Witz-Einblendungen und Bad-Payoff ok, keine Schwarzbilder, kein Flackern; Ton −15 LUFS, Spitze −1,7 dBFS, Stimme klar über Musik/SFX"
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): Stufen, Witz-Einblendungen und Bad-Payoff ok, keine Schwarzbilder, kein Flackern; Ton −15 LUFS, Spitze −1,7 dBFS, Stimme klar über Musik/SFX",
+    "v2 (Feedback Nils): Einblendungen bereinigt, Ende auf 66,3 s gekürzt, komplett neu gerendert; Kontaktblatt 1 Bild/s ok, keine Schwarz-/Flackerbilder, Ton −15 LUFS, Spitze −1,7 dBFS, Musik blendet in 0,35 s aus"
    ],
    "status": "wartet",
    "vorschau": "vorschau/2026-12-05-erfindungen-foehn.mp4",
