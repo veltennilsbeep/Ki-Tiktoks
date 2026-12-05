@@ -33,6 +33,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 - Neue Folge = neuer Ordner `formate/<format>/folgen/<name>/`. Als Vorlage die neueste Folge desselben Formats kopieren.
 - Nie committen: `.mp4`, `.wav`, `out/`, `frames/`, Zugangsdaten. Einzeldateien müssen unter 95 MB bleiben (GitHub-Grenze).
 - Soundeffekte nie mit ElevenLabs erzeugen (Skill keine-elevenlabs-sfx).
+- **Video endet mit dem letzten gesprochenen Wort** (Nils, 05.12., alle Formate): höchstens ~0,2–0,3 s danach Schluss, kein Ausklang mit nur Musik. Die letzten Sekunden ohne Handlung schaut keiner, das drückt die Wiedergabe-Metriken. Musik am Ende kurz (≤ 0,3 s) ausblenden.
 - Vor jedem Upload mehrere Prüfdurchgänge: Standbilder ziehen und ansehen (Hook in den ersten 1–2 s, Licht, kein Flackern, Untertitel lesbar), Ton (Pegel, Sprache verständlich, Musik nicht zu laut).
 - Fertiges Video: MP4 ins öffentliche Repo `veltennilsbeep/ki-tiktoks-uploads` (`videos/<id>.mp4`), Raw-URL an Metricool. Hochladen/Planen nur über den Metricool-Connector.
 - **Tagesroutine, Dashboard, Feedback:** siehe `studio/ABLAUF.md`. **Spricht Nils im Chat über ein Video oder Format → Abschnitt E dort.** Lernlog pro Format: `formate/<format>/LERNLOG.md`.

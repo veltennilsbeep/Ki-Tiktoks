@@ -48,6 +48,7 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 2. Skills des Formats laden und befolgen. Neuer Ordner `formate/<format>/folgen/<datum>-<thema>/`, Vorlage = neueste Folge.
 3. Skript → ElevenLabs-Voice-Over (Stimme laut Skill) → Downloader-Auftrag (siehe CLAUDE.md) → Szene bauen.
 4. Vorschau 540×960 rendern. **Prüfdurchgang 1:** Kontaktblatt (alle ~1 s ein Bild) ansehen, Hook in den ersten 1–2 s, Kamera/Bildausschnitt, Licht, Untertitel lesbar und synchron, Flacker- und Schwarzbild-Check per Skript, Tonpegel (Stimme klar, Musik darunter). Alles Gefundene beheben.
+4b. Videoende prüfen: Das Video endet ≤ 0,3 s nach dem letzten gesprochenen Wort (kein Musik-Ausklang).
 5. **Prüfdurchgang 2** auf dem korrigierten Stand. Dann final 1080×1920 laut Skill rendern. Datei muss < 95 MB sein (sonst neu kodieren).
 6. Final-MP4 ins Uploads-Repo `videos/<id>.mp4` pushen (`<id>` = `<datum>-<format>-<thema>`, nur a–z0–9-). Prüfen, dass `https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/<id>.mp4` erreichbar ist.
 7. Vorschau-MP4 für das Dashboard: 540×960, < 20 MB (`-crf 28`), nach `vorschau/<id>.mp4`.

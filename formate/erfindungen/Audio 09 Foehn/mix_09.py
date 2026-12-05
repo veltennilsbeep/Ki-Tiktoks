@@ -3,7 +3,7 @@ import subprocess, os, glob
 R = os.environ.get('REPO', '/home/claude/Ki-Tiktoks') + '/'
 def mx(i):
     f = glob.glob(R + f'**/mixkit_{i}.mp3', recursive=True); return f[0]
-OUT = '/tmp/work/audio/'; DUR = 67.6
+OUT = '/tmp/work/audio/'; DUR = 66.3
 A1 = R + 'formate/erfindungen/Audio 01 Fliegendes Handy/'
 S = {'wq': mx(1464), 'wfly': mx(1469), 'wwind': mx(1474), 'wfast': mx(1490), 'wcine': mx(1492), 'pclick': mx(2364), 'trans': mx(3161),
      'wrench': mx(853), 'woodhit': mx(2182), 'metalhit': mx(833), 'tooldrop': mx(835), 'plate': mx(3158), 'click': mx(1131), 'lock': mx(2857), 'gear': mx(2858),
@@ -46,6 +46,6 @@ open(OUT + 'filter.txt', 'w').write(';'.join(fl))
 subprocess.run(args + ['-filter_complex_script', OUT + 'filter.txt', '-map', '[sfx]', '-c:a', 'pcm_s16le', OUT + 'sfx.wav'], check=True)
 VO = R + 'formate/erfindungen/Audio 09 Foehn/voiceover.mp3'
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', VO, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo', OUT + 'vo_n.wav'], check=True)
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', R + 'formate/erfindungen/Musik/It s Not Me.mp3', '-af', f"loudnorm=I=-25:TP=-3,aresample=44100,aformat=channel_layouts=stereo,atrim=0:{DUR},volume='if(gt(t,63.4),1.6,1)':eval=frame,afade=t=out:st={DUR - 1.6}:d=1.6", OUT + 'mus.wav'], check=True)
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', R + 'formate/erfindungen/Musik/It s Not Me.mp3', '-af', f"loudnorm=I=-25:TP=-3,aresample=44100,aformat=channel_layouts=stereo,atrim=0:{DUR},volume='if(gt(t,63.4),1.6,1)':eval=frame,afade=t=out:st={DUR - 0.35}:d=0.35", OUT + 'mus.wav'], check=True)
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', OUT + 'vo_n.wav', '-i', OUT + 'mus.wav', '-i', OUT + 'sfx.wav', '-filter_complex', f'[0:a]apad=whole_dur={DUR}[v];[v][1:a][2:a]amix=inputs=3:normalize=0,alimiter=limit=0.95,atrim=0:{DUR}[a]', '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', OUT + 'final_audio.m4a'], check=True)
 print('mixed', len(E), 'events')

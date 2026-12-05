@@ -11,8 +11,13 @@
 - Hebel für #09: kürzer (66 s statt 82 s), Stufen knapper, Witz-Einblendungen, neuer Payoff-Ort.
 
 ## Nils’ Feedback
+- 05.12. zu #09 Föhn: **Hook „super gut“** (Pappe faltet sich ab Bild 1, direkt erster Handgriff) – so beibehalten.
+- 05.12. zu #09: **Keine bunten Comic-Einblendungen** („ARM TOT.“ in Gelb, „ZIEP!“, „HITZESTAU!“, farbige Pillen, rote Bildtönung) – wirkt billig und nimmt die Cleanheit. Nur noch dezente weiße Bauteil-Labels (dunkle, halbtransparente Kapsel) und grafische Hilfen (Uhr, Pfeile). Was die Stimme sagt, nicht zusätzlich als Text einblenden.
+- 05.12.: „STUFE n“-Overlay bleibt vorerst; Nils überlegt, es später wegzulassen (dann testen).
+- 05.12.: **Video endet direkt mit dem letzten Wort** – kein Heldenshot-Ausklang nur mit Musik (Föhn: 66,3 s statt 67,6 s).
 - 05.12.: Kanal bleibt bei Erfindungen im blauen Toaster-Stil. Von Video zu Video verbessern, Variation reinbringen.
 
 ## Skill-Vorschläge (noch nicht gespeichert)
+- erfindungen-video/-skript: Einblendungen nur als dezente weiße Labels; keine Comic-Wörter/Farbpillen/Bildtönungen. `window.DURATION` = Ende des letzten Worts + 0,2 s.
 - erfindungen-video: Zack-Bühne liegt in `shared/pipeline-erfindungen/` (render_video.mjs nutzt /opt/pw-browsers, `npm i three@0.170 playwright-core` in /tmp/work/scene). Kamera-Abstände im Hochformat: ganzes Objekt (~0,2 m) braucht ~0,5–0,7 m Abstand bei fov 42–46.
 - erfindungen-video: `glowify()` klont Materialien – Teile, deren Material pro Frame geändert wird (Hitze, Röntgen), mit `userData.noGlow = true` markieren.
