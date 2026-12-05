@@ -1,3 +1,26 @@
-{"zusammenfassung":"Kein Analyse-Lauf heute früh – Tier-Doku hat sich die Zahlen im Produktionslauf selbst geholt. Die alten Haustier-Folgen hängen alle bei ~90 Views, deshalb geht es konsequent mit verrückten Tieren weiter: heute der Kaiserpinguin.",
-"kanaele":[{"name":"Tier Architekt","format":"Tier-Doku","ampel":"rot","plattformen":[{"p":"TikTok","views":"83–94 pro Video","wiedergabe":"noch nicht da","quote":"noch nicht da"},{"p":"YouTube","views":"noch nicht da","wiedergabe":"noch nicht da","quote":"noch nicht da"}],
-"urteil":"Fünf brave Haustier-Folgen, alle ~90 Views und 0–1 Likes. Das Thema zieht nicht – genau wie du am 30.11. gesagt hast.","aenderung":"Weiter mit verrückten Tieren + vielen Bauten (Elefant, heute Pinguin). Nach 2–3 neuen Folgen ehrlich neu bewerten."}]}
+{
+ "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere.",
+ "kanaele": [
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "83–94 pro Video",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    },
+    {
+     "p": "YouTube",
+     "views": "laut Nils sehr gut (Metricool leer)",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    }
+   ],
+   "urteil": "Korrektur: Metricool zeigt nur TikTok (~90 Views pro Folge), YouTube kommt leer. Laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen. Mein Morgen-Urteil war falsch.",
+   "aenderung": "Wieder normale Tiere wie vorher; verrückte Tiere nur ab und zu als Test. Heute Elefant, morgen ein normales Tier (z. B. Katze)."
+  }
+ ]
+}

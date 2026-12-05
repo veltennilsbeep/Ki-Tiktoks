@@ -407,13 +407,11 @@ export function buildWorld(scene) {
     add(b, boxB(0.7, 1.15, 2.55), bf, [5.15, 0.45, 0], 0, 1, { group: 'bus' });
     add(b, boxB(0.7, 0.35, 2.55), bf, [5.15, 3.0, 0], 0, 1, { group: 'bus' });
     for (const z of [-1.2, 1.2]) add(b, boxB(0.7, 1.4, 0.15), bf, [5.15, 1.6, z], 0, 1, { group: 'bus' });
-    add(b, boxB(0.04, 1.4, 2.3), new THREE.MeshLambertMaterial({ color: '#cfe8f7', transparent: true, opacity: 0.3, depthWrite: false }), [5.48, 1.6, 0], 0, 1, { group: 'busWin', cast: false });
-    add(b, boxB(1.0, 2.2, 0.05), mat('#3a5f8f'), [3.9, 0.6, 1.3], 0, 1, { group: 'busDoor' });
+    // Frontscheibe spiegelt (man sieht nicht hinein)
+    const glass = canvasTex(256, 160, (c, w, h) => { const g = c.createLinearGradient(0, 0, w, h); g.addColorStop(0, '#d9eefa'); g.addColorStop(1, '#7fb3d6'); c.fillStyle = g; c.fillRect(0, 0, w, h);
+      c.fillStyle = 'rgba(255,255,255,0.75)'; c.beginPath(); c.moveTo(40, 0); c.lineTo(90, 0); c.lineTo(30, h); c.lineTo(-20, h); c.fill(); c.beginPath(); c.moveTo(120, 0); c.lineTo(140, 0); c.lineTo(80, h); c.lineTo(60, h); c.fill(); });
+    add(b, boxB(0.06, 1.4, 2.3), new THREE.MeshLambertMaterial({ map: glass, emissive: new THREE.Color('#2a3a48') }), [5.47, 1.6, 0], [0, 0, 0], 1, { group: 'busWin' });
     for (const [x, z] of [[-3.6, -1.15], [-3.6, 1.15], [3.4, -1.15], [3.4, 1.15]]) add(b, new THREE.CylinderGeometry(0.5, 0.5, 0.3, 18), mat('#2f2f37'), [x, 0.5, z], [Math.PI / 2, 0, 0], 1, { group: 'busW' });
-    add(b, new THREE.SphereGeometry(0.22, 12, 10), mat('#f2c9a0'), [5.05, 2.15, -0.5], 0, 1, { group: 'driver' });
-    add(b, new THREE.SphereGeometry(0.23, 12, 10, 0, Math.PI * 2, 0, Math.PI / 2), mat('#5a3f2c'), [5.05, 2.22, -0.5], 0, 1, { group: 'driver' });
-    for (const z of [-0.08, 0.08]) add(b, new THREE.SphereGeometry(0.03, 8, 6), mat('#1f2029'), [5.26, 2.18, -0.5 + z], 0, 1, { group: 'driver' });
-    add(b, boxB(0.02, 0.025, 0.12), mat('#8a4a3a'), [5.27, 2.05, -0.5], 0, 1, { group: 'driver' });
   }
 
   // ================= EISHALLE auf der Straße =================

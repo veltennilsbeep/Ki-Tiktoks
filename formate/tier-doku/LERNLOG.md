@@ -12,8 +12,10 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-04 | Schildkröte (Kühlschrank) | TikTok | 94 | – | – | Stand 05.12. |
 
 ## Erkenntnisse
-- 05.12.: Alle 5 alten Haustier-Folgen ~83–94 Views, 0–1 Likes. Brave Haustiere ziehen nicht → Umbau auf verrückte Tiere (ab Elefant/Pinguin) ist richtig. Metricool liefert keine Wiedergabedauer (kein Business-Account), YouTube-Werte leer.
+- 05.12.: TikTok (Metricool): alte Haustier-Folgen ~83–94 Views. **Achtung: Metricool liefert für diese Brand keine YouTube-Daten (leer)** – laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen, die letzte hat sehr gute Metriken. Mein Morgen-Urteil „Haustiere ziehen nicht“ war deshalb falsch. YouTube-Zahlen künftig über YouTube Studio holen (ABLAUF C4), bevor ein Format umgebaut wird.
 
 ## Nils’ Feedback
 
 ## Skill-Vorschläge (noch nicht gespeichert)
+- tier-doku-skript: Regel „ab 30.11. nur verrückte Tiere“ zurücknehmen → Standard wieder normale Haus-/Gartentiere (Stil Folgen 01–05), verrückte Tiere nur gelegentlich als Test. Bauten pro Folge dürfen trotzdem sauber animiert bleiben.
+- tier-doku-video: Fahrzeuge nie mit aufgemaltem Gesicht/sichtbarem Fahrer, Scheiben spiegelnd. Große Abschluss-Bauten nicht wiederholen (Straßenhalle gab es schon beim Elefanten).
