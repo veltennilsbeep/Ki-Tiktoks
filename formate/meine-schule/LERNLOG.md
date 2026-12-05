@@ -18,6 +18,7 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.
 
 ## Nils’ Feedback
+- 05.12. 16:20: See v2 auf YouTube gesperrt (Musik). Nils will die Fallen-Down-Musik behalten, aber leiser (war ihm eh zu laut). See v3 mit Musik bei -26 LUFS (vorher -18.5), Video unverändert, für 05.12. 17:00 TikTok + YouTube eingeplant. Alte gesperrte Posts löscht Nils selbst.
 - 05.12.: Neuorientierung auf „Meine Schule“ – der Ansatz hat ihm bisher am besten gefallen. Posting täglich 16:00.
 - 05.12.: See (v2) für 05.12. 16:00 und Nebelwald (v3) für 06.12. 16:00 eingeplant (TikTok + YouTube). Insel v2 ist fertig, aber noch nicht eingeplant.
 

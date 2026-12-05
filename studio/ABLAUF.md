@@ -21,8 +21,9 @@ Hinweis: Ronblox (8579241) zeigt seit 05.12. nur noch **„Meine Schule liegt �
 Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
 
-## Musik (Pflicht, seit 05.12.)
-- **Nur lizenzfreie Musik** (z. B. Artlist mit Nils’ Abo, Mixkit-Music, YouTube Audio Library). **Keine Game-/Film-Soundtracks oder Covers davon** (Undertale, Zelda usw.) – YouTube hat „Meine Schule – See“ deswegen gesperrt (Content ID). Leiser machen hilft nicht.
+## Musik (seit 05.12.)
+- YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). Test: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
+- Für alle anderen Formate: lizenzfreie Musik bevorzugen (Artlist, Mixkit, YouTube Audio Library). Keine weiteren Game-/Film-Soundtracks neu einführen.
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
 - YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
