@@ -32,6 +32,7 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 
 ---
 ## A) Analyse (ca. 06:00)
+0. **YouTube-Zahlen zuerst aus YouTube Studio** (Nils ist im Browser auf allen Kanälen eingeloggt, eingebauter Browser bzw. Claude in Chrome), wenn ein Browser-Werkzeug in der Sitzung ist. Metricool liefert für manche Brands kein YouTube (Tier Architekt: leer). TikTok darf ähnlich angenommen werden, wenn Metricool dort nichts Brauchbares hat.
 1. Metricool je aktiver Brand, Zeitraum letzte 14 Tage:
    - TikTok-Videos: `TKPO02,TKPO05,TKPO06,TKPO07,TKPO08,TKPO09,TKPO10,TKPO13,TKPO15`
    - YouTube-Videos: `YTVV02,YTVV17,YTVV06,YTVV08,YTVV09`, Kanal: `YTEV01,YTEV02,YTEV05`
