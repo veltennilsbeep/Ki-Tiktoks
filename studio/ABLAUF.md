@@ -15,9 +15,10 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 |---|---|---|---|---|
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
 | erfindungen | 1 | 8268711 (Kanal ehem. „Wie überlebst du“, wird umbenannt) | tiktok, youtube | erfindungen-skript, erfindungen-video |
+| in-dieser-stadt | 1 | 8579241 (Ronblox) | tiktok, youtube | in-dieser-stadt-skript, in-dieser-stadt-roblox |
 
 Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
-Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube), 8579241 Ronblox (nur tiktok).
+Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
 - YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
