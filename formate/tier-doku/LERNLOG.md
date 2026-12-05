@@ -8,6 +8,6 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 
 ## Erkenntnisse
 
-## Ians Feedback
+## Nils’ Feedback
 
 ## Skill-Vorschläge (noch nicht gespeichert)

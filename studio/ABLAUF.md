@@ -1,11 +1,14 @@
 # Studio-Ablauf (automatische Tagesroutine)
 
-Ian will so wenig Handarbeit wie möglich. Alle Läufe arbeiten in der Cloud, **ohne Ians PC**.
-Sprache: Deutsch, locker, ehrlich. Ian will knallharte Einschätzungen, kein Schönreden.
+Nils will so wenig Handarbeit wie möglich. Alle Läufe arbeiten in der Cloud, **ohne Nils’ PC**.
+Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Schönreden.
 
 ## Feste Daten
 - **Repos:** `veltennilsbeep/ki-tiktoks` (privat, Arbeit) und `veltennilsbeep/ki-tiktoks-uploads` (öffentlich, nur fertige MP4s für Metricool).
-- **Dashboard:** Artifact „Ians Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`. Feedback steht in der Datenbank-Collection `feedback` (Dokument-ID = Video-ID, Felder `entscheidung` = `passt`|`aendern`, `text`, `zeit`).
+- **Dashboard:** Artifact „Nils Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`. Datenbank des Dashboards:
+  - `feedback/<video-id>`: `entscheidung` = `passt`|`aendern`, `text`, `zeit`, von Claude: `antwort`, `antwort_zeit`.
+  - `notizen/<format-ordner>` und `notizen/allgemein`: Nils’ Nachrichten an Claude (`text`, `zeit`, `gelesen`), von Claude: `antwort`, `antwort_zeit`.
+  - **Jeder Lauf** liest zu Beginn `notizen` (und C zusätzlich `feedback`). Ungelesene Notizen (`gelesen: false`) berücksichtigen, die Umsetzung im Lernlog festhalten und im selben Dokument `antwort` (kurz, ehrlich: was du daraus machst oder warum nicht), `antwort_zeit` und `gelesen: true` setzen – `text` dabei unverändert lassen. Analyse beantwortet `allgemein` und alle Formate, Produktion nur ihr eigenes Format.
 - **Zeitzone:** Europe/Warsaw. Datum `JJJJ-MM-TT` immer in dieser Zeitzone bestimmen.
 
 ## Aktive Formate (hier ändern, um hochzufahren)
@@ -19,7 +22,7 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
 - YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
 - TikTok: Ø Wiedergabedauer ≥ 60 % der Länge, „ganz angeschaut“ ≥ 25 %. (Diese Werte liefert Metricool nur bei Business-Accounts; sonst Views/Likes/Shares und YouTube als Leitwert.)
-- **Ians Regel:** Haben die letzten 2 ähnlichen Videos eines Formats klar schlechte Wiedergabedauer/Weiterschau-Rate → kräftig umbauen (Hook, Thema, Tempo, Länge, Einstieg). Je näher an den Zielwerten, desto kleiner die Änderung. Viralität braucht oft mehrere gute Videos in Folge – gute Werte bei wenig Views ≠ schlecht.
+- **Nils’ Regel:** Haben die letzten 2 ähnlichen Videos eines Formats klar schlechte Wiedergabedauer/Weiterschau-Rate → kräftig umbauen (Hook, Thema, Tempo, Länge, Einstieg). Je näher an den Zielwerten, desto kleiner die Änderung. Viralität braucht oft mehrere gute Videos in Folge – gute Werte bei wenig Views ≠ schlecht.
 
 ## Start jedes Laufs
 1. Beide Repos liegen in geplanten Sitzungen meist schon unter `/home/claude/` (dann `git pull`). Sonst `add_repo` (push) und klonen. `CLAUDE.md` lesen, git user `Claude` / `noreply@anthropic.com`.
@@ -33,11 +36,11 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
    - TikTok-Videos: `TKPO02,TKPO05,TKPO06,TKPO07,TKPO08,TKPO09,TKPO10,TKPO13,TKPO15`
    - YouTube-Videos: `YTVV02,YTVV17,YTVV06,YTVV08,YTVV09`, Kanal: `YTEV01,YTEV02,YTEV05`
    - Daten hängen oft 24–48 h hinterher; leere Werte als „noch nicht da“ kennzeichnen, nicht als 0.
-2. Je Format `formate/<format>/LERNLOG.md` aktualisieren: Tabelle pro Video (Datum, Titel, Plattform, Views, Ø Wiedergabe, Ganz/Weiter), dann neue Erkenntnisse und Ians Feedback.
-3. Je Format einen Plan `studio/plan/<datum>/<format>.md`: Bewertung nach Zielwerten + Ians Regel, ehrliches Urteil (Potenzial? Schwachstelle? anderes probieren?), konkrete Änderung für heute, 1–3 Themenideen.
+2. Je Format `formate/<format>/LERNLOG.md` aktualisieren: Tabelle pro Video (Datum, Titel, Plattform, Views, Ø Wiedergabe, Ganz/Weiter), dann neue Erkenntnisse und Nils’ Feedback.
+3. Je Format einen Plan `studio/plan/<datum>/<format>.md`: Bewertung nach Zielwerten + Nils’ Regel, ehrliches Urteil (Potenzial? Schwachstelle? anderes probieren?), konkrete Änderung für heute, 1–3 Themenideen.
 4. `studio/tage/<datum>/analyse.json` schreiben: `{"zusammenfassung": "...", "kanaele": [{"name","format","ampel":"gruen|gelb|rot","plattformen":[{"p":"TikTok","views":"…","wiedergabe":"…","quote":"…"}],"urteil":"…","aenderung":"…"}]}`
 5. Aufräumen: im Uploads-Repo Videos löschen, die älter als 3 Tage sind (bis dahin sind sie veröffentlicht).
-6. Committen, pushen, Dashboard aktualisieren (Abschnitt D), kurze Nachricht an Ian (SendUserMessage, 2–3 Sätze + Hinweis aufs Dashboard).
+6. Committen, pushen, Dashboard aktualisieren (Abschnitt D), kurze Nachricht an Nils (SendUserMessage, 2–3 Sätze + Hinweis aufs Dashboard).
 
 ## B) Produktion (ab ca. 06:15, ein Lauf pro Format)
 1. Auf den Plan warten: bis zu 30 Min. alle 2 Min. `git fetch` und nach `studio/plan/<datum>/<format>.md` schauen. Fehlt er danach: selbst kurz analysieren (A1–A3 nur für dieses Format).
@@ -49,16 +52,16 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 7. Vorschau-MP4 für das Dashboard: 540×960, < 20 MB (`-crf 28`), nach `vorschau/<id>.mp4`.
 8. Code/Audio (kein MP4/WAV) ins Arbeits-Repo pushen. `studio/tage/<datum>/<format>.json` schreiben:
    `{"videos":[{"id","format":"Anzeigename","titel","dauer":"62 s","was_neu":["…"],"pruefung":["Durchgang 1: …","Durchgang 2: …"],"status":"wartet","vorschau":"vorschau/<id>.mp4","upload":{"text":"Beschreibung + Hashtags","youtube_titel":"…"}}]}`
-9. Dashboard aktualisieren (D), Nachricht an Ian: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
+9. Dashboard aktualisieren (D), Nachricht an Nils: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
 
 ## C) Upload (18:00)
 1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen.
 2. Video ohne Feedback oder `passt` → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
-3. Video mit `aendern` → Ians Text umsetzen, neu rendern, beide Prüfdurchgänge, dann wie 2 einplanen (Status während der Arbeit `geaendert`). Ians Feedback ins LERNLOG; dauerhafte Regeln zusätzlich unter „Skill-Vorschläge“ ins LERNLOG schreiben (Skills kann nur ein Chat mit Ian speichern).
-4. Optional: Ist Ians PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
-5. Dashboard aktualisieren (D), kurze Nachricht an Ian (was eingeplant ist, wann).
+3. Video mit `aendern` → Nils’ Text umsetzen, neu rendern, beide Prüfdurchgänge, dann wie 2 einplanen (Status während der Arbeit `geaendert`). Nils’ Feedback ins LERNLOG; dauerhafte Regeln zusätzlich unter „Skill-Vorschläge“ ins LERNLOG schreiben (Skills kann nur ein Chat mit Nils speichern).
+4. Optional: Ist Nils’ PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
+5. Dashboard aktualisieren (D), kurze Nachricht an Nils (was eingeplant ist, wann).
 
 ## D) Dashboard aktualisieren
 1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
 2. Artifact lesen → aktuelle Version. Veröffentlichen aus Dateien (`Artifact` bzw. `publish_files`) mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
-3. `index.html` nie ändern (Ian nutzt die Knöpfe „Passt“/„Ändern“).
+3. `index.html` nie ändern (Nils nutzt die Knöpfe „Passt“/„Ändern“).
