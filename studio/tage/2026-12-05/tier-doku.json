@@ -1,6 +1,28 @@
 {
  "videos": [
   {
+   "id": "2026-12-05-tier-doku-elefant",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/Videos/06 Elefant",
+   "titel": "Ein Elefant zieht bei dir ein",
+   "dauer": "93 s",
+   "was_neu": [
+    "Erster Test mit einem verrückten Tier (Nils, 05.12.): Elefant im Reihenhausgarten, 6 Gärten werden zur Weide",
+    "Läuft er gut, kommen ab und zu weitere Spezial-Tiere (Pinguin liegt bereit); sonst wieder normale Tiere"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder (erste Bilder, Hook mit Rüssel im Fenster, Baustellen, Abspann) ok",
+    "Durchgang 2 (finales 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Ton −13,9 LUFS, Musik bis zum Ende, 75 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-05-tier-doku-elefant.mp4",
+   "upload": {
+    "text": "Ein Elefant zieht bei dir ein 🐘 Sechs Gärten, ein Pool vom Nachbarn und am Ende die ganze Straße … (Reiner Spaß – bitte nicht nachmachen 😅) #tierarchitekt #elefant #tiere #animation #shorts",
+    "youtube_titel": "Ein Elefant zieht bei dir ein 🐘",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-tier-doku-elefant.mp4"
+   }
+  },
+  {
    "id": "2026-12-05-tier-doku-pinguin",
    "format": "Tier-Doku",
    "ordner": "formate/tier-doku/folgen/2026-12-05-pinguin",
