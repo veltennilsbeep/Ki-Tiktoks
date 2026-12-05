@@ -32,7 +32,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 
 ## Grenzen der Cloud-Umgebung
 - Die Shell erreicht GitHub und npm/pip, aber NICHT ElevenLabs-Downloads, Poly Haven, Mixkit, Pixabay. Deshalb liegen Assets hier im Repository.
-- **Downloader (statt BAT-Dateien für Ian):** Für jede Datei von dort einen Auftrag `downloads/auftraege/<name>.json` committen und pushen:
+- **Downloader (statt BAT-Dateien für Nils):** Für jede Datei von dort einen Auftrag `downloads/auftraege/<name>.json` committen und pushen:
   `{"dateien": [{"url": "https://…", "ziel": "formate/<format>/folgen/<name>/audio/voiceover.mp3"}]}`
   GitHub Actions (`.github/workflows/downloader.yml`) lädt die Dateien in ca. 1 Minute und committet sie. Danach `git fetch --depth=5 origin main:refs/remotes/origin/main && git merge --ff-only origin/main`. Ergebnis pro Datei in `downloads/erledigt/<name>.json`. Erlaubte Hosts: elevenlabsusercontent.com, elevenlabs.io, polyhaven, mixkit, pixabay. Ziel nur unter `formate/` oder `shared/`, max. 95 MB. ElevenLabs-Links laufen nach ein paar Stunden ab, also sofort beauftragen.
 - Nicht im Repository (über 95 MB, liegen nur auf Nils’ PC): Backrooms-Rohmodelle `arachnid-character.zip`, `async-backrooms-hazmat.zip`, `Yasu's_Backrooms_Material_Pack_v1.0.zip`; `Erfindungen bauen Format\3D Objekte\Blender.zip`; Poly-Haven-Bäume `fir_tree_01`, `pine_sapling_medium`, `pine_tree_01` (.bin).
