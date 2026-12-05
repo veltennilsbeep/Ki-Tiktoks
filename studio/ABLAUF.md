@@ -6,7 +6,7 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 ## Feste Daten
 - **Repos:** `veltennilsbeep/ki-tiktoks` (privat, Arbeit) und `veltennilsbeep/ki-tiktoks-uploads` (öffentlich, nur fertige MP4s für Metricool).
 - **Dashboard:** Artifact „Nils Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`.
-  Datenbank-Collection `feedback/<video-id>`: `entscheidung` = `stopp` (Knopf „Nicht hochladen“) | `passt` (wieder freigegeben) | `im_chat` (im Chat mit Nils geändert, neue Version liegt bereit), `text`, `zeit`.
+  Datenbank-Collection `feedback/<video-id>`: `entscheidung` = `stopp` (Knopf „Nicht hochladen“) | `freigegeben` (Knopf „Für Upload freigeben“) | `passt` (zurückgenommen) | `im_chat` (im Chat mit Nils geändert, neue Version liegt bereit), `text`, `zeit`.
   **Nils gibt Feedback im Chat, nicht auf der Seite.** Es gibt keine Notiz-Felder mehr (`notizen` ignorieren).
 - **Zeitzone:** Europe/Warsaw. Datum `JJJJ-MM-TT` immer in dieser Zeitzone bestimmen.
 
@@ -14,12 +14,15 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 | Format-Ordner | Videos/Tag | Metricool-Brand | Netzwerke | Skills |
 |---|---|---|---|---|
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
-| erfindungen | 1 | 8268711 (Kanal ehem. „Wie überlebst du“, wird umbenannt) | tiktok, youtube | erfindungen-skript, erfindungen-video |
+| erfindungen | 1 | 8268711 (Kanal **ron.films**, ehem. „Wie überlebst du“) | tiktok, youtube | erfindungen-skript, erfindungen-video |
 | meine-schule | 1 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video |
 
 Hinweis: Ronblox (8579241) zeigt seit 05.12. nur noch **„Meine Schule liegt …“** (Hauptformat), KEINE „In dieser Stadt“-Videos mehr. Posting-Zeit Ronblox: **16:00**.
 Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
+
+## Musik (Pflicht, seit 05.12.)
+- **Nur lizenzfreie Musik** (z. B. Artlist mit Nils’ Abo, Mixkit-Music, YouTube Audio Library). **Keine Game-/Film-Soundtracks oder Covers davon** (Undertale, Zelda usw.) – YouTube hat „Meine Schule – See“ deswegen gesperrt (Content ID). Leiser machen hilft nicht.
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
 - YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
@@ -60,7 +63,7 @@ Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtub
 
 ## C) Upload (18:00)
 1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen. Außerdem `studio/tage/<datum>/*.json` frisch pullen – ein Chat kann ein Video schon geändert haben.
-2. Video ohne Feedback, mit `passt` oder `im_chat` (dann die neue Version aus der JSON-Datei) → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = feste Posting-Zeit des Kanals laut Hinweis oben, sonst beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). TikTok braucht `tiktokData.title` (kurzer Titel), sonst lehnt Metricool ab. Metricool kopiert das Video beim Einplanen in den eigenen Speicher – die Datei im Uploads-Repo darf danach gelöscht werden. YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
+2. Video ohne Feedback, mit `freigegeben`, `passt` oder `im_chat` (dann die neue Version aus der JSON-Datei) → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = feste Posting-Zeit des Kanals laut Hinweis oben, sonst beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). TikTok braucht `tiktokData.title` (kurzer Titel), sonst lehnt Metricool ab. Metricool kopiert das Video beim Einplanen in den eigenen Speicher – die Datei im Uploads-Repo darf danach gelöscht werden. YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
 3. Video mit `stopp` → nicht einplanen, Status `gestoppt`. Im Lernlog vermerken.
 4. Optional: Ist Nils’ PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
 5. Dashboard aktualisieren (D), kurze Nachricht an Nils (was eingeplant ist, wann).

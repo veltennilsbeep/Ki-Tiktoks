@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-05",
- "stand": "16:20 – See-Folge ist online",
+ "stand": "16:25 – ron.films ergänzt",
  "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Neu: Der Kanal „Wie überlebst du“ macht ab heute Erfindungen im Toaster-Stil – erstes Video: der Föhn.",
  "kanaele": [
   {
@@ -44,6 +44,27 @@
    ],
    "urteil": "Stärkster TikTok-Kanal, aber leicht fallend. Ab heute nur noch „Meine Schule liegt …“ – das neue Hauptformat muss jetzt zeigen, ob es die 700+ hält.",
    "aenderung": "Ab 06.12. täglich eine neue Schul-Folge an einem neuen Ort, Posting 16:00."
+  },
+  {
+   "name": "ron.films (ehem. Wie überlebst du)",
+   "format": "Erfindungen",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Toaster 265 (03.12.), 22 Likes",
+     "wiedergabe": "nicht verfügbar (privater Account)",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Kanal-Aufrufe zuletzt 4–17/Tag, 20 Abos",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Neustart mit Erfindungen im Toaster-Stil. Der Toaster hat besser interagiert als die alten Überlebens-Videos, aber 1 Video ist noch keine Aussage. Föhn ist das zweite.",
+   "aenderung": "Täglich 1 Erfindung, jedes Video mit anderem Gerät und stärkerem Payoff."
   }
  ],
  "videos": [
