@@ -77,3 +77,6 @@ Nils kopiert auf dem Dashboard „Nils Studio – Video <id> (…): “ in einen
 3. Mit Nils klären, umsetzen, neu rendern, beide Prüfdurchgänge. Neue Version unter derselben `<id>` ins Uploads-Repo, Vorschau neu, JSON (`was_neu`, `pruefung`) aktualisieren, Dashboard (D) neu veröffentlichen, in der Dashboard-Datenbank `feedback/<id>` auf `entscheidung: im_chat` setzen.
 4. Ist es schon nach 18 Uhr und das Video bereits in Metricool eingeplant: den geplanten Post mit `updateScheduledPost` auf die neue Version umstellen (nach Nils’ Okay).
 5. Was Nils fürs Format künftig will: ins LERNLOG (Abschnitt „Nils’ Feedback“), dauerhafte Regeln zusätzlich als Skill-Änderung vorschlagen (Karte), und bei Bedarf `studio/ABLAUF.md`/Plan anpassen. So greifen es die automatischen Läufe ab dem nächsten Tag auf.
+
+## F) Wenn ein Chat etwas außerhalb der Routine einplant
+Jedes Video, das ein Chat über Metricool einplant (z. B. fertige Videos von Nils’ PC), kommt **sofort auch ins Dashboard**: `studio/tage/<datum>/<format>.json` ergänzen (Status `eingeplant`, `geplant_fuer`), Vorschau 540×960 erzeugen, Kanal in `analyse.json` eintragen, falls er fehlt, dann D. Nils prüft auf der Seite, was rausgeht.
