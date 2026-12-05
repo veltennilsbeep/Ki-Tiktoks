@@ -7,10 +7,12 @@
 | 03.12. | #08 Toaster (82 s) | YouTube | ? | 49 s von 82 s (60 %) | 66,7 % weitergeschaut | Zahlen von Nils (YouTube Studio) |
 
 ## Erkenntnisse
+- 05.12.: #10 Kamera (67 s, Optik statt Motor) für 06.12. 10:00 eingeplant – erster Test der 10-Uhr-Zeit; Zahlen mit Föhn (20:00) vergleichen.
 - 05.12. (Nils): Toaster „ganz okay“ – Weiterschau 66,7 % (Ziel ≥ 70 %), Ø 49 s von 1:22 (60 %, Ziel ≥ 80 %). Mehr geht, aber Richtung stimmt.
 - Hebel für #09: kürzer (66 s statt 82 s), Stufen knapper, Witz-Einblendungen, neuer Payoff-Ort.
 
 ## Nils’ Feedback
+- 05.12. abends (Chat): Föhn auf 05.12. 20:00 vorgezogen. Nächstes Video direkt produzieren und 06.12. um 10:00 posten (10 Uhr „geht eigentlich auch“).
 - 05.12. zu #09 Föhn: **Hook „super gut“** (Pappe faltet sich ab Bild 1, direkt erster Handgriff) – so beibehalten.
 - 05.12. zu #09: **Keine bunten Comic-Einblendungen** („ARM TOT.“ in Gelb, „ZIEP!“, „HITZESTAU!“, farbige Pillen, rote Bildtönung) – wirkt billig und nimmt die Cleanheit. Nur noch dezente weiße Bauteil-Labels (dunkle, halbtransparente Kapsel) und grafische Hilfen (Uhr, Pfeile). Was die Stimme sagt, nicht zusätzlich als Text einblenden.
 - 05.12.: „STUFE n“-Overlay bleibt vorerst; Nils überlegt, es später wegzulassen (dann testen).
@@ -18,6 +20,7 @@
 - 05.12.: Kanal bleibt bei Erfindungen im blauen Toaster-Stil. Von Video zu Video verbessern, Variation reinbringen.
 
 ## Skill-Vorschläge (noch nicht gespeichert)
+- erfindungen-video: `glowify()` nie auf Teile anwenden, deren Material pro Frame geändert wird (Projektion, Sensor, Wachs) – der Klon friert die Änderungen ein (#10: Backpapier-Projektion war unsichtbar). Karton-Maßstab (~0,3 m Objekt) braucht im Hochformat ~0,7–0,9 m Kameraabstand bei fov 40–46.
 - erfindungen-video/-skript: Einblendungen nur als dezente weiße Labels; keine Comic-Wörter/Farbpillen/Bildtönungen. `window.DURATION` = Ende des letzten Worts + 0,2 s.
 - erfindungen-video: Zack-Bühne liegt in `shared/pipeline-erfindungen/` (render_video.mjs nutzt /opt/pw-browsers, `npm i three@0.170 playwright-core` in /tmp/work/scene). Kamera-Abstände im Hochformat: ganzes Objekt (~0,2 m) braucht ~0,5–0,7 m Abstand bei fov 42–46.
 - erfindungen-video: `glowify()` klont Materialien – Teile, deren Material pro Frame geändert wird (Hitze, Röntgen), mit `userData.noGlow = true` markieren.

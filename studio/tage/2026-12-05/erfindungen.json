@@ -24,7 +24,33 @@
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-erfindungen-foehn.mp4"
    },
    "ordner": "formate/erfindungen/Audio 09 Foehn",
-   "geplant_fuer": "06.12. 10:00 · TikTok + YouTube (Metricool-Post 455593866)"
+   "geplant_fuer": "05.12. 20:00 · TikTok + YouTube (Nils im Chat, Metricool-Post 455678074)"
+  },
+  {
+   "id": "2026-12-06-erfindungen-kamera",
+   "format": "Erfindungen (ron.films)",
+   "titel": "Wir erfinden die Kamera nach",
+   "dauer": "67 s",
+   "was_neu": [
+    "Nils im Chat (05.12. abends): nächstes Video gleich fertig machen, Post 06.12. um 10:00",
+    "Optik statt Motor/Wind: Schuhkarton-Lochkamera → Lupe → Asphaltplatte (1826) → Film + Federverschluss (1888) → Bildsensor (1975)",
+    "Kerze aus Stufe 1 kommt im Payoff zurück: Kerzen auf dem Geburtstagskuchen werden geknipst, bevor sie ausgepustet werden",
+    "Röntgen-Strahlen zeigen, warum das Bild auf dem Kopf steht; Makro auf die Sensor-Pixel mit Helligkeitszahlen",
+    "Nur dezente weiße Labels, Video endet 0,2 s nach dem letzten Wort"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder je Stufe): Projektion auf dem Backpapier unsichtbar (glowify klonte das Material) → behoben; Kamera viel zu nah (Karton füllte das Bild) → Abstände ×2,1; Sensor vom schwarzen Rahmen verdeckt → nach vorn gesetzt; Lupengriff ragte in den Tisch → seitlich; Kamera-Check: 1 Drehung mit 203°/s bei 20,5 s → Zwischen-Key, danach 0 Funde",
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): alle Stufen lesbar, 0 Schwarzbilder, Ton −15,1 LUFS, Spitze −1,6 dBFS, 67,1 s (letztes Wort 66,9 s), 44 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 10:00 · TikTok + YouTube (Metricool-Post 455708826)",
+   "vorschau": "vorschau/2026-12-06-erfindungen-kamera.mp4",
+   "upload": {
+    "text": "Wir erfinden die Kamera nach 📸 Vom Schuhkarton mit Nadelloch über Lupe, Asphaltplatte und Film bis zum Bildsensor – in 5 Stufen. Welche Erfindung soll als Nächstes? 👇 #kamera #erfindung #erfindungen #geschichte #wissen #technik #fotografie #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden die Kamera nach 📸 #shorts",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-erfindungen-kamera.mp4"
+   },
+   "ordner": "formate/erfindungen/Audio 10 Kamera"
   }
  ]
 }
