@@ -24,6 +24,7 @@ export const ROOF = { cx: -6.75, half: 4.05, ridge: 8.8, eave: 6.0 };  // unser 
 export const STAIR = { x: -6.75, z0: 6.25, step: 0.6, h: 0.52, n: 17, w: 1.4 };
 export const CHUTE = { x: -2.4, y0: 5.75, z0: 6.2, y1: 0.45, z1: 13.8, w: 1.0 };
 export const PILE = { x: -2.4, z: 15.4, r: 1.5 };
+export const IGLU = { x: 8.25, z: 27.5, R: 7.5, ring: 0.95, nr: 11, crane: [16.6, 34.0] };
 
 function st(m, key) { m.userData.merge = key; return m; }
 function addS(parent, geo, material, pos, rot = [0, 0, 0], scl = 1, key = 'static', opts = {}) { return st(add(parent, geo, material, pos, rot, scl, opts), key); }
@@ -170,13 +171,15 @@ export function buildWorld(scene) {
     const segs = [];
     for (let j = 0; j < 7; j++) segs.push(addS(statics, boxB(0.9, 1.9, 2.0), hedgeMat, [x, 0, 7 + j * 2], 0, 1, 'hedge'));
     O.hedges.push(segs);
-    const f = group(statics, [x, 0, 28]);
+    const mov = k === 3;
+    const f = group(mov ? scene : statics, [x, 0, 28]);
     const fw = mat('#c99a63'), fd = mat('#a87a48');
     const inner = group(f);
     const boards = [], rails = [];
-    for (let z = -7.9; z <= 7.95; z += 0.32) boards.push(addS(inner, boxB(0.05, 1.4, 0.26), fw, [0, 0, z], 0, 1, 'ofence'));
-    rails.push(addS(inner, boxB(0.05, 0.12, 16), fd, [0.06, 0.95, 0], 0, 1, 'ofence'));
-    rails.push(addS(inner, boxB(0.05, 0.12, 16), fd, [0.06, 0.35, 0], 0, 1, 'ofence'));
+    const fb = (geo, m, pos) => mov ? add(inner, geo, m, pos, 0, 1, { group: 'ofence3' }) : addS(inner, geo, m, pos, 0, 1, 'ofence');
+    for (let z = -7.9; z <= 7.95; z += 0.32) boards.push(fb(boxB(0.05, 1.4, 0.26), fw, [0, 0, z]));
+    rails.push(fb(boxB(0.05, 0.12, 16), fd, [0.06, 0.95, 0]));
+    rails.push(fb(boxB(0.05, 0.12, 16), fd, [0.06, 0.35, 0]));
     f.userData = { boards, rails };
     O.oldFences.push(f);
   });
@@ -466,6 +469,44 @@ export function buildWorld(scene) {
     }
     // Eisfläche (liegt über der Straße, wächst von der Mitte aus)
     O.ice = add(scene, flat(new THREE.PlaneGeometry(L - 0.4, 2 * S.R - 0.3)), new THREE.MeshLambertMaterial({ color: '#e4f5fc' }), [cx, 0.012, S.zc], 0, 1, { group: 'ice', cast: false });
+  }
+
+  // ================= RIESEN-IGLU (Gärten 3 + 4) =================
+  {
+    const I = IGLU, T = 0.55, dphi = I.ring / I.R;
+    const tex = O.iceTex.clone(); tex.needsUpdate = true; tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(1, 1);
+    const bm = new THREE.MeshLambertMaterial({ map: tex, color: '#eef9ff' });
+    O.igluRings = [];
+    for (let r = 0; r < I.nr; r++) {
+      const p0 = r * dphi, pm = p0 + dphi / 2, Rm = I.R - T / 2;
+      const circ = 2 * Math.PI * Rm * Math.cos(pm), n = Math.max(6, Math.floor(circ / 1.25)), bw = circ / n - 0.05;
+      const blocks = [];
+      for (let i = 0; i < n; i++) {
+        const th = Math.PI / 2 + (i + (r % 2) * 0.5) / n * Math.PI * 2;
+        let d = ((th - Math.PI / 2) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI); if (d > Math.PI) d -= 2 * Math.PI;
+        if (r < 3 && Math.abs(d) < 0.2) continue;                     // Eingang (Richtung +x)
+        const m = add(scene, box(bw, I.ring - 0.05, T), bm, [I.x + Rm * Math.cos(pm) * Math.sin(th), Rm * Math.sin(pm), I.z + Rm * Math.cos(pm) * Math.cos(th)], 0, 1, { group: 'ib' + r + '_' + i });
+        m.rotation.set(-pm, th, 0, 'YXZ'); m.userData.home = m.position.y; m.userData.u = ((i / n) + 1) % 1;
+        blocks.push(m);
+      }
+      O.igluRings.push(blocks);
+    }
+    // Eingangstunnel (Halbbogen aus Eis)
+    const s = new THREE.Shape(); s.absarc(0, 0, 1.45, 0, Math.PI, false); s.lineTo(-1.05, 0); s.absarc(0, 0, 1.05, Math.PI, 0, true); s.closePath();
+    const tg = new THREE.ExtrudeGeometry(s, { depth: 2.4, bevelEnabled: false, curveSegments: 16 }); tg.rotateY(Math.PI / 2);
+    O.tunnel = add(scene, tg, bm, [I.x + I.R - 0.9, 0.01, I.z], 0, 1, { group: 'tunnel' });
+    O.igluFloor = add(scene, flat(new THREE.CircleGeometry(I.R - 0.5, 40)), mat('#f1f8fc'), [I.x, 0.012, I.z], 0, 1, { group: 'igluFloor', cast: false, noPass: true });
+    // Schlussstein + Kran
+    const top = I.R * Math.sin(I.nr * dphi);
+    O.cap = add(scene, new THREE.CylinderGeometry(I.R * Math.cos(I.nr * dphi) + 0.25, I.R * Math.cos(I.nr * dphi) + 0.35, 0.55, 20), bm, [I.x, top - 0.1, I.z], 0, 1, { group: 'cap' });
+    O.cap.userData.home = top - 0.1;
+    const [kx, kz] = I.crane, ang = Math.atan2(I.x - kx, I.z - kz), L = Math.hypot(I.x - kx, I.z - kz);
+    O.craneMast = add(scene, boxB(0.5, 11.2, 0.5), mat('#f2b631'), [kx, 0, kz], 0, 1, { group: 'crane' });
+    O.craneJib = group(scene, [kx, 11.0, kz], [0, ang, 0]);
+    add(O.craneJib, box(0.4, 0.4, L + 2.5), mat('#f2b631'), [0, 0, L / 2 - 1.0], 0, 1, { group: 'crane' });
+    add(O.craneJib, boxB(1.0, 0.9, 1.2), mat('#5b5f66'), [0, -0.2, -1.6], 0, 1, { group: 'crane' });
+    O.craneCable = add(scene, new THREE.CylinderGeometry(0.025, 0.025, 1, 6), mat('#2f2f37'), [I.x, 0, I.z], 0, 1, { group: 'cable', cast: false });
+    O.craneCable.geometry.translate(0, -0.5, 0);
   }
 
   // ================= PINGUINE =================

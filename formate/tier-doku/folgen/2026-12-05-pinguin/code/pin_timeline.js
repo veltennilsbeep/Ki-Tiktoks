@@ -5,8 +5,8 @@ import WCUT from './words_cut.json' with { type: 'json' };
 import { makeWarp, planShots } from './timewarp.js';
 export const { toNew, U, R } = makeWarp(WRAW, WCUT);
 
-export const END_T = 105.615;                 // „Folg mir …“
-export const DURATION = 109.2;                // ~1,8 s nach „Bewohner!“
+export const END_T = 111.94;                // „Folg mir …“
+export const DURATION = 115.525;               // ~1,8 s nach „Bewohner!“
 const UD = (t, a, b, c, d) => Math.min(R(t, a, b), 1 - R(t, c, d));
 const D2R = Math.PI / 180, PI = Math.PI;
 // Layout (muss zu pinguin.js passen)
@@ -19,6 +19,7 @@ const ROOF = { cx: -6.75, half: 4.05, ridge: 8.8, eave: 6.0 };
 const STAIR = { x: -6.75, z0: 6.25, step: 0.6, h: 0.52, n: 17 };
 const CHUTE = { x: -2.4, y0: 5.75, z0: 6.2, y1: 0.45, z1: 13.8 }, PILE = { x: -2.4, z: 15.4 };
 const BUS_Z = -12.6, BUS_STOP = -6;
+const IG = { x: 8.25, z: 27.5, R: 7.5 };
 const roofY = x => ROOF.ridge - (x - ROOF.cx) * (ROOF.ridge - ROOF.eave) / ROOF.half;
 
 // ---------------- Kaiserpinguin ----------------
@@ -51,10 +52,10 @@ const P0 = [
   // 6: allein, Bus
   K(78.54, -4.4, 18.2, { tp: true, rot: 0.3, nod: 0.45 }), K(84.42, -4.4, 18.2, { rot: 0.3, nod: 0.4 }),
   K(84.43, -9.0, -8.4, { tp: true, rot: PI * 0.85, flap: 0.5 }), K(87.9, -9.0, -8.4, { rot: PI * 0.85, flap: 0.5 }),
-  K(87.92, -5.2, -9.6, { tp: true, rot: PI * 0.1, flap: 0.3 }), K(100.08, -5.2, -9.6, { rot: PI * 0.1, flap: 0.3 }),
+  K(87.92, -5.2, -9.6, { tp: true, rot: PI * 0.1, flap: 0.3 }), K(106.36, -5.2, -9.6, { rot: PI * 0.1, flap: 0.3 }),
   // 7: Kuscheln (Mitte), Abspann
-  K(100.09, -5.0, -11.0, { tp: true, rot: 0.1, nod: -0.1, beak: 0.6 }), K(105.6, -5.0, -11.0, { rot: 0.1, nod: -0.1, beak: 0.8 }),
-  K(END_T, -1.2, -11.0, { tp: true, rot: PI / 2, nod: 0.05, flap: 0.5 }), K(DURATION, -1.2, -11.0, { rot: PI / 2 + 0.05, nod: -0.1, look: 0.15, flap: 0.8 }),
+  K(106.37, IG.x, IG.z, { tp: true, rot: 0.1, nod: -0.1, beak: 0.6 }), K(111.88, IG.x, IG.z, { rot: 0.1, nod: -0.1, beak: 0.8 }),
+  K(END_T, IG.x + 2.95, IG.z, { tp: true, rot: PI / 2, nod: 0.05, flap: 0.5 }), K(DURATION, IG.x + 2.95, IG.z, { rot: PI / 2 + 0.05, nod: -0.1, look: 0.15, flap: 0.8 }),
 ];
 function lerpAngle(a, b, u) { let d = ((b - a + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI; return a + d * clamp01(u); }
 const NUM = ['y', 'beak', 'flap', 'nod', 'look', 'slide', 'pitch', 'fish'];
@@ -88,12 +89,12 @@ const COL = [];
 const HUD = [];
 { // dichter Kuschelhaufen um (-5, -11), Mitte frei für den Haupt-Pinguin
   const pts = []; for (let q = -6; q <= 6; q++) for (let p = -6; p <= 6; p++) { const x = p * 0.58 + (q % 2) * 0.29, z = q * 0.5; if (Math.hypot(x, z) > 0.4) pts.push([x, z]); }
-  pts.sort((a, b) => Math.hypot(...a) - Math.hypot(...b)); for (let k = 0; k < 49; k++) HUD.push([-5 + pts[k][0], -11 + pts[k][1]]); }
+  pts.sort((a, b) => Math.hypot(...a) - Math.hypot(...b)); for (let k = 0; k < 49; k++) HUD.push([IG.x + pts[k][0], IG.z + pts[k][1]]); }
 const EXIT0 = 85.55;
 export function colonyAt(k, t) {
   const seed = (k * 0.618) % 1;
   if (t < EXIT0) return { visible: false };
-  if (t >= 100.09) { const [x, z] = HUD[k]; return { visible: true, x, z, rot: Math.atan2(-5 - x, -11 - z) + 0.4 * (seed - 0.5), rock: Math.sin(toNew(t) * 3 + k) * 0.05 }; }
+  if (t >= 106.37) { const [x, z] = HUD[k]; return { visible: true, x, z, rot: Math.atan2(IG.x - x, IG.z - z) + 0.4 * (seed - 0.5), rock: Math.sin(toNew(t) * 3 + k) * 0.05 }; }
   const te = EXIT0 + k * 0.045, door = [busAt(Math.min(t, 87.85)).x + 3.9, -10.9];
   const [tx, tz] = COL[k];
   if (t < te) return { visible: false };
@@ -124,7 +125,7 @@ const OURG = [XC(2), 0.5, 20], ALL = [0, 0, 20], POOLC = [PC[0], -0.4, PC[1]], S
 const COOLC = [CC[0], 1.4, CC[1]], COOLIN = [CC[0], 0.75, 25.6], CAN = [CANNON.x, 1.2, CANNON.z];
 const GARP = [GAR.x, 1.2, 0.2], GARIN = [GAR.x, 1.2, 1.4], STREET = [-6, 0.5, -11], HOUSE = [ROOF.cx + 1, 5, 7];
 const STAIRC = [STAIR.x, 3.5, 11], CHUTEC = [CHUTE.x, 2.6, 10.5], PILEC = [PILE.x, 0.4, PILE.z];
-const STALLC = [(STALL.x0 + STALL.x1) / 2, 2, STALL.zc], HUDC = [-5, 0.6, -11];
+const STALLC = [(STALL.x0 + STALL.x1) / 2, 2, STALL.zc], HUDC = [IG.x, 0.6, IG.z], IGC = [IG.x, 2.5, IG.z], IGTOP = [IG.x, 7.0, IG.z];
 // [t, focus, yaw°, dist, elev°, fov, novar]
 const MAIN = [
   [0.0, PH, 25, 2.4, 10, 44], [1.0, P, 35, 4.6, 18, 44],
@@ -151,13 +152,14 @@ const MAIN = [
   [77.38, HOUSE, 30, 22, 34, 46],
   [78.54, P, 20, 5, 24, 44], [79.6, PH, 10, 2.5, 8, 44], [80.55, OURG, 35, 30, 54, 46], [82.0, P, -30, 6, 30, 44, 1], [82.83, PH, 15, 2.4, 8, 44],
   [84.43, STREET, 75, 24, 26, 46], [85.4, [-3, 1, -11], 160, 7, 14, 46], [86.38, [-1.1, 2.05, -13.1], 90, 5, 4, 44], [87.4, STREET, 100, 22, 30, 46],
-  [87.92, STREET, 285, 18, 34, 46], [88.9, COOLC, 200, 12, 30, 46], [89.87, STREET, 75, 24, 32, 46, 1],
-  [90.53, STREET, 260, 36, 34, 46], [91.5, STREET, 110, 34, 36, 46, 1], [92.23, [STALL.x1 + 3.5, 0.8, -11], 60, 9, 22, 44], [93.0, [STALL.x0 - 3.5, 0.8, -11], 300, 9, 22, 44],
-  [93.6, STALLC, 285, 34, 34, 46], [94.4, STALLC, 250, 32, 30, 46, 1], [95.2, STALLC, 75, 34, 32, 46],
-  [95.65, STALLC, 100, 32, 36, 46, 1], [96.6, STALLC, 290, 34, 44, 46, 1], [97.2, [-5, 0.6, -11], 270, 8, 12, 56], [98.37, STALLC, 260, 38, 40, 46],
-  [99.1, [-5, 1.0, -10], 100, 7, 18, 56],
-  [100.09, HUDC, 90, 7, 34, 56], [101.2, HUDC, 60, 5, 24, 56, 1], [102.5, HUDC, 20, 4.5, 50, 56], [103.6, HUDC, 100, 6.5, 40, 56],
-  [END_T, 'pe', 90, 2.6, 6, 44], [107.0, 'pe', 112, 2.2, 4, 44], [108.2, 'pe', 70, 2.4, 8, 44],
+  [87.92, STREET, 285, 18, 34, 46], [89.9, COOLC, 200, 12, 30, 46],
+  [91.16, IGC, 150, 30, 50, 46], [92.88, IGC, 120, 26, 44, 46, 1], [93.88, [11, 0.6, 27], 70, 9, 22, 44], [94.75, IGC, 200, 32, 56, 46],
+  [96.08, IGC, 140, 22, 34, 46], [96.9, [IG.x + 4, 0.6, IG.z - 6], 160, 7, 20, 44], [97.46, IGC, 110, 20, 30, 46, 1],
+  [98.36, IGC, 150, 22, 38, 46], [99.29, IGC, 210, 23, 40, 46], [100.19, IGC, 120, 24, 44, 46, 1],
+  [101.51, IGC, 160, 30, 34, 46], [102.53, IGTOP, 150, 10, 30, 46], [103.5, IGTOP, 190, 9, 20, 46, 1],
+  [104.63, IGC, 135, 30, 40, 46], [105.5, [IG.x + 9.5, 1.0, IG.z], 90, 7, 10, 46],
+  [106.37, HUDC, 90, 5.6, 26, 56], [107.48, HUDC, 60, 5, 24, 56, 1], [108.78, HUDC, 20, 4.5, 50, 56], [109.88, HUDC, 100, 5.2, 34, 56],
+  [END_T, 'pe', 90, 2.6, 6, 44], [113.28, 'pe', 112, 2.2, 4, 44], [114.48, 'pe', 70, 2.4, 8, 44],
 ];
 const VAR = [[0, 1, 0], [40, 0.82, 8], [-35, 1.18, -6], [55, 0.9, 10], [-50, 1.1, -4]];
 export function focusPos(f, t) {
@@ -187,7 +189,7 @@ const blocked = (p, tg) => {
 const HEDGE_HIT = p => [-22, -11, 0, 11, 22].some(x => Math.abs(p[0] - x) < 0.7 && p[2] > 5.5 && p[2] < 36 && p[1] < 2.3);
 export const SHOTS = [];
 const follow = f => typeof f === 'string';
-const HARD = [...P0.filter(k => k.tp).map(k => k.t), 22.22, 38.08, 53.06, 66.27, 78.54, 87.92, 100.09, END_T];
+const HARD = [...P0.filter(k => k.tp).map(k => k.t), 22.22, 38.08, 53.06, 66.27, 78.54, 87.92, 106.37, END_T];
 const toOldT = (x, lo = 0, hi = DURATION) => { for (let q = 0; q < 50; q++) { const m = (lo + hi) / 2; if (toNew(m) < x) lo = m; else hi = m; } return (lo + hi) / 2; };
 MAIN.sort((a, b) => a[0] - b[0]);
 const PLAN = planShots(MAIN, HARD, DURATION, toNew, toOldT);
@@ -276,16 +278,20 @@ export function stateAt(t, s, words) {
   s.bus = busAt(t);
   s.col = Array.from({ length: 49 }, (_, k) => colonyAt(k, t));
   // 7: Eishalle
-  s.barriers = R(t, 92.75, 93.2);
-  s.arches = U(t, 94.0, 95.6);
-  s.walls = R(t, 95.7, 96.2);
-  s.roof = U(t, 96.0, 96.95);
-  s.ice = R(t, 97.3, 98.1);
-  s.warm = t >= 100.09 && t < END_T ? UD(t, 102.6, 103.2, 105.2, 105.6) : 0;
+  s.barriers = 0; s.arches = 0; s.walls = 0; s.roof = 0; s.ice = 0;
+  // 7: Riesen-Iglu
+  s.circle = UD(t, 92.9, 93.3, 95.6, 96.0);
+  s.fenceBoard = u => { const c = toNew(93.95) + u * 0.6; return smooth(clamp01((s.tf - c) / 0.16)); };
+  s.fenceSink = R(t, 94.9, 95.4);
+  s.igluRing = r => r === 0 ? U(t, 96.3, 97.95) : U(t, 98.35 + (r - 1) * 0.255, 98.35 + (r - 1) * 0.255 + 0.42);
+  s.tunnel = R(t, 97.6, 98.0);
+  s.crane = R(t, 101.5, 101.95); s.jib = R(t, 101.9, 102.3);
+  s.capDrop = U(t, 102.45, 104.0); s.cable = t >= 101.95 && t < 104.35 ? 1 : 0;
+  s.warm = t >= 106.37 && t < END_T ? UD(t, 108.88, 109.48, 111.48, 111.88) : 0;
   // Akteure, Kamera
   s.p = penAt(t);
   s.cam = camAt(t);
-  s.inside = (s.cam.pos[0] > STALL.x0 && s.cam.pos[0] < STALL.x1 && Math.abs(s.cam.pos[2] - STALL.zc) < 4.6 && s.roof > 0.99) ||
+  s.inside = (Math.hypot(s.cam.pos[0] - IG.x, s.cam.pos[2] - IG.z) < IG.R - 0.6 && s.cam.pos[1] < 6 && t > 104.0) ||
     (s.cam.pos[0] > COOL.x0 && s.cam.pos[0] < COOL.x1 && s.cam.pos[2] > COOL.z0 && s.cam.pos[2] < COOL.z1 && s.cRoof > 0.99) ? 1 : 0;
   // Labels
   const Lb = [];
@@ -307,10 +313,13 @@ export function stateAt(t, s, words) {
   lab(81.0, 82.75, { text: 'Kolonie', sub: 'tausende Tiere', screen: F, scale: 1.2 });
   lab(83.3, 84.4, { text: '+49', screen: F, scale: 1.5 });
   lab(88.25, 89.8, { text: '50 Pinguine', screen: F, scale: 1.2 });
-  lab(89.87, 90.5, { text: 'zu klein!', screen: F, color: RED, scale: 1.15 });
-  lab(103.5, 105.55, { text: '37 °C', sub: 'in der Mitte', screen: F, color: ORA, scale: 1.4 });
+  lab(90.05, 90.95, { text: 'zu klein!', screen: F, color: RED, scale: 1.15 });
+  lab(93.3, 95.5, { text: '15 m', sub: 'Durchmesser', screen: F, scale: 1.3 });
+  lab(97.5, 98.3, { text: 'Ring 1', screen: F, scale: 1.1 });
+  lab(100.2, 101.4, { text: '11 Ringe', screen: F, scale: 1.2 });
+  lab(109.78, 111.83, { text: '37 °C', sub: 'in der Mitte', screen: F, color: ORA, scale: 1.4 });
   [[20.34, 22.18, 'Pinguin-Kühlhaus'], [36.2, 38.04, 'Schneelandschaft'], [51.94, 53.02, 'Polarbecken'], [64.75, 66.22, 'Fischlager'],
-   [77.38, 78.5, 'Bauchrutsche'], [98.37, 100.05, 'Pinguin-Eishalle']]
+   [77.38, 78.5, 'Bauchrutsche'], [104.63, 106.3, 'Riesen-Iglu']]
     .forEach(([a, b, n]) => lab(a, b, { text: n, screen: [540, 300], scale: 1.2 }));
   s.labels = Lb;
   s.meas = [];

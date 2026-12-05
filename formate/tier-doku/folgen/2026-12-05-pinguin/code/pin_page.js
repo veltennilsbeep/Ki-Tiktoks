@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { createEngine, OUT_W, OUT_H, lerp, smooth, clamp01, easeOutBack } from './engine.js';
-import { buildWorld, posePenguin, POOL, SHAFT, COOL, GARAGE, STAIR, CHUTE, PILE, CANNON, FAN, ROOF } from './pinguin.js';
+import { buildWorld, posePenguin, POOL, SHAFT, COOL, GARAGE, STAIR, CHUTE, PILE, CANNON, FAN, ROOF, IGLU } from './pinguin.js';
 import { stateAt, DURATION, SHOTS, focusPos, END_T, toNew, U, SNOW_T } from './pin_timeline.js';
 
 const P = new URLSearchParams(location.search);
@@ -71,6 +71,19 @@ export function apply(s) {
   const NB = O.roofBays.length;
   O.roofBays.forEach((m, b) => { const k = clamp01(s.roof * NB * 1.15 - b * 1.0); if (vis(m, k)) m.position.y = m.userData.home.y + (1 - smooth(k)) * 7; });
   if (vis(O.ice, s.ice)) O.ice.scale.set(Math.max(0.001, smooth(s.ice)), Math.max(0.001, smooth(clamp01(s.ice * 1.4))), 1);
+  // ---------- Riesen-Iglu ----------
+  { const f = O.oldFences[3], { boards, rails } = f.userData, n = boards.length;
+    boards.forEach((b, j) => { b.rotation.x = 1.5 * s.fenceBoard(j / (n - 1)); });
+    rails.forEach((r, q) => { r.position.y = lerp(q ? 0.35 : 0.95, 0.06 + q * 0.06, smooth(s.fenceBoard(1))); });
+    f.position.y = -0.6 * smooth(s.fenceSink); f.visible = s.fenceSink < 0.999; }
+  O.igluRings.forEach((blocks, r) => { const ru = s.igluRing(r);
+    blocks.forEach(m => { const k = clamp01((ru * 1.15 - m.userData.u) / 0.15); if (vis(m, k)) m.position.y = m.userData.home + (1 - smooth(k)) * 2.5; }); });
+  vis(O.igluFloor, s.igluRing(0)); if (vis(O.tunnel, s.tunnel)) O.tunnel.scale.set(1, Math.max(0.001, pop(s.tunnel)), 1);
+  if (vis(O.craneMast, s.crane)) O.craneMast.scale.y = Math.max(0.001, smooth(s.crane));
+  if (vis(O.craneJib, s.jib)) O.craneJib.scale.set(1, 1, Math.max(0.001, smooth(s.jib)));
+  const capY = lerp(10.2, O.cap.userData.home, smooth(s.capDrop));
+  vis(O.cap, s.cable || s.capDrop > 0.999 ? 1 : 0); O.cap.position.y = capY;
+  O.craneCable.visible = !!s.cable; O.craneCable.position.y = 10.85; O.craneCable.scale.y = Math.max(0.01, 10.85 - capY - 0.25);
   // ---------- Pinguine ----------
   const pp = s.p;
   posePenguin(O.pen, { ...pp, tf });
@@ -166,7 +179,9 @@ export function drawOverlay(g, s) {
   if (s.hot && s.time < 7.8 && s.cam.dist > 8) { const k = s.time < 0.3 ? s.time / 0.3 : 1; waves(g, [[p.x - 0.2, 1.22, p.z], [p.x + 0.2, 1.22, p.z]], '#ff8a3c', 0.9 * k, tf, 0.35, 0.035); }
   if (s.fanHeat > 0) waves(g, [0, 1].map(i => [FAN.x - 0.45 - i * 0.3, 0.8, FAN.z + 0.05 * i]), '#ff8a3c', s.fanHeat, tf, 0.35, 0.04);
   if (s.stink > 0) waves(g, [[-1.5, 0.6, -4.2], [-3.5, 0.3, -9], [0.5, 0.3, -10.5], [-7, 0.3, -11.5], [4, 0.3, -9.2], [-10, 0.3, -9.5], [7, 0.3, -12]], '#9bd36a', s.stink, tf, 1.6, 0.18);
-  if (s.warm > 0) waves(g, [[-6, 1.2, -11], [-5, 1.25, -10.4], [-4, 1.2, -11.3], [-5.2, 1.3, -11.8]], '#ff8a3c', s.warm, tf, 1.2, 0.1);
+  if (s.warm > 0) waves(g, [[IGLU.x - 1, 1.2, IGLU.z], [IGLU.x, 1.25, IGLU.z + 0.6], [IGLU.x + 1, 1.2, IGLU.z - 0.3], [IGLU.x - 0.2, 1.3, IGLU.z - 0.8]], '#ff8a3c', s.warm, tf, 1.2, 0.1);
+  if (s.circle > 0) { const pts = []; for (let i = 0; i <= 64; i++) { const a = i / 64 * Math.PI * 2; pts.push(project([IGLU.x + Math.cos(a) * IGLU.R, 0.15, IGLU.z + Math.sin(a) * IGLU.R])); }
+    if (!pts.some(q => q[2] > 1)) { const n = Math.max(2, Math.round(pts.length * smooth(s.circle * 1.4))); g.save(); g.globalAlpha = Math.min(1, s.circle * 1.5); g.lineCap = 'round'; strokeLine(g, pts.slice(0, n).map(q => [q[0], q[1]]), '#ffc531', [26, 16]); g.restore(); } }
   s.meas.forEach(m => measure(g, m));
   s.labels.forEach(L => {
     const [x, y] = L.screen; g.globalAlpha = L.alpha ?? 1; const sc = L.scale ?? 1;
