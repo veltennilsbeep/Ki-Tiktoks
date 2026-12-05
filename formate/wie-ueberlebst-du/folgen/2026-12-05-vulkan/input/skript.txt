@@ -1,0 +1,11 @@
+Achtung, ein Vulkan bricht aus! Wie überlebst du?
+
+Du bist draußen, als plötzlich der Boden bebt. Hinter der Stadt explodiert der Berg. Eine riesige Aschewolke rollt auf dich zu.
+
+Option 1: Du springst aufs Fahrrad und fährst, so schnell du kannst. Doch die Aschewolke holt dich ein. Du siehst nichts mehr und knallst gegen eine Mülltonne.
+
+Option 2: Deine Nachbarn sitzen schon im Auto. Du springst auf den Rücksitz. Doch die Asche verstopft den Motor. Das Auto bleibt mitten auf der Straße stehen.
+
+Option 3: Du rennst ins Haus und schließt alle Fenster und Türen. Draußen regnet es Asche. Drei Tage später gehst du raus. Die ganze Stadt ist grau, aber du lebst.
+
+Welche Option hättest du gewählt?
