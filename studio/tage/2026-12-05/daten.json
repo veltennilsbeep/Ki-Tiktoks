@@ -43,7 +43,7 @@
     }
    ],
    "urteil": "„Wie überlebst du“ ist eingestellt. Der Kanal macht jetzt Erfindungen im Toaster-Stil. Toaster war ordentlich, aber unter den Zielwerten (70 % / 80 %).",
-   "aenderung": "Heute Föhn: kürzer (68 s statt 82 s), knappere Stufen, Witz-Einblendungen, neuer Payoff-Ort Bad."
+   "aenderung": "Heute Föhn: kürzer (66 s statt 82 s, endet mit dem letzten Wort), knappere Stufen, cleane Einblendungen, neuer Payoff-Ort Bad."
   }
  ],
  "videos": [
@@ -61,14 +61,13 @@
     "Durchgang 1: Standbilder (erste Bilder, Hook mit Rüssel im Fenster, Baustellen, Abspann) ok",
     "Durchgang 2 (finales 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Ton −13,9 LUFS, Musik bis zum Ende, 75 MB"
    ],
-   "status": "eingeplant",
+   "status": "wartet",
    "vorschau": "vorschau/2026-12-05-tier-doku-elefant.mp4",
    "upload": {
     "text": "Ein Elefant zieht bei dir ein 🐘 Sechs Gärten, ein Pool vom Nachbarn und am Ende die ganze Straße … (Reiner Spaß – bitte nicht nachmachen 😅) #tierarchitekt #elefant #tiere #animation #shorts",
     "youtube_titel": "Ein Elefant zieht bei dir ein 🐘",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-tier-doku-elefant.mp4"
-   },
-   "geplant_fuer": "05.12. 18:00 (TikTok + YouTube, Metricool-Post 455296806)"
+   }
   },
   {
    "id": "2026-12-05-tier-doku-pinguin",
