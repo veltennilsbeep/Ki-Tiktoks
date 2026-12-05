@@ -15,7 +15,8 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 |---|---|---|
 | wie-ueberlebst-du | **eingestellt** (Kanal wird zum Erfindungs-/„Wie funktioniert das?“-Kanal, siehe unten) | – (alte Skills nicht mehr benutzen) |
 | backrooms | Backrooms (Fahrstuhl) | backrooms-skript, backrooms-format, backrooms-fahrstuhl |
-| in-dieser-stadt | „In dieser Stadt“ + „Meine Schule liegt …“ (Roblox) | in-dieser-stadt-*, roblox-schule-* |
+| meine-schule | „Meine Schule liegt …“ (Roblox, Kanal Ronblox – aktuelles Hauptformat) | roblox-schule-skript, roblox-schule-video |
+| in-dieser-stadt | „In dieser Stadt“ (Roblox, eingestellt 05.12.) | in-dieser-stadt-* |
 | tier-doku | Tier-Doku | tier-doku-skript, tier-doku-video |
 | frutiger-aero | Frutiger Aero / Zukunft | aero-zukunft-skript, aero-zukunft-video |
 | erfindungen | Erfindungen bauen | erfindungen-skript, erfindungen-video |

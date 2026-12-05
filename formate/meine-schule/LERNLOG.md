@@ -1,4 +1,6 @@
-# Lernlog: in-dieser-stadt (Kanal Ronblox)
+# Lernlog: meine-schule (Kanal Ronblox)
+
+Seit 05.12. ist „Meine Schule liegt …“ das Hauptformat von Ronblox. „In dieser Stadt“ wird nicht mehr gemacht; die Zahlen unten sind die Ausgangsbasis des Kanals.
 
 Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben. Metricool-Brand 8579241, TikTok @ronblox.de + YouTube (seit 05.12. verbunden).
 
@@ -16,5 +18,7 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.
 
 ## Nils’ Feedback
+- 05.12.: Neuorientierung auf „Meine Schule“ – der Ansatz hat ihm bisher am besten gefallen. Posting täglich 16:00.
+- 05.12.: See (v2) für 05.12. 16:00 und Nebelwald (v3) für 06.12. 16:00 eingeplant (TikTok + YouTube). Insel v2 ist fertig, aber noch nicht eingeplant.
 
 ## Skill-Vorschläge (noch nicht gespeichert)
