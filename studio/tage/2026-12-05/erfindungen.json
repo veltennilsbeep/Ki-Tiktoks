@@ -1,0 +1,28 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-05-erfindungen-foehn",
+   "format": "Erfindungen (Kanal ehem. Wie überlebst du)",
+   "titel": "Wir erfinden den Föhn nach",
+   "dauer": "68 s",
+   "was_neu": [
+    "Kürzer: 68 s statt 82 s (Toaster) – Ziel höhere Wiedergabequote",
+    "Knappere Stufen (je 11–14 s), Hook ab Bild 1: Pappe faltet sich",
+    "Witz-Einblendungen (ARM TOT., ZIEP!, HITZESTAU!) und Röntgenblick ins Gehäuse",
+    "Neuer Payoff-Ort: Bad – der beschlagene Spiegel wird freigepustet"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktbögen je Abschnitt): Handtuch wurde nicht gezeichnet (veraltete Grenzbox) → behoben; ~1 s fast leeres Bild bei 12 s (Motor kam zu spät) → Motor fliegt früher ein; Kamera-Check ohne Ruck",
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): Stufen, Witz-Einblendungen und Bad-Payoff ok, keine Schwarzbilder, kein Flackern; Ton −15 LUFS, Spitze −1,7 dBFS, Stimme klar über Musik/SFX"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-05-erfindungen-foehn.mp4",
+   "upload": {
+    "text": "Wir erfinden den Föhn nach 💨 Vom Pappfächer über Motor und Glühdraht bis zum Überhitzungsschutz – in 5 Stufen. Welche Erfindung soll als Nächstes? 👇 #föhn #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden den Föhn nach 💨 #shorts",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-erfindungen-foehn.mp4"
+   },
+   "ordner": "formate/erfindungen/Audio 09 Foehn"
+  }
+ ]
+}

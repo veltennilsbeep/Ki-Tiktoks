@@ -204,7 +204,7 @@ glowify(HANDLE);
 const HANDLE_SCREWS = [-1, 1].map(s => { const sc = makeScrew(0.008, 0.003, steel); ROOT.add(sc); sc.userData.home = V(-0.015, -TR - 0.002, s * 0.009); return sc; });
 const SWITCH = grp(ROOT); { mk(RB(0.012, 0.02, 0.006, 0.002), blackM, SWITCH); mk(RB(0.009, 0.009, 0.006, 0.003), mustard, SWITCH, 0, 0, 0.004).name = 'knob'; }
 glowify(SWITCH);
-const TOWEL = mk(new THREE.PlaneGeometry(0.2, 0.26, 16, 20), towelM, ROOT); TOWEL.castShadow = true; const TOW0 = TOWEL.geometry.attributes.position.array.slice();
+const TOWEL = mk(new THREE.PlaneGeometry(0.2, 0.26, 16, 20), towelM, ROOT); TOWEL.castShadow = true; TOWEL.frustumCulled = false; const TOW0 = TOWEL.geometry.attributes.position.array.slice();
 function drapeTowel(drop, sway) { const p = TOWEL.geometry.attributes.position; const fx = TX + TL / 2 + 0.006;
   for (let i = 0; i < p.count; i++) { const u = TOW0[i * 3] / 0.2, v = TOW0[i * 3 + 1] / 0.26; // u -0.5..0.5 (z), v -0.5..0.5 (y)
     const z = u * 0.2; const y = v * 0.26 * 0.85; const bend = Math.max(0, Math.abs(z) - 0.035); const over = Math.max(0, y - 0.03);
@@ -278,7 +278,7 @@ function apply(t) {
   SPOOL.visible = false; wireGlow(nicrWire, 0); tubeM.emissiveIntensity = 0; biCu.emissiveIntensity = 0; biSt.emissiveIntensity = 0;
   ROOT.position.set(0, 0, 0); ROOT.rotation.set(0, payRot(t), 0); ROOT.updateMatrixWorld(true);
   if (t < T.s2 + 1.5) stage1(t);
-  if (t >= T.s2 + 0.9) stage2(t);
+  if (t >= 11.8) stage2(t);
   if (t >= T.s3) stage3(t);
   if (t >= T.s4) stage4(t);
   if (t >= T.s5) stage5(t);
@@ -300,7 +300,7 @@ function stage1(t) { FAN.visible = true; foldFan(t);
 // ---------------------------------------------------------------- STUFE 2 (Motor bleibt bis zum Schluss)
 const M_HOME = V(-0.03, Y0, 0), PROP_HOME = V(-0.03 + 0.056, Y0, 0);
 function stage2(t) { MOTOR.visible = true; PROP.visible = true;
-  L(MOTOR, fly(t, 12.3, 13.1, V(-0.6, Y0 + 0.25, 0.1), M_HOME, 1.1, 0.05)); MOTOR.rotation.set(lerp(1.5, 0, eOut(seg(t, 12.3, 13.1))), 0, 0);
+  L(MOTOR, fly(t, 11.85, 12.8, V(-0.38, Y0 + 0.16, 0.06), M_HOME, 1.1, 0.05)); MOTOR.rotation.set(lerp(1.5, 0, eOut(seg(t, 11.85, 12.8))), 0, 0);
   // Propeller: fliegt vor die Welle (13.3–14.1), schiebt sich drauf (14.2–14.8)
   const pf = fly(t, 13.25, 14.1, V(0.5, Y0 + 0.2, -0.1), PROP_HOME.clone().add(V(0.035, 0, 0)), 1.0, 0.04); const push = eIO(seg(t, 14.2, 14.8)); L(PROP, pf.add(V(-0.035 * push, 0, 0)));
   PROP.rotation.set(motorOn(t) ? propAngle(t) * 0.6 : lerp(2.5, 0, eOut(seg(t, 13.25, 14.1))), 0, 0);

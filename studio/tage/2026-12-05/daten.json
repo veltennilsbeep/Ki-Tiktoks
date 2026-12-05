@@ -1,0 +1,100 @@
+{
+ "datum": "2026-12-05",
+ "stand": "12:05 – Produktion Erfindungen",
+ "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Neu: Der Kanal „Wie überlebst du“ macht ab heute Erfindungen im Toaster-Stil – erstes Video: der Föhn.",
+ "kanaele": [
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "83–94 pro Video",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    },
+    {
+     "p": "YouTube",
+     "views": "laut Nils sehr gut (Metricool leer)",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    }
+   ],
+   "urteil": "Korrektur: Metricool zeigt nur TikTok (~90 Views pro Folge), YouTube kommt leer. Laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen. Mein Morgen-Urteil war falsch.",
+   "aenderung": "Wieder normale Tiere wie vorher; verrückte Tiere nur ab und zu als Test. Heute Elefant, morgen ein normales Tier (z. B. Katze)."
+  },
+  {
+   "name": "Kanal ehem. „Wie überlebst du“ (wird umbenannt)",
+   "format": "Erfindungen",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Toaster 265 (22 Likes, 3 Shares)",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    },
+    {
+     "p": "YouTube",
+     "views": "Toaster: laut Nils okay",
+     "wiedergabe": "49 s von 82 s (60 %)",
+     "quote": "66,7 % weitergeschaut"
+    }
+   ],
+   "urteil": "„Wie überlebst du“ ist eingestellt. Der Kanal macht jetzt Erfindungen im Toaster-Stil. Toaster war ordentlich, aber unter den Zielwerten (70 % / 80 %).",
+   "aenderung": "Heute Föhn: kürzer (68 s statt 82 s), knappere Stufen, Witz-Einblendungen, neuer Payoff-Ort Bad."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-05-tier-doku-pinguin",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-05-pinguin",
+   "titel": "Ein Pinguin zieht bei dir ein – und deine Straße wird zur Eishalle",
+   "dauer": "90 s",
+   "was_neu": [
+    "Verrücktes Tier statt Haustier: Kaiserpinguin im Sommergarten, Hook mit −40 °C / +30 °C in den ersten 5 s",
+    "6 große Bauten statt Hinstellen: Kühlhaus (Streben, Wände, Dach, Aggregate), Schneekanone + Schneedecke über alle Gärten, Polarbecken mit Betonring-Schacht, Fischlager mit 24 Gefriertruhen, Eistreppe + Bauchrutsche vom Dach, Eishalle über die ganze Straße",
+    "Reisebus bringt 49 Pinguine, Busfahrer stellt keine Fragen",
+    "Payoff: im Kuschelhaufen werden es 37 °C"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau 540×960, Kontaktblatt 1 Bild/s): leere Einstellungen bei „im Juli“/„Schlitten“ ersetzt, Schneekanone baut sich jetzt im Bild auf, Bus-Szene neu ausgerichtet (Bus fährt ins Bild), Kamera aus dem Kuschelhaufen genommen, Fisch im Schnabel lesbar, Bus-Geometrie korrigiert; keine Schwarz-/Flackerbilder; Ton −14,1 LUFS, Musik ~9 dB unter der Stimme, läuft bis zum Ende",
+    "Durchgang 2 (finales 1080×1920): Kontaktblatt + erste 4 Bilder ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge, Ton −14,1 LUFS, Datei 63 MB"
+   ],
+   "status": "gestoppt",
+   "vorschau": "vorschau/2026-12-05-tier-doku-pinguin.mp4",
+   "upload": {
+    "text": "Ein Kaiserpinguin zieht bei dir ein 🐧❄️ Kühlhaus, Schneekanone, Polarbecken … und am Ende die ganze Straße. (Reiner Spaß – bitte nicht nachmachen 😅) #tierarchitekt #pinguin #kaiserpinguin #tiere #animation #shorts",
+    "youtube_titel": "Ein Pinguin zieht bei dir ein – deine Straße wird zur Eishalle 🐧",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-tier-doku-pinguin.mp4"
+   },
+   "notiz": "Reserve (Nils, 05.12.): erst Bus + Ende überarbeiten, hochladen nur wenn der Elefant gut läuft."
+  },
+  {
+   "id": "2026-12-05-erfindungen-foehn",
+   "format": "Erfindungen (Kanal ehem. Wie überlebst du)",
+   "titel": "Wir erfinden den Föhn nach",
+   "dauer": "68 s",
+   "was_neu": [
+    "Kürzer: 68 s statt 82 s (Toaster) – Ziel höhere Wiedergabequote",
+    "Knappere Stufen (je 11–14 s), Hook ab Bild 1: Pappe faltet sich",
+    "Witz-Einblendungen (ARM TOT., ZIEP!, HITZESTAU!) und Röntgenblick ins Gehäuse",
+    "Neuer Payoff-Ort: Bad – der beschlagene Spiegel wird freigepustet"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktbögen je Abschnitt): Handtuch wurde nicht gezeichnet (veraltete Grenzbox) → behoben; ~1 s fast leeres Bild bei 12 s (Motor kam zu spät) → Motor fliegt früher ein; Kamera-Check ohne Ruck",
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): Stufen, Witz-Einblendungen und Bad-Payoff ok, keine Schwarzbilder, kein Flackern; Ton −15 LUFS, Spitze −1,7 dBFS, Stimme klar über Musik/SFX"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-05-erfindungen-foehn.mp4",
+   "upload": {
+    "text": "Wir erfinden den Föhn nach 💨 Vom Pappfächer über Motor und Glühdraht bis zum Überhitzungsschutz – in 5 Stufen. Welche Erfindung soll als Nächstes? 👇 #föhn #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden den Föhn nach 💨 #shorts",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-erfindungen-foehn.mp4"
+   },
+   "ordner": "formate/erfindungen/Audio 09 Foehn"
+  }
+ ]
+}
