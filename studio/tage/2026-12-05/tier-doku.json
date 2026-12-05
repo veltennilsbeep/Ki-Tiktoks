@@ -5,14 +5,15 @@
    "format": "Tier-Doku",
    "ordner": "formate/tier-doku/Videos/06 Elefant",
    "titel": "Ein Elefant zieht bei dir ein",
-   "dauer": "93 s",
+   "dauer": "91 s",
    "was_neu": [
     "Erster Test mit einem verrückten Tier (Nils, 05.12.): Elefant im Reihenhausgarten, 6 Gärten werden zur Weide",
     "Läuft er gut, kommen ab und zu weitere Spezial-Tiere (Pinguin liegt bereit); sonst wieder normale Tiere"
    ],
    "pruefung": [
     "Durchgang 1: Standbilder (erste Bilder, Hook mit Rüssel im Fenster, Baustellen, Abspann) ok",
-    "Durchgang 2 (finales 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Ton −13,9 LUFS, Musik bis zum Ende, 75 MB"
+    "Durchgang 2 (finales 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Ton −13,9 LUFS, Musik bis zum Ende, 75 MB",
+    "Nach neuer Regel gekürzt: endet 0,3 s nach dem letzten Wort, Post in Metricool auf die neue Datei umgestellt"
    ],
    "status": "eingeplant",
    "vorschau": "vorschau/2026-12-05-tier-doku-elefant.mp4",
@@ -21,29 +22,30 @@
     "youtube_titel": "Ein Elefant zieht bei dir ein 🐘",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-tier-doku-elefant.mp4"
    },
-   "geplant_fuer": "05.12. 18:00 (TikTok + YouTube, Metricool-Post 455296806)"
+   "geplant_fuer": "05.12. 18:00 (TikTok + YouTube, Metricool-Post 455339839)"
   },
   {
    "id": "2026-12-05-tier-doku-pinguin",
    "format": "Tier-Doku",
    "ordner": "formate/tier-doku/folgen/2026-12-05-pinguin",
-   "titel": "Ein Pinguin zieht bei dir ein – und deine Straße wird zur Eishalle",
-   "dauer": "90 s",
+   "titel": "Ein Pinguin zieht bei dir ein – und baut sich ein Riesen-Iglu",
+   "dauer": "92 s",
    "was_neu": [
-    "Verrücktes Tier statt Haustier: Kaiserpinguin im Sommergarten, Hook mit −40 °C / +30 °C in den ersten 5 s",
-    "6 große Bauten statt Hinstellen: Kühlhaus (Streben, Wände, Dach, Aggregate), Schneekanone + Schneedecke über alle Gärten, Polarbecken mit Betonring-Schacht, Fischlager mit 24 Gefriertruhen, Eistreppe + Bauchrutsche vom Dach, Eishalle über die ganze Straße",
-    "Reisebus bringt 49 Pinguine, Busfahrer stellt keine Fragen",
-    "Payoff: im Kuschelhaufen werden es 37 °C"
+    "v2 (Nils-Feedback): Ende neu – Riesen-Iglu quer über zwei Nachbargärten statt Straßensperre + Halle (wie beim Elefanten): Zaun kippt, 11 Eisblock-Ringe, Kran setzt den Schlussstein",
+    "Bus ohne aufgemaltes Gesicht, Frontscheibe spiegelt",
+    "Kuscheln (37 °C) und Abspann-Nahaufnahmen jetzt im Iglu",
+    "Verrücktes Tier statt Haustier: Kaiserpinguin im Sommergarten, Hook mit −40 °C / +30 °C in den ersten 5 s"
    ],
    "pruefung": [
-    "Durchgang 1 (Vorschau 540×960, Kontaktblatt 1 Bild/s): leere Einstellungen bei „im Juli“/„Schlitten“ ersetzt, Schneekanone baut sich jetzt im Bild auf, Bus-Szene neu ausgerichtet (Bus fährt ins Bild), Kamera aus dem Kuschelhaufen genommen, Fisch im Schnabel lesbar, Bus-Geometrie korrigiert; keine Schwarz-/Flackerbilder; Ton −14,1 LUFS, Musik ~9 dB unter der Stimme, läuft bis zum Ende",
-    "Durchgang 2 (finales 1080×1920): Kontaktblatt + erste 4 Bilder ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge, Ton −14,1 LUFS, Datei 63 MB"
+    "v2 Durchgang 1 (Standbilder des neuen Teils): Abspann-Pinguin stand noch auf der Straße → ins Iglu verlegt; Bus ohne Gesicht ok",
+    "v2 Durchgang 2 (finales 1080×1920, 1 Bild/s): 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge, Stimme gleich laut wie vorher, Musik bis zum Ende, 67 MB",
+    "Nach neuer Regel gekürzt: endet 0,3 s nach dem letzten Wort"
    ],
    "status": "gestoppt",
    "vorschau": "vorschau/2026-12-05-tier-doku-pinguin.mp4",
    "upload": {
-    "text": "Ein Kaiserpinguin zieht bei dir ein 🐧❄️ Kühlhaus, Schneekanone, Polarbecken … und am Ende die ganze Straße. (Reiner Spaß – bitte nicht nachmachen 😅) #tierarchitekt #pinguin #kaiserpinguin #tiere #animation #shorts",
-    "youtube_titel": "Ein Pinguin zieht bei dir ein – deine Straße wird zur Eishalle 🐧",
+    "text": "Ein Kaiserpinguin zieht bei dir ein 🐧❄️ Kühlhaus, Schneekanone, Polarbecken … und am Ende ein Riesen-Iglu. (Reiner Spaß – bitte nicht nachmachen 😅) #tierarchitekt #pinguin #kaiserpinguin #tiere #animation #shorts",
+    "youtube_titel": "Ein Pinguin zieht bei dir ein 🐧❄️",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-tier-doku-pinguin.mp4"
    },
    "notiz": "Reserve (Nils, 05.12.): erst Bus + Ende überarbeiten, hochladen nur wenn der Elefant gut läuft."

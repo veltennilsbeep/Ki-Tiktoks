@@ -17,5 +17,6 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 ## Nils’ Feedback
 
 ## Skill-Vorschläge (noch nicht gespeichert)
+- tier-doku-video: Abspann nicht mehr 1,5–2 s stehen lassen – Video endet ≤ 0,3 s nach dem letzten Wort (CLAUDE.md-Regel 05.12.), Musik nur in den letzten 0,3 s ausblenden. In der Timeline DURATION = letztes Wort + 0,3.
 - tier-doku-skript: Regel „ab 30.11. nur verrückte Tiere“ zurücknehmen → Standard wieder normale Haus-/Gartentiere (Stil Folgen 01–05), verrückte Tiere nur gelegentlich als Test. Bauten pro Folge dürfen trotzdem sauber animiert bleiben.
 - tier-doku-video: Fahrzeuge nie mit aufgemaltem Gesicht/sichtbarem Fahrer, Scheiben spiegelnd. Große Abschluss-Bauten nicht wiederholen (Straßenhalle gab es schon beim Elefanten).
