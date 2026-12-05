@@ -15,6 +15,7 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - 05.12.: TikTok (Metricool): alte Haustier-Folgen ~83–94 Views. **Achtung: Metricool liefert für diese Brand keine YouTube-Daten (leer)** – laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen, die letzte hat sehr gute Metriken. Mein Morgen-Urteil „Haustiere ziehen nicht“ war deshalb falsch. YouTube-Zahlen künftig über YouTube Studio holen (ABLAUF C4), bevor ein Format umgebaut wird.
 
 ## Nils’ Feedback
+- 05.12.: Pinguin (v2, Riesen-Iglu) auf „stopp“ – bleibt Reserve und wird nur hochgeladen, wenn der Elefant gut läuft. Nicht eingeplant (Upload-Lauf 05.12. 18:10).
 
 ## Skill-Vorschläge (noch nicht gespeichert)
 - tier-doku-video: Abspann nicht mehr 1,5–2 s stehen lassen – Video endet ≤ 0,3 s nach dem letzten Wort (CLAUDE.md-Regel 05.12.), Musik nur in den letzten 0,3 s ausblenden. In der Timeline DURATION = letztes Wort + 0,3.

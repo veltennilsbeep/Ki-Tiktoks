@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-05",
- "stand": "17:15 – See-Folge auf beiden Plattformen online",
- "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Neu: Der Kanal „Wie überlebst du“ macht ab heute Erfindungen im Toaster-Stil – erstes Video: der Föhn.",
+ "stand": "18:12 – Upload",
+ "zusammenfassung": "Upload-Lauf: Föhn (ron.films) für So 06.12. 10:00 auf TikTok + YouTube eingeplant. Pinguin bleibt gestoppt (Reserve). Elefant läuft seit 18:00, Nebelwald kommt morgen 16:00. Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere.",
  "kanaele": [
   {
    "name": "Tier Architekt",
@@ -134,14 +134,15 @@
     "Durchgang 2 (fertiges MP4, 1 Bild/s): Stufen, Witz-Einblendungen und Bad-Payoff ok, keine Schwarzbilder, kein Flackern; Ton −15 LUFS, Spitze −1,7 dBFS, Stimme klar über Musik/SFX",
     "v2 (Feedback Nils): Einblendungen bereinigt, Ende auf 66,3 s gekürzt, komplett neu gerendert; Kontaktblatt 1 Bild/s ok, keine Schwarz-/Flackerbilder, Ton −15 LUFS, Spitze −1,7 dBFS, Musik blendet in 0,35 s aus"
    ],
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-05-erfindungen-foehn.mp4",
    "upload": {
     "text": "Wir erfinden den Föhn nach 💨 Vom Pappfächer über Motor und Glühdraht bis zum Überhitzungsschutz – in 5 Stufen. Welche Erfindung soll als Nächstes? 👇 #föhn #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
     "youtube_titel": "Wir erfinden den Föhn nach 💨 #shorts",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-erfindungen-foehn.mp4"
    },
-   "ordner": "formate/erfindungen/Audio 09 Foehn"
+   "ordner": "formate/erfindungen/Audio 09 Foehn",
+   "geplant_fuer": "06.12. 10:00 · TikTok + YouTube (Metricool-Post 455593866)"
   },
   {
    "id": "2026-12-05-ronblox-meine-schule-see",
