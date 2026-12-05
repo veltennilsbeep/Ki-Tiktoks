@@ -1,0 +1,63 @@
+# Studio-Ablauf (automatische Tagesroutine)
+
+Ian will so wenig Handarbeit wie möglich. Alle Läufe arbeiten in der Cloud, **ohne Ians PC**.
+Sprache: Deutsch, locker, ehrlich. Ian will knallharte Einschätzungen, kein Schönreden.
+
+## Feste Daten
+- **Repos:** `veltennilsbeep/ki-tiktoks` (privat, Arbeit) und `veltennilsbeep/ki-tiktoks-uploads` (öffentlich, nur fertige MP4s für Metricool).
+- **Dashboard:** Artifact „Ians Studio“, slug `544d016f-2988-436f-a329-ef177f0eb869`, https://claude.ai/artifact/BQmeJR17up49hiMv7JNHDS — Dateien `index.html` (nicht anfassen), `daten.json`, `vorschau/<id>.mp4`. Feedback steht in der Datenbank-Collection `feedback` (Dokument-ID = Video-ID, Felder `entscheidung` = `passt`|`aendern`, `text`, `zeit`).
+- **Zeitzone:** Europe/Warsaw. Datum `JJJJ-MM-TT` immer in dieser Zeitzone bestimmen.
+
+## Aktive Formate (hier ändern, um hochzufahren)
+| Format-Ordner | Videos/Tag | Metricool-Brand | Netzwerke | Skills |
+|---|---|---|---|---|
+| wie-ueberlebst-du | 1 | 8268711 (wieueberlebstdu) | tiktok, youtube | wie-ueberlebst-du-format, wie-ueberlebst-du-video |
+| tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
+
+Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube), 8579241 Ronblox (nur tiktok).
+
+## Zielwerte (Startwerte, im Lernlog nachschärfen)
+- YouTube Shorts: „Weitergeschaut“ (vs. weggewischt) ≥ 70 % (stark ≥ 80 %), Ø angesehen ≥ 80 % der Videolänge.
+- TikTok: Ø Wiedergabedauer ≥ 60 % der Länge, „ganz angeschaut“ ≥ 25 %. (Diese Werte liefert Metricool nur bei Business-Accounts; sonst Views/Likes/Shares und YouTube als Leitwert.)
+- **Ians Regel:** Haben die letzten 2 ähnlichen Videos eines Formats klar schlechte Wiedergabedauer/Weiterschau-Rate → kräftig umbauen (Hook, Thema, Tempo, Länge, Einstieg). Je näher an den Zielwerten, desto kleiner die Änderung. Viralität braucht oft mehrere gute Videos in Folge – gute Werte bei wenig Views ≠ schlecht.
+
+## Start jedes Laufs
+1. `add_repo` für beide Repos (push), klonen (`--depth 1`), `CLAUDE.md` lesen, git user `Claude` / `noreply@anthropic.com`.
+2. Commit-Nachrichten enden mit den Attributionszeilen aus dem System-Hinweis der Sitzung.
+3. Push immer mit `git -c push.negotiate=true push`; bei Ablehnung `git fetch --depth=20 origin main` + `git rebase origin/main` (nur eigene Commits) und erneut pushen.
+
+---
+## A) Analyse (ca. 06:00)
+1. Metricool je aktiver Brand, Zeitraum letzte 14 Tage:
+   - TikTok-Videos: `TKPO02,TKPO05,TKPO06,TKPO07,TKPO08,TKPO09,TKPO10,TKPO13,TKPO15`
+   - YouTube-Videos: `YTVV02,YTVV17,YTVV06,YTVV08,YTVV09`, Kanal: `YTEV01,YTEV02,YTEV05`
+   - Daten hängen oft 24–48 h hinterher; leere Werte als „noch nicht da“ kennzeichnen, nicht als 0.
+2. Je Format `formate/<format>/LERNLOG.md` aktualisieren: Tabelle pro Video (Datum, Titel, Plattform, Views, Ø Wiedergabe, Ganz/Weiter), dann neue Erkenntnisse und Ians Feedback.
+3. Je Format einen Plan `studio/plan/<datum>/<format>.md`: Bewertung nach Zielwerten + Ians Regel, ehrliches Urteil (Potenzial? Schwachstelle? anderes probieren?), konkrete Änderung für heute, 1–3 Themenideen.
+4. `studio/tage/<datum>/analyse.json` schreiben: `{"zusammenfassung": "...", "kanaele": [{"name","format","ampel":"gruen|gelb|rot","plattformen":[{"p":"TikTok","views":"…","wiedergabe":"…","quote":"…"}],"urteil":"…","aenderung":"…"}]}`
+5. Aufräumen: im Uploads-Repo Videos löschen, die älter als 3 Tage sind (bis dahin sind sie veröffentlicht).
+6. Committen, pushen, Dashboard aktualisieren (Abschnitt D), kurze Nachricht an Ian (SendUserMessage, 2–3 Sätze + Hinweis aufs Dashboard).
+
+## B) Produktion (ab ca. 06:15, ein Lauf pro Format)
+1. Auf den Plan warten: bis zu 30 Min. alle 2 Min. `git fetch` und nach `studio/plan/<datum>/<format>.md` schauen. Fehlt er danach: selbst kurz analysieren (A1–A3 nur für dieses Format).
+2. Skills des Formats laden und befolgen. Neuer Ordner `formate/<format>/folgen/<datum>-<thema>/`, Vorlage = neueste Folge.
+3. Skript → ElevenLabs-Voice-Over (Stimme laut Skill) → Downloader-Auftrag (siehe CLAUDE.md) → Szene bauen.
+4. Vorschau 540×960 rendern. **Prüfdurchgang 1:** Kontaktblatt (alle ~1 s ein Bild) ansehen, Hook in den ersten 1–2 s, Kamera/Bildausschnitt, Licht, Untertitel lesbar und synchron, Flacker- und Schwarzbild-Check per Skript, Tonpegel (Stimme klar, Musik darunter). Alles Gefundene beheben.
+5. **Prüfdurchgang 2** auf dem korrigierten Stand. Dann final 1080×1920 laut Skill rendern. Datei muss < 95 MB sein (sonst neu kodieren).
+6. Final-MP4 ins Uploads-Repo `videos/<id>.mp4` pushen (`<id>` = `<datum>-<format>-<thema>`, nur a–z0–9-). Prüfen, dass `https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/<id>.mp4` erreichbar ist.
+7. Vorschau-MP4 für das Dashboard: 540×960, < 20 MB (`-crf 28`), nach `vorschau/<id>.mp4`.
+8. Code/Audio (kein MP4/WAV) ins Arbeits-Repo pushen. `studio/tage/<datum>/<format>.json` schreiben:
+   `{"videos":[{"id","format":"Anzeigename","titel","dauer":"62 s","was_neu":["…"],"pruefung":["Durchgang 1: …","Durchgang 2: …"],"status":"wartet","vorschau":"vorschau/<id>.mp4","upload":{"text":"Beschreibung + Hashtags","youtube_titel":"…"}}]}`
+9. Dashboard aktualisieren (D), Nachricht an Ian: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
+
+## C) Upload (18:00)
+1. Feedback lesen: `db_list` auf Collection `feedback` des Dashboards. Nur heutige Video-IDs zählen.
+2. Video ohne Feedback oder `passt` → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
+3. Video mit `aendern` → Ians Text umsetzen, neu rendern, beide Prüfdurchgänge, dann wie 2 einplanen (Status während der Arbeit `geaendert`). Ians Feedback ins LERNLOG; dauerhafte Regeln zusätzlich unter „Skill-Vorschläge“ ins LERNLOG schreiben (Skills kann nur ein Chat mit Ian speichern).
+4. Optional: Ist Ians PC erreichbar (remote-devices-Tools antworten), im eingebauten Browser in YouTube Studio die „Weitergeschaut“-Rate der letzten Shorts lesen und ins LERNLOG eintragen. Sonst überspringen.
+5. Dashboard aktualisieren (D), kurze Nachricht an Ian (was eingeplant ist, wann).
+
+## D) Dashboard aktualisieren
+1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
+2. `get_artifact` → aktuelle Version. `publish_files` mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
+3. `index.html` nie ändern (Ian nutzt die Knöpfe „Passt“/„Ändern“).
