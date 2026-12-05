@@ -22,7 +22,7 @@ Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Sti
 Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
 
 ## Musik (seit 05.12.)
-- YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). Test: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
+- YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). **TikTok:** normale Lautstärke, dort gibt es keine Probleme – v2 läuft auf TikTok. **YouTube:** nur die leise Version. Ronblox-Videos daher als zwei getrennte Metricool-Posts einplanen (TikTok normaler Mix, YouTube leiser Mix). Nie dasselbe Video zweimal auf TikTok. Test YouTube: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
 - Für alle anderen Formate: lizenzfreie Musik bevorzugen (Artlist, Mixkit, YouTube Audio Library). Keine weiteren Game-/Film-Soundtracks neu einführen.
 
 ## Zielwerte (Startwerte, im Lernlog nachschärfen)
