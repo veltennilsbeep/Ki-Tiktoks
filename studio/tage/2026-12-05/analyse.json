@@ -21,6 +21,27 @@
    ],
    "urteil": "Korrektur: Metricool zeigt nur TikTok (~90 Views pro Folge), YouTube kommt leer. Laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen. Mein Morgen-Urteil war falsch.",
    "aenderung": "Wieder normale Tiere wie vorher; verrückte Tiere nur ab und zu als Test. Heute Elefant, morgen ein normales Tier (z. B. Katze)."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "698–859 pro Video (In dieser Stadt, 28.11.–02.12.)",
+     "wiedergabe": "nicht verfügbar (privater Account)",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Kanal neu, heute erstes Video",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Stärkster TikTok-Kanal, aber leicht fallend. Ab heute nur noch „Meine Schule liegt …“ – das neue Hauptformat muss jetzt zeigen, ob es die 700+ hält.",
+   "aenderung": "Ab 06.12. täglich eine neue Schul-Folge an einem neuen Ort, Posting 16:00."
   }
  ]
 }

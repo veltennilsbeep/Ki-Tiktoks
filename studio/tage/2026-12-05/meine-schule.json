@@ -1,0 +1,31 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-05-ronblox-meine-schule-see",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt auf einem zugefrorenen See",
+   "dauer": "82 s",
+   "was_neu": [
+    "Erstes Video im neuen Hauptformat von Ronblox",
+    "Von Nils fertig produziert (v2), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "05.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-05-ronblox-meine-schule-see.mp4"
+  },
+  {
+   "id": "2026-12-06-ronblox-meine-schule-nebelwald",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt in einem Wald voller Nebel",
+   "dauer": "66 s",
+   "was_neu": [
+    "Von Nils fertig produziert (v3), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-nebelwald.mp4"
+  }
+ ]
+}

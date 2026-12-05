@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-05",
- "stand": "13:25 – Tier-Doku: Elefant eingeplant 18:00, Pinguin v2 in Reserve",
+ "stand": "16:15 – Ronblox (Meine Schule) ergänzt",
  "zusammenfassung": "Nils (Chat, 11:20): Die normalen Tier-Doku-Folgen laufen auf YouTube sehr gut (eine viral). Deshalb: heute Elefant als Test, Pinguin in Reserve, ab morgen wieder normale Tiere. Neu: Der Kanal „Wie überlebst du“ macht ab heute Erfindungen im Toaster-Stil – erstes Video: der Föhn.",
  "kanaele": [
   {
@@ -22,28 +22,28 @@
     }
    ],
    "urteil": "Korrektur: Metricool zeigt nur TikTok (~90 Views pro Folge), YouTube kommt leer. Laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen. Mein Morgen-Urteil war falsch.",
-   "aenderung": "Wieder normale Tiere wie vorher; verrückte Tiere nur ab und zu als Test. Heute 18:00 Elefant, morgen Katze. Pinguin v2 (Iglu-Ende) liegt in Reserve."
+   "aenderung": "Wieder normale Tiere wie vorher; verrückte Tiere nur ab und zu als Test. Heute Elefant, morgen ein normales Tier (z. B. Katze)."
   },
   {
-   "name": "Kanal ehem. „Wie überlebst du“ (wird umbenannt)",
-   "format": "Erfindungen",
+   "name": "Ronblox",
+   "format": "Meine Schule",
    "ampel": "gelb",
    "plattformen": [
     {
      "p": "TikTok",
-     "views": "Toaster 265 (22 Likes, 3 Shares)",
-     "wiedergabe": "noch nicht da",
-     "quote": "noch nicht da"
+     "views": "698–859 pro Video (In dieser Stadt, 28.11.–02.12.)",
+     "wiedergabe": "nicht verfügbar (privater Account)",
+     "quote": "–"
     },
     {
      "p": "YouTube",
-     "views": "Toaster: laut Nils okay",
-     "wiedergabe": "49 s von 82 s (60 %)",
-     "quote": "66,7 % weitergeschaut"
+     "views": "Kanal neu, heute erstes Video",
+     "wiedergabe": "–",
+     "quote": "–"
     }
    ],
-   "urteil": "„Wie überlebst du“ ist eingestellt. Der Kanal macht jetzt Erfindungen im Toaster-Stil. Toaster war ordentlich, aber unter den Zielwerten (70 % / 80 %).",
-   "aenderung": "Heute Föhn: kürzer (66 s statt 82 s, endet mit dem letzten Wort), knappere Stufen, cleane Einblendungen, neuer Payoff-Ort Bad."
+   "urteil": "Stärkster TikTok-Kanal, aber leicht fallend. Ab heute nur noch „Meine Schule liegt …“ – das neue Hauptformat muss jetzt zeigen, ob es die 700+ hält.",
+   "aenderung": "Ab 06.12. täglich eine neue Schul-Folge an einem neuen Ort, Posting 16:00."
   }
  ],
  "videos": [
@@ -121,6 +121,33 @@
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-05-erfindungen-foehn.mp4"
    },
    "ordner": "formate/erfindungen/Audio 09 Foehn"
+  },
+  {
+   "id": "2026-12-05-ronblox-meine-schule-see",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt auf einem zugefrorenen See",
+   "dauer": "82 s",
+   "was_neu": [
+    "Erstes Video im neuen Hauptformat von Ronblox",
+    "Von Nils fertig produziert (v2), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "05.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-05-ronblox-meine-schule-see.mp4"
+  },
+  {
+   "id": "2026-12-06-ronblox-meine-schule-nebelwald",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt in einem Wald voller Nebel",
+   "dauer": "66 s",
+   "was_neu": [
+    "Von Nils fertig produziert (v3), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-nebelwald.mp4"
   }
  ]
 }
