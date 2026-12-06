@@ -63,6 +63,27 @@
    ],
    "urteil": "Klarer Sprung: kürzer (66 s), Hook ab Bild 1, keine Comic-Texte → 3× Views. Noch gelb, weil Weiterschau-Werte für den Föhn fehlen und es erst der zweite Datenpunkt ist.",
    "aenderung": "Kurs halten, 60–66 s, Musik 12 dB unter Stimme. #11 mit stärkerem „Ach so!“-Payoff; Kamera (10:00) vs. Föhn (20:00) testet die Uhrzeit."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "8 Videos je 215–286",
+     "wiedergabe": "Ø 13–24 s (Nils)",
+     "quote": "nach 7 s nur ~29 % · ganz 4–9 %"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1: 1.071–1.743 · Teil 2: 14–1.185",
+     "wiedergabe": "Level Fun 48 s von 73 s (Nils)",
+     "quote": "58–63 % weiter, Level Fun 67 %"
+    }
+   ],
+   "urteil": "Einstieg ist das Problem (TikTok verliert 71 % in 7 s), Teil 2 ohne Kontext, Regeln aus Teil 1 vergessen. Intro war nur 540p und hatte schrille Töne.",
+   "aenderung": "Neues Format „Tage“ (Nils, 06.12.): pro Video ein Raum, eine Gefahr, eine Regel, Frage A oder B, alles im selben Video aufgelöst. Start mit Level 33 Tag 1 (19:00)."
   }
  ]
 }
