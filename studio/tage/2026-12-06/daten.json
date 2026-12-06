@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-06",
- "stand": "06:00 – Analyse",
- "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen.",
+ "stand": "07:15 – Produktion Erfindungen",
+ "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen. 07:15: Erfindung #11 „Kühlschrank“ ist fertig (63,6 s) und wartet auf deinen Blick bis 18 Uhr.",
  "kanaele": [
   {
    "name": "Tier Architekt",
@@ -108,6 +108,34 @@
    "status": "eingeplant",
    "geplant_fuer": "06.12. 16:00 · TikTok + YouTube",
    "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-nebelwald.mp4"
+  },
+  {
+   "id": "2026-12-06-erfindungen-kuehlschrank",
+   "format": "Erfindungen (ron.films)",
+   "titel": "Wir erfinden den Kühlschrank nach",
+   "dauer": "63,6 s",
+   "was_neu": [
+    "Kürzer als Kamera: 63,6 s statt 67 s – Ende 0,16 s nach dem letzten Wort",
+    "Hook ab Bild 1: Bretter fliegen zusammen, erster Nagel nach 0,7 s (wie der Föhn-Hook, den du super fandest)",
+    "„Ach so!“-Moment im letzten Drittel: Kreislauf mit Pumpe und Rohrgitter – deshalb ist die Rückseite warm",
+    "Neues Gerät (Haushalt statt Optik) und neuer Payoff-Ort: dunkle Küche um Mitternacht, Tür auf, Licht an, Kältenebel, eiskalte Limo",
+    "Thermometer-Grafik zeigt, ob es wirklich kälter wird; weiter nur dezente weiße Labels"
+   ],
+   "pruefung": [
+    "Vorab: Kamera-Check ohne Sprung (≤ 3 m/s, ≤ 150°/s), Flacker-Test A-B-A alle 2 s → 3 Kanten (Blech/Blende, Tür auf Kistenfront, Magnetband in Dichtung) behoben",
+    "Durchgang 1 (Vollrender, Kontaktblatt 1 Bild/s): Pfütze schwebte in der Luft, Pumpe glühte die ganze Stufe 3 knallrot, bei 46 s Kamera kurz dicht an der Seitenwand → alles behoben, 3 Abschnitte neu gerendert",
+    "Durchgang 2 (finales MP4): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Hook in den ersten 1–2 s, Ende 0,16 s nach dem letzten Wort; Ton: Stimme −16,3 LUFS, Musik −28,0 LUFS (12,3 dB darunter), gesamt −15,6 LUFS, Spitze −2,7 dBFS; 62,5 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-06-erfindungen-kuehlschrank.mp4",
+   "ordner": "formate/erfindungen/Audio 11 Kuehlschrank",
+   "upload": {
+    "text": "Wir erfinden den Kühlschrank nach 🧊 Vom Eisblock in der Holzkiste bis zur Magnet-Tür – und warum er hinten warm ist. Welche Erfindung als Nächstes? 👇 #kühlschrank #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden den Kühlschrank nach 🧊 #shorts",
+    "tiktok_titel": "Wir erfinden den Kühlschrank nach",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-erfindungen-kuehlschrank.mp4"
+   },
+   "geplant_fuer": "Vorschlag: 07.12. 20:00 (Föhn-Slot; Kamera-Zahlen von 10:00 noch nicht da)"
   }
  ]
 }
