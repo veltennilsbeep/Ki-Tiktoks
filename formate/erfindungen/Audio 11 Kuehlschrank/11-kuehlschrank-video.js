@@ -446,7 +446,7 @@ function buildCam(keys) { const CH = { t: [], tx: [], ty: [], tz: [], ld: [], az
 const CAM_ALL = buildCam(KEYS);
 function camRaw(t) { const c = CAM_ALL(t); const pos = c.pos.clone(); pos.x += Math.sin(t * 0.9) * 0.002; pos.y += Math.sin(t * 1.3 + 1) * 0.0015; if (pos.y < 0.02) pos.y = 0.02; return { pos, tg: c.tg, fov: c.fov }; }
 const GW = []; for (let k = -6; k <= 6; k++) GW.push([k * 0.06, Math.exp(-0.5 * Math.pow(k * 0.06 / 0.16, 2))]);
-function camAt(t) { const P = V(0, 0, 0), Tg = V(0, 0, 0); let f = 0, ws = 0; const lo = 0, hi = window.DURATION;
+function camAt(t) { const P = V(0, 0, 0), Tg = V(0, 0, 0); let f = 0, ws = 0; const lo = 0, hi = 63.6;
   for (const [dt, w] of GW) { const tt = Math.min(hi, Math.max(lo, t + dt)); const c = camRaw(tt); P.addScaledVector(c.pos, w); Tg.addScaledVector(c.tg, w); f += c.fov * w; ws += w; }
   return { pos: P.multiplyScalar(1 / ws).toArray(), t: Tg.multiplyScalar(1 / ws).toArray(), fov: f / ws }; }
 
@@ -506,5 +506,9 @@ window.frameCfg = t => {
     else { draw(0, gA); draw(1, gB); gA.globalAlpha = m; gA.drawImage(oB, 0, 0); gA.globalAlpha = 1; }
     if (cfg.overlay) cfg.overlay(gA, W2c, H2c);
     return oA.toDataURL('image/jpeg', 0.92); }; }
+// v2 (Nils 06.12.): Sprechpause zwischen „vier“ und „Bretter“ (7 Frames) aus der Stimme geschnitten -> Nagel-Sequenz in den ersten 3 s weich gestaucht
+const WARP_D = 7 / 30, WARP_T = 3.0; window.WARP = t => t + WARP_D * sm(t / WARP_T);
+{ const fc = window.frameCfg; window.frameCfg = t => fc(window.WARP(t)); }
+window.DURATION = 63.6 - WARP_D;
 window.CAMDBG = camAt;
 window.VIDEO_READY = true;

@@ -26,7 +26,10 @@
 - 05.12.: Kanal bleibt bei Erfindungen im blauen Toaster-Stil. Von Video zu Video verbessern, Variation reinbringen.
 - 05.12. 22:30 zu #10 Kamera: Video „1A top“, nur **Musik zu laut**. Gemessen: Kamera-Musik lag nur ~7 LU unter der Stimme (einstufiges `loudnorm I=-25` auf der geloopten Spur landete real bei −23,4 LUFS). Vergleich: Tier-Doku ~14 LU (−25,9 LUFS + Sidechain-Ducken, während der Stimme ~−30 LUFS), Roblox-Schule ~10 LU (−26 LUFS, leichtes Ducken). **Neu, verbindlich: Musik 12 dB (LU) unter der Stimme** = Stimme −16 LUFS, Musik −28 LUFS, auf der fertigen Musikspur mit ebur128 nachgemessen (Gain berechnen statt einstufigem loudnorm). Kamera v2 so neu gemischt (Bild unverändert, Gesamt −15,5 LUFS, Spitze −2,3 dBFS).
 
+- 06.12. mittags (Chat) zu #11 Kühlschrank: **Keine Whoosh-/Swoosh-Sounds auf schnelle Bewegungen** (einfliegende Teile, Kamerafahrten, Weltwechsel) – klingen wie ein vorbeirasendes Auto/alienhaft. Ploppen, Klicken, Hammer, echte Geräusche bleiben. Außerdem: **Voiceover muss bündig sein** – Sprechpausen aus der ElevenLabs-Aufnahme rausschneiden (Wortzeiten + `silencedetect` prüfen) und lieber die Bild-Sequenz kürzen/stauchen (`window.WARP`). v2 so umgesetzt (Pause 0,87–1,15 s war in der Aufnahme).
+
 ## Skill-Vorschläge (noch nicht gespeichert)
+- erfindungen-video (Ton): keine Whooshes/Swooshes auf Bewegungen mehr (Mixkit 1464, 1469, 1490, 1492, 3161, 2609, 2350, 1345, 1328, 1458 gesperrt); Voiceover vor dem Szenenbau auf Pausen > 0,15 s prüfen und schneiden.
 - erfindungen-video (Ton): „Musik ca. 9 dB darunter“ ersetzen durch **Musik 12 dB unter der Stimme (Stimme −16, Musik −28 LUFS, nachgemessen)** – siehe `Audio 10 Kamera/mix_10.py`.
 - erfindungen-video: `glowify()` nie auf Teile anwenden, deren Material pro Frame geändert wird (Projektion, Sensor, Wachs) – der Klon friert die Änderungen ein (#10: Backpapier-Projektion war unsichtbar). Karton-Maßstab (~0,3 m Objekt) braucht im Hochformat ~0,7–0,9 m Kameraabstand bei fov 40–46.
 - erfindungen-video/-skript: Einblendungen nur als dezente weiße Labels; keine Comic-Wörter/Farbpillen/Bildtönungen. `window.DURATION` = Ende des letzten Worts + 0,2 s.

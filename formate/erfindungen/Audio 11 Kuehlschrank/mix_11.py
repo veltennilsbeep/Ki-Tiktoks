@@ -5,6 +5,20 @@ R = os.environ.get('REPO', '/home/claude/ki-tiktoks') + '/'
 def mx(i):
     f = glob.glob(R + f'**/mixkit_{i}.mp3', recursive=True); return f[0]
 OUT = '/tmp/work/audio/'; DUR = 63.6
+# v2 (Nils 06.12.): Pause zwischen „vier“ und „Bretter“ raus (Stimme 0,895–1,128 s = 7 Frames geschnitten),
+# Bild in den ersten 3 s gestaucht (window.WARP in der Szene). Alle Ereigniszeiten unten sind in alter Zeit -> nt().
+WD = 7 / 30; WT = 3.0; CUT = (0.895, 0.895 + WD); DUR = DUR - WD
+def _sm(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+def nt(t):
+    if t >= WT + WD: return t - WD
+    lo, hi = 0.0, WT
+    for _ in range(50):
+        m = (lo + hi) / 2
+        if m + WD * _sm(m / WT) < t: lo = m
+        else: hi = m
+    return lo
+# Nils 06.12.: keine Whoosh-/Swoosh-Sounds auf Bewegungen (klangen wie vorbeirasendes Auto / Alien). Nur Klicks, Ploppen, Aufprall, echte Geräusche.
+NO_WHOOSH = {'wq', 'wfly', 'wfast', 'wcine', 'trans', 'metwhoosh', 'sparkle', 'warm', 'fire', 'steam'}
 A1 = R + 'formate/erfindungen/Audio 01 Fliegendes Handy/'
 S = {'wq': mx(1464), 'wfly': mx(1469), 'wfast': mx(1490), 'wcine': mx(1492), 'trans': mx(3161), 'tape': mx(2995), 'bubble': mx(3000), 'tickfast': mx(1063), 'knob': mx(1064),
      'creak': mx(195), 'cabclose': mx(192), 'doorcreak': mx(189), 'knock': mx(197), 'wood': mx(2182), 'hammer': mx(833), 'metal': mx(2177), 'dirt': mx(402), 'sand': mx(1494),
@@ -12,7 +26,8 @@ S = {'wq': mx(1464), 'wfly': mx(1469), 'wfast': mx(1490), 'wcine': mx(1492), 'tr
      'fire': mx(1328), 'metwhoosh': mx(2609), 'spin': mx(2646), 'fanstart': mx(1832), 'stop': mx(1811), 'switch': mx(2585), 'mclick': mx(1131), 'steam': mx(1458), 'glass': mx(2836),
      'sparkle': mx(2350), 'warm': mx(1345), 'screw': A1 + 'sfx_screw.mp3'}
 E = []
-def e(k, t, g=-18, d=0.6, o=0.0): E.append((k, t, g, d, o))
+def e(k, t, g=-18, d=0.6, o=0.0):
+    if k not in NO_WHOOSH: E.append((k, nt(t), g, d, o))
 # ---------- STUFE 1 Eiskasten
 e('wfly', 0.0, -19, 0.5); e('wood', 0.3, -17, 0.4); e('wood', 0.42, -19, 0.4); e('wq', 0.15, -22, 0.4)
 for h in [0.70, 0.98, 1.30, 1.92, 2.20, 2.48]: e('hammer', h - 0.01, -13, 0.35)
@@ -54,7 +69,7 @@ fl.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0,apad=whole_dur={DU
 os.makedirs(OUT, exist_ok=True); open(OUT + 'filter.txt', 'w').write(';'.join(fl))
 subprocess.run(args + ['-filter_complex_script', OUT + 'filter.txt', '-map', '[sfx]', '-c:a', 'pcm_s16le', OUT + 'sfx.wav'], check=True)
 VO = R + 'formate/erfindungen/Audio 11 Kuehlschrank/voiceover.mp3'
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', VO, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo', OUT + 'vo_n.wav'], check=True)
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', VO, '-filter_complex', f"[0:a]asplit[a][b];[a]atrim=0:{CUT[0] + 0.0075}[x];[b]atrim={CUT[1] - 0.0075},asetpts=PTS-STARTPTS[y];[x][y]acrossfade=d=0.015,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100,aformat=channel_layouts=stereo", OUT + 'vo_n.wav'], check=True)
 VO_LUFS = -16; MUSIK_UNTER_STIMME = 12
 def lufs(f):
     o = subprocess.run(['ffmpeg', '-nostats', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
