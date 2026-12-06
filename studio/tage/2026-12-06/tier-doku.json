@@ -1,37 +1,38 @@
 {
- "videos": [
-  {
-   "id": "2026-12-06-tier-doku-katze",
-   "format": "Tier-Doku",
-   "ordner": "formate/tier-doku/folgen/2026-12-06-katze",
-   "titel": "Eine Katze zieht bei dir ein",
-   "dauer": "88 s",
-   "was_neu": [
-    "v2 nach Nils-Feedback (Chat 06.12.): Flackern behoben (Box-Innenfläche, Fensterbank, Sofa-Kanten, Balkon-Ecken, feine Netze/Gitter, schwimmende Schatten), Katze komplett neu (Gesicht/Streifen als Textur, Mandelaugen, Schnurrhaare, Hals, Sprunggelenk, geringelter Schwanz), Transportbox innen hohl mit aufschwingender Gittertür, Katze krallt sich wirklich an die Gardine, Decke + volle Wände + Flur, wenn die Kamera im Zimmer ist, Sound nur noch Plopp bei Bauten",
-    "Zurück zum normalen Haustier (Zuschauerwunsch Katze), Stil der Folgen 01–05 – aber mit 8 sauber animierten Bauten statt Hinstellen: Wandbretter + Hängebrücke, Kratzbaum (Säulen stapeln sich), Sisal-Sofa, 3-Etagen-Brunnen, Fummelbrett, Katzenbalkon (Stangen, Netz, Liege), Katzenbett, Klo-Umzug",
-    "Neue Welt: Wohnung im 1. Stock (Puppenhaus-Schnitt) mit Balkon, Garten und Straße darunter; neue Katze (rot getigert) mit Sitz-, Kratz-, Schlaf-, Hänge- und Renn-Posen",
-    "Mehr Witz pro Stufe: Katze kratzt trotz Kratzbaum weiter am Sofa → Sofa wird in Sisal gewickelt; 80-€-Bett, sie schläft im Karton; Nachtszene 3 Uhr (Füße jagen)",
-    "Payoff-Frage statt Fakt-Monolog: „Wie viele Katzenklos braucht eine Katze? Zwei.“ – zweites Klo ploppt auf",
-    "Endet 0,27 s nach dem letzten Wort (neue Regel), Musik nur in den letzten 0,3 s ausgeblendet; 88 s statt 91–115 s"
-   ],
-   "pruefung": [
-    "v2 Durchgang 1 (Standbilder + Flacker-Skript je Sekunde auf jedem fertigen Segment): Sofa-Sockel bündig mit Armlehne, Decke bündig mit Wand, Box-Boden/-Rahmen bündig, Balkon-Eckkappen, Schatten-Kanten schwammen bei Kamerafahrten → alles behoben und neu gerendert; Kratzbaum-Plattformen fielen durch die Säulen → ploppen jetzt an Ort und Stelle",
-    "v2 Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, übrige Treffer des Flacker-Skripts nur noch Kamerabewegung an dünnen Linien; Ton −13,9 LUFS, Peak −1,4 dBFS, endet 0,27 s nach „Bewohner!“, 77 MB",
-    "Ehrlich: erste Einstellung vom Klo-Umzug zeigt noch viel Kratzbaum; Nachtszene besser (Katze + Füße von vorne), aber dunkel",
-    "Durchgang 1 (Vorschau 540×960, Kontaktblatt 1 Bild/s): Stehlampe verdeckte 3 Einstellungen → entfernt; Sofa-Sisal flackerte (bündige Oberkanten) → Bänder erhöht; Klo-Umzug war nicht im Bild → Kamera folgt dem Klo; Balkon-Totalen steckten im Baum → von der anderen Seite; Payoff zeigte keine Klos → Blick längs der Klo-Ecken; 2. Klo stand im TV-Board → TV-Board kürzer; Brunnen-Wasserstrahlen schon vor dem Bau sichtbar → behoben",
-    "Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, erste 4 Bilder gleich, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge, Einstellungen 0,84–1,5 s",
-    "Ton: −13,9 LUFS, Peak −1,4 dBFS, Stimme −16 LUFS, Musik −25,9 LUFS + Sidechain (wie bisher bei Tier-Doku); Video endet 0,27 s nach „Bewohner!“, Musik nur letzte 0,3 s ausgeblendet",
-    "Ehrlich schwächer: Nachtszene (Katze meist von hinten, Füße kaum zu sehen), erste Einstellung vom Klo-Umzug zeigt v. a. den Kratzbaum; 80 MB"
-   ],
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-06-tier-doku-katze.mp4",
-   "upload": {
-    "text": "Eine Katze zieht bei dir ein 🐱 Kletterwand, Kratzbaum, Trinkbrunnen, Katzenbalkon … und am Ende die Frage: Wie viele Katzenklos braucht EINE Katze? 🤔 #tierarchitekt #katze #katzen #haustiere #animation #shorts",
-    "youtube_titel": "Eine Katze zieht bei dir ein 🐱 (wie viele Katzenklos?)",
-    "tiktok_titel": "Eine Katze zieht bei dir ein 🐱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-tier-doku-katze.mp4"
-   },
-   "version": "v2 (06.12., im Chat)"
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-06-tier-doku-katze",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-06-katze",
+      "titel": "Eine Katze zieht bei dir ein",
+      "dauer": "88 s",
+      "was_neu": [
+        "v2 nach Nils-Feedback (Chat 06.12.): Flackern behoben (Box-Innenfläche, Fensterbank, Sofa-Kanten, Balkon-Ecken, feine Netze/Gitter, schwimmende Schatten), Katze komplett neu (Gesicht/Streifen als Textur, Mandelaugen, Schnurrhaare, Hals, Sprunggelenk, geringelter Schwanz), Transportbox innen hohl mit aufschwingender Gittertür, Katze krallt sich wirklich an die Gardine, Decke + volle Wände + Flur, wenn die Kamera im Zimmer ist, Sound nur noch Plopp bei Bauten",
+        "Zurück zum normalen Haustier (Zuschauerwunsch Katze), Stil der Folgen 01–05 – aber mit 8 sauber animierten Bauten statt Hinstellen: Wandbretter + Hängebrücke, Kratzbaum (Säulen stapeln sich), Sisal-Sofa, 3-Etagen-Brunnen, Fummelbrett, Katzenbalkon (Stangen, Netz, Liege), Katzenbett, Klo-Umzug",
+        "Neue Welt: Wohnung im 1. Stock (Puppenhaus-Schnitt) mit Balkon, Garten und Straße darunter; neue Katze (rot getigert) mit Sitz-, Kratz-, Schlaf-, Hänge- und Renn-Posen",
+        "Mehr Witz pro Stufe: Katze kratzt trotz Kratzbaum weiter am Sofa → Sofa wird in Sisal gewickelt; 80-€-Bett, sie schläft im Karton; Nachtszene 3 Uhr (Füße jagen)",
+        "Payoff-Frage statt Fakt-Monolog: „Wie viele Katzenklos braucht eine Katze? Zwei.“ – zweites Klo ploppt auf",
+        "Endet 0,27 s nach dem letzten Wort (neue Regel), Musik nur in den letzten 0,3 s ausgeblendet; 88 s statt 91–115 s"
+      ],
+      "pruefung": [
+        "v2 Durchgang 1 (Standbilder + Flacker-Skript je Sekunde auf jedem fertigen Segment): Sofa-Sockel bündig mit Armlehne, Decke bündig mit Wand, Box-Boden/-Rahmen bündig, Balkon-Eckkappen, Schatten-Kanten schwammen bei Kamerafahrten → alles behoben und neu gerendert; Kratzbaum-Plattformen fielen durch die Säulen → ploppen jetzt an Ort und Stelle",
+        "v2 Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, übrige Treffer des Flacker-Skripts nur noch Kamerabewegung an dünnen Linien; Ton −13,9 LUFS, Peak −1,4 dBFS, endet 0,27 s nach „Bewohner!“, 77 MB",
+        "Ehrlich: erste Einstellung vom Klo-Umzug zeigt noch viel Kratzbaum; Nachtszene besser (Katze + Füße von vorne), aber dunkel",
+        "Durchgang 1 (Vorschau 540×960, Kontaktblatt 1 Bild/s): Stehlampe verdeckte 3 Einstellungen → entfernt; Sofa-Sisal flackerte (bündige Oberkanten) → Bänder erhöht; Klo-Umzug war nicht im Bild → Kamera folgt dem Klo; Balkon-Totalen steckten im Baum → von der anderen Seite; Payoff zeigte keine Klos → Blick längs der Klo-Ecken; 2. Klo stand im TV-Board → TV-Board kürzer; Brunnen-Wasserstrahlen schon vor dem Bau sichtbar → behoben",
+        "Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, erste 4 Bilder gleich, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge, Einstellungen 0,84–1,5 s",
+        "Ton: −13,9 LUFS, Peak −1,4 dBFS, Stimme −16 LUFS, Musik −25,9 LUFS + Sidechain (wie bisher bei Tier-Doku); Video endet 0,27 s nach „Bewohner!“, Musik nur letzte 0,3 s ausgeblendet",
+        "Ehrlich schwächer: Nachtszene (Katze meist von hinten, Füße kaum zu sehen), erste Einstellung vom Klo-Umzug zeigt v. a. den Kratzbaum; 80 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-06-tier-doku-katze.mp4",
+      "upload": {
+        "text": "Eine Katze zieht bei dir ein 🐱 Kletterwand, Kratzbaum, Trinkbrunnen, Katzenbalkon … und am Ende die Frage: Wie viele Katzenklos braucht EINE Katze? 🤔 #tierarchitekt #katze #katzen #haustiere #animation #shorts",
+        "youtube_titel": "Eine Katze zieht bei dir ein 🐱 (wie viele Katzenklos?)",
+        "tiktok_titel": "Eine Katze zieht bei dir ein 🐱",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-tier-doku-katze.mp4"
+      },
+      "version": "v2 (06.12., im Chat)",
+      "geplant_fuer": "07.12. 18:00 · TikTok + YouTube (Metricool-Post 456619819)"
+    }
+  ]
 }
