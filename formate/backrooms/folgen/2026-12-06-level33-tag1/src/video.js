@@ -77,12 +77,12 @@ export function build(ctx) {
   S(s(7) + 0.85, 'Trio vor dem Schaufenster mit Puppen', [[4.4, 1.6, -19.5], [4.3, 1.6, -19.2]], [[-9.5, 1.4, -8.0], [-9.5, 1.4, -8.0]], 46);
   F(s(8), 'Info-Säule, Trio kommt an', k => ({ p: [5.6, 1.8, -15.2 + k * 0.3], l: [2.0, 1.2, -13.4] }), 46);
   F(s(8) + 1.1, 'Über die Schulter zum Zettel', k => ({ p: [3.4, 2.3, -16.2 + k * 0.25], l: [2.3, 1.45, -12.45] }), 42);
-  S(s(9), 'Zettel lesbar', [[2.3, 1.47, -13.8], [2.3, 1.47, -13.72]], [[2.3, 1.45, -12.45], [2.3, 1.45, -12.45]], 42);
+  S(s(9), 'Zettel lesbar', [[2.3, 1.47, -13.8], [2.3, 1.47, -13.72]], [[2.3, 1.25, -12.45], [2.3, 1.25, -12.45]], 42);
   S(s(10), 'Puppen-Gesicht (Schaufenster)', [[-7.4, 2.05, -10.6], [-7.5, 2.05, -10.5]], [[-10.0, 2.05, -10.0], [-10.0, 2.05, -10.0]], 34);
   S(s(10) + 0.9, 'Abflussgitter (Metall) im Boden', [[0.4, 2.2, -8.6], [0.3, 2.1, -8.4]], [[-1.0, 0, -6.5], [-1.0, 0, -6.5]], 42);
-  F(s(11), 'Schleichen über die Fliesen (seitlich)', k => ({ p: [hd('du')[0] + 3.6, 1.3, hd('du')[2] + 0.6], l: hd('du', 0.8) }), 48);
-  F(s(12), 'Ganz leise: Füße auf Fliesen', k => ({ p: [hd('du')[0] - 1.6, 0.5, hd('du')[2] + 1.0], l: hd('du', 0.25) }), 44);
-  F(s(13), 'Follow Blau von hinten', k => ({ p: [hd('blau')[0] + 0.7, 1.9, hd('blau')[2] - 2.4], l: [-1.0, 0.6, -6.5] }), 50);
+  F(s(11), 'Schleichen über die Fliesen (seitlich)', k => ({ p: [hd('du')[0] - 2.6, 1.6, hd('du')[2] + 2.6], l: hd('du', 0.8) }), 48);
+  F(s(12), 'Ganz leise: Füße auf Fliesen', k => ({ p: [hd('du')[0] + 2.0, 0.55, hd('du')[2] + 2.2], l: hd('du', 0.25) }), 44);
+  F(s(13), 'Follow Blau von hinten', k => ({ p: [hd('blau')[0] + 0.9, 2.5, hd('blau')[2] - 3.4], l: [-1.0, 0.6, -6.5] }), 50);
   F(s(13) + 1.0, 'Trio von vorn, Blau links', k => ({ p: [-0.6, 1.3, -3.6 - k * 0.3], l: [0.2, 0.9, -8.6] }), 50);
   S(s(13) + 2.0, 'Gitter, Blaus Stiefel', [[-2.4, 0.55, -5.1], [-2.35, 0.55, -5.2]], [[-1.0, 0.15, -6.5], [-1.0, 0.15, -6.5]], 42);
   S(s(14), 'KLONG: Totale von oben', [[2.0, 8.6, -11.0], [2.0, 8.7, -11.0]], [[-0.6, 0, -6.4], [-0.6, 0, -6.4]], 52, { shake: 0.06, shakeDur: 0.35 });
@@ -90,15 +90,15 @@ export function build(ctx) {
   S(s(15) + 1.0, 'Puppen steigen aus SPIELWAREN', [[4.0, 1.5, -6.6], [4.3, 1.5, -6.9]], [[8.0, 1.1, -10.0], [7.7, 1.1, -10.0]], 48);
   S(s(16), 'Sie laufen zum Geräusch (von oben)', [[-1.0, 8.5, -0.6], [-1.0, 8.5, -1.0]], [[-3.6, 0, -7.6], [-3.6, 0, -7.6]], 56);
   S(s(17), 'Zwei Wege von oben', [[-3.4, 8.4, -6.6], [-3.6, 8.4, -6.4]], [[4.4, 0.6, 3.8], [4.4, 0.6, 3.8]], 56);
-  S(s(17) + 0.75, 'Hinter dem Kübel: Blick auf beide Wege', [[4.3, 2.4, -5.0], [4.3, 2.4, -4.8]], [[3.4, 1.2, 6.0], [3.4, 1.2, 6.0]], 56);
+  S(s(17) + 0.75, 'Hinter dem Kübel: Blick auf beide Wege', [[-3.0, 7.0, 14.5], [-2.8, 7.0, 14.2]], [[3.2, 0.5, 1.0], [3.2, 0.5, 1.0]], 56);
   S(s(18), 'A: Rolltreppe aus Metall', [[0.9, 0.7, -2.8], [0.85, 0.75, -2.6]], [[0, 2.5, 5.5], [0, 2.6, 5.5]], 48);
   S(s(19), 'Stufen aus Metall (laut)', [[0.0, 1.9, -1.6], [0.0, 1.9, -1.4]], [[0, 0.6, 1.6], [0, 0.9, 2.0]], 44);
   S(s(20), 'B: Modeladen-Eingang', [[5.0, 1.8, 7.0], [5.4, 1.8, 7.3]], [[11.0, 1.3, 10.0], [11.0, 1.3, 10.0]], 48);
   S(s(20) + 0.85, 'Teppich im Laden', [[9.4, 1.0, 9.0], [9.7, 1.0, 9.1]], [[14.5, 0.7, 10.0], [14.5, 0.7, 10.0]], 50);
   S(s(21), 'Puppen zwischen den Ständern', [[9.3, 2.1, 8.6], [9.4, 2.1, 8.9]], [[12.8, 1.3, 11.2], [12.8, 1.3, 11.2]], 48);
-  S(s(22), 'Frage: Trio hinter dem Kübel (vorn)', [[2.4, 1.25, 0.6], [2.4, 1.3, 0.4]], [[2.4, 0.85, -1.9], [2.4, 0.85, -1.9]], 50);
+  S(s(22), 'Frage: Trio hinter dem Kübel (vorn)', [[2.6, 1.6, 1.7], [2.6, 1.6, 1.5]], [[2.4, 1.0, -1.9], [2.4, 1.0, -1.9]], 50);
   S(s(22) + 1.3, 'Frage: von oben, beide Wege', [[1.0, 7.4, -7.8], [1.2, 7.4, -7.6]], [[3.4, 0.4, 3.0], [3.4, 0.4, 3.0]], 56);
-  S(s(22) + 2.6, 'Puppen-Ring am Gitter', [[1.4, 1.3, -9.4], [1.3, 1.3, -9.2]], [[-1.0, 1.4, -6.5], [-1.0, 1.4, -6.5]], 46);
+  S(s(22) + 2.6, 'Puppen-Ring am Gitter', [[2.8, 1.9, -11.8], [2.7, 1.9, -11.6]], [[-1.0, 1.3, -6.5], [-1.0, 1.3, -6.5]], 46);
   S(TL.pause[0] + 0.7, 'Countdown: Visier', [[3.6, 1.45, -0.3], [3.55, 1.45, -0.4]], [[2.4, 0.95, -1.9], [2.4, 0.95, -1.9]], 46);
   S(TL.pause[0] + 1.35, 'Countdown: Rolltreppe wartet', [[4.8, 1.3, -0.2], [4.7, 1.3, 0.0]], [[0, 1.6, 2.8], [0, 1.6, 2.8]], 50);
   F(s(23), 'Rot rennt los', k => ({ p: [6.3, 1.7, -0.8], l: hd('rot', 0.9) }), 48);
@@ -110,8 +110,8 @@ export function build(ctx) {
   S(s(27) + 0.8, 'Puppen strömen zur Rolltreppe', [[-3.4, 2.2, -5.4], [-3.4, 2.2, -5.0]], [[0, 1.2, 0.5], [0, 1.4, 1.0]], 50, { flick: [44.6, 45.21] });
   S(s(28), 'Oben: leere Rolltreppe, Haube kommt an', [[1.9, 6.3, 11.6], [1.8, 6.25, 11.4]], [[0.1, 5.0, 7.4], [0.1, 5.05, 8.2]], 44);
   S(s(28) + 0.8, 'Haube auf der Metallplatte', [[-1.5, 6.0, 11.2], [-1.45, 5.95, 11.05]], [[0.1, 5.2, 9.0], [0.1, 5.2, 9.3]], 40);
-  F(s(29), 'Teppich: du + Blau schleichen rein', k => ({ p: [hd('du')[0] + 0.6, 2.4, hd('du')[2] - 3.3], l: hd('du', 0.6) }), 52);
-  S(s(30), 'Zwischen den Puppen (von oben)', [[12.2, 4.2, 6.3], [12.4, 4.2, 6.5]], [[11.6, 0.4, 10.0], [11.9, 0.4, 10.0]], 58);
+  F(s(29), 'Teppich: du + Blau schleichen rein', k => ({ p: [5.6, 2.1, 9.7], l: hd('du', 0.6) }), 50);
+  F(s(30), 'Zwischen den Puppen (von oben)', k => ({ p: [12.6, 4.2, 6.3 + k * 0.2], l: hd('du', 0.2) }), 58);
   F(s(31), 'Eine streift deinen Arm', k => ({ p: [14.7, 1.7, 9.8], l: [12.0, 1.3, 9.9] }), 46);
   F(s(31) + 0.65, 'Arm an Arm (Visier)', k => ({ p: [14.0, 1.9, 8.4], l: [12.2, 1.35, 9.9] }), 44);
   F(s(32), 'Sie hört dich nicht – geht weiter', k => ({ p: [9.6, 1.6, 8.2], l: [lerp(11.8, 10.6, k), 1.6, 10.2] }), 46);
@@ -126,7 +126,7 @@ export function build(ctx) {
     const sh = SHOTS.find(x => t >= x.t0 && t < x.t1) || SHOTS[SHOTS.length - 1];
     U.setDoors(ease((t - 4.25) / 0.75)); U.escalator.setTime(t);
     for (const n of ['du', 'blau', 'rot']) { const f = tr[n](t); placeActor(crew[n], f, pk[n], t, A); }
-    crew.rot.visible = t < 45.2;
+    crew.du.visible = true; crew.blau.visible = true; crew.rot.visible = t < 45.2;
     // Puppen
     for (const p of dollPlan) {
       const d = p.doll; d.visible = true;

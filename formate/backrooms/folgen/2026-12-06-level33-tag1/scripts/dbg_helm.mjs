@@ -1,5 +1,0 @@
-import { chromium } from 'playwright-core';
-const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
-const p = await b.newPage({ viewport: { width: 200, height: 356 } }); await p.goto('http://localhost:8765/index.html?w=200&h=356&part=1&ao=0'); await p.waitForFunction(() => window.READY, null, { timeout: 600000 });
-for (const t of [45.8, 46.4, 47.0]) console.log(t, await p.evaluate(t => { window.renderAt(t); const h = DBG.helm; const sk = []; h.traverse(o => { if (o.isSkinnedMesh) { o.computeBoundingBox?.(); const bb = new DBG.THREE.Box3(); const v = new DBG.THREE.Vector3(); const pa = o.geometry.attributes.position; for (let i = 0; i < pa.count; i += 50) { o.getVertexPosition(i, v); o.localToWorld(v); bb.expandByPoint(v); } sk.push(o.material.name + ' ' + bb.min.toArray().map(x => x.toFixed(2)) + ' / ' + bb.max.toArray().map(x => x.toFixed(2))); } }); return sk.join(' || '); }, t));
-await b.close();

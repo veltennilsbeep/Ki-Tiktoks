@@ -56,4 +56,4 @@ const stage = mod.build(ctx);
 window.renderFrame = (n) => { const t = n / FPS; stage.apply(t); composer.render(); return renderer.domElement.toDataURL('image/jpeg', +(P.get('q') || 0.92)); };
 window.renderAt = (t) => { stage.apply(t); composer.render(); return renderer.domElement.toDataURL('image/jpeg', 0.9); };
 window.DUR = stage.DUR; window.FPS = FPS; window.SHOTLIST = (stage.SHOTS || []).map(s => [s.t0, s.t1, s.name]);
-window.DBG = ctx; window.READY = true;
+window.DBG = ctx; window.APPLY = stage.apply; window.READY = true;

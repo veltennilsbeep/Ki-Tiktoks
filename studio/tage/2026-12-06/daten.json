@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-06",
- "stand": "16:40 – Nebelwald v4 für YouTube (Chat mit Nils)",
- "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen. 12:55: Meine Schule „Wüste“ v2 nach deinem Feedback – normale Stimme, klarerer erster Satz, Treppe und Bus neu. Wartet bis 18 Uhr. 14:00: Tier-Doku „Katze“ v2 nach deinem Feedback – Flackern weg, neue Katze, hohle Box, Gardine, Decke, nur Plopp-Sounds. Wartet bis 18 Uhr. 14:35: Meine Schule „Wüste“ v3 – Stimme war in v2 falsch geschnitten (abgehackt), jetzt sauber. 16:40: Nebelwald auf YouTube wegen Musik gesperrt – v4 mit leiserer Musik geht um 17:00 nur auf YouTube raus.",
+ "stand": "17:40 – Backrooms neu dabei: Level 33 Tag 1 (Chat mit Nils)",
+ "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen. 12:55: Meine Schule „Wüste“ v2 nach deinem Feedback – normale Stimme, klarerer erster Satz, Treppe und Bus neu. Wartet bis 18 Uhr. 14:00: Tier-Doku „Katze“ v2 nach deinem Feedback – Flackern weg, neue Katze, hohle Box, Gardine, Decke, nur Plopp-Sounds. Wartet bis 18 Uhr. 14:35: Meine Schule „Wüste“ v3 – Stimme war in v2 falsch geschnitten (abgehackt), jetzt sauber. 16:40: Nebelwald auf YouTube wegen Musik gesperrt – v4 mit leiserer Musik geht um 17:00 nur auf YouTube raus. 17:40: Backrooms ist zurück im neuen Format „Tage“ – Level 33 „Liminal Retail“ Tag 1 (Puppen hören jeden Schritt auf Metall) wartet bis 18 Uhr, Vorschlag 07.12. 19:00.",
  "kanaele": [
   {
    "name": "Tier Architekt",
@@ -65,6 +65,27 @@
    ],
    "urteil": "Klarer Sprung: kürzer (66 s), Hook ab Bild 1, keine Comic-Texte → 3× Views. Noch gelb, weil Weiterschau-Werte für den Föhn fehlen und es erst der zweite Datenpunkt ist.",
    "aenderung": "Kurs halten, 60–66 s, Musik 12 dB unter Stimme. #11 mit stärkerem „Ach so!“-Payoff; Kamera (10:00) vs. Föhn (20:00) testet die Uhrzeit."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "8 Videos je 215–286",
+     "wiedergabe": "Ø 13–24 s (Nils)",
+     "quote": "nach 7 s nur ~29 % · ganz 4–9 %"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1: 1.071–1.743 · Teil 2: 14–1.185",
+     "wiedergabe": "Level Fun 48 s von 73 s (Nils)",
+     "quote": "58–63 % weiter, Level Fun 67 %"
+    }
+   ],
+   "urteil": "Einstieg ist das Problem (TikTok verliert 71 % in 7 s), Teil 2 ohne Kontext, Regeln aus Teil 1 vergessen. Intro war nur 540p und hatte schrille Töne.",
+   "aenderung": "Neues Format „Tage“ (Nils, 06.12.): pro Video ein Raum, eine Gefahr, eine Regel, Frage A oder B, alles im selben Video aufgelöst. Start mit Level 33 Tag 1 (19:00)."
   }
  ],
  "videos": [
@@ -206,6 +227,36 @@
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-tier-doku-katze.mp4"
    },
    "version": "v2 (06.12., im Chat)"
+  },
+  {
+   "id": "2026-12-06-backrooms-level33-tag1",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-06-level33-tag1",
+   "titel": "Tag 1: Die Puppen hören jeden Schritt 😱 Backrooms Level 33",
+   "dauer": "55 s",
+   "was_neu": [
+    "Neues Format „Tage“ (Chat 06.12.): ein Raum, eine Gefahr, eine Regel – alles im selben Video aufgelöst, kein „Teil 2“ mehr",
+    "Neues Level 33 „Liminal Retail“: endloses Neon-Einkaufszentrum bei Nacht, neue Entität „die Puppen“ (Schaufensterpuppen, blind, hören Schritte auf Metall)",
+    "Regel kommt erst kurz vor der Gefahr und bleibt danach oben als Plakette im Bild („REGEL: KEIN SCHRITT AUF METALL“)",
+    "Frage am Ende: „Rolltreppe oder Modeladen?“ mit A/B-Einblendung und 3-2-1-Countdown, erst danach nimmt Rot die Rolltreppe – oben kommt nur seine Haube an",
+    "Endet direkt mit „Folge für Tag 2.“",
+    "Fahrstuhl-Intro: von 540p auf 1080p hochskaliert, schrille Stellen (Rattern ~1,8 s, Alarmton ~3 s) leiser gezogen – Intro jetzt ~4 dB leiser als die Stimme statt lauter",
+    "Ganzes Video in 1080×1920 gerendert (vorher wurden 540er-Vorschauen hochgeladen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder 360×640, 4 Runden): Fahrstuhlwand ohne Öffnung, Kamera in Säule/Schaufenster/hinter Wand, Puppe direkt vor der Linse, Zettel von Infotafel verdeckt, Haube unsichtbar → alles behoben",
+    "Durchgang 2 (finale 1080er-Frames + Overlay als Kontaktblatt, 1 Bild je 0,5 s): Untertitel verdeckte die letzte Zettel-Zeile, mehrere Einstellungen zu nah an Figuren, Hauptfigur fehlte ab 16,6 s (Sichtbarkeits-Fehler) → behoben, ~690 Frames neu gerendert",
+    "Ton: Stimme −14,3 LUFS im Mix, Musik 11 dB darunter, gesamt −14,6 LUFS, Spitze −1,6 dBFS; Klong-Effekte nicht lauter als die Stimme; Video endet mit dem letzten Wort (55,38 s)"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-06-backrooms-level33-tag1.mp4",
+   "upload": {
+    "text": "Tag 1 in Level 33 – Liminal Retail 😱 Die Puppen sind blind … aber sie hören jeden Schritt auf Metall. Rolltreppe oder Modeladen – was hättest du genommen? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+    "youtube_titel": "Tag 1: Die Puppen hören jeden Schritt 😱 Backrooms Level 33 #shorts",
+    "tiktok_titel": "Tag 1: Die Puppen hören jeden Schritt 😱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-backrooms-level33-tag1.mp4"
+   },
+   "geplant_fuer": "Vorschlag: 07.12. 19:00 · TikTok + YouTube (plant der 18-Uhr-Lauf)"
   }
  ]
 }

@@ -1,0 +1,34 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-06-backrooms-level33-tag1",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-06-level33-tag1",
+   "titel": "Tag 1: Die Puppen hören jeden Schritt 😱 Backrooms Level 33",
+   "dauer": "55 s",
+   "was_neu": [
+    "Neues Format „Tage“ (Chat 06.12.): ein Raum, eine Gefahr, eine Regel – alles im selben Video aufgelöst, kein „Teil 2“ mehr",
+    "Neues Level 33 „Liminal Retail“: endloses Neon-Einkaufszentrum bei Nacht, neue Entität „die Puppen“ (Schaufensterpuppen, blind, hören Schritte auf Metall)",
+    "Regel kommt erst kurz vor der Gefahr und bleibt danach oben als Plakette im Bild („REGEL: KEIN SCHRITT AUF METALL“)",
+    "Frage am Ende: „Rolltreppe oder Modeladen?“ mit A/B-Einblendung und 3-2-1-Countdown, erst danach nimmt Rot die Rolltreppe – oben kommt nur seine Haube an",
+    "Endet direkt mit „Folge für Tag 2.“",
+    "Fahrstuhl-Intro: von 540p auf 1080p hochskaliert, schrille Stellen (Rattern ~1,8 s, Alarmton ~3 s) leiser gezogen – Intro jetzt ~4 dB leiser als die Stimme statt lauter",
+    "Ganzes Video in 1080×1920 gerendert (vorher wurden 540er-Vorschauen hochgeladen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder 360×640, 4 Runden): Fahrstuhlwand ohne Öffnung, Kamera in Säule/Schaufenster/hinter Wand, Puppe direkt vor der Linse, Zettel von Infotafel verdeckt, Haube unsichtbar → alles behoben",
+    "Durchgang 2 (finale 1080er-Frames + Overlay als Kontaktblatt, 1 Bild je 0,5 s): Untertitel verdeckte die letzte Zettel-Zeile, mehrere Einstellungen zu nah an Figuren, Hauptfigur fehlte ab 16,6 s (Sichtbarkeits-Fehler) → behoben, ~690 Frames neu gerendert",
+    "Ton: Stimme −14,3 LUFS im Mix, Musik 11 dB darunter, gesamt −14,6 LUFS, Spitze −1,6 dBFS; Klong-Effekte nicht lauter als die Stimme; Video endet mit dem letzten Wort (55,38 s)"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-06-backrooms-level33-tag1.mp4",
+   "upload": {
+    "text": "Tag 1 in Level 33 – Liminal Retail 😱 Die Puppen sind blind … aber sie hören jeden Schritt auf Metall. Rolltreppe oder Modeladen – was hättest du genommen? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+    "youtube_titel": "Tag 1: Die Puppen hören jeden Schritt 😱 Backrooms Level 33 #shorts",
+    "tiktok_titel": "Tag 1: Die Puppen hören jeden Schritt 😱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-backrooms-level33-tag1.mp4"
+   },
+   "geplant_fuer": "Vorschlag: 07.12. 19:00 · TikTok + YouTube (plant der 18-Uhr-Lauf)"
+  }
+ ]
+}

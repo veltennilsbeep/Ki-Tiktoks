@@ -22,6 +22,11 @@ YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 - Teil 2 hat keinen Kontext, Regeln aus Teil 1 sind vergessen. Teil-2-Flops (14 / 66) auch wegen Doppel-Upload im selben Moment.
 - 0 Kommentare: „Folge für Part 2“ bringt niemanden zum Schreiben.
 
+## Produktion
+- 06.12.: **Level 33 Tag 1** (Liminal Retail, 55,4 s, 1080×1920) – erstes Video im Tage-Format. Für 07.12. 19:00 vorgeschlagen. Messen: TikTok % nach 7 s (vorher ~29 %), YouTube weitergeschaut (vorher 58–63 %).
+- Technik-Lehre 06.12.: Sichtbarkeit von Figuren (Kamera-Verdeckung) jeden Frame zurücksetzen – sonst verschwindet die Figur nach der ersten nahen Einstellung für den Rest des Videos. Intro-Clip war nur 540p: im Kit liegt das Original, mux.sh skaliert ihn hoch und zähmt den Ton.
+- Nächster Tag (Tag 2): neuer Raum im OG (z. B. Food-Court oder Kino), andere Gefahr als „Große Halle“, Puppen-Variante mit neuer Regel.
+
 ## Nils’ Feedback
 - 06.12.: Neues Format „Tage“ (siehe FORMAT-TAGE.md): pro Tag ein Raum, eine Gefahr, eine Regel; jeder Tag für sich verständlich; am Ende „Würdest du eher A oder B?“, erst danach nimmt der Kollege eine Option und es geht schief; „Folge für Tag X+1“.
 - 06.12.: Gelbe Forscher sind das Alleinstellungsmerkmal → immer im ersten Bild zeigen. Nicht mit einer Regel-Tafel starten.
