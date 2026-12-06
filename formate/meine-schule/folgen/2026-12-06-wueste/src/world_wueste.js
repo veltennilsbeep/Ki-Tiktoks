@@ -12,7 +12,7 @@ export const HIGH = [-48, 0, -46];        // höchste Düne
 export const DOOR = [0, 0, 0.05];         // Schultür (Front der Schule bei z = 0)
 export const TANK = [-12, 0, 5];
 export const BUS = [11, 0, 8.5];
-export const STAIR_X = 9.4;
+export const STAIR_X = 8.85;
 export const lanternZ = Array.from({ length: 14 }, (_, i) => 20 + i * 9);
 export const lanternX = z => 3.2 * Math.sin(z / 17);
 
@@ -92,7 +92,7 @@ export function build(E) {
     lampOn: M({ color: 0xfff0c0, emissive: 0xffb040, emissiveIntensity: 2.4 }),
     palmTrunk: M({ map: T.bark(0x8a6a48, 1, 2) }), palmLeaf: M({ color: 0x4a8a3a, roughness: 0.8, side: THREE.DoubleSide }), rock: M({ map: T.stone(0xa07a5a, 2) }),
     yellow: M({ color: 0xf2c21a, roughness: 0.45, metalness: 0.15 }), tire: M({ color: 0x1e1e1e, roughness: 0.9 }), red: M({ color: 0xc8302a, roughness: 0.6 }),
-    busGlass: M({ color: 0xa8d0e8, roughness: 0.05, metalness: 0.1, transparent: true, opacity: 0.28, depthWrite: false }), tank: M({ color: 0xc8ccd0, metalness: 0.4, roughness: 0.45 }), rust: M({ color: 0x8a4a2a, roughness: 0.8 }),
+    busFloor: M({ color: 0x3a3a3a, roughness: 0.9 }), busIn: M({ color: 0xe8e0c8, roughness: 0.8 }), seat: M({ color: 0x2f5a3a, roughness: 0.7 }), busGlass: M({ color: 0xa8d0e8, roughness: 0.05, metalness: 0.1, transparent: true, opacity: 0.28, depthWrite: false }), tank: M({ color: 0xc8ccd0, metalness: 0.4, roughness: 0.45 }), rust: M({ color: 0x8a4a2a, roughness: 0.8 }),
   };
   const world = new THREE.Group(); scene.add(world);
 
@@ -132,8 +132,16 @@ export function build(E) {
     { const b = new THREE.Group(); b.position.set(-5, Ht + 0.25, cz); sch.add(b); b.add(boxUV(0.4, 2.0, 0.6, mats.adobe, -0.7, 1.0, 0, 1)); b.add(boxUV(0.4, 2.0, 0.6, mats.adobe, 0.7, 1.0, 0, 1)); b.add(boxUV(1.8, 0.4, 0.6, mats.adobe, 0, 2.2, 0, 1));
       const bell = mesh(new THREE.CylinderGeometry(0.15, 0.32, 0.45, 12), M({ color: 0xb8902a, metalness: 0.7, roughness: 0.35 }), 0, 1.65, 0); b.add(bell); }
     // Außentreppe an der Ostseite (zum Dach), darunter Hohlraum
-    for (let k = 0; k < 13; k++) { const y = 0.35 * (k + 1); sch.add(boxUV(1.2, 0.18, 0.55, mats.adobeL, STAIR_X, y, 0.6 - k * 0.55, 1)); }
-    { const hr = box(0.1, 0.1, 8.4, mats.woodDark, STAIR_X + 0.62, 3.3, -2.9); hr.rotation.x = 0.56; sch.add(hr); }
+    // Stufen (Trittstufe + Setzstufe), darunter schräge Lehm-Unterseite, Pfeiler, Podest auf dem Dach, Geländer
+    for (let k = 0; k < 13; k++) { const y = 0.35 * (k + 1), z = 0.6 - k * 0.55; sch.add(boxUV(1.2, 0.12, 0.6, mats.adobeL, STAIR_X, y, z, 1)); sch.add(boxUV(1.2, 0.35, 0.12, mats.adobe, STAIR_X, y - 0.17, z + 0.24, 1)); }
+    { const L = Math.hypot(7.15, 4.55); const st = boxUV(1.2, 0.3, L, mats.adobe, STAIR_X, 4.55 / 2 - 0.1, 0.85 - 7.15 / 2, 1); st.rotation.x = Math.atan2(4.55, 7.15); sch.add(st);
+      // Wangen links/rechts der Stufen (Seitenansicht wie eine echte Treppe)
+      [-1, 1].forEach(sd => { const w = boxUV(0.12, 0.7, L, mats.adobe, STAIR_X + sd * 0.62, 4.55 / 2 + 0.15, 0.85 - 7.15 / 2, 1); w.rotation.x = Math.atan2(4.55, 7.15); sch.add(w); });
+      sch.add(boxUV(1.2, 4.6, 0.5, mats.adobe, STAIR_X, 2.3, -6.6, 1)); sch.add(boxUV(1.3, 0.3, 1.6, mats.adobeL, STAIR_X, 4.6, -7.0, 1));
+      const hr = box(0.08, 0.08, L, mats.woodDark, STAIR_X + 0.62, 4.55 / 2 + 1.05, 0.85 - 7.15 / 2); hr.rotation.x = Math.atan2(4.55, 7.15); sch.add(hr);
+      for (let k = 0; k < 5; k++) { const z = 0.3 - k * 1.55, y = 0.35 + (0.3 - z) * 0.636; sch.add(box(0.06, 0.9, 0.06, mats.woodDark, STAIR_X + 0.62, y + 0.5, z)); }
+      // Krempel unter der Treppe
+      sch.add(boxUV(0.6, 0.5, 0.5, mats.wood, STAIR_X - 0.1, 0.25, -4.6, 1)); sch.add(cyl(0.25, 0.25, 0.7, mats.rust, STAIR_X + 0.15, 0.35, -5.4, 10)); }
     // Wasserkrüge, Bank
     sch.add(boxUV(3, 0.45, 0.6, mats.wood, -4, 0.45, 1.2, 1)); [-5.2, -2.8].forEach(x => sch.add(box(0.15, 0.45, 0.5, mats.woodDark, x, 0.22, 1.2)));
     const wl = new THREE.PointLight(0xffb060, 0, 18, 1.6); wl.position.set(0, 2.8, 2.0); sch.add(wl); sch.userData.light = wl; sch.userData.door = door;
@@ -163,10 +171,14 @@ export function build(E) {
 
   // ---------- Schulbus (gelb, große Sandreifen) ----------
   const bus = new THREE.Group(); bus.position.set(...BUS); bus.rotation.y = -0.35; world.add(bus); const busWins = [];
-  { bus.add(box(2.5, 1.2, 7.6, mats.yellow, 0, 1.5, 0, 0.1)); bus.add(box(2.5, 0.3, 7.6, mats.yellow, 0, 3.0, 0, 0.1)); bus.add(box(2.4, 1.2, 1.6, mats.yellow, 0, 1.5, 4.4, 0.12)); bus.add(box(2.56, 0.18, 7.7, mats.dark, 0, 1.15, 0)); bus.add(box(2.56, 0.1, 7.7, mats.dark, 0, 2.12, 0));
-    bus.add(box(2.5, 0.9, 0.12, mats.yellow, 0, 2.55, -3.74)); bus.add(box(2.3, 0.05, 7.4, mats.dark, 0, 2.1, 0));
-    for (let i = 0; i <= 6; i++) [-1, 1].forEach(s => bus.add(box(0.1, 0.9, 0.16, mats.yellow, s * 1.2, 2.55, -3.66 + i * 1.12)));
-    for (let i = 0; i < 6; i++) [-1, 1].forEach(s => { const w = box(0.02, 0.78, 0.95, mats.busGlass, s * 1.2, 2.55, -3.1 + i * 1.12); bus.add(w); busWins.push(w); });
+  { // hohler Bus: Fahrgestell, Boden, dünne Wände, Fenster mit Glas, Dach, Sitzreihen innen
+    bus.add(box(2.56, 0.3, 7.7, mats.dark, 0, 1.08, 0)); bus.add(box(2.4, 0.08, 7.5, mats.busFloor, 0, 1.27, 0));
+    [-1, 1].forEach(s => { bus.add(box(0.08, 0.9, 7.6, mats.yellow, s * 1.21, 1.7, 0)); bus.add(box(0.1, 0.1, 7.7, mats.dark, s * 1.23, 2.15, 0)); });
+    bus.add(box(2.5, 1.85, 0.1, mats.yellow, 0, 2.1, -3.78)); bus.add(box(2.5, 0.16, 7.7, mats.yellow, 0, 3.06, 0, 0.05)); bus.add(box(2.3, 0.04, 7.4, mats.busIn, 0, 2.97, 0));
+    bus.add(box(2.4, 1.2, 1.6, mats.yellow, 0, 1.5, 4.4, 0.12)); bus.add(box(2.5, 0.9, 0.1, mats.yellow, 0, 1.65, 3.78));
+    for (let i = 0; i <= 6; i++) [-1, 1].forEach(s => bus.add(box(0.1, 0.84, 0.16, mats.yellow, s * 1.2, 2.6, -3.66 + i * 1.12)));
+    for (let i = 0; i < 6; i++) [-1, 1].forEach(s => { const w = box(0.02, 0.78, 0.95, mats.busGlass, s * 1.2, 2.6, -3.1 + i * 1.12); bus.add(w); busWins.push(w); });
+    for (let i = 0; i < 6; i++) [-1, 1].forEach(s => { const z = -3.0 + i * 1.12; bus.add(box(0.95, 0.14, 0.5, mats.seat, s * 0.62, 1.72, z, 0.04)); bus.add(box(0.95, 0.6, 0.12, mats.seat, s * 0.62, 2.05, z - 0.28, 0.04)); bus.add(box(0.06, 0.4, 0.06, mats.metal, s * 0.62, 1.47, z)); });
     bus.add(box(2.1, 0.9, 0.05, mats.glass, 0, 2.6, 3.81)); bus.add(box(2.0, 0.5, 0.06, mats.dark, 0, 1.4, 5.22)); [-0.75, 0.75].forEach(x => bus.add(sphere(0.14, mats.glow, x, 1.75, 5.2, 8)));
     const sg = new THREE.Mesh(new THREE.PlaneGeometry(2.0, 0.4), M({ map: label('SCHULBUS', { bg: '#f2c21a', color: '#1e1e1e', size: 120, w: 800, h: 160 }) })); sg.position.set(0, 2.85, 3.84); bus.add(sg);
     [[-1.25, -2.4], [1.25, -2.4], [-1.25, 3.4], [1.25, 3.4]].forEach(([x, z]) => { const t = cyl(0.75, 0.75, 0.6, mats.tire, x, 0.75, z, 18); t.rotation.z = Math.PI / 2; bus.add(t); const h = cyl(0.3, 0.3, 0.62, mats.metal, x, 0.75, z, 10); h.rotation.z = Math.PI / 2; bus.add(h); });

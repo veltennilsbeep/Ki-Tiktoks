@@ -17,16 +17,21 @@
    "id": "2026-12-06-ronblox-meine-schule-wueste",
    "format": "Meine Schule (Ronblox)",
    "titel": "Meine Schule liegt in einer Wüste, die nachts wandert",
-   "dauer": "79 s",
+   "dauer": "77 s",
    "was_neu": [
+    "v2 nach deinem Feedback (Chat 06.12.): normale Adam-Stimme ohne Pitch (wie See/Nebelwald), neu von ElevenLabs gesprochen",
+    "Erster Satz verständlicher: „Meine Schule liegt in einer Wüste, in der sich der Sand nachts bewegt.“ – passend dazu „In der Nacht hat sich der Sand bewegt.“",
+    "Treppe neu: echte Außentreppe mit Stufen, Wangen und Geländer, das Kind hockt sichtbar darunter",
+    "Bus innen richtig gebaut (Boden, Wände, Sitzreihen, Glas) – das Kind sitzt am Fenster statt aus einer Fläche zu ragen",
     "Neuer Ort Wüste (warm/orange statt Schnee/Nebel) – Tag, Sonnenuntergang, Mondnacht, Sepia-Rückblende",
     "Hook nach See-Muster: Ort im ersten Satz + verbotene Handlung als Regel („Zähl niemals laut in der Wüste“)",
     "Neuer Plot-Motor: Versteckspiel – das Ich zählt und löst es selbst aus (Verursacher + Retter), keine Lehrkraft-Rettung wie Insel/See",
     "Lösung nachvollziehbar (Skill 5a): Augen lugen und ducken sich wie ein Kind beim Verstecken, Miras Spur endet im Sand → „Ich hab dich gefunden!“",
-    "Wahrheit + Schluss nur 52 Wörter, 79 s (See: 82 s) – Video endet 0,24 s nach dem letzten Wort",
     "Musik wie entschieden: eine Version, Musik-Spur −26 LUFS (gemessen), 10 dB unter der Stimme + Ducken"
    ],
    "pruefung": [
+    "v2 Durchgang 1: MP4-Kontaktblatt (1 Bild/s) + Treppe/Bus einzeln geprüft; Satzanfänge gegen die neue Stimme nachgezogen (37 Sätze um 0,04–0,2 s korrigiert)",
+    "v2 Durchgang 2: 0 Schwarz-/Flackerbilder, −14,1 LUFS / TP −0,9 dBFS, kein Clipping, Stimme −15,8 / Musik −26 LUFS, Ende 0,25 s nach dem letzten Wort, 76,5 s, 66 MB",
     "Durchgang 1: 66 Einstellungen in 4 Runden + MP4-Kontaktblatt (1 Bild/s); 9 Kamera-Fehler behoben (u. a. Kameras in der Schule, Kaya von hinten, Kaya im Sand versunken), unsichtbare Fußspur neu gebaut, zu schneller Schwenk + Fahrt neu gerendert, Ende von 0,37 auf 0,24 s gekürzt",
     "Durchgang 2: Standbilder Hook/Mitte/Ende angesehen, Satzanfänge ±0,06 s synchron, keine Schwarz-/Flackerbilder, −14,1 LUFS / TP −0,9 dBFS, kein Clipping, Stimme −16 / Musik −26 LUFS",
     "Bekannt: Sport-Rutschen wirkt etwas steif"

@@ -6,7 +6,7 @@ TL = json.load(open('plan/timeline.json')); DUR = TL['duration']; SN = TL['sente
 B = '/home/claude/ki-tiktoks/'
 DIRS = ['../sfx/', B + 'formate/meine-schule/Wald/sfx/', B + 'formate/meine-schule/Insel/sfx/', B + 'shared/sound-effects/', B + 'shared/sound-effects/tsunami/']
 MUSIC = B + 'formate/in-dieser-stadt/Musik/undertale-fallen down but more comforting.mp3'
-VO = 'audio/voiceover_cut_p2.wav'   # Adam + 2 Halbtöne
+VO = 'audio/voiceover_cut.wav'   # normale Stimme ohne Pitch (Nils 06.12.)
 SFX_GAIN = 0.6
 S = lambda i: SN[i]['start']
 def shot(i, j, n):   # Zeitraum der Einstellung j (von n) in Satz i – wie im Video

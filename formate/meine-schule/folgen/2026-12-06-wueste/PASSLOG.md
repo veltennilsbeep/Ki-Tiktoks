@@ -12,3 +12,8 @@
 **Prüfdurchgang 2 (korrigierter Stand):** Standbilder bei 0,2/1,0/1,8/18,6/19,0/44,3/45,2/56,8/62,5/66,0/78,6/79,1 s angesehen (Hook: Schule + Untertitel ab Bild 1, Untertitel 1 Wort, gelbe Schlüsselwörter lesbar), „Als ich sie aufgemacht hab“ noch einmal nachgebessert (Gesicht jetzt von vorn). Ton erneut gemessen: −14,1 LUFS / TP −0,9 dBFS. Dauer 79,17 s, Ende 0,24 s nach dem letzten Wort. Datei 67 MB (< 95 MB).
 
 Bekannt, nicht behoben: Rutsch-Einstellung (Sport) wirkt etwas steif (Figuren sitzen ohne Brett); beim Zählen verdecken die Arme das Gesicht nur angedeutet.
+
+## v2 (06.12. Chat mit Nils)
+Änderungen: neue Stimme (Adam normal, ohne Pitch), erster Satz und „In der Nacht hat sich der Sand bewegt.“, Außentreppe neu (Stufen + Setzstufen, schräge Unterseite, Wangen, Geländer, Pfeiler, Kram darunter, näher an der Wand), Bus hohl (Boden, Wände, 12 Sitze, Glas), Kind kniet am Busfenster.
+- **Durchgang 1:** Treppe/Bus als Einzelbilder geprüft (Kind sichtbar unter der Treppe, im Bus am Fenster). Satzanfänge: Scribe lag bei 37 Sätzen 0,04–0,2 s neben dem echten Einsatz → auf das Pausenende gesetzt, danach keine Abweichung über 0,08 s. Komplett neu gerendert (2.296 Bilder), MP4-Kontaktblatt 1 Bild/s angesehen.
+- **Durchgang 2:** 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Mix −14,1 LUFS / TP −0,9 dBFS, Spitze L/R 0,90/0,90, kein Sample > 0,999; Stimme −15,8 LUFS, Musik −26 LUFS; Sprachende 76,28 s, Video 76,53 s (0,25 s). 66 MB.

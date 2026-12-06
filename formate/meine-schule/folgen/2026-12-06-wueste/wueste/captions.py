@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30; CY = 1400
 TL = json.load(open('plan/timeline.json')); DUR = TL['duration']
 font = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 100)
-YELLOW = (255, 214, 0); KEY = {'WÜSTE', 'WANDERT', 'DÜNE', 'DÜNEN', 'NACHTS', 'VERSTECKEN', 'GEZÄHLT', 'ZWANZIG', 'LEER', 'NIEMALS', 'LAUT', 'MIRA', 'AUGEN', 'KAMM', 'SCHUH', 'SPUR', 'VERSTECKT', 'GEFUNDEN', 'STILLE', 'RIESIG', 'MÜTZE', 'EMRE', 'FREUND', 'GEZÄHLT', 'NIE', 'LATERNEN'}
+YELLOW = (255, 214, 0); KEY = {'WÜSTE', 'SAND', 'BEWEGT', 'DÜNE', 'DÜNEN', 'NACHTS', 'VERSTECKEN', 'GEZÄHLT', 'ZWANZIG', 'LEER', 'NIEMALS', 'LAUT', 'MIRA', 'AUGEN', 'KAMM', 'SCHUH', 'SPUR', 'VERSTECKT', 'GEFUNDEN', 'STILLE', 'RIESIG', 'MÜTZE', 'EMRE', 'FREUND', 'GEZÄHLT', 'NIE', 'LATERNEN'}
 # Ian 01.12.: genau ein Wort pro Einblendung, jedes Wort bleibt bis zum nächsten stehen
 words = [w for s in TL['sentences'] for w in s['words']]
 clean = lambda x: re.sub(r"[^\wÄÖÜäöüß'-]", '', x['w']).upper()

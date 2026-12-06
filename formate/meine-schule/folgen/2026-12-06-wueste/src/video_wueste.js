@@ -123,10 +123,10 @@ const PL = [
   [{ m: 'day', o: DAY, s() { crouch(kids[0], [TANK[0] - 1.6, 0, TANK[2] - 0.4], 1.2, 'grin'); place(ich, [TANK[0] + 1.6, 0, TANK[2] + 1.0], -2.0, {}, 'grin'); ich.userData.arms[1].rotation.x = -1.5; },
      c: mv([TANK[0] - 2.2, 1.0, TANK[2] + 2.8], [TANK[0] - 2.0, 1.0, TANK[2] + 2.6], [TANK[0] - 1.4, 0.6, TANK[2] - 0.4], null, 46, { shadow: 6 }) }],
   // 16 Unter der Treppe.
-  [{ m: 'day', o: DAY, s() { crouch(kids[1], [STAIR_X, 0, -6.2], Math.PI * 0.5 + 0.4, 'grin'); }, c: mv([STAIR_X + 3.0, 0.9, -3.6], [STAIR_X + 2.8, 0.85, -3.8], [STAIR_X, 0.6, -6.2], null, 46, { shadow: 6 }) }],
+  [{ m: 'day', o: DAY, s() { crouch(kids[1], [STAIR_X - 0.05, 0, -2.7], Math.PI * 0.5 + 0.35, 'grin'); }, c: mv([STAIR_X + 5.0, 1.5, 2.2], [STAIR_X + 4.6, 1.45, 1.8], [STAIR_X, 1.5, -2.8], null, 50, { shadow: 10 }) }],
   // 17 Im Schulbus.
-  [{ m: 'day', o: DAY, s() { const b = R.bus; const p = new THREE.Vector3(-0.6, 2.05, 0.3).applyMatrix4(b.matrixWorld); place(kids[2], [p.x, p.y - 1.55 * sc(kids[2]) * 0 - 1.2, p.z], b.rotation.y - Math.PI / 2, {}, 'grin'); kids[2].userData.arms[1].rotation.set(-2.6, 0, 0.3); },
-     c: dyn(k => { const b = R.bus; const p = new THREE.Vector3(-2.6 - 0.1 * k, 2.5, 0.3).applyMatrix4(b.matrixWorld); const q = new THREE.Vector3(0, 2.35, 0.3).applyMatrix4(b.matrixWorld); return { pos: p, target: q, fov: 46, shadow: 8 }; }) }],
+  [{ m: 'day', o: DAY, s() { const b = R.bus; b.updateMatrixWorld(true); const p = new THREE.Vector3(-0.55, 1.79, -0.76).applyMatrix4(b.matrixWorld); crouch(kids[2], [p.x, p.y, p.z], b.rotation.y - Math.PI / 2, 'grin'); kids[2].position.y = p.y - 0.55; kids[2].userData.torso.rotation.x = 0.1; kids[2].userData.head.rotation.x = 0; kids[2].userData.arms[1].rotation.set(-2.7, 0, 0.3); kids[2].userData.arms[0].rotation.set(-1.4, 0, 0.2); },
+     c: dyn(k => { const b = R.bus; const p = new THREE.Vector3(-5.2 - 0.3 * k, 2.2, 0.4).applyMatrix4(b.matrixWorld); const q = new THREE.Vector3(0, 2.25, -0.7).applyMatrix4(b.matrixWorld); return { pos: p, target: q, fov: 46, shadow: 8 }; }) }],
   // 18 Nur Mira nicht.
   [{ m: 'day', o: DAY, s(k) { place(ich, [-2, 0, 10], 0.4 - 0.9 * ease(k), {}, 'nervous'); ich.userData.head.rotation.y = 0.4 - 0.8 * k; [kids[0], kids[1], kids[2]].forEach((a, i) => place(a, [-4.5 + i * 1.3, 0, 7.6 - (i % 2) * 0.5], 0.5, {}, 'smile')); }, c: faceCam(ich, 1.5, 0.5, 0.1, 46) }],
   // 19 Die Sonne ging unter.
