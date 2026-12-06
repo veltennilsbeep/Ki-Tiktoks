@@ -1,0 +1,34 @@
+# Notfall-Alarm – so wird produziert (feste Regeln)
+
+Format: Ego-Perspektive, eine durchgehende Einstellung ohne Schnitt. Eine „Unbekannte Nummer“ schickt Regeln, die Gefahr ist die Variable. Ende: „Wem vertraust du? A oder B“ für die Kommentare.
+Look: Three.js, dünne schwarze Outlines, matte Materialien, cineastisches Licht. Vorlage = neueste Folge (`folgen/01-arztpraxis/code/`).
+
+## Ton – „das musst du ab jetzt immer so machen“ (Nils, 06.12.)
+Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau so weitermachen:
+
+1. **Musik:** Mixkit, dunkel, tief, baut sich langsam auf, ohne Gesang. Folge 1: Mixkit „Echoes“ (#188, `https://assets.mixkit.co/music/188/188.mp3`).
+   Läuft ab Sekunde 0 durch, 1,5 s Fade-in, endet mit dem letzten Wort (Fade ≤ 0,3 s).
+   Pegel: **12 dB unter der Stimme** (Pflicht ≥ 10 dB, CLAUDE.md). Rohdatei −17 LUFS → im Mix −13 dB. Mit ebur128 nachmessen (Musik einzeln vs. Stimmen einzeln, `VOONLY=musik` / `VOONLY=vo` in mix.py).
+2. **Nachrichten-Sound:** immer Nils’ Sound `audio/sfx/sfx_nachricht.mp3` (Text-Message-Notification), bei JEDER Nachricht und bei der Schluss-Karte. Stille vorn weg (silenceremove), auf 1,6 s gekürzt mit 0,3-s-Fade, Highpass 180 Hz, Gain 0 dB.
+3. **Atmo-Schicht** leise unter allem: Raumton (−28 dB) + Uhr-Ticken (−32 dB), geloopt, bis der Ort wechselt.
+4. **Handlungs-SFX** nur, wo etwas passiert (Mixkit): Schritte, Schlüssel, Tür, Telefon, Atmen beim Rennen, Herzschlag + Spannungs-Hit beim Twist (−14 / −18 dB). Nie mit ElevenLabs.
+5. **Stimmen** (ElevenLabs, eleven_v4, je Zeile 1 Generierung, Wort-Zeitstempel aus der Antwort mitschreiben):
+   - Hauptfigur Ben = Daniel (Conversational & Podcast), relativ hoch.
+   - Gegenspielerin = Lola Young (tiefer, unheimlich ruhig); Mädchen = Lotte; „gute“ Ärztin = Marlena Lark (atempo 1.1).
+   - **Innerer Monolog UND jede eingehende Nachricht** liest Ben mit derselben Monolog-Stimme vor, komplett (nur kürzen, wenn sehr lang). Nur −3 dB leiser, **kein Filter, kein Hall** (CLAUDE.md: Stimme nie dumpf filtern).
+   - Jede Stimmzeile `loudnorm I=-16:TP=-2`, Ende `loudnorm I=-14:TP=-1.5`.
+   - Datei so platzieren, dass das erste Wort genau auf dem Zeilenstart liegt: `adelay = start − Offset/Tempo`. Danach `amix … ,apad` und `-t DUR` (nie `atrim` nach amix, das verschiebt alles = Fehler aus v1).
+6. Nachricht → Lesen: Benachrichtigung bei t, Ben liest ab t+0,35–0,4 s, Karte bleibt bis Leseende +0,3 s, Handy so lange oben.
+
+## Untertitel
+- **Ein Wort auf einmal**, Zeiten aus den ElevenLabs-Wort-Zeitstempeln, kleiner Pop (120 ms, Skalierung 0,9→1, leicht von unten).
+- **Farbe pro Sprecher:** Ben (laut und Gedanken) hellblau `#cfe6ff`, Gedanken kursiv; Empfang türkis `#4fe0c8` (passend zum Outfit); Mädchen rosé `#ff9fcf`; Ärztin lavendel `#c9b8ff`. Betonte Wörter gelb `<b>` bzw. rot `<i>`. Neue Figuren: Farbe aus ihrem Outfit ableiten.
+- Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
+
+## Ende
+Notification-Karte im Stil der Regel-Karten: „UNBEKANNTE NUMMER · WEM VERTRAUST DU?“, Option A / Option B, „Schreib A oder B in die Kommentare“. Ben liest die Frage vor, Video endet 0,3 s nach dem letzten Wort.
+
+## Ablauf Technik
+- Assets aus ElevenLabs/Mixkit per Downloader (`downloads/auftraege/*.json`, siehe CLAUDE.md), ElevenLabs-Links sofort beauftragen.
+- Render: `PAGE=<folge>.html node seq2.mjs x <f0> <f1> frames` in 4 Prozessen, Mix: `python3 mix.py <audio-ordner> mix.wav`, Mux mit libx264 crf 18 + AAC 192k.
+- Vor Abgabe: Standbilder (Hook in 1 s, Plakate/Karten lesbar), Ton-Pegel, Musikabstand, Stimmeinsätze prüfen.
