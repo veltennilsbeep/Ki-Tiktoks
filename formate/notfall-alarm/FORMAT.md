@@ -23,3 +23,9 @@ Ort (Arztpraxis ✓, danach z. B. Schule, Bahnhof, Kino, Hotel, Schwimmbad, Bus,
 Three.js, dünne schwarze Outlines, matte Materialien, cineastisches Licht, Papier-Schraffur, Ego-Hände mit Handy. Notification-Karten orange/weiß. Untertitel Wort für Wort, Farbe pro Sprecher.
 
 Ton, Tempo und Technik: siehe `PRODUKTION.md`. Lernlog: `LERNLOG.md`.
+
+## Serie in Teilen (Nils, 06.12.)
+- Eine Geschichte läuft über mehrere Teile (Teil 1 Arztpraxis am 07.12., Teil 2 am 08.12. …). Teil N+1 setzt **genau am Cliffhanger** von Teil N an (gleicher Ort, gleiche Figuren, gleiche Stimmen, gleiche Sprecherfarben), Hook = Kamera-Bewegung + Rückblick-Zeile im Monolog („Die Ärztin oder die Nachricht?“) in den ersten 1–2 s, dann neue Nachricht.
+- Die Antwort aus den Kommentaren ist um 6 Uhr meist noch nicht da → Teil 2 löst die Frage logisch auf (wer hat wirklich geschrieben und warum), mit einer Wendung, und endet wieder mit einer neuen „Wem vertraust du? A oder B“-Karte. Unterschrift unten „Teil N“.
+- Ein Ort trägt höchstens 3 Teile, dann neue Geschichte an neuem Ort.
+- Titel/Hashtags: „Teil N“ im YouTube-Titel und TikTok-Titel.
