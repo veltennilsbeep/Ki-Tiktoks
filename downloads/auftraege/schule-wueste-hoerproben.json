@@ -1,0 +1,16 @@
+{
+ "dateien": [
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/generated_voice/JdueKzJmHrhSLS3eEVjI/sample/JdueKzJmHrhSLS3eEVjI/audio.mp3?Expires=1796565600&KeyName=assets-cdn-key-1&Signature=x1QyUnroIQRe_Fpb-P0R_EkOe6s=",
+   "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/hoerproben/design_1.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/generated_voice/HAAaRnCjQA7OriOj9LLf/sample/HAAaRnCjQA7OriOj9LLf/audio.mp3?Expires=1796565600&KeyName=assets-cdn-key-1&Signature=DWEMiJqULYluGvEiHigHtyDfXk8=",
+   "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/hoerproben/design_2.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/generated_voice/ptLib75QSA5DUQQ4EPtw/sample/ptLib75QSA5DUQQ4EPtw/audio.mp3?Expires=1796565600&KeyName=assets-cdn-key-1&Signature=NvPIp_w0JgZsMf_FcS1XQcN_5z4=",
+   "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/hoerproben/design_3.mp3"
+  }
+ ]
+}
