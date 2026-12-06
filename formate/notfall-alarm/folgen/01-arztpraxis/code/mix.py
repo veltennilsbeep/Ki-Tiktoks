@@ -33,7 +33,8 @@ sfx('herz',89.6,-14,'aloop=loop=5:size=60000,',5.5)
 sfx('tension',89.6,-18,'',4.0)
 sfx('praxis_atmo',0.0,-28,'aloop=loop=-1:size=2e6,',72.6)
 sfx('uhr',0.0,-32,'aloop=loop=-1:size=2e6,',72.6)
-items.append(('musik/musik_echoes.mp3',0.0,-13,f'atrim=0:{DUR},asetpts=PTS-STARTPTS,afade=t=in:d=1.0,afade=t=out:st={DUR-0.3}:d=0.3,'))
+# music: Nils' track "Day" (from 06.12. on); skip its 2.1 s lead-in silence. Raw -15 LUFS -> -15.5 dB = ~12 dB under voice
+items.append(('musik/musik_day.mp3',0.0,-15.5,f'atrim=2.1:{DUR+2.1},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,afade=t=out:st={DUR-0.3}:d=0.3,'))
 import os
 if os.environ.get('VOONLY'): items=[x for x in items if x[0].startswith(os.environ['VOONLY'])]
 inp=[]; fc=[]; labs=[]

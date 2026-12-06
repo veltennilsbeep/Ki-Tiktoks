@@ -6,7 +6,7 @@ Look: Three.js, dünne schwarze Outlines, matte Materialien, cineastisches Licht
 ## Ton – „das musst du ab jetzt immer so machen“ (Nils, 06.12.)
 Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau so weitermachen:
 
-1. **Musik:** Mixkit, dunkel, tief, baut sich langsam auf, ohne Gesang. Folge 1: Mixkit „Echoes“ (#188, `https://assets.mixkit.co/music/188/188.mp3`).
+1. **Musik:** Seit 06.12. abends Nils’ Track **„Day“** (`folgen/01-arztpraxis/audio/musik/musik_day.mp3`, 183 s, −15 LUFS, 2,1 s Stille am Anfang → `atrim=2.1:…`, Gain −15,5 dB). Ersatz, falls YouTube sperrt: Mixkit „Echoes“ (#188, `musik_echoes.mp3`, Gain −13 dB) – dunkel, tief, baut sich langsam auf.
    Läuft ab Sekunde 0 durch, 1,5 s Fade-in, endet mit dem letzten Wort (Fade ≤ 0,3 s).
    Pegel: **12 dB unter der Stimme** (Pflicht ≥ 10 dB, CLAUDE.md). Rohdatei −17 LUFS → im Mix −13 dB. Mit ebur128 nachmessen (Musik einzeln vs. Stimmen einzeln, `VOONLY=musik` / `VOONLY=vo` in mix.py).
 2. **Nachrichten-Sound:** immer Nils’ Sound `audio/sfx/sfx_nachricht.mp3` (Text-Message-Notification), bei JEDER Nachricht und bei der Schluss-Karte. Stille vorn weg (silenceremove), auf 1,6 s gekürzt mit 0,3-s-Fade, Highpass 180 Hz, Gain 0 dB.
