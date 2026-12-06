@@ -33,3 +33,4 @@ YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 - 06.12.: Fahrstuhl-Intro für Tag 1 behalten (YouTube-Einstiegswerte okay), aber Soundeffekte angenehmer/leiser und Qualität prüfen.
 - 06.12.: Klicks ignorieren, nur Einstieg + Wiedergabedauer vergleichen.
 - 06.12.: Backrooms kommt in die tägliche Studio-Routine (1 Video/Tag, Freigabe über Nils Studio).
+- 06.12. 18:34 (Chat) zu Level 33 Tag 1: Video „gefällt sehr gut“, so hochladen nach 3 Änderungen: (1) „Tag 1“ am Anfang raus (Wort + Einblendung) – in Tag 1 nie den Tag nennen; (2) Schritte-Sound am Anfang klang wie Schlamm → raus; (3) dumpfe Intro-Effekte sind gut, aber die Stimme darf nicht dumpf sein → Intro-Stimme neu, Effekte getrennt dumpf. Regel (3) gilt für alle Formate (CLAUDE.md).

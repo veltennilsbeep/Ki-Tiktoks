@@ -18,7 +18,7 @@ Auswertung der ersten 4 Levels (2 Parts je Level):
 ## Aufbau eines Tages (45–60 s)
 | # | Beat | ca. Zeit | Inhalt |
 |---|---|---|---|
-| 1 | Hook | 0–2 s | **Tag 1:** Fahrstuhl-Intro (überarbeitet: leiser, kein schriller Ton, 1080p) → Forscher steigen aus. **Ab Tag 2:** groß „TAG X“ + die gelben Forscher betreten einen neuen Raum, ab Frame 0 in Bewegung. Ein Satz zur Gefahr. Die gelben Anzüge sind das Erkennungszeichen – sie sind im ersten Bild zu sehen. |
+| 1 | Hook | 0–2 s | **Tag 1:** Fahrstuhl-Intro (Effekte dumpf, Stimme klar, 1080p) → Forscher steigen aus. **In Tag 1 kein „Tag 1“ sagen oder einblenden** (Nils: verwirrt nur, Kontext unnötig). **Ab Tag 2:** groß „TAG X“ + die gelben Forscher betreten einen neuen Raum, ab Frame 0 in Bewegung. Ein Satz zur Gefahr. Die gelben Anzüge sind das Erkennungszeichen – sie sind im ersten Bild zu sehen. |
 | 2 | Regel | 2–8 s | **Genau eine** Regel, im Raum sichtbar (Regel-Träger aus `claude/baukasten-2-parts.md` Abschnitt 3) und gesprochen. Bleibt als kleiner Text oben im Bild, solange sie gilt. |
 | 3 | Gefahr | 8–35 s | Eine Gefahr aus der Rotation unten. Die Regel ist der Kern. Fairness: Hinweis vor jedem Fehler sichtbar. |
 | 4 | Frage | 3–5 s | „Würdest du eher **A** oder **B**?“ – zwei Optionen als Einblendung, kurzer Countdown 3-2-1 zum Nachdenken. |
@@ -51,6 +51,8 @@ Auswertung der ersten 4 Levels (2 Parts je Level):
 - Wahl zwischen Türen / Wegen
 
 ## Technik / Ton
+- Intro-Ton: Effekte dumpf (Tiefpass), Stimme klar und neu erzeugt (`kit/intro/`), nie den alten Intro-Clip als Ganzes filtern.
+- Keine Schritte-Loops, die nach Schlamm/Matsch klingen (Mixkit 543 „Footsteps in a tunnel loop“ fliegt raus). Lieber gar keine Schritte als falsche.
 - Export immer 1080×1920 (nie die 540er-Vorschau hochladen).
 - Keine schrillen/lauten Effekte am Anfang. Kein SFX lauter als die Stimme. Musik mindestens 10 dB unter der Stimme (ABLAUF.md, Musik-Abschnitt).
 - Titel: „Tag X: <Gefahr in wenigen Worten> 😱 Backrooms Level <Nr>“ – nie „Teil 2“.
