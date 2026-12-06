@@ -14,6 +14,9 @@
 - 05.12. (Nils): Toaster „ganz okay“ – Weiterschau 66,7 % (Ziel ≥ 70 %), Ø 49 s von 1:22 (60 %, Ziel ≥ 80 %). Mehr geht, aber Richtung stimmt.
 - Hebel für #09: kürzer (66 s statt 82 s), Stufen knapper, Witz-Einblendungen, neuer Payoff-Ort.
 
+- 06.12. (Produktion #11 Kühlschrank, 63,6 s): Hook wie Föhn (erster Handgriff ab Bild 1), „Ach so!“-Moment im letzten Drittel (warme Rückseite), Payoff dunkle Küche nachts. Thermometer-Grafik als Beweis „wird kälter“. Messen: hält die kürzere Länge + späte Aha-Stelle die Weiterschau über 70 %?
+- Technik #11: Hammer-Schwungebene immer quer zur Kamera und senkrecht (Stiel nach unten, Schattenboden tiefer legen); horizontale Schwünge sieht man im Hochformat nicht. Glühende Teile nur im Moment der Aussage, sonst wirkt es wie rotes Plastik.
+
 ## Nils’ Feedback
 - 05.12. abends (Chat): Föhn auf 05.12. 20:00 vorgezogen. Nächstes Video direkt produzieren und 06.12. um 10:00 posten (10 Uhr „geht eigentlich auch“).
 - 05.12. zu #09 Föhn: **Hook „super gut“** (Pappe faltet sich ab Bild 1, direkt erster Handgriff) – so beibehalten.
