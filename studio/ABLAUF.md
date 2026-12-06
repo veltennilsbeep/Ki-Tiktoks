@@ -16,10 +16,12 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
 | erfindungen | 1 | 8268711 (Kanal **ron.films**, ehem. „Wie überlebst du“) | tiktok, youtube | erfindungen-skript, erfindungen-video |
 | meine-schule | 1 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video |
+| backrooms | 1 | 8578863 (Backrooms Geschichten) | tiktok, youtube | backrooms-fahrstuhl (+ backrooms-skript nur für Bausteine); **Format „Tage“ laut `formate/backrooms/FORMAT-TAGE.md` hat Vorrang** |
 
 Hinweis: Ronblox (8579241) zeigt seit 05.12. nur noch **„Meine Schule liegt …“** (Hauptformat), KEINE „In dieser Stadt“-Videos mehr. Posting-Zeit Ronblox: **16:00**.
 Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
-Weitere Brands (noch nicht aktiv): 8578863 Backrooms Geschichten (tiktok, youtube), 8578997 Frutiger Professor (tiktok, youtube).
+Hinweis: Backrooms (8578863) ist seit 06.12. aktiv im Format **„Tage“** (ein Level über mehrere Tage, pro Tag ein Raum/eine Gefahr/eine Regel, Frage „Würdest du eher A oder B?“). Posting-Zeit Backrooms: **19:00**. Kit (Forscher-GLB, Intro-Clip, Yasu-Texturen) liegt in `formate/backrooms/kit/`.
+Weitere Brands (noch nicht aktiv): 8578997 Frutiger Professor (tiktok, youtube).
 
 ## Musik (seit 05.12.)
 - YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). **Nils (05.12. 16:59):** Ab jetzt nur noch **eine** Version mit leiser Musik (-26 LUFS) und dieselbe Datei auf TikTok und YouTube – kein extra lauter TikTok-Export. Test YouTube: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.

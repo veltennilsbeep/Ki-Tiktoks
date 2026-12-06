@@ -1,0 +1,64 @@
+# Backrooms – Format „Tage“ (gilt ab 06.12.2026, ersetzt „2 Parts pro Level“)
+
+Entschieden von Nils im Chat am 06.12.2026. **Hat Vorrang vor den Skills backrooms-skript / backrooms-fahrstuhl**, wo diese noch „Part 1 / Part 2“ beschreiben. Alles Technische (Look, Kamera, Ton, Untertitel, Prüfungen) gilt weiter aus backrooms-fahrstuhl.
+
+## Warum
+Auswertung der ersten 4 Levels (2 Parts je Level):
+- TikTok: nach 7 s nur noch ~29 % der Zuschauer da, ganz angesehen nur 4–9 %, Ø 13–24 s.
+- YouTube: 58–63 % weitergeschaut (Ziel 70 %), Level Fun 67 %. Teil 2 ohne Kontext (58 %), zwei Teil-2-Videos mit 14 und 66 Aufrufen.
+- Regeln wurden alle am Anfang von Teil 1 vorgelesen → in Teil 2 kannte sie keiner mehr.
+- Schriller Absturz-Ton im Intro vermutlich ein Wegwisch-Grund.
+
+## Grundidee
+- Ein Level läuft über mehrere **Tage**. Jeder Tag = ein Video, das **für sich allein funktioniert** (kein Recap nötig, kein „Teil 2“).
+- Pro Tag: **ein neuer Raum, eine Gefahr, eine Regel.** Man betritt einen Raum, und es ist sofort klar: hier ist das Monster.
+- Jeder Tag wird **im selben Video aufgelöst**. Nichts bleibt offen.
+- Läuft ein Level gut, gibt es mehr Tage davon. Flacht es ab (2 Tage in Folge klar schlechtere Einstiegs-/Wiedergabewerte als Tag 1 des Levels), startet ein neues Level wieder bei „Tag 1“.
+
+## Aufbau eines Tages (45–60 s)
+| # | Beat | ca. Zeit | Inhalt |
+|---|---|---|---|
+| 1 | Hook | 0–2 s | **Tag 1:** Fahrstuhl-Intro (überarbeitet: leiser, kein schriller Ton, 1080p) → Forscher steigen aus. **Ab Tag 2:** groß „TAG X“ + die gelben Forscher betreten einen neuen Raum, ab Frame 0 in Bewegung. Ein Satz zur Gefahr. Die gelben Anzüge sind das Erkennungszeichen – sie sind im ersten Bild zu sehen. |
+| 2 | Regel | 2–8 s | **Genau eine** Regel, im Raum sichtbar (Regel-Träger aus `claude/baukasten-2-parts.md` Abschnitt 3) und gesprochen. Bleibt als kleiner Text oben im Bild, solange sie gilt. |
+| 3 | Gefahr | 8–35 s | Eine Gefahr aus der Rotation unten. Die Regel ist der Kern. Fairness: Hinweis vor jedem Fehler sichtbar. |
+| 4 | Frage | 3–5 s | „Würdest du eher **A** oder **B**?“ – zwei Optionen als Einblendung, kurzer Countdown 3-2-1 zum Nachdenken. |
+| 5 | Auflösung | 8–12 s | **Erst danach**: Dein Kollege nimmt eine Option – und es geht schief (Tod nur angedeutet: Ruck, weg, Helm bleibt liegen, Funk rauscht). Du nimmst die andere und kommst durch (Hindernis geschafft / Flucht gelingt). |
+| 6 | Ende | ≤ 2 s | „Folge für Tag X+1.“ – Video endet ≤ 0,3 s nach dem letzten Wort. |
+
+### Regeln für die Frage
+- Die richtige Option muss sich **aus der Regel des Tages logisch ergeben**. Viele Zuschauer freuen sich, wenn sie das Naheliegende richtig erraten → sie schreiben es in die Kommentare. Genau das wollen wir.
+- Nicht immer 1:1 „mach, was die Regel sagt“: manchmal indirekt (Regel muss angewendet/übertragen werden), manchmal mit etwas Rate-Charakter („Was würdest du machen?“). **Nie reiner Zufall.**
+- Der Kollege, der danebenliegt, sorgt für Spannung. Ab und zu variieren: Kollege liegt richtig und rettet dich, oder die naheliegende Option ist die Falle. Du (Hauptfigur) überlebst immer.
+
+## Kollegen
+- Frei variieren: mal stirbt keiner, mal einer, mal zwei. Nicht jeden Tag ein Tod.
+- Neue Kollegen dürfen dazukommen (andere Expedition, im Versteck gefunden, Funkspruch).
+- Kein Gore, Tode nur angedeutet.
+
+## Monster
+- Passt immer zum Level. Von einer Sorte kann es **mehrere** geben.
+- **Varianten** für Abwechslung zwischen den Räumen: ohne Augen (hört nur), taub (sieht nur), schneller, nur im Dunkeln … Die Variante bestimmt die Regel des Tages.
+- Immer echtes, umgestaltetes 3D-Modell (backrooms-fahrstuhl 5.1).
+
+## Gefahren-Rotation (pro Tag eine, nie zweimal hintereinander)
+- Verstecken (Geräusche, Monster sucht)
+- Hindernis-Parcours, ohne geschnappt zu werden
+- Flucht / Verfolgung
+- Große Halle: Monster schleicht durch die Gänge, ihr müsst bis zum Ende
+- Klopfen / Stimme (Imitator)
+- Licht-aus / Countdown
+- Starrer (bewegt sich nur ungesehen)
+- Wahl zwischen Türen / Wegen
+
+## Technik / Ton
+- Export immer 1080×1920 (nie die 540er-Vorschau hochladen).
+- Keine schrillen/lauten Effekte am Anfang. Kein SFX lauter als die Stimme. Musik mindestens 10 dB unter der Stimme (ABLAUF.md, Musik-Abschnitt).
+- Titel: „Tag X: <Gefahr in wenigen Worten> 😱 Backrooms Level <Nr>“ – nie „Teil 2“.
+
+## Messen (Klicks ignorieren)
+| | TikTok | YouTube |
+|---|---|---|
+| Einstieg | % nach 7 s (Start: 29 %) | % weitergeschaut (Start: 58–63 %, Ziel 70 %) |
+| Dranbleiben | Ø Wiedergabedauer in % der Länge | Ø Wiedergabedauer in % der Länge |
+| Ende | % ganz angesehen (Start: 4–9 %) | – |
+Vergleich: Tag 1 (mit Fahrstuhl-Intro) gegen Tag 2+ (direkter Einstieg).

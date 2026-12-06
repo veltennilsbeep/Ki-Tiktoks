@@ -1,0 +1,30 @@
+# Lernlog: backrooms (Kanal „Backrooms Geschichten“, Metricool-Brand 8578863, TikTok @backrooms.de + YouTube)
+
+Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
+
+## Zahlen pro Video (altes Format, 2 Parts pro Level)
+| Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
+|---|---|---|---|---|---|---|
+| 29.11. | Level 5 Terror Hotel (Teil 1) | YouTube | 1.743 | – | – | bestes Video des Kanals |
+| 30.11. | Level 5 Terror Hotel (Teil 2) | YouTube | 1.138 | – | – | |
+| 01.12. | Level Fun (Teil 1) | YouTube | 1.506 | 48 s von 73 s (Nils) | 67 % weiter | bester Einstieg |
+| 02.12. | Level Fun (Teil 2) | YouTube | 66 | – | – | Ausreißer nach unten |
+| 03.12. | Level 4 Büro (Teil 1) | YouTube | – | – | – | doppelt hochgeladen (28.11. + 03.12.), eine Version nicht mehr öffentlich |
+| 04.12. | Level 4 Büro (Teil 2) | YouTube | 1.185 | – | – | |
+| 28.11. | Level 3 Electrical (Teil 1) | YouTube | 1.071 | – | – | |
+| 28.11. | Level 3 Electrical (Teil 2) | YouTube | 14 | – | 58 % weiter (Teil 2, Nils) | 45 s nach Teil 1 hochgeladen |
+| 29.11.–05.12. | alle 8 Videos | TikTok | 215–286 | 13–24 s | ganz 4–9 %, nach 7 s ~29 % | 6–16 Likes, fast 0 Kommentare/Shares |
+YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
+
+## Erkenntnisse (06.12., Chat mit Nils)
+- YouTube: Shorts bleiben bei ~1.000–1.750 hängen (Testgruppe), keins bricht aus. Weitergeschaut 58–63 %, Level Fun 67 % – knapp unter Ziel 70 %.
+- TikTok: Hauptproblem ist der Einstieg (nur ~29 % nach 7 s). Wer bleibt, bleibt stabil bis ~1:08. Verdacht: schriller Absturz-Ton, immer gleiches Intro, evtl. 540er-Qualität.
+- Teil 2 hat keinen Kontext, Regeln aus Teil 1 sind vergessen. Teil-2-Flops (14 / 66) auch wegen Doppel-Upload im selben Moment.
+- 0 Kommentare: „Folge für Part 2“ bringt niemanden zum Schreiben.
+
+## Nils’ Feedback
+- 06.12.: Neues Format „Tage“ (siehe FORMAT-TAGE.md): pro Tag ein Raum, eine Gefahr, eine Regel; jeder Tag für sich verständlich; am Ende „Würdest du eher A oder B?“, erst danach nimmt der Kollege eine Option und es geht schief; „Folge für Tag X+1“.
+- 06.12.: Gelbe Forscher sind das Alleinstellungsmerkmal → immer im ersten Bild zeigen. Nicht mit einer Regel-Tafel starten.
+- 06.12.: Fahrstuhl-Intro für Tag 1 behalten (YouTube-Einstiegswerte okay), aber Soundeffekte angenehmer/leiser und Qualität prüfen.
+- 06.12.: Klicks ignorieren, nur Einstieg + Wiedergabedauer vergleichen.
+- 06.12.: Backrooms kommt in die tägliche Studio-Routine (1 Video/Tag, Freigabe über Nils Studio).
