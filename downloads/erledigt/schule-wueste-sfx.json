@@ -1,0 +1,57 @@
+[
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/schaufeln.mp3",
+  "bytes": 41701,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/schaufel_einzel.mp3",
+  "bytes": 39040,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/sand_swish.mp3",
+  "bytes": 62840,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/sand_lawine.mp3",
+  "bytes": 52928,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/sand_wueste.mp3",
+  "bytes": 133272,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/sand_aufprall.mp3",
+  "bytes": 33248,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/bass_rumble.mp3",
+  "bytes": 236030,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/whoosh_deep.mp3",
+  "bytes": 115904,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/monster_atem.mp3",
+  "bytes": 101424,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/riesen_roar.mp3",
+  "bytes": 122032,
+  "ok": true
+ },
+ {
+  "ziel": "formate/meine-schule/folgen/2026-12-06-wueste/sfx/steine_lawine.mp3",
+  "bytes": 107736,
+  "ok": true
+ }
+]
