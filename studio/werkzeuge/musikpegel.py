@@ -2,7 +2,9 @@
 # dann Lautheit (ebur128) von Musik und Rest vergleichen. Optional: neue Tonspur mit Musik X dB unter dem Rest schreiben.
 import numpy as np, soundfile as sf, subprocess, sys, json, os
 from scipy.signal import stft, istft, correlate
-M='/home/claude/ki-tiktoks/formate/in-dieser-stadt/Musik/undertale-fallen down but more comforting.mp3'
+import os as _os
+# Musik-Referenz: Standard „Fallen Down“ (Meine Schule); für andere Formate Umgebungsvariable MUSIK=<pfad zur Musikdatei> setzen
+M=_os.environ.get('MUSIK','/home/claude/ki-tiktoks/formate/in-dieser-stadt/Musik/undertale-fallen down but more comforting.mp3')
 def wav(src,dst,extra=[]): subprocess.run(['ffmpeg','-v','error','-y','-i',src,*extra,'-vn','-ac','2','-ar','48000','-c:a','pcm_f32le',dst],check=True)
 def lufs(f):
     o=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr
