@@ -20,8 +20,15 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
    - Datei so platzieren, dass das erste Wort genau auf dem Zeilenstart liegt: `adelay = start − Offset/Tempo`. Danach `amix … ,apad` und `-t DUR` (nie `atrim` nach amix, das verschiebt alles = Fehler aus v1).
 6. Nachricht → Lesen: Benachrichtigung bei t, Ben liest ab t+0,35–0,4 s, Karte bleibt bis Leseende +0,3 s, Handy so lange oben.
 
+## Tempo – Schlag auf Schlag (Nils, 06.12. abends)
+- **Hook:** Kamera schaut die ersten ~0,4 s in den Ort (Bewegung!), schwenkt dann runter aufs Handy, die erste Nachricht ploppt beim Schwenk auf.
+- **Keine Leerlauf-Momente:** Nächster Satz kommt direkt (≤ 0,3 s) nach dem vorigen, eine neue Nachricht direkt nach dem letzten Satz. Gehen/Umdrehen passiert zügig, nicht in Echtzeit abwarten.
+- Technik: Szene in „alter“ Zeit bauen, dann `audio/timeline.py` (GAPS-Liste) staucht jede Lücke; Sprache läuft 1:1, Lücken bis ~2,2× schneller. Seite rechnet per `n2o()` zurück, Mix platziert über `o2n()`.
+- Figuren, die gleich auftauchen, sind schon unterwegs (Ärztin schon auf der Treppe, wenn die Tür aufgeht); niemand steht sichtbar wartend herum.
+- Ziel-Länge ~75–85 s.
+
 ## Untertitel
-- **Ein Wort auf einmal**, Zeiten aus den ElevenLabs-Wort-Zeitstempeln, kleiner Pop (120 ms, Skalierung 0,9→1, leicht von unten).
+- **Ein Wort auf einmal**, Zeiten aus den ElevenLabs-Wort-Zeitstempeln, aber am echten Stimmeinsatz im Audio nachjustiert (`timeline.py`, Energie-Onsets; die Zeitstempel liegen teils 0,2–0,4 s daneben), Wort 40 ms vor dem Laut zeigen, kleiner Pop (120 ms, Skalierung 0,9→1, leicht von unten).
 - **Farbe pro Sprecher:** Ben (laut und Gedanken) hellblau `#cfe6ff`, Gedanken kursiv; Empfang türkis `#4fe0c8` (passend zum Outfit); Mädchen rosé `#ff9fcf`; Ärztin lavendel `#c9b8ff`. Betonte Wörter gelb `<b>` bzw. rot `<i>`. Neue Figuren: Farbe aus ihrem Outfit ableiten.
 - Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
 
