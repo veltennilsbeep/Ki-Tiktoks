@@ -4,7 +4,7 @@ import subprocess, numpy as np, json, os
 A = '/home/user/ki-tiktoks/formate/notfall-alarm/folgen/01-arztpraxis/audio'
 GAPS = [  # old start, old end, new duration
  (6.8,8.2,0.6),(10.4,11.6,0.45),(21.2,25.6,2.0),(27.8,31.6,1.0),(34.8,36.9,1.1),
- (39.6,42.0,1.3),(42.0,45.0,0.55),(48.6,49.2,0.3),(52.7,55.6,1.5),(58.5,59.0,0.3),
+ (39.6,45.0,1.85),(48.6,49.2,0.3),(52.7,55.6,1.5),(58.5,59.0,0.3),
  (66.35,68.2,1.0),(71.7,75.3,2.7),(77.5,82.5,0.6),(91.35,92.0,0.3)]
 OLD_END = 99.95
 def anchors():
@@ -13,10 +13,27 @@ def anchors():
         n += a-o; pts.append((a,n)); n += d; pts.append((b,n)); o=b
     n += OLD_END-o; pts.append((OLD_END,n)); return pts
 P = anchors()
+import math
+def n2o(tn):
+    for (a,na),(b,nb) in zip(P,P[1:]):
+        if tn<=nb:
+            d=nb-na; L=b-a
+            if d<1e-9: return b
+            if abs(L-d)<1e-9: return a+(tn-na)
+            p=1+2*(L-d)/d; tau=tn-na
+            return a+tau+(p-1)*(tau/2-d/(4*math.pi)*math.sin(2*math.pi*tau/d))
+    return tn
 def o2n(t):
     for (a,na),(b,nb) in zip(P,P[1:]):
-        if t<=b: return na + (t-a)*(nb-na)/(b-a)
-    return P[-1][1] + t-P[-1][0]
+        if t<=b:
+            if abs((b-a)-(nb-na))<1e-9 or nb-na<1e-9: return na+min(t-a,nb-na)
+            lo,hi=na,nb
+            for _ in range(60):
+                m=(lo+hi)/2
+                if n2o(m)<t: lo=m
+                else: hi=m
+            return (lo+hi)/2
+    return P[-1][1]+t-P[-1][0]
 NEW_END = o2n(OLD_END)
 # raw ElevenLabs word starts (file time) + line start (old time) + tempo
 WORDS = {
