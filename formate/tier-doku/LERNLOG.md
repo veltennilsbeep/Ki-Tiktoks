@@ -17,6 +17,8 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - 06.12. (Analyse): Metricool bestätigt Nils: YouTube-Kanal hatte am 03.12. **49.840 Aufrufe an einem Tag**, Abos 268 → 411 in zwei Tagen. TikTok bleibt Nebenschauplatz (~90 Views). Elefant hat auf TikTok nach 13 h schon 143 Views (+50 % ggü. Haustier-Folgen) – YouTube-Zahl entscheidet, ob Spezial-Tiere öfter kommen; die fehlt noch. Heute Katze wie geplant (normales Tier).
 - 05.12.: TikTok (Metricool): alte Haustier-Folgen ~83–94 Views. **Achtung: Metricool liefert für diese Brand keine YouTube-Daten (leer)** – laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen, die letzte hat sehr gute Metriken. Mein Morgen-Urteil „Haustiere ziehen nicht“ war deshalb falsch. YouTube-Zahlen künftig über YouTube Studio holen (ABLAUF C4), bevor ein Format umgebaut wird.
 
+- 06.12. (Produktion Katze): Zurück zum normalen Haustier, aber mit dem Bau-Anteil der Spezial-Folgen (8 animierte Bauten) und mehr Gags pro Stufe (Sofa wird in Sisal gewickelt, 80-€-Bett vs. Karton, 3-Uhr-Nachtszene). Payoff als Frage („Wie viele Katzenklos? Zwei.“) – testen, ob die Frage am Ende mehr Kommentare bringt. Neue Welt: Wohnung 1. Stock mit Balkon (wiederverwendbar für Hund, Hamster, Wellensittich). 88 s, endet 0,27 s nach dem letzten Wort.
+
 ## Nils’ Feedback
 - 05.12.: Pinguin (v2, Riesen-Iglu) auf „stopp“ – bleibt Reserve und wird nur hochgeladen, wenn der Elefant gut läuft. Nicht eingeplant (Upload-Lauf 05.12. 18:10).
 
