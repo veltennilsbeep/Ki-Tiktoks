@@ -19,6 +19,16 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - 06.12. (Analyse): **See 1.909 TikTok-Views und 133 Likes in 14 h** – bestes Video des Kanals bisher, mehr als doppelt so viel wie „In dieser Stadt“ (700–860). Der Formatwechsel zahlt sich auf Anhieb aus. Grusel-Hook („klopf niemals zurück“) + konkreter, unmöglicher Ort funktionieren. YouTube-Sperre für v3 bis 06:00 nicht gemeldet (Metricool zeigt noch keine Video-Daten).
 - Stand 05.12.: stabil 700–860 Views pro Video auf TikTok – bester TikTok-Kanal von Nils. Leicht fallend seit Simon sagt.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.
+- 06.12. (Produktion): Wüste gebaut – 287 Wörter → 79 s nach Schnitt (+2 Halbtöne). Musik-Spur nach einstufigem loudnorm real −24,8 LUFS statt −26 → per Gain korrigiert und mit ebur128 nachgemessen (immer so machen).
+
+## Folgen-Log (Achsen, gegen Wiederholung – Baukasten liegt in Nils’ Claude-Projekt, hier die Kurzfassung)
+| Folge | Ort | A Motor | D Ich | E Lösung | F Traurigkeit |
+|---|---|---|---|---|---|
+| Wald (Nebelwald) | Nebelwald | Verwandlung/Durchhalten | Zeuge | Erwachsene handelt | Bedrohung war Beschützerin |
+| Insel | schwimmende Insel | Durchhalten | Zeuge | Klasse gemeinsam (Glocke) | missverstandene Liebe/Abschied |
+| See | zugefrorener See | Verfolgung | Opfer/Retter | Regel absichtlich gebrochen | Erwachsene haben aus Liebe gelogen |
+| Wüste (06.12., für 07.12.) | Wüste, die nachts wandert | Entführung+Rettung als Versteckspiel | Verursacher + Retter | das Ich handelt („Ich hab dich gefunden!“) | Abschied/Schuld (Kayas verlorener Freund) |
+Nächste Folge: A nicht „Entführung“, F nicht „Schuld eines Erwachsenen“; Ideen aus dem Plan offen: Wal-Rücken (zu nah an Insel), Wasserfall („Antworte nicht, wenn das Rauschen deinen Namen sagt“).
 
 ## Nils’ Feedback
 - 05.12. 16:20: See v2 auf YouTube gesperrt (Musik). Nils will die Fallen-Down-Musik behalten, aber leiser (war ihm eh zu laut). See v3 mit Musik bei -26 LUFS (vorher -18.5), Video unverändert, für 05.12. 17:00 TikTok + YouTube eingeplant. Nils (16:58): TikTok-Version v2 passt, dort nichts neu hochladen → v3 nur auf YouTube (TikTok rechtzeitig aus dem Post genommen).

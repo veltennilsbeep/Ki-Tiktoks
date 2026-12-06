@@ -1,0 +1,43 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-06-ronblox-meine-schule-nebelwald",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt in einem Wald voller Nebel",
+   "dauer": "66 s",
+   "was_neu": [
+    "Von Nils fertig produziert (v3), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-nebelwald.mp4"
+  },
+  {
+   "id": "2026-12-06-ronblox-meine-schule-wueste",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt in einer Wüste, die nachts wandert",
+   "dauer": "79 s",
+   "was_neu": [
+    "Neuer Ort Wüste (warm/orange statt Schnee/Nebel) – Tag, Sonnenuntergang, Mondnacht, Sepia-Rückblende",
+    "Hook nach See-Muster: Ort im ersten Satz + verbotene Handlung als Regel („Zähl niemals laut in der Wüste“)",
+    "Neuer Plot-Motor: Versteckspiel – das Ich zählt und löst es selbst aus (Verursacher + Retter), keine Lehrkraft-Rettung wie Insel/See",
+    "Lösung nachvollziehbar (Skill 5a): Augen lugen und ducken sich wie ein Kind beim Verstecken, Miras Spur endet im Sand → „Ich hab dich gefunden!“",
+    "Wahrheit + Schluss nur 52 Wörter, 79 s (See: 82 s) – Video endet 0,24 s nach dem letzten Wort",
+    "Musik wie entschieden: eine Version, Musik-Spur −26 LUFS (gemessen), 10 dB unter der Stimme + Ducken"
+   ],
+   "pruefung": [
+    "Durchgang 1: 66 Einstellungen in 4 Runden + MP4-Kontaktblatt (1 Bild/s); 9 Kamera-Fehler behoben (u. a. Kameras in der Schule, Kaya von hinten, Kaya im Sand versunken), unsichtbare Fußspur neu gebaut, zu schneller Schwenk + Fahrt neu gerendert, Ende von 0,37 auf 0,24 s gekürzt",
+    "Durchgang 2: Standbilder Hook/Mitte/Ende angesehen, Satzanfänge ±0,06 s synchron, keine Schwarz-/Flackerbilder, −14,1 LUFS / TP −0,9 dBFS, kein Clipping, Stimme −16 / Musik −26 LUFS",
+    "Bekannt: Sport-Rutschen wirkt etwas steif"
+   ],
+   "status": "wartet",
+   "geplant_fuer": "Vorschlag: 07.12. 16:00 · TikTok + YouTube (plant der 18-Uhr-Lauf)",
+   "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-wueste.mp4",
+   "upload": {
+    "text": "Meine Schule liegt in einer Wüste, die nachts wandert … und bei uns zählt niemand laut. 🏜️👀 Würdest du suchen gehen? #roblox #robloxstory #gruselgeschichte #meineschule #storytime #fyp",
+    "youtube_titel": "Meine Schule liegt in einer Wüste, die nachts wandert 🏜️ #roblox #shorts"
+   }
+  }
+ ]
+}
