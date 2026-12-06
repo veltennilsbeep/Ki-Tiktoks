@@ -1,0 +1,32 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_r1.mp3",
+  "bytes": 76937,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_r2.mp3",
+  "bytes": 65652,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_r3.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_r4.mp3",
+  "bytes": 84878,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_r5.mp3",
+  "bytes": 46426,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_end.mp3",
+  "bytes": 83624,
+  "ok": true
+ }
+]
