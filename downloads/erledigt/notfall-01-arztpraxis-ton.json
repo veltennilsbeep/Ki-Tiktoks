@@ -1,0 +1,162 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_00.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_01.mp3",
+  "bytes": 55203,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_02.mp3",
+  "bytes": 63144,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_03.mp3",
+  "bytes": 57711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_04.mp3",
+  "bytes": 55203,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_05.mp3",
+  "bytes": 43918,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_06.mp3",
+  "bytes": 35977,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_07.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_08.mp3",
+  "bytes": 48933,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_09.mp3",
+  "bytes": 60636,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_10.mp3",
+  "bytes": 46426,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_11.mp3",
+  "bytes": 32215,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_12.mp3",
+  "bytes": 84878,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_13.mp3",
+  "bytes": 65652,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m1.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m2.mp3",
+  "bytes": 81116,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m3.mp3",
+  "bytes": 61890,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m4.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m5.mp3",
+  "bytes": 61890,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m6.mp3",
+  "bytes": 55203,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/vo/vo_m7.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_pling.mp3",
+  "bytes": 13059,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_telefon.mp3",
+  "bytes": 32985,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_schritte.mp3",
+  "bytes": 267042,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_tuer_zu.mp3",
+  "bytes": 17798,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_schluessel.mp3",
+  "bytes": 86071,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_atmen.mp3",
+  "bytes": 126681,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_praxis_atmo.mp3",
+  "bytes": 1355769,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_uhr.mp3",
+  "bytes": 561711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_herz.mp3",
+  "bytes": 36640,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/sfx/sfx_tension.mp3",
+  "bytes": 433120,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/01-arztpraxis/audio/musik/musik_echoes.mp3",
+  "bytes": 9052021,
+  "ok": true
+ }
+]
