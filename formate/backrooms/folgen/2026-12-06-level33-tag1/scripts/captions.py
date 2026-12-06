@@ -9,6 +9,7 @@ T = json.load(open('plan/timeline.json')); DUR = T['dur']; P0, P1 = T['pause']; 
 KEY = {'LEVEL', '33', 'LIMINAL', 'RETAIL', 'TAG', 'PUPPEN', 'BLIND', 'METALL', 'ROLLTREPPE', 'TEPPICH', 'MODELADEN', 'HELM', 'SCHAUFENSTER', 'ABFLUSSGITTER'}
 cues = []
 for si, sen in enumerate(S):
+    if si == 2: continue  # „Tag 1.“ fliegt raus (Nils 06.12.)
     rule = si in (9, 10)
     for w in sen['words']:
         txt = w[0].upper().replace('„', '').replace('“', '').rstrip(',.:?!')
@@ -57,7 +58,7 @@ for n in range(int(round(4.2 * FPS)), int(round(DUR * FPS))):
                 paste(fr, im, W / 2, 1400 * K, t - a)
     if 4.25 <= t < 6.95:
         out = max(0.0, (t - 6.6) / 0.35); paste(fr, c('card', lambda: card('LEVEL 33', 'LIMINAL RETAIL')), W / 2, 330 * K, t - 4.25, 1 - out)
-    if S[2]['t0'] <= t < S[3]['t0'] + 0.25:
+    if False and S[2]['t0'] <= t < S[3]['t0'] + 0.25:
         out = max(0.0, (t - S[3]['t0']) / 0.25); paste(fr, c('tag', lambda: text_img('TAG 1', int(190 * K), YEL, max(3, int(14 * K)))), W / 2, 760 * K, t - S[2]['t0'], 1 - out)
     if t >= RULE0 and not in_cd:
         paste(fr, c('rule', lambda: pill('KEIN SCHRITT AUF METALL', YEL, 40, 'REGEL:')), W / 2, 215 * K, (t - RULE0) if t - RULE0 < 1 else None)
