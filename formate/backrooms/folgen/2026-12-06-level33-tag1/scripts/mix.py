@@ -27,19 +27,19 @@ def loop(x, dur):
 
 # --- Stimme ---
 vo = dec(A + 'vo_final.wav'); vo = vo[:s(DUR)]; act = vo[s(4.2):]; vo = vo * 10 ** ((-16 - lufs(act)) / 20)
-# --- Intro: Stimme neu und klar (Daniel), Effekte getrennt und dumpf (Nils 06.12.: Stimme nie dumpf) ---
-ivo = dec('/home/claude/ki-tiktoks/formate/backrooms/kit/intro/intro_vo_daniel.mp3', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo=1.12')
-ivo = ivo * 10 ** ((-16 - lufs(ivo)) / 20)
-vo[s(0.12):s(0.12) + len(ivo)] += ivo[:s(4.1) - s(0.12)]
+# --- Intro: Original-Intro in Stimme + Effekte getrennt (UVR-MDX-NET-Voc_FT, kit/intro/*_stem.mp3).
+# Effekte wie in v1 dumpf (Nils mochte das), Stimme ungefiltert darüber (Nils 06.12.: Stimme nie dumpf).
+KI = '/home/claude/ki-tiktoks/formate/backrooms/kit/intro/'
+ivo = dec(KI + 'intro_vo_stem.mp3')[:s(4.2)]
+g = np.ones(len(ivo)); g[s(2.62):] = 0; g[s(2.55):s(2.62)] = np.linspace(1, 0, s(2.62) - s(2.55)); ivo = ivo * g[:, None]
+GV = 10 ** ((-16 - lufs(ivo[:s(2.6)])) / 20); ivo = ivo * GV  # Effekte bekommen denselben Faktor (Original-Balance)
+print('Intro-Stimme Gain dB', round(20 * np.log10(GV), 1))
+vo[:len(ivo)] += ivo
+intro_fx = dec(KI + 'intro_sfx_stem.mp3', af="volume=enable='between(t,1.55,2.55)':volume=0.45,equalizer=f=740:t=q:w=3:g=-14,highshelf=f=3500:g=-7,lowpass=f=9000,volume=-4dB")
+intro_fx = fade(intro_fx[:s(4.2)], 0, 0.12)
 B = Bus(); MUS = Bus()
 def fx(n, target, af=None): return at(dec(FX + n, af), target)
-DUMPF = 'lowpass=f=1600,highshelf=f=1200:g=-6'
-B.put(loop(fx('mixkit_2504.mp3', -31, DUMPF), 3.0), 0.0, fin=0.05, fout=0.3)
-B.put(fx('mixkit_112.mp3', -27, 'lowpass=f=2200'), 0.08, dur=1.2, fout=0.4)
-for t in [1.1, 1.45, 1.8, 2.15, 2.5, 2.8]: B.put(fx('mixkit_1124.mp3', -27, 'asetrate=48000*0.6,aresample=48000,' + DUMPF), t, dur=0.3)
-B.put(fx('mixkit_1143.mp3', -23, DUMPF), 2.95, dur=1.3, fout=0.3)
-B.put(fx('impact_big.mp3', -19, 'lowpass=f=1200'), 3.38, dur=1.0, fout=0.3)
-B.put(loop(fx('mixkit_2297.mp3', -29), 1.3), 3.0, fin=0.1, fout=0.25)
+B.put(intro_fx * GV, 0.0)
 # --- Musik ---
 mm = dec(A + 'music_main.mp3'); mm = at(mm, -27)
 P0, P1 = T['pause']

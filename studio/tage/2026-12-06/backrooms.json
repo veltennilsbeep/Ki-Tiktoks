@@ -7,6 +7,7 @@
    "titel": "Die Puppen hören jeden Schritt 😱 Backrooms Level 33",
    "dauer": "55 s",
    "was_neu": [
+    "v3 (Chat 06.12. 18:49): Intro-Effekte wieder die Originale – das Original-Intro wurde per KI in Stimme und Effekte getrennt; Effekte dumpf wie in v1, Stimme klar darüber (in v2 waren es selbst gebaute Ersatz-Effekte)",
     "v2 nach Nils’ Feedback (Chat 06.12. 18:34): „Tag 1.“ (Wort + große Einblendung) rausgeschnitten – in Tag 1 wird der Tag nicht genannt; Schritte-Sound (klang nach Schlamm) komplett raus; Intro-Stimme neu und klar (Daniel), nur die Intro-Effekte bleiben dumpf",
     "Titel/Beschreibung ohne „Tag 1“",
     "Neues Format „Tage“ (Chat 06.12.): ein Raum, eine Gefahr, eine Regel – alles im selben Video aufgelöst, kein „Teil 2“ mehr",
@@ -18,6 +19,7 @@
     "Ganzes Video in 1080×1920 gerendert (vorher wurden 540er-Vorschauen hochgeladen)"
    ],
    "pruefung": [
+    "v3: Intro-Stimme gleich laut und gleich hell wie das restliche Voice-over (Höhenanteil > 3 kHz 5,6 % vs. 4–5 %), Absturz 3 dB leiser als die Stimme, gesamt −15,3 LUFS, Spitze −2,4 dBFS, Musik 11 dB unter der Stimme",
     "v2: Schnitt bei 7,05 s sauber (Bild und Ton gleich, „Ein“ nicht angeschnitten), Untertitel nach dem Schnitt synchron (Stichproben KLONG 23,7 s / 41,8 s), Ton −15,3 LUFS, Spitze −2,3 dBFS, Musik 11 dB unter der Stimme, Intro-Stimme ungefiltert, 54,7 s",
     "Durchgang 1 (Standbilder 360×640, 4 Runden): Fahrstuhlwand ohne Öffnung, Kamera in Säule/Schaufenster/hinter Wand, Puppe direkt vor der Linse, Zettel von Infotafel verdeckt, Haube unsichtbar → alles behoben",
     "Durchgang 2 (finale 1080er-Frames + Overlay als Kontaktblatt, 1 Bild je 0,5 s): Untertitel verdeckte die letzte Zettel-Zeile, mehrere Einstellungen zu nah an Figuren, Hauptfigur fehlte ab 16,6 s (Sichtbarkeits-Fehler) → behoben, ~690 Frames neu gerendert",
@@ -29,10 +31,10 @@
     "text": "Level 33 – Liminal Retail 😱 Die Puppen sind blind … aber sie hören jeden Schritt auf Metall. Rolltreppe oder Modeladen – was hättest du genommen? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
     "youtube_titel": "Die Puppen hören jeden Schritt 😱 Backrooms Level 33 #shorts",
     "tiktok_titel": "Die Puppen hören jeden Schritt 😱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-backrooms-level33-tag1-v2.mp4"
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-backrooms-level33-tag1-v3.mp4"
    },
-   "geplant_fuer": "07.12. 19:00 · TikTok + YouTube (Metricool-Post 456648963, v2)",
-   "version": "v2 (06.12., im Chat)"
+   "geplant_fuer": "07.12. 19:00 · TikTok + YouTube (Metricool-Post 456664409, v3)",
+   "version": "v3 (06.12., im Chat)"
   }
  ]
 }
