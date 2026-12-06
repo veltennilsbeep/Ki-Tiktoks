@@ -5,8 +5,11 @@
 |---|---|---|---|---|---|---|
 | 03.12. | #08 Toaster (82 s) | TikTok | 265 | noch nicht da | noch nicht da | 22 Likes, 3 Shares, 0 Kommentare (Stand 05.12.) |
 | 03.12. | #08 Toaster (82 s) | YouTube | ? | 49 s von 82 s (60 %) | 66,7 % weitergeschaut | Zahlen von Nils (YouTube Studio) |
+| 05.12. | #09 Föhn (66 s) | TikTok | 802 | noch nicht da | noch nicht da | 50 Likes, 0 Shares nach ~11 h (20:00 gepostet) – 3× Toaster (Stand 06.12. 06:00) |
+| 05.12. | #09 Föhn (66 s) | YouTube | noch nicht da | noch nicht da | noch nicht da | Metricool listet die neuen Shorts noch nicht; Kanal 20 Abos |
 
 ## Erkenntnisse
+- 06.12. (Analyse): **Föhn 802 TikTok-Views über Nacht (Toaster: 265 nach 3 Tagen)**. Gleiche Länge-Richtung (66 s), Hook ab Bild 1, keine Comic-Einblendungen – das scheint zu ziehen. Zweiter Datenpunkt, aber klar besser. Ob 20:00 der Grund ist, zeigt der Vergleich mit Kamera (heute 10:00).
 - 05.12.: #10 Kamera (67 s, Optik statt Motor) für 06.12. 10:00 eingeplant – erster Test der 10-Uhr-Zeit; Zahlen mit Föhn (20:00) vergleichen.
 - 05.12. (Nils): Toaster „ganz okay“ – Weiterschau 66,7 % (Ziel ≥ 70 %), Ø 49 s von 1:22 (60 %, Ziel ≥ 80 %). Mehr geht, aber Richtung stimmt.
 - Hebel für #09: kürzer (66 s statt 82 s), Stufen knapper, Witz-Einblendungen, neuer Payoff-Ort.

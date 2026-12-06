@@ -12,8 +12,11 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 30.11. | Haustier (wer weint, wird zum Haustier) | TikTok | 731 | – | – | 57 s |
 | 01.12. | Fototag (wer am breitesten lächelt) | TikTok | 698 | – | – | 60 s |
 | 02.12. | Akku über dem Kopf | TikTok | 732 | – | – | 54 s |
+| 05.12. | Meine Schule liegt … See (82 s) | TikTok | 1.909 | – | – | 133 Likes, 3 Kommentare, 2 Shares nach ~14 h – mehr als das Doppelte jeder „In dieser Stadt“-Folge (Stand 06.12. 06:00) |
+| 05.12. | See v3 (leise Musik) | YouTube | noch nicht da | – | – | bis 06:00 keine Sperre bekannt; Kanal 4 Abos |
 
 ## Erkenntnisse
+- 06.12. (Analyse): **See 1.909 TikTok-Views und 133 Likes in 14 h** – bestes Video des Kanals bisher, mehr als doppelt so viel wie „In dieser Stadt“ (700–860). Der Formatwechsel zahlt sich auf Anhieb aus. Grusel-Hook („klopf niemals zurück“) + konkreter, unmöglicher Ort funktionieren. YouTube-Sperre für v3 bis 06:00 nicht gemeldet (Metricool zeigt noch keine Video-Daten).
 - Stand 05.12.: stabil 700–860 Views pro Video auf TikTok – bester TikTok-Kanal von Nils. Leicht fallend seit Simon sagt.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.
 

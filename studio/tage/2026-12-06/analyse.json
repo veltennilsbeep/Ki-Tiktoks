@@ -1,0 +1,68 @@
+{
+ "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen.",
+ "kanaele": [
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Elefant 143 nach 13 h · Haustiere 83–94",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    },
+    {
+     "p": "YouTube",
+     "views": "Kanal 03.12.: 49.840 Aufrufe/Tag · 411 Abos",
+     "wiedergabe": "pro Video noch nicht da (kein Browser)",
+     "quote": "noch nicht da"
+    }
+   ],
+   "urteil": "YouTube trägt den Kanal – die normalen Haustier-Folgen sind das Erfolgsrezept. Elefant läuft auf TikTok besser als die Haustiere, entscheidend ist aber seine YouTube-Zahl, die noch fehlt.",
+   "aenderung": "Heute Katze (normales Tier, Stil 01–05). Pinguin erst nach Elefant-YouTube-Zahl."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "See 1.909 nach 14 h (133 Likes) · vorher 700–860",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "See v3 online, keine Sperre bekannt · Werte noch nicht da",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Formatwechsel sitzt: erstes „Meine Schule“-Video ist sofort das beste des Kanals. Grusel-Regel im Hook + unmöglicher Ort funktioniert.",
+   "aenderung": "Nichts umbauen. Neue Folge für 07.12. 16:00 mit See-Hook-Muster (Ort + verbotene Handlung)."
+  },
+  {
+   "name": "ron.films",
+   "format": "Erfindungen",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Föhn 802 nach 11 h (50 Likes) · Toaster 265",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "neue Shorts noch nicht in Metricool · 20 Abos",
+     "wiedergabe": "Toaster 60 % (Nils)",
+     "quote": "Toaster 66,7 % weiter"
+    }
+   ],
+   "urteil": "Klarer Sprung: kürzer (66 s), Hook ab Bild 1, keine Comic-Texte → 3× Views. Noch gelb, weil Weiterschau-Werte für den Föhn fehlen und es erst der zweite Datenpunkt ist.",
+   "aenderung": "Kurs halten, 60–66 s, Musik 12 dB unter Stimme. #11 mit stärkerem „Ach so!“-Payoff; Kamera (10:00) vs. Föhn (20:00) testet die Uhrzeit."
+  }
+ ]
+}

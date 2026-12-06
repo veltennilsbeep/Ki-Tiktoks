@@ -1,0 +1,113 @@
+{
+ "datum": "2026-12-06",
+ "stand": "06:00 – Analyse",
+ "zusammenfassung": "Starker Morgen: Meine Schule „See“ 1.909 TikTok-Views über Nacht (Rekord, 2,2× Schnitt), Erfindungen „Föhn“ 802 (3× Toaster), Tier Architekt auf YouTube am 03.12. viral (49.840 Aufrufe an einem Tag, Abos 268 → 411). Heute raus: Kamera 10:00, Nebelwald 16:00. Produktion: Katze, Erfindung #11, neue Schul-Folge für morgen.",
+ "kanaele": [
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Elefant 143 nach 13 h · Haustiere 83–94",
+     "wiedergabe": "noch nicht da",
+     "quote": "noch nicht da"
+    },
+    {
+     "p": "YouTube",
+     "views": "Kanal 03.12.: 49.840 Aufrufe/Tag · 411 Abos",
+     "wiedergabe": "pro Video noch nicht da (kein Browser)",
+     "quote": "noch nicht da"
+    }
+   ],
+   "urteil": "YouTube trägt den Kanal – die normalen Haustier-Folgen sind das Erfolgsrezept. Elefant läuft auf TikTok besser als die Haustiere, entscheidend ist aber seine YouTube-Zahl, die noch fehlt.",
+   "aenderung": "Heute Katze (normales Tier, Stil 01–05). Pinguin erst nach Elefant-YouTube-Zahl."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "See 1.909 nach 14 h (133 Likes) · vorher 700–860",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "See v3 online, keine Sperre bekannt · Werte noch nicht da",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Formatwechsel sitzt: erstes „Meine Schule“-Video ist sofort das beste des Kanals. Grusel-Regel im Hook + unmöglicher Ort funktioniert.",
+   "aenderung": "Nichts umbauen. Neue Folge für 07.12. 16:00 mit See-Hook-Muster (Ort + verbotene Handlung)."
+  },
+  {
+   "name": "ron.films",
+   "format": "Erfindungen",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Föhn 802 nach 11 h (50 Likes) · Toaster 265",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "neue Shorts noch nicht in Metricool · 20 Abos",
+     "wiedergabe": "Toaster 60 % (Nils)",
+     "quote": "Toaster 66,7 % weiter"
+    }
+   ],
+   "urteil": "Klarer Sprung: kürzer (66 s), Hook ab Bild 1, keine Comic-Texte → 3× Views. Noch gelb, weil Weiterschau-Werte für den Föhn fehlen und es erst der zweite Datenpunkt ist.",
+   "aenderung": "Kurs halten, 60–66 s, Musik 12 dB unter Stimme. #11 mit stärkerem „Ach so!“-Payoff; Kamera (10:00) vs. Föhn (20:00) testet die Uhrzeit."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-06-erfindungen-kamera",
+   "format": "Erfindungen (ron.films)",
+   "titel": "Wir erfinden die Kamera nach",
+   "dauer": "67 s",
+   "was_neu": [
+    "Nils im Chat (05.12. abends): nächstes Video gleich fertig machen, Post 06.12. um 10:00",
+    "Optik statt Motor/Wind: Schuhkarton-Lochkamera → Lupe → Asphaltplatte (1826) → Film + Federverschluss (1888) → Bildsensor (1975)",
+    "Kerze aus Stufe 1 kommt im Payoff zurück: Kerzen auf dem Geburtstagskuchen werden geknipst, bevor sie ausgepustet werden",
+    "Röntgen-Strahlen zeigen, warum das Bild auf dem Kopf steht; Makro auf die Sensor-Pixel mit Helligkeitszahlen",
+    "Nur dezente weiße Labels, Video endet 0,2 s nach dem letzten Wort",
+    "v2 nach Nils’ Feedback (05.12. 22:30): Musik leiser – jetzt 12 dB unter der Stimme (−28 statt real −23,4 LUFS), Bild unverändert"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder je Stufe): Projektion auf dem Backpapier unsichtbar (glowify klonte das Material) → behoben; Kamera viel zu nah (Karton füllte das Bild) → Abstände ×2,1; Sensor vom schwarzen Rahmen verdeckt → nach vorn gesetzt; Lupengriff ragte in den Tisch → seitlich; Kamera-Check: 1 Drehung mit 203°/s bei 20,5 s → Zwischen-Key, danach 0 Funde",
+    "Durchgang 2 (fertiges MP4, 1 Bild/s): alle Stufen lesbar, 0 Schwarzbilder, Ton −15,1 LUFS, Spitze −1,6 dBFS, 67,1 s (letztes Wort 66,9 s), 44 MB",
+    "v2 (Ton): Stimme −16,1 LUFS, Musik −27,9 LUFS (Abstand 12 dB, vorher ~7), Gesamt −15,5 LUFS, Spitze −2,3 dBFS, Länge 67,1 s, Bildspur 1:1 übernommen"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 10:00 · TikTok + YouTube (Metricool-Post 455814608, v2 leisere Musik)",
+   "vorschau": "vorschau/2026-12-06-erfindungen-kamera.mp4",
+   "upload": {
+    "text": "Wir erfinden die Kamera nach 📸 Vom Schuhkarton mit Nadelloch über Lupe, Asphaltplatte und Film bis zum Bildsensor – in 5 Stufen. Welche Erfindung soll als Nächstes? 👇 #kamera #erfindung #erfindungen #geschichte #wissen #technik #fotografie #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden die Kamera nach 📸 #shorts",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-erfindungen-kamera.mp4"
+   },
+   "ordner": "formate/erfindungen/Audio 10 Kamera"
+  },
+  {
+   "id": "2026-12-06-ronblox-meine-schule-nebelwald",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Meine Schule liegt in einem Wald voller Nebel",
+   "dauer": "66 s",
+   "was_neu": [
+    "Von Nils fertig produziert (v3), manuell eingeplant"
+   ],
+   "pruefung": [],
+   "status": "eingeplant",
+   "geplant_fuer": "06.12. 16:00 · TikTok + YouTube",
+   "vorschau": "vorschau/2026-12-06-ronblox-meine-schule-nebelwald.mp4"
+  }
+ ]
+}

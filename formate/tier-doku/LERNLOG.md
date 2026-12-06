@@ -10,8 +10,11 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-02 | Meerschweinchen (allein) | TikTok | 83 | – | – | Stand 05.12. |
 | 2026-12-03 | Kaninchen (Käfig) | TikTok | 92 | – | – | Stand 05.12. |
 | 2026-12-04 | Schildkröte (Kühlschrank) | TikTok | 94 | – | – | Stand 05.12. |
+| 2026-12-05 | Elefant (verrücktes Tier, 91 s) | TikTok | 143 | noch nicht da | noch nicht da | 19 Likes, 1 Share nach ~13 h (Stand 06.12. 06:00) – schon über allen Haustier-Folgen |
+| 2026-12-03 | (Kanal gesamt) | YouTube | 49.840 Kanal-Aufrufe an einem Tag | – | – | Metricool-Kanalwert 03.12., 141 Likes – das ist der virale Tag; Abos 268 → 411 (04.→06.12.) |
 
 ## Erkenntnisse
+- 06.12. (Analyse): Metricool bestätigt Nils: YouTube-Kanal hatte am 03.12. **49.840 Aufrufe an einem Tag**, Abos 268 → 411 in zwei Tagen. TikTok bleibt Nebenschauplatz (~90 Views). Elefant hat auf TikTok nach 13 h schon 143 Views (+50 % ggü. Haustier-Folgen) – YouTube-Zahl entscheidet, ob Spezial-Tiere öfter kommen; die fehlt noch. Heute Katze wie geplant (normales Tier).
 - 05.12.: TikTok (Metricool): alte Haustier-Folgen ~83–94 Views. **Achtung: Metricool liefert für diese Brand keine YouTube-Daten (leer)** – laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen, die letzte hat sehr gute Metriken. Mein Morgen-Urteil „Haustiere ziehen nicht“ war deshalb falsch. YouTube-Zahlen künftig über YouTube Studio holen (ABLAUF C4), bevor ein Format umgebaut wird.
 
 ## Nils’ Feedback
