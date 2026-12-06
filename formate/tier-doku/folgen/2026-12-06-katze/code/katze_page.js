@@ -6,15 +6,16 @@ import { stateAt, DURATION, SHOTS, focusPos, END_T, toNew, NIGHT } from './katze
 const P = new URLSearchParams(location.search);
 const E = createEngine({ ss: parseFloat(P.get('ss') || '1.5'), linePx: 5 });
 const { scene, camera } = E;
-camera.far = 300; camera.near = 0.04;
+camera.far = 300; camera.near = 0.08;
 const O = buildWorld(scene);
 const pop = x => Math.max(0.001, easeOutBack(clamp01(x)));
 const C = c => new THREE.Color(c);
 const SKY = { day: C('#bfe0f0'), night: C('#27304d') };
 const ropeCount = O.ropes.map(r => r.geometry.index.count);
+const LDIR = new THREE.Vector3(30, 60, 38).normalize(), LU = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), LDIR).normalize(), LV = new THREE.Vector3().crossVectors(LDIR, LU).normalize();
 
 export function baseState() { return { cam: { pos: [3, 5, 6], target: [0, 0, 0], fov: 44 }, labels: [], meas: [], sub: '', time: 0 }; }
-const vis = (m, k) => { m.visible = k > 0.001; return m.visible; };
+const vis = (m, k) => { m.visible = k > 0.03; return m.visible; };
 
 export function apply(s) {
   const t = s.time, tf = s.tf;
@@ -34,7 +35,7 @@ export function apply(s) {
   if (vis(O.kbBase, s.kbBase)) O.kbBase.scale.set(Math.max(0.001, pop(s.kbBase)), 1, Math.max(0.001, pop(s.kbBase)));
   const nc = O.kbCols.length;
   O.kbCols.forEach((m, k) => { const order = m.position.y; const kk = clamp01(s.kbCols * 1.1 * nc - (m.userData.home.y - 0.06) / 0.2 * (nc / 9)); if (vis(m, kk)) m.position.y = m.userData.home.y + (1 - smooth(kk)) * 0.9; void order; });
-  O.kbPlats.forEach((g, k) => { if (vis(g, s.kbPlats[k])) { g.position.y = [0.66, 1.26, 1.84][k] + (1 - smooth(s.kbPlats[k])) * 0.7; } });
+  O.kbPlats.forEach((g, k) => { if (vis(g, s.kbPlats[k])) { g.position.y = [0.66, 1.26, 1.84][k]; g.scale.setScalar(pop(s.kbPlats[k])); } });   // ploppen an Ort und Stelle (nicht durch die Säulen fallen)
   if (vis(O.kbToy, s.kbToy)) { O.kbToy.scale.setScalar(pop(s.kbToy)); O.kbToy.rotation.z = Math.sin(tf * 2.5) * 0.25; }
   // Sisal
   const nw = O.wraps.length;
@@ -87,12 +88,19 @@ export function apply(s) {
   O.amb.intensity = (n ? 0.3 : 0.62) * Math.PI; O.hemi.intensity = (n ? 0.06 : 0.14) * Math.PI;
   O.lamp.intensity = n ? 4.0 : 0;
   const ct = s.cam.target;
-  O.sun.position.set(ct[0] + 30, ct[1] + 60, ct[2] + 38); O.sun.target.position.set(ct[0], ct[1], ct[2]);
-  const half = Math.min(30, Math.max(3, (s.cam.dist || 3) * 1.1));
+  // Schatten stabil: Größe in festen Stufen, Mittelpunkt auf das Schatten-Texel-Raster gerastet (sonst „schwimmen“ die Schattenkanten = Flackern)
+  const half = [3, 4.5, 6, 9, 13, 20, 30].find(h => h >= (s.cam.dist || 3) * 1.1) || 30;
+  { const texel = 2 * half / 2048, d = LDIR, a = LU, b = LV;
+    const pu = Math.round((ct[0] * a.x + ct[1] * a.y + ct[2] * a.z) / texel) * texel, pv = Math.round((ct[0] * b.x + ct[1] * b.y + ct[2] * b.z) / texel) * texel;
+    const pd = ct[0] * d.x + ct[1] * d.y + ct[2] * d.z;
+    const c = new THREE.Vector3().addScaledVector(a, pu).addScaledVector(b, pv).addScaledVector(d, pd);
+    O.sun.position.copy(c).addScaledVector(d, 77); O.sun.target.position.copy(c); }
   Object.assign(O.sun.shadow.camera, { left: -half, right: half, top: half, bottom: -half, near: 40, far: 120 }); O.sun.shadow.camera.updateProjectionMatrix();
   E.post.uniforms.grade.value.set(n ? 0.62 : 1, n ? 0.68 : 1, n ? 0.95 : 1);
   E.post.uniforms.gradeAdd.value.set(n ? 0.0 : 0.01, n ? 0.01 : 0.005, n ? 0.07 : -0.005);
   scene.background = n ? SKY.night : SKY.day;
+  { const p = s.cam.pos, inside = p[0] > -3.5 && p[0] < 3.5 && p[2] > -3.0 && p[2] < 3.0 && p[1] < 2.55;
+    O.fullWalls.visible = inside; O.lowWalls.visible = !inside; }
   camera.position.set(...s.cam.pos); camera.fov = s.cam.fov; camera.updateProjectionMatrix(); camera.lookAt(...s.cam.target);
 }
 

@@ -20,7 +20,7 @@ export const FOUNT = { x: 2.55, z: -0.75 };
 export const FUM = { x0: 1.75, x1: 3.15, y0: 0.12, y1: 0.82 };          // Fummelbrett an der Hinterwand
 export const BAL = { x0: -0.5, x1: 2.5, z0: -3.15, z1: -4.65, par: 0.95, net: 2.35 };
 export const BED = { x: 0.35, z: 1.05 }, KARTON = { x: 0.35, z: 1.05 };
-export const CARRIER = { x: 0.5, z: 0.4 };
+export const CARRIER = { x: 0.5, z: 0.45 };
 export const SHELVES = [[-3.2, 0.48], [-2.72, 0.84], [-3.2, 1.2], [-2.72, 1.56], [-3.2, 1.92]];   // [x, y] an der Hinterwand
 export const CORNER = { x: -3.27, z: -2.73, y: 2.26 };
 export const BRIDGE = { x: -3.36, z0: -2.5, z1: 0.2, y: 2.26, n: 18 };
@@ -37,7 +37,7 @@ function wallGeo(x0, x1, h, t, holes = [], y0 = 0) {
   holes.forEach(([a, b, c, d]) => { const p = new THREE.Path(); p.moveTo(a, b); p.lineTo(a, d); p.lineTo(c, d); p.lineTo(c, b); p.closePath(); s.holes.push(p); });
   return new THREE.ExtrudeGeometry(s, { depth: t, bevelEnabled: false });
 }
-const sisalTex = () => canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#d9bf8c'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(140,105,55,0.45)'; g.lineWidth = 5; for (let y = -w; y < h + w; y += 14) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y + 30); g.stroke(); } }, [1, 3]);
+const sisalTex = () => canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#d9bf8c'; g.fillRect(0, 0, w, h); g.strokeStyle = 'rgba(140,105,55,0.3)'; g.lineWidth = 8; for (let y = -w; y < h + w; y += 32) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y + 30); g.stroke(); } }, [1, 3]);
 
 export function buildWorld(scene) {
   const O = {};
@@ -107,21 +107,41 @@ export function buildWorld(scene) {
   // Wände
   const wallM = mat('#eee6f4'), wallOut = mat('#f1ebe0');
   add(statics, wallGeo(-3.65, 3.65, WALL_H, WT, [[WIN.x0, WIN.y0, WIN.x1, WIN.y1], [BDOOR.x0, 0.0001, BDOOR.x1, BDOOR.y1]]), wallM, [0, 0, ROOM.z0 - WT], 0, 1, { group: 'backwall' });
-  add(statics, wallGeo(-3.15, 3.0, WALL_H, WT, [[LDOOR.z0, 0.0001, LDOOR.z1, LDOOR.h]]), wallM, [ROOM.x0, 0, 0], [0, -Math.PI / 2, 0], 1, { group: 'leftwall' });
-  add(statics, box(WT, LOW, 6.3), wallOut, [ROOM.x1 + WT / 2, LOW / 2, 0], 0, 1, { group: 'rwall' });
-  add(statics, box(7.3, LOW, WT), wallOut, [0, LOW / 2, ROOM.z1 + WT / 2], 0, 1, { group: 'fwall' });
+  add(statics, wallGeo(-3.15, 3.0, WALL_H + 0.006, WT, [[LDOOR.z0, 0.0001, LDOOR.z1, LDOOR.h]]), wallM, [ROOM.x0, 0, 0], [0, -Math.PI / 2, 0], 1, { group: 'leftwall' });
+  O.lowWalls = group(scene); O.fullWalls = group(scene);
+  add(O.lowWalls, box(WT, LOW, 6.2), wallOut, [ROOM.x1 + WT / 2, LOW / 2, 0.05], 0, 1, { group: 'rwall' });
+  add(O.lowWalls, box(7.288, LOW + 0.008, WT), wallOut, [0, (LOW + 0.008) / 2, ROOM.z1 + WT / 2], 0, 1, { group: 'fwall' });
+  { const NS = { cast: false };
+    add(O.fullWalls, wallGeo(-3.15, 3.15, WALL_H, WT, [[-1.2, 0.9, 0.0, 2.1]]), wallM, [ROOM.x1, 0, 0], [0, Math.PI / 2, 0], 1, { ...NS, group: 'rwallF' });
+    add(O.fullWalls, wallGeo(-3.65, 3.65, WALL_H, WT, [[-0.6, 0.9, 0.8, 2.1]]), wallM, [0, 0, ROOM.z1], 0, 1, { ...NS, group: 'fwallF' });
+    for (const [pos, rot, w] of [[[ROOM.x1 + 0.07, 1.5, 0.6], [0, Math.PI / 2, 0], 1.2], [[0.1, 1.5, ROOM.z1 + 0.07], [0, 0, 0], 1.4]]) {
+      add(O.fullWalls, new THREE.PlaneGeometry(w, 1.2), new THREE.MeshLambertMaterial({ color: '#cfe8f6', transparent: true, opacity: 0.35, side: THREE.DoubleSide }), pos, rot, 1, { cast: false, noPass: true, group: 'fglass' }); }
+    add(O.fullWalls, box(0.02, 0.08, 1.2), mat('#ffffff'), [ROOM.x1 - 0.01, 0.86, 0.6], 0, 1, { ...NS, group: 'fsill' });
+    add(O.fullWalls, box(1.4, 0.08, 0.02), mat('#ffffff'), [0.1, 0.86, ROOM.z1 - 0.01], 0, 1, { ...NS, group: 'fsill2' });
+    add(O.fullWalls, box(7.0, 0.08, 0.02), mat('#c99a63'), [0, 0.04, ROOM.z1 - 0.012], 0, 1, { ...NS, group: 'skirtF' });
+    add(O.fullWalls, box(0.02, 0.08, 6.0), mat('#c99a63'), [ROOM.x1 - 0.012, 0.04, 0], 0, 1, { ...NS, group: 'skirtR' });
+    // Decke + Hängelampe
+    add(O.fullWalls, box(7.24, 0.08, 6.24), new THREE.MeshLambertMaterial({ color: '#f6f2ee', emissive: '#3a3630' }), [0, WALL_H + 0.03, 0], 0, 1, { ...NS, group: 'ceiling' });
+    add(O.fullWalls, new THREE.CylinderGeometry(0.006, 0.006, 0.45, 6), mat('#3f4450'), [0.4, WALL_H - 0.225, 0.6], 0, 1, { ...NS, group: 'pend' });
+    add(O.fullWalls, new THREE.ConeGeometry(0.2, 0.18, 24, 1, true), mat('#f2c14e', { side: THREE.DoubleSide }), [0.4, WALL_H - 0.5, 0.6], 0, 1, { ...NS, group: 'pend' });
+    add(O.fullWalls, new THREE.SphereGeometry(0.05, 12, 8), new THREE.MeshBasicMaterial({ color: '#fff4d6' }), [0.4, WALL_H - 0.6, 0.6], 0, 1, { ...NS, group: 'bulb' }); }
   addS(statics, box(7.0, 0.08, 0.02), mat('#c99a63'), [0, 0.04, ROOM.z0 + 0.012], 0, 1, 'skirt');
   // Tür links (offen, Flur dahinter angedeutet)
   addS(statics, box(0.06, LDOOR.h + 0.06, 0.08), mat('#ffffff'), [ROOM.x0 + 0.01, (LDOOR.h + 0.06) / 2, LDOOR.z0 - 0.02], 0, 1, 'frame');
   addS(statics, box(0.06, LDOOR.h + 0.06, 0.08), mat('#ffffff'), [ROOM.x0 + 0.01, (LDOOR.h + 0.06) / 2, LDOOR.z1 + 0.02], 0, 1, 'frame');
-  addS(statics, box(0.06, 0.06, LDOOR.z1 - LDOOR.z0 + 0.12), mat('#ffffff'), [ROOM.x0 + 0.01, LDOOR.h + 0.03, (LDOOR.z0 + LDOOR.z1) / 2], 0, 1, 'frame');
+  addS(statics, box(0.06, 0.06, LDOOR.z1 - LDOOR.z0 + 0.12), mat('#ffffff'), [ROOM.x0 + 0.01, LDOOR.h + 0.02, (LDOOR.z0 + LDOOR.z1) / 2], 0, 1, 'frame');
   addS(statics, box(0.04, LDOOR.h - 0.02, 0.86), mat('#f7f3ea'), [ROOM.x0 - 0.45, (LDOOR.h - 0.02) / 2, LDOOR.z1 + 0.43 - 0.86 + 0.02], [0, 0.9, 0], 1, 'doorLeaf');
-  add(scene, new THREE.PlaneGeometry(1.6, 2.0), mat('#d9d2c4'), [ROOM.x0 - 1.0, 0.004, (LDOOR.z0 + LDOOR.z1) / 2], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'hall' });
+  add(scene, new THREE.PlaneGeometry(1.8, 2.5), mat('#d9d2c4'), [ROOM.x0 - 0.92, 0.004, (LDOOR.z0 + LDOOR.z1) / 2], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'hall' });
   addS(statics, boxB(0.12, WALL_H, 2.4), mat('#e9e2f2'), [ROOM.x0 - 1.8, 0, (LDOOR.z0 + LDOOR.z1) / 2], 0, 1, 'hallwall');
+  { const hz = (LDOOR.z0 + LDOOR.z1) / 2, hx = ROOM.x0 - 0.9, hm = mat('#e9e2f2');
+    for (const dz of [-1.25, 1.25]) addS(statics, boxB(1.8, WALL_H, 0.1), hm, [hx - 0.02, 0, hz + dz], 0, 1, 'hallwall');
+    add(scene, box(1.86, 0.08, 2.62), new THREE.MeshLambertMaterial({ color: '#f6f2ee', emissive: '#3a3630' }), [hx - 0.02, WALL_H + 0.03, hz], 0, 1, { cast: false, group: 'hallceil' });
+    addS(statics, boxB(0.5, 0.9, 0.35), mat('#c99a63'), [hx - 0.45, 0, hz - 1.0], 0, 1, 'hallcab');
+    addS(statics, box(0.5, 0.35, 0.02), mat('#9fd0e8'), [hx - 0.45, 1.6, hz - 1.19], 0, 1, 'hallpic'); }
   // Fenster (Kippfenster): Rahmen + Flügel (kippbar, Drehpunkt unten)
   const fr = mat('#ffffff'), glass = new THREE.MeshLambertMaterial({ color: '#cfe8f6', transparent: true, opacity: 0.35 });
   const wz = ROOM.z0 - WT / 2;
-  addS(statics, box(WIN.x1 - WIN.x0 + 0.24, 0.05, 0.3), mat('#f4f1ea'), [(WIN.x0 + WIN.x1) / 2, WIN.y0 - 0.025, ROOM.z0 + 0.06], 0, 1, 'sill');   // Fensterbank innen (Katze sitzt hier)
+  addS(statics, box(WIN.x1 - WIN.x0 + 0.24, 0.05, 0.3), mat('#f4f1ea'), [(WIN.x0 + WIN.x1) / 2, WIN.y0 + 0.012 - 0.025, ROOM.z0 + 0.06], 0, 1, 'sill');   // Fensterbank innen (Katze sitzt hier)
   O.sash = group(scene, [(WIN.x0 + WIN.x1) / 2, WIN.y0 + 0.02, wz]);
   const sw = WIN.x1 - WIN.x0 - 0.04, sh = WIN.y1 - WIN.y0 - 0.04;
   for (const [w, h, x, y] of [[sw, 0.06, 0, 0.03], [sw, 0.06, 0, sh - 0.03], [0.06, sh, -sw / 2 + 0.03, sh / 2], [0.06, sh, sw / 2 - 0.03, sh / 2], [0.04, sh, 0, sh / 2]]) add(O.sash, box(w, h, 0.07), fr, [x, y, 0], 0, 1, { group: 'sash' });
@@ -148,9 +168,9 @@ export function buildWorld(scene) {
   const sofaM = mat('#7e9cc9'), sofaD = mat('#6a87b4');
   const sg = group(statics, [0, 0, 0]);
   const sx = (SOFA.x0 + SOFA.x1) / 2, sz = (SOFA.z0 + SOFA.z1) / 2, sL = SOFA.z1 - SOFA.z0;
-  addS(sg, boxB(SOFA.x1 - SOFA.x0, 0.3, sL - 0.24), sofaD, [sx, 0.06, sz], 0, 1, 'sofa');
+  addS(sg, boxB(SOFA.x1 - SOFA.x0 - 0.03, 0.3, sL - 0.24), sofaD, [sx, 0.06, sz], 0, 1, 'sofa');
   addS(sg, boxB(SOFA.x1 - SOFA.x0 - 0.22, 0.12, sL - 0.28), sofaM, [sx + 0.1, 0.3, sz], 0, 1, 'sofaC');
-  addS(sg, boxB(0.22, 0.5, sL - 0.24), sofaM, [SOFA.x0 + 0.11, 0.36, sz], 0, 1, 'sofaB');
+  addS(sg, boxB(0.21, 0.5, sL - 0.24), sofaM, [SOFA.x0 + 0.12, 0.36, sz], 0, 1, 'sofaB');
   for (const z of [SOFA.z0 + 0.075, SOFA.z1 - 0.075]) addS(sg, boxB(SOFA.x1 - SOFA.x0, 0.6, 0.15), sofaM, [sx, 0, z], 0, 1, 'sofaA' + (z > sz ? 1 : 0));
   for (const [x, z] of [[SOFA.x0 + 0.06, SOFA.z0 + 0.06], [SOFA.x1 - 0.06, SOFA.z0 + 0.06], [SOFA.x0 + 0.06, SOFA.z1 - 0.06], [SOFA.x1 - 0.06, SOFA.z1 - 0.06]]) addS(sg, boxB(0.05, 0.06, 0.05), mat('#5a4a3a'), [x, 0, z], 0, 1, 'sofaF');
   addS(sg, boxB(0.12, 0.24, 0.28), mat('#f2c14e'), [SOFA.x0 + 0.28, 0.42, SOFA.z0 + 0.35], [0, 0, -0.25], 1, 'pillow');
@@ -167,12 +187,27 @@ export function buildWorld(scene) {
 
   // ================= Transportbox =================
   O.carrier = group(scene, [CARRIER.x, 0, CARRIER.z], [0, 0, 0]);
-  add(O.carrier, boxB(0.42, 0.34, 0.55), mat('#9aa5b5'), [0, 0, 0], 0, 1, { group: 'carrier' });
-  add(O.carrier, boxB(0.3, 0.06, 0.02), mat('#5c6675'), [0, 0.36, 0], 0, 1, { group: 'carrier' });
-  O.carrierDoor = group(O.carrier, [-0.15, 0.03, 0.281]);
-  for (let k = 0; k < 6; k++) add(O.carrierDoor, box(0.012, 0.26, 0.012), mat('#5c6675'), [0.025 + k * 0.05, 0.14, 0], 0, 1, { group: 'cdoor' });
-  add(O.carrierDoor, box(0.3, 0.015, 0.015), mat('#5c6675'), [0.15, 0.01, 0], 0, 1, { group: 'cdoor' }); add(O.carrierDoor, box(0.3, 0.015, 0.015), mat('#5c6675'), [0.15, 0.27, 0], 0, 1, { group: 'cdoor' });
-  add(O.carrier, boxB(0.36, 0.28, 0.01), mat('#2f3540'), [0, 0.03, 0.27], 0, 1, { group: 'carrierIn' });
+  { const cw = 0.48, ch = 0.42, cd = 0.64, t = 0.02, cM = mat('#9aa5b5'), cD = mat('#7d8898'), gp = { group: 'carrier' };
+    add(O.carrier, boxB(cw - 0.006, t, cd - 0.006), cD, [0, 0.003, 0], 0, 1, gp);                                   // Boden (3 mm über dem Parkett)
+    add(O.carrier, boxB(cw + 0.01, t, cd + 0.01), cM, [0, ch - t, 0], 0, 1, gp);                     // Dach
+    for (const sx of [-1, 1]) add(O.carrier, boxB(t, ch - t - 0.003, cd), cM, [sx * (cw - t) / 2, 0.003 + t * 0.5, 0], 0, 1, gp);   // Seiten
+    add(O.carrier, boxB(cw - 2 * t, ch - t - 0.003, t), cM, [0, 0.003 + t * 0.5, -(cd - t) / 2], 0, 1, gp);                        // Rückwand
+    // Lüftungsschlitze (dunkle Leisten außen auf den Seiten, 4 mm abstehend)
+    for (const sx of [-1, 1]) for (let k = 0; k < 4; k++) add(O.carrier, box(0.004, 0.025, 0.36), mat('#4b5563'), [sx * (cw / 2 + 0.002), 0.17 + k * 0.05, 0], 0, 1, { group: 'cslot' });
+    // Frontrahmen um die Öffnung
+    add(O.carrier, boxB(cw + 0.008, 0.05, 0.03), cD, [0, ch - 0.05 - t + 0.004, cd / 2 - 0.012], 0, 1, gp);
+    add(O.carrier, boxB(cw + 0.008, 0.03, 0.03), cD, [0, 0.003 + t, cd / 2 - 0.012], 0, 1, gp);
+    // Griff
+    add(O.carrier, boxB(0.06, 0.06, 0.03), cD, [0, ch, -0.08], 0, 1, gp); add(O.carrier, boxB(0.06, 0.06, 0.03), cD, [0, ch, 0.08], 0, 1, gp);
+    add(O.carrier, box(0.04, 0.03, 0.2), mat('#5c6675'), [0, ch + 0.075, 0], 0, 1, gp);
+    // Decke drinnen (Kuscheldecke) + Innenschatten durch dunkleren Boden
+    add(O.carrier, boxB(cw - 0.07, 0.025, cd - 0.12), mat('#b9d3e6'), [0, 0.003 + t + 0.004, -0.03], 0, 1, { group: 'cblanket' });
+    // Gittertür, Scharnier links
+    O.carrierDoor = group(O.carrier, [-cw / 2 + 0.03, 0.04, cd / 2 + 0.012]);
+    const dh = ch - 0.11, dw = cw - 0.06, bar = mat('#4b5563');
+    add(O.carrierDoor, box(0.02, dh, 0.02), bar, [0.01, dh / 2, 0], 0, 1, { group: 'cdoor' }); add(O.carrierDoor, box(0.02, dh, 0.02), bar, [dw - 0.01, dh / 2, 0], 0, 1, { group: 'cdoor' });
+    add(O.carrierDoor, box(dw, 0.02, 0.02), bar, [dw / 2, 0.01, 0], 0, 1, { group: 'cdoor' }); add(O.carrierDoor, box(dw, 0.02, 0.02), bar, [dw / 2, dh - 0.01, 0], 0, 1, { group: 'cdoor' });
+    for (let k = 1; k < 5; k++) add(O.carrierDoor, box(0.014, dh - 0.03, 0.014), bar, [k * dw / 5, dh / 2, 0], 0, 1, { group: 'cdoor' }); }
 
   // ================= Katzen-Highway =================
   const woodM = mat('#d3a46a'), woodD = mat('#b98a52');
@@ -254,24 +289,24 @@ export function buildWorld(scene) {
   const parM = mat('#ffffff'), parG = new THREE.MeshLambertMaterial({ color: '#bfe0f0', transparent: true, opacity: 0.45 });
   const bw = BAL.x1 - BAL.x0, bd = BAL.z0 - BAL.z1, bcx = (BAL.x0 + BAL.x1) / 2, bcz = (BAL.z0 + BAL.z1) / 2;
   addS(statics, box(bw + 0.06, 0.06, 0.08), parM, [bcx, BAL.par, BAL.z1 + 0.04], 0, 1, 'parTop');
-  addS(statics, box(0.08, 0.06, bd), parM, [BAL.x0 + 0.04, BAL.par + 0.004, bcz], 0, 1, 'parTop2');
-  addS(statics, box(0.08, 0.06, bd), parM, [BAL.x1 - 0.04, BAL.par + 0.004, bcz], 0, 1, 'parTop2');
-  for (let x = BAL.x0 + 0.04; x <= BAL.x1; x += 0.12) addS(statics, boxB(0.025, BAL.par - 0.03, 0.025), parM, [x, 0, BAL.z1 + 0.04], 0, 1, 'parBar');
-  for (let z = BAL.z1 + 0.16; z < BAL.z0; z += 0.12) for (const x of [BAL.x0 + 0.04, BAL.x1 - 0.04]) addS(statics, boxB(0.025, BAL.par - 0.03, 0.025), parM, [x, 0, z], 0, 1, 'parBar');
+  addS(statics, box(0.07, 0.06, bd - 0.012), parM, [BAL.x0 + 0.04, BAL.par + 0.007, bcz + 0.006], 0, 1, 'parTop2');
+  addS(statics, box(0.07, 0.06, bd - 0.012), parM, [BAL.x1 - 0.04, BAL.par + 0.007, bcz + 0.006], 0, 1, 'parTop2');
+  for (let x = BAL.x0 + 0.04; x <= BAL.x1; x += 0.16) addS(statics, boxB(0.035, BAL.par - 0.03, 0.035), parM, [x, 0, BAL.z1 + 0.04], 0, 1, 'parBar');
+  for (let z = BAL.z1 + 0.2; z < BAL.z0; z += 0.16) for (const x of [BAL.x0 + 0.04, BAL.x1 - 0.04]) addS(statics, boxB(0.035, BAL.par - 0.03, 0.035), parM, [x, 0, z], 0, 1, 'parBar');
   addS(statics, new THREE.CylinderGeometry(0.15, 0.11, 0.25, 14), mat('#c4692d'), [BAL.x1 - 0.3, 0.125, BAL.z1 + 0.35], 0, 1, 'bpot');
   addS(statics, new THREE.SphereGeometry(0.2, 12, 10), mat('#e98aa5'), [BAL.x1 - 0.3, 0.4, BAL.z1 + 0.35], 0, 1, 'bplant');
   // Netz-Stangen
   O.poles = [];
   const poleXZ = [[BAL.x0 + 0.04, BAL.z0 - 0.08], [BAL.x0 + 0.04, bcz], [BAL.x0 + 0.04, BAL.z1 + 0.04], [bcx - 0.75, BAL.z1 + 0.04], [bcx + 0.75, BAL.z1 + 0.04], [BAL.x1 - 0.04, BAL.z1 + 0.04], [BAL.x1 - 0.04, bcz], [BAL.x1 - 0.04, BAL.z0 - 0.08]];
   poleXZ.forEach(([x, z], k) => { const m = add(scene, new THREE.CylinderGeometry(0.025, 0.025, BAL.net, 10).translate(0, BAL.net / 2, 0), mat('#5c6675'), [x, 0, z], 0, 1, { group: 'pole' + k }); O.poles.push(m); });
-  const netTex = canvasTex(256, 256, (g, w, h) => { g.clearRect(0, 0, w, h); g.strokeStyle = '#2f3540'; g.lineWidth = 5; for (let x = 0; x <= w; x += 32) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); g.beginPath(); g.moveTo(0, x); g.lineTo(w, x); g.stroke(); } });
-  const netM = (rx, ry) => { const t = netTex.clone(); t.needsUpdate = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return new THREE.MeshLambertMaterial({ map: t, transparent: true, alphaTest: 0.4, side: THREE.DoubleSide }); };
+  const netTex = canvasTex(256, 256, (g, w, h) => { g.clearRect(0, 0, w, h); g.strokeStyle = '#2f3540'; g.lineWidth = 9; for (let x = 0; x <= w; x += 64) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); g.beginPath(); g.moveTo(0, x); g.lineTo(w, x); g.stroke(); } });
+  const netM = (rx, ry) => { const t = netTex.clone(); t.needsUpdate = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return new THREE.MeshLambertMaterial({ map: t, transparent: true, opacity: 0.85, depthWrite: false, side: THREE.DoubleSide }); };
   O.nets = [];
   const netPlane = (w, h, pos, rot, rx, ry) => { const g = new THREE.PlaneGeometry(w, h); g.translate(0, h / 2, 0); const m = add(scene, g, netM(rx, ry), pos, rot, 1, { group: 'net' + O.nets.length, cast: false, noPass: true }); O.nets.push(m); return m; };
-  netPlane(bw - 0.08, BAL.net - 0.02, [bcx, 0.01, BAL.z1 + 0.02], [0, 0, 0], (bw - 0.08) / 0.16, (BAL.net) / 0.16);
-  netPlane(bd - 0.1, BAL.net - 0.02, [BAL.x0 + 0.02, 0.01, bcz + 0.02], [0, Math.PI / 2, 0], (bd - 0.1) / 0.16, BAL.net / 0.16);
-  netPlane(bd - 0.1, BAL.net - 0.02, [BAL.x1 - 0.02, 0.01, bcz + 0.02], [0, Math.PI / 2, 0], (bd - 0.1) / 0.16, BAL.net / 0.16);
-  { const g = new THREE.PlaneGeometry(bw - 0.08, bd - 0.1); const m = add(scene, g, netM((bw - 0.08) / 0.16, (bd - 0.1) / 0.16), [bcx, BAL.net, bcz + 0.02], [-Math.PI / 2, 0, 0], 1, { group: 'netTop', cast: false, noPass: true }); O.nets.push(m); }
+  netPlane(bw - 0.08, BAL.net - 0.02, [bcx, 0.01, BAL.z1 + 0.02], [0, 0, 0], (bw - 0.08) / 0.22, (BAL.net) / 0.22);
+  netPlane(bd - 0.1, BAL.net - 0.02, [BAL.x0 + 0.02, 0.01, bcz + 0.02], [0, Math.PI / 2, 0], (bd - 0.1) / 0.22, BAL.net / 0.22);
+  netPlane(bd - 0.1, BAL.net - 0.02, [BAL.x1 - 0.02, 0.01, bcz + 0.02], [0, Math.PI / 2, 0], (bd - 0.1) / 0.22, BAL.net / 0.22);
+  { const g = new THREE.PlaneGeometry(bw - 0.08, bd - 0.1); const m = add(scene, g, netM((bw - 0.08) / 0.22, (bd - 0.1) / 0.22), [bcx, BAL.net, bcz + 0.02], [-Math.PI / 2, 0, 0], 1, { group: 'netTop', cast: false, noPass: true }); O.nets.push(m); }
   // Liege an der Brüstung (innen, außen eingehängt)
   O.liege = group(scene, [bcx, BAL.par, BAL.z1 + 0.04]);
   { const shape = new THREE.Shape(); shape.moveTo(-0.32, 0); shape.lineTo(0.32, 0); shape.lineTo(0.32, 0.03); shape.lineTo(-0.32, 0.03); shape.closePath();
@@ -316,7 +351,7 @@ export function buildWorld(scene) {
   // Decke mit Füßen (Nacht)
   O.blanket = group(scene, [0, 0, 0]);
   { const geo = new THREE.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2); add(O.blanket, geo, mat('#f2c14e'), [SOFA.x0 + 0.5, 0.42, (SOFA.z0 + SOFA.z1) / 2 - 0.05], 0, [0.32, 0.2, 0.62], { group: 'blanket' });
-    for (const dx of [-0.07, 0.07]) add(O.blanket, new THREE.SphereGeometry(1, 14, 10), mat('#e0574b'), [SOFA.x0 + 0.5 + dx, 0.5, SOFA.z1 - 0.32], [0.3, 0, 0], [0.045, 0.06, 0.08], { group: 'feet' }); }
+    for (const dx of [-0.08, 0.08]) add(O.blanket, new THREE.SphereGeometry(1, 14, 10), mat('#e0574b'), [SOFA.x0 + 0.5 + dx, 0.6, SOFA.z1 - 0.3], [0.6, 0, 0], [0.055, 0.1, 0.07], { group: 'feet' }); }
   O.feet = O.blanket.children.slice(1);
 
   // ================= Licht =================
@@ -340,60 +375,104 @@ function bowl(outer, inner) {
   return g;
 }
 
-// ---------------- Katze (rot getigert, +z = vorne, Schulterhöhe ~0,25 m) ----------------
-const CO = '#f2a65e', CW = '#fbf3e6';
-function furTex() {
-  return canvasTex(512, 256, (g, w, h) => {
+// ---------------- Katze v2 (rot getigert, +z = vorne, Schulterhöhe ~0,24 m) ----------------
+// Gesicht, Brust und Streifen sind Textur (keine aufgesetzten Kugeln → keine Falten-Linien im Gesicht).
+const CO = '#eea25a', CS = '#cf7a36', CW = '#fbf3e6';
+// Kugel-UV: vorne (+z) liegt bei u = 0,25, oben bei v = 1
+function bodyTex() {
+  return canvasTex(1024, 512, (g, w, h) => {
     g.fillStyle = CO; g.fillRect(0, 0, w, h);
-    const gr = g.createLinearGradient(0, h * 0.62, 0, h); gr.addColorStop(0, 'rgba(251,243,230,0)'); gr.addColorStop(0.35, CW); gr.addColorStop(1, CW); g.fillStyle = gr; g.fillRect(0, 0, w, h);
-    g.fillStyle = '#d9843f';
-    for (let i = 0; i < 14; i++) { const x = (i + 0.5) * w / 14; g.beginPath(); g.moveTo(x - 7, 0); g.quadraticCurveTo(x + 9, h * 0.25, x - 3, h * 0.55); g.lineTo(x + 5, h * 0.55); g.quadraticCurveTo(x + 17, h * 0.25, x + 7, 0); g.closePath(); g.fill(); }
+    // Bauch weiß (unten), Brust weiß (vorne unten)
+    const gr = g.createLinearGradient(0, h * 0.6, 0, h); gr.addColorStop(0, 'rgba(251,243,230,0)'); gr.addColorStop(0.4, CW); gr.addColorStop(1, CW); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    g.fillStyle = CW; g.beginPath(); g.ellipse(w * 0.25, h * 0.66, w * 0.07, h * 0.22, 0, 0, 7); g.fill();
+    // Tigerstreifen: quer über den Rücken (ringsum, aber nicht auf Brust/Bauch)
+    g.fillStyle = CS;
+    for (let i = 0; i < 22; i++) { const x = (i + 0.5) * w / 22; if (Math.abs(x - w * 0.25) < w * 0.07) continue;
+      g.beginPath(); g.moveTo(x - 9, 0); g.bezierCurveTo(x + 14, h * 0.18, x - 10, h * 0.36, x + 4, h * 0.56); g.lineTo(x + 11, h * 0.53); g.bezierCurveTo(x - 2, h * 0.36, x + 22, h * 0.18, x + 6, 0); g.closePath(); g.fill(); }
+    g.fillStyle = '#c8722f'; g.fillRect(0, 0, w, h * 0.06);   // dunkler Rückenstreifen
   });
 }
+function headTex() {
+  return canvasTex(1024, 512, (g, w, h) => {
+    g.fillStyle = CO; g.fillRect(0, 0, w, h);
+    const cx = w * 0.25;
+    // Schnauze + Kinn weiß
+    g.fillStyle = CW;
+    g.beginPath(); g.ellipse(cx, h * 0.66, w * 0.06, h * 0.12, 0, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(cx - w * 0.032, h * 0.6, w * 0.04, h * 0.075, 0.3, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(cx + w * 0.032, h * 0.6, w * 0.04, h * 0.075, -0.3, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(cx, h * 0.8, w * 0.045, h * 0.12, 0, 0, 7); g.fill();
+    // Mund (ω) unter der Nase
+    g.strokeStyle = '#8a4a2a'; g.lineWidth = 5; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(cx, h * 0.6); g.lineTo(cx, h * 0.645); g.stroke();
+    g.beginPath(); g.arc(cx - 12, h * 0.645, 12, 0, Math.PI); g.stroke(); g.beginPath(); g.arc(cx + 12, h * 0.645, 12, 0, Math.PI); g.stroke();
+    // "M" auf der Stirn + Streifen über den Kopf
+    g.fillStyle = CS;
+    for (const dx of [-36, -12, 12, 36]) { g.beginPath(); g.ellipse(cx + dx, h * 0.24 + Math.abs(dx) * 0.25, 7, h * 0.12, dx * 0.006, 0, 7); g.fill(); }
+    for (const s of [-1, 1]) for (let k = 0; k < 3; k++) { g.beginPath(); g.ellipse(cx + s * (w * 0.11 + k * 22), h * (0.5 + k * 0.03), 26, 6, s * 0.3, 0, 7); g.fill(); }  // Wangenstreifen
+    for (let i = 0; i < 9; i++) { const x = cx + w * 0.5 + (i - 4) * 34; g.beginPath(); g.ellipse(((x % w) + w) % w, h * 0.3, 9, h * 0.2, 0, 0, 7); g.fill(); } // Hinterkopf
+  });
+}
+const ringTex = (dark) => canvasTex(64, 64, (g, w, h) => { g.fillStyle = dark ? CS : CO; g.fillRect(0, 0, w, h); });
 export function makeCat() {
   const root = new THREE.Group(), G = { group: 'cat' };
   root.rotation.order = 'YXZ';
-  const fur = new THREE.MeshLambertMaterial({ color: '#ffffff', map: furTex() }), orange = mat(CO), white = mat(CW), dark = mat('#d9843f');
-  // Hüfte = Drehpunkt für Sitzen/Aufrichten
+  const fur = new THREE.MeshLambertMaterial({ color: '#ffffff', map: bodyTex() }), headM = new THREE.MeshLambertMaterial({ color: '#ffffff', map: headTex() });
+  const orange = mat(CO), white = mat(CW), dark = mat(CS);
   const hip = new THREE.Group(); hip.position.set(0, 0.17, -0.12); root.add(hip);
   const body = new THREE.Group(); hip.add(body);
-  add(body, new THREE.SphereGeometry(1, 28, 20), fur, [0, 0.03, 0.13], 0, [0.09, 0.09, 0.2], G);
-  add(body, new THREE.SphereGeometry(1, 20, 14), white, [0, 0.01, 0.28], 0, [0.07, 0.08, 0.06], G);          // Brust
-  const head = new THREE.Group(); head.position.set(0, 0.12, 0.33); body.add(head);
-  add(head, new THREE.SphereGeometry(1, 26, 20), orange, [0, 0, 0], 0, [0.085, 0.075, 0.075], G);
-  add(head, new THREE.SphereGeometry(1, 16, 12), white, [0, -0.028, 0.052], 0, [0.042, 0.03, 0.03], G);       // Schnauze
-  for (const s of [-1, 1]) add(head, new THREE.SphereGeometry(1, 14, 10), white, [s * 0.042, -0.03, 0.04], 0, [0.03, 0.026, 0.03], G); // Backen
-  add(head, new THREE.SphereGeometry(0.011, 10, 8), mat('#e88a96'), [0, -0.012, 0.08], 0, [1.2, 0.8, 0.8], G); // Nase
-  for (let k = 0; k < 3; k++) add(head, box(0.008, 0.03, 0.01), dark, [(k - 1) * 0.02, 0.06, 0.035], [0.5, 0, (k - 1) * 0.3], 1, G); // Stirnstreifen
+  // Rumpf: ein langes Ellipsoid, vorne etwas höher (Brust)
+  add(body, new THREE.SphereGeometry(1, 32, 22), fur, [0, 0.035, 0.12], [-0.06, 0, 0], [0.078, 0.085, 0.2], G);
+  // Hals
+  add(body, new THREE.SphereGeometry(1, 20, 14), orange, [0, 0.085, 0.27], [0.6, 0, 0], [0.05, 0.065, 0.055], G);
+  const head = new THREE.Group(); head.position.set(0, 0.13, 0.33); body.add(head);
+  add(head, new THREE.SphereGeometry(1, 32, 24), headM, [0, 0, 0], 0, [0.068, 0.06, 0.064], G);
+  add(head, new THREE.SphereGeometry(0.009, 12, 8), mat('#e88a96'), [0, -0.012, 0.064], 0, [1.25, 0.7, 0.7], G);   // Nase
   const eyes = [];
   for (const s of [-1, 1]) {
-    const e = new THREE.Group(); e.position.set(s * 0.034, 0.012, 0.062); head.add(e);
-    add(e, new THREE.SphereGeometry(0.019, 14, 10), mat('#9fd36a'), [0, 0, 0], 0, [1, 1.1, 0.5], G);
-    add(e, new THREE.SphereGeometry(0.01, 10, 8), mat('#1f1c22'), [0, 0, 0.007], 0, [0.6, 1.5, 0.5], G);
-    add(e, new THREE.SphereGeometry(0.0045, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffffff' }), [s * 0.004, 0.007, 0.012], 0, 1, { ...G, cast: false });
+    const e = new THREE.Group(); e.position.set(s * 0.028, 0.01, 0.052); e.rotation.set(0, s * 0.35, s * -0.12); head.add(e);
+    add(e, new THREE.SphereGeometry(0.0155, 16, 12), mat('#a6d46a'), [0, 0, 0], 0, [1.25, 0.95, 0.45], G);
+    add(e, new THREE.SphereGeometry(0.01, 10, 8), mat('#1f1c22'), [0, 0, 0.004], 0, [0.32, 1.35, 0.5], G);
+    add(e, new THREE.SphereGeometry(0.0035, 8, 6), new THREE.MeshBasicMaterial({ color: '#ffffff' }), [s * 0.004, 0.005, 0.008], 0, 1, { ...G, cast: false });
     eyes.push(e);
   }
   const ears = [];
   for (const s of [-1, 1]) {
-    const e = new THREE.Group(); e.position.set(s * 0.045, 0.055, -0.005); e.rotation.z = -s * 0.25; head.add(e);
-    add(e, new THREE.ConeGeometry(0.03, 0.06, 4), orange, [0, 0.025, 0], [0, Math.PI / 4, 0], [1, 1, 0.55], G);
-    add(e, new THREE.ConeGeometry(0.018, 0.04, 4), mat('#f4c0bc'), [0, 0.02, 0.008], [0, Math.PI / 4, 0], [1, 1, 0.4], G);
+    const e = new THREE.Group(); e.position.set(s * 0.04, 0.045, -0.008); e.rotation.z = -s * 0.32; head.add(e);
+    add(e, new THREE.ConeGeometry(0.03, 0.062, 3), orange, [0, 0.028, 0], [0, s * 0.35, 0], [1, 1, 0.55], G);
+    add(e, new THREE.ConeGeometry(0.019, 0.042, 3), mat('#f2b8b0'), [0, 0.022, 0.006], [0, s * 0.35, 0], [1, 1, 0.35], G);
     ears.push(e);
   }
-  // Schwanz: Kette aus Segmenten
+  // Schnurrhaare (ohne Outline-Pass)
+  const wm = new THREE.MeshBasicMaterial({ color: '#ffffff' });
+  for (const s of [-1, 1]) for (let k = 0; k < 3; k++) {
+    const w = add(head, new THREE.CylinderGeometry(0.0012, 0.0008, 0.07, 4), wm, [s * 0.045, -0.018 + k * 0.006, 0.05], [0, 0, s * (Math.PI / 2 - 0.12 + k * 0.12)], 1, { cast: false, receive: false, noPass: true });
+    w.position.x = s * 0.06;
+  }
+  // Schwanz: 11 Segmente, geringelt, Spitze dunkel
   const tail = []; let par = new THREE.Group(); par.position.set(0, 0.05, -0.06); body.add(par); const tailRoot = par;
-  for (let k = 0; k < 8; k++) { const seg = new THREE.Group(); seg.position.set(0, 0, k ? -0.04 : 0); par.add(seg);
-    add(seg, new THREE.CylinderGeometry(0.019 - k * 0.0008, 0.02 - k * 0.0008, 0.046, 10), k > 5 ? dark : orange, [0, 0, -0.02], [Math.PI / 2, 0, 0], 1, G);
-    add(seg, new THREE.SphereGeometry(0.0195 - k * 0.0008, 10, 8), k > 5 ? dark : orange, [0, 0, -0.04], 0, 1, G);
+  for (let k = 0; k < 11; k++) { const seg = new THREE.Group(); seg.position.set(0, 0, k ? -0.034 : 0); par.add(seg);
+    const r = 0.0165 - k * 0.0006, m = k % 2 || k > 8 ? dark : orange;
+    add(seg, new THREE.CylinderGeometry(r, r + 0.0006, 0.036, 10), m, [0, 0, -0.017], [Math.PI / 2, 0, 0], 1, G);
+    add(seg, new THREE.SphereGeometry(r, 10, 8), m, [0, 0, -0.034], 0, 1, G);
     tail.push(seg); par = seg; }
-  // Beine: vorne am Körper (Schulter), hinten an der Hüfte
-  const mkLeg = (parent, x, y, z, len) => { const l = new THREE.Group(); l.position.set(x, y, z); parent.add(l);
-    const seg = add(l, new THREE.CylinderGeometry(0.022, 0.02, len, 10).translate(0, -len / 2, 0), orange, [0, 0, 0], 0, 1, G);
-    const paw = add(l, new THREE.SphereGeometry(1, 12, 8), white, [0, -len, 0.012], 0, [0.025, 0.017, 0.034], G);
-    l.userData = { seg, paw, len }; return l; };
-  const front = [-1, 1].map(s => mkLeg(body, s * 0.045, 0.0, 0.25, 0.17));
-  const hind = [-1, 1].map(s => mkLeg(hip, s * 0.05, 0.0, 0.0, 0.16));
-  hind.forEach(l => add(l, new THREE.SphereGeometry(1, 14, 10), fur, [0, -0.03, 0.02], 0, [0.04, 0.07, 0.07], G));   // Oberschenkel
+  // Vorderbeine: kräftiger Oberarm, schlanker Unterarm, Pfote
+  const mkFront = (x) => { const l = new THREE.Group(); l.position.set(x, 0.0, 0.25); body.add(l);
+    add(l, new THREE.SphereGeometry(1, 14, 10), orange, [0, -0.03, 0], 0, [0.03, 0.06, 0.04], G);
+    add(l, new THREE.CylinderGeometry(0.02, 0.017, 0.17, 12).translate(0, -0.085, 0), orange, [0, 0, 0], 0, 1, G);
+    add(l, new THREE.SphereGeometry(1, 12, 8), white, [0, -0.17, 0.01], 0, [0.022, 0.014, 0.03], G);
+    l.userData = { len: 0.17 }; return l; };
+  const front = [-1, 1].map(s => mkFront(s * 0.042));
+  // Hinterbeine: Oberschenkel (dick) → Knie, Unterschenkel nach hinten → Sprunggelenk, Mittelfuß nach vorne
+  const mkHind = (x) => { const l = new THREE.Group(); l.position.set(x, 0, 0); hip.add(l);
+    add(l, new THREE.SphereGeometry(1, 16, 12), fur, [0, -0.025, 0.02], 0, [0.042, 0.07, 0.068], G);
+    const shin = new THREE.Group(); shin.position.set(0, -0.06, 0.03); l.add(shin);
+    add(shin, new THREE.CylinderGeometry(0.019, 0.015, 0.075, 10).translate(0, -0.0375, 0), orange, [0, 0, 0], 0, 1, G);
+    const hock = new THREE.Group(); hock.position.set(0, -0.075, 0); shin.add(hock);
+    add(hock, new THREE.CylinderGeometry(0.014, 0.014, 0.05, 10).translate(0, -0.025, 0), orange, [0, 0, 0], 0, 1, G);
+    add(hock, new THREE.SphereGeometry(1, 12, 8), white, [0, -0.05, 0.012], 0, [0.021, 0.013, 0.03], G);
+    l.userData = { shin, hock }; return l; };
+  const hind = [-1, 1].map(s => mkHind(s * 0.048));
   root.userData = { hip, body, head, eyes, ears, tail, tailRoot, front, hind };
   return root;
 }
@@ -405,44 +484,43 @@ export function poseCat(C, p) {
   const amp = p.amp || 0, ph = p.walk || 0;
   C.position.set(p.x, p.y || 0, p.z);
   C.rotation.set(-hang * 1.5 + (p.pitch || 0), p.rot || 0, 0);
-  // Hüfte / Körper
-  const hipY = 0.17 - 0.095 * sit - 0.025 * up - 0.11 * lie - 0.05 * crouch + Math.abs(Math.sin(ph)) * 0.012 * amp * (1 + run);
-  u.hip.position.set(0, hipY, -0.12 - 0.03 * sit);
+  const hipY = 0.165 - 0.1 * sit - 0.02 * up - 0.11 * lie - 0.05 * crouch + Math.abs(Math.sin(ph)) * 0.01 * amp * (1 + run);
+  u.hip.position.set(0, hipY, -0.12 - 0.02 * sit);
   const bodyPitch = -0.8 * sit - 1.2 * up + 0.08 * crouch + Math.sin(ph * 2) * 0.03 * amp * run;
-  u.body.rotation.set(bodyPitch, 0, Math.sin(ph) * 0.04 * amp);
-  u.body.scale.set(1 + 0.15 * lie + 0.08 * sit, 1 - 0.15 * lie, 1 - 0.18 * lie - 0.14 * sit + 0.08 * run * amp);
-  // Kopf
-  u.head.rotation.set((p.head || 0) - bodyPitch * (1 - 0.3 * up) * 0.85 + 0.35 * lie, (p.look || 0) + 0.5 * lie, 0.25 * lie);
-  // Augen
+  u.body.rotation.set(bodyPitch, 0, Math.sin(ph) * 0.03 * amp);
+  u.body.scale.set(1 + 0.15 * lie, 1 - 0.15 * lie, 1 - 0.18 * lie - 0.1 * sit + 0.06 * run * amp);
+  u.head.rotation.set((p.head || 0) - bodyPitch * (1 - 0.3 * up) * 0.85 + 0.35 * lie + 0.25 * hang, (p.look || 0) + 0.5 * lie, 0.25 * lie);
   const ez = Math.max(p.eyes || 0, lie > 0.5 && p.sleep ? 1 : 0);
   u.eyes.forEach(e => e.scale.set(1, Math.max(0.08, 1 - 0.92 * ez), 1));
-  u.ears.forEach((e, i) => { const s = i ? 1 : -1; e.rotation.x = (p.earsBack || 0) * -0.8 + Math.sin(tf * 3 + i) * 0.03; e.rotation.z = -s * (0.25 + 0.4 * (p.earsBack || 0)); });
-  // Vorderbeine (im Körper-Rahmen): beim Sitzen senkrecht zum Boden, beim Aufrichten nach vorne an die Fläche
-  const shoulderY = hipY + Math.sin(-bodyPitch) * 0.25 * (1 - 0.14 * sit);
+  u.ears.forEach((e, i) => { const s = i ? 1 : -1; e.rotation.x = (p.earsBack || 0) * -0.8 + Math.sin(tf * 3 + i) * 0.03; e.rotation.z = -s * (0.32 + 0.4 * (p.earsBack || 0)); });
+  // Vorderbeine
+  const shoulderY = hipY + Math.sin(-bodyPitch) * 0.25 * (1 - 0.1 * sit);
   u.front.forEach((l, i) => {
     const s = i ? 1 : -1, sw = Math.sin(ph + (i ? Math.PI : 0)) * (0.45 + 0.35 * run) * amp;
     let rx = -bodyPitch + sw, scl = 1;
-    if (sit > 0 || crouch > 0) { const need = Math.max(0.08, shoulderY) / l.userData.len; scl = 1 + (Math.min(1.5, need) - 1) * Math.max(sit, crouch); }
-    if (up > 0) { rx = rx * (1 - up) + up * (-0.15 - 1.25 * (p.scratch ? (0.5 + 0.5 * Math.sin(tf * 14 + i * Math.PI)) * 0.35 + 0.65 : 1)); }
+    if (sit > 0 || crouch > 0) { const need = Math.max(0.08, shoulderY) / l.userData.len; scl = 1 + (Math.min(1.45, need) - 1) * Math.max(sit, crouch); }
+    if (up > 0) rx = rx * (1 - up) + up * (-0.15 - 1.25 * (p.scratch ? (0.5 + 0.5 * Math.sin(tf * 14 + i * Math.PI)) * 0.35 + 0.65 : 1));
     if (p.paw && i === 1) rx = rx * (1 - p.paw) + p.paw * (-1.6 + Math.sin(tf * 9) * 0.25);
-    if (hang) rx = rx * (1 - hang) + hang * (-2.6 + s * 0.15);
+    if (hang) rx = rx * (1 - hang) + hang * (-0.75 + s * 0.08 + Math.sin(tf * 2 + i) * 0.05);
     if (lie) { rx = rx * (1 - lie) + lie * -1.45; scl = scl * (1 - lie) + lie * 0.75; }
-    l.rotation.set(rx, 0, s * 0.05 * hang);
+    l.rotation.set(rx, 0, s * 0.06 * hang);
     l.scale.set(1, scl, 1);
   });
+  // Hinterbeine: Stehen = Knie nach vorne, Sprunggelenk nach hinten; Sitzen = alles zusammengefaltet
   u.hind.forEach((l, i) => {
-    const s = i ? 1 : -1, sw = Math.sin(ph + (i ? 0 : Math.PI)) * (0.45 + 0.35 * run) * amp;
-    let rx = sw;
-    rx += sit * 1.45 + crouch * 0.6;
-    if (lie) rx = rx * (1 - lie) + lie * 1.5;
-    if (hang) rx = rx * (1 - hang) + hang * (0.25 + s * 0.05);
-    l.rotation.set(rx, 0, 0); l.scale.set(1, 1 - 0.45 * sit - 0.25 * lie, 1); l.children[2].scale.set(0.04 * (1 + 0.35 * sit), 0.07 * (1 + 0.25 * sit), 0.07 * (1 + 0.35 * sit));
+    const s = i ? 1 : -1, sw = Math.sin(ph + (i ? 0 : Math.PI)) * (0.4 + 0.35 * run) * amp;
+    let thigh = sw + 0.1, shin = 0.55, hock = -0.6;
+    const fold = Math.max(sit, lie);
+    thigh = thigh * (1 - fold) + fold * -0.9; shin = shin * (1 - fold) + fold * 2.2; hock = hock * (1 - fold) + fold * -1.3;
+    thigh += crouch * -0.3; shin += crouch * 0.6; hock -= crouch * 0.3;
+    if (up) { thigh = thigh * (1 - up) + up * 0.9; }
+    if (hang) { thigh = thigh * (1 - hang) + hang * 0.35; shin = shin * (1 - hang) + hang * 0.6; hock = hock * (1 - hang) + hang * -0.4; }
+    l.rotation.set(thigh, 0, 0); l.userData.shin.rotation.x = shin; l.userData.hock.rotation.x = hock;
   });
-  // Schwanz
   const tu = p.tailUp ?? 0.6, wrap = Math.max(p.tailWrap || 0, lie);
-  u.tailRoot.rotation.set(0.4 + tu * 0.9 - 0.4 * wrap - 0.6 * hang - up * 0.3, 0, 0);
-  u.tail.forEach((sg, k) => { if (!k) return; const sway = Math.sin(tf * 2.2 - k * 0.6) * 0.12 * (1 - wrap);
-    sg.rotation.set(-tu * 0.12 + (k > 4 ? -tu * 0.25 : 0) + (1 - tu) * 0.04, sway + wrap * 0.42, 0); });
+  u.tailRoot.rotation.set(0.4 + tu * 0.9 - 0.4 * wrap - 0.9 * hang - up * 0.3, 0, 0);
+  u.tail.forEach((sg, k) => { if (!k) return; const sway = Math.sin(tf * 2.2 - k * 0.6) * 0.1 * (1 - wrap);
+    sg.rotation.set(-tu * 0.08 + (k > 6 ? -tu * 0.2 : 0) + (1 - tu) * 0.03 + hang * 0.04, sway + wrap * 0.34, 0); });
 }
 
 // merge static meshes per (material, merge key)

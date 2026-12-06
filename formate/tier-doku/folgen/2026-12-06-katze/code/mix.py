@@ -18,25 +18,22 @@ sfx = lambda n: os.path.join(A, 'sfx', n + '.mp3')
 # Bau-Fortschritt in Schnitt-Zeit (wie U() in der Timeline): Teil i von n zwischen a und b
 def U(a, b, u): return N(a) + u * (N(b) - N(a))
 
-scene_cuts = [4.76, 15.85, 20.62, 32.5, 48.26, 54.9, 63.2, 76.79, 87.62, 98.56]
-shots = [('klick', 0.08, 0.25), ('miau', 0.55, 0.32)]
-shots += [('holz', 7.0 + k * 0.4 + 0.2, 0.3) for k in range(5)] + [('holz', 10.05, 0.32)]
-shots += [('klick', None, 0.16, U(11.5, 13.65, k / 18 / 1.05)) for k in range(0, 18, 3)] + [('pop', 13.75, 0.3)]
-shots += [('pop', 22.65, 0.32)] + [('holz', None, 0.2, U(23.55, 24.8, k / 18 / 1.1)) for k in range(0, 18, 3)]
-shots += [('holz', 25.3 + k * 0.28, 0.28) for k in range(3)] + [('pop', 26.05, 0.28)]
-shots += [('schieben', None, 0.22, U(30.7, 32.3, k / 5)) for k in range(5)]
-shots += [('pop', 42.85, 0.3), ('klick', 43.85, 0.3)] + [('pop', 44.7 + k * 0.4, 0.3) for k in range(3)] + [('schluck', 47.0, 0.45)]
-shots += [('boing', 50.75, 0.22)]
-shots += [('holz', 57.1, 0.3)] + [('pop', 58.2 + k * 0.22, 0.26) for k in range(7)]
-shots += [('klick', 66.35, 0.3), ('klick', 69.55, 0.3)]
-shots += [('holz', 71.05 + k * 0.11, 0.2) for k in range(0, 8, 2)] + [('schieben', 72.3 + k * 0.3, 0.22) for k in range(4)] + [('pop', 74.15, 0.3)]
-shots += [('holz', 79.9, 0.35), ('pop', 80.35, 0.25), ('pop', 80.45, 0.3), ('pop', 81.25, 0.3), ('pop', 81.9, 0.3), ('pop', 82.5, 0.3), ('kaching', 83.15, 0.18)]
-shots += [('schieben', 93.95, 0.3), ('schieben', 94.55, 0.25), ('pop', 95.8, 0.3), ('klick', 96.2, 0.3), ('laub', 96.4, 0.25)]
-shots += [('pop', 100.75, 0.4)]
-shots += [('whoosh', c - 0.1, 0.16) for c in scene_cuts]
+# Nils (06.12.): nur noch Plopp, wenn etwas gebaut wird oder aufploppt – sonst keine SFX (kein Miau, Kratzen, Holz, Klick, Wasser, Whoosh)
+P = 0.3
+shots = [('pop', 0.12, 0.22)]                                                           # Tür der Box klappt auf
+shots += [('pop', 7.0 + k * 0.4 + 0.15, P) for k in range(5)] + [('pop', 10.0, P)]    # Wandbretter
+shots += [('pop', None, 0.24, U(11.5, 13.65, k / 18 / 1.05)) for k in range(0, 18, 4)] + [('pop', 13.7, P)]   # Brücke
+shots += [('pop', 22.7, P)] + [('pop', None, 0.24, U(23.55, 24.8, k / 18 / 1.1)) for k in range(0, 18, 4)]
+shots += [('pop', 25.3 + k * 0.28, P) for k in range(3)] + [('pop', 26.05, 0.26)]     # Kratzbaum
+shots += [('pop', None, 0.24, U(30.7, 32.3, k / 4)) for k in range(4)]                # Sisal
+shots += [('pop', 42.85, P), ('pop', 43.85, P)] + [('pop', 44.7 + k * 0.4, P) for k in range(3)]   # Brunnen
+shots += [('pop', 57.1, P)] + [('pop', 58.2 + k * 0.22, 0.26) for k in range(7)]      # Fummelbrett
+shots += [('pop', 71.05 + k * 0.22, 0.24) for k in range(4)] + [('pop', 72.3 + k * 0.3, 0.24) for k in range(4)] + [('pop', 74.15, P)]   # Balkon
+shots += [('pop', 79.75, P), ('pop', 80.45, P), ('pop', 81.25, P), ('pop', 81.9, P), ('pop', 82.5, P), ('pop', 83.15, 0.26)]   # Bett
+shots += [('pop', 95.8, P), ('pop', 96.15, 0.26), ('pop', 96.6, 0.24)]               # Klo: Deckel, Tür, Streu
+shots += [('pop', 100.75, 0.38)]                                                        # zweites Klo
 shots = [(s[0], N(s[1]) if s[1] is not None else s[3], s[2]) for s in shots]
-beds = [('kratzen', 16.4, 20.6, 0.22), ('kratzen', 28.6, 32.45, 0.2), ('wasser', 44.9, 48.25, 0.14), ('grillen', 48.26, 54.9, 0.12),
-        ('knabbern', 60.2, 61.7, 0.2), ('voegel', 63.2, 69.0, 0.1), ('voegel', 70.5, 76.79, 0.06)]
+beds = []
 beds = [(n, N(a), N(b) if b < OLD_DUR else DUR, g) for n, a, b, g in beds]
 
 MUSIC = os.environ.get('MUSIC', os.path.join(A, 'musik.mp3')); MVOL = os.environ.get('MVOL', '1.0')

@@ -22,7 +22,10 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 ## Nils’ Feedback
 - 05.12.: Pinguin (v2, Riesen-Iglu) auf „stopp“ – bleibt Reserve und wird nur hochgeladen, wenn der Elefant gut läuft. Nicht eingeplant (Upload-Lauf 05.12. 18:10).
 
+- 06.12. (Chat, Katze v1): Flackern an mehreren Stellen (Box am Anfang, Fenster, Netz); Katze sah nicht wie eine Katze aus; Transportbox muss innen hohl sein (Katze kam „aus einer Fläche“); Katze hing nicht an der Gardine, sondern davor in der Luft; Zimmer ohne Decke wirkt unrealistisch → Decke zeigen. **Soundeffekte: nur noch Plopp, wenn etwas gebaut wird/aufploppt – alle anderen SFX (Miau, Kratzen, Holz, Klick, Wasser, Whoosh …) weglassen.** → v2 im Chat umgesetzt.
+
 ## Skill-Vorschläge (noch nicht gespeichert)
 - tier-doku-video: Abspann nicht mehr 1,5–2 s stehen lassen – Video endet ≤ 0,3 s nach dem letzten Wort (CLAUDE.md-Regel 05.12.), Musik nur in den letzten 0,3 s ausblenden. In der Timeline DURATION = letztes Wort + 0,3.
 - tier-doku-skript: Regel „ab 30.11. nur verrückte Tiere“ zurücknehmen → Standard wieder normale Haus-/Gartentiere (Stil Folgen 01–05), verrückte Tiere nur gelegentlich als Test. Bauten pro Folge dürfen trotzdem sauber animiert bleiben.
+- tier-doku-video (06.12., Nils): SFX nur noch „pop“ auf Bau-/Aufplopp-Momente, keine anderen Effekte. Flacker-Check per Skript (zeitliche Ausreißer-Pixel je Sekunde, `flick2.py` im Katze-Ordner) statt nur Helligkeits-Check; feine Muster (Netze, Gitter, Streifen-Texturen) grob halten, nichts bündig/koplanar (auch Fensterbank ↔ Fensterloch), Bau-Teile erst ab Skalierung 0,03 zeigen. Innenräume mit Decke + vollen Wänden, wenn die Kamera im Raum ist (Puppenhaus-Schnitt nur für Totalen von oben). Behälter, aus denen Tiere kommen, immer hohl bauen.
 - tier-doku-video: Fahrzeuge nie mit aufgemaltem Gesicht/sichtbarem Fahrer, Scheiben spiegelnd. Große Abschluss-Bauten nicht wiederholen (Straßenhalle gab es schon beim Elefanten).
