@@ -17,9 +17,10 @@
    "id": "2026-12-06-ronblox-meine-schule-wueste",
    "format": "Meine Schule (Ronblox)",
    "titel": "Meine Schule liegt in einer Wüste, in der sich der Sand nachts bewegt",
-   "dauer": "77 s",
+   "dauer": "78 s",
    "was_neu": [
-    "v2 nach deinem Feedback (Chat 06.12.): normale Adam-Stimme ohne Pitch (wie See/Nebelwald), neu von ElevenLabs gesprochen",
+    "v3 (Chat 06.12.): Stimme richtig geschnitten – in v2 lag beim Pausen-Kürzen die Pausenliste der alten Aufnahme, dadurch wurden Stücke mitten aus Wörtern entfernt (abgehackt). Jetzt sauber, nur echte Pausen gekürzt",
+    "Normale Adam-Stimme ohne Pitch (wie See/Nebelwald), neuer erster Satz „… in der sich der Sand nachts bewegt.“",
     "Erster Satz verständlicher: „Meine Schule liegt in einer Wüste, in der sich der Sand nachts bewegt.“ – passend dazu „In der Nacht hat sich der Sand bewegt.“",
     "Treppe neu: echte Außentreppe mit Stufen, Wangen und Geländer, das Kind hockt sichtbar darunter",
     "Bus innen richtig gebaut (Boden, Wände, Sitzreihen, Glas) – das Kind sitzt am Fenster statt aus einer Fläche zu ragen",
@@ -30,8 +31,7 @@
     "Musik wie entschieden: eine Version, Musik-Spur −26 LUFS (gemessen), 10 dB unter der Stimme + Ducken"
    ],
    "pruefung": [
-    "v2 Durchgang 1: MP4-Kontaktblatt (1 Bild/s) + Treppe/Bus einzeln geprüft; Satzanfänge gegen die neue Stimme nachgezogen (37 Sätze um 0,04–0,2 s korrigiert)",
-    "v2 Durchgang 2: 0 Schwarz-/Flackerbilder, −14,1 LUFS / TP −0,9 dBFS, kein Clipping, Stimme −15,8 / Musik −26 LUFS, Ende 0,25 s nach dem letzten Wort, 76,5 s, 66 MB",
+    "v3: neue Pflichtprüfung check_cut.py bestanden (Pausenliste gehört zur Aufnahme, Sprechdauer vollständig erhalten); nur noch 10 Pausen > 0,12 s (v2: 46, bis 0,44 s); alle Satzanfänge ohne Korrektur synchron; komplett neu gerendert; Kontaktblatt 1 Bild/s ok, 0 Schwarz-/Flackerbilder; −14,1 LUFS / TP −0,9 dBFS, kein Clipping; Ende 0,27 s nach dem letzten Wort; 77,9 s, 67 MB",
     "Durchgang 1: 66 Einstellungen in 4 Runden + MP4-Kontaktblatt (1 Bild/s); 9 Kamera-Fehler behoben (u. a. Kameras in der Schule, Kaya von hinten, Kaya im Sand versunken), unsichtbare Fußspur neu gebaut, zu schneller Schwenk + Fahrt neu gerendert, Ende von 0,37 auf 0,24 s gekürzt",
     "Durchgang 2: Standbilder Hook/Mitte/Ende angesehen, Satzanfänge ±0,06 s synchron, keine Schwarz-/Flackerbilder, −14,1 LUFS / TP −0,9 dBFS, kein Clipping, Stimme −16 / Musik −26 LUFS",
     "Bekannt: Sport-Rutschen wirkt etwas steif"
@@ -44,7 +44,8 @@
     "youtube_titel": "Meine Schule liegt in einer Wüste, in der sich der Sand nachts bewegt 🏜️ #roblox #shorts",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-06-ronblox-meine-schule-wueste.mp4"
    },
-   "ordner": "formate/meine-schule/folgen/2026-12-06-wueste"
+   "ordner": "formate/meine-schule/folgen/2026-12-06-wueste",
+   "version": "v3 (06.12., im Chat)"
   }
  ]
 }

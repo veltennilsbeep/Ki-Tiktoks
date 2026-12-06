@@ -17,3 +17,9 @@ Bekannt, nicht behoben: Rutsch-Einstellung (Sport) wirkt etwas steif (Figuren si
 Änderungen: neue Stimme (Adam normal, ohne Pitch), erster Satz und „In der Nacht hat sich der Sand bewegt.“, Außentreppe neu (Stufen + Setzstufen, schräge Unterseite, Wangen, Geländer, Pfeiler, Kram darunter, näher an der Wand), Bus hohl (Boden, Wände, 12 Sitze, Glas), Kind kniet am Busfenster.
 - **Durchgang 1:** Treppe/Bus als Einzelbilder geprüft (Kind sichtbar unter der Treppe, im Bus am Fenster). Satzanfänge: Scribe lag bei 37 Sätzen 0,04–0,2 s neben dem echten Einsatz → auf das Pausenende gesetzt, danach keine Abweichung über 0,08 s. Komplett neu gerendert (2.296 Bilder), MP4-Kontaktblatt 1 Bild/s angesehen.
 - **Durchgang 2:** 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Mix −14,1 LUFS / TP −0,9 dBFS, Spitze L/R 0,90/0,90, kein Sample > 0,999; Stimme −15,8 LUFS, Musik −26 LUFS; Sprachende 76,28 s, Video 76,53 s (0,25 s). 66 MB.
+
+## v3 (06.12. Chat – „Voice-over abgehakt“)
+Ursache: `plan/silence.txt` stammte noch von der alten Aufnahme (v1). `cut_voice.py` hat damit 59 Stücke an falschen Stellen herausgeschnitten (mitten in Wörtern), die echten Pausen der neuen Aufnahme blieben (46 Pausen > 0,12 s, bis 0,44 s).
+Behoben: Pausenliste frisch aus `voiceover_raw_v2.mp3`, neu geschnitten (77,8 s), neues Skript `wueste/check_cut.py` (bricht ab, wenn die Pausenliste nicht zur Aufnahme passt oder Sprache fehlt) – bestanden. Danach nur noch 10 Pausen > 0,12 s (max. 0,17 s), alle Satzanfänge ohne Korrektur synchron. Komplett neu gerendert.
+- **Durchgang 1:** Kontaktblatt 1 Bild/s, Treppe/Bus ok, keine Schwarz-/Flackerbilder.
+- **Durchgang 2:** −14,1 LUFS / TP −0,9 dBFS, kein Sample > 0,999, Sprachende 77,60 s, Video 77,87 s (0,27 s). 67 MB.

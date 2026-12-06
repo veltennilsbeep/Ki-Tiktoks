@@ -5,1834 +5,1834 @@
 {
 "text": "Meine Schule liegt in einer Wüste, in der sich der Sand nachts bewegt.",
 "start": 0.073,
-"end": 3.486,
+"end": 3.524,
 "words": [
 {
 "w": "Meine",
 "start": 0.073,
-"end": 0.444
+"end": 0.446
 },
 {
 "w": "Schule",
-"start": 0.444,
-"end": 0.816
+"start": 0.446,
+"end": 0.82
 },
 {
 "w": "liegt",
-"start": 0.816,
-"end": 1.001
+"start": 0.82,
+"end": 1.007
 },
 {
 "w": "in",
-"start": 1.001,
-"end": 1.151
+"start": 1.007,
+"end": 1.157
 },
 {
 "w": "einer",
-"start": 1.151,
-"end": 1.468
+"start": 1.157,
+"end": 1.476
 },
 {
 "w": "Wüste,",
-"start": 1.468,
-"end": 1.966
+"start": 1.476,
+"end": 1.977
 },
 {
 "w": "in",
-"start": 1.966,
-"end": 2.116
+"start": 1.977,
+"end": 2.127
 },
 {
 "w": "der",
-"start": 2.116,
-"end": 2.265
+"start": 2.127,
+"end": 2.278
 },
 {
 "w": "sich",
-"start": 2.265,
-"end": 2.469
+"start": 2.278,
+"end": 2.483
 },
 {
 "w": "der",
-"start": 2.469,
-"end": 2.637
+"start": 2.483,
+"end": 2.651
 },
 {
 "w": "Sand",
-"start": 2.637,
-"end": 2.812
+"start": 2.651,
+"end": 2.874
 },
 {
 "w": "nachts",
-"start": 2.812,
-"end": 2.97
+"start": 2.874,
+"end": 3.115
 },
 {
 "w": "bewegt.",
-"start": 2.97,
-"end": 3.486
+"start": 3.115,
+"end": 3.524
 }
 ]
 },
 {
 "text": "Jeden Morgen liegt eine neue Düne vor der Tür.",
-"start": 3.622,
-"end": 5.851,
+"start": 3.554,
+"end": 5.752,
 "words": [
 {
 "w": "Jeden",
-"start": 3.622,
-"end": 3.941
+"start": 3.554,
+"end": 3.896
 },
 {
 "w": "Morgen",
-"start": 3.941,
-"end": 4.26
+"start": 3.896,
+"end": 4.211
 },
 {
 "w": "liegt",
-"start": 4.26,
-"end": 4.438
+"start": 4.211,
+"end": 4.386
 },
 {
 "w": "eine",
-"start": 4.438,
-"end": 4.775
+"start": 4.386,
+"end": 4.719
 },
 {
 "w": "neue",
-"start": 4.775,
-"end": 4.97
+"start": 4.719,
+"end": 4.949
 },
 {
 "w": "Düne",
-"start": 4.97,
-"end": 5.142
+"start": 4.949,
+"end": 5.264
 },
 {
 "w": "vor",
-"start": 5.142,
-"end": 5.301
+"start": 5.264,
+"end": 5.421
 },
 {
 "w": "der",
-"start": 5.301,
-"end": 5.59
+"start": 5.421,
+"end": 5.671
 },
 {
 "w": "Tür.",
-"start": 5.59,
-"end": 5.851
+"start": 5.671,
+"end": 5.752
 }
 ]
 },
 {
 "text": "Herr Kaya, unser Hausmeister, schaufelt dann den Eingang frei.",
-"start": 5.881,
-"end": 8.967,
+"start": 5.782,
+"end": 8.751,
 "words": [
 {
 "w": "Herr",
-"start": 5.881,
-"end": 6.059
+"start": 5.782,
+"end": 5.968
 },
 {
 "w": "Kaya,",
-"start": 6.059,
-"end": 6.41
+"start": 5.968,
+"end": 6.31
 },
 {
 "w": "unser",
-"start": 6.41,
-"end": 6.778
+"start": 6.31,
+"end": 6.668
 },
 {
 "w": "Hausmeister,",
-"start": 6.778,
-"end": 7.478
+"start": 6.668,
+"end": 7.35
 },
 {
 "w": "schaufelt",
-"start": 7.478,
-"end": 7.908
+"start": 7.35,
+"end": 7.768
 },
 {
 "w": "dann",
-"start": 7.908,
-"end": 8.049
+"start": 7.768,
+"end": 7.959
 },
 {
 "w": "den",
-"start": 8.049,
-"end": 8.159
+"start": 7.959,
+"end": 8.138
 },
 {
 "w": "Eingang",
-"start": 8.159,
-"end": 8.506
+"start": 8.138,
+"end": 8.532
 },
 {
 "w": "frei.",
-"start": 8.506,
-"end": 8.967
+"start": 8.532,
+"end": 8.751
 }
 ]
 },
 {
 "text": "Sport heißt bei uns: Dünen runterrutschen.",
-"start": 9.05,
-"end": 11.056,
+"start": 8.781,
+"end": 10.923,
 "words": [
 {
 "w": "Sport",
-"start": 9.05,
-"end": 9.255
+"start": 8.781,
+"end": 9.099
 },
 {
 "w": "heißt",
-"start": 9.255,
-"end": 9.489
+"start": 9.099,
+"end": 9.346
 },
 {
 "w": "bei",
-"start": 9.489,
-"end": 9.646
+"start": 9.346,
+"end": 9.513
 },
 {
 "w": "uns:",
-"start": 9.646,
-"end": 9.976
+"start": 9.513,
+"end": 9.818
 },
 {
 "w": "Dünen",
-"start": 9.976,
-"end": 10.221
+"start": 9.818,
+"end": 10.19
 },
 {
 "w": "runterrutschen.",
-"start": 10.221,
-"end": 11.056
+"start": 10.19,
+"end": 10.923
 }
 ]
 },
 {
 "text": "Nach Hause finden wir nur an Laternen entlang.",
-"start": 11.086,
-"end": 13.106,
+"start": 10.953,
+"end": 12.937,
 "words": [
 {
 "w": "Nach",
-"start": 11.086,
-"end": 11.219
+"start": 10.953,
+"end": 11.109
 },
 {
 "w": "Hause",
-"start": 11.219,
-"end": 11.577
+"start": 11.109,
+"end": 11.462
 },
 {
 "w": "finden",
-"start": 11.577,
-"end": 11.823
+"start": 11.462,
+"end": 11.705
 },
 {
 "w": "wir",
-"start": 11.823,
-"end": 11.975
+"start": 11.705,
+"end": 11.855
 },
 {
 "w": "nur",
-"start": 11.975,
-"end": 12.145
+"start": 11.855,
+"end": 12.022
 },
 {
 "w": "an",
-"start": 12.145,
-"end": 12.273
+"start": 12.022,
+"end": 12.153
 },
 {
 "w": "Laternen",
-"start": 12.273,
-"end": 12.601
+"start": 12.153,
+"end": 12.618
 },
 {
 "w": "entlang.",
-"start": 12.601,
-"end": 13.106
+"start": 12.618,
+"end": 12.937
 }
 ]
 },
 {
 "text": "Doch letzten Dienstag haben wir in der Pause Verstecken gespielt.",
-"start": 13.136,
-"end": 15.63,
+"start": 12.967,
+"end": 15.631,
 "words": [
 {
 "w": "Doch",
-"start": 13.136,
-"end": 13.284
+"start": 12.967,
+"end": 13.127
 },
 {
 "w": "letzten",
-"start": 13.284,
-"end": 13.603
+"start": 13.127,
+"end": 13.453
 },
 {
 "w": "Dienstag",
-"start": 13.603,
-"end": 13.986
+"start": 13.453,
+"end": 13.841
 },
 {
 "w": "haben",
-"start": 13.986,
-"end": 14.244
+"start": 13.841,
+"end": 14.106
 },
 {
 "w": "wir",
-"start": 14.244,
-"end": 14.373
+"start": 14.106,
+"end": 14.239
 },
 {
 "w": "in",
-"start": 14.373,
-"end": 14.501
+"start": 14.239,
+"end": 14.372
 },
 {
 "w": "der",
-"start": 14.501,
-"end": 14.686
+"start": 14.372,
+"end": 14.56
 },
 {
 "w": "Pause",
-"start": 14.686,
-"end": 14.945
+"start": 14.56,
+"end": 14.825
 },
 {
 "w": "Verstecken",
-"start": 14.945,
-"end": 15.268
+"start": 14.825,
+"end": 15.297
 },
 {
 "w": "gespielt.",
-"start": 15.268,
-"end": 15.63
+"start": 15.297,
+"end": 15.631
 }
 ]
 },
 {
 "text": "Ich war dran.",
-"start": 15.66,
-"end": 16.35,
+"start": 15.661,
+"end": 16.184,
 "words": [
 {
 "w": "Ich",
-"start": 15.66,
-"end": 15.802
+"start": 15.661,
+"end": 15.848
 },
 {
 "w": "war",
-"start": 15.802,
-"end": 15.968
+"start": 15.848,
+"end": 15.99
 },
 {
 "w": "dran.",
-"start": 15.968,
-"end": 16.35
+"start": 15.99,
+"end": 16.184
 }
 ]
 },
 {
 "text": "Ich hab die Augen zugemacht und laut gezählt.",
-"start": 16.38,
-"end": 18.355,
+"start": 16.214,
+"end": 18.171,
 "words": [
 {
 "w": "Ich",
-"start": 16.38,
-"end": 16.517
+"start": 16.214,
+"end": 16.365
 },
 {
 "w": "hab",
-"start": 16.517,
-"end": 16.655
+"start": 16.365,
+"end": 16.501
 },
 {
 "w": "die",
-"start": 16.655,
-"end": 16.811
+"start": 16.501,
+"end": 16.656
 },
 {
 "w": "Augen",
-"start": 16.811,
-"end": 17.14
+"start": 16.656,
+"end": 16.982
 },
 {
 "w": "zugemacht",
-"start": 17.14,
-"end": 17.589
+"start": 16.982,
+"end": 17.427
 },
 {
 "w": "und",
-"start": 17.589,
-"end": 17.738
+"start": 17.427,
+"end": 17.581
 },
 {
 "w": "laut",
-"start": 17.738,
-"end": 17.852
+"start": 17.581,
+"end": 17.808
 },
 {
 "w": "gezählt.",
-"start": 17.852,
-"end": 18.355
+"start": 17.808,
+"end": 18.171
 }
 ]
 },
 {
 "text": "Bis zwanzig.",
-"start": 18.385,
-"end": 19.179,
+"start": 18.201,
+"end": 18.962,
 "words": [
 {
 "w": "Bis",
-"start": 18.385,
-"end": 18.538
+"start": 18.201,
+"end": 18.462
 },
 {
 "w": "zwanzig.",
-"start": 18.538,
-"end": 19.179
+"start": 18.462,
+"end": 18.962
 }
 ]
 },
 {
 "text": "Als ich sie aufgemacht hab, war der Schulhof leer.",
-"start": 19.209,
-"end": 21.232,
+"start": 18.992,
+"end": 20.969,
 "words": [
 {
 "w": "Als",
-"start": 19.209,
-"end": 19.35
+"start": 18.992,
+"end": 19.158
 },
 {
 "w": "ich",
-"start": 19.35,
-"end": 19.488
+"start": 19.158,
+"end": 19.295
 },
 {
 "w": "sie",
-"start": 19.488,
-"end": 19.624
+"start": 19.295,
+"end": 19.45
 },
 {
 "w": "aufgemacht",
-"start": 19.624,
-"end": 20.099
+"start": 19.45,
+"end": 19.916
 },
 {
 "w": "hab,",
-"start": 20.099,
-"end": 20.356
+"start": 19.916,
+"end": 20.115
 },
 {
 "w": "war",
-"start": 20.356,
-"end": 20.489
+"start": 20.115,
+"end": 20.246
 },
 {
 "w": "der",
-"start": 20.489,
-"end": 20.639
+"start": 20.246,
+"end": 20.401
 },
 {
 "w": "Schulhof",
-"start": 20.639,
-"end": 20.871
+"start": 20.401,
+"end": 20.784
 },
 {
 "w": "leer.",
-"start": 20.871,
-"end": 21.232
+"start": 20.784,
+"end": 20.969
 }
 ]
 },
 {
 "text": "Und hinter dem Zaun lag eine Düne, die vorher nicht da war.",
-"start": 21.262,
-"end": 23.787,
+"start": 20.999,
+"end": 23.566,
 "words": [
 {
 "w": "Und",
-"start": 21.262,
-"end": 21.396
+"start": 20.999,
+"end": 21.15
 },
 {
 "w": "hinter",
-"start": 21.396,
-"end": 21.682
+"start": 21.15,
+"end": 21.437
 },
 {
 "w": "dem",
-"start": 21.682,
-"end": 21.833
+"start": 21.437,
+"end": 21.59
 },
 {
 "w": "Zaun",
-"start": 21.833,
-"end": 22.058
+"start": 21.59,
+"end": 21.816
 },
 {
 "w": "lag",
-"start": 22.058,
-"end": 22.229
+"start": 21.816,
+"end": 21.987
 },
 {
 "w": "eine",
-"start": 22.229,
-"end": 22.532
+"start": 21.987,
+"end": 22.293
 },
 {
 "w": "Düne,",
-"start": 22.532,
-"end": 22.866
+"start": 22.293,
+"end": 22.63
 },
 {
 "w": "die",
-"start": 22.866,
-"end": 23.005
+"start": 22.63,
+"end": 22.77
 },
 {
 "w": "vorher",
-"start": 23.005,
-"end": 23.298
+"start": 22.77,
+"end": 23.064
 },
 {
 "w": "nicht",
-"start": 23.298,
-"end": 23.461
+"start": 23.064,
+"end": 23.229
 },
 {
 "w": "da",
-"start": 23.461,
-"end": 23.571
+"start": 23.229,
+"end": 23.49
 },
 {
 "w": "war.",
-"start": 23.571,
-"end": 23.787
+"start": 23.49,
+"end": 23.566
 }
 ]
 },
 {
 "text": "Herr Kaya ließ die Schaufel fallen.",
-"start": 23.817,
-"end": 25.046,
+"start": 23.596,
+"end": 24.951,
 "words": [
 {
 "w": "Herr",
-"start": 23.817,
-"end": 23.982
+"start": 23.596,
+"end": 23.778
 },
 {
 "w": "Kaya",
-"start": 23.982,
-"end": 24.21
+"start": 23.778,
+"end": 24.008
 },
 {
 "w": "ließ",
-"start": 24.21,
-"end": 24.38
+"start": 24.008,
+"end": 24.183
 },
 {
 "w": "die",
-"start": 24.38,
-"end": 24.495
+"start": 24.183,
+"end": 24.304
 },
 {
 "w": "Schaufel",
-"start": 24.495,
-"end": 24.856
+"start": 24.304,
+"end": 24.674
 },
 {
 "w": "fallen.",
-"start": 24.856,
-"end": 25.046
+"start": 24.674,
+"end": 24.951
 }
 ]
 },
 {
 "text": "Er packte meinen Arm.",
-"start": 25.248,
-"end": 26.195,
+"start": 24.981,
+"end": 25.886,
 "words": [
 {
 "w": "Er",
-"start": 25.248,
-"end": 25.474
+"start": 24.981,
+"end": 25.139
 },
 {
 "w": "packte",
-"start": 25.474,
-"end": 25.734
+"start": 25.139,
+"end": 25.417
 },
 {
 "w": "meinen",
-"start": 25.734,
-"end": 26.023
+"start": 25.417,
+"end": 25.732
 },
 {
 "w": "Arm.",
-"start": 26.023,
-"end": 26.195
+"start": 25.732,
+"end": 25.886
 }
 ]
 },
 {
 "text": "„Zähl niemals laut in der Wüste.“",
-"start": 26.225,
-"end": 27.912,
+"start": 25.916,
+"end": 27.616,
 "words": [
 {
 "w": "„Zähl",
-"start": 26.225,
-"end": 26.478
+"start": 25.916,
+"end": 26.209
 },
 {
 "w": "niemals",
-"start": 26.478,
-"end": 26.923
+"start": 26.209,
+"end": 26.64
 },
 {
 "w": "laut",
-"start": 26.923,
-"end": 27.165
+"start": 26.64,
+"end": 26.873
 },
 {
 "w": "in",
-"start": 27.165,
-"end": 27.348
+"start": 26.873,
+"end": 27.052
 },
 {
 "w": "der",
-"start": 27.348,
-"end": 27.512
+"start": 27.052,
+"end": 27.213
 },
 {
 "w": "Wüste.“",
-"start": 27.512,
-"end": 27.912
+"start": 27.213,
+"end": 27.616
 }
 ]
 },
 {
 "text": "Einen nach dem anderen hab ich gefunden.",
-"start": 27.942,
-"end": 29.591,
+"start": 27.646,
+"end": 29.268,
 "words": [
 {
 "w": "Einen",
-"start": 27.942,
-"end": 28.244
+"start": 27.646,
+"end": 27.95
 },
 {
 "w": "nach",
-"start": 28.244,
-"end": 28.401
+"start": 27.95,
+"end": 28.108
 },
 {
 "w": "dem",
-"start": 28.401,
-"end": 28.54
+"start": 28.108,
+"end": 28.248
 },
 {
 "w": "anderen",
-"start": 28.54,
-"end": 28.887
+"start": 28.248,
+"end": 28.597
 },
 {
 "w": "hab",
-"start": 28.887,
-"end": 29.027
+"start": 28.597,
+"end": 28.737
 },
 {
 "w": "ich",
-"start": 29.027,
-"end": 29.166
+"start": 28.737,
+"end": 28.877
 },
 {
 "w": "gefunden.",
-"start": 29.166,
-"end": 29.591
+"start": 28.877,
+"end": 29.268
 }
 ]
 },
 {
 "text": "Hinter dem Wassertank.",
-"start": 29.621,
-"end": 30.512,
+"start": 29.298,
+"end": 30.207,
 "words": [
 {
 "w": "Hinter",
-"start": 29.621,
-"end": 29.874
+"start": 29.298,
+"end": 29.58
 },
 {
 "w": "dem",
-"start": 29.874,
-"end": 30.003
+"start": 29.58,
+"end": 29.71
 },
 {
 "w": "Wassertank.",
-"start": 30.003,
-"end": 30.512
+"start": 29.71,
+"end": 30.207
 }
 ]
 },
 {
 "text": "Unter der Treppe.",
-"start": 30.542,
-"end": 31.267,
+"start": 30.237,
+"end": 30.916,
 "words": [
 {
 "w": "Unter",
-"start": 30.542,
-"end": 30.792
+"start": 30.237,
+"end": 30.508
 },
 {
 "w": "der",
-"start": 30.792,
-"end": 30.924
+"start": 30.508,
+"end": 30.63
 },
 {
 "w": "Treppe.",
-"start": 30.924,
-"end": 31.267
+"start": 30.63,
+"end": 30.916
 }
 ]
 },
 {
 "text": "Im Schulbus.",
-"start": 31.297,
-"end": 32.049,
+"start": 30.946,
+"end": 31.666,
 "words": [
 {
 "w": "Im",
-"start": 31.297,
-"end": 31.497
+"start": 30.946,
+"end": 31.189
 },
 {
 "w": "Schulbus.",
-"start": 31.497,
-"end": 32.049
+"start": 31.189,
+"end": 31.666
 }
 ]
 },
 {
 "text": "Nur Mira nicht.",
-"start": 32.079,
-"end": 33.012,
+"start": 31.696,
+"end": 32.526,
 "words": [
 {
 "w": "Nur",
-"start": 32.079,
-"end": 32.239
+"start": 31.696,
+"end": 31.928
 },
 {
 "w": "Mira",
-"start": 32.239,
-"end": 32.636
+"start": 31.928,
+"end": 32.299
 },
 {
 "w": "nicht.",
-"start": 32.636,
-"end": 33.012
+"start": 32.299,
+"end": 32.526
 }
 ]
 },
 {
 "text": "Die Sonne ging unter.",
-"start": 33.042,
-"end": 33.763,
+"start": 32.556,
+"end": 33.397,
 "words": [
 {
 "w": "Die",
-"start": 33.042,
-"end": 33.124
+"start": 32.556,
+"end": 32.705
 },
 {
 "w": "Sonne",
-"start": 33.124,
-"end": 33.275
+"start": 32.705,
+"end": 32.973
 },
 {
 "w": "ging",
-"start": 33.275,
-"end": 33.402
+"start": 32.973,
+"end": 33.116
 },
 {
 "w": "unter.",
-"start": 33.402,
-"end": 33.763
+"start": 33.116,
+"end": 33.397
 }
 ]
 },
 {
 "text": "Und die Düne kam näher.",
-"start": 33.793,
-"end": 34.929,
+"start": 33.427,
+"end": 34.552,
 "words": [
 {
 "w": "Und",
-"start": 33.793,
-"end": 33.913
+"start": 33.427,
+"end": 33.579
 },
 {
 "w": "die",
-"start": 33.913,
-"end": 34.002
+"start": 33.579,
+"end": 33.732
 },
 {
 "w": "Düne",
-"start": 34.002,
-"end": 34.296
+"start": 33.732,
+"end": 34.057
 },
 {
 "w": "kam",
-"start": 34.296,
-"end": 34.483
+"start": 34.057,
+"end": 34.246
 },
 {
 "w": "näher.",
-"start": 34.483,
-"end": 34.929
+"start": 34.246,
+"end": 34.552
 }
 ]
 },
 {
 "text": "Immer nur, wenn keiner hinsah.",
-"start": 34.959,
-"end": 36.42,
+"start": 34.582,
+"end": 35.919,
 "words": [
 {
 "w": "Immer",
-"start": 34.959,
-"end": 35.177
+"start": 34.582,
+"end": 34.899
 },
 {
 "w": "nur,",
-"start": 35.177,
-"end": 35.302
+"start": 34.899,
+"end": 35.079
 },
 {
 "w": "wenn",
-"start": 35.302,
-"end": 35.482
+"start": 35.079,
+"end": 35.248
 },
 {
 "w": "keiner",
-"start": 35.482,
-"end": 35.867
+"start": 35.248,
+"end": 35.609
 },
 {
 "w": "hinsah.",
-"start": 35.867,
-"end": 36.42
+"start": 35.609,
+"end": 35.919
 }
 ]
 },
 {
 "text": "Dann sah ich es.",
-"start": 36.45,
-"end": 37.073,
+"start": 35.949,
+"end": 36.673,
 "words": [
 {
 "w": "Dann",
-"start": 36.45,
-"end": 36.584
+"start": 35.949,
+"end": 36.145
 },
 {
 "w": "sah",
-"start": 36.584,
-"end": 36.672
+"start": 36.145,
+"end": 36.345
 },
 {
 "w": "ich",
-"start": 36.672,
-"end": 36.851
+"start": 36.345,
+"end": 36.588
 },
 {
 "w": "es.",
-"start": 36.851,
-"end": 37.073
+"start": 36.588,
+"end": 36.673
 }
 ]
 },
 {
 "text": "Zwei Augen.",
-"start": 37.103,
-"end": 37.678,
+"start": 36.703,
+"end": 37.393,
 "words": [
 {
 "w": "Zwei",
-"start": 37.103,
-"end": 37.319
+"start": 36.703,
+"end": 37.038
 },
 {
 "w": "Augen.",
-"start": 37.319,
-"end": 37.678
+"start": 37.038,
+"end": 37.393
 }
 ]
 },
 {
 "text": "Ganz oben auf dem Kamm.",
-"start": 37.708,
-"end": 38.808,
+"start": 37.423,
+"end": 38.497,
 "words": [
 {
 "w": "Ganz",
-"start": 37.708,
-"end": 37.96
+"start": 37.423,
+"end": 37.693
 },
 {
 "w": "oben",
-"start": 37.96,
-"end": 38.186
+"start": 37.693,
+"end": 37.982
 },
 {
 "w": "auf",
-"start": 38.186,
-"end": 38.278
+"start": 37.982,
+"end": 38.144
 },
 {
 "w": "dem",
-"start": 38.278,
-"end": 38.438
+"start": 38.144,
+"end": 38.306
 },
 {
 "w": "Kamm.",
-"start": 38.438,
-"end": 38.808
+"start": 38.306,
+"end": 38.497
 }
 ]
 },
 {
 "text": "Sie schauten zu mir.",
-"start": 38.838,
-"end": 39.609,
+"start": 38.527,
+"end": 39.355,
 "words": [
 {
 "w": "Sie",
-"start": 38.838,
-"end": 38.993
+"start": 38.527,
+"end": 38.71
 },
 {
 "w": "schauten",
-"start": 38.993,
-"end": 39.276
+"start": 38.71,
+"end": 39.057
 },
 {
 "w": "zu",
-"start": 39.276,
-"end": 39.389
+"start": 39.057,
+"end": 39.278
 },
 {
 "w": "mir.",
-"start": 39.389,
-"end": 39.609
+"start": 39.278,
+"end": 39.355
 }
 ]
 },
 {
 "text": "Und duckten sich weg.",
-"start": 39.658,
-"end": 40.138,
+"start": 39.385,
+"end": 40.088,
 "words": [
 {
 "w": "Und",
-"start": 39.658,
-"end": 39.785
+"start": 39.385,
+"end": 39.57
 },
 {
 "w": "duckten",
-"start": 39.785,
-"end": 39.99
+"start": 39.57,
+"end": 39.771
 },
 {
 "w": "sich",
-"start": 39.99,
-"end": 40.09
+"start": 39.771,
+"end": 39.933
 },
 {
 "w": "weg.",
-"start": 40.09,
-"end": 40.138
+"start": 39.933,
+"end": 40.088
 }
 ]
 },
 {
 "text": "Wie ein Kind hinter dem Sofa.",
-"start": 40.32,
-"end": 41.533,
+"start": 40.118,
+"end": 41.355,
 "words": [
 {
 "w": "Wie",
-"start": 40.32,
-"end": 40.522
+"start": 40.118,
+"end": 40.303
 },
 {
 "w": "ein",
-"start": 40.522,
-"end": 40.662
+"start": 40.303,
+"end": 40.453
 },
 {
 "w": "Kind",
-"start": 40.662,
-"end": 40.834
+"start": 40.453,
+"end": 40.639
 },
 {
 "w": "hinter",
-"start": 40.834,
-"end": 41.036
+"start": 40.639,
+"end": 40.903
 },
 {
 "w": "dem",
-"start": 41.036,
-"end": 41.116
+"start": 40.903,
+"end": 41.053
 },
 {
 "w": "Sofa.",
-"start": 41.116,
-"end": 41.533
+"start": 41.053,
+"end": 41.355
 }
 ]
 },
 {
 "text": "Mitten im Hang lag Miras Schuh.",
-"start": 41.745,
-"end": 43.035,
+"start": 41.385,
+"end": 42.942,
 "words": [
 {
 "w": "Mitten",
-"start": 41.745,
-"end": 42.039
+"start": 41.385,
+"end": 41.778
 },
 {
 "w": "im",
-"start": 42.039,
-"end": 42.202
+"start": 41.778,
+"end": 41.967
 },
 {
 "w": "Hang",
-"start": 42.202,
-"end": 42.339
+"start": 41.967,
+"end": 42.173
 },
 {
 "w": "lag",
-"start": 42.339,
-"end": 42.421
+"start": 42.173,
+"end": 42.343
 },
 {
 "w": "Miras",
-"start": 42.421,
-"end": 42.706
+"start": 42.343,
+"end": 42.738
 },
 {
 "w": "Schuh.",
-"start": 42.706,
-"end": 43.035
+"start": 42.738,
+"end": 42.942
 }
 ]
 },
 {
 "text": "Ihre Spur führte direkt in den Sand.",
-"start": 43.065,
-"end": 44.787,
+"start": 42.972,
+"end": 44.747,
 "words": [
 {
 "w": "Ihre",
-"start": 43.065,
-"end": 43.379
+"start": 42.972,
+"end": 43.316
 },
 {
 "w": "Spur",
-"start": 43.379,
-"end": 43.606
+"start": 43.316,
+"end": 43.55
 },
 {
 "w": "führte",
-"start": 43.606,
-"end": 43.887
+"start": 43.55,
+"end": 43.91
 },
 {
 "w": "direkt",
-"start": 43.887,
-"end": 44.101
+"start": 43.91,
+"end": 44.214
 },
 {
 "w": "in",
-"start": 44.101,
-"end": 44.238
+"start": 44.214,
+"end": 44.358
 },
 {
 "w": "den",
-"start": 44.238,
-"end": 44.396
+"start": 44.358,
+"end": 44.519
 },
 {
 "w": "Sand.",
-"start": 44.396,
-"end": 44.787
+"start": 44.519,
+"end": 44.747
 }
 ]
 },
 {
 "text": "Da hab ich es kapiert.",
-"start": 44.817,
-"end": 45.775,
+"start": 44.777,
+"end": 45.725,
 "words": [
 {
 "w": "Da",
-"start": 44.817,
-"end": 44.967
+"start": 44.777,
+"end": 44.969
 },
 {
 "w": "hab",
-"start": 44.967,
-"end": 45.088
+"start": 44.969,
+"end": 45.103
 },
 {
 "w": "ich",
-"start": 45.088,
-"end": 45.231
+"start": 45.103,
+"end": 45.236
 },
 {
 "w": "es",
-"start": 45.231,
-"end": 45.374
+"start": 45.236,
+"end": 45.37
 },
 {
 "w": "kapiert.",
-"start": 45.374,
-"end": 45.775
+"start": 45.37,
+"end": 45.725
 }
 ]
 },
 {
 "text": "Es hatte sich versteckt.",
-"start": 45.805,
-"end": 46.783,
+"start": 45.755,
+"end": 46.76,
 "words": [
 {
 "w": "Es",
-"start": 45.805,
-"end": 45.935
+"start": 45.755,
+"end": 45.934
 },
 {
 "w": "hatte",
-"start": 45.935,
-"end": 46.189
+"start": 45.934,
+"end": 46.192
 },
 {
 "w": "sich",
-"start": 46.189,
-"end": 46.38
+"start": 46.192,
+"end": 46.385
 },
 {
 "w": "versteckt.",
-"start": 46.38,
-"end": 46.783
+"start": 46.385,
+"end": 46.76
 }
 ]
 },
 {
 "text": "Und es wollte gefunden werden.",
-"start": 46.813,
-"end": 47.794,
+"start": 46.79,
+"end": 48.065,
 "words": [
 {
 "w": "Und",
-"start": 46.813,
-"end": 46.903
+"start": 46.79,
+"end": 46.952
 },
 {
 "w": "es",
-"start": 46.903,
-"end": 47.011
+"start": 46.952,
+"end": 47.077
 },
 {
 "w": "wollte",
-"start": 47.011,
-"end": 47.247
+"start": 47.077,
+"end": 47.346
 },
 {
 "w": "gefunden",
-"start": 47.247,
-"end": 47.665
+"start": 47.346,
+"end": 47.813
 },
 {
 "w": "werden.",
-"start": 47.665,
-"end": 47.794
+"start": 47.813,
+"end": 48.065
 }
 ]
 },
 {
 "text": "Ich bin den Hang hochgerannt.",
-"start": 48.015,
-"end": 49.148,
+"start": 48.095,
+"end": 49.293,
 "words": [
 {
 "w": "Ich",
-"start": 48.015,
-"end": 48.269
+"start": 48.095,
+"end": 48.273
 },
 {
 "w": "bin",
-"start": 48.269,
-"end": 48.412
+"start": 48.273,
+"end": 48.431
 },
 {
 "w": "den",
-"start": 48.412,
-"end": 48.555
+"start": 48.431,
+"end": 48.59
 },
 {
 "w": "Hang",
-"start": 48.555,
-"end": 48.729
+"start": 48.59,
+"end": 48.784
 },
 {
 "w": "hochgerannt.",
-"start": 48.729,
-"end": 49.148
+"start": 48.784,
+"end": 49.293
 }
 ]
 },
 {
 "text": "Oben hab ich so laut ich konnte gerufen:",
-"start": 49.178,
-"end": 50.95,
+"start": 49.323,
+"end": 51.179,
 "words": [
 {
 "w": "Oben",
-"start": 49.178,
-"end": 49.481
+"start": 49.323,
+"end": 49.646
 },
 {
 "w": "hab",
-"start": 49.481,
-"end": 49.626
+"start": 49.646,
+"end": 49.796
 },
 {
 "w": "ich",
-"start": 49.626,
-"end": 49.771
+"start": 49.796,
+"end": 49.946
 },
 {
 "w": "so",
-"start": 49.771,
-"end": 49.915
+"start": 49.946,
+"end": 50.096
 },
 {
 "w": "laut",
-"start": 49.915,
-"end": 50.131
+"start": 50.096,
+"end": 50.319
 },
 {
 "w": "ich",
-"start": 50.131,
-"end": 50.275
+"start": 50.319,
+"end": 50.469
 },
 {
 "w": "konnte",
-"start": 50.275,
-"end": 50.455
+"start": 50.469,
+"end": 50.787
 },
 {
 "w": "gerufen:",
-"start": 50.455,
-"end": 50.95
+"start": 50.787,
+"end": 51.179
 }
 ]
 },
 {
 "text": "„Ich hab dich gefunden!“",
-"start": 50.98,
-"end": 52.266,
+"start": 51.209,
+"end": 52.344,
 "words": [
 {
 "w": "„Ich",
-"start": 50.98,
-"end": 51.175
+"start": 51.209,
+"end": 51.403
 },
 {
 "w": "hab",
-"start": 51.175,
-"end": 51.358
+"start": 51.403,
+"end": 51.57
 },
 {
 "w": "dich",
-"start": 51.358,
-"end": 51.541
+"start": 51.57,
+"end": 51.737
 },
 {
 "w": "gefunden!“",
-"start": 51.541,
-"end": 52.266
+"start": 51.737,
+"end": 52.344
 }
 ]
 },
 {
 "text": "Stille.",
-"start": 52.296,
-"end": 53.042,
+"start": 52.374,
+"end": 52.821,
 "words": [
 {
 "w": "Stille.",
-"start": 52.296,
-"end": 53.042
+"start": 52.374,
+"end": 52.821
 }
 ]
 },
 {
 "text": "Dann hob sich die ganze Düne.",
-"start": 53.072,
-"end": 53.973,
+"start": 52.851,
+"end": 54.35,
 "words": [
 {
 "w": "Dann",
-"start": 53.072,
-"end": 53.246
+"start": 52.851,
+"end": 53.079
 },
 {
 "w": "hob",
-"start": 53.246,
-"end": 53.397
+"start": 53.079,
+"end": 53.264
 },
 {
 "w": "sich",
-"start": 53.397,
-"end": 53.493
+"start": 53.264,
+"end": 53.467
 },
 {
 "w": "die",
-"start": 53.493,
-"end": 53.59
+"start": 53.467,
+"end": 53.669
 },
 {
 "w": "ganze",
-"start": 53.59,
-"end": 53.824
+"start": 53.669,
+"end": 54.021
 },
 {
 "w": "Düne.",
-"start": 53.824,
-"end": 53.973
+"start": 54.021,
+"end": 54.35
 }
 ]
 },
 {
 "text": "Riesig.",
-"start": 54.003,
-"end": 54.775,
+"start": 54.38,
+"end": 54.989,
 "words": [
 {
 "w": "Riesig.",
-"start": 54.003,
-"end": 54.775
+"start": 54.38,
+"end": 54.989
 }
 ]
 },
 {
 "text": "Zwei Augen, direkt vor mir.",
-"start": 54.805,
-"end": 56.173,
+"start": 55.019,
+"end": 56.719,
 "words": [
 {
 "w": "Zwei",
-"start": 54.805,
-"end": 55.137
+"start": 55.019,
+"end": 55.4
 },
 {
 "w": "Augen,",
-"start": 55.137,
-"end": 55.53
+"start": 55.4,
+"end": 55.922
 },
 {
 "w": "direkt",
-"start": 55.53,
-"end": 55.855
+"start": 55.922,
+"end": 56.286
 },
 {
 "w": "vor",
-"start": 55.855,
-"end": 56.07
+"start": 56.286,
+"end": 56.516
 },
 {
 "w": "mir.",
-"start": 56.07,
-"end": 56.173
+"start": 56.516,
+"end": 56.719
 }
 ]
 },
 {
 "text": "Dann fiel sie in sich zusammen.",
-"start": 56.359,
-"end": 57.821,
+"start": 56.749,
+"end": 58.021,
 "words": [
 {
 "w": "Dann",
-"start": 56.359,
-"end": 56.66
+"start": 56.749,
+"end": 56.965
 },
 {
 "w": "fiel",
-"start": 56.66,
-"end": 56.85
+"start": 56.965,
+"end": 57.153
 },
 {
 "w": "sie",
-"start": 56.85,
-"end": 56.98
+"start": 57.153,
+"end": 57.287
 },
 {
 "w": "in",
-"start": 56.98,
-"end": 57.112
+"start": 57.287,
+"end": 57.421
 },
 {
 "w": "sich",
-"start": 57.112,
-"end": 57.285
+"start": 57.421,
+"end": 57.592
 },
 {
 "w": "zusammen.",
-"start": 57.285,
-"end": 57.821
+"start": 57.592,
+"end": 58.021
 }
 ]
 },
 {
 "text": "Und in einer Mulde saß Mira.",
-"start": 57.851,
-"end": 59.155,
+"start": 58.051,
+"end": 59.564,
 "words": [
 {
 "w": "Und",
-"start": 57.851,
-"end": 57.941
+"start": 58.051,
+"end": 58.21
 },
 {
 "w": "in",
-"start": 57.941,
-"end": 58.031
+"start": 58.21,
+"end": 58.367
 },
 {
 "w": "einer",
-"start": 58.031,
-"end": 58.281
+"start": 58.367,
+"end": 58.699
 },
 {
 "w": "Mulde",
-"start": 58.281,
-"end": 58.554
+"start": 58.699,
+"end": 58.994
 },
 {
 "w": "saß",
-"start": 58.554,
-"end": 58.772
+"start": 58.994,
+"end": 59.224
 },
 {
 "w": "Mira.",
-"start": 58.772,
-"end": 59.155
+"start": 59.224,
+"end": 59.564
 }
 ]
 },
 {
 "text": "Verschlafen.",
-"start": 59.185,
-"end": 59.74,
+"start": 59.594,
+"end": 60.238,
 "words": [
 {
 "w": "Verschlafen.",
-"start": 59.185,
-"end": 59.74
+"start": 59.594,
+"end": 60.238
 }
 ]
 },
 {
 "text": "In der Hand eine alte, ausgeblichene Mütze.",
-"start": 59.77,
-"end": 61.876,
+"start": 60.268,
+"end": 62.482,
 "words": [
 {
 "w": "In",
-"start": 59.77,
-"end": 59.895
+"start": 60.268,
+"end": 60.428
 },
 {
 "w": "der",
-"start": 59.895,
-"end": 60.047
+"start": 60.428,
+"end": 60.579
 },
 {
 "w": "Hand",
-"start": 60.047,
-"end": 60.273
+"start": 60.579,
+"end": 60.804
 },
 {
 "w": "eine",
-"start": 60.273,
-"end": 60.535
+"start": 60.804,
+"end": 61.071
 },
 {
 "w": "alte,",
-"start": 60.535,
-"end": 60.813
+"start": 61.071,
+"end": 61.447
 },
 {
 "w": "ausgeblichene",
-"start": 60.813,
-"end": 61.476
+"start": 61.447,
+"end": 62.194
 },
 {
 "w": "Mütze.",
-"start": 61.476,
-"end": 61.876
+"start": 62.194,
+"end": 62.482
 }
 ]
 },
 {
 "text": "Herr Kaya hat sie lange angeschaut.",
-"start": 61.906,
-"end": 63.672,
+"start": 62.512,
+"end": 64.12,
 "words": [
 {
 "w": "Herr",
-"start": 61.906,
-"end": 62.095
+"start": 62.512,
+"end": 62.707
 },
 {
 "w": "Kaya",
-"start": 62.095,
-"end": 62.356
+"start": 62.707,
+"end": 62.96
 },
 {
 "w": "hat",
-"start": 62.356,
-"end": 62.509
+"start": 62.96,
+"end": 63.104
 },
 {
 "w": "sie",
-"start": 62.509,
-"end": 62.662
+"start": 63.104,
+"end": 63.248
 },
 {
 "w": "lange",
-"start": 62.662,
-"end": 63.039
+"start": 63.248,
+"end": 63.608
 },
 {
 "w": "angeschaut.",
-"start": 63.039,
-"end": 63.672
+"start": 63.608,
+"end": 64.12
 }
 ]
 },
 {
 "text": "Sie gehörte Emre.",
-"start": 63.702,
-"end": 64.5,
+"start": 64.15,
+"end": 65.111,
 "words": [
 {
 "w": "Sie",
-"start": 63.702,
-"end": 63.789
+"start": 64.15,
+"end": 64.323
 },
 {
 "w": "gehörte",
-"start": 63.789,
-"end": 64.102
+"start": 64.323,
+"end": 64.746
 },
 {
 "w": "Emre.",
-"start": 64.102,
-"end": 64.5
+"start": 64.746,
+"end": 65.111
 }
 ]
 },
 {
 "text": "Seinem besten Freund.",
-"start": 64.53,
-"end": 65.581,
+"start": 65.141,
+"end": 66.194,
 "words": [
 {
 "w": "Seinem",
-"start": 64.53,
-"end": 64.918
+"start": 65.141,
+"end": 65.544
 },
 {
 "w": "besten",
-"start": 64.918,
-"end": 65.265
+"start": 65.544,
+"end": 65.882
 },
 {
 "w": "Freund.",
-"start": 65.265,
-"end": 65.581
+"start": 65.882,
+"end": 66.194
 }
 ]
 },
 {
 "text": "Vor dreißig Jahren haben sie hier Verstecken gespielt.",
-"start": 65.611,
-"end": 67.601,
+"start": 66.224,
+"end": 68.584,
 "words": [
 {
 "w": "Vor",
-"start": 65.611,
-"end": 65.769
+"start": 66.224,
+"end": 66.41
 },
 {
 "w": "dreißig",
-"start": 65.769,
-"end": 66.13
+"start": 66.41,
+"end": 66.797
 },
 {
 "w": "Jahren",
-"start": 66.13,
-"end": 66.396
+"start": 66.797,
+"end": 67.147
 },
 {
 "w": "haben",
-"start": 66.396,
-"end": 66.553
+"start": 67.147,
+"end": 67.407
 },
 {
 "w": "sie",
-"start": 66.553,
-"end": 66.678
+"start": 67.407,
+"end": 67.545
 },
 {
 "w": "hier",
-"start": 66.678,
-"end": 66.822
+"start": 67.545,
+"end": 67.702
 },
 {
 "w": "Verstecken",
-"start": 66.822,
-"end": 67.272
+"start": 67.702,
+"end": 68.192
 },
 {
 "w": "gespielt.",
-"start": 67.272,
-"end": 67.601
+"start": 68.192,
+"end": 68.584
 }
 ]
 },
 {
 "text": "Kaya hat gezählt.",
-"start": 67.631,
-"end": 68.827,
+"start": 68.614,
+"end": 69.681,
 "words": [
 {
 "w": "Kaya",
-"start": 67.631,
-"end": 67.944
+"start": 68.614,
+"end": 68.926
 },
 {
 "w": "hat",
-"start": 67.944,
-"end": 68.163
+"start": 68.926,
+"end": 69.132
 },
 {
 "w": "gezählt.",
-"start": 68.163,
-"end": 68.827
+"start": 69.132,
+"end": 69.681
 }
 ]
 },
 {
 "text": "In der Nacht hat sich der Sand bewegt.",
-"start": 68.857,
-"end": 70.343,
+"start": 69.711,
+"end": 71.36,
 "words": [
 {
 "w": "In",
-"start": 68.857,
-"end": 68.994
+"start": 69.711,
+"end": 69.876
 },
 {
 "w": "der",
-"start": 68.994,
-"end": 69.131
+"start": 69.876,
+"end": 70.022
 },
 {
 "w": "Nacht",
-"start": 69.131,
-"end": 69.358
+"start": 70.022,
+"end": 70.259
 },
 {
 "w": "hat",
-"start": 69.358,
-"end": 69.489
+"start": 70.259,
+"end": 70.399
 },
 {
 "w": "sich",
-"start": 69.489,
-"end": 69.632
+"start": 70.399,
+"end": 70.551
 },
 {
 "w": "der",
-"start": 69.632,
-"end": 69.786
+"start": 70.551,
+"end": 70.716
 },
 {
 "w": "Sand",
-"start": 69.786,
-"end": 69.929
+"start": 70.716,
+"end": 70.953
 },
 {
 "w": "bewegt.",
-"start": 69.929,
-"end": 70.343
+"start": 70.953,
+"end": 71.36
 }
 ]
 },
 {
 "text": "Emre hat er nie gefunden.",
-"start": 70.373,
-"end": 71.584,
+"start": 71.39,
+"end": 72.744,
 "words": [
 {
 "w": "Emre",
-"start": 70.373,
-"end": 70.671
+"start": 71.39,
+"end": 71.731
 },
 {
 "w": "hat",
-"start": 70.671,
-"end": 70.819
+"start": 71.731,
+"end": 71.888
 },
 {
 "w": "er",
-"start": 70.819,
-"end": 70.941
+"start": 71.888,
+"end": 72.046
 },
 {
 "w": "nie",
-"start": 70.941,
-"end": 71.031
+"start": 72.046,
+"end": 72.203
 },
 {
 "w": "gefunden.",
-"start": 71.031,
-"end": 71.584
+"start": 72.203,
+"end": 72.744
 }
 ]
 },
 {
 "text": "Seitdem geht Herr Kaya jeden Abend auf die höchste Düne.",
-"start": 71.614,
-"end": 74.012,
+"start": 72.774,
+"end": 75.665,
 "words": [
 {
 "w": "Seitdem",
-"start": 71.614,
-"end": 71.999
+"start": 72.774,
+"end": 73.219
 },
 {
 "w": "geht",
-"start": 71.999,
-"end": 72.154
+"start": 73.219,
+"end": 73.388
 },
 {
 "w": "Herr",
-"start": 72.154,
-"end": 72.309
+"start": 73.388,
+"end": 73.557
 },
 {
 "w": "Kaya",
-"start": 72.309,
-"end": 72.489
+"start": 73.557,
+"end": 73.872
 },
 {
 "w": "jeden",
-"start": 72.489,
-"end": 72.823
+"start": 73.872,
+"end": 74.246
 },
 {
 "w": "Abend",
-"start": 72.823,
-"end": 73.133
+"start": 74.246,
+"end": 74.585
 },
 {
 "w": "auf",
-"start": 73.133,
-"end": 73.269
+"start": 74.585,
+"end": 74.735
 },
 {
 "w": "die",
-"start": 73.269,
-"end": 73.406
+"start": 74.735,
+"end": 74.886
 },
 {
 "w": "höchste",
-"start": 73.406,
-"end": 73.771
+"start": 74.886,
+"end": 75.279
 },
 {
 "w": "Düne.",
-"start": 73.771,
-"end": 74.012
+"start": 75.279,
+"end": 75.665
 }
 ]
 },
 {
 "text": "Und sagt leise: „Ich hab dich gefunden.“",
-"start": 74.106,
-"end": 76.3,
+"start": 75.695,
+"end": 77.619,
 "words": [
 {
 "w": "Und",
-"start": 74.106,
-"end": 74.359
+"start": 75.695,
+"end": 75.888
 },
 {
 "w": "sagt",
-"start": 74.359,
-"end": 74.606
+"start": 75.888,
+"end": 76.113
 },
 {
 "w": "leise:",
-"start": 74.606,
-"end": 75.231
+"start": 76.113,
+"end": 76.608
 },
 {
 "w": "„Ich",
-"start": 75.231,
-"end": 75.438
+"start": 76.608,
+"end": 76.798
 },
 {
 "w": "hab",
-"start": 75.438,
-"end": 75.632
+"start": 76.798,
+"end": 76.971
 },
 {
 "w": "dich",
-"start": 75.632,
-"end": 75.826
+"start": 76.971,
+"end": 77.148
 },
 {
 "w": "gefunden.“",
-"start": 75.826,
-"end": 76.3
+"start": 77.148,
+"end": 77.619
 }
 ]
 }
 ],
-"duration": 76.53
+"duration": 77.85
 }

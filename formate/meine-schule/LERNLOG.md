@@ -32,9 +32,10 @@ Nächste Folge: A nicht „Entführung“, F nicht „Schuld eines Erwachsenen�
 
 ## Nils’ Feedback
 - 06.12. (Chat, Wüste): Stimme mit +2 Halbtönen klingt roboterhaft → wieder normale Adam-Stimme wie See/Nebelwald. Erster Satz „Wüste, die nachts wandert“ versteht man nicht → konkret sagen, was passiert („in der sich der Sand nachts bewegt“). Verstecke müssen echt gebaut sein (Treppe fehlte, Bus innen nicht modelliert). Animation sonst gut.
+- 06.12. (Chat, später): Hörproben (+2 sauber, 3 Voice-Design-Stimmen) alle abgelehnt → bei Adam normal bleiben. v2 klang „abgehakt“: Ursache war eine veraltete Pausenliste (alte Aufnahme) beim Schneiden → Stücke mitten aus Wörtern entfernt. v3 neu geschnitten + `check_cut.py` als Pflichtprüfung.
 - 05.12. 16:20: See v2 auf YouTube gesperrt (Musik). Nils will die Fallen-Down-Musik behalten, aber leiser (war ihm eh zu laut). See v3 mit Musik bei -26 LUFS (vorher -18.5), Video unverändert, für 05.12. 17:00 TikTok + YouTube eingeplant. Nils (16:58): TikTok-Version v2 passt, dort nichts neu hochladen → v3 nur auf YouTube (TikTok rechtzeitig aus dem Post genommen).
 - 05.12.: Neuorientierung auf „Meine Schule“ – der Ansatz hat ihm bisher am besten gefallen. Posting täglich 16:00.
 - 05.12.: See (v2) für 05.12. 16:00 und Nebelwald (v3) für 06.12. 16:00 eingeplant (TikTok + YouTube). Insel v2 ist fertig, aber noch nicht eingeplant.
 
 ## Skill-Vorschläge (noch nicht gespeichert)
-- roblox-schule-video, Abschnitt 7 „Stimme“: „Adam + 2 Halbtöne“ (rubberband ohne Formant-Erhalt) klingt roboterhaft (Nils 06.12.). Bis Nils entscheidet: Adam normal ohne Pitch. ElevenLabs hat keinen Tonhöhen-Regler; Alternativen als Hörproben in `folgen/2026-12-06-wueste/hoerproben/` (B = rubberband mit `formant=preserved:pitchq=quality`, C1–C3 = Voice-Design-Stimmen).
+- roblox-schule-video (06.12., als neue SKILL.md an Nils geschickt): Stimme = Adam normal ohne Pitch (Nils: alle Pitch-/Voice-Design-Hörproben schlecht, „bleiben bei dem, was wir bisher gemacht haben“); Pausenliste vor jedem Schnitt frisch erzeugen + `check_cut.py`.
