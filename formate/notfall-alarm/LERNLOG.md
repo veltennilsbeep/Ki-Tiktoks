@@ -27,6 +27,15 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 - Länge 74 s (knapp unter Ziel 75–85).
 - Für Teil 3 (letzter Teil am Ort): Brandt hat dieselbe graue Hose/dunkle Haare wie der falsche Arzt – auflösen, ob er Zivilpolizist oder der Mann aus Zimmer 3 ist; danach neue Geschichte an neuem Ort.
 
+**Nils' Feedback 07.12. ~17:00 (Chat) → Teil 2 komplett neu (v2):**
+- Teil 1 hat ihn gestört: Man sieht am Anfang nicht klar, WO man ist und WAS man tun soll. Erst Situation + Aufforderung zeigen (z. B. Arztpraxis, „Ben, Zimmer 3“), DANN die Nachricht, die etwas anderes sagt.
+- Teil 2 v1: spielt die ganze Zeit an einem Ort, unklar wo, nur Diskussion im Gang. Muss ohne Teil 1 verständlich sein.
+- Hook = etwas Aufregendes in den ersten Sekunden, das gleichzeitig erklärt (Ben: „Frau Dr. Hartmann, was ist hier los?!“), dann fasst eine Figur die Lage zusammen, dann die Nachricht.
+- In jedem Teil muss etwas passieren (Ortswechsel, Handlung), am besten wird Ben gezwungen (Drohung) statt selbst zu entscheiden. Voting einfach annehmen (was die Leute wahrscheinlich schreiben).
+- Ende wie gehabt: A/B-Frage.
+→ dauerhaft in `FORMAT.md` („FESTE REGELN FÜR JEDEN TEIL“) eingetragen.
+**v2 umgesetzt:** Treppenhaus (neue Treppe nach oben mit verschlossener Tür) → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, Auto biegt rechts ab) → Tankstelle. Neue Regeln 6–8, Hartmann droht, Brandt telefoniert „Ich hab den Jungen“. 62 s (kürzer als Ziel 75–85, dafür ohne Leerlauf).
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|

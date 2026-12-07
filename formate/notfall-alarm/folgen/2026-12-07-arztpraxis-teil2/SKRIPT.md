@@ -1,47 +1,35 @@
-# Die Arztpraxis – Teil 2 (08.12., Frutiger Professor 10:00)
+# Die Arztpraxis – Teil 2 (v2, 07.12. abends nach Nils' Feedback; 08.12. 10:00 Frutiger Professor)
 
-Setzt genau am Ende von Teil 1 an: Treppenhaus hinter dem Notausgang, Dr. Hartmann (echte Ärztin vom Plakat) steht auf der Treppe, Regel 5 „Geh NICHT mit ihr zurück“ ist gerade gekommen.
+**v1 (Treppenhaus-Diskussion, 74 s) ist ersetzt.** Nils (07.12.): Teil 1 und v1 zeigen zu wenig, wo man ist; die ganze Zeit an einem Ort; zu viel Gerede.
+Neue Regeln (stehen jetzt in `../../FORMAT.md` oben): erst Ort + Aufforderung zeigen, dann die Nachricht; aufregender Hook-Satz; jemand fasst die Lage zusammen; Teil muss ohne Teil 1 verständlich sein; Ben wird gezwungen; in jedem Teil passiert etwas (Ortswechsel); Ende A/B.
 
-## Auflösung (Logik)
-- Dr. Hartmann hat Regeln 1–4 wirklich geschickt: über das **SMS-Termin-System der Praxis** (deshalb „Unbekannte Nummer“), sie hat alles über die **Praxiskamera** gesehen und selbst am Empfang **angerufen** (= Signal aus Regel 4).
-- Beweis im Video: Ben verlangt „Dann schreiben Sie mir jetzt“ → sie tippt, die Nachricht kommt von derselben Nummer.
-- Regel 5–7 kamen, während ihre Hände leer waren → jemand anderes nutzt dasselbe System: die vom **Empfang** (sitzt am Praxis-PC). Sie will Ben in den **Hinterhof** locken.
-- Wendung: Unten fliegt die Hinterhof-Tür auf, ein Mann ruft „Polizei! … Kommissar Brandt. Deine Ärztin hat uns angerufen.“ Hartmann flüstert: „Ich hab die Polizei noch gar nicht gerufen.“ – aber in Teil 1 sagte sie „Die Polizei ist gleich da“.
-- Frage: A Dr. Hartmann (mit ihr rauf) / B Der Stimme unten („Kommissar Brandt“). Beides glaubwürdig.
-- Hinweis für Teil 3: „Brandt“ hat dunkle Haare und dieselbe graue Hose wie der falsche Arzt aus Zimmer 3 (Teil 1) – kann Zufall sein (Zivilpolizist) oder der Mann aus Zimmer 3.
+## Angenommenes Voting aus Teil 1
+B (der Nachricht trauen). Ben will auch weglaufen – Hartmann zwingt ihn mit einer Drohung mitzukommen.
 
-## Zeilen (Stimmen wie Teil 1)
-| Key | Wer | Text |
-|---|---|---|
-| t01 | Ben (Gedanke) | Ihre Hände sind leer. Wer hat mir dann das geschickt? |
-| R6 | Nachricht | Regel 6: Sie lügt. Lauf runter in den Hinterhof. JETZT. |
-| t02 | Ben (Gedanke) | Die Nummer hat mich aus der Praxis gerettet. Und die Ärztin sagt, das war sie. |
-| m02 | Ben | Wenn Sie mir geschrieben haben… dann schreiben Sie mir jetzt. |
-| d03 | Hartmann | Okay. Schau her. |
-| N | Nachricht | Ich bin’s. Dr. Hartmann. Ich stehe direkt vor dir. |
-| d05 | Hartmann | Glaubst du mir jetzt? |
-| t04 | Ben (Gedanke) | Dieselbe Nummer. Sie war es wirklich. |
-| m05 | Ben | Und das Telefon am Empfang? |
-| d06 | Hartmann | Das war ich. Damit du rauskommst. Ich hab alles über die Praxiskamera gesehen. |
-| m07 | Ben | Und wer ist der Mann in Zimmer 3? |
-| d08 | Hartmann | Keine Ahnung. Aber er trägt meinen Kittel. |
-| t09 | Ben (Gedanke) | Aber wer hat dann Regel 6 geschickt? |
-| d10 | Hartmann | Die Nummer gehört zur Praxis. Das ist unser Termin-System. |
-| t11 | Ben (Gedanke) | Dann kann die vom Empfang auch damit schreiben… (Notausgang oben rüttelt) |
-| R7 | Nachricht | Regel 7: Unten wartet die Polizei. Geh NICHT mit ihr rauf. |
-| d12 | Hartmann | Das war ich nicht! Die wollen dich da runterlocken. |
-| – | – | Hinterhof-Tür unten knallt auf, Gegenlicht, Mann in der Tür |
-| t12 | Ben (Gedanke) | Unten. Die Tür zum Hinterhof. |
-| c13 | Brandt | Polizei! Ben? Komm runter, du bist in Sicherheit! |
-| m13 | Ben | Wer ist da? |
-| c14 | Brandt | Kommissar Brandt. Deine Ärztin hat uns angerufen. |
-| d14 | Hartmann (flüstert) | Ich hab die Polizei noch gar nicht gerufen. |
-| t15 | Ben (Gedanke) | Aber eben hat sie gesagt, die Polizei ist gleich da. Wer lügt hier? |
-| end | Karte | Wem vertraust du? Dr. Hartmann oder der Stimme unten? |
+## Ablauf (62 s, 4 Orte: Treppenhaus → Hinterhof → Streifenwagen-Fahrt → Tankstelle)
+| Key | Wer | Text | Bild |
+|---|---|---|---|
+| m01 | Ben | Frau Dr. Hartmann! Was ist hier los?! | Hook: Kamera fährt ins Treppenhaus, Ärztin auf der Treppe |
+| d01 | Hartmann | Ein Mann gibt sich in meiner Praxis als mich aus. Ich hab die Polizei gerufen. | |
+| d02 | Hartmann | Komm mit runter zum Streifenwagen. Dann bist du in Sicherheit. | zeigt nach unten |
+| R6 | Nachricht | Regel 6: Vertrau ihr NICHT. Lauf nach oben. SOFORT. | Handy |
+| t03 | Ben (Gedanke) | Die Nummer hat mich schon einmal gerettet. | rennt die Treppe hoch (oben: Tür „2. OG – Kein Zutritt“ mit Kette) |
+| d04 | Hartmann | Ben! Bleib stehen! Oben ist abgeschlossen. | Ben dreht sich um |
+| d05 | Hartmann | Und wenn du wegläufst, sag ich der Polizei, du gehörst zu ihm. | Drohung, nah, kalt |
+| t06 | Ben (Gedanke) | Sie droht mir? Ich hab keine Wahl. | runter, Tür Hinterhof, Blaulicht |
+| c07 | Brandt | Steig ein, Junge. Wir fahren aufs Revier. | aus dem Streifenwagen, Hartmann hält die Tür |
+| t08 | Ben (Gedanke) | Ein echter Polizist. Endlich sicher. | Tür knallt, Abfahrt |
+| R7 | Nachricht | Regel 7: Er fährt NICHT zur Wache. Schau auf die Schilder. | |
+| – | – | Schild „← POLIZEI / Tankstelle →“, Auto biegt rechts ab, Blinker | |
+| m09 | Ben | Die Wache ist doch links?! | |
+| c10 | Brandt | Abkürzung. | |
+| R8 | Nachricht | Regel 8: Gleich hält er an der Tankstelle. Wenn er aussteigt: Tür auf und LAUF. | |
+| c11 | Brandt | Ich muss tanken. Du bleibst sitzen. | Tankstelle „TANK 24“ |
+| c12 | Brandt | Ja. Ich hab den Jungen. | steigt aus, telefoniert vorm Auto |
+| t13 | Ben (Gedanke) | Mit wem redet der? Und die Tür… ist nicht verriegelt. | Blick auf Türgriff/Knopf (grün) |
+| end | Karte | Wem vertraust du? Dem Polizisten oder der Nachricht? | A Kommissar Brandt (sitzen bleiben) / B Der Nachricht (Tür auf und weglaufen) |
 
-Stimmen: Ben = Daniel (FAwEESG8rjGW6mPw37Ds), Hartmann = Marlena Lark (MTTjXkEpZepLTqO0xH0f, atempo 1.1), Brandt = Marek – Rough, Dry & Direct (VatflTWtrbEh3nBzvwpy, neu). eleven_v4, je Zeile 1 Generierung. Wort-Zeitstempel: `audio/words.json`.
-Untertitelfarbe Brandt: hellgrün `#a8e07a` (olivgrüne Jacke).
+Stimmen wie v1: Ben = Daniel, Hartmann = Marlena Lark (atempo 1.1), Brandt = Marek. Dateien `audio/vo2/`, Wortzeiten `audio/words2.json`, Zeitplan `tools/build2.py` → `code/teil2_data.js`.
 
-## Technik
-- `code/teil2.html` (Szene aus Teil 1 + neue Timeline), `code/teil2_data.js` (Zeilen/Zeiten, erzeugt von `tools/build.py`), `code/mix.py`, `code/seq2.mjs`, `code/shots.mjs`.
-- Kein Zeit-Stauchen mehr nötig: Zeilen werden direkt hintereinander gelegt (Lücken 0,2–0,3 s), Szene läuft in Videozeit. Untertitel = ElevenLabs-Wort-Zeitstempel, auf Energie-Einbrüche im Audio eingerastet.
+## Für Teil 3 (letzter Teil an diesem Ort/dieser Geschichte)
+Wahrscheinliches Voting: B (raus und weg). Offene Fäden: Mit wem telefoniert Brandt? Gehört Hartmann dazu (Drohung!)? Der falsche Arzt aus Zimmer 3. Wer schreibt die Regeln? Teil 3 löst auf.
