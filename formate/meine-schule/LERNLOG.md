@@ -26,6 +26,14 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.
 - 06.12. (Produktion): Wüste gebaut – 287 Wörter → 79 s nach Schnitt (+2 Halbtöne). Musik-Spur nach einstufigem loudnorm real −24,8 LUFS statt −26 → per Gain korrigiert und mit ebur128 nachgemessen (immer so machen).
 
+## Neues Story-System (Nils, 07.12. abends) – gilt ab der nächsten Folge
+Regeln, Bauarten, Rotation und Ideen-Pool: `formate/meine-schule/BAUKASTEN.md` (hat Vorrang vor älteren Skill-Fassungen). Kurz: **Schulkonzept × Plot-Bauart**, nicht mehr Regel → Monster → Verschwinden → Backstory. Nils’ Favoriten: Noten-Geld (Switch-up), Tauben-Superkraft (Underdog ohne Rangliste), Krimi (Ich + Freund verdächtigt), rückwärts erzählt (starker Hook), einziger Mensch an der Monsterschule, anonymer Wunsch (Oma), Drachenrennen. Abgelehnt: Schulführung ohne Story; Grusel nur noch selten und nie in der alten Formel. Knallig, übertrieben, Zielgruppe Kinder. Musik: numbers / fallen_down / cry, siehe `formate/meine-schule/musik/README.md`.
+
+## Bauart-Log (ab jetzt pflegen)
+| Folge | Schulkonzept-Typ | Bauart | Stimmung | Backstory | Musik |
+|---|---|---|---|---|---|
+| Insel, See, Nebelwald, Wüste, Leuchtturm | Ort | Grusel (Regel → Monster/Verschwinden) | gruselig → traurig | ja | fallen_down |
+
 ## Folgen-Log (Achsen, gegen Wiederholung – Baukasten liegt in Nils’ Claude-Projekt, hier die Kurzfassung)
 | Folge | Ort | A Motor | D Ich | E Lösung | F Traurigkeit |
 |---|---|---|---|---|---|

@@ -15,7 +15,7 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
 |---|---|---|---|---|
 | tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
 | erfindungen | 1 | 8268711 (Kanal **ron.films**, ehem. „Wie überlebst du“) | tiktok, youtube | erfindungen-skript, erfindungen-video |
-| meine-schule | 1 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video |
+| meine-schule | 1 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video; **`formate/meine-schule/BAUKASTEN.md` (Story-System seit 07.12.) hat Vorrang**, Vorlage = neueste Folge |
 | backrooms | 1 | 8578863 (Backrooms Geschichten) | tiktok, youtube | backrooms-fahrstuhl (+ backrooms-skript nur für Bausteine); **Format „Tage“ laut `formate/backrooms/FORMAT-TAGE.md` hat Vorrang** |
 | notfall-alarm | 1 | 8578997 (Frutiger Professor) | tiktok, youtube | kein Skill: `formate/notfall-alarm/FORMAT.md` + `PRODUKTION.md` + `LERNLOG.md`, Vorlage = neueste Folge (Code in `folgen/<folge>/code/`) |
 
@@ -29,6 +29,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 - YouTube hat „Meine Schule – See“ (v2) wegen der Musik „Fallen Down (but more comforting)“ (Undertale-Cover) gesperrt. **Nils’ Entscheidung:** Der Song bleibt das Markenzeichen von Meine Schule, aber **deutlich leiser** (Musik-Bus `loudnorm I=-26` statt -18.5). **Nils (05.12. 16:59):** Ab jetzt nur noch **eine** Version mit leiser Musik (-26 LUFS) und dieselbe Datei auf TikTok und YouTube – kein extra lauter TikTok-Export. Test YouTube: See v3 am 05.12. um 17:00. Ergebnis im Lernlog meine-schule festhalten – wird v3 wieder gesperrt, Nils sofort Bescheid geben und lizenzfreie Musik vorschlagen.
 - **Feste Regel (Nils, 06.12.): Musik in jedem Video mindestens 10 dB unter der Stimme – am fertigen Video mit `studio/werkzeuge/musikpegel.py` nachmessen.**
 - **Musik-Pegel unter der Stimme (Nils, 05.12. 22:30):** Stimme immer −16 LUFS. **Erfindungen: Musik 12 dB (LU) unter der Stimme = −28 LUFS.** Zum Vergleich gemessen: Tier-Doku ~14 dB während der Stimme (Musik −25,9 LUFS + Sidechain-Ducken), Meine Schule ~10 dB (−26 LUFS + leichtes Ducken) – beide so lassen. Kein Format mit weniger als 10 dB Abstand. Immer auf der fertigen Musikspur mit `ebur128` nachmessen (ein einstufiges `loudnorm` auf geloopter Musik lag beim Kamera-Video 1,6 dB zu laut) und den Abstand im Prüfdurchgang notieren.
+- **Meine Schule (Nils, 07.12.):** drei Tracks in `formate/meine-schule/musik/` (numbers = lustig/positiv, fallen_down = traurig/gruselig, cry = traurige Backstory), frei kombinierbar und innerhalb einer Folge wechselbar (`MUSIK`-Liste in `mix.py`). Jeder Abschnitt ≥ 10 dB unter der Stimme; `mix.py` misst das pro Abschnitt. `musikpegel.py` nur, wenn fallen_down ab 0 s durchläuft.
 - Für alle anderen Formate: lizenzfreie Musik bevorzugen (Artlist, Mixkit, YouTube Audio Library). Keine weiteren Game-/Film-Soundtracks neu einführen.
 
 - **Immer das komplette Projekt der finalen Version committen** (Mix-Skript, geschnittene Stimme, Timeline, SFX-Liste). Beim Nebelwald v3 fehlte das, deshalb ließ sich die Musik dort nicht nachträglich leiser machen.

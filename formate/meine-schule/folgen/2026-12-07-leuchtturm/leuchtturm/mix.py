@@ -5,7 +5,12 @@ import json, os, re, subprocess, sys
 TL = json.load(open('plan/timeline.json')); DUR = TL['duration']; SN = TL['sentences']
 B = '/home/claude/ki-tiktoks/'
 DIRS = ['../sfx/']
-MUSIC = B + 'formate/in-dieser-stadt/Musik/undertale-fallen down but more comforting.mp3'
+# Musik (Nils 07.12.): drei Tracks in formate/meine-schule/musik/ – fallen_down (traurig/gruselig, Markenzeichen), numbers (lustig/positiv, v. a. Anfänge),
+# cry (Cigarettes After Sex – traurige Stellen, z. B. die Backstory am Ende). Darf innerhalb einer Folge wechseln.
+# MUSIK = Liste von Abschnitten: (Datei, Start im Video, Ende im Video, Startpunkt im Song, Blende rein, Blende raus, Ziel-LUFS)
+# Jeder Abschnitt wird einzeln auf sein Ziel gemessen und per Gain exakt eingestellt (ebur128), Standard -26 LUFS = >= 10 dB unter der Stimme (-16).
+MDIR = B + 'formate/meine-schule/musik/'
+MUSIK = [('fallen_down.mp3', 0.0, None, 0.0, 0.2, 0.25, -26.0)]
 VO = 'audio/voiceover_cut.wav'   # normale Stimme ohne Pitch (Nils 06.12.)
 SFX_GAIN = 0.6
 S = lambda i: SN[i]['start']
@@ -60,6 +65,27 @@ q('schiff_knarr.mp3', S(48), 0.3, length=1.8)
 q('run_indoor.mp3', S(49), 0.3, length=shot(49, 0, 2)[1] - S(49)); q('streichholz.mp3', at(49, 0.38, 1, 2), 0.45)
 q('moewen.mp3', S(52) + 0.2, 0.22, length=3.0)
 
+
+def lufs(f):
+    o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1])
+def music_bus():
+    parts = []
+    for n, (f, a, b, off, fi, fo, target) in enumerate(MUSIK):
+        b = DUR if b is None else b; L = b - a; tmp = f'audio/_mu{n}.wav'
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(off), '-i', MDIR + f, '-t', f'{L:.3f}', '-af', 'aresample=48000,aformat=channel_layouts=stereo', '-c:a', 'pcm_f32le', tmp], check=True)
+        g = target - lufs(tmp)                                   # exakt auf Ziel-LUFS (Messung des ungeblendeten Abschnitts)
+        parts.append((tmp, a, L, fi, fo, g))
+    ins, fl = [], []
+    for n, (tmp, a, L, fi, fo, g) in enumerate(parts):
+        ins += ['-i', tmp]; d = int(a * 1000)
+        fl.append(f'[{n}:a]volume={g:.2f}dB,afade=t=in:d={fi},afade=t=out:st={max(0, L - fo):.3f}:d={fo},adelay={d}|{d},apad=whole_dur={DUR}[m{n}]')
+    fc = ';'.join(fl) + ';' + ''.join(f'[m{n}]' for n in range(len(parts))) + f'amix=inputs={len(parts)}:normalize=0,atrim=0:{DUR}[mo]'
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', *ins, '-filter_complex', fc, '-map', '[mo]', '-c:a', 'pcm_f32le', 'audio/musik.wav'], check=True)
+    for tmp, *_ in parts: os.remove(tmp)
+    print('Musik-Spur:', round(lufs('audio/musik.wav'), 1), 'LUFS', '|', ' + '.join(f"{m[0]} {m[1]:.1f}-{(DUR if m[2] is None else m[2]):.1f}s" for m in MUSIK))
+music_bus()
+
 peak = {}
 def norm_gain(f):
     if f not in peak:
@@ -67,7 +93,7 @@ def norm_gain(f):
         mv = float(re.search(r'max_volume: ([-\d.]+) dB', o).group(1)); peak[f] = 10 ** ((-6 - mv) / 20)
     return peak[f]
 NOVO = not os.path.exists(VO) or '--novo' in sys.argv
-ins = (['-f', 'lavfi', '-t', str(DUR), '-i', 'anullsrc=r=48000:cl=stereo'] if NOVO else ['-i', VO]) + ['-i', MUSIC]; flt = []; nin = 2
+ins = (['-f', 'lavfi', '-t', str(DUR), '-i', 'anullsrc=r=48000:cl=stereo'] if NOVO else ['-i', VO]) + ['-i', 'audio/musik.wav']; flt = []; nin = 2
 for i, (fn, t, g, o) in enumerate(cues):
     f = src(fn); n = nin; nin += 1; ins += ['-i', f]
     ch = f'[{n}:a]aresample=48000,aformat=channel_layouts=stereo'
@@ -79,7 +105,7 @@ for i, (fn, t, g, o) in enumerate(cues):
     ch += f',volume={g * SFX_GAIN:.3f},adelay={int(max(0, t) * 1000)}|{int(max(0, t) * 1000)}[s{i}]'; flt.append(ch)
 fc = ';'.join(flt)
 fc += (';[0:a]aresample=48000,asplit=3[v1][v2][v3]' if NOVO else f';[0:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3,volume=1.9dB,apad=whole_dur={DUR}[vo];[vo]asplit=3[v1][v2][v3]')
-fc += f';[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR},loudnorm=I=-26:TP=-9,volume=-1.2dB,equalizer=f=2000:t=q:w=1.2:g=-2.5,afade=t=in:d=0.2,afade=t=out:st={DUR - 0.25:.2f}:d=0.25[mu]'
+fc += f';[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR},equalizer=f=2000:t=q:w=1.2:g=-2.5[mu]'
 fc += ';[mu][v1]sidechaincompress=threshold=0.1:ratio=1.8:attack=20:release=400[mud]'
 fc += ';' + ''.join(f'[s{i}]' for i in range(len(cues))) + f'amix=inputs={len(cues)}:normalize=0[sx];[sx][v2]sidechaincompress=threshold=0.05:ratio=2.5:attack=8:release=250[sxd]'
 fc += ';[v3][mud][sxd]amix=inputs=3:normalize=0,volume=0.5,alimiter=limit=0.7:level=disabled[pre]'
@@ -89,3 +115,12 @@ m = subprocess.run(['ffmpeg', '-hide_banner', '-i', 'audio/pre.wav', '-af', 'lou
 j = json.loads(m[m.rfind('{'):m.rfind('}') + 1])
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'audio/pre.wav', '-af', f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true", '-ar', '48000', 'audio/mix.wav'], check=True)
 print('SFX-Ereignisse:', len(cues))
+# Abstand Musik <-> Stimme je Musik-Abschnitt (Nils' Regel: nie unter 10 dB, bei Fremdmusik besser 12+)
+if not NOVO:
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', VO, '-af', f'aresample=48000,loudnorm=I=-16:TP=-3,volume=1.9dB', 'audio/_vo.wav'], check=True)
+    for f, a, b, *_ in MUSIK:
+        b = DUR if b is None else b
+        cut = lambda src: subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-to', str(b), '-i', src, 'audio/_seg.wav'], check=True) and lufs('audio/_seg.wav')
+        lm, lv = cut('audio/musik.wav'), cut('audio/_vo.wav')
+        print(f'  {f} {a:.1f}-{b:.1f}s: Musik {lm:.1f} LUFS, Stimme {lv:.1f} LUFS -> Abstand {lv - lm:.1f} dB' + ('  !!! UNTER 10 dB' if lv - lm < 10 else ''))
+    for x in ('audio/_vo.wav', 'audio/_seg.wav'): os.remove(x)
