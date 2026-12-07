@@ -33,31 +33,32 @@
     {
       "id": "2026-12-07-ronblox-meine-schule-tauben",
       "format": "Meine Schule (Ronblox)",
-      "titel": "An meiner Schule bekommt jeder mit 12 eine Superkraft (Tauben)",
-      "dauer": "55 s",
+      "titel": "An meiner Schule bekommt jeder mit 12 eine Superkraft (Tauben) – v2",
+      "dauer": "68 s",
       "was_neu": [
-        "Erste Folge nach dem neuen Story-System: Schulkonzept „Superkräfte“ × Bauart Switch-up/Underdog – kein Monster, keine Regel, keine Backstory, lustig statt gruselig",
-        "Knallig und kinderfreundlich: Tag, kräftige Farben, Heldenschule mit Blitz-Schild mitten in einer bunten Stadt, Konfetti, Schulfest",
-        "Superkräfte sichtbar: Lena fliegt mit Cape, Ben mit Speed-Streifen, Jonas mit Röntgenblick, 700 Tauben als Schwarm über der Stadt",
-        "Kürzer: 55 s statt 76 s, Pointe am Schluss („Tauben essen in der Mensa umsonst“)",
-        "Musik wechselt mit der Stimmung: Numbers (lustig) → Fallen Down (allein, Schlüssel weg) → Numbers (Tauben retten den Tag), alle ≥ 11,7 dB unter der Stimme"
+        "v2 nach deinem Feedback: Story mit Tiefe – Lena war meine beste Freundin, wechselt zu Ben, lacht mit; Ben versteckt den Schlüssel selbst, um der Held zu sein; die Tauben verraten es mir, ich petze nicht, sondern hole den Schlüssel mit Lena zusammen → Ben sagt leise „Danke“, Lena sitzt wieder neben mir, Ben füttert freiwillig die Tauben",
+        "Musik nach deiner Einteilung: Numbers (Superkräfte) → Cry (Lena geht, ausgelacht, allein) → Fallen Down (Schlüssel weg) → Numbers (gemeinsamer Flug, Happy End); jeder Abschnitt ≥ 11,9 dB unter der Stimme",
+        "Welt neu und realistischer: große weiße Schule in U-Form (3 Etagen) mit bunter Schrift, Schulhof, oranger Basketballplatz, Sportplatz mit roter Bahn, Turnhalle; ringsum Stadt mit Häuserblocks, Läden mit Markisen, Straßen, Zebrastreifen, Autos, Bäumen, Laternen und eine Kirche mit hohem Turm",
+        "Figuren mit mehr Details: Ich (oranger Hoodie, Rucksack), Lena (türkise Jacke, Stern-Spange, Armband), Ben (rote College-Jacke, Stirnband), Jonas (grüner Pulli, Brille, Röntgenblick)",
+        "Farben satt, aber nicht cartoonig; Rückblende auf die Freundschaft leicht sepia"
       ],
       "pruefung": [
-        "Durchgang 1: 40 Einstellungen als Kontaktblatt in 3 Runden, 16 Kamera-/Staging-Fehler behoben (u. a. Kinder verdeckten Ich, Ben außerhalb des Bilds, Bunker-Boden war Gras, Hände vor Gesichtern, Jubel von hinten); 4 Bildbereiche neu gerendert",
-        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s angesehen, 0 Schwarzbilder, 0 Flacker-Ausreißer, −14,0 LUFS / TP −1,0; Musikabstand je Abschnitt 11,7 / 11,9 / 12,8 dB; check_cut + check_sync bestanden (0 von 36 Sätzen > 0,08 s); Ende 0,25 s nach dem letzten Wort; 54,7 s, 63 MB",
-        "Bekannt: Köchin in der Mensa recht klein im Bild; Lena beim Abheben weit weg"
+        "Durchgang 1: 59 Einstellungen in 3 Runden, 11 Kamera-/Licht-Fehler behoben, während des Renders 2 Stellen nachgebessert und 96 Bilder neu gerendert",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, 0 Schwarzbilder, 0 Flacker-Ausreißer, −14,0 LUFS / TP −0,9, Musikabstand 11,9–12,1 dB, check_cut + check_sync bestanden (0 von 53 Sätzen daneben), Ende 0,22 s nach dem letzten Wort, 67,8 s, 75 MB",
+        "Bekannt: „Interessiert nur keinen“ – Lena/Ben laufen erst spät ins Bild; „Danke“-Moment halbnah von der Seite; Ben auf dem Kirchturm recht klein"
       ],
       "status": "wartet",
       "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-tauben.mp4",
       "geplant_fuer": "heute ~19:30–20:00 nach Nils’ Okay im Chat (TikTok + YouTube) – nicht vom 18-Uhr-Lauf",
       "upload": {
-        "text": "An meiner Schule bekommt jeder mit 12 eine Superkraft … und meine ist die peinlichste. 🐦⚡ Welche Superkraft hättest du gern? #roblox #robloxstory #superkraft #meineschule #storytime #fyp",
+        "text": "An meiner Schule bekommt jeder mit 12 eine Superkraft … meine ist die peinlichste. Aber nur ich wusste, wer den Schlüssel versteckt hat. 🐦⚡ Hättest du ihn verraten? #roblox #robloxstory #superkraft #meineschule #storytime #fyp",
         "youtube_titel": "An meiner Schule hat jeder eine Superkraft – meine ist die peinlichste 🐦 #roblox #shorts",
         "tiktok_titel": "Meine Superkraft: Tauben 🐦",
-        "erster_kommentar": "Welche Superkraft hättest du an dieser Schule? 👀",
+        "erster_kommentar": "Hättest du Ben verraten? 👀",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-tauben.mp4"
       },
-      "ordner": "formate/meine-schule/folgen/2026-12-07-tauben"
+      "ordner": "formate/meine-schule/folgen/2026-12-07-tauben",
+      "version": "v2 (07.12. 19:25, nach Nils’ Feedback)"
     }
   ]
 }

@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30; CY = 1400
 TL = json.load(open('plan/timeline.json')); DUR = TL['duration']
 font = ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf', 100)
-YELLOW = (255, 214, 0); KEY = {'SUPERKRAFT', 'FLIEGEN', 'SCHNELL', 'FUSSBALL', 'WÄNDE', 'BUNKER', 'DRAN', 'GEWÜNSCHT', 'TAUBE', 'TAUBEN', 'HALLO', 'REDEN', 'ALLEIN', 'KEINEN', 'SCHULFEST', 'BLASS', 'SCHLÜSSEL', 'TRESOR', 'WEG', 'ZEUGNISSE', 'NICHTS', 'GEPFIFFEN', 'TAUSEND', 'SCHNABEL', 'GEJUBELT', 'HOCH', 'MENSA', 'UMSONST'}
+YELLOW = (255, 214, 0); KEY = {'SUPERKRAFT', 'SCHNELL', 'FUSSBALL', 'WÄNDE', 'BUNKER', 'FLIEGEN', 'LENA', 'FREUNDIN', 'GEBURTSTAG', 'BEN', 'DACH', 'DRAN', 'TAUBE', 'TAUBEN', 'HALLO', 'REDEN', 'GELACHT', 'ALLEIN', 'KEINEN', 'SCHULFEST', 'SCHLÜSSEL', 'TRESOR', 'ZEUGNISSE', 'PANIK', 'NICHTS', 'FLÜSTERTE', 'SELBST', 'VERSTECKT', 'KIRCHTURM', 'HELD', 'HAND', 'HOCHGEFLOGEN', 'ZUSAMMEN', 'GEJUBELT', 'DANKE', 'FREIWILLIG'}
 # Ian 01.12.: genau ein Wort pro Einblendung, jedes Wort bleibt bis zum nächsten stehen
 words = [w for s in TL['sentences'] for w in s['words']]
 clean = lambda x: re.sub(r"[^\wÄÖÜäöüß'-]", '', x['w']).upper()

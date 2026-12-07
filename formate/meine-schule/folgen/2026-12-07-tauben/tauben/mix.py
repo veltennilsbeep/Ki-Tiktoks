@@ -33,37 +33,38 @@ cues = []   # (Datei, Start, Gain, Optionen)
 def q(f, t, g, **o): cues.append((f, t, g, o))
 def at(i, k, j=0, n=1): a, b = shot(i, j, n); return a + (b - a) * k
 # --- Superkräfte ---
-q('lena_whoosh.mp3', 0.6, 0.3, length=2.0); q('renn_whoosh.mp3', 1.3, 0.3)
-q('hoch_whoosh.mp3', S(1) - 0.1, 0.35, length=1.2)
-q('renn_cartoon.mp3', S(2), 0.3); q('renn_whoosh.mp3', S(2) + 0.2, 0.35); q('whoosh_fast.mp3', at(2, 0.1, 1, 2), 0.25)
-q('roentgen.mp3', S(3), 0.3, length=1.3, lp=6000)
-q('bunkertuer.mp3', S(4) - 0.05, 0.35, lp=5000); q('roentgen.mp3', S(4) + 0.4, 0.2, length=1.2, lp=5000)
+q('lena_whoosh.mp3', 0.5, 0.3, length=1.6); q('renn_whoosh.mp3', at(0, 0.15, 1, 2), 0.3)
+q('renn_cartoon.mp3', S(1), 0.3); q('renn_whoosh.mp3', S(1) + 0.2, 0.35); q('whoosh_fast.mp3', at(1, 0.1, 1, 2), 0.25)
+q('roentgen.mp3', S(2), 0.3, length=1.1, lp=6000)
+q('bunkertuer.mp3', S(3) - 0.05, 0.35, lp=5000); q('roentgen.mp3', S(3) + 0.4, 0.2, length=1.0, lp=5000)
+q('hoch_whoosh.mp3', S(4) - 0.05, 0.3, length=1.2)
+# --- Lena + Ich (traurig, Cry) ---
+q('party_jubel.mp3', S(6), 0.15, length=1.0, lp=3000); q('wunsch_glitzer.mp3', S(6) + 0.2, 0.2, length=1.0)
+q('lachen.mp3', S(8), 0.12, length=0.8, lp=4000)
 # --- Geburtstag ---
-q('party_jubel.mp3', S(5), 0.3, length=1.8)
-q('wunsch_glitzer.mp3', S(6) + 0.2, 0.35, length=1.6)
-q('fluegel.mp3', S(7) + 0.1, 0.4, length=1.6)
-q('lachen.mp3', S(11), 0.3, length=S(12) - S(11) + 0.2)
-# --- allein ---
-q('fluegel.mp3', S(13) + 0.1, 0.25, length=1.2)
-q('fail_klavier.mp3', S(15), 0.3)
-# --- Schulfest / Problem ---
-q('party_jubel.mp3', S(16), 0.25, length=1.5)
-q('schnapp.mp3', S(18), 0.35, length=0.9)
-q('tresor.mp3', S(19), 0.3, length=1.4)
-q('spannung.mp3', S(21) - 0.05, 0.35, length=1.2)
-q('abflug.mp3', S(22) - 0.05, 0.35, length=1.0); q('renn_cartoon.mp3', S(23), 0.3); q('renn_whoosh.mp3', S(23) + 0.15, 0.35)
-q('roentgen.mp3', S(24), 0.25, length=1.8, lp=6000)
-q('traurige_troete.mp3', S(25) - 0.03, 0.3)
+q('party_jubel.mp3', S(9), 0.3, length=1.0)
+q('wunsch_glitzer.mp3', S(10) + 0.2, 0.3, length=1.6)
+q('fluegel.mp3', S(11) + 0.1, 0.4, length=1.5)
+q('lachen.mp3', S(16), 0.3, length=S(18) - S(16) + 0.1)
+q('fluegel.mp3', S(19) + 0.1, 0.22, length=1.2)
+# --- Schulfest ---
+q('party_jubel.mp3', S(22), 0.22, length=1.3)
+q('tresor.mp3', S(23), 0.3, length=1.3); q('schnapp.mp3', S(23) + 0.15, 0.3, length=0.9)
+q('spannung.mp3', S(25) - 0.05, 0.35, length=1.2)
+q('renn_cartoon.mp3', S(28), 0.3); q('renn_whoosh.mp3', S(28) + 0.15, 0.35)
+q('abflug.mp3', S(29) - 0.05, 0.35, length=1.0)
+q('roentgen.mp3', S(30), 0.25, length=1.4, lp=6000)
+q('traurige_troete.mp3', S(31) - 0.03, 0.22)
+q('fluegel.mp3', at(32, 0.15, 0, 2), 0.3, length=1.1)
+q('whoosh_air.mp3', S(33) - 0.1, 0.2); q('schluessel_ring.mp3', S(34) + 0.2, 0.3, length=1.4)
 # --- Lösung ---
-q('pfiff.mp3', at(26, 0.45), 0.4)
-q('schwarm.mp3', S(28) - 0.05, 0.45, length=2.6); q('fluegel.mp3', S(28), 0.4, length=2.2)
-q('fluegel.mp3', S(29) + 0.3, 0.35, length=1.6); q('schluessel.mp3', S(30), 0.35); q('schluessel_ring.mp3', S(30) + 0.1, 0.3, length=1.5)
-q('jubel.mp3', S(31) - 0.05, 0.4, length=S(33) - S(31) + 0.3)
-q('hoch_glitzer.mp3', S(32), 0.3, length=1.5); q('hoch_whoosh.mp3', S(33) - 0.1, 0.35, length=1.3)
-q('teller.mp3', S(35) + 0.3, 0.35); q('fluegel.mp3', S(35) + 0.8, 0.2, length=1.0)
+q('hoch_whoosh.mp3', S(42) - 0.05, 0.4, length=1.4); q('hoch_glitzer.mp3', S(42) + 0.2, 0.25, length=1.2)
+q('schluessel.mp3', at(43, 0.45), 0.35); q('schluessel_ring.mp3', at(43, 0.5), 0.25, length=1.2)
+q('jubel.mp3', S(44) - 0.05, 0.4, length=S(45) - S(44) + 0.3)
+q('fluegel.mp3', S(51), 0.3, length=1.3); q('fluegel.mp3', S(52) + 0.2, 0.2, length=0.7)
 
-# Musik-Plan Tauben: numbers (lustig) -> fallen_down (allein + Schlüssel weg) -> numbers (Tauben retten den Tag)
-MUSIK = [('numbers.mp3', 0.0, S(12) + 0.4, 0.0, 0.2, 0.9, -27.0), ('fallen_down.mp3', S(12) - 0.4, S(28) + 0.3, 0.0, 0.9, 0.7, -27.0), ('numbers.mp3', S(28) - 0.3, None, 30.0, 0.4, 0.25, -27.0)]
+# Musik-Plan Tauben v2: numbers (Superkräfte) -> cry (Lena geht, ausgelacht, allein) -> fallen_down (Schlüssel weg, Entscheidung) -> numbers (Flug, Happy End)
+MUSIK = [('numbers.mp3', 0.0, S(5) + 0.4, 0.0, 0.2, 0.9, -27.0), ('cry.mp3', S(5) - 0.4, S(22) + 0.4, 0.0, 0.8, 0.9, -28.5), ('fallen_down.mp3', S(22) - 0.4, S(42) + 0.3, 0.0, 0.9, 0.7, -27.0), ('numbers.mp3', S(42) - 0.3, None, 20.0, 0.4, 0.25, -27.0)]
 
 def lufs(f):
     o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr

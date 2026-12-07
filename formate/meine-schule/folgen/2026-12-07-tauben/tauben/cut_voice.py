@@ -1,6 +1,6 @@
 # Pausen eng schneiden (Ian 01.12.: „tak, tak, tak“), danach atempo 1.1; Wortzeiten neu abbilden und pro Satz neu verteilen
 import json, re, subprocess
-VO = '../audio/voiceover_raw.mp3'   # Adam normal, ohne Pitch
+VO = '../audio/voiceover_raw_v2.mp3'   # v2 (Tiefe), Adam normal, ohne Pitch
 TEMPO = 1.1
 TL = json.load(open('plan/timeline_lang.json')); S = TL['sentences']
 L = open('plan/silence.txt').read()
