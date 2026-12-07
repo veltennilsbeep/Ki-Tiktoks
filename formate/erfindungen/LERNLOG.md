@@ -21,6 +21,8 @@
 
 - 06.12. (Produktion #11 Kühlschrank, 63,6 s): Hook wie Föhn (erster Handgriff ab Bild 1), „Ach so!“-Moment im letzten Drittel (warme Rückseite), Payoff dunkle Küche nachts. Thermometer-Grafik als Beweis „wird kälter“. Messen: hält die kürzere Länge + späte Aha-Stelle die Weiterschau über 70 %?
 - Technik #11: Hammer-Schwungebene immer quer zur Kamera und senkrecht (Stiel nach unten, Schattenboden tiefer legen); horizontale Schwünge sieht man im Hochformat nicht. Glühende Teile nur im Moment der Aussage, sonst wirkt es wie rotes Plastik.
+- 07.12. (Produktion #12 Staubsauger, 62,6 s): Alltagsgerät laut Plan, früher Gag bei 10 s (Staub fliegt in die Kamera), Saugkraft-Balken, Prototypen-Wand zum Fakt „5127 Prototypen“ (Kommentar-Köder), Payoff Wohnzimmer am Filmabend. Messen: hält der Gag bei 10 s die Kurve im ersten Drittel? Bringt der Prototypen-Fakt Kommentare?
+- Technik #12: Voiceover-Pausen automatisch per `cut_vo.py` (silencedetect, Pausen > 0,12 s auf 0,1 s) + atempo 1,05, Zeitabbildung in `tmap.py`. Dynamische Teile (Leder-Balg als BufferGeometry, Schlauch als Bezier-Tube pro Frame) laufen zustandslos und ohne Flackern. Staubwolke „in die Kamera“: Partikel höchstens ~70 % zur Kamera ziehen, sonst ist das Bild 0,5 s komplett grau.
 
 ## Nils’ Feedback
 - 05.12. abends (Chat): Föhn auf 05.12. 20:00 vorgezogen. Nächstes Video direkt produzieren und 06.12. um 10:00 posten (10 Uhr „geht eigentlich auch“).

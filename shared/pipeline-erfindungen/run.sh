@@ -1,7 +1,7 @@
 #!/bin/bash
 # Worker: rendert die angegebenen 8-s-Abschnitte, überspringt fertige. VIDEO=<datei.js> (Standard: neueste Folge)
 cd /tmp/work/scene
-VIDEO=${VIDEO:-11.js}
+VIDEO=${VIDEO:-12.js}
 for k in "$@"; do
   out=/tmp/work/parts/p$(printf %02d $k).mp4
   [ -f "$out" ] && continue
