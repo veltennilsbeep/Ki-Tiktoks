@@ -35,6 +35,7 @@ Die Zielgruppe ist jung, aber die Welt soll sich **echt** anfühlen („dass man
 
 ### Charaktere: viel Mühe ins Design (Nils, 07.12.)
 Jede Hauptfigur bekommt ein durchdachtes, wiedererkennbares Outfit mit 2–3 Details (Jacke über Shirt, Print, Kappe/Stirnband/Haarspange, Brille, Rucksack, Sneaker-Farben, Uhr) und eine Silhouette, die man sofort unterscheidet. Farbe passend zur Rolle (Ich am auffälligsten). Vor dem Video ein **Figuren-Kontaktblatt** (alle Figuren nebeneinander, vorn + 3/4) rendern und prüfen. Nebenfiguren ebenfalls abwechslungsreich (nicht alle im selben Shirt).
+**Nach Tauben v2 (Nils, 07.12. abends): noch detaillierter, coolere Kleidung.** Streetwear-Look statt Grundfarben-Blöcke: Sneaker mit weißer Sohle + Farbakzent, Jacken mit Reißverschluss/Kapuze/Ärmelstreifen/Print, Hosen mit Taschen/Umschlag, Caps (auch verkehrt), Ketten, Beanies, Muster (Karo, Camo, Farbblöcke), Logos/Patches, Frisuren mit mehr Form. Pro Hauptfigur mind. 4–5 Details.
 
 ## 4. Inszenierung
 - Was der Erzähler gerade beschreibt, ist groß im Bild. Gags brauchen den Schnitt auf die Reaktion (Nahaufnahme).
