@@ -1,0 +1,27 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-07-arztpraxis-teil2/audio/vo/vo_t02.mp3",
+  "bytes": 83624,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-07-arztpraxis-teil2/audio/vo/vo_d05.mp3",
+  "bytes": 42664,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-07-arztpraxis-teil2/audio/vo/vo_t12.mp3",
+  "bytes": 58964,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-07-arztpraxis-teil2/audio/vo/vo_m13.mp3",
+  "bytes": 43918,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-07-arztpraxis-teil2/audio/vo/vo_c14.mp3",
+  "bytes": 71921,
+  "ok": true
+ }
+]
