@@ -45,3 +45,5 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 
 ## Erkenntnisse
 - 07.12. (Analyse): Noch keine Daten zum neuen Format. Messlatte: TikTok > 280, YouTube > 1.400 wäre besser als alles Aero. Teil 2 wird heute gebaut, bevor Teil-1-Zahlen da sind → Teil 2 muss auch ohne Teil 1 verständlich sein (Backrooms-Lehre: Teil 2 ohne Kontext floppt).
+
+- 07.12. 18:15 (Upload-Lauf): Teil 2 **nicht** eingeplant – im Uploads-Repo lag nur v1 (von Nils abgelehnt), v2 noch ohne fertige MP4/JSON. Wird eingeplant, sobald v2 fertig ist (Slot 08.12. 10:00).

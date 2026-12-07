@@ -20,7 +20,7 @@
         "Durchgang 2 (Standbilder alle 1,5 s auf dem korrigierten Stand, dann final 1080×1920): Kontaktblatt ok, erste 4 Bilder gleich (Hook), 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck)",
         "Ton: −14,1 LUFS, Peak −1,4 dBFS, Musik 14,5 dB unter Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“"
       ],
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-07-tier-doku-hamster.mp4",
       "upload": {
         "text": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹 Wir bauen ihm alles neu – und am Ende die Frage: Wie weit rennt ein Hamster in EINER Nacht? 🤯 #tierarchitekt #hamster #haustiere #animation #shorts",
@@ -28,7 +28,8 @@
         "tiktok_titel": "Dein Hamster braucht KEIN Zoohandel-Laufrad 🐹",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-tier-doku-hamster.mp4"
       },
-      "version": "v2 (07.12., im Chat)"
+      "version": "v2 (07.12., im Chat)",
+      "geplant_fuer": "08.12. 18:00 · TikTok + YouTube (Metricool-Post 458099867, v2)"
     }
   ]
 }

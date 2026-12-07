@@ -1,42 +1,41 @@
 {
- "videos": [
-  {
-   "id": "2026-12-07-backrooms-level33-tag2",
-   "format": "Backrooms (Tage)",
-   "ordner": "formate/backrooms/folgen/2026-12-07-level33-tag2",
-   "titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33",
-   "dauer": "50 s",
-   "was_neu": [
-    "v3 (Nils: Anfang zu langsam): Forscher kommen zügig rein statt langsam zu laufen; Ereignisse ab dem ersten Satz – eine Puppe am Gang hat den Kopf nach euch umgedreht, der Projektor flackert auf, Blau zeigt auf die Leinwand, nach der Regel schaut die Puppe plötzlich wieder nach vorn",
-    "v2 nach Nils’ Feedback (Chat 07.12.): Einstieg gesprochen „Du bist in den Backrooms gefangen. Tag 2.“ (passt zur Einblendung TAG 2)",
-    "v2: kein Countdown und kein Ticken/Herzschlag mehr bei der Frage – direkt nach „… anleuchten?“ rennt der Kollege los",
-    "v2: neues Ende „Kommentiere, wenn du überlebt hättest. Folge für Tag 3.“ – du lehnst dich im Flur gegen die zugefallene Tür",
-    "Erster Tag ohne Fahrstuhl-Intro: groß „TAG 2 / LEVEL 33“ und die gelben Forscher kommen ab Frame 0 durch die Kinotür (Test: Intro vs. direkter Einstieg)",
-    "Neuer Raum: altes Kino im OG, in jedem der 36 Sessel sitzt eine Puppe; Regel steht als Stummfilm-Zwischentitel auf der Leinwand",
-    "Neue Gefahr (nicht wie gestern): Starrer – die Puppen bewegen sich nur, wenn niemand hinsieht; dann reißt der Film und es wird dunkel",
-    "Frage ergibt sich indirekt aus der Regel: A im Dunkeln rennen / B rückwärts gehen und die Puppen anleuchten",
-    "Taschenlampen mit echtem Lichtkegel, Kollege Blau rennt – nur seine Lampe rollt den Gang hinunter (kein Gore)",
-    "Musik im Dunkeln komplett aus, nur Herzschlag/Atmen; kein lauter Effekt am Anfang (nur leiser Projektor)",
-    "49,6 s, 48 Einstellungen (Ø 1,08 s)"
-   ],
-   "pruefung": [
-    "v3: 481 Bilder des Einstiegs neu gerendert, Standbilder + Kontaktblatt geprüft, Ton unverändert gut (−14,6 LUFS, Musik 13,4 dB unter der Stimme)",
-    "v2: neue Bilder (Einstieg 2,7 s, Ende 2,6 s) als Standbilder + Kontaktblatt geprüft, Countdown sauber rausgeschnitten (kein Rest-Bild), Untertitel der neuen Sätze 3–4 Frames korrigiert, keine Schwarzbilder, −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme, Ende 0,21 s nach dem letzten Wort",
-    "Durchgang 1 (Standbilder je Einstellung, 3 Runden): Figuren mit Rücken zur Kamera, Taschenlampen ausgefressen, Dunkelszenen zu schwarz, 9 Kameras in Köpfen/Sesseln, Leiste durchs Notausgang-Schild → behoben",
-    "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter): 0,2 s Schwarzbild, 3 verdeckte Einstellungen, Plakette kollidiert mit Schild, A/B zu klein, Untertitel 1–2 Frames zu spät → behoben, 129 Frames neu gerendert",
-    "Automatisch: keine Schwarzbilder, Helligkeitssprünge nur an Schnitten/Filmriss; Ton −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort"
-   ],
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-07-backrooms-level33-tag2.mp4",
-   "upload": {
-    "text": "Tag 2 in Level 33 – das Kino 😱 Die Puppen bewegen sich nur, wenn niemand hinsieht … und dann reißt der Film. Rennen oder rückwärts mit Lampe – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
-    "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
-    "tiktok_titel": "Tag 2: Puppen im Kino 😱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4",
-    "hinweis": "MP4 liegt NICHT im Uploads-Repo (Backrooms-Lauf hat keinen Zugriff darauf). Nils hat am 07.12. erlaubt: Die Datei liegt im Arbeits-Repo auf dem Zweig upload-tmp-backrooms unter videos/2026-12-07-backrooms-level33-tag2.mp4. 18-Uhr-Lauf: von dort ins Uploads-Repo (videos/2026-12-07-backrooms-level33-tag2.mp4) kopieren, Raw-URL prüfen, dann einplanen (08.12. 19:00) und den Zweig danach löschen (git push origin --delete upload-tmp-backrooms)."
-   },
-   "geplant_fuer": "Vorschlag 08.12. 19:00 · TikTok + YouTube",
-   "version": "v3 (07.12., im Chat)"
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-07-backrooms-level33-tag2",
+      "format": "Backrooms (Tage)",
+      "ordner": "formate/backrooms/folgen/2026-12-07-level33-tag2",
+      "titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33",
+      "dauer": "50 s",
+      "was_neu": [
+        "v3 (Nils: Anfang zu langsam): Forscher kommen zügig rein statt langsam zu laufen; Ereignisse ab dem ersten Satz – eine Puppe am Gang hat den Kopf nach euch umgedreht, der Projektor flackert auf, Blau zeigt auf die Leinwand, nach der Regel schaut die Puppe plötzlich wieder nach vorn",
+        "v2 nach Nils’ Feedback (Chat 07.12.): Einstieg gesprochen „Du bist in den Backrooms gefangen. Tag 2.“ (passt zur Einblendung TAG 2)",
+        "v2: kein Countdown und kein Ticken/Herzschlag mehr bei der Frage – direkt nach „… anleuchten?“ rennt der Kollege los",
+        "v2: neues Ende „Kommentiere, wenn du überlebt hättest. Folge für Tag 3.“ – du lehnst dich im Flur gegen die zugefallene Tür",
+        "Erster Tag ohne Fahrstuhl-Intro: groß „TAG 2 / LEVEL 33“ und die gelben Forscher kommen ab Frame 0 durch die Kinotür (Test: Intro vs. direkter Einstieg)",
+        "Neuer Raum: altes Kino im OG, in jedem der 36 Sessel sitzt eine Puppe; Regel steht als Stummfilm-Zwischentitel auf der Leinwand",
+        "Neue Gefahr (nicht wie gestern): Starrer – die Puppen bewegen sich nur, wenn niemand hinsieht; dann reißt der Film und es wird dunkel",
+        "Frage ergibt sich indirekt aus der Regel: A im Dunkeln rennen / B rückwärts gehen und die Puppen anleuchten",
+        "Taschenlampen mit echtem Lichtkegel, Kollege Blau rennt – nur seine Lampe rollt den Gang hinunter (kein Gore)",
+        "Musik im Dunkeln komplett aus, nur Herzschlag/Atmen; kein lauter Effekt am Anfang (nur leiser Projektor)",
+        "49,6 s, 48 Einstellungen (Ø 1,08 s)"
+      ],
+      "pruefung": [
+        "v3: 481 Bilder des Einstiegs neu gerendert, Standbilder + Kontaktblatt geprüft, Ton unverändert gut (−14,6 LUFS, Musik 13,4 dB unter der Stimme)",
+        "v2: neue Bilder (Einstieg 2,7 s, Ende 2,6 s) als Standbilder + Kontaktblatt geprüft, Countdown sauber rausgeschnitten (kein Rest-Bild), Untertitel der neuen Sätze 3–4 Frames korrigiert, keine Schwarzbilder, −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme, Ende 0,21 s nach dem letzten Wort",
+        "Durchgang 1 (Standbilder je Einstellung, 3 Runden): Figuren mit Rücken zur Kamera, Taschenlampen ausgefressen, Dunkelszenen zu schwarz, 9 Kameras in Köpfen/Sesseln, Leiste durchs Notausgang-Schild → behoben",
+        "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter): 0,2 s Schwarzbild, 3 verdeckte Einstellungen, Plakette kollidiert mit Schild, A/B zu klein, Untertitel 1–2 Frames zu spät → behoben, 129 Frames neu gerendert",
+        "Automatisch: keine Schwarzbilder, Helligkeitssprünge nur an Schnitten/Filmriss; Ton −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-backrooms-level33-tag2.mp4",
+      "upload": {
+        "text": "Tag 2 in Level 33 – das Kino 😱 Die Puppen bewegen sich nur, wenn niemand hinsieht … und dann reißt der Film. Rennen oder rückwärts mit Lampe – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+        "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
+        "tiktok_titel": "Tag 2: Puppen im Kino 😱",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4"
+      },
+      "geplant_fuer": "08.12. 19:00 · TikTok + YouTube (Metricool-Post 458099751, v3)",
+      "version": "v3 (07.12., im Chat)"
+    }
+  ]
 }

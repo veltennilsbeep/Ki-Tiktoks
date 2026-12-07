@@ -20,14 +20,15 @@
         "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1–2 Bilder/s): bei 10 s war das Bild 0,6 s komplett grau (Staubwolke zu dicht) und die Draufsicht auf die Lederklappe überstrahlt → Staub dünner, Kamera flacher, 8–16 s neu gerendert",
         "Durchgang 2 (finales MP4): 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Hook in den ersten 1–2 s, Ende 0,14 s nach dem letzten Wort; Ton gesamt −15,5 LUFS, Spitze −3,1 dBFS; musikpegel.py: Musik −27,6 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,9 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; 62,6 MB"
       ],
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-07-erfindungen-staubsauger.mp4",
       "upload": {
         "text": "Wir erfinden den Staubsauger nach 🌪️ Vom Blasebalg über den Kissenbezug bis zum Zyklon – und warum dafür 5127 Prototypen nötig waren. Welche Erfindung als Nächstes? 👇 #staubsauger #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
         "youtube_titel": "Wir erfinden den Staubsauger nach 🌪️ #shorts",
         "tiktok_titel": "Wir erfinden den Staubsauger nach",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-erfindungen-staubsauger.mp4"
-      }
+      },
+      "geplant_fuer": "08.12. 20:00 · TikTok + YouTube (Metricool-Post 458099981)"
     }
   ]
 }
