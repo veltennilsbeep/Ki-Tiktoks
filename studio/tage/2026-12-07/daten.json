@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-07",
- "stand": "07:48 – Produktion Notfall-Alarm",
+ "stand": "08:05 – Produktion Backrooms",
  "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00.",
  "kanaele": [
   {
@@ -110,6 +110,37 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-07-backrooms-level33-tag2",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-07-level33-tag2",
+   "titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33",
+   "dauer": "47 s",
+   "was_neu": [
+    "Erster Tag ohne Fahrstuhl-Intro: groß „TAG 2 / LEVEL 33“ und die gelben Forscher kommen ab Frame 0 durch die Kinotür (Test: Intro vs. direkter Einstieg)",
+    "Neuer Raum: altes Kino im OG, in jedem der 36 Sessel sitzt eine Puppe; Regel steht als Stummfilm-Zwischentitel auf der Leinwand",
+    "Neue Gefahr (nicht wie gestern): Starrer – die Puppen bewegen sich nur, wenn niemand hinsieht; dann reißt der Film und es wird dunkel",
+    "Frage ergibt sich indirekt aus der Regel: A im Dunkeln rennen / B rückwärts gehen und die Puppen anleuchten",
+    "Taschenlampen mit echtem Lichtkegel, Kollege Blau rennt – nur seine Lampe rollt den Gang hinunter (kein Gore)",
+    "Musik im Dunkeln komplett aus, nur Herzschlag/Atmen; kein lauter Effekt am Anfang (nur leiser Projektor)",
+    "Kürzer und schneller: 46,6 s statt 55 s, 44 Einstellungen (Ø 1,06 s)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder je Einstellung, 3 Runden): Figuren mit Rücken zur Kamera, Taschenlampen ausgefressen, Dunkelszenen zu schwarz, 9 Kameras in Köpfen/Sesseln, Leiste durchs Notausgang-Schild → behoben",
+    "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter): 0,2 s Schwarzbild, 3 verdeckte Einstellungen, Plakette kollidiert mit Schild, A/B zu klein, Untertitel 1–2 Frames zu spät → behoben, 129 Frames neu gerendert",
+    "Automatisch: keine Schwarzbilder, Helligkeitssprünge nur an Schnitten/Filmriss; Ton −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-07-backrooms-level33-tag2.mp4",
+   "upload": {
+    "text": "Tag 2 in Level 33 – das Kino 😱 Die Puppen bewegen sich nur, wenn niemand hinsieht … und dann reißt der Film. Rennen oder rückwärts mit Lampe – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+    "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
+    "tiktok_titel": "Tag 2: Puppen im Kino 😱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4",
+    "hinweis": "Upload-Repo fehlt in diesem Lauf: MP4 liegt noch NICHT im Uploads-Repo (Push verweigert). Vor dem Einplanen hochladen."
+   },
+   "geplant_fuer": "Vorschlag 08.12. 19:00 · TikTok + YouTube"
+  },
   {
    "id": "2026-12-07-tier-doku-hamster",
    "format": "Tier-Doku",

@@ -25,6 +25,9 @@ YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 - 0 Kommentare: „Folge für Part 2“ bringt niemanden zum Schreiben.
 
 ## Produktion
+- 07.12. (Produktion): **Level 33 Tag 2 – Das Kino** (46,6 s, 1080×1920, für 08.12. 19:00). Erster Tag ohne Fahrstuhl-Intro: Karte „TAG 2 / LEVEL 33“ + Forscher kommen ab Frame 0 durch die Kinotür (Test Intro vs. direkt). Gefahr **Starrer** (Puppen bewegen sich nur ungesehen) + Licht-aus, Regel auf der Leinwand („Lass die Puppen nie aus den Augen“), Frage A „im Dunkeln rennen“ / B „rückwärts + anleuchten“ (indirekt aus der Regel). Blau rennt → nur seine Lampe rollt den Gang hinunter. Musik im Dunkeln aus (Stille als Spannung). Kürzer als Tag 1 (46,6 vs. 55,4 s).
+- Technik-Lehre 07.12.: Halte-Keys brauchen immer eine Blickrichtung (sonst drehen sich stehende Figuren mit dem Rücken zur Kamera). Taschenlampen-SpotLight max. ~9, sonst fressen Puppen in 1–2 m aus. Sitzende Puppen: Kopf + Oberkörper drehen, nur Kopf reicht nicht für „schauen zu euch“.
+- Nächster Tag (Tag 3): neuer Kollege dazu (Funk/anderes Team), Gefahr weder Starrer noch Große Halle (z. B. Food-Court = Verstecken oder Wahl zwischen Wegen).
 - 07.12. (Analyse): Keine neuen Zahlen zum Tage-Format – Level 33 Tag 1 geht erst heute 19:00 raus. Altes Format zum Abschluss: TikTok stabil 216–290, YouTube Teil 1 ~1.500–1.700, Teil 2 meist deutlich drunter. Vergleichsbasis für Tag 1: TikTok ~230 Views, YouTube ~1.500, Metricool-Ø ~30 s.
 - 06.12.: **Level 33 Tag 1** (Liminal Retail, 55,4 s, 1080×1920) – erstes Video im Tage-Format. Für 07.12. 19:00 vorgeschlagen. Messen: TikTok % nach 7 s (vorher ~29 %), YouTube weitergeschaut (vorher 58–63 %).
 - Technik-Lehre 06.12.: Sichtbarkeit von Figuren (Kamera-Verdeckung) jeden Frame zurücksetzen – sonst verschwindet die Figur nach der ersten nahen Einstellung für den Rest des Videos. Intro-Clip war nur 540p: im Kit liegt das Original, mux.sh skaliert ihn hoch und zähmt den Ton.
