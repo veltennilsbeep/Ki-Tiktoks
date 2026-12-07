@@ -5,11 +5,12 @@ from PIL import Image, ImageDraw, ImageFont
 W = int(sys.argv[1]); outdir = sys.argv[2]; H = W * 16 // 9; FPS = 30; K = W / 1080
 FONT = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
 YEL = (232, 197, 71); RED = (232, 72, 60); WHITE = (255, 255, 255)
-T = json.load(open('plan/timeline.json')); DUR = T['dur']; P0, P1 = T['pause']; S = T['sentences']
-KEY = {'KINO', 'PUPPE', 'PUPPEN', 'SESSEL', 'LEINWAND', 'NOTAUSGANG', 'DUNKEL', 'DUNKELN', 'RENNEN', 'RÜCKWÄRTS', 'ANLEUCHTEN', 'LAMPE', 'LICHT', 'ERSTARRT', 'VISIER', 'TÜR', 'DRAUSSEN', 'TAG', '3'}
+T = json.load(open('plan/timeline_v2.json')); DUR = T['dur']; S = T['sentences']  # v2: kein Countdown mehr
+P0 = P1 = -1
+KEY = {'BACKROOMS', 'GEFANGEN', '2', 'KOMMENTIERE', 'ÜBERLEBT', 'KINO', 'PUPPE', 'PUPPEN', 'SESSEL', 'LEINWAND', 'NOTAUSGANG', 'DUNKEL', 'DUNKELN', 'RENNEN', 'RÜCKWÄRTS', 'ANLEUCHTEN', 'LAMPE', 'LICHT', 'ERSTARRT', 'VISIER', 'TÜR', 'DRAUSSEN', 'TAG', '3'}
 cues = []
 for si, sen in enumerate(S):
-    rule = si in (3, 9)
+    rule = si in (5, 11)
     for w in sen['words']:
         txt = w[0].upper().replace('„', '').replace('“', '').rstrip(',.:?!')
         clean = re.sub(r'[^\wÄÖÜß]', '', txt)
@@ -42,7 +43,7 @@ def paste(fr, im, cx, cy, u=None, fade=1.0):
         sc, rot = pop(u); im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc)))).rotate(rot * 0.5, expand=True, resample=Image.BICUBIC)
     if fade < 1: im = im.copy(); im.putalpha(im.getchannel('A').point(lambda v: int(v * fade)))
     fr.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
-RULE0 = S[3]['t1']; A0, B0 = S[13]['words'][3][1], S[13]['words'][8][1]
+RULE0 = S[5]['t1']; A0, B0 = S[15]['words'][3][1], S[15]['words'][8][1]; AB1 = S[16]['t0'] + 0.5
 C = {}
 def c(key, fn): return C.get(key) or C.setdefault(key, fn())
 os.makedirs(outdir, exist_ok=True)
@@ -55,15 +56,15 @@ for n in range(0, int(round(DUR * FPS))):
                 im = c(('w', w, col), lambda: text_img(w, int(96 * K), col, max(2, int(9 * K))))
                 if im.width > W * 0.92: im = im.resize((int(W * 0.92), int(im.height * W * 0.92 / im.width)))
                 paste(fr, im, W / 2, 1400 * K, t - a)
-    if t < 2.75:
-        out = max(0.0, (t - 2.4) / 0.35); paste(fr, c('card', lambda: card('TAG 2', 'LEVEL 33')), W / 2, 330 * K, t + 0.25, 1 - out)
+    if t < 3.05:
+        out = max(0.0, (t - 2.7) / 0.35); paste(fr, c('card', lambda: card('TAG 2', 'LEVEL 33')), W / 2, 330 * K, t + 0.25, 1 - out)
     if False and S[2]['t0'] <= t < S[3]['t0'] + 0.25:
         out = max(0.0, (t - S[3]['t0']) / 0.25); paste(fr, c('tag', lambda: text_img('TAG 1', int(190 * K), YEL, max(3, int(14 * K)))), W / 2, 760 * K, t - S[2]['t0'], 1 - out)
-    if RULE0 <= t < S[21]['t0'] and not in_cd:
+    if RULE0 <= t < S[23]['t0'] and not in_cd:
         paste(fr, c('rule', lambda: pill('PUPPEN NIE AUS DEN AUGEN', YEL, 44, 'REGEL:')), W / 2, 215 * K, (t - RULE0) if t - RULE0 < 1 else None)
-    if A0 <= t < P1:
+    if A0 <= t < AB1:
         paste(fr, c('A', lambda: pill('IM DUNKELN RENNEN', YEL, 56, 'A')), W / 2, 350 * K, (t - A0) if t - A0 < 1 else None)
-    if B0 <= t < P1:
+    if B0 <= t < AB1:
         paste(fr, c('B', lambda: pill('RÜCKWÄRTS + ANLEUCHTEN', YEL, 56, 'B')), W / 2, 490 * K, (t - B0) if t - B0 < 1 else None)
     if in_cd:
         k = int((t - P0) / ((P1 - P0) / 3)); k = min(k, 2); num = '321'[k]; u = t - P0 - k * (P1 - P0) / 3

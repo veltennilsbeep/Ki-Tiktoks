@@ -21,3 +21,10 @@
 - Untertitel-Sync an 9 Stellen gegen den Audio-Einsatz gemessen: Untertitel lagen 1–2 Frames zu spät (Ø ~40 ms) → alle Wörter 40 ms früher.
 - Automatisch: keine Schwarzbilder (blackdetect), Helligkeitssprünge nur an Schnitten + beim gewollten Filmriss (0,7 s).
 - Final: 1080×1920, 30 fps, 46,57 s, 37,6 MB; Ton −14,6 LUFS, Spitze −1,5 dBFS, erste 2 s max. −3,8 dB (nur Stimme + leiser Projektor), Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort.
+
+## v2 (Chat mit Nils, 07.12. nachmittags)
+Nils: Einstieg „Du bist in den Backrooms gefangen. Tag 2.“ sprechen; keinen Countdown/Entscheidungs-Pause mit Soundeffekt bei der Frage, direkt auflösen; am Ende „Kommentiere, wenn du überlebt hättest.“ + „Folge für Tag 3.“
+- Zusatz-Sätze neu mit Daniel erzeugt, gleich geschnitten (Pausen kurz, atempo 1,08), gleiche Lautheit wie das Haupt-VO.
+- Bild: 2,7 s neuer Einstieg (Forscher kommen aus dem dunklen Vorraum durch die Kinotür, 2 Einstellungen), Countdown-Stück (2,3 s, alt 28,27–30,53 s) rausgeschnitten, Ende um 2,6 s verlängert (Tür fällt ins Schloss, du lehnst dich dagegen und rutschst runter, 3 Einstellungen). Alles dazwischen sind die geprüften Bilder aus v1 (`scripts/assemble_v2.py`).
+- Ton: Ticken und Herzschlag bei der Frage raus, Atmen läuft bis zur Frage, Tür-Schlag am Ende dumpf. Ergebnis −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme.
+- Prüfung: keine Schwarzbilder, Untertitel-Einsatz an 6 Stellen gemessen (Zusatz-Sätze lagen 3–4 Frames zu früh → korrigiert), Ende 0,21 s nach dem letzten Wort. 49,6 s.

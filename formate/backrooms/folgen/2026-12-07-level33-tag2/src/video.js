@@ -4,7 +4,7 @@ import { makeTrack as T, makePoseKeys as PK, placeActor, camShot, checkShots, sh
 import { rampY, ROW_Z, ROW_Y, SEAT_X, TOP_Y } from './kino.js';
 const PI = Math.PI;
 const TL = await (await fetch('./plan/timeline.json')).json();
-export const DUR = TL.dur;
+export const DUR = TL.dur; const EXT = 49.2; // v2: Ende um den neuen Schlusssatz verlängert
 const s = i => TL.sentences[i].t0;
 const W = (i, k) => TL.sentences[i].words[k][1];
 const [P0, P1] = TL.pause;
@@ -16,14 +16,14 @@ export function build(ctx) {
   const BACK0 = s(18), LAST = s(20), DOOR0 = W(21, 2), OUT = s(22);
 
   // ---------- Crew ----------
-  const duT = T([[0, 0.25, 12.75, { y: TOP_Y, ry: PI }], [3.7, 0.25, 10.9, { y: TOP_Y, ry: PI }], [8.15, 0.25, 10.9, { y: TOP_Y, ry: PI }], [11.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [13.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [14.0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }],
+  const duT = T([[-2.7, 0.25, 14.6, { y: TOP_Y - 0.05, ry: PI }], [0, 0.25, 12.75, { y: TOP_Y, ry: PI, lin: 1 }], [3.7, 0.25, 10.9, { y: TOP_Y, ry: PI }], [8.15, 0.25, 10.9, { y: TOP_Y, ry: PI }], [11.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [13.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [14.0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }],
     [BACK0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }], [39.6, 0.3, 3.4, { y: ry(3.4), ry: 0, keepRy: 1 }], [40.7, 2.0, 2.2, { y: 0, ry: -PI / 2, keepRy: 1 }], [DOOR0 - 0.1, 2.0, 2.2, { y: 0, ry: -PI / 2, keepRy: 1 }],
-    [OUT - 0.2, 3.5, 1.75, { y: 0, ry: -PI / 2, keepRy: 1 }], [OUT + 0.6, 4.3, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR, 4.35, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }]]);
-  const blT = T([[0, -0.3, 13.3, { y: TOP_Y, ry: PI }], [3.9, -0.3, 11.4, { y: TOP_Y, ry: PI }], [8.3, -0.3, 11.4, { y: TOP_Y, ry: PI }], [11.6, -0.35, 7.75, { y: ry(7.75), ry: PI }], [13.45, -0.35, 7.75, { y: ry(7.75), ry: PI }], [14.05, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }],
+    [OUT - 0.2, 3.5, 1.75, { y: 0, ry: -PI / 2, keepRy: 1 }], [OUT + 0.6, 4.3, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR, 4.35, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR + 0.25, 4.35, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR + 0.95, 3.75, 1.75, { y: 0, ry: PI / 2, keepRy: 1 }], [EXT, 3.72, 1.75, { y: 0, ry: PI / 2, keepRy: 1 }]]);
+  const blT = T([[-2.7, -0.3, 15.2, { y: TOP_Y - 0.05, ry: PI }], [0, -0.3, 13.3, { y: TOP_Y, ry: PI, lin: 1 }], [3.9, -0.3, 11.4, { y: TOP_Y, ry: PI }], [8.3, -0.3, 11.4, { y: TOP_Y, ry: PI }], [11.6, -0.35, 7.75, { y: ry(7.75), ry: PI }], [13.45, -0.35, 7.75, { y: ry(7.75), ry: PI }], [14.05, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }],
     [RUN, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }], [RUN + 0.35, -0.3, 7.3, { y: ry(7.3) }], [31.4, -0.15, 6.3, { y: ry(6.3), lin: 1 }], [32.5, 0.1, 5.4, { y: ry(5.4) }], [DUR, 0.1, 5.4, { y: ry(5.4) }]], { stride: 1.5 });
   const tr = { du: duT, blau: blT };
   const pk = {
-    du: PK([[0, {}], [3.7, { lookPitch: 0.1 }], [8.1, { lookPitch: 0.05 }], [11.4, { lookPitch: 0.12 }], [13.4, { lookPitch: 0.1 }], [13.7, { flinch: 0.8, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [DARK, { brace: 0.4, crouch: 0.15 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST + 0.2, { flinch: 0.6, brace: 0.5, reachR: 0.55 }], [42.6, { flinch: 0.2, brace: 0.5, reachR: 0.55 }], [OUT, { brace: 0.3, reachR: 0.5 }], [DUR, { brace: 0.3, reachR: 0.5 }]]),
+    du: PK([[0, {}], [3.7, { lookPitch: 0.1 }], [8.1, { lookPitch: 0.05 }], [11.4, { lookPitch: 0.12 }], [13.4, { lookPitch: 0.1 }], [13.7, { flinch: 0.8, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [DARK, { brace: 0.4, crouch: 0.15 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST + 0.2, { flinch: 0.6, brace: 0.5, reachR: 0.55 }], [42.6, { flinch: 0.2, brace: 0.5, reachR: 0.55 }], [OUT, { brace: 0.3, reachR: 0.5 }], [DUR, { brace: 0.3, reachR: 0.5 }], [DUR + 0.9, { brace: 0.2, reachR: 0.3, lookPitch: 0.2 }], [47.9, { crouch: 0.55, reachR: 0.25, lookPitch: 0.35 }], [EXT, { crouch: 0.6, reachR: 0.25, lookPitch: 0.4 }]]),
     blau: PK([[0, {}], [13.45, { lookPitch: 0.1 }], [13.75, { flinch: 0.9, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [RUN, { brace: 0.3, reachR: 0.55 }], [RUN + 0.4, { reachR: 0.45, lean: 0.15 }], [32.4, { reachR: 0.45, lean: 0.15 }], [32.6, { flinch: 1.0, reachR: 0.2 }], [DUR, { flinch: 1.0 }]]),
   };
 
@@ -49,6 +49,9 @@ export function build(ctx) {
   const SHOTS = []; const S = (t0, name, p, l, fov = 48, x = {}) => SHOTS.push({ t0, name, loc: 'kino', p, l, fov, ...x });
   const F = (t0, name, fn, fov = 46, x = {}) => SHOTS.push({ t0, name, loc: 'kino', fn, fov, ...x });
   const pos = n => crew[n].position; const hd = (n, dy = 1.3) => [pos(n).x, pos(n).y + dy, pos(n).z];
+  // v2 (Nils 07.12.): neuer Einstieg „Du bist in den Backrooms gefangen. Tag 2.“ – 2,7 s vor dem alten Anfang (negative Zeit)
+  S(-2.7, 'v2 Hook: Kinotür, Puppenköpfe vorn', [[-1.6, 3.9, 9.0], [-1.5, 3.85, 9.3]], [[0, 3.0, 13.4], [0, 3.0, 13.4]], 50);
+  S(-1.35, 'v2: über die Puppenköpfe zur Tür', [[1.9, 4.6, 6.4], [1.85, 4.6, 6.7]], [[0, 2.6, 12.6], [0, 2.6, 12.6]], 50);
   S(0, 'Hook: Eingang von unten, Puppen vorn', [[1.0, 3.05, 6.6], [0.98, 3.1, 7.0]], [[0, 3.0, 12.8], [0, 3.0, 12.6]], 50);
   S(1.42, 'Reihen seitlich, alle sitzen', [[-3.0, 3.4, 4.6], [-2.9, 3.4, 5.0]], [[0.5, 1.4, 9.4], [0.5, 1.4, 9.6]], 52);
   S(s(1), 'Projektorstrahl über die Köpfe', [[-2.4, 4.6, 11.8], [-2.2, 4.6, 11.4]], [[0.6, 3.0, 1.0], [0.6, 3.0, 1.0]], 54);
@@ -93,7 +96,11 @@ export function build(ctx) {
   S(W(21, 4), 'Tür auf: aus dem Flur', [[5.6, 1.7, 0.4], [5.55, 1.7, 0.5]], [[3.2, 1.3, 1.85], [3.2, 1.3, 1.85]], 52);
   S(s(22), 'Du bist draußen', [[4.75, 1.75, 0.0], [4.7, 1.75, 0.1]], [[3.6, 1.3, 2.0], [3.6, 1.3, 2.0]], 54);
   S(s(23), 'Tür fällt zu, Puppe im Spalt', [[5.6, 1.6, -0.4], [5.5, 1.6, -0.3]], [[3.2, 1.35, 1.9], [3.2, 1.35, 1.9]], 48);
-  SHOTS.forEach((x, i) => { x.t1 = i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : DUR; });
+  // v2: Ende verlängert („Kommentiere, wenn du überlebt hättest. Folge für Tag 3.“)
+  S(DUR, 'v2: Tür fällt zu, du lehnst dich dagegen (von vorn)', [[6.0, 1.7, 0.75], [5.95, 1.7, 0.9]], [[3.7, 1.35, 1.75], [3.7, 1.35, 1.75]], 50);
+  S(47.45, 'v2: du rutschst an der Tür runter (von oben)', [[5.7, 2.9, 3.6], [5.65, 2.95, 3.7]], [[3.7, 0.9, 1.7], [3.7, 0.9, 1.7]], 50);
+  S(48.4, 'v2: Visier von vorn unten, Folge für Tag 3', [[6.2, 1.25, 0.55], [6.15, 1.27, 0.65]], [[3.75, 1.05, 1.75], [3.75, 1.05, 1.75]], 50);
+  SHOTS.forEach((x, i) => { x.t1 = i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : EXT; });
 
   // ---------- Lampen ----------
   const lampPos = new THREE.Vector3();
@@ -101,6 +108,7 @@ export function build(ctx) {
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
   function aimDu(t) {
     if (t < LAST) { if (t < s(19) + 0.55 || t >= W(19, 3) - 0.1 && false) return trioC(); const u = ease((t - (s(19) + 0.55)) / 0.5); return trioC().lerp(v3(-0.4, 1.3, 5.6), u); }
+    if (t >= DUR) { const p = pos('du'); return v3(p.x + 1.6, 0.0, p.z + 0.4); }
     return v3(1.35, 1.6, 2.3);
   }
   function aimBl(t) { if (t < RUN) return trioC(); const p = pos('blau'); return v3(p.x + Math.sin(t * 9) * 0.15, p.y + 0.4 + Math.sin(t * 13) * 0.15, p.z - 3); }
@@ -113,7 +121,7 @@ export function build(ctx) {
     const sh = SHOTS.find(x => t >= x.t0 && t < x.t1) || SHOTS[SHOTS.length - 1];
     for (const n of ['du', 'blau']) { placeActor(crew[n], tr[n], pk[n], t, A); crew[n].visible = true; }
     if (t >= GRAB) crew.blau.visible = false;
-    U.setDoor(t < DOOR0 ? 0 : t < s(23) ? ease((t - DOOR0) / 0.5) : lerp(1, 0.28, ease((t - s(23)) / 1.2)));
+    U.setDoor(t < DOOR0 ? 0 : t < s(23) ? ease((t - DOOR0) / 0.5) : t < DUR ? lerp(1, 0.28, ease((t - s(23)) / 1.2)) : lerp(0.28, 0, ease((t - DUR) / 0.45)));
     // Puppen
     const duHead = crew.du.position.clone().setY(crew.du.position.y + 1.5);
     for (const p of plan) {
@@ -163,6 +171,6 @@ export function build(ctx) {
     scene.fog.color.setHex(0x07080c); scene.environmentIntensity = film ? 0.16 : 0.06;
     exitL.intensity = 1.8; hallL.intensity = t < DOOR0 ? 0 : 9 * ease((t - DOOR0) / 0.4);
   }
-  const chk = checkShots(SHOTS, DUR); console.log('SHOTCHECK', JSON.stringify(chk));
+  const chk = checkShots(SHOTS, EXT); console.log('SHOTCHECK', JSON.stringify(chk));
   return { DUR, SHOTS, apply };
 }
