@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00.",
+ "kanaele": [
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "YouTube",
+     "views": "Kaninchen 117.876 · sonst 2.441–3.698 · Abos 470",
+     "wiedergabe": "Ø 31–52 s (36–57 %, Metricool)",
+     "quote": "Studio-Wert fehlt (kein Browser)"
+    },
+    {
+     "p": "TikTok",
+     "views": "Elefant 175 · Haustiere 83–94",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    }
+   ],
+   "urteil": "YouTube trägt den Kanal; das virale Video ist das Kaninchen – verbreitetes Haustier + Hook, der eine Halter-Gewohnheit umdreht („braucht KEINEN Käfig“). Schwachstelle: Ø-Wiedergabe unter 60 %, Folgen eher zu lang.",
+   "aenderung": "Hook-Muster Kaninchen für die nächsten Tiere (Hamster, Wellensittich), Länge Richtung 75–85 s. Heute 18:00 Katze."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "See 1.948 · Nebelwald 757 (15 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "noch nicht da · 8 Abos",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "See war bisher ein Einzeltreffer, Nebelwald liegt auf altem Kanal-Niveau. Unterschied: See-Hook hat gefährlichen Ort + konkrete Regel mit Geräusch, Nebelwald war generisch (und ältere Produktion).",
+   "aenderung": "Hook-Formel See für jede Folge (Ort = Gefahr, Sinnesreiz, verbotene Handlung, in 2 s verständlich). Wüste heute 16:00 = Datenpunkt 3."
+  },
+  {
+   "name": "ron.films",
+   "format": "Erfindungen",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Föhn 1.623 · Kamera 254 (20 h) · Toaster 265",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Toaster 1.137 · Föhn/Kamera noch nicht da",
+     "wiedergabe": "Toaster Ø 32 s (Metricool) / 49 s (Studio)",
+     "quote": "Toaster 66,7 % weiter"
+    }
+   ],
+   "urteil": "Föhn wächst weiter, Kamera (10:00, Optik-Thema) ist schwach gestartet. Uhrzeit und Thema lassen sich nicht trennen – Kühlschrank heute 20:00 entscheidet.",
+   "aenderung": "Fest 20:00 posten, Alltagsgeräte zum Anfassen (Staubsauger, Wasserkocher), sonst Kurs halten (60–66 s, Musik −12 dB)."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Tage)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "altes Format 216–290",
+     "wiedergabe": "Ø 13–24 s (Nils)",
+     "quote": "nach 7 s ~29 %"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1 ~1.500–1.700 · Teil 2 41–1.121",
+     "wiedergabe": "Ø 22–32 s (Metricool)",
+     "quote": "58–67 % weiter (Nils)"
+    }
+   ],
+   "urteil": "Altes Format ausgereizt. Tage-Format startet heute 19:00 mit Level 33 Tag 1 – noch nichts zu bewerten.",
+   "aenderung": "Tag 2 mit direktem Einstieg („TAG 2“ + Forscher in Bewegung) statt Fahrstuhl-Intro, muss ohne Tag 1 verständlich sein."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Teil 1 heute 10:00 · Aero vorher 206–277",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1 heute 10:00 · Aero vorher 233–1.425",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Neues Format, noch keine Daten. Messlatte: TikTok > 280, YouTube > 1.400.",
+   "aenderung": "Teil 2 für morgen 10:00: direkt am Cliffhanger, aber mit 1-Satz-Rückblick, damit er auch ohne Teil 1 funktioniert."
+  }
+ ]
+}

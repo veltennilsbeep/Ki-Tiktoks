@@ -14,6 +14,8 @@ Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
 | 28.11. | Level 3 Electrical (Teil 1) | YouTube | 1.071 | – | – | |
 | 28.11. | Level 3 Electrical (Teil 2) | YouTube | 14 | – | 58 % weiter (Teil 2, Nils) | 45 s nach Teil 1 hochgeladen |
 | 29.11.–05.12. | alle 8 Videos | TikTok | 215–286 | 13–24 s | ganz 4–9 %, nach 7 s ~29 % | 6–16 Likes, fast 0 Kommentare/Shares |
+| 05.12. | Level 3 neu (Teil 1 / Teil 2) | TikTok | 220 / 217 | – | – | 8 / 10 Likes – letzte Videos im alten Format (Stand 07.12.) |
+| 29.11.–04.12. | Terror Hotel 1/2, Fun 1/2, Büro 2 | YouTube (Metricool) | 1.714 / 1.121 / 1.484 / 41 / 888 | Ø 30 / 26 / 32 / 29 / 22 s | – | Metricool-Ø liegt unter Nils’ Studio-Wert (Fun 48 s) → nur relativ vergleichen |
 YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 
 ## Erkenntnisse (06.12., Chat mit Nils)
@@ -23,6 +25,7 @@ YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 - 0 Kommentare: „Folge für Part 2“ bringt niemanden zum Schreiben.
 
 ## Produktion
+- 07.12. (Analyse): Keine neuen Zahlen zum Tage-Format – Level 33 Tag 1 geht erst heute 19:00 raus. Altes Format zum Abschluss: TikTok stabil 216–290, YouTube Teil 1 ~1.500–1.700, Teil 2 meist deutlich drunter. Vergleichsbasis für Tag 1: TikTok ~230 Views, YouTube ~1.500, Metricool-Ø ~30 s.
 - 06.12.: **Level 33 Tag 1** (Liminal Retail, 55,4 s, 1080×1920) – erstes Video im Tage-Format. Für 07.12. 19:00 vorgeschlagen. Messen: TikTok % nach 7 s (vorher ~29 %), YouTube weitergeschaut (vorher 58–63 %).
 - Technik-Lehre 06.12.: Sichtbarkeit von Figuren (Kamera-Verdeckung) jeden Frame zurücksetzen – sonst verschwindet die Figur nach der ersten nahen Einstellung für den Rest des Videos. Intro-Clip war nur 540p: im Kit liegt das Original, mux.sh skaliert ihn hoch und zähmt den Ton.
 - Nächster Tag (Tag 2): neuer Raum im OG (z. B. Food-Court oder Kino), andere Gefahr als „Große Halle“, Puppen-Variante mit neuer Regel.

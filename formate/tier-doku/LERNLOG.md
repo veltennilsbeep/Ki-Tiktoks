@@ -12,8 +12,17 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-04 | Schildkröte (Kühlschrank) | TikTok | 94 | – | – | Stand 05.12. |
 | 2026-12-05 | Elefant (verrücktes Tier, 91 s) | TikTok | 143 | noch nicht da | noch nicht da | 19 Likes, 1 Share nach ~13 h (Stand 06.12. 06:00) – schon über allen Haustier-Folgen |
 | 2026-12-03 | (Kanal gesamt) | YouTube | 49.840 Kanal-Aufrufe an einem Tag | – | – | Metricool-Kanalwert 03.12., 141 Likes – das ist der virale Tag; Abos 268 → 411 (04.→06.12.) |
+| 2026-11-30 | Igel (Milch, 93 s) | YouTube | 2.633 | Ø 41 s (44 %) | – | 56 Likes (Metricool, Stand 07.12.) |
+| 2026-12-01 | Kampffisch (86 s) | YouTube | 2.886 | Ø 31 s (36 %) | – | 67 Likes |
+| 2026-12-02 | Meerschweinchen (83 s) | YouTube | 2.441 | Ø 34 s (41 %) | – | 100 Likes |
+| 2026-12-03 | **Kaninchen (Käfig, 92 s)** | YouTube | **117.876** | Ø 52 s (57 %) | – | **2.382 Likes – DAS virale Video** |
+| 2026-12-04 | Schildkröte (94 s) | YouTube | 3.698 | Ø 50 s (53 %) | – | 113 Likes |
+| 2026-12-05 | Elefant | TikTok | 175 | noch nicht da | noch nicht da | 21 Likes, 1 Share nach ~37 h (Stand 07.12.) |
+| 2026-12-05 | Elefant | YouTube | noch nicht da | – | – | Metricool hängt ~48 h hinterher |
+| 2026-12-04 | (Kanal gesamt) | YouTube | 73.868 Kanal-Aufrufe an einem Tag | – | – | Abos 268 (04.) → 312 → 411 → **470** (07.12.) |
 
 ## Erkenntnisse
+- 07.12. (Analyse): **Metricool liefert jetzt YouTube-Videodaten für Tier Architekt.** Der virale Treffer ist das **Kaninchen („Dein Kaninchen braucht KEINEN Käfig“) mit 117.876 Aufrufen und 2.382 Likes**, Ø 52 s von 92 s. Alle anderen Haustier-Folgen 2.400–3.700 Aufrufe. Ø-Wiedergabe 36–57 % (Metricool-Wert; YouTube Studio zeigt erfahrungsgemäß höhere Werte, also nur relativ vergleichen). Muster des Gewinners: **Hook mit Verbot/Widerspruch zu dem, was fast jeder Halter falsch macht** („braucht KEINEN Käfig“) + sehr verbreitetes Haustier. Kampffisch/Meerschweinchen (kürzere Ø-Wiedergabe) hatten zwar auch „NIEMALS“, aber Nischen-Tiere bzw. weniger Überraschung. Abos 470.
 - 06.12. (Analyse): Metricool bestätigt Nils: YouTube-Kanal hatte am 03.12. **49.840 Aufrufe an einem Tag**, Abos 268 → 411 in zwei Tagen. TikTok bleibt Nebenschauplatz (~90 Views). Elefant hat auf TikTok nach 13 h schon 143 Views (+50 % ggü. Haustier-Folgen) – YouTube-Zahl entscheidet, ob Spezial-Tiere öfter kommen; die fehlt noch. Heute Katze wie geplant (normales Tier).
 - 05.12.: TikTok (Metricool): alte Haustier-Folgen ~83–94 Views. **Achtung: Metricool liefert für diese Brand keine YouTube-Daten (leer)** – laut Nils laufen die normalen Folgen auf YouTube sehr gut, eine ist viral gegangen, die letzte hat sehr gute Metriken. Mein Morgen-Urteil „Haustiere ziehen nicht“ war deshalb falsch. YouTube-Zahlen künftig über YouTube Studio holen (ABLAUF C4), bevor ein Format umgebaut wird.
 

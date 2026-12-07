@@ -14,8 +14,12 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 02.12. | Akku über dem Kopf | TikTok | 732 | – | – | 54 s |
 | 05.12. | Meine Schule liegt … See (82 s) | TikTok | 1.909 | – | – | 133 Likes, 3 Kommentare, 2 Shares nach ~14 h – mehr als das Doppelte jeder „In dieser Stadt“-Folge (Stand 06.12. 06:00) |
 | 05.12. | See v3 (leise Musik) | YouTube | noch nicht da | – | – | bis 06:00 keine Sperre bekannt; Kanal 4 Abos |
+| 05.12. | See (82 s) | TikTok | 1.948 | – | – | 139 Likes, 3 Kommentare, 2 Shares (Stand 07.12.) – nach 14 h schon 1.909, danach kaum Zuwachs |
+| 06.12. | Nebelwald (65 s) | TikTok | 757 | – | – | 61 Likes, 2 Kommentare, 1 Share nach ~15 h – nur „In dieser Stadt“-Niveau |
+| 05./06.12. | See v3, Nebelwald v4 | YouTube | noch nicht da | – | – | Metricool zeigt noch keine Ronblox-YouTube-Videos; Kanal 8 Abos (07.12.) |
 
 ## Erkenntnisse
+- 07.12. (Analyse): **Nebelwald 757 TikTok-Views nach 15 h** (See: 1.909 nach 14 h). Der zweite „Meine Schule“-Teil ist zurück auf altem Kanal-Niveau. Ehrlich: Format ist noch nicht bewiesen, See war (noch) ein Einzeltreffer. Unterschiede: Nebelwald war eine ältere Produktion (v3, vor den See-Lehren gebaut), Hook „Egal was ihr hört: Macht niemals die Tür auf“ ist generischer als „Wenn unter dir etwas klopft … klopf niemals zurück“ (konkretes Geräusch + Handlung + Ort, der selbst gefährlich ist: Eis). Hypothese: Der Ort muss selbst die Gefahr sein und die Regel ein ungewöhnliches, konkretes Verbot. Wüste (heute 16:00) ist der dritte Datenpunkt.
 - 06.12. (Analyse): **See 1.909 TikTok-Views und 133 Likes in 14 h** – bestes Video des Kanals bisher, mehr als doppelt so viel wie „In dieser Stadt“ (700–860). Der Formatwechsel zahlt sich auf Anhieb aus. Grusel-Hook („klopf niemals zurück“) + konkreter, unmöglicher Ort funktionieren. YouTube-Sperre für v3 bis 06:00 nicht gemeldet (Metricool zeigt noch keine Video-Daten).
 - Stand 05.12.: stabil 700–860 Views pro Video auf TikTok – bester TikTok-Kanal von Nils. Leicht fallend seit Simon sagt.
 - Fertig, aber (laut Metricool) noch nicht auf TikTok: Glückszahl, Schach (v3), sowie „Meine Schule liegt …“ Insel/See/Wald. YouTube-Kanal ist neu, dort noch nichts.

@@ -17,3 +17,13 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 
 **v4-Feedback (06.12. 23:22)** – Untertitel am Ende zu spät (Ursache: WSTART-Schlüssel '92.0' ≠ JS-Zahl 92 → Wortzeiten griffen bei 45/59/71/92 nicht), Strichleiste an der Wand flackerte (Kantenerkennung an 1-cm-Stufe → jetzt echte schwarze Leiste), Laufen „in Zügen“ (Smoothstep pro Keyframe + harte Tempowechsel → jetzt monotone kubische Kamera-Interpolation + weiche Tempo-Rampen), Wand links im Treppenhaus fehlte (jetzt geschlossen).
 **Final** – eingeplant 07.12. 10:00 auf Frutiger Professor (TikTok + YouTube, Metricool 456957288). Teil 2 macht der Morgen-Lauf.
+
+## Zahlen (Kanal Frutiger Professor, Brand 8578997)
+| Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
+|---|---|---|---|---|---|---|
+| 30.11.–04.12. | 5 alte Frutiger-Aero-Videos (Vergleichsbasis) | TikTok | 206–277 | – | – | 5–18 Likes |
+| 30.11.–04.12. | dieselben | YouTube | 233–1.425 | Ø 11–32 s (Metricool) | – | DDR-Glas 1.425, Plastikhaus 1.188; Kanal 7 Abos |
+| 07.12. | Arztpraxis Teil 1 (80 s) | TikTok + YouTube | geht 10:00 raus | – | – | erstes Video im neuen Format |
+
+## Erkenntnisse
+- 07.12. (Analyse): Noch keine Daten zum neuen Format. Messlatte: TikTok > 280, YouTube > 1.400 wäre besser als alles Aero. Teil 2 wird heute gebaut, bevor Teil-1-Zahlen da sind → Teil 2 muss auch ohne Teil 1 verständlich sein (Backrooms-Lehre: Teil 2 ohne Kontext floppt).

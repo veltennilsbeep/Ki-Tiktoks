@@ -7,8 +7,13 @@
 | 03.12. | #08 Toaster (82 s) | YouTube | ? | 49 s von 82 s (60 %) | 66,7 % weitergeschaut | Zahlen von Nils (YouTube Studio) |
 | 05.12. | #09 Föhn (66 s) | TikTok | 802 | noch nicht da | noch nicht da | 50 Likes, 0 Shares nach ~11 h (20:00 gepostet) – 3× Toaster (Stand 06.12. 06:00) |
 | 05.12. | #09 Föhn (66 s) | YouTube | noch nicht da | noch nicht da | noch nicht da | Metricool listet die neuen Shorts noch nicht; Kanal 20 Abos |
+| 03.12. | #08 Toaster | YouTube | 1.137 | Ø 32 s von 81 s (Metricool) | – | 31 Likes (Stand 07.12.; Nils’ Studio-Wert 49 s → Metricool-Ø liegt deutlich unter Studio) |
+| 05.12. | #09 Föhn | TikTok | **1.623** | noch nicht da | noch nicht da | 84 Likes, 1 Share nach ~35 h (Stand 07.12.) |
+| 06.12. | #10 Kamera (67 s, 10:00) | TikTok | 254 | noch nicht da | noch nicht da | 19 Likes nach ~20 h – klar unter Föhn (802 nach 11 h) |
+| 05./06.12. | Föhn, Kamera | YouTube | noch nicht da | – | – | Metricool listet sie noch nicht; Kanal 21 Abos |
 
 ## Erkenntnisse
+- 07.12. (Analyse): Föhn läuft weiter (1.623 Views, 84 Likes). **Kamera (10:00) nur 254 nach 20 h** – deutlich schwächer, obwohl Nils das Video „1A top“ fand. Zwei mögliche Gründe, nicht trennbar: Uhrzeit 10:00 (Föhn 20:00) oder Thema (Kamera = Optik, weniger „Alltags-Ding, das jeder anfasst“). Kühlschrank geht heute 20:00 raus → wenn der wieder Föhn-Niveau erreicht, ist 20:00 bestätigt. Bis dahin **20:00 als feste Zeit** behandeln.
 - 06.12. (Analyse): **Föhn 802 TikTok-Views über Nacht (Toaster: 265 nach 3 Tagen)**. Gleiche Länge-Richtung (66 s), Hook ab Bild 1, keine Comic-Einblendungen – das scheint zu ziehen. Zweiter Datenpunkt, aber klar besser. Ob 20:00 der Grund ist, zeigt der Vergleich mit Kamera (heute 10:00).
 - 05.12.: #10 Kamera (67 s, Optik statt Motor) für 06.12. 10:00 eingeplant – erster Test der 10-Uhr-Zeit; Zahlen mit Föhn (20:00) vergleichen.
 - 05.12. (Nils): Toaster „ganz okay“ – Weiterschau 66,7 % (Ziel ≥ 70 %), Ø 49 s von 1:22 (60 %, Ziel ≥ 80 %). Mehr geht, aber Richtung stimmt.
