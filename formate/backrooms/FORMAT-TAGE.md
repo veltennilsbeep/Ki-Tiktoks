@@ -15,15 +15,18 @@ Auswertung der ersten 4 Levels (2 Parts je Level):
 - Jeder Tag wird **im selben Video aufgelöst**. Nichts bleibt offen.
 - Läuft ein Level gut, gibt es mehr Tage davon. Flacht es ab (2 Tage in Folge klar schlechtere Einstiegs-/Wiedergabewerte als Tag 1 des Levels), startet ein neues Level wieder bei „Tag 1“.
 
-## Aufbau eines Tages (45–60 s)
+## Aufbau eines Tages (60–70 s – Nils 07.12.: lieber 1:00–1:10 mit mehr Handlung als kurz und langsam)
+
+**Nils 07.12. (fest):** In jeder Sekunde muss etwas passieren. Kein langsames Reinlaufen, kein Herumstehen, keine leeren Gänge ohne Ereignis. Die Forscher kommen zügig ins Bild, ab dem ersten Satz gibt es Ereignisse (Puppe dreht den Kopf, Licht flackert, Kollege zeigt/zuckt, Kamera fährt). Die zusätzliche Zeit (60–70 s) geht in mehr Handlung im Gefahren-Teil (2–3 Ereignisse statt einem), nicht in Pausen.
+
 | # | Beat | ca. Zeit | Inhalt |
 |---|---|---|---|
-| 1 | Hook | 0–2 s | **Tag 1:** Fahrstuhl-Intro (Effekte dumpf, Stimme klar, 1080p) → Forscher steigen aus. **In Tag 1 kein „Tag 1“ sagen oder einblenden** (Nils: verwirrt nur, Kontext unnötig). **Ab Tag 2:** groß „TAG X“ + die gelben Forscher betreten einen neuen Raum, ab Frame 0 in Bewegung. Ein Satz zur Gefahr. Die gelben Anzüge sind das Erkennungszeichen – sie sind im ersten Bild zu sehen. |
+| 1 | Hook | 0–2 s | **Tag 1:** Fahrstuhl-Intro (Effekte dumpf, Stimme klar, 1080p) → Forscher steigen aus. **In Tag 1 kein „Tag 1“ sagen oder einblenden** (Nils: verwirrt nur, Kontext unnötig). **Ab Tag 2:** groß „TAG X“ + die gelben Forscher betreten zügig einen neuen Raum, ab Frame 0 in Bewegung. **Erster Satz immer: „Du bist in den Backrooms gefangen. Tag X.“** (Nils 07.12., Level muss nicht gesagt werden), direkt danach ein Satz zur Gefahr. Die gelben Anzüge sind das Erkennungszeichen – sie sind im ersten Bild zu sehen. |
 | 2 | Regel | 2–8 s | **Genau eine** Regel, im Raum sichtbar (Regel-Träger aus `claude/baukasten-2-parts.md` Abschnitt 3) und gesprochen. Bleibt als kleiner Text oben im Bild, solange sie gilt. |
 | 3 | Gefahr | 8–35 s | Eine Gefahr aus der Rotation unten. Die Regel ist der Kern. Fairness: Hinweis vor jedem Fehler sichtbar. |
-| 4 | Frage | 3–5 s | „Würdest du eher **A** oder **B**?“ – zwei Optionen als Einblendung, kurzer Countdown 3-2-1 zum Nachdenken. |
+| 4 | Frage | 2–4 s | „Würdest du eher **A** oder **B**?“ – zwei Optionen als Einblendung. **Kein Countdown, keine Denkpause, kein Ticken/Herzschlag** (Nils 07.12.): direkt nach der Frage geht die Auflösung los, die A/B-Einblendung bleibt noch ~0,5 s stehen. |
 | 5 | Auflösung | 8–12 s | **Erst danach**: Dein Kollege nimmt eine Option – und es geht schief (Tod nur angedeutet: Ruck, weg, Helm bleibt liegen, Funk rauscht). Du nimmst die andere und kommst durch (Hindernis geschafft / Flucht gelingt). |
-| 6 | Ende | ≤ 2 s | „Folge für Tag X+1.“ – Video endet ≤ 0,3 s nach dem letzten Wort. |
+| 6 | Ende | ≤ 4 s | **„Kommentiere, wenn du überlebt hättest. Folge für Tag X+1.“** (Nils 07.12., fest) – Video endet ≤ 0,3 s nach dem letzten Wort. |
 
 ### Regeln für die Frage
 - Die richtige Option muss sich **aus der Regel des Tages logisch ergeben**. Viele Zuschauer freuen sich, wenn sie das Naheliegende richtig erraten → sie schreiben es in die Kommentare. Genau das wollen wir.

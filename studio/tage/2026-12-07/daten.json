@@ -171,7 +171,7 @@
     "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
     "tiktok_titel": "Tag 2: Puppen im Kino 😱",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4",
-    "hinweis": "Upload-Repo fehlt in dieser Sitzung (Push verweigert): MP4 v2 liegt NICHT im Uploads-Repo. Vor dem Einplanen hochladen."
+    "hinweis": "MP4 liegt NICHT im Uploads-Repo (Backrooms-Lauf hat keinen Zugriff darauf). Nils hat am 07.12. erlaubt: Die Datei liegt im Arbeits-Repo auf dem Zweig upload-tmp-backrooms unter videos/2026-12-07-backrooms-level33-tag2.mp4. 18-Uhr-Lauf: von dort ins Uploads-Repo (videos/2026-12-07-backrooms-level33-tag2.mp4) kopieren, Raw-URL prüfen, dann einplanen (08.12. 19:00) und den Zweig danach löschen (git push origin --delete upload-tmp-backrooms)."
    },
    "geplant_fuer": "Vorschlag 08.12. 19:00 · TikTok + YouTube",
    "version": "v2 (07.12., im Chat)"

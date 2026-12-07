@@ -62,6 +62,11 @@ B.put(fx('mixkit_1143.mp3', -25, 'lowpass=f=1500'), W(6, 4) - 0.05, fout=0.6, du
 plas = fx('mixkit_1124.mp3', -27, 'asetrate=48000*0.55,aresample=48000,lowpass=f=2500')
 for t in [S[9] + d for d in (0.0, 0.18, 0.31, 0.5, 0.62, 0.85, 1.1)]: B.put(plas, t, db=-2, dur=0.4)
 for t in [S[6] + d for d in (0.55, 0.7, 0.92)]: B.put(plas, t, db=-3, dur=0.4)
+# v3 (Nils: Anfang zu langsam): Ereignisse im Einstieg – Puppe schaut dich an, Projektor flackert, Puppe schaut wieder nach vorn
+B.put(fx('mixkit_1495.mp3', -30, 'lowpass=f=1500'), 2.38, fout=0.4, dur=1.2)
+B.put(fx('mixkit_1455.mp3', -31, 'lowpass=f=2200'), W(1, 2) - 0.05, fout=0.15, dur=0.6)
+B.put(plas, W(3, 3) - 0.06, db=-1, dur=0.4)
+B.put(fx('mixkit_565.mp3', -28, 'lowpass=f=800'), W(3, 3) - 0.02, fout=0.5, dur=1.2)
 # Atmen in der Maske (Spannung)
 br = fx('mixkit_2232.mp3', -33, 'lowpass=f=4000')
 B.put(br, S[13], fin=0.3, fout=0.15, dur=28.10 - S[13])

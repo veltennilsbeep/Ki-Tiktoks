@@ -13,18 +13,19 @@ const ry = (z) => rampY(z);
 export function build(ctx) {
   const { scene, camera, L, crew, dolls, lamps, pose, poseMannequin, pool, M, scrL, exitL, hallL, key, rim, hemi } = ctx; const U = L.kino.userData; const A = [0, 0, 0];
   const DARK = s(12), TEAR = W(11, 1), BURN = W(11, 3), LAMPON = W(12, 2) + 0.15, RUN = s(14) + 0.05, GRAB = 32.86, GONE = s(16), ROLL0 = s(17), ROLL1 = s(17) + 1.5;
+  const LY = -0.75; // Blick nach links zur Puppe am Gang
   const BACK0 = s(18), LAST = s(20), DOOR0 = W(21, 2), OUT = s(22);
 
   // ---------- Crew ----------
-  const duT = T([[-2.7, 0.25, 14.6, { y: TOP_Y - 0.05, ry: PI }], [0, 0.25, 12.75, { y: TOP_Y, ry: PI, lin: 1 }], [3.7, 0.25, 10.9, { y: TOP_Y, ry: PI }], [8.15, 0.25, 10.9, { y: TOP_Y, ry: PI }], [11.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [13.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [14.0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }],
+  const duT = T([[-2.7, 0.25, 13.9, { y: TOP_Y, ry: PI }], [-0.4, 0.25, 11.2, { y: TOP_Y, ry: PI, lin: 1 }], [2.4, 0.25, 9.2, { y: ry(9.2), ry: PI }], [8.15, 0.25, 9.2, { y: ry(9.2), ry: PI }], [10.6, 0.25, 7.2, { y: ry(7.2), ry: PI }], [11.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [13.4, 0.25, 7.2, { y: ry(7.2), ry: PI }], [14.0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }],
     [BACK0, 0.25, 7.2, { y: ry(7.2), ry: 0, keepRy: 1 }], [39.6, 0.3, 3.4, { y: ry(3.4), ry: 0, keepRy: 1 }], [40.7, 2.0, 2.2, { y: 0, ry: -PI / 2, keepRy: 1 }], [DOOR0 - 0.1, 2.0, 2.2, { y: 0, ry: -PI / 2, keepRy: 1 }],
     [OUT - 0.2, 3.5, 1.75, { y: 0, ry: -PI / 2, keepRy: 1 }], [OUT + 0.6, 4.3, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR, 4.35, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR + 0.25, 4.35, 1.7, { y: 0, ry: -PI / 2, keepRy: 1 }], [DUR + 0.95, 3.75, 1.75, { y: 0, ry: PI / 2, keepRy: 1 }], [EXT, 3.72, 1.75, { y: 0, ry: PI / 2, keepRy: 1 }]]);
-  const blT = T([[-2.7, -0.3, 15.2, { y: TOP_Y - 0.05, ry: PI }], [0, -0.3, 13.3, { y: TOP_Y, ry: PI, lin: 1 }], [3.9, -0.3, 11.4, { y: TOP_Y, ry: PI }], [8.3, -0.3, 11.4, { y: TOP_Y, ry: PI }], [11.6, -0.35, 7.75, { y: ry(7.75), ry: PI }], [13.45, -0.35, 7.75, { y: ry(7.75), ry: PI }], [14.05, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }],
+  const blT = T([[-2.7, -0.3, 14.6, { y: TOP_Y - 0.05, ry: PI }], [-0.3, -0.3, 11.8, { y: TOP_Y, ry: PI, lin: 1 }], [2.6, -0.3, 9.75, { y: ry(9.75), ry: PI }], [8.3, -0.3, 9.75, { y: ry(9.75), ry: PI }], [10.8, -0.35, 7.75, { y: ry(7.75), ry: PI }], [11.6, -0.35, 7.75, { y: ry(7.75), ry: PI }], [13.45, -0.35, 7.75, { y: ry(7.75), ry: PI }], [14.05, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }],
     [RUN, -0.35, 7.75, { y: ry(7.75), ry: 0.1, keepRy: 1 }], [RUN + 0.35, -0.3, 7.3, { y: ry(7.3) }], [31.4, -0.15, 6.3, { y: ry(6.3), lin: 1 }], [32.5, 0.1, 5.4, { y: ry(5.4) }], [DUR, 0.1, 5.4, { y: ry(5.4) }]], { stride: 1.5 });
   const tr = { du: duT, blau: blT };
   const pk = {
-    du: PK([[0, {}], [3.7, { lookPitch: 0.1 }], [8.1, { lookPitch: 0.05 }], [11.4, { lookPitch: 0.12 }], [13.4, { lookPitch: 0.1 }], [13.7, { flinch: 0.8, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [DARK, { brace: 0.4, crouch: 0.15 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST + 0.2, { flinch: 0.6, brace: 0.5, reachR: 0.55 }], [42.6, { flinch: 0.2, brace: 0.5, reachR: 0.55 }], [OUT, { brace: 0.3, reachR: 0.5 }], [DUR, { brace: 0.3, reachR: 0.5 }], [DUR + 0.9, { brace: 0.2, reachR: 0.3, lookPitch: 0.2 }], [47.9, { crouch: 0.55, reachR: 0.25, lookPitch: 0.35 }], [EXT, { crouch: 0.6, reachR: 0.25, lookPitch: 0.4 }]]),
-    blau: PK([[0, {}], [13.45, { lookPitch: 0.1 }], [13.75, { flinch: 0.9, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [RUN, { brace: 0.3, reachR: 0.55 }], [RUN + 0.4, { reachR: 0.45, lean: 0.15 }], [32.4, { reachR: 0.45, lean: 0.15 }], [32.6, { flinch: 1.0, reachR: 0.2 }], [DUR, { flinch: 1.0 }]]),
+    du: PK([[0, {}], [2.3, {}], [2.5, { flinch: 0.75, brace: 0.3, lookYaw: LY }], [3.2, { flinch: 0.15, brace: 0.2, lookYaw: LY * 0.7 }], [3.7, { lookPitch: 0.1 }], [6.9, { lookPitch: 0.1 }], [7.25, { lookYaw: LY, brace: 0.2 }], [7.9, { lookYaw: LY * 0.8, brace: 0.2 }], [8.1, { lookPitch: 0.05 }], [11.4, { lookPitch: 0.12 }], [13.4, { lookPitch: 0.1 }], [13.7, { flinch: 0.8, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [DARK, { brace: 0.4, crouch: 0.15 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [LAST + 0.2, { flinch: 0.6, brace: 0.5, reachR: 0.55 }], [42.6, { flinch: 0.2, brace: 0.5, reachR: 0.55 }], [OUT, { brace: 0.3, reachR: 0.5 }], [DUR, { brace: 0.3, reachR: 0.5 }], [DUR + 0.9, { brace: 0.2, reachR: 0.3, lookPitch: 0.2 }], [47.9, { crouch: 0.55, reachR: 0.25, lookPitch: 0.35 }], [EXT, { crouch: 0.6, reachR: 0.25, lookPitch: 0.4 }]]),
+    blau: PK([[0, {}], [2.5, { flinch: 0.5 }], [3.0, {}], [4.2, {}], [4.55, { reachL: 1.15, lookPitch: 0.08 }], [5.8, { reachL: 1.05, lookPitch: 0.08 }], [6.3, {}], [13.45, { lookPitch: 0.1 }], [13.75, { flinch: 0.9, brace: 0.3 }], [14.4, { flinch: 0.3, brace: 0.4 }], [LAMPON, { brace: 0.3, crouch: 0.2, reachR: 0.55 }], [RUN, { brace: 0.3, reachR: 0.55 }], [RUN + 0.4, { reachR: 0.45, lean: 0.15 }], [32.4, { reachR: 0.45, lean: 0.15 }], [32.6, { flinch: 1.0, reachR: 0.2 }], [DUR, { flinch: 1.0 }]]),
   };
 
   // ---------- Puppen ----------
@@ -43,22 +44,24 @@ export function build(ctx) {
     special.set(q, steps([[0, 'sit'], [31.76, a[0], a[1], fz(a), { armL: 0.7, armR: 0.6, walk: 1 }], [GRAB, b[0], b[1], fz(b), { armL: 1.1, armR: 1.0, lean: 0.15 }], [GONE, c[0], c[1], fz(c) + PI * 0.15, { armL: 0.5, armR: 0.4, headTilt: 0.3 }], [39.32, c[0], c[1], fz(c) + PI * 0.15, { armL: 0.8, armR: 0.7, headTilt: 0.25 }]])); });
   // die Letzte (Reihe 0 rechts innen)
   { const q = st(0, 1.3); special.set(q, steps([[0, 'sit'], [LAST, 1.35, 2.3, PI / 2, { armL: 0.5, armR: 0.7, headTilt: 0.15 }], [s(23), 2.75, 1.95, PI / 2, { armL: 0.9, armR: 1.0, headTilt: 0.2 }]])); }
-  U.seats.forEach((q, k) => plan.push({ doll: dolls[k], seat: q, fn: special.get(q) || null, tilt: ((k * 7) % 5 - 2) * 0.05 }));
+  const LOOKER = st(3, -1.3);
+  U.seats.forEach((q, k) => plan.push({ doll: dolls[k], seat: q, fn: special.get(q) || null, tilt: ((k * 7) % 5 - 2) * 0.05, look: q === LOOKER ? [-9, W(3, 3)] : null }));
 
   // ---------- Shots ----------
   const SHOTS = []; const S = (t0, name, p, l, fov = 48, x = {}) => SHOTS.push({ t0, name, loc: 'kino', p, l, fov, ...x });
   const F = (t0, name, fn, fov = 46, x = {}) => SHOTS.push({ t0, name, loc: 'kino', fn, fov, ...x });
   const pos = n => crew[n].position; const hd = (n, dy = 1.3) => [pos(n).x, pos(n).y + dy, pos(n).z];
   // v2 (Nils 07.12.): neuer Einstieg „Du bist in den Backrooms gefangen. Tag 2.“ – 2,7 s vor dem alten Anfang (negative Zeit)
-  S(-2.7, 'v2 Hook: Kinotür, Puppenköpfe vorn', [[-1.6, 3.9, 9.0], [-1.5, 3.85, 9.3]], [[0, 3.0, 13.4], [0, 3.0, 13.4]], 50);
-  S(-1.35, 'v2: über die Puppenköpfe zur Tür', [[1.9, 4.6, 6.4], [1.85, 4.6, 6.7]], [[0, 2.6, 12.6], [0, 2.6, 12.6]], 50);
-  S(0, 'Hook: Eingang von unten, Puppen vorn', [[1.0, 3.05, 6.6], [0.98, 3.1, 7.0]], [[0, 3.0, 12.8], [0, 3.0, 12.6]], 50);
-  S(1.42, 'Reihen seitlich, alle sitzen', [[-3.0, 3.4, 4.6], [-2.9, 3.4, 5.0]], [[0.5, 1.4, 9.4], [0.5, 1.4, 9.6]], 52);
-  S(s(1), 'Projektorstrahl über die Köpfe', [[-2.4, 4.6, 11.8], [-2.2, 4.6, 11.4]], [[0.6, 3.0, 1.0], [0.6, 3.0, 1.0]], 54);
-  S(s(2), 'Über die Schulter zur Leinwand', [[0.9, 4.0, 12.95], [0.85, 3.95, 12.7]], [[0, 3.1, 0.3], [0, 3.1, 0.3]], 50);
-  S(W(2, 3), 'Visiere im Leinwandlicht', [[0.3, 2.7, 8.1], [0.3, 2.7, 7.9]], [[0, 3.2, 11.2], [0, 3.2, 11.2]], 46);
-  S(s(3), 'Leinwand lesbar', [[0, 3.5, 9.4], [0, 3.5, 9.1]], [[0, 3.45, 0.3], [0, 3.45, 0.3]], 52);
-  S(W(3, 3), 'Puppen-Gesichter im Leinwandlicht', [[-3.0, 1.9, 3.3], [-2.9, 1.9, 3.6]], [[0, 1.3, 6.5], [0, 1.3, 6.5]], 46);
+  // v3 (Nils 07.12.: Anfang zu langsam): zügig rein, Ereignisse ab dem ersten Satz
+  S(-2.7, 'v3 Hook: Forscher kommen zügig durch die Kinotür', [[0.0, 2.9, 6.6], [0.0, 2.95, 7.2]], [[0, 3.0, 13.3], [0, 3.0, 13.3]], 50);
+  S(-1.35, 'v3: seitlich über die Reihen, Forscher im Gang', [[-2.9, 4.2, 7.8], [-2.75, 4.1, 8.5]], [[0.2, 2.6, 11.2], [0.2, 2.5, 10.8]], 50);
+  F(0, 'v3: von vorn unten, sie kommen auf dich zu', k => ({ p: [0.3, 1.95, 5.3 + k * 0.5], l: hd('du', 1.3) }), 48);
+  S(1.42, 'v3: Puppe am Gang dreht den Kopf zu dir', [[-1.95, 2.55, 5.75], [-1.85, 2.6, 6.0]], [[-0.45, 2.55, 8.8], [-0.45, 2.55, 8.8]], 48);
+  S(s(1), 'v3: Projektor flackert auf', [[-2.4, 4.6, 11.8], [-2.0, 4.45, 10.9]], [[0.6, 3.0, 1.0], [0.6, 3.0, 1.0]], 54);
+  S(s(2), 'v3: Blau zeigt auf die Leinwand', [[-0.6, 4.4, 12.4], [-0.55, 4.3, 11.9]], [[0.0, 2.9, 0.3], [0.0, 2.9, 0.3]], 50);
+  S(W(2, 3), 'v3: Visiere im Leinwandlicht', [[0.3, 2.85, 6.5], [0.3, 2.85, 6.85]], [[0, 3.0, 9.6], [0, 3.0, 9.6]], 46);
+  S(s(3), 'v3: Leinwand lesbar (Push-in)', [[0, 4.1, 11.3], [0, 4.0, 10.5]], [[0, 3.45, 0.3], [0, 3.45, 0.3]], 52);
+  S(W(3, 3), 'v3: Puppe schaut wieder nach vorn – du zuckst', [[-1.85, 2.6, 6.0], [-1.95, 2.55, 5.8]], [[-0.45, 2.55, 8.8], [-0.45, 2.55, 8.8]], 48);
   F(s(4), 'Gang hinunter: Follow von hinten', k => ({ p: [hd('du')[0] + 0.7, hd('du')[1] + 1.0, Math.min(12.9, hd('du')[2] + 2.3)], l: [0, 1.0, 3.0] }), 52);
   F(W(4, 4) - 0.1, 'Gang von vorn unten', k => ({ p: [0.25, ry(4.3) + 1.05, 4.3], l: hd('du', 1.2) }), 50);
   F(s(5), 'Blau mit Band (seitlich)', k => ({ p: [-2.1, ry(7.0) + 1.75, 6.0 + k * 0.2], l: hd('blau', 1.25) }), 44);
@@ -129,7 +132,7 @@ export function build(ctx) {
       if (!k || k[1] === 'sit') {
         d.position.set(q.x, q.y - 0.42, q.z + 0.02); d.rotation.y = PI;
         let headYaw = 0, headPitch = 0, twist = 0;
-        if (t >= s(9)) { const dx = duHead.x - d.position.x, dz = duHead.z - d.position.z; let a = Math.atan2(dx, dz) - PI; a = Math.atan2(Math.sin(a), Math.cos(a)); headYaw = Math.max(-1.3, Math.min(1.3, a)); twist = Math.max(-0.8, Math.min(0.8, a - headYaw)) * ease((t - s(9)) / 0.15); headYaw *= ease((t - s(9)) / 0.15); headPitch = -0.15; }
+        if (t >= s(9) || (p.look && t >= p.look[0] && t < p.look[1])) { const dx = duHead.x - d.position.x, dz = duHead.z - d.position.z; let a = Math.atan2(dx, dz) - PI; a = Math.atan2(Math.sin(a), Math.cos(a)); headYaw = Math.max(-1.3, Math.min(1.3, a)); const ek = t >= s(9) ? ease((t - s(9)) / 0.15) : 1; twist = Math.max(-0.8, Math.min(0.8, a - headYaw)) * ek; headYaw *= ek; headPitch = -0.15; }
         poseMannequin(d, { sit: 1, headTilt: p.tilt, headYaw, headPitch, twist });
       } else {
         const o = k[4] || {}; const y = o.y ?? (Math.abs(k[1]) <= 0.8 ? rampY(k[2]) : (k[2] < 3.3 ? 0 : ROW_Y(Math.max(0, Math.min(5, Math.round((k[2] - 3.9) / 1.15))))));
@@ -157,7 +160,8 @@ export function build(ctx) {
     if (film) {
       let kk = 1, kind = 'title';
       if (t >= TEAR) { kind = t < BURN ? 'white' : 'burn'; kk = t < BURN ? 1.5 : [1.3, 0.5, 1.1, 0.25, 0.9, 0.1][Math.floor((t - BURN) * 14) % 6]; }
-      const fl = 1 + 0.035 * Math.sin(t * 47) * Math.sin(t * 13.3);
+      let fl = 1 + 0.035 * Math.sin(t * 47) * Math.sin(t * 13.3);
+      if (t >= W(1, 2) - 0.05 && t < W(1, 2) + 0.55) fl *= [1.7, 0.55, 1.45, 0.8, 1.3, 1.0][Math.floor((t - W(1, 2) + 0.05) * 11) % 6];
       U.setScreen(kind, kk * fl); scrL.intensity = (t >= TEAR ? 70 : 38) * kk * fl; scrL.color.setHex(t >= BURN ? 0xffe2b8 : 0xd4dcff);
       U.projBeam.visible = true; U.projBeam.userData.mat.uniforms.k.value = 0.05 * kk * fl; U.lens.material.emissiveIntensity = 6 * kk;
       shotLights(ctx, 'kino', ll, { lamp: 2.2, key: 7, rim: 10, hemi: 0.06, fog: 0.028, col: 0xffc890, keySide: (SHOTS.indexOf(sh) % 2) ? 1 : -1 });
