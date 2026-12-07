@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-07",
- "stand": "05:55 – Analyse",
+ "stand": "06:58 – Produktion Erfindungen",
  "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00.",
  "kanaele": [
   {
@@ -110,6 +110,35 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-07-erfindungen-staubsauger",
+   "format": "Erfindungen (ron.films)",
+   "titel": "Wir erfinden den Staubsauger nach",
+   "dauer": "62,6 s",
+   "ordner": "formate/erfindungen/Audio 12 Staubsauger",
+   "was_neu": [
+    "Alltagsgerät, das jeder in der Hand hat (Plan 07.12.): Blasebalg → Handsauger mit Taschentuch-Filter → Motor + Kissenbezug (echter Hausmeister-Trick von 1907) → beutelloser Zyklon",
+    "Hook ab Bild 1: Bretter fliegen ein, Leder legt sich rundum, erster Hammerschlag nach 1,45 s",
+    "Früher Gag bei 10 s: Staubwolke fliegt auf die Kamera zu, Bild wird kurz staubig („fliegt dir direkt ins Gesicht“) – soll die Abspringer um 8–12 s halten",
+    "Kommentar-Köder: „5127 Prototypen“ mit einer Wand aus bunten Prototyp-Bechern, die hinter dem Gerät wächst",
+    "Saugkraft-Balken als Grafik (fällt beim verstopften Beutel, voll beim Zyklon) statt Text-Einblendungen; nur dezente weiße Labels",
+    "Neuer Payoff-Ort: Wohnzimmer am Filmabend – Bodendüse saugt Chipskrümel vom Teppich, gelbe Krümel wirbeln im Becher",
+    "Kürzer: 62,6 s (Kühlschrank 63,3 s) – Voiceover ohne Pausen > 0,1 s, leicht gestrafft (atempo 1,05), Video endet 0,14 s nach dem letzten Wort"
+   ],
+   "pruefung": [
+    "Vorab: Kamera-Check 0 Funde (max. 124°/s, < 1,4 m/s), Flacker-Test A-B-A an 10 Zeitpunkten → Teppich-Unterseite auf dem Boden (Z-Fighting an der Kante) und Schlauch-Riffelung (Moiré) behoben",
+    "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1–2 Bilder/s): bei 10 s war das Bild 0,6 s komplett grau (Staubwolke zu dicht) und die Draufsicht auf die Lederklappe überstrahlt → Staub dünner, Kamera flacher, 8–16 s neu gerendert",
+    "Durchgang 2 (finales MP4): 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Hook in den ersten 1–2 s, Ende 0,14 s nach dem letzten Wort; Ton gesamt −15,5 LUFS, Spitze −3,1 dBFS; musikpegel.py: Musik −27,6 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,9 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; 62,6 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-07-erfindungen-staubsauger.mp4",
+   "upload": {
+    "text": "Wir erfinden den Staubsauger nach 🌪️ Vom Blasebalg über den Kissenbezug bis zum Zyklon – und warum dafür 5127 Prototypen nötig waren. Welche Erfindung als Nächstes? 👇 #staubsauger #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Wir erfinden den Staubsauger nach 🌪️ #shorts",
+    "tiktok_titel": "Wir erfinden den Staubsauger nach",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-erfindungen-staubsauger.mp4"
+   }
+  },
   {
    "id": "2026-12-07-notfall-alarm-arztpraxis-teil1",
    "format": "Notfall-Alarm (Frutiger Professor)",
