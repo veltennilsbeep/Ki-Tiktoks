@@ -2,8 +2,16 @@
 
 **Idee:** Ego-Perspektive, eine durchgehende Einstellung ohne Schnitt. Eine „Unbekannte Nummer“ schickt dir Regeln aufs Handy. Wer die Gefahr ist, bleibt offen – am Ende musst du dich entscheiden: „Wem vertraust du? A oder B“ (für die Kommentare).
 
+## FESTE REGELN FÜR JEDEN TEIL (Nils, 07.12.) – haben Vorrang vor allem darunter
+1. **Erst die Situation, dann die Nachricht.** Der Zuschauer muss in den ersten Sekunden sehen, WO er ist (Ort klar erkennbar: Schild, typische Möbel, Leute) und WAS er gerade tun soll (jemand fordert ihn zu etwas auf). **Erst danach** kommt die Nachricht und sagt ihm etwas anderes. So ist sofort klar: Du bist da, du sollst X, die Nachricht sagt Y.
+2. **Hook = etwas Aufregendes in den ersten 1–2 s**, am besten ein Satz, der gleichzeitig erklärt (Teil 2 Arztpraxis: Ben „Frau Dr. Hartmann, was ist hier los?!“). Danach fasst eine Figur die Lage in 1–2 Sätzen zusammen („Ein Mann gibt sich als mich aus, ich hab die Polizei gerufen, komm mit“). **Jeder Teil muss ohne die vorigen Teile verständlich sein.**
+3. **In jedem Teil passiert etwas – keine Diskussion an einem Ort.** Die Handlung geht weiter, der Ort wechselt (z. B. Treppenhaus → Hinterhof → Polizeiauto → Tankstelle). Mindestens 2 Orte pro Teil.
+4. **Ben wird gezwungen, nicht er entscheidet.** Am Anfang eines Folgeteils wählt Ben (meist) nicht selbst: Eine Figur droht ihm / lässt ihm keine Wahl, und dadurch geht die Geschichte weiter. Das Voting aus dem vorigen Teil darf so „überstimmt“ werden.
+5. **Voting aus dem vorigen Teil:** einfach die Antwort nehmen, die die Leute wahrscheinlich schreiben (nicht auf Kommentare warten), kurz aufgreifen (Ben will es so machen) – dann zwingt ihn die Situation in eine Richtung.
+6. **Ende:** wie immer die Nachricht/Karte „Wem vertraust du? A oder B“ mit einer neuen Entscheidung.
+
 ## Aufbau (Folge 1 als Muster, ~75–85 s)
-1. **Hook (0–1 s):** Kamera schaut kurz in den Ort (Bewegung), schwenkt aufs Handy, Regel 1 ploppt auf, Ben liest sie vor.
+1. **Hook (0–1 s):** Kamera zeigt den Ort (Bewegung), jemand fordert Ben zu etwas auf (Regel 1 oben), DANN schwenkt sie aufs Handy, Regel 1 ploppt auf und widerspricht, Ben liest sie vor.
 2. **Alltagsszene:** Leute um dich reden normal (Empfang, wartende Person …). Eine Person ruft dich / will etwas → Konflikt mit Regel 1. Ben weicht aus (Ausrede).
 3. **Entdeckung:** Ben sieht etwas, das nicht passt (z. B. Foto der echten Person ≠ wer da ist). Innerer Monolog erklärt kurz.
 4. **Regeln 2–4 eskalieren:** nichts anmerken lassen → eingesperrt → Fluchtweg bei Signal (Telefon klingelt …). Jede Nachricht direkt nach dem letzten Satz.
@@ -25,7 +33,7 @@ Three.js, dünne schwarze Outlines, matte Materialien, cineastisches Licht, Papi
 Ton, Tempo und Technik: siehe `PRODUKTION.md`. Lernlog: `LERNLOG.md`.
 
 ## Serie in Teilen (Nils, 06.12.)
-- Eine Geschichte läuft über mehrere Teile (Teil 1 Arztpraxis am 07.12., Teil 2 am 08.12. …). Teil N+1 setzt **genau am Cliffhanger** von Teil N an (gleicher Ort, gleiche Figuren, gleiche Stimmen, gleiche Sprecherfarben), Hook = Kamera-Bewegung + Rückblick-Zeile im Monolog („Die Ärztin oder die Nachricht?“) in den ersten 1–2 s, dann neue Nachricht.
-- Die Antwort aus den Kommentaren ist um 6 Uhr meist noch nicht da → Teil 2 löst die Frage logisch auf (wer hat wirklich geschrieben und warum), mit einer Wendung, und endet wieder mit einer neuen „Wem vertraust du? A oder B“-Karte. Unterschrift unten „Teil N“.
+- Eine Geschichte läuft über mehrere Teile (Teil 1 Arztpraxis am 07.12., Teil 2 am 08.12. …). Teil N+1 setzt **genau am Cliffhanger** von Teil N an (gleicher Ort, gleiche Figuren, gleiche Stimmen, gleiche Sprecherfarben), Hook laut den festen Regeln oben (Ort zeigen, aufregender Satz, Zusammenfassung der Lage, dann Nachricht), danach Ortswechsel.
+- Die Antwort aus den Kommentaren ist um 6 Uhr meist noch nicht da → die wahrscheinliche Antwort annehmen, Ben wird in eine Richtung gezwungen, die Handlung zieht an einen neuen Ort, eine Wendung, und endet wieder mit einer neuen „Wem vertraust du? A oder B“-Karte. Unterschrift unten „Teil N“.
 - Ein Ort trägt höchstens 3 Teile, dann neue Geschichte an neuem Ort.
 - Titel/Hashtags: „Teil N“ im YouTube-Titel und TikTok-Titel.
