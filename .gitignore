@@ -9,3 +9,4 @@ __pycache__/
 *.pyc
 zugangsdaten*
 .env
+node_modules
