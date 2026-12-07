@@ -1,6 +1,6 @@
 ---
 name: "roblox-schule-video"
-description: "Verfilmung für Nils’ TikTok-Format „Meine Schule …“ (Ronblox): Roblox-Block-Avatare, verrückte Schule knallig und übertrieben, Kamera im 1,5-s-Takt, Stimme, drei Musik-Tracks (numbers, fallen_down, cry) mit Wechseln, SFX, Untertitel, Prüfungen, Export. Nutzen, sobald ein Schul-Skript umgesetzt wird."
+description: "Verfilmung für Nils’ TikTok-Format „Meine Schule …“ (Ronblox): Roblox-Block-Avatare, große realistische Schule, hell und satt (nicht cartoonig), Kamera im 1,5-s-Takt, Stimme, drei Musik-Tracks (numbers, fallen_down, cry) mit Wechseln, SFX, Untertitel, Prüfungen, Export. Nutzen, sobald ein Schul-Skript umgesetzt wird."
 ---
 
 # „Meine Schule …“ – Video bauen
@@ -25,11 +25,16 @@ Harte Regeln: keine echten Roblox-Assets, kein Roblox-Logo, keine KI-Generatoren
 - Jeder Ort aus dem Skript wird so gebaut, wie er in echt aussähe, und die Welt wird in alle Richtungen gefüllt. Innenräume weit weg (x ≥ 300), außer man soll durch die Fenster die Welt sehen (dann echte Fensteröffnungen in der Wand).
 - Übertriebene Requisiten fürs Konzept (Geldstapel, goldene Pulte, Pool mit Rutsche, Drachen, Monster-Mitschüler aus Kit-Blöcken mit Hörnern/Zähnen).
 
-## 3. Look: knallig und übertrieben (Nils, 07.12.)
-Die Zielgruppe ist jung. Standard ist **hell, bunt, gesättigt**: Sättigung `sat` 1.2–1.3, kräftige Grundfarben bei Kleidung, Requisiten und Schule, klarer blauer Himmel, Sonnenlicht. Jede Figur hat eine eigene starke Farbe, das Ich die auffälligste.
-- Gefühle groß zeigen: Gesichter `grin`, `shocked`, `cry`, `tearsmile` usw., deutliche Posen (Arme hoch, Hände an den Kopf), Shake bei harten Momenten.
-- Nacht, Nebel, Stromausfall nur, wenn die Story es verlangt (Grusel-Bauart oder eine einzelne unheimliche Szene). Gesichter bleiben immer lesbar, nie komplett schwarz.
-- Licht-Modi zentral in `engine.js` bzw. als Objekte im Video-Skript (DAY, INSIDE, DAWN, NSEA, SEP/SEPN für Rückblenden).
+## 3. Look: hell, satt, realistisch – nicht cartoonig (Nils, 07.12. 18:25)
+Die Zielgruppe ist jung, aber die Welt soll sich **echt** anfühlen („dass man in der Welt ankommt“). Tauben v1 wurde kritisiert: kleines buntes Haus als Schule, einzelne bunte Häuschen auf einer Grasfläche, alles knallbunt → wirkte schnell gebaut und unrealistisch.
+- **Schule groß und realistisch:** mehrstöckiger Bau (3–4 Etagen, 40–70 m breit, Flügel/Anbauten), Fassade eher **weiß/hellgrau**, Fensterreihen mit Rahmen und Fensterbänken, Eingang mit Vordach, Treppe, Fahrradständer, Flachdach mit Technik/Geländer. **Schulname in bunter Schrift** groß an der Fassade. Nur kleine Schulen, wenn das Konzept es verlangt.
+- **Gelände:** Schulhof mit Bänken, Bäumen, Mülleimern, Laternen; Sportplatz mit Rasen + Laufbahn; z. B. **oranger Basketballplatz** – Farbflächen intensiv, aber realistisch.
+- **Umgebung dicht und echt:** Straßen mit Gehwegen, Bordsteinen, Zebrastreifen, Laternen, Autos, Bäumen; **Häuserblocks** (Mehrfamilienhäuser 3–6 Etagen, Reihenhäuser, Läden mit Schildern), Kirche/Rathaus als Landmarke, weiter hinten Hochhäuser/Hügel. **Keine Leerflächen**, keine verstreuten Einzelhäuser auf Gras.
+- **Farben:** Sättigung allgemein etwas hoch (`sat` ~1.15–1.2), helles Tageslicht, aber Hauptflächen in realistischen Tönen (Weiß, Grau, Backstein, Grün); kräftige Farben nur als Akzente (Schrift, Sportplätze, Kleidung, Fest-Deko).
+- Gefühle groß zeigen (Gesichter, Posen), Shake bei harten Momenten. Nacht/Nebel nur, wenn die Story es verlangt.
+
+### Charaktere: viel Mühe ins Design (Nils, 07.12.)
+Jede Hauptfigur bekommt ein durchdachtes, wiedererkennbares Outfit mit 2–3 Details (Jacke über Shirt, Print, Kappe/Stirnband/Haarspange, Brille, Rucksack, Sneaker-Farben, Uhr) und eine Silhouette, die man sofort unterscheidet. Farbe passend zur Rolle (Ich am auffälligsten). Vor dem Video ein **Figuren-Kontaktblatt** (alle Figuren nebeneinander, vorn + 3/4) rendern und prüfen. Nebenfiguren ebenfalls abwechslungsreich (nicht alle im selben Shirt).
 
 ## 4. Inszenierung
 - Was der Erzähler gerade beschreibt, ist groß im Bild. Gags brauchen den Schnitt auf die Reaktion (Nahaufnahme).
@@ -49,8 +54,8 @@ Die Zielgruppe ist jung. Standard ist **hell, bunt, gesättigt**: Sättigung `sa
 - **Timing:** Scribe (`creative_transcribe_audio`, `connect_from` = Sprach-Knoten) → `plan/scribe.txt` → `plan/timeline_lang.json` (Satzende auch bei `:`). Pausenliste **frisch** erzeugen (`silencedetect n=-42dB:d=0.09`), `cut_voice.py` (eng schneiden, atempo 1,1), **`check_cut.py` Pflicht**, dann `snap_sync.py` (Satzanfänge auf den echten Spracheinsatz) und `check_sync.py` (Ziel: 0 Sätze > 0,08 s daneben).
 - **Musik (Nils, 07.12.):** drei Tracks in `formate/meine-schule/musik/`, frei kombinierbar, auch innerhalb einer Folge:
   - `numbers.mp3`: neutral/lustig/positiv, besonders für Anfänge und lustige Folgen
-  - `fallen_down.mp3`: traurig/gruselig/emotional (Markenzeichen)
-  - `cry.mp3` (Cigarettes After Sex – „Cry“): traurige Stellen, vor allem die Backstory am Ende
+  - `fallen_down.mp3`: nur etwas melancholischer als Numbers (nicht traurig, nicht gruselig)
+  - `cry.mp3` (Cigarettes After Sex – „Cry“): **für wirklich traurige Momente** – immer nehmen, wenn es traurig wird
   In `mix.py` die Liste `MUSIK = [(Datei, Start, Ende, Songstart, Blende rein, Blende raus, Ziel-LUFS), …]` setzen. Überblendungen 0,5–1,5 s überlappen lassen. Jeder Abschnitt wird einzeln exakt auf sein Ziel gemessen. Ziel −26 LUFS (Stimme −16), **`cry` −27 LUFS**. `mix.py` gibt den Abstand Stimme ↔ Musik pro Abschnitt aus. **Nie unter 10 dB** (Nils’ feste Regel), bei Fremdmusik besser 12 dB+.
   - **YouTube-Risiko:** „Fallen Down“ (Cover) wurde bei zu lauter Musik gesperrt. „Cry“ ist eine Original-Aufnahme eines Labels, Content ID erkennt solche Songs oft auch leise. Nach jeder Folge mit `cry` im Lernlog festhalten, ob YouTube sie sperrt; bei Sperre `cry` nur noch für TikTok verwenden und Nils Bescheid geben.
   - `studio/werkzeuge/musikpegel.py` funktioniert nur, wenn `fallen_down` ab Sekunde 0 durchläuft. Sonst gilt die Abschnitts-Messung aus `mix.py` (am fertigen Video zusätzlich Gesamt-LUFS/TP prüfen).
@@ -81,7 +86,8 @@ Die Zielgruppe ist jung. Standard ist **hell, bunt, gesättigt**: Sättigung `sa
 
 ## 10. Checkliste
 - [ ] Schulkonzept in der ersten Einstellung sichtbar, Schulname zu sehen
-- [ ] Knallig, bunt, übertrieben, Gesichter immer lesbar
+- [ ] Große realistische Schule, dichte Umgebung ohne Leerflächen, satte aber nicht cartoonige Farben, Gesichter lesbar
+- [ ] Figuren-Kontaktblatt geprüft, jede Hauptfigur mit eigenem Design
 - [ ] Kamera ≤ 2,0 s pro Einstellung, Ø ~1,5 s
 - [ ] Adam ohne Pitch, `check_cut.py` + `check_sync.py` bestanden
 - [ ] Musik nach Musik-Plan, jeder Abschnitt ≥ 10 dB unter der Stimme, SFX echte Aufnahmen

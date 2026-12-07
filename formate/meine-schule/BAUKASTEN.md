@@ -13,7 +13,7 @@ Die Master-Fassung dieser Regeln liegt im Repo unter `formate/meine-schule/BAUKA
 - Qualität und Machart der Leuchtturm-Folge sind die Messlatte („zu 100 % abgesegnet“).
 - **Problem: Die Storys wurden repetitiv.** Insel, See, Nebelwald, Wüste und Leuchtturm hatten alle denselben Aufbau: Alltag → Regel → Monster/Verschwinden → traurige Backstory. Das gibt es ab jetzt **nicht mehr als Standard**.
 - Das Schulthema bleibt. Neu: **Schulkonzept × Plot-Bauart**, beide rotieren. Es gibt auch coole, lustige, epische und warme Folgen, nicht nur gruselige.
-- **Zielgruppe ist eher jung (Kinder zuerst, Erwachsene schauen mit):** knallige Farben, übertriebene Situationen, klare Gefühle, schnelle Pointen. Kein Blut, nichts Brutales, keine Romanzen.
+- **Zielgruppe ist eher jung (Kinder zuerst, Erwachsene schauen mit):** helle, satte Farben (aber realistisch, nicht cartoonig – Nils 07.12.), übertriebene Situationen, klare Gefühle, schnelle Pointen. Kein Blut, nichts Brutales, keine Romanzen.
 - **Es braucht immer eine richtige Story** mit Ziel, Konflikt, Wendepunkt und Auflösung. Eine Nummernrevue ohne Handlung (z. B. „Schulführung“ mit lauter Stationen) lehnt Nils ab: „Wenn es immer einfach was Neues ist, schaltet man ab.“
 
 ## 1. Baustein A – das Schulkonzept (was ist an der Schule verrückt?)
@@ -71,17 +71,18 @@ Erster Tag an einer fremden Schule, jeder Fehler ist ein Gag, am Ende rettet aus
 - **Ein Ziel und ein Konflikt.** Der Zuschauer muss nach 10 s wissen, worum es geht (wer will was, was steht im Weg).
 - **Wendepunkt** ungefähr bei 2/3, **nachvollziehbar**: Die Lösung darf nie aus dem Nichts kommen. Ein Hinweis wird vorher gepflanzt oder ist im Schulkonzept angelegt (Prüffrage: Würde ein Zuschauer, der nur die Folge bis zur Lösung kennt, die Handlung verstehen?).
 - **Pointe oder starker Schlusssatz.** Lustige Folgen enden mit einem Gag, warme mit einem ruhigen Bild. Video endet mit dem letzten Wort.
+- **Tiefe statt simpel (Nils, 07.12.):** Mindestens eine echte Beziehung zwischen zwei Figuren, die sich im Lauf der Folge verändert (Freundschaft zerbricht und heilt, Rivale wird Verbündeter, jemand verzeiht). Figuren haben Motive (warum handelt der Gegenspieler so?). **Smarter Switch-up:** Die Schwäche des Ichs löst nicht nur das Problem, sondern deckt etwas auf oder verändert eine Beziehung (z. B. die Tauben wissen, wer den Schlüssel wirklich versteckt hat, und das Ich nutzt das, um die Freundin zurückzugewinnen statt um anzugeben). Keine Lösung, die einfach nur „meine Kraft passt zufällig“ ist.
 - **Übertreiben, aber mit Logik:** Das Schulkonzept hat Regeln, die die Story einhält.
 - **Figuren:** Ich (auffälligste Farbe), 1 Freund/Gegenspieler mit klarer Eigenschaft, wenige Nebenfiguren. Namen kurz und deutsch.
 - **Sprache:** einfach, kurze Sätze, gesprochenes Deutsch („hab“, „gibt’s“), Witz durch Übertreibung und Timing („Für eine Sechs musst du zahlen.“ – „Ich hab nur Sechsen.“).
 - **Länge:** lustig/episch **200–230 Wörter (~55–65 s)**, warm/traurig oder Grusel bis **270 Wörter (~75 s)**. Backstory höchstens ca. 60 Wörter.
 
-## 5. Musik-Plan (Nils, 07.12.) – im Skript festlegen
+## 5. Musik-Plan (Nils, 07.12., korrigiert 18:25) – im Skript festlegen
 Drei Tracks in `formate/meine-schule/musik/`, frei kombinierbar, auch Wechsel innerhalb der Folge:
-- **numbers.mp3** („Numbers“): neutral bis lustig, positiv. Besonders für den **Anfang** und für lustige/coole Folgen.
-- **fallen_down.mp3** („Fallen Down“, Markenzeichen): traurig/gruselig/emotional, z. B. der Teil, in dem das Ich im Karton schläft.
-- **cry.mp3** (Cigarettes After Sex – „Cry“): traurige Stellen, vor allem **die Backstory am Ende**, gern erst ab dort.
-Im Skript pro Abschnitt notieren, welcher Track läuft (z. B. „0–15 s numbers → 15–50 s fallen_down → ab Backstory cry“).
+- **numbers.mp3** („Numbers“): leicht, positiv, lustig. Anfang, lustige Teile und das Happy End („danach wieder Numbers war gut“).
+- **fallen_down.mp3** („Fallen Down“): nur **etwas melancholischer** als Numbers – **nicht** traurig, **nicht** gruselig. Für nachdenkliche/angespannte Stellen (Problem taucht auf, Suche).
+- **cry.mp3** (Cigarettes After Sex – „Cry“): **der Song für wirklich traurige Momente** (Freundschaft zerbricht, allein, ausgelacht, Backstory). Immer nehmen, wenn es richtig traurig wird.
+Im Skript pro Abschnitt notieren, welcher Track läuft (z. B. „0–12 s numbers → 12–30 s cry → 30–45 s fallen_down → ab Wendung numbers“).
 
 ## 6. Ausgabeformat
 ```
@@ -116,9 +117,10 @@ Danach die **vier Variablen** für roblox-schule-video: VARIABLE 1 Voice-over (w
 - [ ] Bauart, Schulkonzept-Typ und Stimmung anders als in der letzten Folge? Keine Grusel-Standardformel?
 - [ ] Hook nennt das Schulkonzept in ≤ 2 s und macht neugierig?
 - [ ] Ziel und Konflikt nach ≤ 10 s klar? Echte Story statt Nummernrevue?
+- [ ] Echte Beziehung/Dynamik zwischen Figuren, Motiv des Gegenspielers, smarter Switch-up?
 - [ ] Wendepunkt nachvollziehbar (Hinweis gepflanzt oder im Konzept angelegt)?
 - [ ] Pointe bzw. starker Schlusssatz, Video endet mit dem letzten Wort?
 - [ ] Länge passend zur Stimmung (lustig/episch ≤ 230 Wörter)?
-- [ ] Knallig und übertrieben, kindgerecht (kein Blut, nichts Brutales, keine Romanze)?
+- [ ] Kindgerecht, hell, Farben satt, aber nicht cartoonig (kein Blut, nichts Brutales, keine Romanze)?
 - [ ] Musik-Plan pro Abschnitt notiert?
 - [ ] Folgen-Log im LERNLOG ergänzt?
