@@ -8,7 +8,8 @@
 3. **In jedem Teil passiert etwas – keine Diskussion an einem Ort.** Die Handlung geht weiter, der Ort wechselt (z. B. Treppenhaus → Hinterhof → Polizeiauto → Tankstelle). Mindestens 2 Orte pro Teil.
 4. **Ben wird gezwungen, nicht er entscheidet.** Am Anfang eines Folgeteils wählt Ben (meist) nicht selbst: Eine Figur droht ihm / lässt ihm keine Wahl, und dadurch geht die Geschichte weiter. Das Voting aus dem vorigen Teil darf so „überstimmt“ werden.
 5. **Voting aus dem vorigen Teil:** einfach die Antwort nehmen, die die Leute wahrscheinlich schreiben (nicht auf Kommentare warten), kurz aufgreifen (Ben will es so machen) – dann zwingt ihn die Situation in eine Richtung.
-6. **Ende:** wie immer die Nachricht/Karte „Wem vertraust du? A oder B“ mit einer neuen Entscheidung.
+6. **Welt immer vollständig bauen** (Nils, 07.12.): nirgends darf man sehen, dass die Welt aufhört (leere Grünfläche hinterm Fenster, beim Fahren, am Rand). Rundherum Häuser, Horizont-Ring, Zielorte (Tankstelle …) detailreich und im Bild. Im Kontaktblatt jede Einstellung darauf prüfen.
+7. **Ende:** wie immer die Nachricht/Karte „Wem vertraust du? A oder B“ mit einer neuen Entscheidung.
 
 ## Aufbau (Folge 1 als Muster, ~75–85 s)
 1. **Hook (0–1 s):** Kamera zeigt den Ort (Bewegung), jemand fordert Ben zu etwas auf (Regel 1 oben), DANN schwenkt sie aufs Handy, Regel 1 ploppt auf und widerspricht, Ben liest sie vor.

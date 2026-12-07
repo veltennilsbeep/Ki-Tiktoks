@@ -36,6 +36,8 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 → dauerhaft in `FORMAT.md` („FESTE REGELN FÜR JEDEN TEIL“) eingetragen.
 **v2 umgesetzt:** Treppenhaus (neue Treppe nach oben mit verschlossener Tür) → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, Auto biegt rechts ab) → Tankstelle. Neue Regeln 6–8, Hartmann droht, Brandt telefoniert „Ich hab den Jungen“. 62 s (kürzer als Ziel 75–85, dafür ohne Leerlauf).
 
+**Nils zu v2 (07.12. 18:55):** Plot „richtig gut“, Treppe nach oben „unnormal geil, clean, Lichteinfall, grüner Handlauf“, Rausgehen mit Polizei passt. ABER: Welt draußen nicht fertig gebaut (z. B. 0:30 Blick rechts aus dem Fenster, beim Fahren hinten/links nur grüne Fläche), Tankstelle zu wenig ausgebaut/gezeigt. → Regel „Welt immer vollständig bauen“ in CLAUDE.md + FORMAT.md. v3: Stadt rundherum (Raster aus Häusern, Horizont-Ring, Straßen laufen weiter), Tankstelle ausgebaut und beim Reinfahren gezeigt.
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|
