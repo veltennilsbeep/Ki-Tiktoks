@@ -1,0 +1,23 @@
+moewen.mp3 | Mixkit 1188 | Sea birds squeak
+platsch.mp3 | Mixkit 1198 | Sea water splash
+welle_platsch.mp3 | Mixkit 1198 | Sea water splash
+horror_hit.mp3 | Mixkit 773 | Horror impact
+horror_drone.mp3 | Mixkit 2482 | Horror ambience
+schatten_sweep.mp3 | Mixkit 2630 | Terror sweep of darkness
+blasen.mp3 | Mixkit 1321 | Deep water bubbles
+schiff_knarr.mp3 | Mixkit 1187 | Wooden ship on the sea
+atmen.mp3 | Mixkit 2231 | Loud creature breathing
+schloss.mp3 | Mixkit 187 | Old medieval door lock
+donner_nah.mp3 | Mixkit 1300 | Strong close thunder explosion
+donner_fern.mp3 | Mixkit 1278 | Distant thunder explosion
+sturm_whoosh.mp3 | Mixkit 2408 | Storm coming whoosh
+strom_knall.mp3 | Mixkit 2599 | Heavy electric shockwave impact
+singen.mp3 | Mixkit 634 | Haunted slow orchestra
+fenster.mp3 | Mixkit 195 | Creaky door open
+windstoss.mp3 | Mixkit 2413 | Dark storm wind
+lampe_an.mp3 | Mixkit 1342 | Ignition metal fire
+brummen.mp3 | Mixkit 306 | Beast long roar
+abtauchen.mp3 | Mixkit 1180 | Jump into the water
+streichholz.mp3 | Mixkit 2590 | Fire match lighting
+whoosh_deep.mp3 | Mixkit 1143 | Cinematic whoosh deep impact
+heartbeat.mp3, whoosh_air.mp3, run_indoor.mp3, steps_boots.mp3 | Nils' Bibliothek (shared/sound-effects)

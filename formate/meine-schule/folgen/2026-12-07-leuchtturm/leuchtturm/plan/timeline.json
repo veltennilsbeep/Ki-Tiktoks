@@ -1,0 +1,1765 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Meine Schule ist ein Leuchtturm.",
+"start": 0.03,
+"end": 1.761,
+"words": [
+{
+"w": "Meine",
+"start": 0.03,
+"end": 0.403
+},
+{
+"w": "Schule",
+"start": 0.403,
+"end": 0.814
+},
+{
+"w": "ist",
+"start": 0.814,
+"end": 0.999
+},
+{
+"w": "ein",
+"start": 0.999,
+"end": 1.224
+},
+{
+"w": "Leuchtturm.",
+"start": 1.224,
+"end": 1.761
+}
+]
+},
+{
+"text": "Mitten im Meer.",
+"start": 2.045,
+"end": 2.632,
+"words": [
+{
+"w": "Mitten",
+"start": 2.045,
+"end": 2.36
+},
+{
+"w": "im",
+"start": 2.36,
+"end": 2.471
+},
+{
+"w": "Meer.",
+"start": 2.471,
+"end": 2.632
+}
+]
+},
+{
+"text": "Zur Schule fahren wir mit dem Fischerboot.",
+"start": 2.662,
+"end": 4.265,
+"words": [
+{
+"w": "Zur",
+"start": 2.662,
+"end": 2.823
+},
+{
+"w": "Schule",
+"start": 2.823,
+"end": 3.121
+},
+{
+"w": "fahren",
+"start": 3.121,
+"end": 3.42
+},
+{
+"w": "wir",
+"start": 3.42,
+"end": 3.57
+},
+{
+"w": "mit",
+"start": 3.57,
+"end": 3.719
+},
+{
+"w": "dem",
+"start": 3.719,
+"end": 3.85
+},
+{
+"w": "Fischerboot.",
+"start": 3.85,
+"end": 4.265
+}
+]
+},
+{
+"text": "Jede Klasse hat ein eigenes Stockwerk.",
+"start": 4.265,
+"end": 6.17,
+"words": [
+{
+"w": "Jede",
+"start": 4.265,
+"end": 4.622
+},
+{
+"w": "Klasse",
+"start": 4.622,
+"end": 4.974
+},
+{
+"w": "hat",
+"start": 4.974,
+"end": 5.16
+},
+{
+"w": "ein",
+"start": 5.16,
+"end": 5.346
+},
+{
+"w": "eigenes",
+"start": 5.346,
+"end": 5.807
+},
+{
+"w": "Stockwerk.",
+"start": 5.807,
+"end": 6.17
+}
+]
+},
+{
+"text": "Wir sind ganz oben.",
+"start": 6.17,
+"end": 7.201,
+"words": [
+{
+"w": "Wir",
+"start": 6.17,
+"end": 6.344
+},
+{
+"w": "sind",
+"start": 6.344,
+"end": 6.619
+},
+{
+"w": "ganz",
+"start": 6.619,
+"end": 6.868
+},
+{
+"w": "oben.",
+"start": 6.868,
+"end": 7.201
+}
+]
+},
+{
+"text": "Zweihundert Stufen.",
+"start": 7.231,
+"end": 8.361,
+"words": [
+{
+"w": "Zweihundert",
+"start": 7.231,
+"end": 7.94
+},
+{
+"w": "Stufen.",
+"start": 7.94,
+"end": 8.361
+}
+]
+},
+{
+"text": "Pause machen wir draußen auf dem Balkon.",
+"start": 8.391,
+"end": 10.068,
+"words": [
+{
+"w": "Pause",
+"start": 8.391,
+"end": 8.715
+},
+{
+"w": "machen",
+"start": 8.715,
+"end": 8.964
+},
+{
+"w": "wir",
+"start": 8.964,
+"end": 9.126
+},
+{
+"w": "draußen",
+"start": 9.126,
+"end": 9.423
+},
+{
+"w": "auf",
+"start": 9.423,
+"end": 9.572
+},
+{
+"w": "dem",
+"start": 9.572,
+"end": 9.703
+},
+{
+"w": "Balkon.",
+"start": 9.703,
+"end": 10.068
+}
+]
+},
+{
+"text": "Wer da was fallen lässt, sieht es nie wieder.",
+"start": 10.098,
+"end": 12.063,
+"words": [
+{
+"w": "Wer",
+"start": 10.098,
+"end": 10.254
+},
+{
+"w": "da",
+"start": 10.254,
+"end": 10.434
+},
+{
+"w": "was",
+"start": 10.434,
+"end": 10.614
+},
+{
+"w": "fallen",
+"start": 10.614,
+"end": 10.92
+},
+{
+"w": "lässt,",
+"start": 10.92,
+"end": 11.161
+},
+{
+"w": "sieht",
+"start": 11.161,
+"end": 11.335
+},
+{
+"w": "es",
+"start": 11.335,
+"end": 11.588
+},
+{
+"w": "nie",
+"start": 11.588,
+"end": 11.829
+},
+{
+"w": "wieder.",
+"start": 11.829,
+"end": 12.063
+}
+]
+},
+{
+"text": "Nur die Tür zum Lampenraum ist immer abgeschlossen.",
+"start": 12.093,
+"end": 14.305,
+"words": [
+{
+"w": "Nur",
+"start": 12.093,
+"end": 12.264
+},
+{
+"w": "die",
+"start": 12.264,
+"end": 12.416
+},
+{
+"w": "Tür",
+"start": 12.416,
+"end": 12.592
+},
+{
+"w": "zum",
+"start": 12.592,
+"end": 12.756
+},
+{
+"w": "Lampenraum",
+"start": 12.756,
+"end": 13.302
+},
+{
+"w": "ist",
+"start": 13.302,
+"end": 13.49
+},
+{
+"w": "immer",
+"start": 13.49,
+"end": 13.739
+},
+{
+"w": "abgeschlossen.",
+"start": 13.739,
+"end": 14.305
+}
+]
+},
+{
+"text": "Seit siebzig Jahren.",
+"start": 14.335,
+"end": 15.463,
+"words": [
+{
+"w": "Seit",
+"start": 14.335,
+"end": 14.64
+},
+{
+"w": "siebzig",
+"start": 14.64,
+"end": 15.065
+},
+{
+"w": "Jahren.",
+"start": 15.065,
+"end": 15.463
+}
+]
+},
+{
+"text": "Und Frau Jensen sagt jeden Tag dasselbe:",
+"start": 15.493,
+"end": 17.453,
+"words": [
+{
+"w": "Und",
+"start": 15.493,
+"end": 15.654
+},
+{
+"w": "Frau",
+"start": 15.654,
+"end": 15.852
+},
+{
+"w": "Jensen",
+"start": 15.852,
+"end": 16.212
+},
+{
+"w": "sagt",
+"start": 16.212,
+"end": 16.447
+},
+{
+"w": "jeden",
+"start": 16.447,
+"end": 16.77
+},
+{
+"w": "Tag",
+"start": 16.77,
+"end": 16.95
+},
+{
+"w": "dasselbe:",
+"start": 16.95,
+"end": 17.453
+}
+]
+},
+{
+"text": "„Wenn das Licht ausgeht, schaut niemals aufs Meer.“",
+"start": 17.483,
+"end": 20.098,
+"words": [
+{
+"w": "„Wenn",
+"start": 17.483,
+"end": 17.692
+},
+{
+"w": "das",
+"start": 17.692,
+"end": 17.932
+},
+{
+"w": "Licht",
+"start": 17.932,
+"end": 18.208
+},
+{
+"w": "ausgeht,",
+"start": 18.208,
+"end": 18.752
+},
+{
+"w": "schaut",
+"start": 18.752,
+"end": 19.033
+},
+{
+"w": "niemals",
+"start": 19.033,
+"end": 19.549
+},
+{
+"w": "aufs",
+"start": 19.549,
+"end": 19.825
+},
+{
+"w": "Meer.“",
+"start": 19.825,
+"end": 20.098
+}
+]
+},
+{
+"text": "Doch letzten Freitag kam ein Sturm.",
+"start": 20.128,
+"end": 21.857,
+"words": [
+{
+"w": "Doch",
+"start": 20.128,
+"end": 20.357
+},
+{
+"w": "letzten",
+"start": 20.357,
+"end": 20.718
+},
+{
+"w": "Freitag",
+"start": 20.718,
+"end": 21.176
+},
+{
+"w": "kam",
+"start": 21.176,
+"end": 21.388
+},
+{
+"w": "ein",
+"start": 21.388,
+"end": 21.587
+},
+{
+"w": "Sturm.",
+"start": 21.587,
+"end": 21.857
+}
+]
+},
+{
+"text": "Mitten in Mathe gab es einen Knall.",
+"start": 22.095,
+"end": 23.566,
+"words": [
+{
+"w": "Mitten",
+"start": 22.095,
+"end": 22.416
+},
+{
+"w": "in",
+"start": 22.416,
+"end": 22.553
+},
+{
+"w": "Mathe",
+"start": 22.553,
+"end": 22.812
+},
+{
+"w": "gab",
+"start": 22.812,
+"end": 22.965
+},
+{
+"w": "es",
+"start": 22.965,
+"end": 23.103
+},
+{
+"w": "einen",
+"start": 23.103,
+"end": 23.345
+},
+{
+"w": "Knall.",
+"start": 23.345,
+"end": 23.566
+}
+]
+},
+{
+"text": "Und alle Lichter gingen aus.",
+"start": 23.74,
+"end": 24.866,
+"words": [
+{
+"w": "Und",
+"start": 23.74,
+"end": 23.921
+},
+{
+"w": "alle",
+"start": 23.921,
+"end": 24.158
+},
+{
+"w": "Lichter",
+"start": 24.158,
+"end": 24.428
+},
+{
+"w": "gingen",
+"start": 24.428,
+"end": 24.698
+},
+{
+"w": "aus.",
+"start": 24.698,
+"end": 24.866
+}
+]
+},
+{
+"text": "Auch oben in der Lampe.",
+"start": 24.896,
+"end": 25.755,
+"words": [
+{
+"w": "Auch",
+"start": 24.896,
+"end": 25.118
+},
+{
+"w": "oben",
+"start": 25.118,
+"end": 25.372
+},
+{
+"w": "in",
+"start": 25.372,
+"end": 25.498
+},
+{
+"w": "der",
+"start": 25.498,
+"end": 25.625
+},
+{
+"w": "Lampe.",
+"start": 25.625,
+"end": 25.755
+}
+]
+},
+{
+"text": "Es war stockdunkel.",
+"start": 25.755,
+"end": 27.005,
+"words": [
+{
+"w": "Es",
+"start": 25.755,
+"end": 25.987
+},
+{
+"w": "war",
+"start": 25.987,
+"end": 26.283
+},
+{
+"w": "stockdunkel.",
+"start": 26.283,
+"end": 27.005
+}
+]
+},
+{
+"text": "„Augen auf den Boden“, flüsterte Frau Jensen.",
+"start": 27.235,
+"end": 29.164,
+"words": [
+{
+"w": "„Augen",
+"start": 27.235,
+"end": 27.557
+},
+{
+"w": "auf",
+"start": 27.557,
+"end": 27.752
+},
+{
+"w": "den",
+"start": 27.752,
+"end": 27.898
+},
+{
+"w": "Boden“,",
+"start": 27.898,
+"end": 28.254
+},
+{
+"w": "flüsterte",
+"start": 28.254,
+"end": 28.694
+},
+{
+"w": "Frau",
+"start": 28.694,
+"end": 28.84
+},
+{
+"w": "Jensen.",
+"start": 28.84,
+"end": 29.164
+}
+]
+},
+{
+"text": "Dann hörte ich es.",
+"start": 29.194,
+"end": 30.04,
+"words": [
+{
+"w": "Dann",
+"start": 29.194,
+"end": 29.406
+},
+{
+"w": "hörte",
+"start": 29.406,
+"end": 29.72
+},
+{
+"w": "ich",
+"start": 29.72,
+"end": 29.896
+},
+{
+"w": "es.",
+"start": 29.896,
+"end": 30.04
+}
+]
+},
+{
+"text": "Ein Singen.",
+"start": 30.07,
+"end": 30.568,
+"words": [
+{
+"w": "Ein",
+"start": 30.07,
+"end": 30.259
+},
+{
+"w": "Singen.",
+"start": 30.259,
+"end": 30.568
+}
+]
+},
+{
+"text": "Draußen, vom Wasser.",
+"start": 30.598,
+"end": 31.55,
+"words": [
+{
+"w": "Draußen,",
+"start": 30.598,
+"end": 31.03
+},
+{
+"w": "vom",
+"start": 31.03,
+"end": 31.21
+},
+{
+"w": "Wasser.",
+"start": 31.21,
+"end": 31.55
+}
+]
+},
+{
+"text": "Finn ist aufgestanden.",
+"start": 31.61,
+"end": 32.55,
+"words": [
+{
+"w": "Finn",
+"start": 31.61,
+"end": 31.863
+},
+{
+"w": "ist",
+"start": 31.863,
+"end": 32.058
+},
+{
+"w": "aufgestanden.",
+"start": 32.058,
+"end": 32.55
+}
+]
+},
+{
+"text": "Er ging zum Fenster.",
+"start": 32.55,
+"end": 33.546,
+"words": [
+{
+"w": "Er",
+"start": 32.55,
+"end": 32.726
+},
+{
+"w": "ging",
+"start": 32.726,
+"end": 32.941
+},
+{
+"w": "zum",
+"start": 32.941,
+"end": 33.142
+},
+{
+"w": "Fenster.",
+"start": 33.142,
+"end": 33.546
+}
+]
+},
+{
+"text": "Ich hab ihn am Ärmel gepackt.",
+"start": 33.576,
+"end": 34.58,
+"words": [
+{
+"w": "Ich",
+"start": 33.576,
+"end": 33.723
+},
+{
+"w": "hab",
+"start": 33.723,
+"end": 33.848
+},
+{
+"w": "ihn",
+"start": 33.848,
+"end": 33.973
+},
+{
+"w": "am",
+"start": 33.973,
+"end": 34.116
+},
+{
+"w": "Ärmel",
+"start": 34.116,
+"end": 34.402
+},
+{
+"w": "gepackt.",
+"start": 34.402,
+"end": 34.58
+}
+]
+},
+{
+"text": "Er hat sich losgerissen.",
+"start": 34.58,
+"end": 35.699,
+"words": [
+{
+"w": "Er",
+"start": 34.58,
+"end": 34.731
+},
+{
+"w": "hat",
+"start": 34.731,
+"end": 34.874
+},
+{
+"w": "sich",
+"start": 34.874,
+"end": 35.101
+},
+{
+"w": "losgerissen.",
+"start": 35.101,
+"end": 35.699
+}
+]
+},
+{
+"text": "Ich hab nur auf seine Brille geschaut.",
+"start": 35.729,
+"end": 37.109,
+"words": [
+{
+"w": "Ich",
+"start": 35.729,
+"end": 35.888
+},
+{
+"w": "hab",
+"start": 35.888,
+"end": 36.012
+},
+{
+"w": "nur",
+"start": 36.012,
+"end": 36.172
+},
+{
+"w": "auf",
+"start": 36.172,
+"end": 36.295
+},
+{
+"w": "seine",
+"start": 36.295,
+"end": 36.542
+},
+{
+"w": "Brille",
+"start": 36.542,
+"end": 36.826
+},
+{
+"w": "geschaut.",
+"start": 36.826,
+"end": 37.109
+}
+]
+},
+{
+"text": "Darin spiegelte sich das Meer.",
+"start": 37.139,
+"end": 38.608,
+"words": [
+{
+"w": "Darin",
+"start": 37.139,
+"end": 37.552
+},
+{
+"w": "spiegelte",
+"start": 37.552,
+"end": 38.033
+},
+{
+"w": "sich",
+"start": 38.033,
+"end": 38.228
+},
+{
+"w": "das",
+"start": 38.228,
+"end": 38.411
+},
+{
+"w": "Meer.",
+"start": 38.411,
+"end": 38.608
+}
+]
+},
+{
+"text": "Hunderte kleine Lichter.",
+"start": 38.638,
+"end": 39.868,
+"words": [
+{
+"w": "Hunderte",
+"start": 38.638,
+"end": 39.199
+},
+{
+"w": "kleine",
+"start": 39.199,
+"end": 39.539
+},
+{
+"w": "Lichter.",
+"start": 39.539,
+"end": 39.868
+}
+]
+},
+{
+"text": "Und sie kamen näher.",
+"start": 39.898,
+"end": 40.706,
+"words": [
+{
+"w": "Und",
+"start": 39.898,
+"end": 40.042
+},
+{
+"w": "sie",
+"start": 40.042,
+"end": 40.163
+},
+{
+"w": "kamen",
+"start": 40.163,
+"end": 40.444
+},
+{
+"w": "näher.",
+"start": 40.444,
+"end": 40.706
+}
+]
+},
+{
+"text": "Finn hat das Fenster aufgemacht.",
+"start": 40.736,
+"end": 42.033,
+"words": [
+{
+"w": "Finn",
+"start": 40.736,
+"end": 40.961
+},
+{
+"w": "hat",
+"start": 40.961,
+"end": 41.115
+},
+{
+"w": "das",
+"start": 41.115,
+"end": 41.251
+},
+{
+"w": "Fenster",
+"start": 41.251,
+"end": 41.576
+},
+{
+"w": "aufgemacht.",
+"start": 41.576,
+"end": 42.033
+}
+]
+},
+{
+"text": "Da ging oben das Licht wieder an.",
+"start": 42.063,
+"end": 43.309,
+"words": [
+{
+"w": "Da",
+"start": 42.063,
+"end": 42.203
+},
+{
+"w": "ging",
+"start": 42.203,
+"end": 42.382
+},
+{
+"w": "oben",
+"start": 42.382,
+"end": 42.629
+},
+{
+"w": "das",
+"start": 42.629,
+"end": 42.753
+},
+{
+"w": "Licht",
+"start": 42.753,
+"end": 42.949
+},
+{
+"w": "wieder",
+"start": 42.949,
+"end": 43.197
+},
+{
+"w": "an.",
+"start": 43.197,
+"end": 43.309
+}
+]
+},
+{
+"text": "Der Strahl fiel aufs Meer.",
+"start": 43.339,
+"end": 44.676,
+"words": [
+{
+"w": "Der",
+"start": 43.339,
+"end": 43.572
+},
+{
+"w": "Strahl",
+"start": 43.572,
+"end": 43.924
+},
+{
+"w": "fiel",
+"start": 43.924,
+"end": 44.167
+},
+{
+"w": "aufs",
+"start": 44.167,
+"end": 44.446
+},
+{
+"w": "Meer.",
+"start": 44.446,
+"end": 44.676
+}
+]
+},
+{
+"text": "Und für eine Sekunde sah ich es ganz.",
+"start": 44.706,
+"end": 46.48,
+"words": [
+{
+"w": "Und",
+"start": 44.706,
+"end": 44.868
+},
+{
+"w": "für",
+"start": 44.868,
+"end": 45.058
+},
+{
+"w": "eine",
+"start": 45.058,
+"end": 45.328
+},
+{
+"w": "Sekunde",
+"start": 45.328,
+"end": 45.788
+},
+{
+"w": "sah",
+"start": 45.788,
+"end": 45.942
+},
+{
+"w": "ich",
+"start": 45.942,
+"end": 46.095
+},
+{
+"w": "es",
+"start": 46.095,
+"end": 46.248
+},
+{
+"w": "ganz.",
+"start": 46.248,
+"end": 46.48
+}
+]
+},
+{
+"text": "Riesig.",
+"start": 46.51,
+"end": 47.097,
+"words": [
+{
+"w": "Riesig.",
+"start": 46.51,
+"end": 47.097
+}
+]
+},
+{
+"text": "Voller Augen.",
+"start": 47.127,
+"end": 47.851,
+"words": [
+{
+"w": "Voller",
+"start": 47.127,
+"end": 47.536
+},
+{
+"w": "Augen.",
+"start": 47.536,
+"end": 47.851
+}
+]
+},
+{
+"text": "Dann ist es abgetaucht.",
+"start": 47.881,
+"end": 48.935,
+"words": [
+{
+"w": "Dann",
+"start": 47.881,
+"end": 48.127
+},
+{
+"w": "ist",
+"start": 48.127,
+"end": 48.274
+},
+{
+"w": "es",
+"start": 48.274,
+"end": 48.438
+},
+{
+"w": "abgetaucht.",
+"start": 48.438,
+"end": 48.935
+}
+]
+},
+{
+"text": "Finn blinzelte.",
+"start": 48.935,
+"end": 49.757,
+"words": [
+{
+"w": "Finn",
+"start": 48.935,
+"end": 49.212
+},
+{
+"w": "blinzelte.",
+"start": 49.212,
+"end": 49.757
+}
+]
+},
+{
+"text": "Er wusste von nichts.",
+"start": 49.787,
+"end": 50.5,
+"words": [
+{
+"w": "Er",
+"start": 49.787,
+"end": 49.95
+},
+{
+"w": "wusste",
+"start": 49.95,
+"end": 50.262
+},
+{
+"w": "von",
+"start": 50.262,
+"end": 50.4
+},
+{
+"w": "nichts.",
+"start": 50.4,
+"end": 50.5
+}
+]
+},
+{
+"text": "Aber wer hatte das Licht angemacht?",
+"start": 50.5,
+"end": 52.17,
+"words": [
+{
+"w": "Aber",
+"start": 50.5,
+"end": 50.835
+},
+{
+"w": "wer",
+"start": 50.835,
+"end": 51.041
+},
+{
+"w": "hatte",
+"start": 51.041,
+"end": 51.331
+},
+{
+"w": "das",
+"start": 51.331,
+"end": 51.497
+},
+{
+"w": "Licht",
+"start": 51.497,
+"end": 51.762
+},
+{
+"w": "angemacht?",
+"start": 51.762,
+"end": 52.17
+}
+]
+},
+{
+"text": "Die Tür war doch abgeschlossen.",
+"start": 52.17,
+"end": 53.469,
+"words": [
+{
+"w": "Die",
+"start": 52.17,
+"end": 52.357
+},
+{
+"w": "Tür",
+"start": 52.357,
+"end": 52.534
+},
+{
+"w": "war",
+"start": 52.534,
+"end": 52.673
+},
+{
+"w": "doch",
+"start": 52.673,
+"end": 52.87
+},
+{
+"w": "abgeschlossen.",
+"start": 52.87,
+"end": 53.469
+}
+]
+},
+{
+"text": "Ich bin raus auf den Balkon und hab hochgeschaut.",
+"start": 53.499,
+"end": 55.506,
+"words": [
+{
+"w": "Ich",
+"start": 53.499,
+"end": 53.698
+},
+{
+"w": "bin",
+"start": 53.698,
+"end": 53.836
+},
+{
+"w": "raus",
+"start": 53.836,
+"end": 54.028
+},
+{
+"w": "auf",
+"start": 54.028,
+"end": 54.167
+},
+{
+"w": "den",
+"start": 54.167,
+"end": 54.323
+},
+{
+"w": "Balkon",
+"start": 54.323,
+"end": 54.69
+},
+{
+"w": "und",
+"start": 54.69,
+"end": 54.828
+},
+{
+"w": "hab",
+"start": 54.828,
+"end": 55.003
+},
+{
+"w": "hochgeschaut.",
+"start": 55.003,
+"end": 55.506
+}
+]
+},
+{
+"text": "Hinter dem Glas stand ein Junge.",
+"start": 55.536,
+"end": 56.969,
+"words": [
+{
+"w": "Hinter",
+"start": 55.536,
+"end": 55.871
+},
+{
+"w": "dem",
+"start": 55.871,
+"end": 56.033
+},
+{
+"w": "Glas",
+"start": 56.033,
+"end": 56.323
+},
+{
+"w": "stand",
+"start": 56.323,
+"end": 56.503
+},
+{
+"w": "ein",
+"start": 56.503,
+"end": 56.683
+},
+{
+"w": "Junge.",
+"start": 56.683,
+"end": 56.969
+}
+]
+},
+{
+"text": "In einer gelben Regenjacke.",
+"start": 56.999,
+"end": 58.256,
+"words": [
+{
+"w": "In",
+"start": 56.999,
+"end": 57.155
+},
+{
+"w": "einer",
+"start": 57.155,
+"end": 57.44
+},
+{
+"w": "gelben",
+"start": 57.44,
+"end": 57.725
+},
+{
+"w": "Regenjacke.",
+"start": 57.725,
+"end": 58.256
+}
+]
+},
+{
+"text": "Er hat mir zugewinkt.",
+"start": 58.286,
+"end": 59.115,
+"words": [
+{
+"w": "Er",
+"start": 58.286,
+"end": 58.448
+},
+{
+"w": "hat",
+"start": 58.448,
+"end": 58.596
+},
+{
+"w": "mir",
+"start": 58.596,
+"end": 58.744
+},
+{
+"w": "zugewinkt.",
+"start": 58.744,
+"end": 59.115
+}
+]
+},
+{
+"text": "Im Schularchiv hab ich ihn gefunden.",
+"start": 59.115,
+"end": 60.942,
+"words": [
+{
+"w": "Im",
+"start": 59.115,
+"end": 59.318
+},
+{
+"w": "Schularchiv",
+"start": 59.318,
+"end": 59.939
+},
+{
+"w": "hab",
+"start": 59.939,
+"end": 60.088
+},
+{
+"w": "ich",
+"start": 60.088,
+"end": 60.238
+},
+{
+"w": "ihn",
+"start": 60.238,
+"end": 60.406
+},
+{
+"w": "gefunden.",
+"start": 60.406,
+"end": 60.942
+}
+]
+},
+{
+"text": "Lars.",
+"start": 60.972,
+"end": 61.524,
+"words": [
+{
+"w": "Lars.",
+"start": 60.972,
+"end": 61.524
+}
+]
+},
+{
+"text": "Der Sohn vom letzten Leuchtturmwärter.",
+"start": 61.554,
+"end": 63.33,
+"words": [
+{
+"w": "Der",
+"start": 61.554,
+"end": 61.747
+},
+{
+"w": "Sohn",
+"start": 61.747,
+"end": 61.973
+},
+{
+"w": "vom",
+"start": 61.973,
+"end": 62.181
+},
+{
+"w": "letzten",
+"start": 62.181,
+"end": 62.523
+},
+{
+"w": "Leuchtturmwärter.",
+"start": 62.523,
+"end": 63.33
+}
+]
+},
+{
+"text": "Vor siebzig Jahren ging im Sturm das Licht aus.",
+"start": 63.36,
+"end": 65.69,
+"words": [
+{
+"w": "Vor",
+"start": 63.36,
+"end": 63.587
+},
+{
+"w": "siebzig",
+"start": 63.587,
+"end": 64.017
+},
+{
+"w": "Jahren",
+"start": 64.017,
+"end": 64.374
+},
+{
+"w": "ging",
+"start": 64.374,
+"end": 64.589
+},
+{
+"w": "im",
+"start": 64.589,
+"end": 64.768
+},
+{
+"w": "Sturm",
+"start": 64.768,
+"end": 65.019
+},
+{
+"w": "das",
+"start": 65.019,
+"end": 65.179
+},
+{
+"w": "Licht",
+"start": 65.179,
+"end": 65.413
+},
+{
+"w": "aus.",
+"start": 65.413,
+"end": 65.69
+}
+]
+},
+{
+"text": "Sein Vater war noch draußen auf dem Meer.",
+"start": 65.72,
+"end": 67.484,
+"words": [
+{
+"w": "Sein",
+"start": 65.72,
+"end": 65.937
+},
+{
+"w": "Vater",
+"start": 65.937,
+"end": 66.259
+},
+{
+"w": "war",
+"start": 66.259,
+"end": 66.401
+},
+{
+"w": "noch",
+"start": 66.401,
+"end": 66.599
+},
+{
+"w": "draußen",
+"start": 66.599,
+"end": 66.921
+},
+{
+"w": "auf",
+"start": 66.921,
+"end": 67.082
+},
+{
+"w": "dem",
+"start": 67.082,
+"end": 67.242
+},
+{
+"w": "Meer.",
+"start": 67.242,
+"end": 67.484
+}
+]
+},
+{
+"text": "Lars ist hochgerannt und hat die Lampe wieder angemacht.",
+"start": 67.514,
+"end": 69.912,
+"words": [
+{
+"w": "Lars",
+"start": 67.514,
+"end": 67.78
+},
+{
+"w": "ist",
+"start": 67.78,
+"end": 67.932
+},
+{
+"w": "hochgerannt",
+"start": 67.932,
+"end": 68.445
+},
+{
+"w": "und",
+"start": 68.445,
+"end": 68.579
+},
+{
+"w": "hat",
+"start": 68.579,
+"end": 68.714
+},
+{
+"w": "die",
+"start": 68.714,
+"end": 68.848
+},
+{
+"w": "Lampe",
+"start": 68.848,
+"end": 69.154
+},
+{
+"w": "wieder",
+"start": 69.154,
+"end": 69.441
+},
+{
+"w": "angemacht.",
+"start": 69.441,
+"end": 69.912
+}
+]
+},
+{
+"text": "Sein Vater kam nach Hause.",
+"start": 69.942,
+"end": 71.255,
+"words": [
+{
+"w": "Sein",
+"start": 69.942,
+"end": 70.175
+},
+{
+"w": "Vater",
+"start": 70.175,
+"end": 70.508
+},
+{
+"w": "kam",
+"start": 70.508,
+"end": 70.693
+},
+{
+"w": "nach",
+"start": 70.693,
+"end": 70.859
+},
+{
+"w": "Hause.",
+"start": 70.859,
+"end": 71.255
+}
+]
+},
+{
+"text": "Lars nicht.",
+"start": 71.285,
+"end": 71.995,
+"words": [
+{
+"w": "Lars",
+"start": 71.285,
+"end": 71.656
+},
+{
+"w": "nicht.",
+"start": 71.656,
+"end": 71.995
+}
+]
+},
+{
+"text": "Seitdem winke ich jeden Morgen nach oben.",
+"start": 72.025,
+"end": 74.129,
+"words": [
+{
+"w": "Seitdem",
+"start": 72.025,
+"end": 72.473
+},
+{
+"w": "winke",
+"start": 72.473,
+"end": 72.794
+},
+{
+"w": "ich",
+"start": 72.794,
+"end": 72.954
+},
+{
+"w": "jeden",
+"start": 72.954,
+"end": 73.293
+},
+{
+"w": "Morgen",
+"start": 73.293,
+"end": 73.596
+},
+{
+"w": "nach",
+"start": 73.596,
+"end": 73.793
+},
+{
+"w": "oben.",
+"start": 73.793,
+"end": 74.129
+}
+]
+},
+{
+"text": "Und manchmal blinkt es zurück.",
+"start": 74.159,
+"end": 75.79,
+"words": [
+{
+"w": "Und",
+"start": 74.159,
+"end": 74.42
+},
+{
+"w": "manchmal",
+"start": 74.42,
+"end": 74.96
+},
+{
+"w": "blinkt",
+"start": 74.96,
+"end": 75.149
+},
+{
+"w": "es",
+"start": 75.149,
+"end": 75.357
+},
+{
+"w": "zurück.",
+"start": 75.357,
+"end": 75.79
+}
+]
+}
+],
+"duration": 76.04
+}
