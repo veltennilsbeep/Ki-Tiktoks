@@ -16,7 +16,8 @@ const BED = { x0: -3.42, x1: -1.45, z0: -2.95, z1: -1.72 }, AIR = { x: -4.2, z: 
 const WHEEL0 = { x: 0.45, z: -1.6 }, WHEEL1 = { x: -0.31, z: -2.6 }, WCY = 0.19, WR = 0.15;
 const NAPF = { x: -0.72, z: -2.47 }, HAY = { x: -0.56, z: -2.48 }, HOUSE = { x: -1.12, z: -2.76 }, SAND = { x: -1.11, z: -2.46 };
 const ROLL2 = { x: -0.74, z: -2.45 };
-const MINI = { x: -0.65, y: 0.744 + 0.004 + 0.155, z: -2.6 }, MINI_R = 0.075;
+const MINI = { x: -0.65, y: 0.744 + 0.004 + 0.175, z: -2.6 }, MINI_R = 0.1;
+const BOX = { x: 0.35, z: -1.25 };
 export const NIGHT = [74.594, END_T];
 
 // ---------------- Einstreu / Bodenhöhe ----------------
@@ -34,7 +35,9 @@ const K = (t, x, y, z, o = {}) => ({ t, x, y, z, ...o });
 const RUNW = (t, tp = true, o = {}) => { const w = t < 27.91 ? { x: WHEEL0.x, z: WHEEL0.z } : WHEEL1; return K(t, w.x, null, w.z + 0.005, { tp, rot: PI / 2, run: 1, wheel: 1, ...o }); };
 const H0 = [
   // 0: im Mini-Rad, krummer Rücken
-  K(0, MINI.x, MINI.y - MINI_R + 0.004, MINI.z + 0.012, { rot: PI / 2, run: 1, bend: 1, scale: 0.85, mini: 1 }), K(7.95, MINI.x, MINI.y - MINI_R + 0.004, MINI.z + 0.012, { rot: PI / 2, run: 1, bend: 1, scale: 0.85, mini: 1 }),
+  // Intro: wird aus dem Karton ins Zimmer gelassen
+  K(0, BOX.x, -0.05, BOX.z, { rot: 0.35, up: 1, head: 0.2 }), K(0.25, BOX.x, -0.05, BOX.z, { rot: 0.35, up: 1, head: 0.2 }), K(0.75, BOX.x, 0.012, BOX.z, { rot: 0.35, up: 1, head: 0.1, sniff: 1 }), K(1.52, BOX.x, 0.02, BOX.z + 0.01, { rot: 0.45, up: 1, head: 0.0, sniff: 1, look: 0.3 }),
+  K(1.533, MINI.x, MINI.y - MINI_R + 0.004, MINI.z, { tp: true, rot: PI / 2, run: 1, bend: 1, scale: 0.85, mini: 1 }), K(7.95, MINI.x, MINI.y - MINI_R + 0.004, MINI.z, { rot: PI / 2, run: 1, bend: 1, scale: 0.85, mini: 1 }),
   // 1: sitzt am Boden und schaut beim Bau zu
   K(7.96, 0.12, 0, -1.3, { tp: true, rot: 2.3, head: -0.15, sniff: 1 }), K(12.5, 0.12, 0, -1.3, { rot: 2.3, head: -0.35, sniff: 1 }), K(14.99, 0.12, 0, -1.3, { rot: 2.25, head: -0.3 }),
   // ... läuft im neuen Rad (gerader Rücken)
@@ -65,9 +68,10 @@ const H0 = [
   // 5: schläft offen im Hellen
   K(53.394, -0.98, TOP, -2.62, { tp: true, rot: -0.5, sleep: 1 }), K(55.55, -0.98, TOP, -2.62, { rot: -0.5, sleep: 1 }), K(55.75, -0.98, TOP, -2.62, { rot: -0.5, sleep: 0, head: 0.2 }), K(56.43, -0.98, TOP, -2.62, { rot: -0.5, sleep: 0, head: 0.25 }),
   // Haus wird gebaut
-  K(56.436, -0.72, TOP, -2.6, { tp: true, rot: 0.9, head: 0.1, sniff: 1 }), K(58.6, -0.72, TOP, -2.6, { rot: 0.9, head: 0.1, sniff: 1 }), K(59.1, -0.72, TOP, -2.6, { rot: -2.3, head: -0.05 }), K(62.94, -0.72, TOP, -2.6, { rot: -2.3, head: 0.0 }),
+  K(56.405, -0.72, TOP, -2.6, { tp: true, rot: 0.9, head: 0.1, sniff: 1 }), K(60.2, -0.72, TOP, -2.6, { rot: 0.9, head: 0.1, sniff: 1 }), K(60.7, -0.72, TOP, -2.6, { rot: -2.3, head: -0.05 }), K(64.05, -0.72, TOP, -2.6, { rot: -2.3, head: 0.0 }),
   // schläft in der Klopapierrolle (Kopf drin, Po raus)
-  K(62.949, ROLL2.x + 0.075, TOP, ROLL2.z, { tp: true, rot: -PI / 2, sleep: 1, scale: 0.82 }), K(65.68, ROLL2.x + 0.075, TOP, ROLL2.z, { rot: -PI / 2, sleep: 1, scale: 0.82 }),
+  // Schlafhaus: geht durch den linken Eingang hinein
+  K(64.064, HOUSE.x - 0.0765, TOP, -2.5, { tp: true, rot: PI, scale: 0.85, run: 0.5 }), K(65.3, HOUSE.x - 0.0765, TOP, -2.7, { rot: PI, scale: 0.85, run: 0.5 }), K(65.68, HOUSE.x - 0.0765, TOP, -2.7, { rot: PI, scale: 0.85 }),
   // 6: fettiges Fell
   K(65.689, -1.05, TOP, -2.58, { tp: true, rot: 0.1, up: 0.35, scratch: 1, head: -0.2 }), K(69.97, -1.05, TOP, -2.58, { rot: 0.1, up: 0.35, scratch: 1, head: -0.2 }),
   K(69.984, -0.93, TOP, -2.56, { tp: true, rot: -1.05, head: -0.25 }), K(73.24, -0.93, TOP, -2.56, { rot: -1.1, head: -0.3 }),
@@ -112,8 +116,8 @@ const HOUSEC = [HOUSE.x, TOP + 0.06, HOUSE.z], SANDC = [SAND.x, TOP + 0.04, SAND
 const BEDC = [-2.5, 0.55, -2.35], HALLC = [AIR.x, 0.15, AIR.z - 0.3], DOORC = [-3.4, 0.8, -1.2];
 // [t, focus, yaw°, dist, elev°, fov, novar]
 const MAIN = [
-  [0.0, HH, 25, 0.5, 10, 44, 1], [1.0, MINIC, -20, 0.6, 14, 44, 1], [1.95, DESKC, 15, 1.2, 18, 44], [3.2, HH, 35, 0.45, 6, 44, 1],
-  [4.609, Hf, 10, 0.42, 4, 44, 1], [5.48, Hf, 30, 0.36, 2, 44, 1], [6.3, MINIC, -10, 0.55, 18, 44, 1],
+  [0.0, [BOX.x, 0.08, BOX.z], 25, 0.9, 26, 44, 1], [1.533, MINIC, -15, 0.72, 14, 44, 1], [2.4, HH, 25, 0.5, 10, 44, 1], [3.239, DESKC, 15, 1.2, 18, 44], [3.9, HH, 35, 0.48, 6, 44, 1],
+  [4.609, Hf, 10, 0.62, 6, 44, 1], [5.48, Hf, 30, 0.56, 6, 44, 1], [6.3, MINIC, -10, 0.72, 16, 44, 1],
   [7.96, [0.25, 0.15, -1.45], 20, 1.3, 20, 46], [8.8, [WHEEL0.x, 0.12, WHEEL0.z], 25, 0.85, 14, 44], [9.5, [WHEEL0.x, 0.19, WHEEL0.z], 0, 0.95, 6, 44, 1],
   [10.38, HH, 160, 0.4, 10, 44], [11.355, WH0C, 45, 0.6, 8, 44], [12.55, WH0C, 10, 0.75, 10, 44, 1], [13.6, WH0C, -25, 0.8, 12, 44], [14.3, WH0C, 20, 1.2, 22, 44, 1],
   [15.035, Hf, 10, 0.55, 6, 44], [15.6, WH0C, 30, 0.9, 14, 44, 1],
@@ -135,9 +139,9 @@ const MAIN = [
   [50.561, [-0.82, TOP + 0.05, -2.48], 15, 0.55, 18, 44], [51.2, FOODC, 5, 1.0, 22, 44],
   [51.734, HH, 30, 0.34, 10, 44], [52.4, GEHC, 15, 1.4, 22, 46],
   [53.394, Hf, -40, 0.45, 30, 44], [54.2, GEHC, -10, 2.4, 18, 46], [54.868, Hf, -55, 0.4, 20, 44, 1], [55.6, HH, -40, 0.3, 8, 44],
-  [56.436, [-0.70, TOP + 0.075, -2.54], 65, 0.38, 20, 44], [57.3, [-0.98, TOP + 0.05, -2.62], -15, 0.8, 22, 44], [58.584, HOUSEC, -25, 0.7, 20, 44], [59.385, HOUSEC, -10, 0.7, 18, 44, 1],
-  [60.441, HOUSEC, -30, 0.75, 16, 44, 1], [61.37, HOUSEC, -15, 0.55, 14, 44, 1], [62.3, GEHC, 20, 1.5, 24, 46],
-  [62.949, Hf, 40, 0.42, 22, 44], [63.564, Hf, -20, 0.36, 12, 44, 1], [64.702, GEHC, 10, 1.4, 20, 46],
+  [56.405, [-0.70, TOP + 0.075, -2.54], 65, 0.38, 20, 44], [57.3, [-0.98, TOP + 0.05, -2.62], -15, 0.8, 22, 44], [58.513, [-0.9, TOP + 0.05, -2.65], -30, 0.6, 18, 44], [60.504, HOUSEC, -25, 0.7, 20, 44], [61.406, HOUSEC, -10, 0.7, 18, 44, 1],
+  [62.647, HOUSEC, -30, 0.75, 16, 44, 1], [63.3, HOUSEC, -15, 0.6, 14, 44, 1],
+  [64.064, [HOUSE.x - 0.07, TOP + 0.05, -2.6], -10, 0.55, 14, 44, 1], [64.75, [HOUSE.x - 0.07, TOP + 0.05, -2.62], 20, 0.75, 22, 44, 1],
   [65.689, HH, -30, 0.32, 6, 44], [66.5, Hf, -50, 0.42, 14, 44, 1], [67.279, HH, -25, 0.3, 4, 44], [68.15, Hf, -45, 0.5, 20, 44, 1],
   [69.984, SANDC, 20, 0.7, 26, 44], [70.913, SANDC, -15, 0.5, 30, 44, 1], [71.621, SANDC, 30, 0.45, 22, 44], [72.4, SANDC, 0, 0.55, 40, 44, 1],
   [73.247, Hf, 25, 0.4, 26, 44], [73.885, SANDC, -20, 0.6, 30, 44, 1],
@@ -266,10 +270,11 @@ export function stateAt(t, s, words) {
   s.hay = U(t, 50.05, 50.5);
   s.rolls = [0, 1, 2].map(k => R(t, 50.62 + k * 0.22, 50.9 + k * 0.22));
   // 5: Haus
-  s.hWalls = [0, 1, 2, 3].map(k => R(t, 58.6 + k * 0.15, 59.0 + k * 0.15));
-  s.hInner = [R(t, 59.45, 59.85), R(t, 59.8, 60.25)];
-  s.hRoof = R(t, 60.45, 61.1);
-  s.hTag = t < 65.689 ? R(t, 61.4, 61.7) : 0;
+  s.hWalls = [0, 1, 2, 3].map(k => R(t, 60.55 + k * 0.15, 60.95 + k * 0.15));
+  s.hInner = [R(t, 61.8, 62.2), R(t, 62.1, 62.5)];
+  s.hRoof = R(t, 63.1, 63.6);
+  s.hTag = 0;
+  s.box = t < 1.533 ? 1 : 0; s.boxFlaps = R(t, 0.03, 0.45);
   // 6: Sandbad
   s.sbowl = R(t, 70.55, 70.95);
   s.sandFill = U(t, 71.75, 73.0); s.sandStream = t >= 71.7 && t < 73.05 ? 1 : 0;
@@ -294,15 +299,14 @@ export function stateAt(t, s, words) {
   lab(42.6, 43.55, { text: 'Backen voll', screen: F, scale: 1.15 });
   lab(44.4, 45.5, { text: 'Vorrat', sub: 'im Versteck', screen: F, color: GRN, scale: 1.15 });
   lab(54.9, 56.3, { text: 'hell & laut', screen: F, color: RED, scale: 1.2 });
-  lab(57.7, 58.5, { text: '4 Kammern', screen: F, scale: 1.2 });
-  lab(61.4, 62.85, { text: '35 €', screen: F, scale: 1.6 });
+  lab(58.0, 59.75, { text: '4 Kammern', sub: 'mehrere Eingänge', screen: F, scale: 1.2 });
   lab(66.5, 67.2, { text: 'fettig', screen: F, color: RED, scale: 1.3 });
   lab(67.6, 69.8, { text: 'Wasser ✗', sub: 'Sand ✓', screen: F, color: BLUE, scale: 1.2 });
   lab(74.7, 76.4, { text: '3:00 Uhr', screen: F, color: BLUE, scale: 1.3 });
   lab(76.5, 77.25, { text: 'stundenlang', screen: F, color: BLUE, scale: 1.1 });
   lab(85.9, 87.85, { text: 'Wie weit pro Nacht?', screen: F, scale: 1.0 });
   [[15.035, 16.37, 'Laufrad'], [27.91, 29.48, 'Gehege'], [39.102, 40.24, 'Buddelboden'], [51.734, 53.37, 'Futtersuche'],
-   [64.702, 65.67, 'Sein Bett'], [73.247, 74.57, 'Sandbad'], [84.16, 85.6, 'Dein Bett']]
+   [64.064, 65.62, 'Schlafhaus'], [73.247, 74.57, 'Sandbad'], [84.16, 85.6, 'Dein Bett']]
     .forEach(([a, b, n]) => lab(a, b, { text: n, screen: [540, 300], scale: 1.2 }));
   s.labels = Lb;
   // Maß-Linien (Weltkoordinaten)

@@ -26,6 +26,7 @@ export const BAL = { x0: -0.5, x1: 2.5, z0: -3.15, z1: -4.65, par: 0.95 };
 export const TREE = { x: -1.6, z: -7.2 };
 export const BED = { x0: -3.42, x1: -1.45, z0: -2.95, z1: -1.72 };
 export const AIR = { x: -4.2, z: -0.95 };
+export const BOX = { x: 0.35, z: -1.25 };
 export const DESK = { x0: -1.3, x1: -0.1, z0: -2.95, z1: -2.35, h: 0.74 };
 export const CAGE = { x: -0.75, z: -2.6 };
 export const GEH = { x0: -1.3, x1: -0.1, z0: -2.93, z1: -2.33, h: 0.75 }, GB = 0.04;
@@ -184,6 +185,18 @@ export function buildWorld(scene) {
     for (let k = 0; k < 6; k++) add(O.airbed, box(0.76, 0.012, 0.02), mat('#3f78bd'), [0, 0.203, -0.8 + k * 0.32], 0, 1, { group: 'airR', cast: false });
     add(O.airbed, new THREE.SphereGeometry(1, 16, 10), mat('#4f8fd6'), [0, 0.16, -0.72], 0, [0.32, 0.09, 0.15], { group: 'airP' }); }
 
+  // ================= Transport-Karton (Intro) =================
+  O.box = group(scene, [BOX.x, 0.004, BOX.z], [0, 0.35, 0]);
+  { const bw = 0.32, bd = 0.24, bh = 0.13, t = 0.008, kc = mat('#c9a06a'), ki = mat('#a9824f');
+    add(O.box, boxB(bw, t, bd), ki, [0, 0, 0], 0, 1, { group: 'box' });
+    add(O.box, boxB(bw, bh, t), kc, [0, 0, bd / 2 - t / 2], 0, 1, { group: 'box' }); add(O.box, boxB(bw, bh, t), kc, [0, 0, -bd / 2 + t / 2], 0, 1, { group: 'box' });
+    add(O.box, boxB(t, bh, bd - 2 * t - 0.002), kc, [bw / 2 - t / 2, 0, 0], 0, 1, { group: 'box' }); add(O.box, boxB(t, bh, bd - 2 * t - 0.002), kc, [-bw / 2 + t / 2, 0, 0], 0, 1, { group: 'box' });
+    for (const [x, y] of [[-0.1, 0.07], [-0.04, 0.09], [0.04, 0.07], [0.1, 0.09]]) add(O.box, new THREE.CircleGeometry(0.009, 12), mat('#3b2f25'), [x, y, bd / 2 + 0.005], 0, 1, { group: 'boxH', cast: false });
+    O.boxFlaps = [];
+    for (const [px, pz, ry, w] of [[0, bd / 2, 0, bw], [0, -bd / 2, Math.PI, bw], [bw / 2, 0, Math.PI / 2, bd], [-bw / 2, 0, -Math.PI / 2, bd]]) {
+      const hinge = group(O.box, [px, bh, pz], [0, ry, 0]); const f = group(hinge, [0, 0, 0]);
+      add(f, box(w - 0.004, t, 0.1), kc, [0, t / 2, -0.05], 0, 1, { group: 'flap' + O.boxFlaps.length }); O.boxFlaps.push(f); } }
+
   // ================= Schreibtisch + Zoohandel-Käfig =================
   O.desk = group(scene, [(DESK.x0 + DESK.x1) / 2, 0, (DESK.z0 + DESK.z1) / 2]);
   { const dw = DESK.x1 - DESK.x0, dd = DESK.z1 - DESK.z0, wm = mat('#ffffff'), lm = mat('#8b8f96');
@@ -203,11 +216,11 @@ export function buildWorld(scene) {
     for (const x of [-cw / 2 + 0.004, cw / 2 - 0.004]) add(O.cage, box(0.012, 0.012, cd), bar, [x, top + 0.002, 0], 0, 1, { group: 'cageW' });
     for (let x = -cw / 2 + 0.06; x < cw / 2 - 0.03; x += 0.0575) add(O.cage, box(0.008, 0.008, cd), bar, [x, top + 0.004, 0], 0, 1, { group: 'cageW' });
     // Mini-Laufrad (14 cm) im Käfig
-    O.miniWheel = group(O.cage, [0.1, bh - 0.01 + 0.085, 0.0]);
-    add(O.cage, boxB(0.012, 0.085, 0.012), mat('#8b8f96'), [0.1, bh - 0.01, -0.05], 0, 1, { group: 'mwS' });
-    const rimG = new THREE.CylinderGeometry(0.075, 0.075, 0.075, 28, 1, true); rimG.rotateX(Math.PI / 2);
+    O.miniWheel = group(O.cage, [0.1, bh - 0.01 + 0.105, 0.0]);
+    add(O.cage, boxB(0.012, 0.105, 0.012), mat('#8b8f96'), [0.1, bh - 0.01, -0.062], 0, 1, { group: 'mwS' });
+    const rimG = new THREE.CylinderGeometry(0.1, 0.1, 0.1, 36, 1, true); rimG.rotateX(Math.PI / 2);
     add(O.miniWheel, rimG, mat('#f2c14e', { side: THREE.DoubleSide }), [0, 0, 0], 0, 1, { group: 'mw' });
-    add(O.miniWheel, new THREE.CircleGeometry(0.075, 28), mat('#e6ad2f', { side: THREE.DoubleSide }), [0, 0, -0.0375], 0, 1, { group: 'mw' });
+    add(O.miniWheel, new THREE.CircleGeometry(0.1, 36), mat('#e6ad2f', { side: THREE.DoubleSide }), [0, 0, -0.05], 0, 1, { group: 'mw' });
     add(O.cage, boxB(0.1, 0.06, 0.08), mat('#e98aa5'), [-0.15, bh - 0.01, 0.0], 0, 1, { group: 'mHouse' }); }
 
   // ================= Großes Laufrad (30 cm) =================
@@ -228,7 +241,8 @@ export function buildWorld(scene) {
   O.geh = group(scene, [0, 0, 0]);
   { const { x0, x1, z0, z1, h } = GEH, cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, w = x1 - x0, d = z1 - z0, B = GB;
     O.gBase = add(scene, boxB(w + 0.02, B, d + 0.02), mat('#d3a46a'), [cx, 0.003, cz], 0, 1, { group: 'gBase' });
-    const glass = new THREE.MeshLambertMaterial({ color: '#bfe3f5', transparent: true, opacity: 0.3, depthWrite: false });
+    const glass = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, map: canvasTex(512, 256, (g, W2, H2) => { g.clearRect(0, 0, W2, H2); g.fillStyle = 'rgba(255,255,255,0.55)';
+      for (const [x, w] of [[70, 34], [130, 12], [330, 26]]) { g.beginPath(); g.moveTo(x, H2); g.lineTo(x + w, H2); g.lineTo(x + w + 120, 0); g.lineTo(x + 120, 0); g.closePath(); g.fill(); } }) });
     const alu = mat('#c3c8cf');
     O.gPanes = [];
     const pane = (pw, pos, ry) => { const g = new THREE.PlaneGeometry(pw, h - B - 0.01); g.translate(0, (h - B - 0.01) / 2, 0); const m = add(scene, g, glass, pos, [0, ry, 0], 1, { group: 'glass', cast: false, noPass: true }); m.userData.home = pos[1]; O.gPanes.push(m); return m; };
@@ -269,10 +283,10 @@ export function buildWorld(scene) {
     O.seeds = []; { const R2 = rng(9); for (let i = 0; i < 16; i++) { const m = add(scene, new THREE.SphereGeometry(0.008, 8, 6), mat(i % 3 ? '#c4934f' : '#7d9c4a'), [x0 + 0.4 + R2() * 0.45, 0, z0 + 0.12 + R2() * 0.42], 0, [1, 0.6, 1.4], { group: 'seed', cast: false }); m.userData.home = m.position.clone(); O.seeds.push(m); } }
     // Haus mit 4 Kammern (ohne Boden)
     O.house = group(scene, [HOUSE.x, 0, HOUSE.z]);
-    { const hw = 0.3, hd = 0.22, hh = 0.13, t = 0.012, wd = mat('#e8c38e'), wd2 = mat('#d9ab6e');
+    { const hw = 0.32, hd = 0.22, hh = 0.13, t = 0.012, wd = mat('#e8c38e'), wd2 = mat('#d9ab6e');
       O.hWalls = [];
       const wall = (geo, m, pos) => { const mm = add(O.house, geo, m, pos, 0, 1, { group: 'hWall' + O.hWalls.length }); O.hWalls.push(mm); return mm; };
-      wall(wallGeo(-hw / 2, hw / 2, hh, t, [[-0.11, 0.0001, -0.06, 0.055], [0.06, 0.0001, 0.11, 0.055]]), wd, [0, 0, hd / 2 - t]);
+      wall(wallGeo(-hw / 2, hw / 2, hh, t, [[-0.128, 0.0001, -0.025, 0.09], [0.025, 0.0001, 0.128, 0.09]]), wd, [0, 0, hd / 2 - t]);
       wall(boxB(hw, hh, t), wd, [0, 0, -hd / 2 + t / 2]);
       wall(boxB(t, hh, hd - 2 * t - 0.002), wd, [-hw / 2 + t / 2, 0, 0]);
       wall(boxB(t, hh, hd - 2 * t - 0.002), wd, [hw / 2 - t / 2, 0, 0]);

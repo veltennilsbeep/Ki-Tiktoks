@@ -44,14 +44,18 @@ export function apply(s) {
   // Gehege
   if (vis(O.gBase, s.gBase)) O.gBase.scale.set(pop(s.gBase), 1, pop(s.gBase));
   O.gPosts.forEach((m, k) => { if (vis(m, s.gPosts[k])) m.scale.set(1, Math.max(0.001, smooth(s.gPosts[k])), 1); });
-  O.gPanes.forEach((m, k) => { if (vis(m, s.gPanes[k])) m.scale.set(1, Math.max(0.001, smooth(s.gPanes[k])), 1); });
-  O.gStrips.forEach((m, k) => { m.visible = s.gPanes[k] > 0.03 && s.gPanes[k] < 0.999; m.position.y = GB + 0.003 + (GEH.h - GB - 0.01) * smooth(s.gPanes[k]); });
+  // Glas: nur Glanzstreifen (kein Farbfilter); in Nahaufnahmen ausgeblendet, außer wenn er an der Scheibe kratzt
+  const glassOn = (s.cam.dist || 1) >= 0.9 || (t >= 29.5 && t < 31.53);
+  O.gPanes.forEach((m, k) => { if (vis(m, s.gPanes[k] * (glassOn || s.gPanes[k] < 0.999 ? 1 : 0))) m.scale.set(1, Math.max(0.001, smooth(s.gPanes[k])), 1); });
+  O.gStrips.forEach((m, k) => { m.visible = s.gPanes[k] > 0.03; m.position.y = GB + 0.003 + (GEH.h - GB - 0.01) * smooth(s.gPanes[k]); });
   O.gRails.forEach(m => { if (vis(m, s.gRails)) m.scale.setScalar(pop(s.gRails)); });
   if (vis(O.lid, s.lid)) O.lid.position.y = GEH.h + 0.006 + (1 - smooth(s.lid)) * 0.55;
   O.bedding.forEach((m, k) => { if (vis(m, s.layers[k])) m.scale.set(1, Math.max(0.001, s.layers[k]), 1); });
   O.tunnels.visible = s.tunnels > 0.01; O.tunnels.material.opacity = s.tunnels;
   const top = GB + 0.003 + 0.3;
   hole.visible = !!s.hole; hole.position.set(-0.85, top + 0.004, -2.6);
+  // Karton (Intro)
+  O.box.visible = !!s.box; O.boxFlaps.forEach((f, k) => { f.rotation.x = smooth(clamp01(s.boxFlaps * 1.25 - k * 0.08)) * 2.3; f.position.y = 0.0015 * k; });
   // Napf, Futtersuche
   if (vis(O.napf, s.napf)) { O.napf.scale.setScalar(s.napf < 1 ? Math.max(0.001, s.napf) : 1); O.napf.position.y = top; }
   O.napfFood.visible = s.napfFood > 0.5;
