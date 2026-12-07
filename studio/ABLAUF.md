@@ -10,19 +10,28 @@ Sprache: Deutsch, locker, ehrlich. Nils will knallharte Einschätzungen, kein Sc
   **Nils gibt Feedback im Chat, nicht auf der Seite.** Es gibt keine Notiz-Felder mehr (`notizen` ignorieren).
 - **Zeitzone:** Europe/Warsaw. Datum `JJJJ-MM-TT` immer in dieser Zeitzone bestimmen.
 
+## Zwei Videos pro Tag (Nils, 07.12. abends – gilt dauerhaft, ab Produktion 08.12.)
+- **Jedes aktive Format macht 2 Videos am Tag**, beide werden am nächsten Tag gepostet: **Video 1 → 10:00, Video 2 → 18:00** (Europe/Warsaw), auf allen Kanälen gleich. Ziel: mehr Chancen auf einen viralen Treffer, und Nils hat immer 2 Optionen – stoppt er eins, geht das andere trotzdem raus.
+- Diese Zeiten ersetzen alle früheren festen Posting-Zeiten (Ronblox 16:00, Backrooms 19:00, Erfindungen 20:00, Tier-Doku 18:00, Notfall-Alarm 10:00). Steht in einem älteren Lauf-Auftrag noch eine andere Uhrzeit, gilt diese Datei.
+- Zwei Produktionsläufe pro Format: **Lauf 1** (ab ~06:15) macht Video 1 (`"slot": "10:00"`), **Lauf 2** (ab ~09:15) macht Video 2 (`"slot": "18:00"`). Beide mit voller Qualität und beiden Prüfdurchgängen – nicht wegen des zweiten Videos schludern.
+- Video 2 ist **ein anderes Thema** als Video 1 (andere Schule/anderes Tier/anderes Gerät, andere Bauart). Bei Serien-Formaten (Backrooms „Tage“, Notfall-Alarm „Teile“) ist Video 2 der **nächste Tag/Teil nach Video 1**.
+- Die beiden Videos des Tages von 05.–07.12. bleiben bei ihren schon eingeplanten Zeiten; die neue Regel greift für alles, was ab 08.12. produziert wird (Posts ab 09.12.).
+
 ## Aktive Formate (hier ändern, um hochzufahren)
+„Videos/Tag“ = Summe beider Produktionsläufe. **Jeder einzelne Lauf macht genau 1 Video** (Lauf 1 → Slot 10:00, Lauf 2 → Slot 18:00).
+
 | Format-Ordner | Videos/Tag | Metricool-Brand | Netzwerke | Skills |
 |---|---|---|---|---|
-| tier-doku | 1 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
-| erfindungen | 1 | 8268711 (Kanal **ron.films**, ehem. „Wie überlebst du“) | tiktok, youtube | erfindungen-skript, erfindungen-video |
-| meine-schule | 1 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video; **`formate/meine-schule/BAUKASTEN.md` (Story-System seit 07.12.) hat Vorrang**, Vorlage = neueste Folge |
-| backrooms | 1 | 8578863 (Backrooms Geschichten) | tiktok, youtube | backrooms-fahrstuhl (+ backrooms-skript nur für Bausteine); **Format „Tage“ laut `formate/backrooms/FORMAT-TAGE.md` hat Vorrang** |
-| notfall-alarm | 1 | 8578997 (Frutiger Professor) | tiktok, youtube | kein Skill: `formate/notfall-alarm/FORMAT.md` + `PRODUKTION.md` + `LERNLOG.md`, Vorlage = neueste Folge (Code in `folgen/<folge>/code/`) |
+| tier-doku | 2 | 8578541 (Tier Architekt) | tiktok, youtube | tier-doku-skript, tier-doku-video |
+| erfindungen | 2 | 8268711 (Kanal **ron.films**, ehem. „Wie überlebst du“) | tiktok, youtube | erfindungen-skript, erfindungen-video |
+| meine-schule | 2 | 8579241 (Ronblox) | tiktok, youtube | roblox-schule-skript, roblox-schule-video; **`formate/meine-schule/BAUKASTEN.md` (Story-System seit 07.12.) hat Vorrang**, Vorlage = neueste Folge |
+| backrooms | 2 | 8578863 (Backrooms Geschichten) | tiktok, youtube | backrooms-fahrstuhl (+ backrooms-skript nur für Bausteine); **Format „Tage“ laut `formate/backrooms/FORMAT-TAGE.md` hat Vorrang** |
+| notfall-alarm | 2 | 8578997 (Frutiger Professor) | tiktok, youtube | kein Skill: `formate/notfall-alarm/FORMAT.md` + `PRODUKTION.md` + `LERNLOG.md`, Vorlage = neueste Folge (Code in `folgen/<folge>/code/`) |
 
-Hinweis: Ronblox (8579241) zeigt seit 05.12. nur noch **„Meine Schule liegt …“** (Hauptformat), KEINE „In dieser Stadt“-Videos mehr. Posting-Zeit Ronblox: **16:00**.
+Hinweis: Ronblox (8579241) zeigt seit 05.12. nur noch **„Meine Schule liegt …“** (Hauptformat), KEINE „In dieser Stadt“-Videos mehr. Posting-Zeit Ronblox: **10:00 + 18:00** (seit Produktion 08.12., vorher 16:00).
 Hinweis: Brand 8268711 zeigt jetzt das Format **erfindungen** (Toaster-/Zack-Stil, blauer Hintergrund). „Wie überlebst du?“ ist eingestellt (05.12.).
-Hinweis: Backrooms (8578863) ist seit 06.12. aktiv im Format **„Tage“** (ein Level über mehrere Tage, pro Tag ein Raum/eine Gefahr/eine Regel, Frage „Würdest du eher A oder B?“). Posting-Zeit Backrooms: **19:00**. Kit (Forscher-GLB, Intro-Clip, Yasu-Texturen) liegt in `formate/backrooms/kit/`.
-Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997, TikTok @frutiger_professor + YouTube)** – Nils hat den Kanal am 06.12. auf dieses Format umgestellt, KEINE Frutiger-Aero-Videos mehr dort. Posting-Zeit: **10:00**. Folgen laufen als Serie in Teilen (Teil 1 Arztpraxis am 07.12. 10:00, Teil 2 am 08.12. …). Musik: Nils’ Track „Day“ (`formate/notfall-alarm/folgen/01-arztpraxis/audio/musik/musik_day.mp3`, von Nils am 06.12. ausdrücklich gewählt, obwohl Game-OST – bei YouTube-Sperre sofort melden, Ersatz Mixkit „Echoes“). **Seit 07.12. (Nils): jeder Teil nach den „FESTEN REGELN FÜR JEDEN TEIL“ oben in `formate/notfall-alarm/FORMAT.md`** – erst Ort + Aufforderung, dann Nachricht; aufregender Hook-Satz + Zusammenfassung der Lage; ohne die vorigen Teile verständlich; Ben wird gezwungen; Ortswechsel/Handlung in jedem Teil; Ende A/B.
+Hinweis: Backrooms (8578863) ist seit 06.12. aktiv im Format **„Tage“** (ein Level über mehrere Tage, pro Tag ein Raum/eine Gefahr/eine Regel, Frage „Würdest du eher A oder B?“). Posting-Zeit Backrooms: **10:00 + 18:00** (seit Produktion 08.12., vorher 19:00). Kit (Forscher-GLB, Intro-Clip, Yasu-Texturen) liegt in `formate/backrooms/kit/`.
+Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997, TikTok @frutiger_professor + YouTube)** – Nils hat den Kanal am 06.12. auf dieses Format umgestellt, KEINE Frutiger-Aero-Videos mehr dort. Posting-Zeit: **10:00 + 18:00** (seit Produktion 08.12.; Teil n um 10:00, Teil n+1 um 18:00). Folgen laufen als Serie in Teilen (Teil 1 Arztpraxis am 07.12. 10:00, Teil 2 am 08.12. …). Musik: Nils’ Track „Day“ (`formate/notfall-alarm/folgen/01-arztpraxis/audio/musik/musik_day.mp3`, von Nils am 06.12. ausdrücklich gewählt, obwohl Game-OST – bei YouTube-Sperre sofort melden, Ersatz Mixkit „Echoes“). **Seit 07.12. (Nils): jeder Teil nach den „FESTEN REGELN FÜR JEDEN TEIL“ oben in `formate/notfall-alarm/FORMAT.md`** – erst Ort + Aufforderung, dann Nachricht; aufregender Hook-Satz + Zusammenfassung der Lage; ohne die vorigen Teile verständlich; Ben wird gezwungen; Ortswechsel/Handlung in jedem Teil; Ende A/B.
 
 
 ## Musik (seit 05.12.)
@@ -53,12 +62,13 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
    - YouTube-Videos: `YTVV02,YTVV17,YTVV06,YTVV08,YTVV09`, Kanal: `YTEV01,YTEV02,YTEV05`
    - Daten hängen oft 24–48 h hinterher; leere Werte als „noch nicht da“ kennzeichnen, nicht als 0.
 2. Je Format `formate/<format>/LERNLOG.md` aktualisieren: Tabelle pro Video (Datum, Titel, Plattform, Views, Ø Wiedergabe, Ganz/Weiter), dann neue Erkenntnisse und Nils’ Feedback.
-3. Je Format einen Plan `studio/plan/<datum>/<format>.md`: Bewertung nach Zielwerten + Nils’ Regel, ehrliches Urteil (Potenzial? Schwachstelle? anderes probieren?), konkrete Änderung für heute, 1–3 Themenideen.
+3. Je Format einen Plan `studio/plan/<datum>/<format>.md`: Bewertung nach Zielwerten + Nils’ Regel, ehrliches Urteil (Potenzial? Schwachstelle? anderes probieren?), konkrete Änderung für heute, **je ein Thema für Video 1 (10:00) und Video 2 (18:00)** (verschieden; bei Serien: Teil/Tag n und n+1), dazu 1–2 Reserveideen.
 4. `studio/tage/<datum>/analyse.json` schreiben: `{"zusammenfassung": "...", "kanaele": [{"name","format","ampel":"gruen|gelb|rot","plattformen":[{"p":"TikTok","views":"…","wiedergabe":"…","quote":"…"}],"urteil":"…","aenderung":"…"}]}`
 5. Aufräumen: im Uploads-Repo Videos löschen, die älter als 3 Tage sind (bis dahin sind sie veröffentlicht).
 6. Committen, pushen, Dashboard aktualisieren (Abschnitt D), kurze Nachricht an Nils (SendUserMessage, 2–3 Sätze + Hinweis aufs Dashboard).
 
-## B) Produktion (ab ca. 06:15, ein Lauf pro Format)
+## B) Produktion (zwei Läufe pro Format: Lauf 1 ab ca. 06:15 = Video 1/Slot 10:00, Lauf 2 ab ca. 09:15 = Video 2/Slot 18:00)
+0. **Lauf 2:** zuerst warten, bis Video 1 des Tages in `studio/tage/<datum>/<format>.json` steht (bis zu 2 h alle 5 Min. `git fetch`). Dann das zweite Thema aus dem Plan nehmen (nie dasselbe wie Video 1); bei Serien den nächsten Tag/Teil direkt nach Video 1. Ist Video 1 nach 2 h nicht da: trotzdem ein anderes Thema bauen und Nils in der Nachricht sagen, dass Video 1 fehlt. Video 2 wird an die `videos`-Liste derselben JSON-Datei **angehängt** (nie Video 1 überschreiben; vor dem Schreiben pullen, bei Push-Konflikt rebasen und die Liste zusammenführen).
 1. Auf den Plan warten: bis zu 30 Min. alle 2 Min. `git fetch` und nach `studio/plan/<datum>/<format>.md` schauen. Fehlt er danach: selbst kurz analysieren (A1–A3 nur für dieses Format).
 2. Skills des Formats laden und befolgen. Neuer Ordner `formate/<format>/folgen/<datum>-<thema>/`, Vorlage = neueste Folge.
 3. Skript → ElevenLabs-Voice-Over (Stimme laut Skill) → Downloader-Auftrag (siehe CLAUDE.md) → Szene bauen.
@@ -68,13 +78,13 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 6. Final-MP4 ins Uploads-Repo `videos/<id>.mp4` pushen (`<id>` = `<datum>-<format>-<thema>`, nur a–z0–9-). Prüfen, dass `https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/<id>.mp4` erreichbar ist.
 7. Vorschau-MP4 für das Dashboard: 540×960, < 20 MB (`-crf 28`), nach `vorschau/<id>.mp4`.
 8. Code/Audio (kein MP4/WAV) ins Arbeits-Repo pushen. `studio/tage/<datum>/<format>.json` schreiben:
-   `{"videos":[{"id","format":"Anzeigename","titel","dauer":"62 s","was_neu":["…"],"pruefung":["Durchgang 1: …","Durchgang 2: …"],"status":"wartet","vorschau":"vorschau/<id>.mp4","upload":{"text":"Beschreibung + Hashtags","youtube_titel":"…"}}]}`
+   `{"videos":[{"id","format":"Anzeigename","titel","dauer":"62 s","was_neu":["…"],"pruefung":["Durchgang 1: …","Durchgang 2: …"],"slot":"10:00|18:00","status":"wartet","vorschau":"vorschau/<id>.mp4","upload":{"text":"Beschreibung + Hashtags","youtube_titel":"…"}}]}`
 9. Dashboard aktualisieren (D), Nachricht an Nils: welches Video, was besser ist als sonst, Bitte um Blick bis 18 Uhr.
 
 ## C) Upload (18:00)
 0. **Steht bei einem Video `upload.hinweis` in der JSON, zuerst genau das tun** (z. B. MP4 von einem Zweig des Arbeits-Repos ins Uploads-Repo kopieren, wenn ein Produktionslauf keinen Zugriff aufs Uploads-Repo hatte).
 1. Feedback lesen: Datenbank des Dashboards, Collection `feedback` auflisten (`ArtifactData` list bzw. `db_list`). Nur heutige Video-IDs zählen. Außerdem `studio/tage/<datum>/*.json` frisch pullen – ein Chat kann ein Video schon geändert haben.
-2. Video ohne Feedback, mit `freigegeben`, `passt` oder `im_chat` (dann die neue Version aus der JSON-Datei) → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = feste Posting-Zeit des Kanals laut Hinweis oben, sonst beste Zeit morgen (`getBestTimeToPostByNetwork`, sonst 17:00). TikTok braucht `tiktokData.title` (kurzer Titel), sonst lehnt Metricool ab. Metricool kopiert das Video beim Einplanen in den eigenen Speicher – die Datei im Uploads-Repo darf danach gelöscht werden. YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
+2. Video ohne Feedback, mit `freigegeben`, `passt` oder `im_chat` (dann die neue Version aus der JSON-Datei) → `createScheduledPost` bei der Brand des Formats, Netzwerke laut Tabelle, `media` = Raw-URL aus B6, Zeit = **morgen um den `slot` des Videos** (Video 1 10:00, Video 2 18:00; fehlt `slot`, nach Reihenfolge in der Datei). Wird bei einem Serien-Format nur Video 1 gestoppt, Video 2 trotzdem einplanen und Nils in der Nachricht darauf hinweisen, dass der vorige Teil fehlt. TikTok braucht `tiktokData.title` (kurzer Titel), sonst lehnt Metricool ab. Metricool kopiert das Video beim Einplanen in den eigenen Speicher – die Datei im Uploads-Repo darf danach gelöscht werden. YouTube: `type: short`, `madeForKids: false`, `title` = youtube_titel. TikTok: `isAigc: true` (KI-Stimme). Status `eingeplant`, `geplant_fuer` setzen.
 2a. **Erster Kommentar (Nils, 06.12.) – Ronblox/Meine Schule:** beim Einplanen `firstCommentText: "Würdet ihr gerne auf diese Schule gehen? 👀"` setzen (TikTok + YouTube), damit Kommentare kommen. Metricool postet ihn direkt nach der Veröffentlichung. YouTube nimmt ihn an (getestet: Nebelwald v4, Post 456514673). Ob TikTok ihn wirklich setzt, ist offen (TikTok erlaubt Kommentare über Schnittstellen oft nicht) – lehnt Metricool den Post deswegen ab, ohne ersten Kommentar einplanen und Nils Bescheid geben. Ergebnis im Lernlog meine-schule festhalten.
 2b. **Musik-Check vor jedem Einplanen mit „Fallen Down“ (Ronblox/Meine Schule, YouTube-Sperre!):** `python3 studio/werkzeuge/musikpegel.py <video.mp4>` (trennt die Musik per Referenz ab und misst Musik vs. Stimme+SFX). **Abstand mindestens 10 dB (Nils’ feste Regel, 06.12.), bei „Fallen Down“ besser 12 dB als Sicherheitspuffer.** Gemessen 06.12.: See v2 2,4 dB und Nebelwald v3 3,1 dB → beide auf YouTube gesperrt; See v3 9,4 dB, Wüste 13,8 dB. Liegt ein Video darunter: `python3 studio/werkzeuge/leiser.py <video.mp4> <neu.mp4> 13` (senkt nur die Musik ab, Bild bleibt), die neue Datei hochladen und einplanen. Die beiden Skripte im Arbeitsordner (`/tmp/...`) ausführen, sie schreiben Zwischendateien ins aktuelle Verzeichnis.
 3. Video mit `stopp` → nicht einplanen, Status `gestoppt`. Im Lernlog vermerken.
@@ -85,7 +95,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 ## D) Dashboard aktualisieren
 1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
 2. Artifact lesen → aktuelle Version. Veröffentlichen aus Dateien (`Artifact` bzw. `publish_files`) mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
-3. `index.html` nie ändern (Nils nutzt die Knöpfe „Passt“/„Ändern“).
+3. `index.html` nie ändern, außer Nils will es (letzte Änderung 07.12.: Format-Leiste oben, ein Block pro Format, Slot 10:00/18:00 auf jeder Karte, Erledigtes eingeklappt). Die Seite gruppiert nach dem Teil von `format` vor „ (“ – also `format` immer wie bisher schreiben (z. B. „Meine Schule (Ronblox)“), und `slot` setzen.
 
 ## E) Wenn Nils im Chat über ein Video spricht
 Nils kopiert auf dem Dashboard „Nils Studio – Video <id> (…): “ in einen Chat und sagt, was anders sein soll – oder beschreibt das Video frei.
