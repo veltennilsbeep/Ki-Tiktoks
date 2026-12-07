@@ -33,6 +33,7 @@ Regeln, Bauarten, Rotation und Ideen-Pool: `formate/meine-schule/BAUKASTEN.md` (
 | Folge | Schulkonzept-Typ | Bauart | Stimmung | Backstory | Musik |
 |---|---|---|---|---|---|
 | Insel, See, Nebelwald, Wüste, Leuchtturm | Ort | Grusel (Regel → Monster/Verschwinden) | gruselig → traurig | ja | fallen_down |
+| Tauben / Heldenschule (07.12. abends, Extra-Folge) | Fähigkeiten (Superkraft mit 12) | B1 Switch-up/Underdog | lustig/episch | nein | numbers → fallen_down → numbers |
 
 ## Folgen-Log (Achsen, gegen Wiederholung – Baukasten liegt in Nils’ Claude-Projekt, hier die Kurzfassung)
 | Folge | Ort | A Motor | D Ich | E Lösung | F Traurigkeit |

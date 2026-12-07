@@ -1,0 +1,1214 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "An meiner Schule bekommt jeder an seinem zwölften Geburtstag eine Superkraft.",
+"start": -0.005,
+"end": 3.77,
+"words": [
+{
+"w": "An",
+"start": -0.005,
+"end": 0.106
+},
+{
+"w": "meiner",
+"start": 0.106,
+"end": 0.412
+},
+{
+"w": "Schule",
+"start": 0.412,
+"end": 0.776
+},
+{
+"w": "bekommt",
+"start": 0.776,
+"end": 1.139
+},
+{
+"w": "jeder",
+"start": 1.139,
+"end": 1.501
+},
+{
+"w": "an",
+"start": 1.501,
+"end": 1.664
+},
+{
+"w": "seinem",
+"start": 1.664,
+"end": 1.989
+},
+{
+"w": "zwölften",
+"start": 1.989,
+"end": 2.353
+},
+{
+"w": "Geburtstag",
+"start": 2.353,
+"end": 2.916
+},
+{
+"w": "eine",
+"start": 2.916,
+"end": 3.241
+},
+{
+"w": "Superkraft.",
+"start": 3.241,
+"end": 3.77
+}
+]
+},
+{
+"text": "Lena kann fliegen.",
+"start": 3.77,
+"end": 4.788,
+"words": [
+{
+"w": "Lena",
+"start": 3.77,
+"end": 4.197
+},
+{
+"w": "kann",
+"start": 4.197,
+"end": 4.399
+},
+{
+"w": "fliegen.",
+"start": 4.399,
+"end": 4.788
+}
+]
+},
+{
+"text": "Ben ist so schnell, dass er Fußball alleine spielt.",
+"start": 4.818,
+"end": 7.247,
+"words": [
+{
+"w": "Ben",
+"start": 4.818,
+"end": 5.086
+},
+{
+"w": "ist",
+"start": 5.086,
+"end": 5.333
+},
+{
+"w": "so",
+"start": 5.333,
+"end": 5.507
+},
+{
+"w": "schnell,",
+"start": 5.507,
+"end": 5.754
+},
+{
+"w": "dass",
+"start": 5.754,
+"end": 5.928
+},
+{
+"w": "er",
+"start": 5.928,
+"end": 6.101
+},
+{
+"w": "Fußball",
+"start": 6.101,
+"end": 6.504
+},
+{
+"w": "alleine",
+"start": 6.504,
+"end": 6.971
+},
+{
+"w": "spielt.",
+"start": 6.971,
+"end": 7.247
+}
+]
+},
+{
+"text": "Und Jonas sieht durch Wände.",
+"start": 7.277,
+"end": 8.666,
+"words": [
+{
+"w": "Und",
+"start": 7.277,
+"end": 7.517
+},
+{
+"w": "Jonas",
+"start": 7.517,
+"end": 7.897
+},
+{
+"w": "sieht",
+"start": 7.897,
+"end": 8.069
+},
+{
+"w": "durch",
+"start": 8.069,
+"end": 8.296
+},
+{
+"w": "Wände.",
+"start": 8.296,
+"end": 8.666
+}
+]
+},
+{
+"text": "Deshalb schreiben wir Klassenarbeiten im Bunker.",
+"start": 8.696,
+"end": 10.611,
+"words": [
+{
+"w": "Deshalb",
+"start": 8.696,
+"end": 9.008
+},
+{
+"w": "schreiben",
+"start": 9.008,
+"end": 9.301
+},
+{
+"w": "wir",
+"start": 9.301,
+"end": 9.429
+},
+{
+"w": "Klassenarbeiten",
+"start": 9.429,
+"end": 10.143
+},
+{
+"w": "im",
+"start": 10.143,
+"end": 10.422
+},
+{
+"w": "Bunker.",
+"start": 10.422,
+"end": 10.611
+}
+]
+},
+{
+"text": "Letzten Montag war ich endlich dran.",
+"start": 10.641,
+"end": 12.319,
+"words": [
+{
+"w": "Letzten",
+"start": 10.641,
+"end": 11.021
+},
+{
+"w": "Montag",
+"start": 11.021,
+"end": 11.389
+},
+{
+"w": "war",
+"start": 11.389,
+"end": 11.592
+},
+{
+"w": "ich",
+"start": 11.592,
+"end": 11.794
+},
+{
+"w": "endlich",
+"start": 11.794,
+"end": 12.126
+},
+{
+"w": "dran.",
+"start": 12.126,
+"end": 12.319
+}
+]
+},
+{
+"text": "Ich hab die Augen zugemacht und mir was gewünscht.",
+"start": 12.56,
+"end": 14.303,
+"words": [
+{
+"w": "Ich",
+"start": 12.56,
+"end": 12.691
+},
+{
+"w": "hab",
+"start": 12.691,
+"end": 12.807
+},
+{
+"w": "die",
+"start": 12.807,
+"end": 12.939
+},
+{
+"w": "Augen",
+"start": 12.939,
+"end": 13.219
+},
+{
+"w": "zugemacht",
+"start": 13.219,
+"end": 13.598
+},
+{
+"w": "und",
+"start": 13.598,
+"end": 13.714
+},
+{
+"w": "mir",
+"start": 13.714,
+"end": 13.83
+},
+{
+"w": "was",
+"start": 13.83,
+"end": 13.962
+},
+{
+"w": "gewünscht.",
+"start": 13.962,
+"end": 14.303
+}
+]
+},
+{
+"text": "Dann landete eine Taube auf meinem Kopf.",
+"start": 14.333,
+"end": 16.285,
+"words": [
+{
+"w": "Dann",
+"start": 14.333,
+"end": 14.572
+},
+{
+"w": "landete",
+"start": 14.572,
+"end": 15.034
+},
+{
+"w": "eine",
+"start": 15.034,
+"end": 15.305
+},
+{
+"w": "Taube",
+"start": 15.305,
+"end": 15.65
+},
+{
+"w": "auf",
+"start": 15.65,
+"end": 15.786
+},
+{
+"w": "meinem",
+"start": 15.786,
+"end": 16.076
+},
+{
+"w": "Kopf.",
+"start": 16.076,
+"end": 16.285
+}
+]
+},
+{
+"text": "Und sagte:",
+"start": 16.315,
+"end": 16.85,
+"words": [
+{
+"w": "Und",
+"start": 16.315,
+"end": 16.45
+},
+{
+"w": "sagte:",
+"start": 16.45,
+"end": 16.85
+}
+]
+},
+{
+"text": "„Hallo.“",
+"start": 16.87,
+"end": 17.22,
+"words": [
+{
+"w": "„Hallo.“",
+"start": 16.87,
+"end": 17.22
+}
+]
+},
+{
+"text": "Meine Superkraft:",
+"start": 17.25,
+"end": 18.094,
+"words": [
+{
+"w": "Meine",
+"start": 17.25,
+"end": 17.563
+},
+{
+"w": "Superkraft:",
+"start": 17.563,
+"end": 18.094
+}
+]
+},
+{
+"text": "Ich kann mit Tauben reden.",
+"start": 18.124,
+"end": 19.306,
+"words": [
+{
+"w": "Ich",
+"start": 18.124,
+"end": 18.303
+},
+{
+"w": "kann",
+"start": 18.303,
+"end": 18.472
+},
+{
+"w": "mit",
+"start": 18.472,
+"end": 18.629
+},
+{
+"w": "Tauben",
+"start": 18.629,
+"end": 18.98
+},
+{
+"w": "reden.",
+"start": 18.98,
+"end": 19.306
+}
+]
+},
+{
+"text": "Seitdem sitze ich in der Pause allein.",
+"start": 19.545,
+"end": 21.123,
+"words": [
+{
+"w": "Seitdem",
+"start": 19.545,
+"end": 19.899
+},
+{
+"w": "sitze",
+"start": 19.899,
+"end": 20.171
+},
+{
+"w": "ich",
+"start": 20.171,
+"end": 20.291
+},
+{
+"w": "in",
+"start": 20.291,
+"end": 20.411
+},
+{
+"w": "der",
+"start": 20.411,
+"end": 20.579
+},
+{
+"w": "Pause",
+"start": 20.579,
+"end": 20.835
+},
+{
+"w": "allein.",
+"start": 20.835,
+"end": 21.123
+}
+]
+},
+{
+"text": "Nur die Tauben setzen sich zu mir.",
+"start": 21.153,
+"end": 22.551,
+"words": [
+{
+"w": "Nur",
+"start": 21.153,
+"end": 21.314
+},
+{
+"w": "die",
+"start": 21.314,
+"end": 21.446
+},
+{
+"w": "Tauben",
+"start": 21.446,
+"end": 21.765
+},
+{
+"w": "setzen",
+"start": 21.765,
+"end": 22.065
+},
+{
+"w": "sich",
+"start": 22.065,
+"end": 22.252
+},
+{
+"w": "zu",
+"start": 22.252,
+"end": 22.477
+},
+{
+"w": "mir.",
+"start": 22.477,
+"end": 22.551
+}
+]
+},
+{
+"text": "Sie erzählen mir alles, was in der Stadt passiert.",
+"start": 22.581,
+"end": 24.425,
+"words": [
+{
+"w": "Sie",
+"start": 22.581,
+"end": 22.727
+},
+{
+"w": "erzählen",
+"start": 22.727,
+"end": 23.121
+},
+{
+"w": "mir",
+"start": 23.121,
+"end": 23.265
+},
+{
+"w": "alles,",
+"start": 23.265,
+"end": 23.565
+},
+{
+"w": "was",
+"start": 23.565,
+"end": 23.678
+},
+{
+"w": "in",
+"start": 23.678,
+"end": 23.785
+},
+{
+"w": "der",
+"start": 23.785,
+"end": 23.911
+},
+{
+"w": "Stadt",
+"start": 23.911,
+"end": 24.071
+},
+{
+"w": "passiert.",
+"start": 24.071,
+"end": 24.425
+}
+]
+},
+{
+"text": "Interessiert nur keinen.",
+"start": 24.455,
+"end": 25.427,
+"words": [
+{
+"w": "Interessiert",
+"start": 24.455,
+"end": 25.007
+},
+{
+"w": "nur",
+"start": 25.007,
+"end": 25.149
+},
+{
+"w": "keinen.",
+"start": 25.149,
+"end": 25.427
+}
+]
+},
+{
+"text": "Doch dann kam das Schulfest.",
+"start": 25.66,
+"end": 26.98,
+"words": [
+{
+"w": "Doch",
+"start": 25.66,
+"end": 25.88
+},
+{
+"w": "dann",
+"start": 25.88,
+"end": 26.117
+},
+{
+"w": "kam",
+"start": 26.117,
+"end": 26.353
+},
+{
+"w": "das",
+"start": 26.353,
+"end": 26.526
+},
+{
+"w": "Schulfest.",
+"start": 26.526,
+"end": 26.98
+}
+]
+},
+{
+"text": "Direktor Brummer griff in seine Tasche.",
+"start": 27.23,
+"end": 28.585,
+"words": [
+{
+"w": "Direktor",
+"start": 27.23,
+"end": 27.594
+},
+{
+"w": "Brummer",
+"start": 27.594,
+"end": 27.858
+},
+{
+"w": "griff",
+"start": 27.858,
+"end": 27.997
+},
+{
+"w": "in",
+"start": 27.997,
+"end": 28.106
+},
+{
+"w": "seine",
+"start": 28.106,
+"end": 28.339
+},
+{
+"w": "Tasche.",
+"start": 28.339,
+"end": 28.585
+}
+]
+},
+{
+"text": "Und wurde ganz blass.",
+"start": 28.615,
+"end": 29.764,
+"words": [
+{
+"w": "Und",
+"start": 28.615,
+"end": 28.833
+},
+{
+"w": "wurde",
+"start": 28.833,
+"end": 29.214
+},
+{
+"w": "ganz",
+"start": 29.214,
+"end": 29.492
+},
+{
+"w": "blass.",
+"start": 29.492,
+"end": 29.764
+}
+]
+},
+{
+"text": "Der Schlüssel zum Tresor war weg.",
+"start": 29.794,
+"end": 31.283,
+"words": [
+{
+"w": "Der",
+"start": 29.794,
+"end": 30.01
+},
+{
+"w": "Schlüssel",
+"start": 30.01,
+"end": 30.378
+},
+{
+"w": "zum",
+"start": 30.378,
+"end": 30.543
+},
+{
+"w": "Tresor",
+"start": 30.543,
+"end": 30.929
+},
+{
+"w": "war",
+"start": 30.929,
+"end": 31.095
+},
+{
+"w": "weg.",
+"start": 31.095,
+"end": 31.283
+}
+]
+},
+{
+"text": "Und darin:",
+"start": 31.313,
+"end": 31.865,
+"words": [
+{
+"w": "Und",
+"start": 31.313,
+"end": 31.538
+},
+{
+"w": "darin:",
+"start": 31.538,
+"end": 31.865
+}
+]
+},
+{
+"text": "alle Zeugnisse.",
+"start": 31.865,
+"end": 32.786,
+"words": [
+{
+"w": "alle",
+"start": 31.865,
+"end": 32.243
+},
+{
+"w": "Zeugnisse.",
+"start": 32.243,
+"end": 32.786
+}
+]
+},
+{
+"text": "Lena flog los.",
+"start": 32.816,
+"end": 33.74,
+"words": [
+{
+"w": "Lena",
+"start": 32.816,
+"end": 33.264
+},
+{
+"w": "flog",
+"start": 33.264,
+"end": 33.488
+},
+{
+"w": "los.",
+"start": 33.488,
+"end": 33.74
+}
+]
+},
+{
+"text": "Ben rannte los.",
+"start": 33.74,
+"end": 34.66,
+"words": [
+{
+"w": "Ben",
+"start": 33.74,
+"end": 34.028
+},
+{
+"w": "rannte",
+"start": 34.028,
+"end": 34.407
+},
+{
+"w": "los.",
+"start": 34.407,
+"end": 34.66
+}
+]
+},
+{
+"text": "Jonas schaute durch jede Wand der Stadt.",
+"start": 34.69,
+"end": 36.52,
+"words": [
+{
+"w": "Jonas",
+"start": 34.69,
+"end": 35.123
+},
+{
+"w": "schaute",
+"start": 35.123,
+"end": 35.484
+},
+{
+"w": "durch",
+"start": 35.484,
+"end": 35.67
+},
+{
+"w": "jede",
+"start": 35.67,
+"end": 36.007
+},
+{
+"w": "Wand",
+"start": 36.007,
+"end": 36.193
+},
+{
+"w": "der",
+"start": 36.193,
+"end": 36.38
+},
+{
+"w": "Stadt.",
+"start": 36.38,
+"end": 36.52
+}
+]
+},
+{
+"text": "Nichts.",
+"start": 36.52,
+"end": 36.99,
+"words": [
+{
+"w": "Nichts.",
+"start": 36.52,
+"end": 36.99
+}
+]
+},
+{
+"text": "Da hab ich auf zwei Fingern gepfiffen.",
+"start": 36.99,
+"end": 38.61,
+"words": [
+{
+"w": "Da",
+"start": 36.99,
+"end": 37.18
+},
+{
+"w": "hab",
+"start": 37.18,
+"end": 37.323
+},
+{
+"w": "ich",
+"start": 37.323,
+"end": 37.466
+},
+{
+"w": "auf",
+"start": 37.466,
+"end": 37.629
+},
+{
+"w": "zwei",
+"start": 37.629,
+"end": 37.855
+},
+{
+"w": "Fingern",
+"start": 37.855,
+"end": 38.162
+},
+{
+"w": "gepfiffen.",
+"start": 38.162,
+"end": 38.61
+}
+]
+},
+{
+"text": "„Leute, habt ihr einen Schlüssel gesehen?“",
+"start": 38.61,
+"end": 40.22,
+"words": [
+{
+"w": "„Leute,",
+"start": 38.61,
+"end": 38.988
+},
+{
+"w": "habt",
+"start": 38.988,
+"end": 39.136
+},
+{
+"w": "ihr",
+"start": 39.136,
+"end": 39.265
+},
+{
+"w": "einen",
+"start": 39.265,
+"end": 39.523
+},
+{
+"w": "Schlüssel",
+"start": 39.523,
+"end": 39.818
+},
+{
+"w": "gesehen?“",
+"start": 39.818,
+"end": 40.22
+}
+]
+},
+{
+"text": "Tausend Tauben flogen gleichzeitig los.",
+"start": 40.25,
+"end": 42.354,
+"words": [
+{
+"w": "Tausend",
+"start": 40.25,
+"end": 40.759
+},
+{
+"w": "Tauben",
+"start": 40.759,
+"end": 41.151
+},
+{
+"w": "flogen",
+"start": 41.151,
+"end": 41.525
+},
+{
+"w": "gleichzeitig",
+"start": 41.525,
+"end": 42.132
+},
+{
+"w": "los.",
+"start": 42.132,
+"end": 42.354
+}
+]
+},
+{
+"text": "Zwei Minuten später landete eine auf meinem Kopf.",
+"start": 42.384,
+"end": 44.635,
+"words": [
+{
+"w": "Zwei",
+"start": 42.384,
+"end": 42.616
+},
+{
+"w": "Minuten",
+"start": 42.616,
+"end": 43.022
+},
+{
+"w": "später",
+"start": 43.022,
+"end": 43.354
+},
+{
+"w": "landete",
+"start": 43.354,
+"end": 43.785
+},
+{
+"w": "eine",
+"start": 43.785,
+"end": 44.02
+},
+{
+"w": "auf",
+"start": 44.02,
+"end": 44.168
+},
+{
+"w": "meinem",
+"start": 44.168,
+"end": 44.446
+},
+{
+"w": "Kopf.",
+"start": 44.446,
+"end": 44.635
+}
+]
+},
+{
+"text": "Mit dem Schlüssel im Schnabel.",
+"start": 44.665,
+"end": 45.924,
+"words": [
+{
+"w": "Mit",
+"start": 44.665,
+"end": 44.869
+},
+{
+"w": "dem",
+"start": 44.869,
+"end": 45.032
+},
+{
+"w": "Schlüssel",
+"start": 45.032,
+"end": 45.394
+},
+{
+"w": "im",
+"start": 45.394,
+"end": 45.556
+},
+{
+"w": "Schnabel.",
+"start": 45.556,
+"end": 45.924
+}
+]
+},
+{
+"text": "Die ganze Schule hat gejubelt.",
+"start": 45.954,
+"end": 47.609,
+"words": [
+{
+"w": "Die",
+"start": 45.954,
+"end": 46.236
+},
+{
+"w": "ganze",
+"start": 46.236,
+"end": 46.601
+},
+{
+"w": "Schule",
+"start": 46.601,
+"end": 46.931
+},
+{
+"w": "hat",
+"start": 46.931,
+"end": 47.096
+},
+{
+"w": "gejubelt.",
+"start": 47.096,
+"end": 47.609
+}
+]
+},
+{
+"text": "Lena hat mich hochgehoben.",
+"start": 47.639,
+"end": 48.888,
+"words": [
+{
+"w": "Lena",
+"start": 47.639,
+"end": 47.986
+},
+{
+"w": "hat",
+"start": 47.986,
+"end": 48.137
+},
+{
+"w": "mich",
+"start": 48.137,
+"end": 48.288
+},
+{
+"w": "hochgehoben.",
+"start": 48.288,
+"end": 48.888
+}
+]
+},
+{
+"text": "Also, richtig hoch.",
+"start": 48.918,
+"end": 50.109,
+"words": [
+{
+"w": "Also,",
+"start": 48.918,
+"end": 49.477
+},
+{
+"w": "richtig",
+"start": 49.477,
+"end": 49.855
+},
+{
+"w": "hoch.",
+"start": 49.855,
+"end": 50.109
+}
+]
+},
+{
+"text": "Seitdem sitze ich in der Pause nie mehr allein.",
+"start": 50.139,
+"end": 52.399,
+"words": [
+{
+"w": "Seitdem",
+"start": 50.139,
+"end": 50.583
+},
+{
+"w": "sitze",
+"start": 50.583,
+"end": 50.903
+},
+{
+"w": "ich",
+"start": 50.903,
+"end": 51.044
+},
+{
+"w": "in",
+"start": 51.044,
+"end": 51.186
+},
+{
+"w": "der",
+"start": 51.186,
+"end": 51.4
+},
+{
+"w": "Pause",
+"start": 51.4,
+"end": 51.701
+},
+{
+"w": "nie",
+"start": 51.701,
+"end": 51.879
+},
+{
+"w": "mehr",
+"start": 51.879,
+"end": 52.057
+},
+{
+"w": "allein.",
+"start": 52.057,
+"end": 52.399
+}
+]
+},
+{
+"text": "Und die Tauben essen in der Mensa umsonst.",
+"start": 52.429,
+"end": 54.446,
+"words": [
+{
+"w": "Und",
+"start": 52.429,
+"end": 52.61
+},
+{
+"w": "die",
+"start": 52.61,
+"end": 52.749
+},
+{
+"w": "Tauben",
+"start": 52.749,
+"end": 53.153
+},
+{
+"w": "essen",
+"start": 53.153,
+"end": 53.43
+},
+{
+"w": "in",
+"start": 53.43,
+"end": 53.587
+},
+{
+"w": "der",
+"start": 53.587,
+"end": 53.725
+},
+{
+"w": "Mensa",
+"start": 53.725,
+"end": 54.057
+},
+{
+"w": "umsonst.",
+"start": 54.057,
+"end": 54.446
+}
+]
+}
+],
+"duration": 54.7
+}

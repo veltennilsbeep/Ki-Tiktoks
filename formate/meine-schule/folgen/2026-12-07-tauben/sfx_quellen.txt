@@ -1,0 +1,24 @@
+lena_whoosh.mp3 | Mixkit 167 | Long sweeping air swoosh
+renn_cartoon.mp3 | Mixkit 37 | Cartoon insect running fast
+renn_whoosh.mp3 | Mixkit 168 | Fast air sweep transition
+roentgen.mp3 | Mixkit 907 | Sci Fi waves scanner
+bunkertuer.mp3 | Mixkit 201 | Prison metal door close
+party_jubel.mp3 | Mixkit 531 | Birthday crowd party cheer
+wunsch_glitzer.mp3 | Mixkit 2350 | Magic sparkle whoosh
+fluegel.mp3 | Mixkit 2432 | Bird singing and flapping wings
+lachen.mp3 | Mixkit 429 | Laughing teenagers
+fail_klavier.mp3 | Mixkit 473 | Cartoon failure piano
+schnapp.mp3 | Mixkit 378 | Old male gasping breath
+spannung.mp3 | Mixkit 674 | Cartoon suspense
+abflug.mp3 | Mixkit 2343 | Cinematic whoosh magic gust
+traurige_troete.mp3 | Mixkit 527 | Cartoon sad party horn
+pfiff.mp3 | Mixkit 616 | Cartoon toy whistle
+schwarm.mp3 | Mixkit 20 | Flock of wild geese
+schluessel_ring.mp3 | Mixkit 2344 | Magic notification ring
+jubel.mp3 | Mixkit 462 | Huge crowd cheering victory
+hoch_glitzer.mp3 | Mixkit 869 | Fairy sparkle whoosh
+hoch_whoosh.mp3 | Mixkit 2345 | Magic spell mystery whoosh
+teller.mp3 | Mixkit 2836 | Glasses clinking
+tresor.mp3 | Mixkit 187 | Old medieval door lock
+schluessel.mp3 | Mixkit 1558 | Keys moving
+whoosh_air.mp3, whoosh_fast.mp3 | Nils' Bibliothek

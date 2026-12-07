@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-07",
-  "stand": "18:15 – Upload",
+  "stand": "18:20 – Extra-Folge Meine Schule (Tauben)",
   "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00. Für morgen (08.12.) eingeplant: Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00. Notfall-Alarm Teil 2 noch nicht – v2 ist in Arbeit.",
   "kanaele": [
     {
@@ -110,6 +110,35 @@
     }
   ],
   "videos": [
+    {
+      "id": "2026-12-07-ronblox-meine-schule-tauben",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule bekommt jeder mit 12 eine Superkraft (Tauben)",
+      "dauer": "55 s",
+      "was_neu": [
+        "Erste Folge nach dem neuen Story-System: Schulkonzept „Superkräfte“ × Bauart Switch-up/Underdog – kein Monster, keine Regel, keine Backstory, lustig statt gruselig",
+        "Knallig und kinderfreundlich: Tag, kräftige Farben, Heldenschule mit Blitz-Schild mitten in einer bunten Stadt, Konfetti, Schulfest",
+        "Superkräfte sichtbar: Lena fliegt mit Cape, Ben mit Speed-Streifen, Jonas mit Röntgenblick, 700 Tauben als Schwarm über der Stadt",
+        "Kürzer: 55 s statt 76 s, Pointe am Schluss („Tauben essen in der Mensa umsonst“)",
+        "Musik wechselt mit der Stimmung: Numbers (lustig) → Fallen Down (allein, Schlüssel weg) → Numbers (Tauben retten den Tag), alle ≥ 11,7 dB unter der Stimme"
+      ],
+      "pruefung": [
+        "Durchgang 1: 40 Einstellungen als Kontaktblatt in 3 Runden, 16 Kamera-/Staging-Fehler behoben (u. a. Kinder verdeckten Ich, Ben außerhalb des Bilds, Bunker-Boden war Gras, Hände vor Gesichtern, Jubel von hinten); 4 Bildbereiche neu gerendert",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s angesehen, 0 Schwarzbilder, 0 Flacker-Ausreißer, −14,0 LUFS / TP −1,0; Musikabstand je Abschnitt 11,7 / 11,9 / 12,8 dB; check_cut + check_sync bestanden (0 von 36 Sätzen > 0,08 s); Ende 0,25 s nach dem letzten Wort; 54,7 s, 63 MB",
+        "Bekannt: Köchin in der Mensa recht klein im Bild; Lena beim Abheben weit weg"
+      ],
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-tauben.mp4",
+      "geplant_fuer": "heute ~19:30–20:00 nach Nils’ Okay im Chat (TikTok + YouTube) – nicht vom 18-Uhr-Lauf",
+      "upload": {
+        "text": "An meiner Schule bekommt jeder mit 12 eine Superkraft … und meine ist die peinlichste. 🐦⚡ Welche Superkraft hättest du gern? #roblox #robloxstory #superkraft #meineschule #storytime #fyp",
+        "youtube_titel": "An meiner Schule hat jeder eine Superkraft – meine ist die peinlichste 🐦 #roblox #shorts",
+        "tiktok_titel": "Meine Superkraft: Tauben 🐦",
+        "erster_kommentar": "Welche Superkraft hättest du an dieser Schule? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-tauben.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-07-tauben"
+    },
     {
       "id": "2026-12-07-ronblox-meine-schule-leuchtturm",
       "format": "Meine Schule (Ronblox)",
