@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-07",
- "stand": "07:43 – Produktion Tier-Doku",
+ "stand": "07:48 – Produktion Notfall-Alarm",
  "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00.",
  "kanaele": [
   {
@@ -168,6 +168,33 @@
     "tiktok_titel": "Wir erfinden den Staubsauger nach",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-erfindungen-staubsauger.mp4"
    }
+  },
+  {
+   "id": "2026-12-07-notfall-alarm-arztpraxis-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Arztpraxis – Teil 2",
+   "dauer": "74 s",
+   "was_neu": [
+    "Setzt genau am Cliffhanger von Teil 1 an (Treppenhaus, gleiche Stimmen und Farben)",
+    "Auflösung: Hartmann schreibt über das SMS-System der Praxis, sie beweist es live – Regel 6/7 kommen vom Praxis-PC (Empfang)",
+    "Wendung: „Kommissar Brandt“ ruft aus dem Hinterhof, Hartmann sagt, sie habe die Polizei gar nicht gerufen",
+    "Rückblick-Satz für Leute ohne Teil 1, neue A/B-Frage",
+    "Untertitel direkt aus ElevenLabs-Wort-Zeitstempeln, keine Zeitstauchung mehr nötig"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau): Kontaktblatt, kein Flackern (max. Helligkeitssprung 8/255), keine Schwarzbilder; 18 s gleiche Einstellung → Kamera-Schritt, Blickwechsel, Gesten ergänzt",
+    "Durchgang 2 (final 1080×1920, 80 MB): Hook mit Kamerafahrt in den ersten 0,5 s, erste Nachricht nach 3,6 s, Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren), Stimme ungefiltert, Ende 0,22 s nach dem letzten Wort",
+    "Ehrlich: 74 s, knapp unter Ziel 75–85 s"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+   "upload": {
+    "text": "Die Ärztin sagt, SIE hat dir geschrieben… aber dann kommt Regel 6. Und unten ruft jemand „Polizei“. Wem vertraust du – A oder B? 👇 Teil 2 #notfallalarm #story #gruselig #arztpraxis #werdirschreibt",
+    "youtube_titel": "Die Ärztin oder die Stimme unten? (Teil 2) #shorts",
+    "tiktok_titel": "Die Arztpraxis – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+   "geplant_fuer_vorschlag": "08.12. 10:00 (TikTok + YouTube, Frutiger Professor)"
   },
   {
    "id": "2026-12-07-notfall-alarm-arztpraxis-teil1",

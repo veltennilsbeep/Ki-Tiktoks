@@ -18,6 +18,15 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 **v4-Feedback (06.12. 23:22)** – Untertitel am Ende zu spät (Ursache: WSTART-Schlüssel '92.0' ≠ JS-Zahl 92 → Wortzeiten griffen bei 45/59/71/92 nicht), Strichleiste an der Wand flackerte (Kantenerkennung an 1-cm-Stufe → jetzt echte schwarze Leiste), Laufen „in Zügen“ (Smoothstep pro Keyframe + harte Tempowechsel → jetzt monotone kubische Kamera-Interpolation + weiche Tempo-Rampen), Wand links im Treppenhaus fehlte (jetzt geschlossen).
 **Final** – eingeplant 07.12. 10:00 auf Frutiger Professor (TikTok + YouTube, Metricool 456957288). Teil 2 macht der Morgen-Lauf.
 
+## Folge 1 „Die Arztpraxis“ – Teil 2 (gebaut 07.12., für 08.12. 10:00)
+- Setzt genau am Cliffhanger an (Treppenhaus, Hartmann auf der Treppe, Regel 5). Hook: Kamera fährt auf ihre leeren Hände + „Ihre Hände sind leer. Wer hat mir dann das geschickt?“, Regel 6 nach 3,6 s.
+- Rückblick-Satz für Neueinsteiger: „Die Nummer hat mich aus der Praxis gerettet. Und die Ärztin sagt, das war sie.“
+- Auflösung: Hartmann schreibt über das SMS-Termin-System der Praxis (Beweis: sie tippt, Nachricht kommt von derselben Nummer), hat über die Praxiskamera zugesehen und selbst am Empfang angerufen (= Signal aus Regel 4). Regel 5–7 kommen von jemandem am Praxis-PC (Empfang). Wendung: „Kommissar Brandt“ ruft von unten, Hartmann sagt, sie habe die Polizei noch gar nicht gerufen (widerspricht Teil 1).
+- Technik neu: keine Zeit-Stauchung mehr (Zeilen direkt hintereinander, Szene in Videozeit), Untertitel aus ElevenLabs-Wort-Zeitstempeln (stehen in der Statusantwort unter `media[].words`) + Einrasten auf Audio-Einbrüche, Wortzeiten als Arrays statt WSTART-Schlüssel (kein '92.0'-Problem mehr). Neue Stimme Brandt = Marek (VatflTWtrbEh3nBzvwpy).
+- Prüfdurchgang 1: 18 s fast gleiche Einstellung (Ärztin redet) → Kamera-Schritt, Blickwechsel und Gesten ergänzt. Kein Flackern (max. Helligkeitssprung 8/255 beim Schwenk), keine Schwarzbilder.
+- Länge 74 s (knapp unter Ziel 75–85).
+- Für Teil 3 (letzter Teil am Ort): Brandt hat dieselbe graue Hose/dunkle Haare wie der falsche Arzt – auflösen, ob er Zivilpolizist oder der Mann aus Zimmer 3 ist; danach neue Geschichte an neuem Ort.
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|
