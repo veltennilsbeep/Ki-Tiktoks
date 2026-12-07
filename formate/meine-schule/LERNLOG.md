@@ -19,6 +19,7 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 05./06.12. | See v3, Nebelwald v4 | YouTube | noch nicht da | – | – | Metricool zeigt noch keine Ronblox-YouTube-Videos; Kanal 8 Abos (07.12.) |
 
 ## Erkenntnisse
+- 07.12. (Produktion): Leuchtturm gebaut – 276 Wörter → 75,8 s nach Schnitt, Hook nach See-Formel (Ort selbst gefährlich + Regel mit Sinnesreiz im Hook: „Wenn das Licht ausgeht, schaut niemals aufs Meer.“). Neu: Satzanfänge per `snap_sync.py` auf echte Spracheinsätze (vorher 11 Sätze > 0,08 s daneben). Lichtkegel als Kegel-Mesh: Textur-Verlauf muss zur Spitze hell sein, sonst heller Kreis am Ende. 3 Render-Worker auf 2 Kernen bringen nichts (langsamer pro Bild).
 - 07.12. (Analyse): **Nebelwald 757 TikTok-Views nach 15 h** (See: 1.909 nach 14 h). Der zweite „Meine Schule“-Teil ist zurück auf altem Kanal-Niveau. Ehrlich: Format ist noch nicht bewiesen, See war (noch) ein Einzeltreffer. Unterschiede: Nebelwald war eine ältere Produktion (v3, vor den See-Lehren gebaut), Hook „Egal was ihr hört: Macht niemals die Tür auf“ ist generischer als „Wenn unter dir etwas klopft … klopf niemals zurück“ (konkretes Geräusch + Handlung + Ort, der selbst gefährlich ist: Eis). Hypothese: Der Ort muss selbst die Gefahr sein und die Regel ein ungewöhnliches, konkretes Verbot. Wüste (heute 16:00) ist der dritte Datenpunkt.
 - 06.12. (Analyse): **See 1.909 TikTok-Views und 133 Likes in 14 h** – bestes Video des Kanals bisher, mehr als doppelt so viel wie „In dieser Stadt“ (700–860). Der Formatwechsel zahlt sich auf Anhieb aus. Grusel-Hook („klopf niemals zurück“) + konkreter, unmöglicher Ort funktionieren. YouTube-Sperre für v3 bis 06:00 nicht gemeldet (Metricool zeigt noch keine Video-Daten).
 - Stand 05.12.: stabil 700–860 Views pro Video auf TikTok – bester TikTok-Kanal von Nils. Leicht fallend seit Simon sagt.
@@ -32,7 +33,8 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | Insel | schwimmende Insel | Durchhalten | Zeuge | Klasse gemeinsam (Glocke) | missverstandene Liebe/Abschied |
 | See | zugefrorener See | Verfolgung | Opfer/Retter | Regel absichtlich gebrochen | Erwachsene haben aus Liebe gelogen |
 | Wüste (06.12., für 07.12.) | Wüste, die nachts wandert | Entführung+Rettung als Versteckspiel | Verursacher + Retter | das Ich handelt („Ich hab dich gefunden!“) | Abschied/Schuld (Kayas verlorener Freund) |
-Nächste Folge: A nicht „Entführung“, F nicht „Schuld eines Erwachsenen“; Ideen aus dem Plan offen: Wal-Rücken (zu nah an Insel), Wasserfall („Antworte nicht, wenn das Rauschen deinen Namen sagt“).
+| Leuchtturm (07.12., für 08.12.) | Leuchtturm mitten im Meer | Durchhalten (bis das Licht wiederkommt) | Zeuge (sieht als Einziger den Jungen) | jemand opfert sich / unsichtbarer Helfer (Lars) | Opfer (Lars rettete vor 70 J. seinen Vater) |
+Nächste Folge: A nicht „Durchhalten“, F nicht „Opfer“, D/E wechseln (nicht Zeuge, nicht Opfer/Helfer); Ideen offen: Riesenrad („Wenn es nachts anhält, steig niemals aus“), Wal-Rücken (zu nah an Insel), Ideen aus dem Plan offen: Wal-Rücken (zu nah an Insel), Wasserfall („Antworte nicht, wenn das Rauschen deinen Namen sagt“).
 
 ## Nils’ Feedback
 - 06.12. 16:40 (Chat): Unter jedes Video als ersten Kommentar „Würdet ihr gerne auf diese Schule gehen? 👀“ (Kommentare rauslocken). Über Metricool `firstCommentText` – YouTube getestet (Nebelwald v4), TikTok noch unklar → ab Wüste (07.12.) prüfen, ob er auf TikTok erscheint.

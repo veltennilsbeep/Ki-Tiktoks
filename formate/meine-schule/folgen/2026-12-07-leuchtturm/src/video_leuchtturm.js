@@ -152,16 +152,16 @@ const PL = [
   // 30 Da ging oben das Licht wieder an.
   [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k, t) { const on = k < 0.3 ? 0 : Math.min(1, (k - 0.3) * 4); R.lamp(on, BEAM_DIR - 0.8 + 0.3 * k, on); R.setLights(1, WA, 30, 0.65, t, 0.75); }, c: mv([3.5, GAL + 0.3, 9.5], [3.3, GAL + 0.4, 9.0], [0, LAMP_Y + 0.5, 0], null, 50, k => ({ shadow: 20, flash: k > 0.3 && k < 0.45 ? 0.5 : 0 })) }],
   // 31 Der Strahl fiel aufs Meer.
-  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, BEAM_DIR - 0.5 + 0.5 * ease(k), 1, 0.25, 0); R.setLights(1 - 0.5 * k, WA, 30, 0.65, t, 0.75); }, c: mv(polar(WA + Math.PI - 0.4, 30, 58), polar(WA + Math.PI - 0.42, 28, 56), polar(WA, 40, 4), null, 52, { shadow: 80 }) }],
+  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, BEAM_DIR - 0.5 + 0.5 * ease(k), 0.8, 0.25, 0); R.beam.children[1].visible = false; R.setLights(1 - 0.5 * k, WA, 30, 0.65, t, 0.75); }, c: mv(polar(WA + Math.PI - 0.4, 30, 58), polar(WA + Math.PI - 0.42, 28, 56), polar(WA, 40, 4), null, 52, { shadow: 80 }) }],
   // 32 Und für eine Sekunde sah ich es ganz.
-  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, BEAM_DIR, 1, 0.22, 900); R.setCre(CRE[0], CRE[2], 0.55 + 0.45 * ease(k), creRy); R.setLights(Math.max(0, 0.5 - k), WA, 30, 0.65, t, 0.75); },
+  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, BEAM_DIR, 0.35, 0.22, 900); R.beam.children[1].visible = false; R.setCre(CRE[0], CRE[2], 0.55 + 0.45 * ease(k), creRy); R.setLights(Math.max(0, 0.5 - k), WA, 30, 0.65, t, 0.75); },
      c: mv(polar(WA - 0.2, 12, FLOOR + 3), polar(WA - 0.2, 12.5, FLOOR + 2.6), [CRE[0], 4, CRE[2]], null, 46, { shadow: 80 }) }],
   // 33 Riesig.
   [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s() { R.lamp(1, BEAM_DIR, 0, 0.22, 450); R.setCre(CRE[0], CRE[2], 1, creRy); }, c: mv(polar(WA - 0.3, 22, 1.5), polar(WA - 0.3, 22.5, 1.3), [CRE[0], 9, CRE[2]], [CRE[0], 10.5, CRE[2]], 56, { shadow: 80 }) }],
   // 34 Voller Augen.
   [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s() { R.lamp(1, BEAM_DIR, 0, 0.22, 900); R.setCre(CRE[0], CRE[2], 1, creRy); }, c: mv(polar(WA - 0.03, 29, 10), polar(WA - 0.03, 29.6, 9.8), polar(WA, 58, 9), null, 40, { shadow: 40 }) }],
   // 35 Dann ist es abgetaucht.
-  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k) { R.lamp(1, BEAM_DIR, 1, 0.22, 900); R.setCre(CRE[0], CRE[2], 1 - ease(k), creRy); R.setSplash(V([CRE[0], 0, CRE[2]]), Math.max(0, k - 0.15) * 0.9, 9); },
+  [{ m: 'night', o: NSEA, sea: 0.75, rain: 1, s(k) { R.lamp(1, BEAM_DIR, 0.35, 0.22, 900); R.beam.children[1].visible = false; R.setCre(CRE[0], CRE[2], 1 - ease(k), creRy); R.setSplash(V([CRE[0], 0, CRE[2]]), Math.max(0, k - 0.15) * 0.9, 9); },
      c: mv(polar(WA - 0.2, 14, FLOOR + 2.5), polar(WA - 0.2, 14.3, FLOOR + 2.4), [CRE[0], 5, CRE[2]], [CRE[0], 2, CRE[2]], 46, k => ({ shadow: 80, shake: 0.3 })) }],
   // 36 Finn blinzelte.
   [{ m: 'night', o: DARKIN, sea: 0.75, rain: 1, s(k) { const fp = [...polar(WA, 4.45, FLOOR)]; place(finn, fp, WA + Math.PI, {}, k < 0.3 || (k > 0.5 && k < 0.6) ? 'sleep' : 'nervous'); R.openWin(FINN_WIN, 1); R.lamp(1, BEAM_DIR, 0, 0.22, 0); FL.intensity = 1.2; FL.position.set(...polar(WA, 3.0, FLOOR + 1.9)); },
@@ -177,7 +177,7 @@ const PL = [
   // 40 Ich bin raus auf den Balkon und hab hochgeschaut.
   [{ m: 'night', o: GALN, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, t * 0.8, 1); walk(ich, galPos(-0.7, 5.6), galPos(-0.1, 5.8), 0.3 + 0.6 * k, 'nervous', 7); FL.intensity = 2.0; FL.position.set(...polar(-0.3, 6.8, GAL + 2.2)); },
      c: dyn(k => { const a = -0.7 + 0.6 * (0.3 + 0.6 * k) - 0.55; return { pos: V(polar(a, 6.4, GAL + 1.5)), target: V(polar(a + 0.6, 5.7, GAL + 0.9)), fov: 48, shadow: 8 }; }) },
-   { m: 'night', o: GALN, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, t * 0.8, 1); const p = galPos(0.0, 6.0); place(ich, p, Math.PI, {}, 'nervous'); ich.userData.head.rotation.x = -0.55 * ease(Math.min(1, k * 1.5)); FL.intensity = 2.0; FL.position.set(0.3, GAL + 1.8, 4.6); },
+   { m: 'night', o: GALN, sea: 0.75, rain: 1, s(k, t) { R.lamp(1, t * 0.8, 1); const p = galPos(0.0, 6.0); place(ich, p, Math.PI, {}, 'nervous'); ich.userData.head.rotation.x = -0.55 * ease(Math.min(1, k * 1.5)); FL.intensity = 0.6; FL.position.set(0.3, GAL + 1.8, 4.2); },
      c: faceCam(ich, 1.1, 0.25, -0.35, 46) }],
   // 41 Hinter dem Glas stand ein Junge.
   [{ m: 'night', o: GALN, sea: 0.75, rain: 1, s(k, t) { R.lamp(0.55, t * 0.8 + 2, 0.5); place(lars, LARS_P, 0.2, {}, 'smile'); place(ich, galPos(0.05, 6.1), Math.PI, {}, 'nervous'); ich.userData.head.rotation.x = -0.5; FL.intensity = 1.2; FL.position.set(1.0, LB + 1.6, 3.0); },
@@ -206,7 +206,7 @@ const PL = [
   // 49 Lars ist hochgerannt und hat die Lampe wieder angemacht.
   [{ m: 'night', o: SEPN({ hemi: [0x9a9aa8, 0x403830, 1.3] }), noSea: true, s(k, t) { const kk = 140 + 12 * k; place(lars, R.stairPos(kk, 2.0), R.stairDir(kk), { walk: t * 16, amp: 1.0 }, 'scared'); lars.userData.torso.rotation.x = 0.3; },
      c: dyn(k => { const kk = 140 + 12 * k; const p = R.stairPos(kk - 4, 2.3); const q = R.stairPos(kk, 2.0); return { pos: V([p[0], p[1] + 1.5, p[2]]), target: V([q[0], q[1] + 1.0, q[2]]), fov: 52, shadow: 8 }; }) },
-   { m: 'night', o: SEPN(), sea: 0.75, rain: 1, s(k, t) { const on = k < 0.4 ? 0 : Math.min(0.55, (k - 0.4) * 3); R.lamp(on, 0.5, 0); E.halo.visible = false; place(lars, [-0.5, LB + 0.11, 1.35], look([-0.5, 0, 1.35], [0, 0, 0]) + 0.9, { reach: true }, on > 0.5 ? 'tearsmile' : 'scared'); FL.intensity = 1.5; FL.position.set(1.2, LB + 1.6, 2.4); },
+   { m: 'night', o: SEPN(), sea: 0.75, rain: 1, s(k, t) { const on = k < 0.4 ? 0 : Math.min(0.3, (k - 0.4) * 2); R.lamp(on, 0.5, 0); E.halo.visible = false; place(lars, [-0.5, LB + 0.11, 1.35], look([-0.5, 0, 1.35], [0, 0, 0]) + 0.9, { reach: true }, on > 0.2 ? 'tearsmile' : 'scared'); FL.intensity = 0.7; FL.position.set(1.2, LB + 1.6, 2.4); },
      c: faceCam(lars, 1.1, 0.3, 0.1, 50) }],
   // 50 Sein Vater kam nach Hause.
   [{ m: 'night', o: SEPN(), sea: 0.6, rain: 0.6, s(k, t) { R.boat.visible = false; FL.intensity = 5; FL.position.set(1.6, 3.4, 22.8); R.lamp(1, t * 0.8, 1); R.rowboat.visible = true; R.rowboat.position.set(2.4, wave(2.4, 23, t, 0.3) * 0.5 - 0.1, 23); R.rowboat.rotation.set(0, 0.1, 0); place(vater, [0.2, JETTY.y + 0.09, 21.5 - 1.5 * k], Math.PI, { walk: k * 7, amp: 0.4 }, 'sad'); vater.userData.head.rotation.x = -0.35; },

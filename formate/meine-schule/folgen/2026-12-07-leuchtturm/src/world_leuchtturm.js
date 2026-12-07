@@ -28,7 +28,7 @@ export function wave(x, z, t, amp) {
 
 function canvasTex(w, h, draw, srgb = true, rep = [1, 1]) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); t.anisotropy = 8; return t; }
 const glowTex = (c0 = '255,250,230', c1 = '255,200,120') => canvasTex(256, 256, (x) => { const g = x.createRadialGradient(128, 128, 0, 128, 128, 128); g.addColorStop(0, `rgba(${c0},1)`); g.addColorStop(0.25, `rgba(${c1},0.75)`); g.addColorStop(1, `rgba(${c1},0)`); x.fillStyle = g; x.fillRect(0, 0, 256, 256); }, true);
-const beamTex = () => canvasTex(64, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(255,245,200,0)'); g.addColorStop(0.75, 'rgba(255,245,200,0.35)'); g.addColorStop(1, 'rgba(255,250,220,0.9)'); x.fillStyle = g; x.fillRect(0, 0, w, h); }, true);
+const beamTex = () => canvasTex(64, 256, (x, w, h) => { const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(255,250,225,0.55)'); g.addColorStop(0.2, 'rgba(255,245,200,0.22)'); g.addColorStop(0.7, 'rgba(255,245,200,0.06)'); g.addColorStop(1, 'rgba(255,245,200,0)'); x.fillStyle = g; x.fillRect(0, 0, w, h); }, true);
 // Tafel mit Mathe
 const boardTex = () => canvasTex(1024, 512, (x, w, h) => { const r = rng(5); x.fillStyle = '#2f4a3c'; x.fillRect(0, 0, w, h);
   for (let i = 0; i < 40; i++) { const cx = r() * w, cy = r() * h, rr = 40 + r() * 120; const g = x.createRadialGradient(cx, cy, 0, cx, cy, rr); g.addColorStop(0, 'rgba(255,255,255,0.06)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2); }
@@ -177,8 +177,8 @@ export function build(E) {
     [1, -1].forEach(s => { const g = new THREE.ConeGeometry(9, 90, 24, 1, true); g.translate(0, -45, 0); g.rotateZ(s * Math.PI / 2); const c = new THREE.Mesh(g, bm); c.rotation.z = s * -0.04; beam.add(c); }); }
   const beamSpot = new THREE.SpotLight(0xfff0c8, 0, 160, 0.16, 0.5, 1.0); beamSpot.castShadow = false; world.add(beamSpot, beamSpot.target);
   // beam: Winkel a (0 = +x), on 0..1, Strahl auch nach unten neigen (tilt)
-  function lamp(on, a = 0, beamOn = on, tilt = 0.04, spot = 0) { lens.material = on > 0.5 ? mats.lensOn : mats.lensOff; mats.lensOn.emissiveIntensity = 3.2 * Math.max(0.2, on); lampLight.intensity = 60 * on; halo.visible = on > 0.05; halo.material.opacity = on * on;
-    beam.visible = beamOn > 0.05; beam.rotation.set(0, a, 0); beam.children.forEach((c, i) => c.material.opacity = beamOn); beam.children[0].rotation.z = -tilt; beam.children[1].rotation.z = tilt;
+  function lamp(on, a = 0, beamOn = on, tilt = 0.04, spot = 0) { lens.material = on > 0.5 ? mats.lensOn : mats.lensOff; mats.lensOn.emissiveIntensity = 3.2 * Math.max(0.2, on); lampLight.intensity = 35 * on; halo.visible = on > 0.05; halo.material.opacity = on * on;
+    beam.visible = beamOn > 0.05; beam.children[1].visible = true; beam.rotation.set(0, a, 0); beam.children.forEach((c, i) => c.material.opacity = beamOn); beam.children[0].rotation.z = -tilt; beam.children[1].rotation.z = tilt;
     beamSpot.intensity = spot; if (spot > 0) { beamSpot.position.set(0, LAMP_Y, 0); beamSpot.target.position.set(Math.cos(-a) * 60, 0, Math.sin(-a) * 60); } }
   E.halo = halo;
 
