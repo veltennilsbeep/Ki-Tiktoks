@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-07",
- "stand": "06:58 – Produktion Erfindungen",
+ "stand": "07:43 – Produktion Tier-Doku",
  "zusammenfassung": "Metricool liefert jetzt YouTube-Videodaten für Tier Architekt: Der virale Treffer war das Kaninchen (117.876 Aufrufe, 2.382 Likes), Abos jetzt 470. Erfindungen-Föhn wächst weiter (1.623 TikTok), die Kamera um 10:00 floppt dagegen (254) → Erfindungen ab jetzt fest 20:00. Meine Schule: Nebelwald nur 757 (See 1.948) – der Hook muss See-Niveau haben. Heute raus: Notfall-Alarm Teil 1 10:00, Wüste 16:00, Katze 18:00, Backrooms Tag 1 19:00, Kühlschrank 20:00.",
  "kanaele": [
   {
@@ -110,6 +110,36 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-07-tier-doku-hamster",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-07-hamster",
+   "titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel",
+   "dauer": "74 s",
+   "was_neu": [
+    "Hook nach dem Kaninchen-Muster (dem viralen Video): großer Titel „Dein Hamster braucht KEIN Laufrad aus dem Zoohandel“ ab dem ersten Bild, darunter der Hamster mit krummem Rücken im Mini-Rad",
+    "Kürzer: 74 s statt 88 s (Katze) – Ø-Wiedergabe lag bisher unter 60 %",
+    "9 animierte Bauten: Laufrad aus Teilen (Ständer, Achse, Speichen, Lauffläche), Gehege (Wanne, Glaswände fahren hoch, Gitterdeckel), Einstreu in 3 Schichten, Futtersuche (Körner, Korkröhren, Heu, Papierrollen), 4-Kammer-Haus, Sandbad, Luftmatratze im Flur",
+    "Gags: Käfig und Schreibtisch fliegen auf den Balkon, Backen-voll-Gesicht, Vorrat im Gang an der Scheibe, 35-€-Haus → schläft in der Klopapierrolle, du ziehst wegen des Rads auf die Luftmatratze",
+    "Payoff als Frage wie bei der Katze: „Wie weit rennt ein Hamster in einer Nacht? Bis zu fünf Kilometer.“ mit km-Zähler",
+    "Neuer Hamster (Goldhamster) mit Lauf-, Steh-, Grab-, Schlaf-, Backen- und Wälz-Posen; Welt = Wohnung der Katze, jetzt mit Bett, Schreibtisch und Flur"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau, Kontaktblatt 1 Bild/s + Flacker-Skript): Rad stand vor dem Gehege und verdeckte die 1,20-m-Einblendung → versetzt; Papierrollen verdeckten den Hamster in 3 Einstellungen → Kamera/Position geändert; Glaswände kaum sichtbar → Glas kräftiger + Kante fährt mit hoch; Hamster beim Schlafen nur von hinten → von vorne; Sandbad-Wälzen zu hektisch → ruhiger; Tunnel-Decal wirkte von oben wie ein Fleck → nach der Vorrat-Szene ausgeblendet",
+    "Durchgang 2 (Standbilder alle 1,5 s auf dem korrigierten Stand, dann final 1080×1920): Kontaktblatt ok, erste 4 Bilder gleich (Hook), 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck)",
+    "Ton: −14,1 LUFS, Peak −1,4 dBFS, Musik 14,5 dB unter Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“",
+    "Ehrlich schwächer: Nachtszene dunkel (Mensch im Bett nur Kopf + Decke), Bau der Glaswände wirkt ruhiger als Laufrad/Haus; 62 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-07-tier-doku-hamster.mp4",
+   "upload": {
+    "text": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹 Wir bauen ihm alles neu – und am Ende die Frage: Wie weit rennt ein Hamster in EINER Nacht? 🤯 #tierarchitekt #hamster #haustiere #animation #shorts",
+    "youtube_titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹",
+    "tiktok_titel": "Dein Hamster braucht KEIN Zoohandel-Laufrad 🐹",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-tier-doku-hamster.mp4"
+   },
+   "version": "v1"
+  },
   {
    "id": "2026-12-07-erfindungen-staubsauger",
    "format": "Erfindungen (ron.films)",
