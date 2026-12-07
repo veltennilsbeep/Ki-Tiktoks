@@ -28,3 +28,9 @@ Nils: Einstieg „Du bist in den Backrooms gefangen. Tag 2.“ sprechen; keinen 
 - Bild: 2,7 s neuer Einstieg (Forscher kommen aus dem dunklen Vorraum durch die Kinotür, 2 Einstellungen), Countdown-Stück (2,3 s, alt 28,27–30,53 s) rausgeschnitten, Ende um 2,6 s verlängert (Tür fällt ins Schloss, du lehnst dich dagegen und rutschst runter, 3 Einstellungen). Alles dazwischen sind die geprüften Bilder aus v1 (`scripts/assemble_v2.py`).
 - Ton: Ticken und Herzschlag bei der Frage raus, Atmen läuft bis zur Frage, Tür-Schlag am Ende dumpf. Ergebnis −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme.
 - Prüfung: keine Schwarzbilder, Untertitel-Einsatz an 6 Stellen gemessen (Zusatz-Sätze lagen 3–4 Frames zu früh → korrigiert), Ende 0,21 s nach dem letzten Wort. 49,6 s.
+
+## v3 (Nils 07.12.: Anfang zu langsam, zu wenig passiert)
+- Einstieg neu: Forscher kommen zügig durch die Tür (1,2 m/s statt 0,5) und sind nach 4 s schon auf der Rampe; kein Herumstehen oben.
+- Neue Ereignisse: Puppe am Gang hat den Kopf nach euch umgedreht (du zuckst, schaust hin) · Projektor flackert bei „Und der Film läuft noch“ auf · Blau zeigt auf die Leinwand · nach der Regel schaut dieselbe Puppe wieder nach vorn (sie hat sich bewegt, als keiner hinsah) mit dumpfem Schlag.
+- Kamera: größere Fahrten/Push-ins im Einstieg, 9 Einstellungen in den ersten 16 s neu (alte Zeit −2,7–13,3 s, 481 Bilder neu gerendert).
+- Prüfung: Standbilder je neue Einstellung + Kontaktblatt der ersten 18 s (2 Bilder/s), Ton −14,6 LUFS, Musik 13,4 dB unter der Stimme.
