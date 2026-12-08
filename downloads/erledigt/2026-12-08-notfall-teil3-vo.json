@@ -1,0 +1,77 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_m01.mp3",
+  "bytes": 79444,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_c01.mp3",
+  "bytes": 52695,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_k01.mp3",
+  "bytes": 57711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_m02.mp3",
+  "bytes": 92401,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_k02.mp3",
+  "bytes": 65652,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_r9.mp3",
+  "bytes": 75683,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_t01.mp3",
+  "bytes": 53949,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_c02.mp3",
+  "bytes": 63144,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_t02.mp3",
+  "bytes": 128346,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_d01.mp3",
+  "bytes": 83624,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_c03.mp3",
+  "bytes": 43918,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_d02.mp3",
+  "bytes": 69413,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_r10.mp3",
+  "bytes": 78191,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_t03.mp3",
+  "bytes": 74429,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_end.mp3",
+  "bytes": 75683,
+  "ok": true
+ }
+]
