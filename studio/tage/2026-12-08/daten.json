@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-08",
- "stand": "10:50 – Produktion Meine Schule (Video 2)",
- "zusammenfassung": "Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
+ "stand": "18:20 – Upload-Lauf",
+ "zusammenfassung": "Morgen (09.12.) raus: 10:00 Wellensittich (Tier-Doku), Notfall-Alarm Teil 3, Wasserkocher (Erfindungen); 18:00 Mikrowelle (letztes Erfindungen-Video). Ronblox: Monsterschule v2 heute 20:00, Noten-Geld v2 plant der Chat selbst. Backrooms Tag 3 v2: Final fehlte im Uploads-Repo, wird gerade neu gerendert und danach für 09.12. 10:00 eingeplant. Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
  "kanaele": [
   {
    "name": "Ronblox",
@@ -116,6 +116,8 @@
    "titel": "Ich bin der einzige Mensch an einer Monsterschule.",
    "dauer": "63 s",
    "was_neu": [
+    "v2 (Nils' Feedback): komplett neue Welt – Spukschloss auf dem Hügel mit schiefen Türmen, glühenden gotischen Fenstern, grüner Turmuhr, Vollmond; großes leuchtendes Tor-Schild MONSTERSCHULE gleich im ersten Bild; Kürbis-Laternen-Weg, Grabstein-Bänke, Fledermäuse, Dorf im Tal",
+    "Licht als Regie: Dämmerung mit lila Nebel und Gegenlicht, goldener Sonnenmoment, Kerzen-Kronleuchter + Trank-Regal im Klassenzimmer, Mondnacht beim Elternabend, warmes helles Zuhause als Kontrast",
     "Neues Schulkonzept „Bewohner“ + Bauart B4 Perspektivwechsel (laut Plan): Ich bin der einzige Mensch, Pappe-Hörner, für die Monster sind Menschen das Gruseligste – kein Ort, keine Regel, kein Verschwinden, keine Backstory-Erzählung",
     "Zwei echte Beziehungen nach Tauben-Machart: Außenseiter Tilo (Werwolf, haart überall) klebt mir die Hörner mit Kaugummi fest und stellt sich knurrend vor mich; die Bedrohung (schnüffelnder Vampir-Lehrer Fangmann) kippt zum Verbündeten – er ist selbst Mensch, versteckt sich seit 30 Jahren und hat mich gesucht",
     "Smarter Switch-up statt Zufall: Elternabend dreht die Rollen um (Monster schreien vor Mama und Papa), Pointe greift einen gepflanzten Hinweis auf (Mama schenkt Tilo eine Bürste)",
@@ -124,21 +126,25 @@
     "Kürzer als Tauben (63 s statt 68 s, 226 Wörter), fünf Musikwechsel: numbers → fallen_down → numbers (Klasse schreit) → fallen_down → cry (Ich bin auch einer) → numbers; jeder Abschnitt ≥ 12,1 dB unter der Stimme"
    ],
    "pruefung": [
+    "v2 Durchgang 1: 53 Einstellungen in 2 Runden, Schriftzug/Kaugummi-Szene/Brunnen-Licht korrigiert",
+    "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −0,9, Musik 12,1–13,4 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort, 62,5 s, 61 MB",
     "Durchgang 1: 53 Einstellungen in 4 Runden als Kontaktblatt; ~25 Kamera-/Bau-Fehler behoben (Rasen schimmerte durch den Klassenboden, Hörner im Haar versteckt, Kameras in Armen/Köpfen/Rücken, Fangmann nur von hinten, Hook-Startbild in einem Haus) und betroffene Bilder neu gerendert",
     "Durchgang 2: MP4-Kontaktblatt 1 Bild/s; flimmer.py erst 4 Ausreißer (Geist/Regentropfen vor der Linse) → behoben, dann 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 12,1–13,4 dB unter der Stimme; check_cut.py bestanden; Ende 0,26 s nach dem letzten Wort; 62,5 s, 65 MB",
     "Bekannt: Schriftzug in der ersten Totale am Rand leicht angeschnitten; Plastik-Zähne in der Nahaufnahme nicht super lesbar; „Cry“ läuft ~9 s (YouTube-Risiko wie bei Tauben)"
    ],
-   "slot": "10:00",
-   "status": "wartet",
+   "slot": "20:00",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
    "upload": {
     "text": "Ich bin der einzige Mensch an einer Monsterschule … und keiner darf es wissen. 🧛‍♂️🐺 Hättet ihr Herrn Fangmann durchschaut? #roblox #robloxstory #meineschule #monster #storytime #fyp",
     "youtube_titel": "Ich bin der einzige Mensch an einer Monsterschule 🧛 #roblox #shorts",
     "tiktok_titel": "Einziger Mensch an der Monsterschule",
     "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4"
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
+    "hinweis": "Neufassung v2 vom Chat bereits eingeplant (08.12. 20:00) – NICHT noch einmal einplanen."
    },
-   "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule"
+   "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule",
+   "geplant_fuer": "08.12. 20:00 (TikTok + YouTube, Post 459577369)"
   },
   {
    "id": "2026-12-08-ronblox-meine-schule-notengeld",
@@ -159,14 +165,15 @@
     "Bekannt: Schriftzug in Hook-Sekunde 2 rechts minimal angeschnitten; Cent-Wurf klein im Bild; „Cry“ läuft ~10 s (YouTube-Risiko wie bei Tauben/Monster)"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "geaendert",
    "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-notengeld.mp4",
    "upload": {
     "text": "An meiner Schule kriegst du für jede Note Geld … und ich hab nur Fünfen. 💸 Hättet ihr Emil geholfen? #roblox #robloxstory #meineschule #storytime #schule #fyp",
     "youtube_titel": "An meiner Schule gibt's für jede Note Geld 💸 #roblox #shorts",
     "tiktok_titel": "Für jede Note Geld",
     "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4"
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4",
+    "hinweis": "NICHT EINPLANEN (Nils, 08.12. ~16:40 im Chat): Video wird mit neuer Welt + neuem Licht komplett neu gebaut. Der Chat plant beide Neufassungen selbst ein (Monsterschule heute 08.12. ~20:00, Noten-Geld 09.12. 18:00). Der 18-Uhr-Lauf überspringt beide Ronblox-Videos."
    },
    "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld"
   },
@@ -305,14 +312,15 @@
     "Ehrlich: 70 s, knapp unter 75 – dafür ohne Leerlauf; Brandt-Figur ist im Waschanlagen-Teil recht steif"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
    "upload": {
     "text": "Du fliehst aus dem Streifenwagen… und der Polizist ist der falsche Arzt aus Zimmer 3. Dann holt dich die Ärztin ab. Wem vertraust du – A oder B? 👇 Teil 3 #notfallalarm #story #gruselig #tankstelle #werdirschreibt",
     "youtube_titel": "Der Polizist war der falsche Arzt… (Teil 3) #shorts",
     "tiktok_titel": "Die Arztpraxis – Teil 3"
    },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4"
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
+   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635280)"
   },
   {
    "id": "2026-12-07-tier-doku-hamster",
@@ -365,14 +373,15 @@
     "Ton: −13,8 LUFS, Peak −1,5 dBFS, Musik 15,0 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 81 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-tier-doku-wellensittich.mp4",
    "upload": {
     "text": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜 Wir bauen zwei Wellis das perfekte Zuhause – und am Ende: Wie viele Wörter kann ein Wellensittich lernen? 🤯 #tierarchitekt #wellensittich #haustiere #animation #shorts",
     "youtube_titel": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜",
     "tiktok_titel": "Wellensittich NIEMALS allein halten 🦜",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-tier-doku-wellensittich.mp4"
-   }
+   },
+   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635031)"
   },
   {
    "id": "2026-12-08-backrooms-level33-tag3",
@@ -395,7 +404,7 @@
     "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter alle 0,3 s, danach fertiges MP4 1 Bild/s): Regel-Tafel und KÜHLRAUM-Schild in 8 Einstellungen angeschnitten → Kameras neu, 300 Frames neu gerendert",
     "Automatisch: keine Schwarzbilder; Ton −14,6 LUFS, Spitze −1,9 dBFS, Musik 13,8 dB unter der Stimme (Musikspur beim Mischen gemessen), kein SFX lauter als die Stimme, erste 2 s nur Raumton; Ende 0,2 s nach dem letzten Wort; 1080×1920, 79,6 MB"
    ],
-   "status": "wartet",
+   "status": "geaendert",
    "vorschau": "vorschau/2026-12-08-backrooms-level33-tag3.mp4",
    "upload": {
     "text": "Tag 3 in Level 33 – der Food-Court 😱 Die Köche haben keine Augen … aber sie riechen alles, was warm ist. Warme Küche oder eiskalter Kühlraum – wo hättest du dich versteckt? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
@@ -493,14 +502,15 @@
     "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Kanne glühte in Stufe 3 so rotbraun, dass sie wie Kupfer aussah; schwarzer Schalterkasten spiegelte bei 41 s fast weiß → Hitze-Tönung auf ein Drittel, Kunststoff matter; 0–8 s und 32–60 s neu gerendert",
     "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Hook + KLACK in den ersten 2,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,6 LUFS, Spitze −3,3 dBFS; musikpegel.py: Musik −27,3 LUFS, Stimme+SFX −15,8 LUFS → Abstand 11,5 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 44,5 MB"
    ],
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-erfindungen-wasserkocher.mp4",
    "upload": {
     "text": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 Wir erfinden ihn nach – vom Topf überm Feuer bis zum Bimetall-Schalter. Welches Gerät als Nächstes? 👇 #wasserkocher #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
     "youtube_titel": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 #shorts",
     "tiktok_titel": "Warum macht dein Wasserkocher KLACK?",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-wasserkocher.mp4"
-   }
+   },
+   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635105) – vorletztes Erfindungen-Video"
   },
   {
    "id": "2026-12-08-erfindungen-mikrowelle",
@@ -521,14 +531,15 @@
     "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Schmelz-Moment bei 10–11 s zu nah (nur Schokofläche), Röhre bei 26 s und 37–41 s oben abgeschnitten, Bedienteil im Payoff/Heldenshot rechts angeschnitten → Kamera korrigiert, 8–16 s, 24–61 s neu gerendert",
     "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Handgriff ab Bild 1, Magnete bei 0,6–1,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,4 LUFS, Spitze −3,6 dBFS; musikpegel.py: Musik −27,5 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,8 dB (Regel ≥ 10 dB); Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 64,6 MB"
    ],
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-erfindungen-mikrowelle.mp4",
    "upload": {
     "text": "Wir erfinden die Mikrowelle nach 🍕 – vom Radar-Zufall mit dem Schokoriegel bis zum Drehteller. Wusstest du, warum der Teller sich dreht? 👇 #mikrowelle #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
     "youtube_titel": "Wir erfinden die Mikrowelle nach – darum dreht sich der Teller 🍕 #shorts",
     "tiktok_titel": "Wir erfinden die Mikrowelle nach",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-mikrowelle.mp4"
-   }
+   },
+   "geplant_fuer": "09.12. 18:00 · TikTok + YouTube (Metricool-Post 459635178) – letztes Erfindungen-Video"
   }
  ]
 }

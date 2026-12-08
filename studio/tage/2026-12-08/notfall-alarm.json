@@ -1,31 +1,32 @@
 {
- "videos": [
-  {
-   "id": "2026-12-08-notfall-alarm-arztpraxis-teil3",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Arztpraxis – Teil 3: Die Tankstelle",
-   "dauer": "70 s",
-   "was_neu": [
-    "Voting aus Teil 2 angenommen (B): Ben reißt die Tür auf und rennt in den Tankstellen-Laden – Hook „Ich bin aus dem Streifenwagen raus! Der Typ ist kein echter Polizist!“ mit Kamera in Bewegung",
-    "4 Orte statt Gerede: Streifenwagen → Laden innen (begehbar, Kassiererin als neue Figur/Zeugin, Tür „NUR PERSONAL“) → Waschanlage (Bürsten, Düsen laufen an) → Fahrt zur Ampel mit „Bahnhof“-Schild",
-    "Auflösung: graue Hose + braune Schuhe → Brandt ist der falsche Arzt aus Zimmer 3",
-    "Neue Wendung: Brandt telefoniert mit „Frau Doktor“ – eine Minute später holt Hartmann Ben ab; Ampel springt am Ende gelb → rot",
-    "Neue Frage: A Dr. Hartmann (mitfahren zum Bahnhof) / B Der Nachricht (an der Ampel rausspringen)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Vorschau ss1, Kontaktblatt 1 Bild/s): Ampel am Ende lag umgekippt im Boden (Code-Fehler) → repariert und Auto hält weiter weg, damit sie im Bild ist; Arme der Ärztin im Auto zu hoch → gesenkt; Welt rundherum geprüft (Häuser auf beiden Straßenseiten, Querstraße)",
-    "Durchgang 2 (final 1080×1920, ss2, 77 MB): keine Schwarzbilder, ein Helligkeitssprung nur beim schnellen Schwenk auf das ankommende Auto (39,8 s); Musik 12,5 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,3 / Musik −28,8 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
-    "Ehrlich: 70 s, knapp unter 75 – dafür ohne Leerlauf; Brandt-Figur ist im Waschanlagen-Teil recht steif"
-   ],
-   "slot": "10:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
-   "upload": {
-    "text": "Du fliehst aus dem Streifenwagen… und der Polizist ist der falsche Arzt aus Zimmer 3. Dann holt dich die Ärztin ab. Wem vertraust du – A oder B? 👇 Teil 3 #notfallalarm #story #gruselig #tankstelle #werdirschreibt",
-    "youtube_titel": "Der Polizist war der falsche Arzt… (Teil 3) #shorts",
-    "tiktok_titel": "Die Arztpraxis – Teil 3"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4"
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-08-notfall-alarm-arztpraxis-teil3",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Die Arztpraxis – Teil 3: Die Tankstelle",
+      "dauer": "70 s",
+      "was_neu": [
+        "Voting aus Teil 2 angenommen (B): Ben reißt die Tür auf und rennt in den Tankstellen-Laden – Hook „Ich bin aus dem Streifenwagen raus! Der Typ ist kein echter Polizist!“ mit Kamera in Bewegung",
+        "4 Orte statt Gerede: Streifenwagen → Laden innen (begehbar, Kassiererin als neue Figur/Zeugin, Tür „NUR PERSONAL“) → Waschanlage (Bürsten, Düsen laufen an) → Fahrt zur Ampel mit „Bahnhof“-Schild",
+        "Auflösung: graue Hose + braune Schuhe → Brandt ist der falsche Arzt aus Zimmer 3",
+        "Neue Wendung: Brandt telefoniert mit „Frau Doktor“ – eine Minute später holt Hartmann Ben ab; Ampel springt am Ende gelb → rot",
+        "Neue Frage: A Dr. Hartmann (mitfahren zum Bahnhof) / B Der Nachricht (an der Ampel rausspringen)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau ss1, Kontaktblatt 1 Bild/s): Ampel am Ende lag umgekippt im Boden (Code-Fehler) → repariert und Auto hält weiter weg, damit sie im Bild ist; Arme der Ärztin im Auto zu hoch → gesenkt; Welt rundherum geprüft (Häuser auf beiden Straßenseiten, Querstraße)",
+        "Durchgang 2 (final 1080×1920, ss2, 77 MB): keine Schwarzbilder, ein Helligkeitssprung nur beim schnellen Schwenk auf das ankommende Auto (39,8 s); Musik 12,5 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,3 / Musik −28,8 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+        "Ehrlich: 70 s, knapp unter 75 – dafür ohne Leerlauf; Brandt-Figur ist im Waschanlagen-Teil recht steif"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
+      "upload": {
+        "text": "Du fliehst aus dem Streifenwagen… und der Polizist ist der falsche Arzt aus Zimmer 3. Dann holt dich die Ärztin ab. Wem vertraust du – A oder B? 👇 Teil 3 #notfallalarm #story #gruselig #tankstelle #werdirschreibt",
+        "youtube_titel": "Der Polizist war der falsche Arzt… (Teil 3) #shorts",
+        "tiktok_titel": "Die Arztpraxis – Teil 3"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
+      "geplant_fuer": "09.12. 10:00 (TikTok + YouTube, Post 459635280)"
+    }
+  ]
 }

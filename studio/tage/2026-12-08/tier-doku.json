@@ -19,14 +19,15 @@
         "Ton: −13,8 LUFS, Peak −1,5 dBFS, Musik 15,0 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 81 MB"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-08-tier-doku-wellensittich.mp4",
       "upload": {
         "text": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜 Wir bauen zwei Wellis das perfekte Zuhause – und am Ende: Wie viele Wörter kann ein Wellensittich lernen? 🤯 #tierarchitekt #wellensittich #haustiere #animation #shorts",
         "youtube_titel": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜",
         "tiktok_titel": "Wellensittich NIEMALS allein halten 🦜",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-tier-doku-wellensittich.mp4"
-      }
+      },
+      "geplant_fuer": "09.12. 10:00 (TikTok + YouTube, Post 459635031)"
     }
   ]
 }
