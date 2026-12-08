@@ -52,3 +52,5 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 - 07.12. (Analyse): Noch keine Daten zum neuen Format. Messlatte: TikTok > 280, YouTube > 1.400 wäre besser als alles Aero. Teil 2 wird heute gebaut, bevor Teil-1-Zahlen da sind → Teil 2 muss auch ohne Teil 1 verständlich sein (Backrooms-Lehre: Teil 2 ohne Kontext floppt).
 
 - 07.12. 18:15 (Upload-Lauf): Teil 2 **nicht** eingeplant – im Uploads-Repo lag nur v1 (von Nils abgelehnt), v2 noch ohne fertige MP4/JSON. Wird eingeplant, sobald v2 fertig ist (Slot 08.12. 10:00).
+
+- 08.12. (Produktion Lauf 1): **Teil 3 „Die Tankstelle“** gebaut (70 s, Slot 09.12. 10:00). Voting B angenommen, 4 Orte (Streifenwagen → Laden innen → Waschanlage → Fahrt zur Ampel), neue Figur Kassiererin (Stimme Hannah), Auflösung Brandt = falscher Arzt (Hose/Schuhe), Wendung „Frau Doktor“. Lehre Technik: `gruppe.add(x).rotation…` dreht die ganze Gruppe (add gibt die Gruppe zurück) – so lag die Ampel unsichtbar im Boden. Erst Teile bauen, dann adden. Rendern 2107 Bilder ss2 in 4 Prozessen ≈ 70 min; crf 17 → 108 MB, crf 19 → 77 MB.
