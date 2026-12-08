@@ -27,6 +27,34 @@
         "tiktok_titel": "Warum macht dein Wasserkocher KLACK?",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-wasserkocher.mp4"
       }
+    },
+    {
+      "id": "2026-12-08-erfindungen-mikrowelle",
+      "format": "Erfindungen (ron.films)",
+      "titel": "Wir erfinden die Mikrowelle nach",
+      "dauer": "60,9 s",
+      "ordner": "formate/erfindungen/Audio 14 Mikrowelle",
+      "slot": "18:00",
+      "was_neu": [
+        "Kontrollgruppe zum Frage-Hook von Video 1: Föhn-Einstieg – erster Handgriff ab Bild 1 (Kupferblock fliegt ein, Hufeisen-Magnete werden bei 1,4 s angeschraubt), Name erst im letzten Satz",
+        "Neues Gerät + neue Stufen: Radar-Röhre (Schokoriegel schmilzt, Wasser-Teilchen zappeln und glühen) → Metallkasten (Röntgen: Strahlen prallen an den Wänden ab) → Tür mit Lochblech (Makro + Label „LOCH 1 mm · WELLE 12 cm“) → Drehteller (Motor, Rollenring, Glasteller)",
+        "Erklärt eine Alltagsfrage nebenbei: „Darum dreht sich der Teller“ – Wärmebild der Lasagne erst fleckig (heiß/eiskalt), mit Drehteller gleichmäßig; heiße Punkte als Glühpunkte im Garraum",
+        "Neuer Payoff-Ort: Büroküche in der Mittagspause (Fliesenspiegel, Kaffeemaschine, Tassen, Pflanze, Spüle, Kühlschrank), PLING bei 57,5 s mit Tür, die aufspringt",
+        "Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels; keine Whooshes"
+      ],
+      "pruefung": [
+        "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (3,5 / 13 / 24 / 33,5 / 44 / 52 / 56 s) 0 Verdachtsbilder",
+        "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Schmelz-Moment bei 10–11 s zu nah (nur Schokofläche), Röhre bei 26 s und 37–41 s oben abgeschnitten, Bedienteil im Payoff/Heldenshot rechts angeschnitten → Kamera korrigiert, 8–16 s, 24–61 s neu gerendert",
+        "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Handgriff ab Bild 1, Magnete bei 0,6–1,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,4 LUFS, Spitze −3,6 dBFS; musikpegel.py: Musik −27,5 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,8 dB (Regel ≥ 10 dB); Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 64,6 MB"
+      ],
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-08-erfindungen-mikrowelle.mp4",
+      "upload": {
+        "text": "Wir erfinden die Mikrowelle nach 🍕 – vom Radar-Zufall mit dem Schokoriegel bis zum Drehteller. Wusstest du, warum der Teller sich dreht? 👇 #mikrowelle #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
+        "youtube_titel": "Wir erfinden die Mikrowelle nach – darum dreht sich der Teller 🍕 #shorts",
+        "tiktok_titel": "Wir erfinden die Mikrowelle nach",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-mikrowelle.mp4"
+      }
     }
   ]
 }
