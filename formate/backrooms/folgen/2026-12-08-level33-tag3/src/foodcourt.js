@@ -127,7 +127,6 @@ export function buildFoodcourt(M) {
   for (const [x, z] of [[-4.1, 3.2], [4.1, 3.2], [-4.1, 9.0], [4.1, 9.0]]) { G.add(wbox(0.6, CEIL, 0.6, M.stucco, x, CEIL / 2, z, 1.5)); G.add(box(0.64, 0.12, 0.64, skirt, x, 0.06, z)); }
   // Pflanzen-Kübel + Mülleimer-Stationen an den Wänden
   const plant = (x, z) => { G.add(box(0.6, 0.55, 0.6, M.pot, x, 0.275, z)); for (let i = 0; i < 7; i++) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.22 + R() * 0.1, 10, 8), M.plant); l.position.set(x + (R() - 0.5) * 0.35, 0.75 + R() * 0.55, z + (R() - 0.5) * 0.35); l.scale.y = 1.5; l.castShadow = true; G.add(l); } };
-  plant(-7.4, 10.3); plant(7.4, 10.3); plant(-7.4, -3.6); plant(7.4, 6.2);
   for (const [x, z, ry] of [[-7.6, 3.2, Math.PI / 2], [7.6, -0.6, -Math.PI / 2]]) { const b = box(0.8, 1.1, 0.5, M.dwood, x, 0.55, z, ry); G.add(b); G.add(box(0.5, 0.06, 0.02, M.black, x + Math.sin(ry) * 0.26, 0.9, z + Math.cos(ry) * 0.26, ry)); }
   // Linke Wand: geschlossene Läden mit Rollgittern + Leuchtschilder
   for (const [z, name, col] of [[-1.2, 'KEBAP', '#ff8a3a'], [5.6, 'SUSHI', '#7ad8ff']]) {
@@ -219,7 +218,7 @@ export function buildFoodcourt(M) {
   G.add(box(CX1 - CX0, 0.02, CZ1 - CZ0, M.frost, (CX0 + CX1) / 2, 2.99, (CZ0 + CZ1) / 2));
   const cpanel = box(1.4, 0.03, 0.4, M.ice, (CX0 + CX1) / 2, 2.98, (CZ0 + CZ1) / 2); G.add(cpanel); U.coldLight = [(CX0 + CX1) / 2, 2.6, (CZ0 + CZ1) / 2]; lamps.push([(CX0 + CX1) / 2, 2.6, (CZ0 + CZ1) / 2, 'ice'], [CX0 + 0.8, 2.6, 1.0, 'ice'], [CX0 + 0.8, 2.6, 3.4, 'ice']);
   // Streifenvorhang innen
-  for (let i = 0; i < 9; i++) { const s = box(0.004, 2.0, 0.11, new THREE.MeshPhysicalMaterial({ color: 0xcfe6f0, transparent: true, opacity: 0.25, roughness: 0.15 }), CX0 + 0.12, 1.2, 1.5 + i * 0.12); s.castShadow = false; s.visible = false; G.add(s); }
+  for (let i = 0; i < 9; i++) { const s = box(0.004, 2.0, 0.11, new THREE.MeshPhysicalMaterial({ color: 0xcfe6f0, transparent: true, opacity: 0.25, roughness: 0.15 }), CX0 + 0.12, 1.2, 1.5 + i * 0.12); s.castShadow = false; G.add(s); }
   // Kühlraum-Tür (Scharnier bei z=1.45, öffnet nach außen in die Halle)
   const ch = new THREE.Group(); ch.position.set(XW + 0.0, 0, 1.45);
   const cd = wbox(0.12, 2.15, 1.08, M.steel, 0, 1.08, 0.55, 0.8); ch.add(cd); ch.add(box(0.06, 0.06, 0.4, M.black, -0.1, 1.1, 0.9));
@@ -231,7 +230,7 @@ export function buildFoodcourt(M) {
   new GLTFLoader().load('./assets/models/vintage_radio_transceiver/vintage_radio_transceiver_1k.gltf', g => { g.scene.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } }); g.scene.scale.setScalar(0.9); U.radio.add(g.scene); U.radioReady = true; });
   const led = new THREE.Mesh(new THREE.SphereGeometry(0.012, 8, 6), emis(0x40ff60, 4)); led.position.set(0.05, 0.08, 0.1); U.radio.add(led); U.radioLed = led;
   // Gabel (fällt)
-  U.fork = new THREE.Group(); U.fork.add(box(0.012, 0.004, 0.16, M.steel, 0, 0, 0)); for (let i = -1; i <= 1; i++) U.fork.add(box(0.003, 0.003, 0.05, M.steel, i * 0.005, 0, 0.1)); G.add(U.fork);
+  U.fork = new THREE.Group(); U.fork.scale.setScalar(1.4); U.fork.add(box(0.012, 0.004, 0.16, M.steel, 0, 0, 0)); for (let i = -1; i <= 1; i++) U.fork.add(box(0.003, 0.003, 0.05, M.steel, i * 0.005, 0, 0.1)); G.add(U.fork);
 
   // ---------- Mall-Gang vor dem Eingang ----------
   const GZ1 = 19;

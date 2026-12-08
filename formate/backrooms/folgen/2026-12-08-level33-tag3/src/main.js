@@ -4,6 +4,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { EffectComposer, RenderPass, EffectPass, BloomEffect, ToneMappingEffect, ToneMappingMode, VignetteEffect, BrightnessContrastEffect, HueSaturationEffect, SMAAEffect } from 'postprocessing';
 import { N8AOPostPass } from 'n8ao';
 import { materials, buildFoodcourt } from './foodcourt.js';
+import { addDeko } from './deko.js';
 import { loadExplorer, createExplorer, pose } from './explorer.js';
 import { loadMannequin, createMannequin, poseMannequin } from './mannequin.js';
 import { texturesReady } from './tex.js';
@@ -23,7 +24,7 @@ scene.fog = new THREE.FogExp2(0x0c1014, 0.03);
 const camera = new THREE.PerspectiveCamera(45, W / H, 0.07, 70);
 
 const M = materials();
-const fc = buildFoodcourt(M); scene.add(fc);
+const fc = buildFoodcourt(M); scene.add(fc); addDeko(fc, M, fc.userData, fc.userData.lamps);
 await Promise.all([loadExplorer(), loadMannequin()]);
 const crew = { du: createExplorer({ id: '01' }), gruen: createExplorer({ id: '04', tape: 0x2fb84a }) };
 for (const k in crew) scene.add(crew[k]);

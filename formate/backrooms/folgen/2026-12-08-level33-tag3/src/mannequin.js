@@ -8,7 +8,7 @@ export async function loadMannequin() {
   const g = await new GLTFLoader().loadAsync('./assets/eric.glb'); base = g.scene;
   let nor = null; base.traverse(o => { if (o.isMesh && o.material.normalMap) nor = o.material.normalMap; });
   // Lack-Weiß mit leichtem Elfenbein, glänzend; Normal-Map nur schwach (Stoff-Falten wie gegossen)
-  MAT = new THREE.MeshPhysicalMaterial({ color: 0xe9e4da, roughness: 0.32, metalness: 0, clearcoat: 0.7, clearcoatRoughness: 0.25, normalMap: nor, normalScale: new THREE.Vector2(0.35, 0.35), envMapIntensity: 0.6 });
+  MAT = new THREE.MeshPhysicalMaterial({ color: 0xcdc8be, roughness: 0.38, metalness: 0, clearcoat: 0.7, clearcoatRoughness: 0.25, normalMap: nor, normalScale: new THREE.Vector2(0.35, 0.35), envMapIntensity: 0.6 });
 }
 const _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _pq = new THREE.Quaternion(), _ax = new THREE.Vector3();
 const B = { hip: 'hip_02', sp1: 'spine_01_03', sp2: 'spine_02_04', sp3: 'spine_03_05', neck: 'neck_06', head: 'head_07', shL: 'shoulder_l_023', uaL: 'upperarm_l_024', laL: 'lowerarm_l_025', hL: 'hand_l_026', shR: 'shoulder_r_048', uaR: 'upperarm_r_049', laR: 'lowerarm_r_050', hR: 'hand_r_051', ulL: 'upperleg_l_074', llL: 'lowerleg_l_075', fL: 'foot_l_076', ulR: 'upperleg_r_081', llR: 'lowerleg_r_082', fR: 'foot_r_083' };

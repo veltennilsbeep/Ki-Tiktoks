@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 out, a, b, st = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
 ims = []
 for n in range(a, b, st):
-    f = f'out/frames/{n:05d}.jpg'
+    f = f'{os.environ.get('FR','out/frames')}/{n:05d}.jpg'
     if not os.path.exists(f): continue
     im = Image.open(f).convert('RGBA'); c = f'out/cap/{n:05d}.png'
     if os.path.exists(c): im.alpha_composite(Image.open(c))

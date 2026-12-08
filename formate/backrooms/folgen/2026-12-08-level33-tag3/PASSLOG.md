@@ -15,3 +15,8 @@
 ## Durchgang 2 – finale 1080er-Frames + Overlay (Kontaktblätter alle 0,3 s)
 - Schrift im Bild angeschnitten (Nils: Text immer komplett lesbar): Regel-Tafel in 4 Einstellungen halb im Bild (Grüner dreht sich um, Schwingtüren, Köche kommen raus, Grüner rennt), KÜHLRAUM-Schild in 3 Einstellungen oben abgeschnitten → 7 Kameras neu, 234 Frames neu gerendert.
 - B-Einstellung (Kühlraumtür von der Halle) zu dunkel/eng → weiter, Schild ganz im Bild.
+
+## v2 – Standbild-Stil + aufgewertete Welt (Nils 08.12. abends: Bewegungen wirken unnatürlich, Welt „nicht geflasht“)
+- Figuren frieren pro Einstellung ein (Moment `tf`), nur Kamera und Welt bewegen sich (Dampf, Neon-Flackern, Bodennebel, Funk-LED). Feste Kamerafahrten ×1,8, Verfolger-Einstellungen mit Push-in, Topf mitten im Fall eingefroren.
+- Welt (`src/deko.js`): Fliesen-Sockel + Farbband rundum, Hängelampen mit Lichtkegeln über allen 16 Tischen (warme Lichtinseln), gestreifte Markisen, Metro-Fliesen hinter den Theken, Leuchtwerbung an den Säulen, Servietten/Ketchup/Senf auf den Tischen, Rutschgefahr-Aufsteller, Tablett-Rückgabe, echte Pflanzen + Mülleimer (Poly Haven), Küche mit Metro-Fliesen und Kellen, Kühlraum mit Streifenvorhang, Eiszapfen, Bodennebel; Puppenlack matter, Kühlraum-Licht weniger neon.
+- Prüfung: Standbilder in 4 Runden (Hook neu komponiert, Lampenschirm vor der Linse, Regel-Tafel in 3 Einstellungen angeschnitten, Köche überbelichtet, Topf-Einstellung zu nah) → behoben; finale 1080er-Frames als Kontaktblätter (alle 0,2–0,3 s), 158 Frames nachgerendert. Keine Schwarzbilder, Ton unverändert (−14,6 LUFS, Musik 13,8 dB unter der Stimme). 82 MB.
