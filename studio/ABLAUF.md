@@ -95,7 +95,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 ## D) Dashboard aktualisieren
 1. Repo pullen, `studio/tage/<datum>/*.json` zusammenführen: `{"datum","stand":"HH:MM – <Lauf>","zusammenfassung","kanaele":[…aus analyse.json],"videos":[…aus allen Format-Dateien]}`.
 2. Artifact lesen → aktuelle Version. Veröffentlichen aus Dateien (`Artifact` bzw. `publish_files`) mit `mode: "patch"`, `base_version`, Dateien `daten.json` und neue `vorschau/<id>.mp4`; Vorschauen älter als 3 Tage über `remove` löschen. Bei Konflikt: Version neu holen, `daten.json` neu bauen, erneut senden.
-3. `index.html` nie ändern, außer Nils will es (letzte Änderung 07.12.: Format-Leiste oben, ein Block pro Format, Slot 10:00/18:00 auf jeder Karte, Erledigtes eingeklappt). Die Seite gruppiert nach dem Teil von `format` vor „ (“ – also `format` immer wie bisher schreiben (z. B. „Meine Schule (Ronblox)“), und `slot` setzen.
+3. `index.html` nie ändern, außer Nils will es (Änderung 08.12. abends auf Nils' Wunsch: eingeplante Videos des Tages (`id` beginnt mit `datum`) stehen groß mit Player oben, ältere eingeklappt mit eigenem Player statt Link – vorher konnte man eingeplante Videos nicht ansehen; vorige Änderung 07.12.: Format-Leiste oben, ein Block pro Format, Slot 10:00/18:00 auf jeder Karte, Erledigtes eingeklappt). Die Seite gruppiert nach dem Teil von `format` vor „ (“ – also `format` immer wie bisher schreiben (z. B. „Meine Schule (Ronblox)“), und `slot` setzen.
 
 ## E) Wenn Nils im Chat über ein Video spricht
 Nils kopiert auf dem Dashboard „Nils Studio – Video <id> (…): “ in einen Chat und sagt, was anders sein soll – oder beschreibt das Video frei.
