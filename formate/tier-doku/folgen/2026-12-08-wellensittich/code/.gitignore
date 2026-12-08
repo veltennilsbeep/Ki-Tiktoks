@@ -1,0 +1,4 @@
+stills/
+*.log
+seg/
+seg_prev/
