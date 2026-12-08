@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-08",
- "stand": "07:16 – Produktion Erfindungen (Video 1)",
+ "stand": "07:40 – Produktion Meine Schule (Video 1)",
  "zusammenfassung": "Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
  "kanaele": [
   {
@@ -110,6 +110,36 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-08-ronblox-meine-schule-monsterschule",
+   "format": "Meine Schule (Ronblox)",
+   "titel": "Ich bin der einzige Mensch an einer Monsterschule.",
+   "dauer": "63 s",
+   "was_neu": [
+    "Neues Schulkonzept „Bewohner“ + Bauart B4 Perspektivwechsel (laut Plan): Ich bin der einzige Mensch, Pappe-Hörner, für die Monster sind Menschen das Gruseligste – kein Ort, keine Regel, kein Verschwinden, keine Backstory-Erzählung",
+    "Zwei echte Beziehungen nach Tauben-Machart: Außenseiter Tilo (Werwolf, haart überall) klebt mir die Hörner mit Kaugummi fest und stellt sich knurrend vor mich; die Bedrohung (schnüffelnder Vampir-Lehrer Fangmann) kippt zum Verbündeten – er ist selbst Mensch, versteckt sich seit 30 Jahren und hat mich gesucht",
+    "Smarter Switch-up statt Zufall: Elternabend dreht die Rollen um (Monster schreien vor Mama und Papa), Pointe greift einen gepflanzten Hinweis auf (Mama schenkt Tilo eine Bürste)",
+    "Figuren mit mehr Details (dein Feedback): gelber Zip-Hoodie mit Rucksack, Cargo, Sneaker mit pinker Sohle; Tilo im schwarzen Mond-Hoodie mit Silberkette, roten Sneakern, Fell, Ohren; Fangmann mit Umhang (rot gefüttert), Stehkragen, Brosche; Mumie, Zombie mit Narbe, Kyklop, Teufelchen mit echten Hörnern, Frankenstein mit Schrauben, Geist; Monster-Eltern",
+    "Neue Orte voll gebaut: Monsterschule (weiß, bunte Schrift, lila Fahnen, Kürbisse, Fledermaus-Girlande, Stadt rundum), Klassenzimmer mit Rollos (wegen Vampiren), Tafel „GEFAHR: MENSCH!“, Flur mit Spinden, Regen auf dem Schulhof, Abendlicht, Esszimmer",
+    "Kürzer als Tauben (63 s statt 68 s, 226 Wörter), fünf Musikwechsel: numbers → fallen_down → numbers (Klasse schreit) → fallen_down → cry (Ich bin auch einer) → numbers; jeder Abschnitt ≥ 12,1 dB unter der Stimme"
+   ],
+   "pruefung": [
+    "Durchgang 1: 53 Einstellungen in 4 Runden als Kontaktblatt; ~25 Kamera-/Bau-Fehler behoben (Rasen schimmerte durch den Klassenboden, Hörner im Haar versteckt, Kameras in Armen/Köpfen/Rücken, Fangmann nur von hinten, Hook-Startbild in einem Haus) und betroffene Bilder neu gerendert",
+    "Durchgang 2: MP4-Kontaktblatt 1 Bild/s; flimmer.py erst 4 Ausreißer (Geist/Regentropfen vor der Linse) → behoben, dann 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 12,1–13,4 dB unter der Stimme; check_cut.py bestanden; Ende 0,26 s nach dem letzten Wort; 62,5 s, 65 MB",
+    "Bekannt: Schriftzug in der ersten Totale am Rand leicht angeschnitten; Plastik-Zähne in der Nahaufnahme nicht super lesbar; „Cry“ läuft ~9 s (YouTube-Risiko wie bei Tauben)"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
+   "upload": {
+    "text": "Ich bin der einzige Mensch an einer Monsterschule … und keiner darf es wissen. 🧛‍♂️🐺 Hättet ihr Herrn Fangmann durchschaut? #roblox #robloxstory #meineschule #monster #storytime #fyp",
+    "youtube_titel": "Ich bin der einzige Mensch an einer Monsterschule 🧛 #roblox #shorts",
+    "tiktok_titel": "Einziger Mensch an der Monsterschule",
+    "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4"
+   },
+   "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule"
+  },
   {
    "id": "2026-12-07-ronblox-meine-schule-leuchtturm",
    "format": "Meine Schule (Ronblox)",
