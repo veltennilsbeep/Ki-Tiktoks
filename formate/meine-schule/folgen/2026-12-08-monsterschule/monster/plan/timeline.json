@@ -1,0 +1,1438 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Ich bin der einzige Mensch an einer Monsterschule.",
+"start": 0.073,
+"end": 2.319,
+"words": [
+{
+"w": "Ich",
+"start": 0.073,
+"end": 0.262
+},
+{
+"w": "bin",
+"start": 0.262,
+"end": 0.433
+},
+{
+"w": "der",
+"start": 0.433,
+"end": 0.566
+},
+{
+"w": "einzige",
+"start": 0.566,
+"end": 1.025
+},
+{
+"w": "Mensch",
+"start": 1.025,
+"end": 1.233
+},
+{
+"w": "an",
+"start": 1.233,
+"end": 1.386
+},
+{
+"w": "einer",
+"start": 1.386,
+"end": 1.655
+},
+{
+"w": "Monsterschule.",
+"start": 1.655,
+"end": 2.319
+}
+]
+},
+{
+"text": "Und keiner darf es wissen.",
+"start": 2.349,
+"end": 3.496,
+"words": [
+{
+"w": "Und",
+"start": 2.349,
+"end": 2.538
+},
+{
+"w": "keiner",
+"start": 2.538,
+"end": 2.884
+},
+{
+"w": "darf",
+"start": 2.884,
+"end": 3.075
+},
+{
+"w": "es",
+"start": 3.075,
+"end": 3.29
+},
+{
+"w": "wissen.",
+"start": 3.29,
+"end": 3.496
+}
+]
+},
+{
+"text": "Meine Hörner sind aus Pappe.",
+"start": 3.526,
+"end": 4.48,
+"words": [
+{
+"w": "Meine",
+"start": 3.526,
+"end": 3.717
+},
+{
+"w": "Hörner",
+"start": 3.717,
+"end": 3.908
+},
+{
+"w": "sind",
+"start": 3.908,
+"end": 4.098
+},
+{
+"w": "aus",
+"start": 4.098,
+"end": 4.289
+},
+{
+"w": "Pappe.",
+"start": 4.289,
+"end": 4.48
+}
+]
+},
+{
+"text": "Und wenn die Sonne scheint, tu ich so, als würde sie brennen.",
+"start": 4.5,
+"end": 7.344,
+"words": [
+{
+"w": "Und",
+"start": 4.5,
+"end": 4.666
+},
+{
+"w": "wenn",
+"start": 4.666,
+"end": 4.83
+},
+{
+"w": "die",
+"start": 4.83,
+"end": 4.986
+},
+{
+"w": "Sonne",
+"start": 4.986,
+"end": 5.349
+},
+{
+"w": "scheint,",
+"start": 5.349,
+"end": 5.748
+},
+{
+"w": "tu",
+"start": 5.748,
+"end": 5.925
+},
+{
+"w": "ich",
+"start": 5.925,
+"end": 6.103
+},
+{
+"w": "so,",
+"start": 6.103,
+"end": 6.28
+},
+{
+"w": "als",
+"start": 6.28,
+"end": 6.472
+},
+{
+"w": "würde",
+"start": 6.472,
+"end": 6.813
+},
+{
+"w": "sie",
+"start": 6.813,
+"end": 6.971
+},
+{
+"w": "brennen.",
+"start": 6.971,
+"end": 7.344
+}
+]
+},
+{
+"text": "Denn hier lernt man in der ersten Stunde:",
+"start": 7.374,
+"end": 9.145,
+"words": [
+{
+"w": "Denn",
+"start": 7.374,
+"end": 7.578
+},
+{
+"w": "hier",
+"start": 7.578,
+"end": 7.751
+},
+{
+"w": "lernt",
+"start": 7.751,
+"end": 7.986
+},
+{
+"w": "man",
+"start": 7.986,
+"end": 8.129
+},
+{
+"w": "in",
+"start": 8.129,
+"end": 8.272
+},
+{
+"w": "der",
+"start": 8.272,
+"end": 8.415
+},
+{
+"w": "ersten",
+"start": 8.415,
+"end": 8.793
+},
+{
+"w": "Stunde:",
+"start": 8.793,
+"end": 9.145
+}
+]
+},
+{
+"text": "Menschen sind das Gruseligste, was es gibt.",
+"start": 9.145,
+"end": 11.335,
+"words": [
+{
+"w": "Menschen",
+"start": 9.145,
+"end": 9.63
+},
+{
+"w": "sind",
+"start": 9.63,
+"end": 9.863
+},
+{
+"w": "das",
+"start": 9.863,
+"end": 10.079
+},
+{
+"w": "Gruseligste,",
+"start": 10.079,
+"end": 10.86
+},
+{
+"w": "was",
+"start": 10.86,
+"end": 11.026
+},
+{
+"w": "es",
+"start": 11.026,
+"end": 11.185
+},
+{
+"w": "gibt.",
+"start": 11.185,
+"end": 11.335
+}
+]
+},
+{
+"text": "Nur unser Lehrer, Herr Fangmann, ein Vampir, schnüffelt jeden Tag an jedem Tisch.",
+"start": 11.335,
+"end": 15.786,
+"words": [
+{
+"w": "Nur",
+"start": 11.335,
+"end": 11.586
+},
+{
+"w": "unser",
+"start": 11.586,
+"end": 11.958
+},
+{
+"w": "Lehrer,",
+"start": 11.958,
+"end": 12.442
+},
+{
+"w": "Herr",
+"start": 12.442,
+"end": 12.64
+},
+{
+"w": "Fangmann,",
+"start": 12.64,
+"end": 13.159
+},
+{
+"w": "ein",
+"start": 13.159,
+"end": 13.326
+},
+{
+"w": "Vampir,",
+"start": 13.326,
+"end": 13.841
+},
+{
+"w": "schnüffelt",
+"start": 13.841,
+"end": 14.27
+},
+{
+"w": "jeden",
+"start": 14.27,
+"end": 14.736
+},
+{
+"w": "Tag",
+"start": 14.736,
+"end": 14.96
+},
+{
+"w": "an",
+"start": 14.96,
+"end": 15.147
+},
+{
+"w": "jedem",
+"start": 15.147,
+"end": 15.569
+},
+{
+"w": "Tisch.",
+"start": 15.569,
+"end": 15.786
+}
+]
+},
+{
+"text": "Und jeden Tag kommt er meinem näher.",
+"start": 15.816,
+"end": 17.535,
+"words": [
+{
+"w": "Und",
+"start": 15.816,
+"end": 16.001
+},
+{
+"w": "jeden",
+"start": 16.001,
+"end": 16.355
+},
+{
+"w": "Tag",
+"start": 16.355,
+"end": 16.545
+},
+{
+"w": "kommt",
+"start": 16.545,
+"end": 16.722
+},
+{
+"w": "er",
+"start": 16.722,
+"end": 16.881
+},
+{
+"w": "meinem",
+"start": 16.881,
+"end": 17.222
+},
+{
+"w": "näher.",
+"start": 17.222,
+"end": 17.535
+}
+]
+},
+{
+"text": "Dann kam der Regen.",
+"start": 17.565,
+"end": 18.577,
+"words": [
+{
+"w": "Dann",
+"start": 17.565,
+"end": 17.83
+},
+{
+"w": "kam",
+"start": 17.83,
+"end": 18.041
+},
+{
+"w": "der",
+"start": 18.041,
+"end": 18.215
+},
+{
+"w": "Regen.",
+"start": 18.215,
+"end": 18.577
+}
+]
+},
+{
+"text": "Meine Hörner wurden weich.",
+"start": 18.607,
+"end": 19.811,
+"words": [
+{
+"w": "Meine",
+"start": 18.607,
+"end": 18.933
+},
+{
+"w": "Hörner",
+"start": 18.933,
+"end": 19.244
+},
+{
+"w": "wurden",
+"start": 19.244,
+"end": 19.561
+},
+{
+"w": "weich.",
+"start": 19.561,
+"end": 19.811
+}
+]
+},
+{
+"text": "Und einer hat es gesehen:",
+"start": 19.841,
+"end": 20.895,
+"words": [
+{
+"w": "Und",
+"start": 19.841,
+"end": 19.996
+},
+{
+"w": "einer",
+"start": 19.996,
+"end": 20.255
+},
+{
+"w": "hat",
+"start": 20.255,
+"end": 20.394
+},
+{
+"w": "es",
+"start": 20.394,
+"end": 20.557
+},
+{
+"w": "gesehen:",
+"start": 20.557,
+"end": 20.895
+}
+]
+},
+{
+"text": "Tilo.",
+"start": 20.925,
+"end": 21.291,
+"words": [
+{
+"w": "Tilo.",
+"start": 20.925,
+"end": 21.291
+}
+]
+},
+{
+"text": "Der Werwolf.",
+"start": 21.321,
+"end": 22.104,
+"words": [
+{
+"w": "Der",
+"start": 21.321,
+"end": 21.565
+},
+{
+"w": "Werwolf.",
+"start": 21.565,
+"end": 22.104
+}
+]
+},
+{
+"text": "Neben dem sitzt keiner, weil er überall haart.",
+"start": 22.134,
+"end": 24.38,
+"words": [
+{
+"w": "Neben",
+"start": 22.134,
+"end": 22.488
+},
+{
+"w": "dem",
+"start": 22.488,
+"end": 22.676
+},
+{
+"w": "sitzt",
+"start": 22.676,
+"end": 22.936
+},
+{
+"w": "keiner,",
+"start": 22.936,
+"end": 23.343
+},
+{
+"w": "weil",
+"start": 23.343,
+"end": 23.531
+},
+{
+"w": "er",
+"start": 23.531,
+"end": 23.737
+},
+{
+"w": "überall",
+"start": 23.737,
+"end": 24.21
+},
+{
+"w": "haart.",
+"start": 24.21,
+"end": 24.38
+}
+]
+},
+{
+"text": "Ich dachte, jetzt ist alles vorbei.",
+"start": 24.38,
+"end": 26.36,
+"words": [
+{
+"w": "Ich",
+"start": 24.38,
+"end": 24.637
+},
+{
+"w": "dachte,",
+"start": 24.637,
+"end": 25.14
+},
+{
+"w": "jetzt",
+"start": 25.14,
+"end": 25.404
+},
+{
+"w": "ist",
+"start": 25.404,
+"end": 25.592
+},
+{
+"w": "alles",
+"start": 25.592,
+"end": 25.927
+},
+{
+"w": "vorbei.",
+"start": 25.927,
+"end": 26.36
+}
+]
+},
+{
+"text": "Aber Tilo hat mir die Hörner wieder festgeklebt.",
+"start": 26.58,
+"end": 28.42,
+"words": [
+{
+"w": "Aber",
+"start": 26.58,
+"end": 26.813
+},
+{
+"w": "Tilo",
+"start": 26.813,
+"end": 27.093
+},
+{
+"w": "hat",
+"start": 27.093,
+"end": 27.208
+},
+{
+"w": "mir",
+"start": 27.208,
+"end": 27.323
+},
+{
+"w": "die",
+"start": 27.323,
+"end": 27.438
+},
+{
+"w": "Hörner",
+"start": 27.438,
+"end": 27.718
+},
+{
+"w": "wieder",
+"start": 27.718,
+"end": 27.965
+},
+{
+"w": "festgeklebt.",
+"start": 27.965,
+"end": 28.42
+}
+]
+},
+{
+"text": "Mit Kaugummi.",
+"start": 28.585,
+"end": 29.113,
+"words": [
+{
+"w": "Mit",
+"start": 28.585,
+"end": 28.732
+},
+{
+"w": "Kaugummi.",
+"start": 28.732,
+"end": 29.113
+}
+]
+},
+{
+"text": "Und keinem was gesagt.",
+"start": 29.265,
+"end": 30.218,
+"words": [
+{
+"w": "Und",
+"start": 29.265,
+"end": 29.44
+},
+{
+"w": "keinem",
+"start": 29.44,
+"end": 29.728
+},
+{
+"w": "was",
+"start": 29.728,
+"end": 29.871
+},
+{
+"w": "gesagt.",
+"start": 29.871,
+"end": 30.218
+}
+]
+},
+{
+"text": "Seitdem sitze ich neben ihm.",
+"start": 30.49,
+"end": 31.597,
+"words": [
+{
+"w": "Seitdem",
+"start": 30.49,
+"end": 30.835
+},
+{
+"w": "sitze",
+"start": 30.835,
+"end": 31.093
+},
+{
+"w": "ich",
+"start": 31.093,
+"end": 31.207
+},
+{
+"w": "neben",
+"start": 31.207,
+"end": 31.45
+},
+{
+"w": "ihm.",
+"start": 31.45,
+"end": 31.597
+}
+]
+},
+{
+"text": "Dann hing ein Zettel an der Tür:",
+"start": 31.627,
+"end": 33.021,
+"words": [
+{
+"w": "Dann",
+"start": 31.627,
+"end": 31.844
+},
+{
+"w": "hing",
+"start": 31.844,
+"end": 32.022
+},
+{
+"w": "ein",
+"start": 32.022,
+"end": 32.182
+},
+{
+"w": "Zettel",
+"start": 32.182,
+"end": 32.52
+},
+{
+"w": "an",
+"start": 32.52,
+"end": 32.662
+},
+{
+"w": "der",
+"start": 32.662,
+"end": 32.822
+},
+{
+"w": "Tür:",
+"start": 32.822,
+"end": 33.021
+}
+]
+},
+{
+"text": "Elternabend.",
+"start": 33.051,
+"end": 33.831,
+"words": [
+{
+"w": "Elternabend.",
+"start": 33.051,
+"end": 33.831
+}
+]
+},
+{
+"text": "Alle Eltern müssen kommen.",
+"start": 33.861,
+"end": 34.967,
+"words": [
+{
+"w": "Alle",
+"start": 33.861,
+"end": 34.14
+},
+{
+"w": "Eltern",
+"start": 34.14,
+"end": 34.46
+},
+{
+"w": "müssen",
+"start": 34.46,
+"end": 34.708
+},
+{
+"w": "kommen.",
+"start": 34.708,
+"end": 34.967
+}
+]
+},
+{
+"text": "Meine Eltern haben keine Hörner.",
+"start": 34.997,
+"end": 36.565,
+"words": [
+{
+"w": "Meine",
+"start": 34.997,
+"end": 35.305
+},
+{
+"w": "Eltern",
+"start": 35.305,
+"end": 35.644
+},
+{
+"w": "haben",
+"start": 35.644,
+"end": 35.946
+},
+{
+"w": "keine",
+"start": 35.946,
+"end": 36.248
+},
+{
+"w": "Hörner.",
+"start": 36.248,
+"end": 36.565
+}
+]
+},
+{
+"text": "Am Abend ging die Tür auf.",
+"start": 36.595,
+"end": 37.882,
+"words": [
+{
+"w": "Am",
+"start": 36.595,
+"end": 36.779
+},
+{
+"w": "Abend",
+"start": 36.779,
+"end": 37.145
+},
+{
+"w": "ging",
+"start": 37.145,
+"end": 37.291
+},
+{
+"w": "die",
+"start": 37.291,
+"end": 37.438
+},
+{
+"w": "Tür",
+"start": 37.438,
+"end": 37.675
+},
+{
+"w": "auf.",
+"start": 37.675,
+"end": 37.882
+}
+]
+},
+{
+"text": "Mama und Papa kamen rein.",
+"start": 37.912,
+"end": 39.121,
+"words": [
+{
+"w": "Mama",
+"start": 37.912,
+"end": 38.218
+},
+{
+"w": "und",
+"start": 38.218,
+"end": 38.366
+},
+{
+"w": "Papa",
+"start": 38.366,
+"end": 38.645
+},
+{
+"w": "kamen",
+"start": 38.645,
+"end": 38.923
+},
+{
+"w": "rein.",
+"start": 38.923,
+"end": 39.121
+}
+]
+},
+{
+"text": "Und winkten.",
+"start": 39.151,
+"end": 39.58,
+"words": [
+{
+"w": "Und",
+"start": 39.151,
+"end": 39.355
+},
+{
+"w": "winkten.",
+"start": 39.355,
+"end": 39.58
+}
+]
+},
+{
+"text": "Die ganze Klasse hat geschrien.",
+"start": 39.6,
+"end": 41.148,
+"words": [
+{
+"w": "Die",
+"start": 39.6,
+"end": 39.802
+},
+{
+"w": "ganze",
+"start": 39.802,
+"end": 40.215
+},
+{
+"w": "Klasse",
+"start": 40.215,
+"end": 40.555
+},
+{
+"w": "hat",
+"start": 40.555,
+"end": 40.723
+},
+{
+"w": "geschrien.",
+"start": 40.723,
+"end": 41.148
+}
+]
+},
+{
+"text": "Die Mumie hat sich dreimal extra eingewickelt.",
+"start": 41.178,
+"end": 43.383,
+"words": [
+{
+"w": "Die",
+"start": 41.178,
+"end": 41.333
+},
+{
+"w": "Mumie",
+"start": 41.333,
+"end": 41.685
+},
+{
+"w": "hat",
+"start": 41.685,
+"end": 41.824
+},
+{
+"w": "sich",
+"start": 41.824,
+"end": 42.036
+},
+{
+"w": "dreimal",
+"start": 42.036,
+"end": 42.424
+},
+{
+"w": "extra",
+"start": 42.424,
+"end": 42.775
+},
+{
+"w": "eingewickelt.",
+"start": 42.775,
+"end": 43.383
+}
+]
+},
+{
+"text": "Der Zombie ist unter den Tisch gekrochen.",
+"start": 43.413,
+"end": 45.089,
+"words": [
+{
+"w": "Der",
+"start": 43.413,
+"end": 43.588
+},
+{
+"w": "Zombie",
+"start": 43.588,
+"end": 43.922
+},
+{
+"w": "ist",
+"start": 43.922,
+"end": 44.071
+},
+{
+"w": "unter",
+"start": 44.071,
+"end": 44.332
+},
+{
+"w": "den",
+"start": 44.332,
+"end": 44.481
+},
+{
+"w": "Tisch",
+"start": 44.481,
+"end": 44.667
+},
+{
+"w": "gekrochen.",
+"start": 44.667,
+"end": 45.089
+}
+]
+},
+{
+"text": "Herr Fangmann kam auf mich zu.",
+"start": 45.119,
+"end": 46.515,
+"words": [
+{
+"w": "Herr",
+"start": 45.119,
+"end": 45.317
+},
+{
+"w": "Fangmann",
+"start": 45.317,
+"end": 45.698
+},
+{
+"w": "kam",
+"start": 45.698,
+"end": 45.907
+},
+{
+"w": "auf",
+"start": 45.907,
+"end": 46.103
+},
+{
+"w": "mich",
+"start": 46.103,
+"end": 46.288
+},
+{
+"w": "zu.",
+"start": 46.288,
+"end": 46.515
+}
+]
+},
+{
+"text": "Ganz langsam.",
+"start": 46.545,
+"end": 47.431,
+"words": [
+{
+"w": "Ganz",
+"start": 46.545,
+"end": 46.892
+},
+{
+"w": "langsam.",
+"start": 46.892,
+"end": 47.431
+}
+]
+},
+{
+"text": "Da hat sich Tilo vor mich gestellt.",
+"start": 47.461,
+"end": 49.088,
+"words": [
+{
+"w": "Da",
+"start": 47.461,
+"end": 47.657
+},
+{
+"w": "hat",
+"start": 47.657,
+"end": 47.821
+},
+{
+"w": "sich",
+"start": 47.821,
+"end": 48.02
+},
+{
+"w": "Tilo",
+"start": 48.02,
+"end": 48.382
+},
+{
+"w": "vor",
+"start": 48.382,
+"end": 48.546
+},
+{
+"w": "mich",
+"start": 48.546,
+"end": 48.709
+},
+{
+"w": "gestellt.",
+"start": 48.709,
+"end": 49.088
+}
+]
+},
+{
+"text": "Und geknurrt.",
+"start": 49.118,
+"end": 49.87,
+"words": [
+{
+"w": "Und",
+"start": 49.118,
+"end": 49.412
+},
+{
+"w": "geknurrt.",
+"start": 49.412,
+"end": 49.87
+}
+]
+},
+{
+"text": "Herr Fangmann hat gelächelt.",
+"start": 49.87,
+"end": 51.171,
+"words": [
+{
+"w": "Herr",
+"start": 49.87,
+"end": 50.074
+},
+{
+"w": "Fangmann",
+"start": 50.074,
+"end": 50.463
+},
+{
+"w": "hat",
+"start": 50.463,
+"end": 50.636
+},
+{
+"w": "gelächelt.",
+"start": 50.636,
+"end": 51.171
+}
+]
+},
+{
+"text": "Und seine Zähne rausgenommen.",
+"start": 51.201,
+"end": 52.47,
+"words": [
+{
+"w": "Und",
+"start": 51.201,
+"end": 51.325
+},
+{
+"w": "seine",
+"start": 51.325,
+"end": 51.63
+},
+{
+"w": "Zähne",
+"start": 51.63,
+"end": 51.916
+},
+{
+"w": "rausgenommen.",
+"start": 51.916,
+"end": 52.47
+}
+]
+},
+{
+"text": "Aus Plastik.",
+"start": 52.71,
+"end": 53.135,
+"words": [
+{
+"w": "Aus",
+"start": 52.71,
+"end": 52.87
+},
+{
+"w": "Plastik.",
+"start": 52.87,
+"end": 53.135
+}
+]
+},
+{
+"text": "„Ich bin auch einer.",
+"start": 53.135,
+"end": 54.225,
+"words": [
+{
+"w": "„Ich",
+"start": 53.135,
+"end": 53.387
+},
+{
+"w": "bin",
+"start": 53.387,
+"end": 53.576
+},
+{
+"w": "auch",
+"start": 53.576,
+"end": 53.844
+},
+{
+"w": "einer.",
+"start": 53.844,
+"end": 54.225
+}
+]
+},
+{
+"text": "Seit dreißig Jahren.“",
+"start": 54.44,
+"end": 55.387,
+"words": [
+{
+"w": "Seit",
+"start": 54.44,
+"end": 54.662
+},
+{
+"w": "dreißig",
+"start": 54.662,
+"end": 55.049
+},
+{
+"w": "Jahren.“",
+"start": 55.049,
+"end": 55.387
+}
+]
+},
+{
+"text": "Er hat nicht geschnüffelt, um mich zu verraten.",
+"start": 55.635,
+"end": 57.123,
+"words": [
+{
+"w": "Er",
+"start": 55.635,
+"end": 55.777
+},
+{
+"w": "hat",
+"start": 55.777,
+"end": 55.891
+},
+{
+"w": "nicht",
+"start": 55.891,
+"end": 56.028
+},
+{
+"w": "geschnüffelt,",
+"start": 56.028,
+"end": 56.42
+},
+{
+"w": "um",
+"start": 56.42,
+"end": 56.509
+},
+{
+"w": "mich",
+"start": 56.509,
+"end": 56.623
+},
+{
+"w": "zu",
+"start": 56.623,
+"end": 56.749
+},
+{
+"w": "verraten.",
+"start": 56.749,
+"end": 57.123
+}
+]
+},
+{
+"text": "Er hat mich gesucht.",
+"start": 57.36,
+"end": 58.005,
+"words": [
+{
+"w": "Er",
+"start": 57.36,
+"end": 57.493
+},
+{
+"w": "hat",
+"start": 57.493,
+"end": 57.609
+},
+{
+"w": "mich",
+"start": 57.609,
+"end": 57.758
+},
+{
+"w": "gesucht.",
+"start": 57.758,
+"end": 58.005
+}
+]
+},
+{
+"text": "Und Tilo?",
+"start": 58.005,
+"end": 58.665,
+"words": [
+{
+"w": "Und",
+"start": 58.005,
+"end": 58.227
+},
+{
+"w": "Tilo?",
+"start": 58.227,
+"end": 58.665
+}
+]
+},
+{
+"text": "Der sitzt jetzt jeden Sonntag bei uns am Tisch.",
+"start": 58.665,
+"end": 60.791,
+"words": [
+{
+"w": "Der",
+"start": 58.665,
+"end": 58.863
+},
+{
+"w": "sitzt",
+"start": 58.863,
+"end": 59.107
+},
+{
+"w": "jetzt",
+"start": 59.107,
+"end": 59.314
+},
+{
+"w": "jeden",
+"start": 59.314,
+"end": 59.655
+},
+{
+"w": "Sonntag",
+"start": 59.655,
+"end": 60.07
+},
+{
+"w": "bei",
+"start": 60.07,
+"end": 60.241
+},
+{
+"w": "uns",
+"start": 60.241,
+"end": 60.411
+},
+{
+"w": "am",
+"start": 60.411,
+"end": 60.563
+},
+{
+"w": "Tisch.",
+"start": 60.563,
+"end": 60.791
+}
+]
+},
+{
+"text": "Mama hat ihm eine Bürste geschenkt.",
+"start": 60.821,
+"end": 62.292,
+"words": [
+{
+"w": "Mama",
+"start": 60.821,
+"end": 61.123
+},
+{
+"w": "hat",
+"start": 61.123,
+"end": 61.251
+},
+{
+"w": "ihm",
+"start": 61.251,
+"end": 61.404
+},
+{
+"w": "eine",
+"start": 61.404,
+"end": 61.636
+},
+{
+"w": "Bürste",
+"start": 61.636,
+"end": 61.965
+},
+{
+"w": "geschenkt.",
+"start": 61.965,
+"end": 62.292
+}
+]
+}
+],
+"duration": 62.54
+}

@@ -1,0 +1,23 @@
+knurren.mp3 | kopiert aus formate/meine-schule/Insel/sfx/knurren.mp3
+frying.mp3 | kopiert aus formate/frutiger-aero/Superfest vd5/sfx/frying.mp3
+door_creak.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/door_creak.mp3
+scream_crowd.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/scream_crowd.mp3
+crowd_panic.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/crowd_panic.mp3
+giggle_kid.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/giggle_kid.mp3
+bubble_pop.mp3 | kopiert aus formate/frutiger-aero/Plastikhaus vd3/sfx/bubble_pop.mp3
+donner_fern.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-leuchtturm/sfx/donner_fern.mp3
+glitter.mp3 | kopiert aus formate/frutiger-aero/Superfest vd5/sfx/glitter.mp3
+heartbeat.mp3 | kopiert aus formate/backrooms/folgen/2026-12-06-level33-tag1/audio/sfx/heartbeat.mp3
+glocke.mp3 | kopiert aus formate/meine-schule/Insel/sfx/glocke.mp3
+kratzen.mp3 | kopiert aus formate/tier-doku/folgen/2026-12-06-katze/audio/sfx/kratzen.mp3
+atmen.mp3 | kopiert aus formate/meine-schule/Insel/sfx/atmen.mp3
+klick.mp3 | kopiert aus formate/tier-doku/Videos/04 Kampffisch/audio/sfx/klick.mp3
+gasp_female.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/gasp_female.mp3
+gasp_male.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/gasp_male.mp3
+steps_boots.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-leuchtturm/sfx/steps_boots.mp3
+whoosh_fast.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/whoosh_fast.mp3
+traurige_troete.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/traurige_troete.mp3
+hoch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/hoch_glitzer.mp3
+spannung.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/spannung.mp3
+wunsch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/wunsch_glitzer.mp3
+floor_creak.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/floor_creak.mp3
