@@ -65,6 +65,8 @@ Erster Tag an einer fremden Schule, jeder Fehler ist ein Gag, am Ende rettet aus
 3. **Stimmung wechselt:** lustig · episch · warm/traurig · gruselig. Nie zweimal dieselbe hintereinander, gruselig höchstens jede 4. Folge.
 4. **Backstory ist erlaubt, aber keine Pflicht.** Höchstens jede zweite Folge endet mit einer traurigen Vorgeschichte.
 5. Vor dem Schreiben das Folgen-Log in `formate/meine-schule/LERNLOG.md` lesen, danach ergänzen (Spalten: Folge, Schulkonzept-Typ, Bauart, Stimmung, Backstory ja/nein, Musik).
+6. **Story-Skelett darf sich nicht wiederholen (Nils, 08.12.):** Tauben, Monsterschule und Noten-Geld hatten trotz verschiedener Bauart-Etiketten dasselbe Gerüst: Ich bin Außenseiter → werde gedemütigt/versteckt → ein Ereignis → ich helfe dem Gegenspieler bzw. die Beziehung heilt → warme Pointe mit Rückgriff. Das zählt als **Wiederholung**. Vor dem Schreiben das Skelett der neuen Folge in 5 Stichpunkten aufschreiben und mit den letzten 3 Folgen vergleichen. Es muss sich in mindestens **3 von 5** Punkten unterscheiden: Rolle des Ichs (Außenseiter / Star / Täter / Ermittler / Zuschauer …), Auslöser, Art des Konflikts, Wendepunkt-Mechanik, Ende-Typ (Gag / Cliffhanger / Twist / bittersüß / Mitraten-Frage).
+7. **Nächste Folgen:** zuerst die noch nie gemachten ⭐-Bauarten **B3 rückwärts erzählt** und **B2 Krimi zum Mitraten**, danach B6 Wettkampf. B1 und B4 erst wieder, wenn B2, B3 und B6 dran waren. Nicht jede Folge braucht die „Freundschaft heilt“-Auflösung.
 
 ## 4. Regeln für jede Story
 - **Hook (0–2 s):** Schulkonzept + etwas, das sofort neugierig macht. Konkret und übertrieben, nicht abstrakt.
