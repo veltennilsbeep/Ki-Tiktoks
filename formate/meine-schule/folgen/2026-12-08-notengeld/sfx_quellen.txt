@@ -1,0 +1,21 @@
+giggle_kid.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/giggle_kid.mp3
+bubble_pop.mp3 | kopiert aus formate/frutiger-aero/Plastikhaus vd3/sfx/bubble_pop.mp3
+glitter.mp3 | kopiert aus formate/frutiger-aero/Superfest vd5/sfx/glitter.mp3
+heartbeat.mp3 | kopiert aus formate/backrooms/folgen/2026-12-06-level33-tag1/audio/sfx/heartbeat.mp3
+glocke.mp3 | kopiert aus formate/meine-schule/Insel/sfx/glocke.mp3
+klick.mp3 | kopiert aus formate/tier-doku/Videos/04 Kampffisch/audio/sfx/klick.mp3
+gasp_female.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/gasp_female.mp3
+gasp_male.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/gasp_male.mp3
+whoosh_fast.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/whoosh_fast.mp3
+hoch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/hoch_glitzer.mp3
+spannung.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/spannung.mp3
+strom_knall.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-leuchtturm/sfx/ (Mixkit 2599 Heavy electric shockwave impact)
+platsch.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-leuchtturm/sfx/ (Mixkit 1198 Sea water splash)
+lachen.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/ (Mixkit 429 Laughing teenagers)
+party_jubel.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/ (Mixkit 531 Birthday crowd party cheer)
+fail_klavier.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/ (Mixkit 473 Cartoon failure piano)
+kaching.mp3 | kopiert aus shared/sound-effects/kaching.mp3
+money_bag.mp3 | kopiert aus shared/sound-effects/money_bag.mp3
+register_ding.mp3 | kopiert aus shared/sound-effects/register_ding.mp3
+jackpot.mp3 | kopiert aus shared/sound-effects/tsunami/mixkit_1991.mp3 (Mixkit 1991 Casino jackpot alarm and coins)
+pop_klick.mp3 | kopiert aus shared/sound-effects/tsunami/mixkit_2364.mp3 (Mixkit 2364 Hard pop click)

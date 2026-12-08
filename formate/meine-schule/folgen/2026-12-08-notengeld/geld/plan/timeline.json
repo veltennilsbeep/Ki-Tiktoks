@@ -1,0 +1,1501 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "An meiner Schule kriegst du für jede Note Geld.",
+"start": 0.073,
+"end": 2.355,
+"words": [
+{
+"w": "An",
+"start": 0.073,
+"end": 0.255
+},
+{
+"w": "meiner",
+"start": 0.255,
+"end": 0.565
+},
+{
+"w": "Schule",
+"start": 0.565,
+"end": 0.894
+},
+{
+"w": "kriegst",
+"start": 0.894,
+"end": 1.131
+},
+{
+"w": "du",
+"start": 1.131,
+"end": 1.313
+},
+{
+"w": "für",
+"start": 1.313,
+"end": 1.496
+},
+{
+"w": "jede",
+"start": 1.496,
+"end": 1.861
+},
+{
+"w": "Note",
+"start": 1.861,
+"end": 2.189
+},
+{
+"w": "Geld.",
+"start": 2.189,
+"end": 2.355
+}
+]
+},
+{
+"text": "Für eine Eins:",
+"start": 2.355,
+"end": 3.274,
+"words": [
+{
+"w": "Für",
+"start": 2.355,
+"end": 2.559
+},
+{
+"w": "eine",
+"start": 2.559,
+"end": 2.958
+},
+{
+"w": "Eins:",
+"start": 2.958,
+"end": 3.274
+}
+]
+},
+{
+"text": "tausend Euro.",
+"start": 3.304,
+"end": 4.122,
+"words": [
+{
+"w": "tausend",
+"start": 3.304,
+"end": 3.783
+},
+{
+"w": "Euro.",
+"start": 3.783,
+"end": 4.122
+}
+]
+},
+{
+"text": "Für eine Sechs musst du zahlen.",
+"start": 4.152,
+"end": 5.496,
+"words": [
+{
+"w": "Für",
+"start": 4.152,
+"end": 4.329
+},
+{
+"w": "eine",
+"start": 4.329,
+"end": 4.606
+},
+{
+"w": "Sechs",
+"start": 4.606,
+"end": 4.836
+},
+{
+"w": "musst",
+"start": 4.836,
+"end": 4.993
+},
+{
+"w": "du",
+"start": 4.993,
+"end": 5.186
+},
+{
+"w": "zahlen.",
+"start": 5.186,
+"end": 5.496
+}
+]
+},
+{
+"text": "Ich hab nur Fünfen.",
+"start": 5.526,
+"end": 6.449,
+"words": [
+{
+"w": "Ich",
+"start": 5.526,
+"end": 5.708
+},
+{
+"w": "hab",
+"start": 5.708,
+"end": 5.897
+},
+{
+"w": "nur",
+"start": 5.897,
+"end": 6.074
+},
+{
+"w": "Fünfen.",
+"start": 6.074,
+"end": 6.449
+}
+]
+},
+{
+"text": "Emil hat nur Einsen.",
+"start": 6.479,
+"end": 7.7,
+"words": [
+{
+"w": "Emil",
+"start": 6.479,
+"end": 6.921
+},
+{
+"w": "hat",
+"start": 6.921,
+"end": 7.095
+},
+{
+"w": "nur",
+"start": 7.095,
+"end": 7.306
+},
+{
+"w": "Einsen.",
+"start": 7.306,
+"end": 7.7
+}
+]
+},
+{
+"text": "Er wohnt in einer Villa mit Pool, direkt neben dem Schulhof.",
+"start": 7.73,
+"end": 10.433,
+"words": [
+{
+"w": "Er",
+"start": 7.73,
+"end": 7.881
+},
+{
+"w": "wohnt",
+"start": 7.881,
+"end": 8.056
+},
+{
+"w": "in",
+"start": 8.056,
+"end": 8.213
+},
+{
+"w": "einer",
+"start": 8.213,
+"end": 8.473
+},
+{
+"w": "Villa",
+"start": 8.473,
+"end": 8.77
+},
+{
+"w": "mit",
+"start": 8.77,
+"end": 8.934
+},
+{
+"w": "Pool,",
+"start": 8.934,
+"end": 9.273
+},
+{
+"w": "direkt",
+"start": 9.273,
+"end": 9.581
+},
+{
+"w": "neben",
+"start": 9.581,
+"end": 9.895
+},
+{
+"w": "dem",
+"start": 9.895,
+"end": 10.053
+},
+{
+"w": "Schulhof.",
+"start": 10.053,
+"end": 10.433
+}
+]
+},
+{
+"text": "Ich mach meine Hausaufgaben im Fahrradkeller.",
+"start": 10.463,
+"end": 12.445,
+"words": [
+{
+"w": "Ich",
+"start": 10.463,
+"end": 10.674
+},
+{
+"w": "mach",
+"start": 10.674,
+"end": 10.805
+},
+{
+"w": "meine",
+"start": 10.805,
+"end": 11.085
+},
+{
+"w": "Hausaufgaben",
+"start": 11.085,
+"end": 11.68
+},
+{
+"w": "im",
+"start": 11.68,
+"end": 11.811
+},
+{
+"w": "Fahrradkeller.",
+"start": 11.811,
+"end": 12.445
+}
+]
+},
+{
+"text": "In einem Karton.",
+"start": 12.475,
+"end": 13.209,
+"words": [
+{
+"w": "In",
+"start": 12.475,
+"end": 12.633
+},
+{
+"w": "einem",
+"start": 12.633,
+"end": 12.889
+},
+{
+"w": "Karton.",
+"start": 12.889,
+"end": 13.209
+}
+]
+},
+{
+"text": "Das Schnitzel in der Mensa kostet dreihundert Euro.",
+"start": 13.239,
+"end": 15.68,
+"words": [
+{
+"w": "Das",
+"start": 13.239,
+"end": 13.417
+},
+{
+"w": "Schnitzel",
+"start": 13.417,
+"end": 13.773
+},
+{
+"w": "in",
+"start": 13.773,
+"end": 13.915
+},
+{
+"w": "der",
+"start": 13.915,
+"end": 14.056
+},
+{
+"w": "Mensa",
+"start": 14.056,
+"end": 14.413
+},
+{
+"w": "kostet",
+"start": 14.413,
+"end": 14.823
+},
+{
+"w": "dreihundert",
+"start": 14.823,
+"end": 15.358
+},
+{
+"w": "Euro.",
+"start": 15.358,
+"end": 15.68
+}
+]
+},
+{
+"text": "Also zähl ich jeden Cent.",
+"start": 15.71,
+"end": 16.935,
+"words": [
+{
+"w": "Also",
+"start": 15.71,
+"end": 16.058
+},
+{
+"w": "zähl",
+"start": 16.058,
+"end": 16.258
+},
+{
+"w": "ich",
+"start": 16.258,
+"end": 16.423
+},
+{
+"w": "jeden",
+"start": 16.423,
+"end": 16.879
+},
+{
+"w": "Cent.",
+"start": 16.879,
+"end": 16.935
+}
+]
+},
+{
+"text": "Jeden Tag.",
+"start": 16.935,
+"end": 17.675,
+"words": [
+{
+"w": "Jeden",
+"start": 16.935,
+"end": 17.56
+},
+{
+"w": "Tag.",
+"start": 17.56,
+"end": 17.675
+}
+]
+},
+{
+"text": "Im Kopf.",
+"start": 17.675,
+"end": 18.09,
+"words": [
+{
+"w": "Im",
+"start": 17.675,
+"end": 17.935
+},
+{
+"w": "Kopf.",
+"start": 17.935,
+"end": 18.09
+}
+]
+},
+{
+"text": "Emil rechnet nie selbst.",
+"start": 18.09,
+"end": 19.4,
+"words": [
+{
+"w": "Emil",
+"start": 18.09,
+"end": 18.565
+},
+{
+"w": "rechnet",
+"start": 18.565,
+"end": 19.063
+},
+{
+"w": "nie",
+"start": 19.063,
+"end": 19.312
+},
+{
+"w": "selbst.",
+"start": 19.312,
+"end": 19.4
+}
+]
+},
+{
+"text": "Er hat einen goldenen Taschenrechner.",
+"start": 19.4,
+"end": 21.259,
+"words": [
+{
+"w": "Er",
+"start": 19.4,
+"end": 19.592
+},
+{
+"w": "hat",
+"start": 19.592,
+"end": 19.737
+},
+{
+"w": "einen",
+"start": 19.737,
+"end": 20.113
+},
+{
+"w": "goldenen",
+"start": 20.113,
+"end": 20.573
+},
+{
+"w": "Taschenrechner.",
+"start": 20.573,
+"end": 21.259
+}
+]
+},
+{
+"text": "Dabei waren Emil und ich mal beste Freunde.",
+"start": 21.289,
+"end": 23.502,
+"words": [
+{
+"w": "Dabei",
+"start": 21.289,
+"end": 21.624
+},
+{
+"w": "waren",
+"start": 21.624,
+"end": 21.977
+},
+{
+"w": "Emil",
+"start": 21.977,
+"end": 22.292
+},
+{
+"w": "und",
+"start": 22.292,
+"end": 22.45
+},
+{
+"w": "ich",
+"start": 22.45,
+"end": 22.662
+},
+{
+"w": "mal",
+"start": 22.662,
+"end": 22.857
+},
+{
+"w": "beste",
+"start": 22.857,
+"end": 23.154
+},
+{
+"w": "Freunde.",
+"start": 23.154,
+"end": 23.502
+}
+]
+},
+{
+"text": "Wir haben jeden Tag unser Pausenbrot geteilt.",
+"start": 23.532,
+"end": 25.655,
+"words": [
+{
+"w": "Wir",
+"start": 23.532,
+"end": 23.697
+},
+{
+"w": "haben",
+"start": 23.697,
+"end": 23.969
+},
+{
+"w": "jeden",
+"start": 23.969,
+"end": 24.332
+},
+{
+"w": "Tag",
+"start": 24.332,
+"end": 24.505
+},
+{
+"w": "unser",
+"start": 24.505,
+"end": 24.796
+},
+{
+"w": "Pausenbrot",
+"start": 24.796,
+"end": 25.331
+},
+{
+"w": "geteilt.",
+"start": 25.331,
+"end": 25.655
+}
+]
+},
+{
+"text": "Seit er reich ist, kennt er mich nicht mehr.",
+"start": 25.685,
+"end": 27.378,
+"words": [
+{
+"w": "Seit",
+"start": 25.685,
+"end": 25.909
+},
+{
+"w": "er",
+"start": 25.909,
+"end": 26.094
+},
+{
+"w": "reich",
+"start": 26.094,
+"end": 26.279
+},
+{
+"w": "ist,",
+"start": 26.279,
+"end": 26.518
+},
+{
+"w": "kennt",
+"start": 26.518,
+"end": 26.703
+},
+{
+"w": "er",
+"start": 26.703,
+"end": 26.834
+},
+{
+"w": "mich",
+"start": 26.834,
+"end": 27.001
+},
+{
+"w": "nicht",
+"start": 27.001,
+"end": 27.204
+},
+{
+"w": "mehr.",
+"start": 27.204,
+"end": 27.378
+}
+]
+},
+{
+"text": "Heute hat er mir einen Cent hingeworfen.",
+"start": 27.408,
+"end": 29.037,
+"words": [
+{
+"w": "Heute",
+"start": 27.408,
+"end": 27.692
+},
+{
+"w": "hat",
+"start": 27.692,
+"end": 27.814
+},
+{
+"w": "er",
+"start": 27.814,
+"end": 27.955
+},
+{
+"w": "mir",
+"start": 27.955,
+"end": 28.096
+},
+{
+"w": "einen",
+"start": 28.096,
+"end": 28.359
+},
+{
+"w": "Cent",
+"start": 28.359,
+"end": 28.499
+},
+{
+"w": "hingeworfen.",
+"start": 28.499,
+"end": 29.037
+}
+]
+},
+{
+"text": "„Für dein Schnitzel.“",
+"start": 29.067,
+"end": 29.795,
+"words": [
+{
+"w": "„Für",
+"start": 29.067,
+"end": 29.241
+},
+{
+"w": "dein",
+"start": 29.241,
+"end": 29.423
+},
+{
+"w": "Schnitzel.“",
+"start": 29.423,
+"end": 29.795
+}
+]
+},
+{
+"text": "Alle haben gelacht.",
+"start": 29.825,
+"end": 30.746,
+"words": [
+{
+"w": "Alle",
+"start": 29.825,
+"end": 30.143
+},
+{
+"w": "haben",
+"start": 30.143,
+"end": 30.424
+},
+{
+"w": "gelacht.",
+"start": 30.424,
+"end": 30.746
+}
+]
+},
+{
+"text": "Dann kam der große Mathetest.",
+"start": 30.776,
+"end": 32.58,
+"words": [
+{
+"w": "Dann",
+"start": 30.776,
+"end": 31.078
+},
+{
+"w": "kam",
+"start": 31.078,
+"end": 31.318
+},
+{
+"w": "der",
+"start": 31.318,
+"end": 31.503
+},
+{
+"w": "große",
+"start": 31.503,
+"end": 31.947
+},
+{
+"w": "Mathetest.",
+"start": 31.947,
+"end": 32.58
+}
+]
+},
+{
+"text": "Für eine Eins gibt's zehntausend Euro.",
+"start": 32.61,
+"end": 34.809,
+"words": [
+{
+"w": "Für",
+"start": 32.61,
+"end": 32.809
+},
+{
+"w": "eine",
+"start": 32.809,
+"end": 33.229
+},
+{
+"w": "Eins",
+"start": 33.229,
+"end": 33.472
+},
+{
+"w": "gibt's",
+"start": 33.472,
+"end": 33.756
+},
+{
+"w": "zehntausend",
+"start": 33.756,
+"end": 34.449
+},
+{
+"w": "Euro.",
+"start": 34.449,
+"end": 34.809
+}
+]
+},
+{
+"text": "Und plötzlich:",
+"start": 34.839,
+"end": 35.489,
+"words": [
+{
+"w": "Und",
+"start": 34.839,
+"end": 35.066
+},
+{
+"w": "plötzlich:",
+"start": 35.066,
+"end": 35.489
+}
+]
+},
+{
+"text": "Stromausfall!",
+"start": 35.519,
+"end": 36.36,
+"words": [
+{
+"w": "Stromausfall!",
+"start": 35.519,
+"end": 36.36
+}
+]
+},
+{
+"text": "Taschenrechner aus.",
+"start": 36.39,
+"end": 37.288,
+"words": [
+{
+"w": "Taschenrechner",
+"start": 36.39,
+"end": 37.111
+},
+{
+"w": "aus.",
+"start": 37.111,
+"end": 37.288
+}
+]
+},
+{
+"text": "Tablets aus.",
+"start": 37.318,
+"end": 38.052,
+"words": [
+{
+"w": "Tablets",
+"start": 37.318,
+"end": 37.849
+},
+{
+"w": "aus.",
+"start": 37.849,
+"end": 38.052
+}
+]
+},
+{
+"text": "Kartenzahlung aus.",
+"start": 38.082,
+"end": 39.156,
+"words": [
+{
+"w": "Kartenzahlung",
+"start": 38.082,
+"end": 38.917
+},
+{
+"w": "aus.",
+"start": 38.917,
+"end": 39.156
+}
+]
+},
+{
+"text": "Frau Pfennig sagt nur:",
+"start": 39.186,
+"end": 40.254,
+"words": [
+{
+"w": "Frau",
+"start": 39.186,
+"end": 39.446
+},
+{
+"w": "Pfennig",
+"start": 39.446,
+"end": 39.823
+},
+{
+"w": "sagt",
+"start": 39.823,
+"end": 40.057
+},
+{
+"w": "nur:",
+"start": 40.057,
+"end": 40.254
+}
+]
+},
+{
+"text": "„Dann eben Kopfrechnen.“",
+"start": 40.284,
+"end": 41.343,
+"words": [
+{
+"w": "„Dann",
+"start": 40.284,
+"end": 40.514
+},
+{
+"w": "eben",
+"start": 40.514,
+"end": 40.8
+},
+{
+"w": "Kopfrechnen.“",
+"start": 40.8,
+"end": 41.343
+}
+]
+},
+{
+"text": "Die reichen Kinder werden kreidebleich.",
+"start": 41.373,
+"end": 43.273,
+"words": [
+{
+"w": "Die",
+"start": 41.373,
+"end": 41.57
+},
+{
+"w": "reichen",
+"start": 41.57,
+"end": 41.942
+},
+{
+"w": "Kinder",
+"start": 41.942,
+"end": 42.277
+},
+{
+"w": "werden",
+"start": 42.277,
+"end": 42.667
+},
+{
+"w": "kreidebleich.",
+"start": 42.667,
+"end": 43.273
+}
+]
+},
+{
+"text": "Emil starrt auf seinen Taschenrechner.",
+"start": 43.303,
+"end": 45.003,
+"words": [
+{
+"w": "Emil",
+"start": 43.303,
+"end": 43.718
+},
+{
+"w": "starrt",
+"start": 43.718,
+"end": 43.93
+},
+{
+"w": "auf",
+"start": 43.93,
+"end": 44.069
+},
+{
+"w": "seinen",
+"start": 44.069,
+"end": 44.367
+},
+{
+"w": "Taschenrechner.",
+"start": 44.367,
+"end": 45.003
+}
+]
+},
+{
+"text": "Der ist tot.",
+"start": 45.033,
+"end": 45.625,
+"words": [
+{
+"w": "Der",
+"start": 45.033,
+"end": 45.242
+},
+{
+"w": "ist",
+"start": 45.242,
+"end": 45.586
+},
+{
+"w": "tot.",
+"start": 45.586,
+"end": 45.625
+}
+]
+},
+{
+"text": "Und ich?",
+"start": 45.625,
+"end": 46.136,
+"words": [
+{
+"w": "Und",
+"start": 45.625,
+"end": 45.916
+},
+{
+"w": "ich?",
+"start": 45.916,
+"end": 46.136
+}
+]
+},
+{
+"text": "Ich rechne.",
+"start": 46.166,
+"end": 46.669,
+"words": [
+{
+"w": "Ich",
+"start": 46.166,
+"end": 46.371
+},
+{
+"w": "rechne.",
+"start": 46.371,
+"end": 46.669
+}
+]
+},
+{
+"text": "Jeden Tag, jeden Cent.",
+"start": 46.699,
+"end": 48.149,
+"words": [
+{
+"w": "Jeden",
+"start": 46.699,
+"end": 47.266
+},
+{
+"w": "Tag,",
+"start": 47.266,
+"end": 47.494
+},
+{
+"w": "jeden",
+"start": 47.494,
+"end": 47.917
+},
+{
+"w": "Cent.",
+"start": 47.917,
+"end": 48.149
+}
+]
+},
+{
+"text": "Das hier ist leicht.",
+"start": 48.179,
+"end": 49.061,
+"words": [
+{
+"w": "Das",
+"start": 48.179,
+"end": 48.409
+},
+{
+"w": "hier",
+"start": 48.409,
+"end": 48.592
+},
+{
+"w": "ist",
+"start": 48.592,
+"end": 48.811
+},
+{
+"w": "leicht.",
+"start": 48.811,
+"end": 49.061
+}
+]
+},
+{
+"text": "Ich krieg die einzige Eins.",
+"start": 49.091,
+"end": 50.428,
+"words": [
+{
+"w": "Ich",
+"start": 49.091,
+"end": 49.303
+},
+{
+"w": "krieg",
+"start": 49.303,
+"end": 49.501
+},
+{
+"w": "die",
+"start": 49.501,
+"end": 49.67
+},
+{
+"w": "einzige",
+"start": 49.67,
+"end": 50.193
+},
+{
+"w": "Eins.",
+"start": 50.193,
+"end": 50.428
+}
+]
+},
+{
+"text": "Zehntausend Euro!",
+"start": 50.458,
+"end": 51.595,
+"words": [
+{
+"w": "Zehntausend",
+"start": 50.458,
+"end": 51.206
+},
+{
+"w": "Euro!",
+"start": 51.206,
+"end": 51.595
+}
+]
+},
+{
+"text": "Emil kriegt eine Sechs.",
+"start": 51.595,
+"end": 52.73,
+"words": [
+{
+"w": "Emil",
+"start": 51.595,
+"end": 52.07
+},
+{
+"w": "kriegt",
+"start": 52.07,
+"end": 52.332
+},
+{
+"w": "eine",
+"start": 52.332,
+"end": 52.668
+},
+{
+"w": "Sechs.",
+"start": 52.668,
+"end": 52.73
+}
+]
+},
+{
+"text": "Er muss tausend Euro zahlen.",
+"start": 52.73,
+"end": 54.438,
+"words": [
+{
+"w": "Er",
+"start": 52.73,
+"end": 52.934
+},
+{
+"w": "muss",
+"start": 52.934,
+"end": 53.211
+},
+{
+"w": "tausend",
+"start": 53.211,
+"end": 53.678
+},
+{
+"w": "Euro",
+"start": 53.678,
+"end": 54.06
+},
+{
+"w": "zahlen.",
+"start": 54.06,
+"end": 54.438
+}
+]
+},
+{
+"text": "Aber seine Karte geht nicht.",
+"start": 54.468,
+"end": 55.625,
+"words": [
+{
+"w": "Aber",
+"start": 54.468,
+"end": 54.722
+},
+{
+"w": "seine",
+"start": 54.722,
+"end": 54.994
+},
+{
+"w": "Karte",
+"start": 54.994,
+"end": 55.284
+},
+{
+"w": "geht",
+"start": 55.284,
+"end": 55.466
+},
+{
+"w": "nicht.",
+"start": 55.466,
+"end": 55.625
+}
+]
+},
+{
+"text": "Jetzt lachen alle über ihn.",
+"start": 55.655,
+"end": 56.841,
+"words": [
+{
+"w": "Jetzt",
+"start": 55.655,
+"end": 55.878
+},
+{
+"w": "lachen",
+"start": 55.878,
+"end": 56.208
+},
+{
+"w": "alle",
+"start": 56.208,
+"end": 56.466
+},
+{
+"w": "über",
+"start": 56.466,
+"end": 56.772
+},
+{
+"w": "ihn.",
+"start": 56.772,
+"end": 56.841
+}
+]
+},
+{
+"text": "Und er sitzt da, ganz allein.",
+"start": 56.871,
+"end": 58.322,
+"words": [
+{
+"w": "Und",
+"start": 56.871,
+"end": 57.045
+},
+{
+"w": "er",
+"start": 57.045,
+"end": 57.203
+},
+{
+"w": "sitzt",
+"start": 57.203,
+"end": 57.452
+},
+{
+"w": "da,",
+"start": 57.452,
+"end": 57.723
+},
+{
+"w": "ganz",
+"start": 57.723,
+"end": 57.948
+},
+{
+"w": "allein.",
+"start": 57.948,
+"end": 58.322
+}
+]
+},
+{
+"text": "Ich leg ihm tausend Euro hin.",
+"start": 58.352,
+"end": 59.643,
+"words": [
+{
+"w": "Ich",
+"start": 58.352,
+"end": 58.543
+},
+{
+"w": "leg",
+"start": 58.543,
+"end": 58.697
+},
+{
+"w": "ihm",
+"start": 58.697,
+"end": 58.85
+},
+{
+"w": "tausend",
+"start": 58.85,
+"end": 59.248
+},
+{
+"w": "Euro",
+"start": 59.248,
+"end": 59.5
+},
+{
+"w": "hin.",
+"start": 59.5,
+"end": 59.643
+}
+]
+},
+{
+"text": "„Für deine Sechs.“",
+"start": 59.673,
+"end": 60.24,
+"words": [
+{
+"w": "„Für",
+"start": 59.673,
+"end": 59.885
+},
+{
+"w": "deine",
+"start": 59.885,
+"end": 60.224
+},
+{
+"w": "Sechs.“",
+"start": 60.224,
+"end": 60.24
+}
+]
+},
+{
+"text": "Am nächsten Tag steht Emil vor meinem Karton.",
+"start": 60.24,
+"end": 62.544,
+"words": [
+{
+"w": "Am",
+"start": 60.24,
+"end": 60.453
+},
+{
+"w": "nächsten",
+"start": 60.453,
+"end": 60.868
+},
+{
+"w": "Tag",
+"start": 60.868,
+"end": 61.065
+},
+{
+"w": "steht",
+"start": 61.065,
+"end": 61.323
+},
+{
+"w": "Emil",
+"start": 61.323,
+"end": 61.678
+},
+{
+"w": "vor",
+"start": 61.678,
+"end": 61.855
+},
+{
+"w": "meinem",
+"start": 61.855,
+"end": 62.29
+},
+{
+"w": "Karton.",
+"start": 62.29,
+"end": 62.544
+}
+]
+},
+{
+"text": "„Gibst du mir Nachhilfe?“",
+"start": 62.574,
+"end": 63.59,
+"words": [
+{
+"w": "„Gibst",
+"start": 62.574,
+"end": 62.781
+},
+{
+"w": "du",
+"start": 62.781,
+"end": 62.921
+},
+{
+"w": "mir",
+"start": 62.921,
+"end": 63.078
+},
+{
+"w": "Nachhilfe?“",
+"start": 63.078,
+"end": 63.59
+}
+]
+},
+{
+"text": "„Klar.",
+"start": 63.59,
+"end": 63.978,
+"words": [
+{
+"w": "„Klar.",
+"start": 63.59,
+"end": 63.978
+}
+]
+},
+{
+"text": "Kostet dreihundert Euro.“",
+"start": 64.008,
+"end": 65.09,
+"words": [
+{
+"w": "Kostet",
+"start": 64.008,
+"end": 64.369
+},
+{
+"w": "dreihundert",
+"start": 64.369,
+"end": 64.819
+},
+{
+"w": "Euro.“",
+"start": 64.819,
+"end": 65.09
+}
+]
+},
+{
+"text": "Er schluckt.",
+"start": 65.12,
+"end": 65.585,
+"words": [
+{
+"w": "Er",
+"start": 65.12,
+"end": 65.337
+},
+{
+"w": "schluckt.",
+"start": 65.337,
+"end": 65.585
+}
+]
+},
+{
+"text": "„Oder ein halbes Pausenbrot.“",
+"start": 65.615,
+"end": 67.098,
+"words": [
+{
+"w": "„Oder",
+"start": 65.615,
+"end": 66.035
+},
+{
+"w": "ein",
+"start": 66.035,
+"end": 66.2
+},
+{
+"w": "halbes",
+"start": 66.2,
+"end": 66.549
+},
+{
+"w": "Pausenbrot.“",
+"start": 66.549,
+"end": 67.098
+}
+]
+}
+],
+"duration": 67.35
+}
