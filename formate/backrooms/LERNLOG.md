@@ -16,9 +16,12 @@ Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
 | 29.11.–05.12. | alle 8 Videos | TikTok | 215–286 | 13–24 s | ganz 4–9 %, nach 7 s ~29 % | 6–16 Likes, fast 0 Kommentare/Shares |
 | 05.12. | Level 3 neu (Teil 1 / Teil 2) | TikTok | 220 / 217 | – | – | 8 / 10 Likes – letzte Videos im alten Format (Stand 07.12.) |
 | 29.11.–04.12. | Terror Hotel 1/2, Fun 1/2, Büro 2 | YouTube (Metricool) | 1.714 / 1.121 / 1.484 / 41 / 888 | Ø 30 / 26 / 32 / 29 / 22 s | – | Metricool-Ø liegt unter Nils’ Studio-Wert (Fun 48 s) → nur relativ vergleichen |
+| 07.12. | **Tage: Level 33 Tag 1 (54 s, 19:00)** | TikTok | 219 | – | – | 9 Likes nach ~11 h – genau altes Niveau (Stand 08.12.) |
+| 07.12. | Level 33 Tag 1 | YouTube | noch nicht da | – | – | Metricool hängt hinterher; Kanal 21 Abos |
 YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 
 ## Erkenntnisse (06.12., Chat mit Nils)
+- 08.12. (Analyse): **Tag 1 = 219 TikTok-Views** – exakt das alte Niveau (215–290). Das Tage-Format hat auf TikTok (noch) nichts geändert; YouTube-Zahl fehlt noch und ist hier der eigentliche Maßstab (vorher ~1.500 für Teil 1). Noch nicht umbauen – Tag 2 (heute 19:00, direkter Einstieg ohne Fahrstuhl) ist der Test „Intro vs. direkt“. Bleiben Tag 2 und 3 bei ~220 TikTok und YouTube unter 1.500, ist das Format auf TikTok gescheitert und braucht einen anderen Hook (z. B. Gefahr zuerst, Forscher in Not ab Frame 0).
 - YouTube: Shorts bleiben bei ~1.000–1.750 hängen (Testgruppe), keins bricht aus. Weitergeschaut 58–63 %, Level Fun 67 % – knapp unter Ziel 70 %.
 - TikTok: Hauptproblem ist der Einstieg (nur ~29 % nach 7 s). Wer bleibt, bleibt stabil bis ~1:08. Verdacht: schriller Absturz-Ton, immer gleiches Intro, evtl. 540er-Qualität.
 - Teil 2 hat keinen Kontext, Regeln aus Teil 1 sind vergessen. Teil-2-Flops (14 / 66) auch wegen Doppel-Upload im selben Moment.

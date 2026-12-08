@@ -11,8 +11,13 @@
 | 05.12. | #09 Föhn | TikTok | **1.623** | noch nicht da | noch nicht da | 84 Likes, 1 Share nach ~35 h (Stand 07.12.) |
 | 06.12. | #10 Kamera (67 s, 10:00) | TikTok | 254 | noch nicht da | noch nicht da | 19 Likes nach ~20 h – klar unter Föhn (802 nach 11 h) |
 | 05./06.12. | Föhn, Kamera | YouTube | noch nicht da | – | – | Metricool listet sie noch nicht; Kanal 21 Abos |
+| 05.12. | #09 Föhn | TikTok | 1.630 | – | – | 84 Likes (Stand 08.12.) – Wachstum gestoppt |
+| 06.12. | #10 Kamera (10:00) | TikTok | 255 | – | – | 19 Likes (Stand 08.12.) |
+| 07.12. | #11 Kühlschrank (63 s, 20:00) | TikTok | 218 | – | – | 17 Likes nach ~10 h – trotz 20:00 auf Toaster-Niveau |
+| 05.–07.12. | Föhn, Kamera, Kühlschrank | YouTube | noch nicht da | – | – | Metricool listet sie noch nicht; Kanal 23 Abos |
 
 ## Erkenntnisse
+- 08.12. (Analyse): **Kühlschrank (20:00) nur 218 nach 10 h** – also war die Uhrzeit nicht der Grund für Kamera-Flop. Ehrlich: Von 4 Videos ist 1 ausgebrochen (Föhn 1.630), 3 liegen bei 218–265. Nach Nils’ Regel (2 ähnliche Videos in Folge klar schwach: Kamera + Kühlschrank) → **kräftig umbauen, beim Hook anfangen**. Der Einstieg „Wir erfinden den X nach“ verspricht Geschichte/Bildung, aber keine Frage, die man beantwortet haben will. Test ab 09.12.: Video 1 startet mit einer Alltagsfrage/einem Widerspruch als ersten Satz (z. B. „Warum macht dein Wasserkocher von selbst KLACK?“), die erst am Ende aufgelöst wird; Video 2 behält den Föhn-Einstieg (Handgriff ab Bild 1) als Kontrollgruppe. Staubsauger (heute 20:00) ist noch alter Einstieg.
 - 07.12. (Analyse): Föhn läuft weiter (1.623 Views, 84 Likes). **Kamera (10:00) nur 254 nach 20 h** – deutlich schwächer, obwohl Nils das Video „1A top“ fand. Zwei mögliche Gründe, nicht trennbar: Uhrzeit 10:00 (Föhn 20:00) oder Thema (Kamera = Optik, weniger „Alltags-Ding, das jeder anfasst“). Kühlschrank geht heute 20:00 raus → wenn der wieder Föhn-Niveau erreicht, ist 20:00 bestätigt. Bis dahin **20:00 als feste Zeit** behandeln.
 - 06.12. (Analyse): **Föhn 802 TikTok-Views über Nacht (Toaster: 265 nach 3 Tagen)**. Gleiche Länge-Richtung (66 s), Hook ab Bild 1, keine Comic-Einblendungen – das scheint zu ziehen. Zweiter Datenpunkt, aber klar besser. Ob 20:00 der Grund ist, zeigt der Vergleich mit Kamera (heute 10:00).
 - 05.12.: #10 Kamera (67 s, Optik statt Motor) für 06.12. 10:00 eingeplant – erster Test der 10-Uhr-Zeit; Zahlen mit Föhn (20:00) vergleichen.

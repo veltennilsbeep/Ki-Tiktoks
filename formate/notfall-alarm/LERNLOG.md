@@ -44,8 +44,11 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 | 30.11.–04.12. | 5 alte Frutiger-Aero-Videos (Vergleichsbasis) | TikTok | 206–277 | – | – | 5–18 Likes |
 | 30.11.–04.12. | dieselben | YouTube | 233–1.425 | Ø 11–32 s (Metricool) | – | DDR-Glas 1.425, Plastikhaus 1.188; Kanal 7 Abos |
 | 07.12. | Arztpraxis Teil 1 (80 s) | TikTok + YouTube | geht 10:00 raus | – | – | erstes Video im neuen Format |
+| 07.12. | **Arztpraxis Teil 1 (80 s)** | TikTok | **1.161** | – | – | **98 Likes, 5 Kommentare, 3 Shares** nach ~20 h – 4× jedes Aero-Video (Stand 08.12. 06:00) |
+| 07.12. | Arztpraxis Teil 1 | YouTube | noch nicht da | – | – | Metricool hängt ~48 h hinterher; Kanal 7 Abos |
 
 ## Erkenntnisse
+- 08.12. (Analyse): **Teil 1 = 1.161 TikTok-Views, 98 Likes, 5 Kommentare** – Messlatte (> 280) um das Vierfache geschlagen, bestes Video des Kanals auf TikTok und das erste mit echten Kommentaren. Die A/B-Frage am Ende zieht. Teil 2 v3 war von Nils um 20:49 im Studio freigegeben, aber nicht eingeplant (der Upload-Lauf um 18:15 hatte nur v1) → im Analyse-Lauf **für heute 08.12. 10:00 eingeplant** (Metricool 458837006, TikTok + YouTube). Lehre: Wenn ein Chat ein Video nach 18 Uhr fertig macht und Nils freigibt, muss der Chat es selbst einplanen.
 - 07.12. (Analyse): Noch keine Daten zum neuen Format. Messlatte: TikTok > 280, YouTube > 1.400 wäre besser als alles Aero. Teil 2 wird heute gebaut, bevor Teil-1-Zahlen da sind → Teil 2 muss auch ohne Teil 1 verständlich sein (Backrooms-Lehre: Teil 2 ohne Kontext floppt).
 
 - 07.12. 18:15 (Upload-Lauf): Teil 2 **nicht** eingeplant – im Uploads-Repo lag nur v1 (von Nils abgelehnt), v2 noch ohne fertige MP4/JSON. Wird eingeplant, sobald v2 fertig ist (Slot 08.12. 10:00).

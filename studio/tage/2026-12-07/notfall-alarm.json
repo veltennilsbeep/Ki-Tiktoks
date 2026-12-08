@@ -1,1 +1,57 @@
-{"videos": [{"id": "2026-12-07-notfall-alarm-arztpraxis-teil1", "format": "Notfall-Alarm (Frutiger Professor)", "titel": "Die Arztpraxis – Teil 1", "dauer": "80 s", "was_neu": ["Erstes Video im neuen Format auf Frutiger Professor", "Nils' Musik „Day“, Nachrichten-Sound, Wort-Untertitel mit Sprecherfarben", "Kamera-Hook, Schlag-auf-Schlag-Tempo, flüssige Kamerafahrt"], "pruefung": ["Untertitel am Ende gegen Ton geprüft (Ärztin 73,8 s = Stimme 73,77 s)", "Musik 12,4 dB unter Stimme (Spuren mit ebur128)", "Standbilder Hook/Wartezimmer/Treppenhaus angesehen"], "status": "eingeplant", "geplant_fuer": "07.12. 10:00 (TikTok + YouTube, Metricool-Post 456957288)", "vorschau": null, "upload": {"text": "Eine unbekannte Nummer schickt dir Regeln im Wartezimmer… und dann taucht die echte Ärztin auf. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #arztpraxis #werdirschreibt", "youtube_titel": "Eine unbekannte Nummer warnt dich vor deiner Ärztin… (Teil 1) #shorts"}}, {"id": "2026-12-07-notfall-alarm-arztpraxis-teil2", "format": "Notfall-Alarm (Frutiger Professor)", "titel": "Die Arztpraxis – Teil 2", "dauer": "62 s", "was_neu": ["v3 (Nils 18:55): Welt rundherum fertig gebaut – Häuserraster in alle Richtungen, Straßen laufen weiter, Horizont-Ring; Tankstelle ausgebaut (TANK 24, Shop mit Regalen, Kundin, 2. Auto, Waschanlage), Kamera zeigt sie beim Reinfahren; Hartmann beim Losfahren im Fenster", "NEU nach Nils' Feedback (v2): erst Ort + Lage, dann die Nachricht – Hook „Frau Dr. Hartmann! Was ist hier los?!“, sie fasst zusammen (falscher Arzt, Polizei gerufen, komm mit)", "Versteht man ohne Teil 1; Schild „ARZTPRAXIS Dr. Hartmann“ im Bild", "Ben wird gezwungen: will nach oben fliehen (Regel 6), Hartmann droht „sag ich der Polizei, du gehörst zu ihm“", "4 Orte: Treppenhaus → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, er biegt rechts ab) → Tankstelle", "Neue Frage: A Kommissar Brandt (sitzen bleiben) / B Der Nachricht (Tür auf und weglaufen)"], "pruefung": ["Durchgang 1 (Vorschau 1080, ss1): Kontaktblatt 1 Bild/s; 9 s gleiche Einstellung am Anfang → Blick aufs Praxisschild ergänzt; Schild im Auto vom Dach verdeckt → tiefer gesetzt; Blaulicht im Auto zu stark → aus, sobald Ben sitzt", "Durchgang 2 (final 1080×1920, ss2, 75 MB): keine Schwarzbilder, Helligkeitssprünge nur bei schnellen Kopfdrehungen (kein Flackern); Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,8 / Musik −29,0 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort", "Ehrlich: 62 s, unter Ziel 75–85 s – dafür ohne Leerlauf; Autoszenen sind schlichter als das Treppenhaus", "Durchgang 3 (v3, final): Kontaktblatt jede Sekunde auf 'Welt zu Ende' geprüft – keine leeren Grünflächen mehr hinter Fenstern/beim Fahren; keine Schwarzbilder, Sprünge nur bei schnellen Kopfdrehungen; Ton unverändert (Musik 12,2 dB unter Stimme), 75 MB"], "status": "wartet", "vorschau": "vorschau/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4", "upload": {"text": "Die Ärztin droht dir… und der Polizist fährt NICHT zur Wache. Jetzt hält er an der Tankstelle. Wem vertraust du – A oder B? 👇 Teil 2 #notfallalarm #story #gruselig #polizei #werdirschreibt", "youtube_titel": "Der Polizist fährt nicht zur Wache… (Teil 2) #shorts", "tiktok_titel": "Die Arztpraxis – Teil 2"}, "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4", "geplant_fuer_vorschlag": "08.12. 10:00 (TikTok + YouTube, Frutiger Professor)", "geplant_fuer": "NICHT eingeplant (18-Uhr-Lauf): v1 hat Nils abgelehnt, v2 ist noch nicht als MP4 da – der Chat plant v2 ein, sobald fertig (Slot 08.12. 10:00)"}]}
+{
+ "videos": [
+  {
+   "id": "2026-12-07-notfall-alarm-arztpraxis-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Arztpraxis – Teil 1",
+   "dauer": "80 s",
+   "was_neu": [
+    "Erstes Video im neuen Format auf Frutiger Professor",
+    "Nils' Musik „Day“, Nachrichten-Sound, Wort-Untertitel mit Sprecherfarben",
+    "Kamera-Hook, Schlag-auf-Schlag-Tempo, flüssige Kamerafahrt"
+   ],
+   "pruefung": [
+    "Untertitel am Ende gegen Ton geprüft (Ärztin 73,8 s = Stimme 73,77 s)",
+    "Musik 12,4 dB unter Stimme (Spuren mit ebur128)",
+    "Standbilder Hook/Wartezimmer/Treppenhaus angesehen"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "07.12. 10:00 (TikTok + YouTube, Metricool-Post 456957288)",
+   "vorschau": null,
+   "upload": {
+    "text": "Eine unbekannte Nummer schickt dir Regeln im Wartezimmer… und dann taucht die echte Ärztin auf. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #arztpraxis #werdirschreibt",
+    "youtube_titel": "Eine unbekannte Nummer warnt dich vor deiner Ärztin… (Teil 1) #shorts"
+   }
+  },
+  {
+   "id": "2026-12-07-notfall-alarm-arztpraxis-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Arztpraxis – Teil 2",
+   "dauer": "62 s",
+   "was_neu": [
+    "v3 (Nils 18:55): Welt rundherum fertig gebaut – Häuserraster in alle Richtungen, Straßen laufen weiter, Horizont-Ring; Tankstelle ausgebaut (TANK 24, Shop mit Regalen, Kundin, 2. Auto, Waschanlage), Kamera zeigt sie beim Reinfahren; Hartmann beim Losfahren im Fenster",
+    "NEU nach Nils' Feedback (v2): erst Ort + Lage, dann die Nachricht – Hook „Frau Dr. Hartmann! Was ist hier los?!“, sie fasst zusammen (falscher Arzt, Polizei gerufen, komm mit)",
+    "Versteht man ohne Teil 1; Schild „ARZTPRAXIS Dr. Hartmann“ im Bild",
+    "Ben wird gezwungen: will nach oben fliehen (Regel 6), Hartmann droht „sag ich der Polizei, du gehörst zu ihm“",
+    "4 Orte: Treppenhaus → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, er biegt rechts ab) → Tankstelle",
+    "Neue Frage: A Kommissar Brandt (sitzen bleiben) / B Der Nachricht (Tür auf und weglaufen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau 1080, ss1): Kontaktblatt 1 Bild/s; 9 s gleiche Einstellung am Anfang → Blick aufs Praxisschild ergänzt; Schild im Auto vom Dach verdeckt → tiefer gesetzt; Blaulicht im Auto zu stark → aus, sobald Ben sitzt",
+    "Durchgang 2 (final 1080×1920, ss2, 75 MB): keine Schwarzbilder, Helligkeitssprünge nur bei schnellen Kopfdrehungen (kein Flackern); Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,8 / Musik −29,0 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+    "Ehrlich: 62 s, unter Ziel 75–85 s – dafür ohne Leerlauf; Autoszenen sind schlichter als das Treppenhaus",
+    "Durchgang 3 (v3, final): Kontaktblatt jede Sekunde auf 'Welt zu Ende' geprüft – keine leeren Grünflächen mehr hinter Fenstern/beim Fahren; keine Schwarzbilder, Sprünge nur bei schnellen Kopfdrehungen; Ton unverändert (Musik 12,2 dB unter Stimme), 75 MB"
+   ],
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+   "upload": {
+    "text": "Die Ärztin droht dir… und der Polizist fährt NICHT zur Wache. Jetzt hält er an der Tankstelle. Wem vertraust du – A oder B? 👇 Teil 2 #notfallalarm #story #gruselig #polizei #werdirschreibt",
+    "youtube_titel": "Der Polizist fährt nicht zur Wache… (Teil 2) #shorts",
+    "tiktok_titel": "Die Arztpraxis – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+   "geplant_fuer_vorschlag": "08.12. 10:00 (TikTok + YouTube, Frutiger Professor)",
+   "geplant_fuer": "08.12. 10:00 · TikTok + YouTube (Metricool-Post 458837006, v3 – im Analyse-Lauf 08.12. nachgeholt, Nils hatte 20:49 freigegeben)"
+  }
+ ]
+}

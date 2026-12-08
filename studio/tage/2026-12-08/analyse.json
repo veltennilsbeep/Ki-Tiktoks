@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
+ "kanaele": [
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tauben 3.088 (9 h) · Wüste 657 · Nebelwald 768",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "See 10.228 · Nebelwald 1.246 · 10 Abos",
+     "wiedergabe": "See Ø 41 s (50 %) · Nebelwald Ø 21 s",
+     "quote": "Studio-Wert fehlt (kein Browser)"
+    }
+   ],
+   "urteil": "Das neue Story-System trägt sofort: Tauben schlägt See klar, die Grusel-Formel ist parallel abgestürzt (Wüste 657). Nils’ Entscheidung vom 07.12. ist mit Zahlen bestätigt.",
+   "aenderung": "Nur noch BAUKASTEN-Folgen in Tauben-Machart. Morgen: Monsterschule (B4) 10:00, Noten-Geld (B1) 18:00. Figuren noch detaillierter (Streetwear)."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Teil 1 1.161 · 98 Likes · 5 Kommentare",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1 noch nicht da",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Volltreffer: 4× die Messlatte, erste echte Kommentare auf dem Kanal. Teil 2 v3 war freigegeben, aber nicht eingeplant – im Analyse-Lauf für heute 10:00 nachgeholt.",
+   "aenderung": "Morgen Teil 3 (Tankstelle, Brandt ist der Mann aus Zimmer 3) 10:00 und Teil 4 (Bahnhof, neuer Ort) 18:00 – nach den festen Regeln, Welt komplett gebaut."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "YouTube",
+     "views": "Kaninchen 117.876 · Abos 513 (+43)",
+     "wiedergabe": "neue Videos noch nicht in Metricool",
+     "quote": "Studio-Wert fehlt (kein Browser)"
+    },
+    {
+     "p": "TikTok",
+     "views": "Katze 78 · Elefant 176",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Nichts Neues messbar, der Kanal wächst weiter vom Kaninchen. Offen: haben Katze/Hamster mit neuem Hook bessere Ø-Werte?",
+   "aenderung": "Kurs halten. Morgen Wellensittich 10:00, Hund 18:00 – keine Witz-Lösungen, Einzug-Moment, 70–80 s."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Tage)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tag 1 219 (11 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 1 noch nicht da · 21 Abos",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Tag 1 genau auf altem TikTok-Niveau. Ein Datenpunkt, YouTube fehlt – noch nicht umbauen, Tag 2 (heute 19:00) testet den direkten Einstieg.",
+   "aenderung": "Tag 3 Food-Court 10:00, Tag 4 Rolltreppe 18:00, 60–70 s mit mehr Handlung. Bleibt es bei ~220 → Hook komplett neu."
+  },
+  {
+   "name": "ron.films",
+   "format": "Erfindungen",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Kühlschrank 218 · Kamera 255 · Föhn 1.630",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Toaster 1.137 · neue noch nicht da · 23 Abos",
+     "wiedergabe": "Toaster Ø 32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Die Uhrzeit war es nicht – Kühlschrank um 20:00 genauso schwach wie Kamera um 10:00. 1 Treffer aus 4, zwei schwache in Folge → nach Nils’ Regel kräftig umbauen.",
+   "aenderung": "Hook-Test: Video 1 (Wasserkocher) startet mit Alltagsrätsel („Warum macht er von selbst KLACK?“), Video 2 (Mikrowelle) mit Föhn-Hook als Vergleich."
+  }
+ ]
+}
