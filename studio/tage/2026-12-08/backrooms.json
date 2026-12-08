@@ -21,15 +21,16 @@
         "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter alle 0,3 s, danach fertiges MP4 1 Bild/s): Regel-Tafel und KÜHLRAUM-Schild in 8 Einstellungen angeschnitten → Kameras neu, 300 Frames neu gerendert",
         "Automatisch: keine Schwarzbilder; Ton −14,6 LUFS, Spitze −1,9 dBFS, Musik 13,8 dB unter der Stimme (Musikspur beim Mischen gemessen), kein SFX lauter als die Stimme, erste 2 s nur Raumton; Ende 0,2 s nach dem letzten Wort; 1080×1920, 79,6 MB"
       ],
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-08-backrooms-level33-tag3.mp4",
       "upload": {
         "text": "Tag 3 in Level 33 – der Food-Court 😱 Die Köche haben keine Augen … aber sie riechen alles, was warm ist. Warme Küche oder eiskalter Kühlraum – wo hättest du dich versteckt? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
         "youtube_titel": "Tag 3: Köche ohne Augen 😱 Backrooms Level 33 #shorts",
         "tiktok_titel": "Tag 3: Köche ohne Augen 😱",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-backrooms-level33-tag3.mp4",
-        "hinweis": "FINAL-MP4 FEHLT im Uploads-Repo: Der Produktionslauf 08.12. durfte weder ins Uploads-Repo noch einen Upload-Zweig pushen (Zugriff verweigert). Vor dem Einplanen das Final neu erzeugen: cd formate/backrooms/folgen/2026-12-08-level33-tag3 && bash scripts/setup.sh && (npx http-server -p 8765 -s . &) && node scripts/render.mjs video out/frames 1080 1920 (≈50 Min.) && python3 scripts/captions.py 1080 out/cap && python3 scripts/mix.py && bash scripts/mux.sh out/frames out/cap out/final.mp4 → als videos/2026-12-08-backrooms-level33-tag3.mp4 ins Uploads-Repo. Geht das nicht: Nils Bescheid geben, nicht ohne Video einplanen."
-      }
+        "hinweis": "Erledigt im Upload-Lauf 08.12. 19:20: Final neu gerendert (Voice-over vo_final.wav aus vo.mp3 + Schnitt-Map rekonstruiert, Timeline identisch), hochgeladen und eingeplant."
+      },
+      "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459726820, v2 – Final im Upload-Lauf neu gerendert)"
     }
   ]
 }

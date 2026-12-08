@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-08",
- "stand": "18:20 – Upload-Lauf · 18:30 Chat: Ronblox-Neufassungen eingeplant (Monsterschule heute 20:00, Noten-Geld morgen 18:00)",
- "zusammenfassung": "Morgen (09.12.) raus: 10:00 Wellensittich (Tier-Doku), Notfall-Alarm Teil 3, Wasserkocher (Erfindungen); 18:00 Mikrowelle (letztes Erfindungen-Video). Ronblox: Monsterschule v2 heute 20:00, Noten-Geld v2 plant der Chat selbst. Backrooms Tag 3 v2: Final fehlte im Uploads-Repo, wird gerade neu gerendert und danach für 09.12. 10:00 eingeplant. Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
+ "stand": "19:20 – Upload-Lauf",
+ "zusammenfassung": "Morgen (09.12.) raus: 10:00 Wellensittich (Tier-Doku), Notfall-Alarm Teil 3, Wasserkocher (Erfindungen); 18:00 Mikrowelle (letztes Erfindungen-Video). Ronblox: Monsterschule v2 heute 20:00, Noten-Geld v2 plant der Chat selbst. Backrooms Tag 3 v2 (Standbild-Stil) 10:00 – Final im Upload-Lauf neu gerendert. Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
  "kanaele": [
   {
    "name": "Ronblox",
@@ -152,8 +152,6 @@
    "titel": "An meiner Schule kriegst du für jede Note Geld.",
    "dauer": "67 s",
    "was_neu": [
-    "v2 (Nils' Feedback): Talerschule komplett neu als Gold-Bank-Palast – Marmor-Säulenfront, riesiger Gold-Schriftzug im Fries, Kuppel mit drehender Riesenmünze, offene Tresortür als Eingang, roter Teppich, Münzbrunnen, Palmen in Goldkübeln",
-    "Licht als Regie: goldene Stunde draußen, warm in Klasse/Mensa, kalt-blauer Stromausfall, kalter Keller mit einer warmen Glühbirne (Arm gegen Reich)",
     "Andere Schule + andere Bauart als Video 1 (Monsterschule = Bewohner/B4): Schulkonzept „System“ – für jede Note Geld (Eins +1.000 €, Sechs −1.000 €), Bauart B1 Switch-up; kein Monster, keine Regel, kein Verschwinden",
     "Beziehung mit Wendung: Emil war mein bester Freund (Rückblende sepia, geteiltes Pausenbrot), wird reich und wirft mir einen Cent hin („Für dein Schnitzel.“) – beim Stromausfall-Mathetest bin ich der Einzige, der im Kopf rechnen kann, und lege ihm danach 1.000 € für seine Sechs hin („Für deine Sechs.“)",
     "Smarter Switch-up mit gepflanzten Hinweisen: „Ich zähl jeden Cent. Im Kopf.“ / „Emil rechnet nie selbst“ – Pointe greift das Pausenbrot auf („Kostet dreihundert Euro … oder ein halbes Pausenbrot.“)",
@@ -162,14 +160,12 @@
     "Musik fünfmal gewechselt: numbers → cry (Freundschaft zerbricht) → fallen_down (Stromausfall) → numbers (einzige Eins) → fallen_down (Emil allein) → numbers (Pausenbrot); jeder Abschnitt ≥ 11,9 dB unter der Stimme; neue Geld-SFX (Kaching, Jackpot, Münzen, Stromschlag)"
    ],
    "pruefung": [
-    "v2 Durchgang 1: 61 Einstellungen, Überstrahlung korrigiert, Hook neu gerahmt",
-    "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −1,0, Ende 0,25 s nach dem letzten Wort, 67,4 s, 64 MB",
     "Durchgang 1: 61 Einstellungen in 5 Runden als Kontaktblatt; ~30 Fehler behoben (Stromausfall nicht dunkel, Kameras in Köpfen/Kartonwand, Figuren außerhalb des Hochformats, Noten auf Blättern unlesbar, Goldkette vor dem Mund, z-fighting an der Preistafel)",
     "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, Schlussbild neu gerahmt; flimmer.py 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9–13,6 dB unter der Stimme; check_cut + check_sync (0 von 52 daneben) bestanden; Ende 0,25 s nach dem letzten Wort; 67,4 s, 62 MB",
     "Bekannt: Schriftzug in Hook-Sekunde 2 rechts minimal angeschnitten; Cent-Wurf klein im Bild; „Cry“ läuft ~10 s (YouTube-Risiko wie bei Tauben/Monster)"
    ],
    "slot": "18:00",
-   "status": "eingeplant",
+   "status": "geaendert",
    "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-notengeld.mp4",
    "upload": {
     "text": "An meiner Schule kriegst du für jede Note Geld … und ich hab nur Fünfen. 💸 Hättet ihr Emil geholfen? #roblox #robloxstory #meineschule #storytime #schule #fyp",
@@ -177,10 +173,9 @@
     "tiktok_titel": "Für jede Note Geld",
     "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4",
-    "hinweis": "Neufassung v2 vom Chat bereits eingeplant (09.12. 18:00) – NICHT noch einmal einplanen."
+    "hinweis": "NICHT EINPLANEN (Nils, 08.12. ~16:40 im Chat): Video wird mit neuer Welt + neuem Licht komplett neu gebaut. Der Chat plant beide Neufassungen selbst ein (Monsterschule heute 08.12. ~20:00, Noten-Geld 09.12. 18:00). Der 18-Uhr-Lauf überspringt beide Ronblox-Videos."
    },
-   "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld",
-   "geplant_fuer": "09.12. 18:00 (TikTok + YouTube, Post 459650705)"
+   "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld"
   },
   {
    "id": "2026-12-07-ronblox-meine-schule-leuchtturm",
@@ -409,7 +404,7 @@
     "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter alle 0,3 s, danach fertiges MP4 1 Bild/s): Regel-Tafel und KÜHLRAUM-Schild in 8 Einstellungen angeschnitten → Kameras neu, 300 Frames neu gerendert",
     "Automatisch: keine Schwarzbilder; Ton −14,6 LUFS, Spitze −1,9 dBFS, Musik 13,8 dB unter der Stimme (Musikspur beim Mischen gemessen), kein SFX lauter als die Stimme, erste 2 s nur Raumton; Ende 0,2 s nach dem letzten Wort; 1080×1920, 79,6 MB"
    ],
-   "status": "geaendert",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-08-backrooms-level33-tag3.mp4",
    "upload": {
     "text": "Tag 3 in Level 33 – der Food-Court 😱 Die Köche haben keine Augen … aber sie riechen alles, was warm ist. Warme Küche oder eiskalter Kühlraum – wo hättest du dich versteckt? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
@@ -417,7 +412,8 @@
     "tiktok_titel": "Tag 3: Köche ohne Augen 😱",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-backrooms-level33-tag3.mp4",
     "hinweis": "FINAL-MP4 FEHLT im Uploads-Repo: Der Produktionslauf 08.12. durfte weder ins Uploads-Repo noch einen Upload-Zweig pushen (Zugriff verweigert). Vor dem Einplanen das Final neu erzeugen: cd formate/backrooms/folgen/2026-12-08-level33-tag3 && bash scripts/setup.sh && (npx http-server -p 8765 -s . &) && node scripts/render.mjs video out/frames 1080 1920 (≈50 Min.) && python3 scripts/captions.py 1080 out/cap && python3 scripts/mix.py && bash scripts/mux.sh out/frames out/cap out/final.mp4 → als videos/2026-12-08-backrooms-level33-tag3.mp4 ins Uploads-Repo. Geht das nicht: Nils Bescheid geben, nicht ohne Video einplanen."
-   }
+   },
+   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459726820, v2 – Final im Upload-Lauf neu gerendert)"
   },
   {
    "id": "2026-12-07-backrooms-level33-tag2",
