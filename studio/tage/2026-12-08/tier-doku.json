@@ -1,0 +1,32 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-08-tier-doku-wellensittich",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-08-wellensittich",
+      "titel": "Halte einen Wellensittich NIEMALS allein im Käfig",
+      "dauer": "83 s",
+      "was_neu": [
+        "Erstes Video mit ZWEI Tieren: zweiter Vogel zieht ein, die beiden zwitschern (Noten), am Ende Sprechblasen „Hallo!“, „Küsschen!“, „Hübscher Vogel!“",
+        "Kaninchen-Hook-Muster: großer Titel „Halte einen Wellensittich NIEMALS allein im Käfig“ ab Bild 1; davor Einzug – Transportbox auf dem Schreibtisch geht auf, Vogel schaut raus (Nils 07.12.)",
+        "Keine Witz-Lösungen, keine Preis-Gags: 7 sachliche Bauten – zweiter Vogel, Voliere 1,90 m (Beine, Wanne, Pfosten, 4 Gitterwände, Dach), Flugzimmer (Vogel-Aufkleber an den Scheiben, Kabelkanal Stück für Stück, Landeplatz auf dem Schrank), echte Äste + Kletterbaum, Futterstation (Kolbenhirse, Gräser, Papierpäckchen), Badestelle (Schale, Wasser aus der Kanne, Salatblätter), UV-Vogellampe",
+        "Mehr Abwechslung im Bild: Schwarm am Himmel über der Straße, Freiflug durchs Zimmer, UV-Strahlen, die an der Scheibe enden",
+        "Payoff-Frage mit Zähler: „Wie viele Wörter kann ein Wellensittich lernen? Manche schaffen über hundert.“ (100+), dann Abspann"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Standbilder + Vorschau 1080×1920 ss1, Kontaktblätter je 0,5 s, Flacker-Skripte): Schwarm-Einstellung zeigte nur die Baumkrone → Schwarm an den Himmel über der Straße; Vogel in der Box war unter dem Rand → höher; Nahaufnahmen durch Gitter direkt vor der Linse → Kamera in die Voliere bzw. Frontgitter in Nahaufnahmen ausgeblendet; Verfolgerkamera beim Freiflug fuhr durch die Voliere → feste Totalen; Kabel kaum sichtbar → höher an der Wand, dicker; Wasserstrahl kam aus dem Nichts → Kanne; Wasser ragte durch die Schale → Wasserspiegel als Fläche; Sticker hatten eckige Umrisse → ohne Kontur; Glas filterte Farben → fast durchsichtig; Lampe kaum zu erkennen → größer, türkis, schräge Kamera; Vögel verdeckten sich gegenseitig → Kamera von der anderen Seite; Sprechblasen über dem Zähler → früher weg",
+        "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt 1 Bild/s ok, erste 4 Bilder = Hook, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur an bewegten Gitterstäben/Schütteln geprüft – kein echtes Flackern",
+        "Ton: −13,8 LUFS, Peak −1,5 dBFS, Musik 15,0 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 81 MB"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-08-tier-doku-wellensittich.mp4",
+      "upload": {
+        "text": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜 Wir bauen zwei Wellis das perfekte Zuhause – und am Ende: Wie viele Wörter kann ein Wellensittich lernen? 🤯 #tierarchitekt #wellensittich #haustiere #animation #shorts",
+        "youtube_titel": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜",
+        "tiktok_titel": "Wellensittich NIEMALS allein halten 🦜",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-tier-doku-wellensittich.mp4"
+      }
+    }
+  ]
+}

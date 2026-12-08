@@ -25,6 +25,7 @@ const uvBeams = new THREE.Group(); scene.add(uvBeams);
 export function baseState() { return { cam: { pos: [3, 5, 6], target: [0, 0, 0], fov: 44 }, labels: [], meas: [], sub: '', time: 0 }; }
 const vis = (m, k) => { m.visible = k > 0.03; return m.visible; };
 const FLOCKC = [-0.5, 3.6, -10.5];
+O.tubeOn = new THREE.MeshBasicMaterial({ color: '#f6f0ff' });
 
 export function apply(s) {
   const t = s.time, tf = s.tf;
@@ -61,16 +62,16 @@ export function apply(s) {
   O.papers.forEach((g, k) => { if (vis(g, s.papers[k])) g.scale.setScalar(pop(s.papers[k])); });
   // Badestelle
   if (vis(O.bath, s.bath)) O.bath.scale.setScalar(pop(s.bath));
-  O.water.visible = s.water > 0.01; O.water.scale.set(1, Math.max(0.001, s.water), 1);
-  O.stream.visible = !!s.stream; O.stream.scale.set(1 + Math.sin(tf * 30) * 0.15, 1, 1 + Math.cos(tf * 27) * 0.15);
+  O.water.visible = s.water > 0.01; { const w = s.water, r = 0.1029 + 0.016 * w - 0.003; O.water.position.y = 0.006 + 0.027 * w; O.water.scale.set(r, 1, r); }
+  O.stream.visible = !!s.stream; O.stream.scale.set(1 + Math.sin(tf * 30) * 0.15, 1, 1 + Math.cos(tf * 27) * 0.15); O.jug.visible = !!s.stream;
   O.leaves.forEach((m, k) => { m.userData.y ??= m.position.y; if (vis(m, s.leaves[k])) m.position.y = m.userData.y + (1 - smooth(s.leaves[k])) * 0.35; });
   // UV + Lampe
   uvBeams.visible = !!s.uv;
   O.lampArms.forEach(m => { if (vis(m, s.lampArms)) m.scale.set(1, 1, Math.max(0.001, smooth(s.lampArms))); });
   if (vis(O.lampHousing, s.lampH)) O.lampHousing.scale.setScalar(pop(s.lampH));
   if (vis(O.tube, s.tube)) O.tube.scale.set(1, Math.max(0.001, smooth(s.tube)), 1);
-  O.tubeMat.emissive.set(s.light > 0 ? '#ffffff' : '#000000'); O.tubeMat.emissiveIntensity = s.light; O.tubeMat.color.set(s.light > 0.3 ? '#e9ddff' : '#dfe6ff');
-  O.glow.material.opacity = 0.12 * s.light; O.glow.visible = s.light > 0.01;
+  O.tube.material = s.light > 0.3 ? O.tubeOn : O.tubeMat; O.tubeOn.color.set('#f6f0ff');
+  O.glow.material.opacity = 0.18 * s.light; O.glow.visible = s.light > 0.01;
   O.vLight.intensity = 0.45 * s.light;
   // Schwarm
   O.flock.visible = !!s.flock;
@@ -175,8 +176,9 @@ export function drawOverlay(g, s) {
   });
   if (s.bubbles[0] > 0 || s.bubbles[1] > 0 || s.bubbles[2] > 0) {
     const pa = project(headOf(s.A)), pb = project(headOf(s.B));
-    if (pa[2] < 1) bubble(g, pa[0] - 60, pa[1] - 40, 'Hallo!', s.bubbles[0]);
-    if (pb[2] < 1) bubble(g, pb[0] + 60, pb[1] - 40, 'Küsschen!', s.bubbles[1]);
+    const cl = x => Math.min(OUT_W - 190, Math.max(190, x));
+    if (pa[2] < 1) bubble(g, cl(pa[0] - 60), pa[1] - 40, 'Hallo!', s.bubbles[0]);
+    if (pb[2] < 1) bubble(g, cl(pb[0] + 60), pb[1] - 40, 'Küsschen!', s.bubbles[1]);
     if (pa[2] < 1 && s.bubbles[2] > 0) bubble(g, Math.min(OUT_W - 260, Math.max(260, pa[0])), pa[1] - 230, 'Hübscher Vogel!', s.bubbles[2]);
   }
   if (s.count > 0) {

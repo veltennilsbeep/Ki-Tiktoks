@@ -260,15 +260,20 @@ export function buildWorld(scene) {
     O.bath = group(scene, [BATH.x, y0, BATH.z]);
     add(O.bath, new THREE.CylinderGeometry(0.12, 0.1, 0.035, 28, 1, true), mat('#e98aa5', { side: THREE.DoubleSide }), [0, 0.0175, 0], 0, 1, { group: 'bath' });
     add(O.bath, new THREE.CylinderGeometry(0.1, 0.1, 0.005, 28), mat('#e98aa5'), [0, 0.0025, 0], 0, 1, { group: 'bath' });
-    O.water = add(O.bath, new THREE.CylinderGeometry(0.113, 0.101, 0.028, 28), mat('#7fc4ea'), [0, 0.005, 0], 0, 1, { group: 'water', cast: false }); O.water.geometry.translate(0, 0.014, 0);
+    O.water = add(O.bath, new THREE.CylinderGeometry(1, 1, 0.004, 32), mat('#7fc4ea'), [0, 0.005, 0], 0, 1, { group: 'water', cast: false });
     O.stream = add(O.bath, new THREE.CylinderGeometry(0.004, 0.006, 0.4, 8), mat('#9fd6f2'), [0.04, 0.22, 0], 0, 1, { group: 'stream', cast: false });
+    O.jug = group(O.bath, [0.1, 0.38, 0], [0, 0, 1.1]);
+    add(O.jug, new THREE.CylinderGeometry(0.045, 0.05, 0.12, 18), mat('#4f8fd6'), [0, 0, 0], 0, 1, { group: 'jug' });
+    add(O.jug, new THREE.ConeGeometry(0.018, 0.06, 10), mat('#4f8fd6'), [0, 0.08, 0.0], [0, 0, 0.5], 1, { group: 'jug' });
+    add(O.jug, new THREE.TorusGeometry(0.03, 0.008, 6, 14, Math.PI), mat('#3f78bd'), [0.045, 0.0, 0], [0, 0, -Math.PI / 2], 1, { group: 'jug' });
+    O.stream.position.set(-0.005, 0.225, 0);
     O.leaves = [[0.03, 0.02, 0.3], [-0.04, -0.03, 1.9], [0.0, -0.05, 3.6]].map(([x, z, r], k) => { const lg = new THREE.SphereGeometry(1, 14, 6, 0, Math.PI * 2, 0, Math.PI / 2);
       return add(O.bath, lg, mat(k % 2 ? '#8fd16a' : '#a6e07a'), [x, 0.03, z], [0, r, 0], [0.065, 0.012, 0.045], { group: 'leaf' + k }); });
     // Vogellampe (Wandhalterung, Röhre)
-    O.lampArms = [x0 + 0.15, x1 - 0.15].map(x => { const g = new THREE.BoxGeometry(0.03, 0.03, LAMP.z - ROOM.z0 + 0.04); g.translate(0, 0, (LAMP.z - ROOM.z0 + 0.04) / 2); return add(scene, g, mat('#e9ecef'), [x, LAMP.y + 0.03, ROOM.z0], 0, 1, { group: 'lampArm' }); });
-    O.lampHousing = add(scene, box(w - 0.1, 0.04, 0.09), mat('#e9ecef'), [cx, LAMP.y + 0.035, LAMP.z], 0, 1, { group: 'lampH' });
+    O.lampArms = [x0 + 0.15, x1 - 0.15].map(x => { const g = new THREE.BoxGeometry(0.045, 0.045, LAMP.z - ROOM.z0 + 0.04); g.translate(0, 0, (LAMP.z - ROOM.z0 + 0.04) / 2); return add(scene, g, mat('#4fb0c6'), [x, LAMP.y + 0.045, ROOM.z0], 0, 1, { group: 'lampArm' }); });
+    O.lampHousing = add(scene, box(w - 0.06, 0.06, 0.14), mat('#4fb0c6'), [cx, LAMP.y + 0.05, LAMP.z], 0, 1, { group: 'lampH' });
     O.tubeMat = new THREE.MeshLambertMaterial({ color: '#dfe6ff', emissive: '#000000' });
-    O.tube = add(scene, new THREE.CylinderGeometry(0.016, 0.016, w - 0.16, 16), O.tubeMat, [cx, LAMP.y - 0.005, LAMP.z], [0, 0, Math.PI / 2], 1, { group: 'tube', cast: false });
+    O.tube = add(scene, new THREE.CylinderGeometry(0.026, 0.026, w - 0.14, 16), O.tubeMat, [cx, LAMP.y - 0.005, LAMP.z], [0, 0, Math.PI / 2], 1, { group: 'tube', cast: false });
     O.glow = add(scene, new THREE.CylinderGeometry(0.05, 0.5, y1 - y0 + 0.15, 24, 1, true), new THREE.MeshBasicMaterial({ color: '#fff2c8', transparent: true, opacity: 0.0, depthWrite: false, side: THREE.DoubleSide }), [cx, (LAMP.y + y0) / 2, cz], 0, [w * 1.1, 1, d * 1.6], { group: 'glow', cast: false, noPass: true });
     O.vLight = new THREE.PointLight('#fff1d0', 0, 2.2, 1.2); O.vLight.position.set(cx, 1.8, cz + 0.1); scene.add(O.vLight); }
 
@@ -285,19 +290,19 @@ export function buildWorld(scene) {
     O.landCup = add(O.land, new THREE.CylinderGeometry(0.035, 0.03, 0.03, 16), mat('#f2c14e'), [0.1, 0.044, -0.1], 0, 1, { group: 'landC' }); }
 
   // ================= Kabel + Kabelkanal (rechte Wand, TV → Steckdose) =================
-  { const xw = ROOM.x1 - 0.012, y = 0.14, za = 0.78, zb = -0.45;
-    addS(statics, box(0.012, 0.08, 0.06), mat('#ffffff'), [ROOM.x1 - 0.006, 0.3, zb - 0.02], 0, 1, 'socket');
-    addS(statics, new THREE.CircleGeometry(0.012, 12), mat('#8b8f96'), [ROOM.x1 - 0.013, 0.3, zb - 0.02], [0, -Math.PI / 2, 0], 1, 'socketH', { cast: false });
+  { const xw = ROOM.x1 - 0.012, y = 0.32, za = 0.78, zb = -0.45;
+    addS(statics, box(0.012, 0.08, 0.06), mat('#ffffff'), [ROOM.x1 - 0.006, y + 0.17, zb - 0.02], 0, 1, 'socket');
+    addS(statics, new THREE.CircleGeometry(0.012, 12), mat('#8b8f96'), [ROOM.x1 - 0.013, y + 0.17, zb - 0.02], [0, -Math.PI / 2, 0], 1, 'socketH', { cast: false });
     O.cable = group(scene, [0, 0, 0]);
-    const cm = mat('#2b2f38');
-    add(O.cable, new THREE.CylinderGeometry(0.006, 0.006, za - zb, 8), cm, [xw, y, (za + zb) / 2], [Math.PI / 2, 0, 0], 1, { group: 'cable' });
-    add(O.cable, new THREE.CylinderGeometry(0.006, 0.006, 0.17, 8), cm, [xw, y + 0.08, zb], 0, 1, { group: 'cable' });
-    add(O.cable, new THREE.CylinderGeometry(0.006, 0.006, 0.32, 8), cm, [xw - 0.004, y + 0.16, za], 0, 1, { group: 'cable' });
+    const cm = mat('#1f1f26');
+    add(O.cable, new THREE.CylinderGeometry(0.009, 0.009, za - zb, 8), cm, [xw, y, (za + zb) / 2], [Math.PI / 2, 0, 0], 1, { group: 'cable' });
+    add(O.cable, new THREE.CylinderGeometry(0.009, 0.009, 0.17, 8), cm, [xw, y + 0.08, zb], 0, 1, { group: 'cable' });
+    add(O.cable, new THREE.CylinderGeometry(0.009, 0.009, 0.32, 8), cm, [xw - 0.004, y + 0.16, za], 0, 1, { group: 'cable' });
     // Kanal-Segmente (schieben sich nacheinander über das Kabel)
     O.duct = []; const n = 8, seg = (za - zb) / n;
-    for (let k = 0; k < n; k++) O.duct.push(add(scene, box(0.026, 0.04, seg - 0.004), mat('#ffffff'), [ROOM.x1 - 0.014, y, za - (k + 0.5) * seg], 0, 1, { group: 'duct' }));
-    O.duct.push(add(scene, box(0.026, 0.19, 0.04), mat('#ffffff'), [ROOM.x1 - 0.015, y + 0.085, zb], 0, 1, { group: 'duct' }));
-    O.duct.push(add(scene, box(0.026, 0.3, 0.04), mat('#ffffff'), [ROOM.x1 - 0.016, y + 0.16, za], 0, 1, { group: 'duct' })); }
+    for (let k = 0; k < n; k++) O.duct.push(add(scene, box(0.034, 0.05, seg - 0.004), mat('#ffffff'), [ROOM.x1 - 0.018, y, za - (k + 0.5) * seg], 0, 1, { group: 'duct' }));
+    O.duct.push(add(scene, box(0.034, 0.19, 0.05), mat('#ffffff'), [ROOM.x1 - 0.019, y + 0.085, zb], 0, 1, { group: 'duct' }));
+    O.duct.push(add(scene, box(0.034, 0.3, 0.05), mat('#ffffff'), [ROOM.x1 - 0.02, y + 0.16, za], 0, 1, { group: 'duct' })); }
 
   // ================= Aufkleber an Fenster + Balkontür =================
   { const st = canvasTex(256, 256, (g, W2, H2) => { g.clearRect(0, 0, W2, H2); g.fillStyle = '#2b2f38'; g.translate(W2 / 2, H2 / 2);
