@@ -157,7 +157,7 @@ const PL = [
   // 28 Frau Pfennig sagt nur:
   [{ o: DARK, s(k, t) { R.setPower(false); classAll('shocked'); place(pfen, C(0.4, 0, -3.6), 0, {}, 'grim'); }, c: faceCam(pfen, 1.6, 0.35, -0.1, 46) }],
   // 29 „Dann eben Kopfrechnen.“
-  [{ o: DARK, s(k, t) { R.setPower(false); classAll('shocked'); place(pfen, C(0.4, 0, -3.6), 0, {}, 'smile'); talk(pfen, t); pfen.userData.arms[1].rotation.set(-2.6, 0, -0.7); }, c: faceCam(pfen, 1.15, -0.25, 0.0, 44) }],
+  [{ o: DARK, s(k, t) { R.setPower(false); classAll('shocked'); place(pfen, C(0.4, 0, -3.6), 0, {}, 'smile'); talk(pfen, t); pfen.userData.arms[1].rotation.set(-2.75, 0, 0.5); }, c: faceCam(pfen, 1.15, -0.25, 0.0, 44) }],
   // 30 Die reichen Kinder werden kreidebleich.
   [{ o: DARK, s(k, t) { R.setPower(false); classAll('shocked', { rich: 'scared' }); [lara, kofi, moritz, sophie].forEach((a, i) => armsUp(a, 0.55 + 0.05 * Math.sin(t * 20 + i))); }, c: mv(C(-4.0, 1.65, -1.65), C(-4.0, 1.6, -1.35), C(-4.0, 1.15, 1.25), null, 50, { shadow: 6 }) }],
   // 31 Emil starrt auf seinen Taschenrechner.
@@ -218,8 +218,8 @@ const PL = [
   [{ o: CEL, s(k, t) { inBox('grin', {}); place(emil, EPOS, Math.PI - 0.25, {}, 'shocked'); emil.userData.head.rotation.x = 0.15 * Math.sin(k * Math.PI); }, c: faceCam(emil, 0.95, 0.2, 0.0, 42) }],
   // 51 „Oder ein halbes Pausenbrot.“
   [{ o: CEL, s(k, t) { inBox('grin', {}); talk(ich, t, k < 0.75); ich.userData.arms[1].rotation.set(-1.6, 0, -0.1); place(emil, EPOS, Math.PI - 0.25, {}, k > 0.35 ? 'tearsmile' : 'shocked'); emil.userData.arms[0].rotation.set(-1.3 * ease(k), 0, 0.2);
-      R.sandwich.visible = true; R.sandwich.scale.setScalar(1.4); holdIn(R.sandwich, ich, 1, Math.PI / 2, 0, 0.05); },
-     c: mv(CE(0.8, 1.4, 4.4), CE(0.6, 1.38, 4.2), CE(-2.3, 0.9, 1.8), null, 54, { shadow: 6 }) }],
+      R.sandwich.visible = true; R.sandwich.scale.setScalar(1.9); holdIn(R.sandwich, ich, 1, Math.PI / 2, 0, 0.05); },
+     c: mv(CE(-1.45, 1.3, 3.75), CE(-1.5, 1.28, 3.55), CE(-2.0, 0.8, 1.4), null, 52, { shadow: 6 }) }],
 ];
 
 // ---------- Zeiten ----------

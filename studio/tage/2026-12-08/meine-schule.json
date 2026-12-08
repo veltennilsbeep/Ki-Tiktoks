@@ -29,6 +29,36 @@
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4"
       },
       "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule"
+    },
+    {
+      "id": "2026-12-08-ronblox-meine-schule-notengeld",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule kriegst du für jede Note Geld.",
+      "dauer": "67 s",
+      "was_neu": [
+        "Andere Schule + andere Bauart als Video 1 (Monsterschule = Bewohner/B4): Schulkonzept „System“ – für jede Note Geld (Eins +1.000 €, Sechs −1.000 €), Bauart B1 Switch-up; kein Monster, keine Regel, kein Verschwinden",
+        "Beziehung mit Wendung: Emil war mein bester Freund (Rückblende sepia, geteiltes Pausenbrot), wird reich und wirft mir einen Cent hin („Für dein Schnitzel.“) – beim Stromausfall-Mathetest bin ich der Einzige, der im Kopf rechnen kann, und lege ihm danach 1.000 € für seine Sechs hin („Für deine Sechs.“)",
+        "Smarter Switch-up mit gepflanzten Hinweisen: „Ich zähl jeden Cent. Im Kopf.“ / „Emil rechnet nie selbst“ – Pointe greift das Pausenbrot auf („Kostet dreihundert Euro … oder ein halbes Pausenbrot.“)",
+        "Neue Orte voll gebaut: Talerschule mit €-Fahnen, Noten-Kurs-Tafel wie an der Börse, goldene 1; Emils Glas-Villa mit Pool, Rutsche, Palmen, goldenem Auto direkt neben dem Schulhof; Fahrradkeller mit 13 Rädern und meinem Karton „MEIN ZIMMER“; Mensa mit „SCHNITZEL 300 €“; Klassenzimmer mit Tablets und goldenen Taschenrechnern, echter Stromausfall-Look",
+        "Figuren mit Streetwear-Details: Emil im cremefarbenen Blazer mit Goldkette + Golduhr + Goldsohle, reiche Kids mit Ketten, €-Shirt, goldener Krawatte; ich im orangeroten Zip-Hoodie mit Rucksack",
+        "Musik fünfmal gewechselt: numbers → cry (Freundschaft zerbricht) → fallen_down (Stromausfall) → numbers (einzige Eins) → fallen_down (Emil allein) → numbers (Pausenbrot); jeder Abschnitt ≥ 11,9 dB unter der Stimme; neue Geld-SFX (Kaching, Jackpot, Münzen, Stromschlag)"
+      ],
+      "pruefung": [
+        "Durchgang 1: 61 Einstellungen in 5 Runden als Kontaktblatt; ~30 Fehler behoben (Stromausfall nicht dunkel, Kameras in Köpfen/Kartonwand, Figuren außerhalb des Hochformats, Noten auf Blättern unlesbar, Goldkette vor dem Mund, z-fighting an der Preistafel)",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, Schlussbild neu gerahmt; flimmer.py 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9–13,6 dB unter der Stimme; check_cut + check_sync (0 von 52 daneben) bestanden; Ende 0,25 s nach dem letzten Wort; 67,4 s, 62 MB",
+        "Bekannt: Schriftzug in Hook-Sekunde 2 rechts minimal angeschnitten; Cent-Wurf klein im Bild; „Cry“ läuft ~10 s (YouTube-Risiko wie bei Tauben/Monster)"
+      ],
+      "slot": "18:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-notengeld.mp4",
+      "upload": {
+        "text": "An meiner Schule kriegst du für jede Note Geld … und ich hab nur Fünfen. 💸 Hättet ihr Emil geholfen? #roblox #robloxstory #meineschule #storytime #schule #fyp",
+        "youtube_titel": "An meiner Schule gibt's für jede Note Geld 💸 #roblox #shorts",
+        "tiktok_titel": "Für jede Note Geld",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld"
     }
   ]
 }
