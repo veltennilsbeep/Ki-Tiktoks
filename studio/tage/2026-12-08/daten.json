@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-08",
- "stand": "06:05 – Analyse",
+ "stand": "07:16 – Produktion Erfindungen (Video 1)",
  "zusammenfassung": "Neues schlägt Altes: Ronblox-Tauben (neues Story-System) 3.088 TikTok-Views in 9 h = bester Kanalwert, Notfall-Alarm Teil 1 1.161 (4× Aero). Die alte Grusel-Formel ist durch (Wüste 657), Erfindungen floppt auch um 20:00 (Kühlschrank 218) → Hook wird umgebaut. Notfall Teil 2 war freigegeben, aber nicht eingeplant – jetzt heute 10:00. Heute raus: Notfall Teil 2 10:00, Leuchtturm 16:00, Hamster 18:00, Backrooms Tag 2 19:00, Staubsauger 20:00.",
  "kanaele": [
   {
@@ -327,6 +327,34 @@
    },
    "geplant_fuer": "08.12. 20:00 · TikTok + YouTube (Metricool-Post 458099981)",
    "slot": "20:00"
+  },
+  {
+   "id": "2026-12-08-erfindungen-wasserkocher",
+   "format": "Erfindungen (ron.films)",
+   "titel": "Warum macht dein Wasserkocher von selbst KLACK?",
+   "dauer": "60,4 s",
+   "ordner": "formate/erfindungen/Audio 13 Wasserkocher",
+   "slot": "10:00",
+   "was_neu": [
+    "Frage-Hook statt „Wir erfinden … nach“ (A/B-Test laut Plan): erster Satz „Warum macht dein Wasserkocher von selbst KLACK?“, Bild 1 = fertige Kanne kocht, das KLACK passiert bei 2,3 s im Makro am Schalter",
+    "Auflösung erst kurz vor Schluss: Makro in den Schalterkasten – Dampf läuft durchs Röhrchen, der Bimetall-Streifen biegt sich und drückt den Hebel hoch (52,7 s: „Genau das ist das KLACK“), danach KLACK noch mal im Payoff",
+    "Neues Gerät + neue Stufen: Topf auf Steinen mit Feuer → Tauchsieder (Kupferrohr biegt sich Stück für Stück, Heizdraht läuft von der Spule rein, glüht) → Elektro-Kanne mit Bakelit-Griff (Röntgen: Wasser kocht weg, Schlaufe glüht durch) → Bimetall-Schalter",
+    "Neuer Payoff-Ort: Schreibtisch am Winterabend (Fenster mit verschneiter Stadt, Tasse Tee)",
+    "Kürzer: 60,4 s (Staubsauger 62,6 s), Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels + Grafik-Pfeile (Kupfer dehnt sich weiter als Stahl)"
+   ],
+   "pruefung": [
+    "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (29,5 / 37,5 / 41,5 / 44 / 51,5 s) 0 Verdachtsbilder",
+    "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Kanne glühte in Stufe 3 so rotbraun, dass sie wie Kupfer aussah; schwarzer Schalterkasten spiegelte bei 41 s fast weiß → Hitze-Tönung auf ein Drittel, Kunststoff matter; 0–8 s und 32–60 s neu gerendert",
+    "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Hook + KLACK in den ersten 2,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,6 LUFS, Spitze −3,3 dBFS; musikpegel.py: Musik −27,3 LUFS, Stimme+SFX −15,8 LUFS → Abstand 11,5 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 44,5 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-08-erfindungen-wasserkocher.mp4",
+   "upload": {
+    "text": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 Wir erfinden ihn nach – vom Topf überm Feuer bis zum Bimetall-Schalter. Welches Gerät als Nächstes? 👇 #wasserkocher #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
+    "youtube_titel": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 #shorts",
+    "tiktok_titel": "Warum macht dein Wasserkocher KLACK?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-wasserkocher.mp4"
+   }
   }
  ]
 }
