@@ -1,0 +1,22 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_k03.mp3",
+  "bytes": 52695,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_c04.mp3",
+  "bytes": 75683,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_t04.mp3",
+  "bytes": 112881,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-08-arztpraxis-teil3/audio/vo3/vo_d03.mp3",
+  "bytes": 66906,
+  "ok": true
+ }
+]
