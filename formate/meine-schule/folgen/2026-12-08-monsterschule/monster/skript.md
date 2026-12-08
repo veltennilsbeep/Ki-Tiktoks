@@ -15,8 +15,9 @@
 
 ## Voice-over (226 Wörter) – siehe `plan/skript.txt`, Prompt `plan/prompt.txt` (Adam, eleven_v4, 1 Take, 1.535 Credits)
 
-## VARIABLE 2 – Welt/Orte
-- MONSTERSCHULE: große weiße Schule (U-Form, 3 Etagen) mit bunter Schrift „MONSTERSCHULE“, lila Fahnen, Kürbisse/Fledermaus-Girlanden, Schulhof, oranger Basketballplatz, Sportplatz, dichte Stadt ringsum (Vorlage Heldenschule).
+## VARIABLE 2 – Welt/Orte (v2, 08.12. abends nach Nils' Feedback neu gestaltet)
+**Look-Konzept v2:** Spukschloss auf dem Hügel statt weißer Standardschule: dunkler Stein, schiefe Rundtürme mit lila Schieferhauben, Mittelturm mit giftgrüner Uhr, gotische Spitzbogenfenster glühen orange/grün, Wasserspeier, Efeu, Spitzbogen-Portal mit Fackeln; schmiedeeisernes Tor mit großem leuchtendem Bogen-Schriftzug MONSTERSCHULE; Kürbis-Laternen-Weg, Grabstein-Bänke („Hier ruht die Mathe-Hausaufgabe“), tote Bäume, Schleimbrunnen, Fledermäuse, Vollmond; Dorf mit schiefen Häusern unten im Tal, Tannenwald rundum. Licht: ewige Dämmerung mit lila Nebel und Gegenlicht-Sonne, Sonnenmoment golden, Klassenzimmer Kerzen-Kronleuchter + Trank-Regal, Elternabend Mondnacht, Zuhause bei den Menschen warm und hell (Kontrast).
+**v1 (verworfen):** - MONSTERSCHULE: große weiße Schule (U-Form, 3 Etagen) mit bunter Schrift „MONSTERSCHULE“, lila Fahnen, Kürbisse/Fledermaus-Girlanden, Schulhof, oranger Basketballplatz, Sportplatz, dichte Stadt ringsum (Vorlage Heldenschule).
 - Klassenzimmer (Rollos immer unten – wegen Vampiren): Tafel mit „MONSTERKUNDE – GEFAHR: MENSCH!“ und Menschen-Zeichnung, Pulte, Tür mit Zettel „ELTERNABEND“, Lampen.
 - Regen auf dem Schulhof (Regenstriche, nasse Pflastersteine, graues Licht).
 - Esszimmer bei uns zu Hause (Sonntag): Tisch, Braten, Milchglasfenster, Bilder an der Wand.

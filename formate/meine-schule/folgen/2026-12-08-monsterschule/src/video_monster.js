@@ -55,18 +55,20 @@ function teethPos(e) { const h = headW(fang); const ry = fang.rotation.y; const 
 function sniff(a, t) { a.userData.setFace('sleep'); a.userData.torso.rotation.x = 0.55; a.userData.head.rotation.x = -0.35 + 0.08 * Math.sin(t * 14); a.userData.arms.forEach((m, i) => m.rotation.set(0.5, 0, i ? -0.15 : 0.15)); }
 
 // ---------- Licht ----------
-const DAY = { skyTop: 0x2f84e8, skyHor: 0xbfdcf4, fog: 0xc8dcee, fogD: 0.0022, key: [0xfff2e0, 2.6, [-0.45, 0.8, 0.6]], hemi: [0xe4eefc, 0x8a9a70, 0.95], clouds: true, sat: 1.22, con: 1.1, vig: 0.15, bloom: 0.12, exp: 0.94 };
-const SUN = { ...DAY, key: [0xfff0d0, 3.0, [-0.3, 0.85, 0.7]], bloom: 0.22 };
-const INSIDE = { ...DAY, key: [0xfff4e0, 1.2, [-0.4, 0.8, 0.5]], hemi: [0xffffff, 0xd8c8b0, 1.55], fogD: 0.0008, clouds: false, sat: 1.2, exp: 1.0 };
-const EVE = { ...INSIDE, hemi: [0xf4ecff, 0xc8b8a8, 1.35], sat: 1.15 };
-const RAIN = { ...DAY, skyTop: 0x6a7a8c, skyHor: 0xb0bac4, fog: 0xa4aeb8, fogD: 0.007, key: [0xe4eaf0, 1.4, [-0.4, 0.85, 0.5]], hemi: [0xd0d8e0, 0x707468, 1.25], clouds: false, sat: 1.08, con: 1.08, vig: 0.2, exp: 1.0 };
-const DUSK = { ...DAY, skyTop: 0x3a4a9a, skyHor: 0xffa070, fog: 0xe8b090, fogD: 0.003, key: [0xffb070, 2.4, [0.55, 0.35, 0.75]], hemi: [0xc8b8e8, 0x7a5a48, 1.15], rim: [0xffc890, 0.7], sat: 1.15, exp: 1.0 };
-const HOMEL = { ...INSIDE, hemi: [0xfff4e4, 0xd8c0a0, 1.5] };
+// Licht-Konzept Spukschloss (Nils 08.12.: düsterer, cinematischer, gruseliger): Monster-„Tag“ = ewige Dämmerung mit lila Nebel und tiefer Gegenlicht-Sonne,
+// Fenster/Kürbisse/Fackeln als warme Quellen; Sonnenmoment = goldener Durchbruch; drinnen Kerzenlicht + Trank-Grün; Elternabend = Mondnacht; Zuhause bei den Menschen = warm und hell (Kontrast).
+const DAY = { skyTop: 0x1e1838, skyHor: 0xc8785a, fog: 0x5a4a78, fogD: 0.011, key: [0xffa86a, 2.0, [0.35, 0.32, -0.85]], hemi: [0x8a7ac0, 0x2a2232, 0.85], fill: 0.45, rim: [0xffb070, 1.1], rimDir: [0.2, 0.4, -1], env: 0.35, clouds: false, stars: false, sat: 1.18, con: 1.14, vig: 0.3, bloom: 0.38, exp: 1.0 };
+const SUN = { ...DAY, skyHor: 0xffb070, fog: 0x8a6a7a, fogD: 0.008, key: [0xffd090, 3.2, [-0.3, 0.6, 0.7]], hemi: [0xb89ad0, 0x3a2a30, 1.0], bloom: 0.5, exp: 1.05 };
+const INSIDE = { ...DAY, key: [0xffc890, 0.7, [-0.4, 0.8, 0.5]], hemi: [0xc8a8d8, 0x4a3428, 0.75], fill: 0.35, rim: [0xff9a50, 0.4], env: 0.3, fogD: 0.0008, sat: 1.18, vig: 0.32, bloom: 0.35, exp: 1.08 };
+const EVE = { ...INSIDE, key: [0x9ab0ff, 0.6, [-0.8, 0.5, 0.2]], hemi: [0x8a90d0, 0x3a2a28, 0.65], vig: 0.36 };
+const RAIN = { ...DAY, skyTop: 0x1a2030, skyHor: 0x4a5a6a, fog: 0x3a4658, fogD: 0.016, key: [0xb8c8e0, 1.3, [-0.4, 0.85, 0.5]], hemi: [0x8a98b0, 0x2a2a30, 0.95], rim: [0x9ab8ff, 0.6], sat: 1.05, con: 1.12, vig: 0.34, bloom: 0.3, exp: 1.02 };
+const DUSK = { ...DAY, skyTop: 0x0c1030, skyHor: 0x3a3a7a, fog: 0x2a2a4a, fogD: 0.012, key: [0x9ab0ff, 1.3, [0.3, 0.6, -0.8]], hemi: [0x6a70b0, 0x1a1a24, 0.8], rim: [0xa8c0ff, 1.0], stars: true, bloom: 0.45 };
+const HOMEL = { ...INSIDE, key: [0xfff0d8, 1.3, [-0.4, 0.8, 0.5]], hemi: [0xfff4e4, 0xd8c0a0, 1.55], fill: 0.4, rim: [0xffd8a0, 0.4], env: 0.8, sat: 1.15, vig: 0.18, bloom: 0.2, exp: 1.0 };
 
 // ---------- Shot-Plan ----------
 const PL = [
   // 0 Ich bin der einzige Mensch an einer Monsterschule.
-  [{ o: DAY, s(k, t) { yardMonsters(t); walk(ich, [-1, 0, 16], [-1, 0, 18], k, 'smile', 6); walk(tilo, [6, 0, 12], [5, 0, 13], k, 'smile', 6); }, c: mv([3.5, 16, 46], [3, 10.5, 39], [-0.4, 7, -3], [-0.3, 4.5, 8], 50, { shadow: 45 }) },
+  [{ o: DAY, s(k, t) { yardMonsters(t); walk(ich, [-1, 0, 16], [-1, 0, 18], k, 'smile', 6); walk(tilo, [6, 0, 12], [5, 0, 13], k, 'smile', 6); }, c: mv([0.3, 7.4, 55], [0.2, 6.8, 47], [0, 9.4, 18], [0, 8.6, 10], 54, { shadow: 45 }) },
    { o: DAY, s(k, t) { yardMonsters(t, 'smile', [4]); walk(ich, [0, 0, 19.5], [0, 0, 21.0], k, 'smile', 8); place(frank, [-1.6, 0, 17.5], 0.3, { walk: t * 5, amp: 0.3 }, 'smile'); place(kai, [1.8, 0, 17.8], -0.3, { walk: t * 5, amp: 0.3 }, 'smile'); place(mia, [-2.8, 0, 15.5], 0.2, { walk: t * 4, amp: 0.3 }, 'smile'); }, c: mv([1.6, 1.5, 25.2], [1.3, 1.45, 24.6], [0, 1.2, 19.5], [0, 1.25, 20.5], 50, { shadow: 12 }) }],
   // 1 Und keiner darf es wissen.
   [{ o: DAY, s(k, t) { yardMonsters(t); place(ich, [0, 0, 21], 0.2, {}, 'nervous'); ich.userData.head.rotation.y = 0.35 * Math.sin(t * 3); }, c: faceCam(ich, 1.6, 0.3, 0.25, 46) }],
@@ -107,13 +109,13 @@ const PL = [
   [{ o: RAIN, s(k, t) { R.setHorns(0.85); place(ich, [0, 0, 8], 0.6, {}, 'cry'); ich.userData.head.rotation.x = 0.25; R.setRain(V([0, 0, 8]), t, true, 6); }, c: faceCam(ich, 1.2, -0.3, 0.0, 44) },
    { o: RAIN, s(k, t) { R.setHorns(0.85); place(ich, [0, 0, 8], 0.6, {}, 'sad'); walk(tilo, [3, 0, 3], [1.4, 0, 6.6], k, 'smile', 7); R.setRain(V([0.5, 0, 7]), t, true, 10); }, c: mv([-2.6, 1.4, 11], [-2.4, 1.35, 10.6], [1.0, 1.1, 6.0], null, 50, { shadow: 10 }) }],
   // 15 Aber Tilo hat mir die Hörner wieder festgeklebt.
-  [{ o: DAY, s(k, t) { place(ich, [0.8, 0, -1.2], Math.PI / 2, {}, 'sad'); R.setHorns(0.85 * (1 - ease(k)), k > 0.5); place(tilo, [1.95, 0, -1.2], -Math.PI / 2, {}, 'smile'); tilo.userData.arms.forEach((m, i) => m.rotation.set(-2.2, 0, i ? 0.35 : -0.35)); },
-     c: mv([1.0, 1.5, 2.7], [1.1, 1.5, 2.4], [1.35, 1.3, -1.2], null, 48, { shadow: 6 }) },
-   { o: DAY, s(k, t) { place(ich, [0.8, 0, -1.2], Math.PI / 2, {}, 'shocked'); R.setHorns(0, true); place(tilo, [1.95, 0, -1.2], -Math.PI / 2, {}, 'grin'); tilo.userData.arms[1].rotation.set(-2.4, 0, 0.3); }, c: faceCam(ich, 1.15, 0.45, 0.15, 44) }],
+  [{ o: DAY, s(k, t) { place(ich, [-4.2, 0, 1.6], Math.PI / 2, {}, 'sad'); R.setHorns(0.85 * (1 - ease(k)), k > 0.5); place(tilo, [-3.05, 0, 1.6], -Math.PI / 2, {}, 'smile'); tilo.userData.arms.forEach((m, i) => m.rotation.set(-2.2, 0, i ? 0.35 : -0.35)); },
+     c: mv([-4.0, 1.5, 5.5], [-3.9, 1.5, 5.2], [-3.65, 1.3, 1.6], null, 48, { shadow: 6 }) },
+   { o: DAY, s(k, t) { place(ich, [-4.2, 0, 1.6], Math.PI / 2, {}, 'shocked'); R.setHorns(0, true); place(tilo, [-3.05, 0, 1.6], -Math.PI / 2, {}, 'grin'); tilo.userData.arms[1].rotation.set(-2.4, 0, 0.3); }, c: faceCam(ich, 1.15, 0.45, 0.15, 44) }],
   // 16 Mit Kaugummi.
-  [{ o: DAY, s(k, t) { place(ich, [0.8, 0, -1.2], Math.PI / 2, {}, 'shocked'); R.setHorns(0, true); }, c: dyn(k => { const h = headW(ich); return { pos: h.clone().add(V([0.75, 0.55 + 0.04 * k, 0.25])), target: h.clone().add(V([0, 0.38, 0.05])), fov: 40, shadow: 3 }; }) }],
+  [{ o: DAY, s(k, t) { place(ich, [-4.2, 0, 1.6], Math.PI / 2, {}, 'shocked'); R.setHorns(0, true); }, c: dyn(k => { const h = headW(ich); return { pos: h.clone().add(V([0.75, 0.55 + 0.04 * k, 0.25])), target: h.clone().add(V([0, 0.38, 0.05])), fov: 40, shadow: 3 }; }) }],
   // 17 Und keinem was gesagt.
-  [{ o: DAY, s(k, t) { place(ich, [0.8, 0, -1.2], Math.PI / 2 + 0.3, {}, 'grin'); R.setHorns(0, true); place(tilo, [1.95, 0, -1.2], -Math.PI / 2 - 0.3, {}, 'smile'); tilo.userData.arms[1].rotation.set(-2.7, 0, -0.55); tilo.userData.head.rotation.z = 0.1; yardMonsters(t, 'smile', [0, 1]); }, c: faceCam(tilo, 1.5, -0.35, 0.05, 46) }],
+  [{ o: DAY, s(k, t) { place(ich, [-4.2, 0, 1.6], Math.PI / 2 + 0.3, {}, 'grin'); R.setHorns(0, true); place(tilo, [-3.05, 0, 1.6], -Math.PI / 2 - 0.3, {}, 'smile'); tilo.userData.arms[1].rotation.set(-2.7, 0, -0.55); tilo.userData.head.rotation.z = 0.1; yardMonsters(t, 'smile', [0, 1]); }, c: faceCam(tilo, 1.5, -0.35, 0.05, 46) }],
   // 18 Seitdem sitze ich neben ihm.
   [{ o: INSIDE, s(k, t) { classKids('smile'); seat(ich, TILO_D, -1, 'grin'); R.setHorns(0, true); seat(tilo, TILO_D, 1, 'grin'); R.setTufts(C(4.0, 0, 4.0), t, 0, 1.0); ich.userData.head.rotation.y = -0.4; tilo.userData.head.rotation.y = 0.4; talk(tilo, t); },
      c: mv(C(4.0, 1.25, 1.6), C(4.0, 1.2, 1.9), C(4.0, 0.95, 3.8), null, 48, { shadow: 6 }) }],
@@ -123,7 +125,7 @@ const PL = [
   [{ o: INSIDE, s(k, t) {}, c: mv(C(5.7, 1.55, 4.05), C(6.15, 1.52, 4.05), C(7.1, 1.5, 4.05), null, 44, { shadow: 4 }) }],
   // 21 Alle Eltern müssen kommen.
   [{ o: DUSK, s(k, t) { [[mumMom, mia, -5], [zomDad, zack, 0], [devMom, lilli, 5]].forEach(([p, c, x], i) => { walk(p, [x, 0, 24], [x * 0.6, 0, 8], 0.3 + 0.4 * k, 'smile', 8); walk(c, [x + 0.9, 0, 24.3], [x * 0.6 + 0.9, 0, 8.3], 0.3 + 0.4 * k, 'grin', 9); }); },
-     c: mv([1.5, 1.3, 6.5], [1.0, 1.4, 7.5], [0, 2.4, 22], [0, 2.4, 22], 52, { shadow: 20 }) }],
+     c: mv([1.2, 1.7, 29.5], [1.0, 1.65, 28.0], [0, 3.5, 2], [0, 3.2, 0], 52, { shadow: 20 }) }],
   // 22 Meine Eltern haben keine Hörner.
   [{ o: DUSK, s(k, t) { place(mama, [-0.8, 0, 12], 0.1, { wave: true }, 'grin'); place(papa, [0.8, 0, 12], -0.1, {}, 'grin'); armsUp(papa, 0.4); place(ich, [0, 0, 11.4], 0, {}, 'nervous'); R.setHorns(0, true); },
      c: mv([0.3, 1.9, 16.8], [0.2, 1.9, 16.2], [0, 1.6, 12], null, 50, { shadow: 8 }) }],
@@ -205,6 +207,6 @@ window.renderFrame = (n) => {
   R.cullRain(c.pos);
   const m = E.setMode('day', sh.o || DAY);
   if (c.shake) { const a = c.shake; c.target = c.target.clone().add(new THREE.Vector3(Math.sin(t * 83) * 0.05 * a, Math.sin(t * 71) * 0.05 * a, 0)); }
-  E.render(c, m); return [sh.sent, sh.idx];
+  R.setBats(t); E.render(c, m); return [sh.sent, sh.idx];
 };
 window.R = R; window.ready = true;

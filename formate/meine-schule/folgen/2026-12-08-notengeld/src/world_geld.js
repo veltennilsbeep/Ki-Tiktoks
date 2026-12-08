@@ -96,28 +96,57 @@ export function build(E) {
   // Zebrastreifen vor der Schule
   for (let i = 0; i < 7; i++) { const d = mesh(new THREE.PlaneGeometry(0.6, 9), dash, -4 + i * 1.3, 0.046, 40); d.rotation.x = -Math.PI / 2; d.castShadow = false; add(d); }
 
-  // ---------- Schule (U-Form, weiß, 3 Etagen) ----------
+  // ================= TALERSCHULE = Gold-Bank-Palast (Neubau 08.12. abends, Nils: „Schulen sehen immer gleich aus“) =================
+  // Look: goldene Stunde, Marmor + Gold, Säulen-Tempelfront wie eine Bank, riesiger Schriftzug im Fries, Kuppel mit drehender Goldmünze,
+  // offene Tresortür als Eingang, roter Teppich, Münzbrunnen, Palmen in Goldkübeln.
   const sch = new THREE.Group(); add(sch);
-  { const main = facadeBox(64, SH, 16, mats.schoolFac, mats.roofGray, 3.2, H1); main.position.set(0, SH / 2, -11); sch.add(main);
-    [-1, 1].forEach(s => { const wing = facadeBox(14, SH, 22, mats.schoolFac, mats.roofGray, 3.2, H1); wing.position.set(s * 25, SH / 2, 5); sch.add(wing);
-      sch.add(box(14.6, 0.6, 22.6, mats.trim, s * 25, SH + 0.3, 5)); sch.add(box(14.4, 0.8, 22.4, mats.schoolBase, s * 25, 0.4, 5)); });
-    sch.add(box(64.6, 0.6, 16.6, mats.trim, 0, SH + 0.3, -11)); sch.add(box(64.4, 0.8, 16.4, mats.schoolBase, 0, 0.4, -11));
-    for (let f = 1; f < FLOORS; f++) { sch.add(box(36.2, 0.25, 0.3, mats.trim, 0, f * H1, -2.9)); [-1, 1].forEach(s => sch.add(box(0.3, 0.25, 22.2, mats.trim, s * 18.05, f * H1, 5))); }
-    // Dachaufbauten (Technik) + Geländer für die Dach-Pause
-    sch.add(boxUV(6, 2.2, 4, mats.concrete, -18, SH + 1.1, -14, 2)); sch.add(boxUV(4, 1.6, 3, mats.metal, 14, SH + 0.8, -15, 1));
-    for (let x = -31; x <= 31; x += 2) sch.add(box(0.06, 1.0, 0.06, mats.steel, x, SH + 0.6 + 0.5, -5.0)); sch.add(box(62.2, 0.07, 0.07, mats.steel, 0, SH + 1.6, -5.0));
-    // Eingang: Glas-Portal, Vordach, Stufen
-    sch.add(box(8, 3.6, 0.3, mats.glassDoor, 0, 2.2, -2.95)); for (let i = -2; i <= 2; i++) sch.add(box(0.12, 3.6, 0.36, mats.steel, i * 2, 2.2, -2.9));
-    sch.add(box(11, 0.35, 4.0, mats.trim, 0, 4.3, -1.0)); [-5, 5].forEach(x => sch.add(cyl(0.15, 0.15, 4.1, mats.steel, x, 2.05, 0.7, 10)));
-    for (let k = 0; k < 3; k++) sch.add(boxUV(10, 0.18, 1.2 - k * 0.35, mats.schoolBase, 0, 0.09 + k * 0.18, -2.2 - k * 0.0 + 0.4 - k * 0.2, 1));
-    // bunter Schriftzug: jeder Buchstabe eigene Farbe
-    const word = 'TALERSCHULE', cols = ['#7a4fd0', '#3ab84a', '#ff8a1a', '#e8322a', '#1f8ad8', '#f4c21a'];
-    const lt = canvasTex(2048, 300, (x, w, h) => { x.font = 'bold 230px Poppins, sans-serif'; x.textBaseline = 'middle'; let px = 40; const sp = (w - 80) / word.length;
-      [...word].forEach((ch, i) => { x.lineWidth = 16; x.strokeStyle = 'rgba(0,0,0,0.18)'; x.strokeText(ch, px + 6, h / 2 + 8); x.fillStyle = cols[i % cols.length]; x.fillText(ch, px, h / 2); px += sp; }); });
-    const sign = new THREE.Mesh(new THREE.PlaneGeometry(30, 4.4), M({ map: lt, transparent: true, roughness: 0.5 })); sign.position.set(0, SH - 2.0, -2.88); sch.add(sign);
-    // Fahrradständer, Bänke, Bäume in Kübeln, Laternen
-    for (let i = 0; i < 10; i++) { const x = -16 + i * 1.0; sch.add(mesh(new THREE.TorusGeometry(0.45, 0.04, 6, 16, Math.PI), mats.steel, x, 0, 1.0)); }
-    const bikeCols = [0xe8322a, 0x1f8ad8, 0x2a2a2a, 0x3ab84a]; for (let i = 0; i < 4; i++) { const b = new THREE.Group(); b.position.set(-15 + i * 2.2, 0, 1.0); sch.add(b); [-0.55, 0.55].forEach(z => { const wh = mesh(new THREE.TorusGeometry(0.33, 0.04, 6, 20), mats.black, 0, 0.36, z); wh.rotation.y = Math.PI / 2; b.add(wh); }); const fr = box(0.05, 0.05, 1.0, M({ color: bikeCols[i] }), 0, 0.6, 0); b.add(fr); b.add(box(0.05, 0.4, 0.05, M({ color: bikeCols[i] }), 0, 0.5, -0.3)); }
+  const marble = M({ map: canvasTex(512, 512, (x, w, h) => { const rr = rng(77); x.fillStyle = '#f4efe6'; x.fillRect(0, 0, w, h); for (let i = 0; i < 40; i++) { x.strokeStyle = `rgba(150,140,130,${0.08 + rr() * 0.12})`; x.lineWidth = 1 + rr() * 2; x.beginPath(); let px = rr() * w, py = rr() * h; x.moveTo(px, py); for (let k = 0; k < 6; k++) { px += (rr() - 0.4) * 90; py += (rr() - 0.5) * 60; x.lineTo(px, py); } x.stroke(); } for (let j = 0; j < 8; j++) { x.fillStyle = 'rgba(120,110,100,0.12)'; x.fillRect(0, j * 64, w, 2); } }, [3, 3]), roughness: 0.35 });
+  const goldM = M({ color: 0xffc81e, metalness: 0.9, roughness: 0.22, emissive: 0x5a3a00, emissiveIntensity: 0.3 });
+  const palFac = M({ map: facadeTex('#f2ece0', '#e8b820', '#6a9cc8', 91), roughness: 0.4 });
+  { // Haupthaus + Flügel (Marmor, goldene Fensterrahmen), Gesimse in Gold
+    const main = facadeBox(52, 15, 18, palFac, marble, 3.4, 5); main.position.set(0, 7.5, -12); sch.add(main);
+    sch.add(box(53, 0.8, 19, goldM, 0, 15.2, -12)); sch.add(boxUV(53, 1.4, 19, marble, 0, 0.7, -12, 3));
+    [-1, 1].forEach(s => { const wing = facadeBox(12, 11, 22, palFac, marble, 3.4, 5); wing.position.set(s * 24.5, 5.5, 5); sch.add(wing); sch.add(box(12.6, 0.6, 22.6, goldM, s * 24.5, 11.2, 5)); sch.add(boxUV(12.6, 1.2, 22.6, marble, s * 24.5, 0.6, 5, 3));
+      for (let z = -4; z <= 14; z += 3) { const u = mesh(new THREE.SphereGeometry(0.5, 12, 8), goldM, s * 24.5 + s * 5.8, 12.0, z); sch.add(u); } });
+    // Säulenhalle (Tempelfront) vor dem Haupthaus: Podest, 10 Säulen mit Goldkapitell, Gebälk, Giebel
+    sch.add(boxUV(34, 1.3, 7, marble, 0, 0.65, -0.3, 2));
+    for (let k = 0; k < 5; k++) sch.add(boxUV(34 + 2 - k * 0.4, 0.26, 1.0, marble, 0, 0.13 + k * 0.26, 3.6 - k * 0.5 + 0.0, 2));
+    for (let i = 0; i < 10; i++) { const x = -15.3 + i * 3.4; const c = mesh(new THREE.CylinderGeometry(0.62, 0.72, 11.2, 20), marble, x, 1.3 + 5.6, 1.2); sch.add(c); sch.add(box(1.7, 0.5, 1.7, goldM, x, 12.75, 1.2)); sch.add(box(1.7, 0.4, 1.7, marble, x, 1.5, 1.2)); for (let f = 0; f < 10; f++) { const a = f / 10 * Math.PI * 2; sch.add(box(0.06, 10.6, 0.06, M({ color: 0xd8d0c0 }), x + Math.cos(a) * 0.66, 6.9, 1.2 + Math.sin(a) * 0.66)); } }
+    sch.add(boxUV(36, 1.0, 6.5, marble, 0, 13.5, -0.6, 2));
+    // Fries mit riesigem Gold-Schriftzug TALERSCHULE
+    const ft = canvasTex(2048, 200, (x, w, h) => { x.fillStyle = '#2a1e10'; x.fillRect(0, 0, w, h); x.font = 'bold 168px Poppins'; x.textAlign = 'center'; x.textBaseline = 'middle'; const g = x.createLinearGradient(0, 20, 0, 180); g.addColorStop(0, '#fff2a0'); g.addColorStop(0.5, '#ffc81e'); g.addColorStop(1, '#b07800'); x.fillStyle = g; x.letterSpacing = '24px'; x.fillText('TALERSCHULE', w / 2, h / 2 + 10); x.strokeStyle = '#ffc81e'; x.lineWidth = 8; x.strokeRect(10, 10, w - 20, h - 20); });
+    const fr = new THREE.Mesh(new THREE.PlaneGeometry(34, 3.3), new THREE.MeshStandardMaterial({ map: ft, emissive: 0xffffff, emissiveMap: ft, emissiveIntensity: 0.35, roughness: 0.35, metalness: 0.3 })); fr.position.set(0, 15.6, 2.66); sch.add(fr); sch.add(box(35, 3.5, 0.5, marble, 0, 15.6, 2.38));
+    const ped = gable(36, 6, 6.5, marble); ped.position.set(0, 17.35, -0.6); sch.add(ped);
+    const ce = mesh(new THREE.CylinderGeometry(2.0, 2.0, 0.3, 32), goldM, 0, 19.3, 2.6); ce.rotation.x = Math.PI / 2; sch.add(ce); const cel = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 2.8), new THREE.MeshBasicMaterial({ map: label('€', { bg: 'none', color: '#7a4a00', size: 220, w: 256, h: 256 }), transparent: true })); cel.position.set(0, 19.3, 2.77); sch.add(cel);
+    // Kuppel mit Goldrippen + drehende Riesenmünze
+    const dome = mesh(new THREE.SphereGeometry(8.5, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), M({ color: 0xe8b040, metalness: 0.75, roughness: 0.3, emissive: 0x4a2a00, emissiveIntensity: 0.25 }), 0, 16, -13); sch.add(dome); sch.add(mesh(new THREE.CylinderGeometry(8.8, 8.8, 2.4, 32), marble, 0, 16.4, -13));
+    for (let k = 0; k < 16; k++) { const a = k / 16 * Math.PI * 2; const rb = mesh(new THREE.TorusGeometry(8.55, 0.12, 6, 24, Math.PI / 2), goldM, 0, 16, -13); rb.rotation.set(0, a, Math.PI / 2); sch.add(rb); }
+    const coinG = new THREE.Group(); coinG.position.set(0, 27.5, -13); sch.add(coinG); const cn = mesh(new THREE.CylinderGeometry(2.4, 2.4, 0.4, 40), goldM, 0, 0, 0); cn.rotation.x = Math.PI / 2; coinG.add(cn); [-1, 1].forEach(s => { const f = new THREE.Mesh(new THREE.CircleGeometry(2.1, 40), new THREE.MeshStandardMaterial({ map: label('1 €', { bg: '#ffc81e', color: '#7a4a00', size: 120, w: 256, h: 256 }), metalness: 0.6, roughness: 0.3 })); f.position.z = s * 0.21; f.rotation.y = s > 0 ? 0 : Math.PI; coinG.add(f); }); coinG.add(cyl(0.15, 0.15, 3, goldM, 0, -2.6, 0, 8)); sch.userData.coin = coinG;
+    // Eingang: offene runde Tresortür (Stahl mit Goldbolzen), dahinter warmes Licht
+    sch.add(mesh(new THREE.CircleGeometry(2.6, 40), new THREE.MeshBasicMaterial({ color: 0xffd890 }), 0, 4.0, -2.94));
+    const ring = mesh(new THREE.TorusGeometry(2.75, 0.35, 12, 40), M({ color: 0x9aa4b0, metalness: 0.9, roughness: 0.25 }), 0, 4.0, -2.85); sch.add(ring);
+    const vd = new THREE.Group(); vd.position.set(2.75, 4.0, -2.6); vd.rotation.y = -1.25; sch.add(vd); const vdd = mesh(new THREE.CylinderGeometry(2.6, 2.6, 0.9, 40), M({ color: 0xb0b8c4, metalness: 0.9, roughness: 0.2 }), 2.6, 0, 0.3); vdd.rotation.x = Math.PI / 2; vd.add(vdd);
+    for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; const b = mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.6, 10), goldM, 2.6 + Math.cos(a) * 2.2, Math.sin(a) * 2.2, 0.85); b.rotation.x = Math.PI / 2; vd.add(b); }
+    const whl = mesh(new THREE.TorusGeometry(0.8, 0.09, 8, 24), goldM, 2.6, 0, 0.85); vd.add(whl); [0, 1, 2].forEach(k => { const sp = box(1.7, 0.1, 0.1, goldM, 2.6, 0, 0.85); sp.rotation.z = k * Math.PI / 3; vd.add(sp); });
+    const vl = new THREE.PointLight(0xffd08a, 14, 14, 1.4); vl.position.set(0, 4, -1); sch.add(vl);
+    // Goldene Laternen an der Treppe
+    [-9, 9].forEach(x => { sch.add(cyl(0.12, 0.15, 3.6, goldM, x, 3.1, 3.4, 10)); sch.add(sphere(0.38, new THREE.MeshBasicMaterial({ color: 0xfff0c0 }), x, 5.1, 3.4, 12)); });
+  }
+  // Roter Teppich vom Tor bis zur Tresortür, Palmen in Goldkübeln, Münzbrunnen
+  { const rc = M({ color: 0xc8142a, roughness: 0.9 }); const cp = mesh(new THREE.PlaneGeometry(3, 30), rc, 0, 0.045, 17); cp.rotation.x = -Math.PI / 2; cp.castShadow = false; add(cp); [-1.55, 1.55].forEach(x => add(box(0.12, 0.03, 30, goldM, x, 0.05, 17)));
+    for (let k = 0; k < 5; k++) { const z = 3.6 - k * 0.5 - 0.25; add(box(3, 0.02, 1.0, rc, 0, 0.27 + k * 0.26, z)); }
+    const palmPot = (x, z) => { const g = new THREE.Group(); g.position.set(x, 0, z); add(g); g.add(cyl(0.55, 0.42, 0.9, goldM, 0, 0.45, 0, 16)); for (let i = 0; i < 7; i++) g.add(cyl(0.13 - i * 0.006, 0.15 - i * 0.006, 0.6, M({ color: 0x8a6a48, roughness: 0.9 }), Math.sin(i * 0.3) * 0.12, 1.2 + i * 0.6, 0, 8));
+      for (let k = 0; k < 7; k++) { const a = k / 7 * Math.PI * 2; const lf = box(0.4, 0.04, 1.8, M({ color: 0x3aa83a, roughness: 0.8 }), Math.sin(a) * 0.8, 5.3, Math.cos(a) * 0.8); lf.rotation.order = 'YXZ'; lf.rotation.y = a; lf.rotation.x = 0.4; g.add(lf); } };
+    [4, 11, 18, 25].forEach(z => { palmPot(-4.6, z); palmPot(4.6, z); });
+    const fx = -9.5, fz = 22; add(cyl(2.4, 2.6, 0.7, marble, fx, 0.35, fz, 28)); const wt = cyl(2.15, 2.15, 0.05, M({ color: 0x3ac8f0, roughness: 0.05, metalness: 0.3, emissive: 0x0a4a6a, emissiveIntensity: 0.4 }), fx, 0.66, fz, 28); add(wt);
+    add(cyl(0.35, 0.5, 2.2, marble, fx, 1.1, fz, 12)); add(cyl(1.0, 0.3, 0.3, goldM, fx, 2.3, fz, 16));
+    for (let k = 0; k < 24; k++) { const a = k * 2.4, rr = 0.4 + (k % 5) * 0.33; add(cyl(0.08, 0.08, 0.02, goldM, fx + Math.cos(a) * rr, 0.69, fz + Math.sin(a) * rr, 10)); }
+    const jet = mesh(new THREE.ConeGeometry(0.6, 1.6, 12, 1, true), M({ color: 0xcfefff, transparent: true, opacity: 0.45, depthWrite: false, roughness: 0.05 }), fx, 3.2, fz); jet.rotation.x = Math.PI; add(jet);
+    // goldenes Tor mit Schriftzug-Bogen am Hof-Eingang (z = 31)
+    [-1, 1].forEach(s => { add(boxUV(1.2, 5.2, 1.2, marble, s * 4.2, 2.6, 31, 1)); add(sphere(0.6, goldM, s * 4.2, 5.7, 31, 16)); });
+    const arc = new THREE.Mesh(new THREE.TorusGeometry(4.2, 0.18, 8, 32, Math.PI), goldM); arc.position.set(0, 5.2, 31); add(arc);
+    const at = canvasTex(1024, 220, (x, w, h) => { x.clearRect(0, 0, w, h); x.font = 'bold 150px Poppins'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.lineWidth = 14; x.strokeStyle = '#5a3a00'; x.strokeText('WILLKOMMEN', w / 2, h / 2 + 6); x.fillStyle = '#ffd84a'; x.fillText('WILLKOMMEN', w / 2, h / 2 + 6); });
+    const ap = new THREE.Mesh(new THREE.PlaneGeometry(6, 1.3), new THREE.MeshBasicMaterial({ map: at, transparent: true })); ap.position.set(0, 7.0, 31.1); add(ap);
   }
   // Schulhof (Pflaster), Himmel-und-Hölle, Bänke, Bäume
   plane(36, 31, mats.paving, 0, 0.02, 13, 9, 8);

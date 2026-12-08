@@ -62,17 +62,19 @@ function poolParty(t) { const P = POOL; [[kofi, -2.5, 1.4], [sophie, 2.0, 0.6], 
   place(moritz, [P[0] + 7.6, 0.2, P[2] - 1.5], -0.2, { sit: true }, 'grin'); moritz.userData.torso.rotation.x = -0.5; }
 
 // ---------- Licht ----------
-const DAY = { skyTop: 0x2f84e8, skyHor: 0xbfdcf4, fog: 0xc8dcee, fogD: 0.0022, key: [0xfff2e0, 2.6, [-0.45, 0.8, 0.6]], hemi: [0xe4eefc, 0x8a9a70, 0.95], clouds: true, sat: 1.24, con: 1.1, vig: 0.15, bloom: 0.14, exp: 0.94 };
-const SUN = { ...DAY, key: [0xfff0d0, 3.0, [-0.3, 0.85, 0.7]], bloom: 0.22 };
-const INSIDE = { ...DAY, key: [0xfff4e0, 1.2, [-0.4, 0.8, 0.5]], hemi: [0xffffff, 0xd8c8b0, 1.55], fogD: 0.0008, clouds: false, sat: 1.2, exp: 1.0 };
-const DARK = { ...INSIDE, key: [0xb8ccff, 0.55, [-0.9, 0.45, 0.15]], hemi: [0x8a9ac8, 0x3a3430, 0.5], sat: 1.0, vig: 0.38, bloom: 0.12, exp: 0.82, env: 0.25, fill: 0.1, blackout: 0.22 };
-const CEL = { ...INSIDE, key: [0xffe0b0, 0.6, [-0.3, 0.9, 0.4]], hemi: [0xffe8c8, 0x8a7a60, 0.95], sat: 1.15, vig: 0.24, exp: 1.0 };
-const SEP = { ...DAY, sep: 0.82, sat: 1.0, vig: 0.28 };
+// Licht-Konzept Talerschule (Nils 08.12.: Licht als Regie): draußen goldene Stunde (tiefe warme Sonne, lange Schatten, Gold glänzt, Bloom),
+// Mensa/Klasse warm-golden, Stromausfall kalt-blau mit Fensterlicht, Fahrradkeller kalt und karg mit einer warmen Glühbirne (Arm vs. Reich), Rückblende sepia.
+const DAY = { skyTop: 0x2f62c8, skyHor: 0xffc890, fog: 0xffd8b0, fogD: 0.0032, key: [0xffc080, 3.1, [-0.65, 0.38, 0.62]], hemi: [0xd8d0f0, 0x8a7a50, 0.9], fill: 0.35, rim: [0xffd0a0, 0.9], env: 0.7, clouds: true, sat: 1.26, con: 1.12, vig: 0.2, bloom: 0.32, exp: 0.96 };
+const SUN = { ...DAY, key: [0xffd090, 3.5, [-0.5, 0.45, 0.7]], bloom: 0.42 };
+const INSIDE = { ...DAY, key: [0xffd8a8, 1.4, [-0.6, 0.5, 0.5]], hemi: [0xfff0dc, 0xc8a878, 1.35], fill: 0.4, rim: [0xffc890, 0.5], fogD: 0.0008, clouds: false, sat: 1.22, vig: 0.2, bloom: 0.25, exp: 1.0 };
+const DARK = { ...INSIDE, key: [0x9ab8ff, 0.7, [-0.9, 0.45, 0.15]], hemi: [0x7a90c8, 0x2a2a34, 0.5], rim: [0x8ab0ff, 0.8], sat: 1.05, vig: 0.4, bloom: 0.2, exp: 0.85, env: 0.25, fill: 0.12, blackout: 0.18 };
+const CEL = { ...INSIDE, key: [0xa8c0e8, 0.55, [-0.4, 0.9, -0.6]], hemi: [0x9aa8c8, 0x4a4438, 0.7], fill: 0.2, rim: [0xffc890, 0.4], env: 0.35, sat: 1.1, vig: 0.38, bloom: 0.3, exp: 1.02 };
+const SEP = { ...DAY, sep: 0.82, sat: 1.0, vig: 0.3 };
 
 // ---------- Shot-Plan ----------
 const PL = [
   // 0 An meiner Schule kriegst du für jede Note Geld.
-  [{ o: DAY, s(k, t) { yardKids(t); walk(ich, [-1, 0, 16], [-1, 0, 18], k, 'smile', 6); walk(emil, [5, 0, 12], [4.5, 0, 13], k, 'grin', 6); }, c: mv([1.5, 15, 55], [1.2, 11, 47], [0, 7.5, -3], [0, 5.5, 6], 56, { shadow: 50 }) },
+  [{ o: DAY, s(k, t) { yardKids(t); walk(ich, [-1, 0, 16], [-1, 0, 18], k, 'smile', 6); walk(emil, [5, 0, 12], [4.5, 0, 13], k, 'grin', 6); }, c: mv([0.4, 6.0, 62], [0.3, 6.5, 50], [0, 13.5, 0], [0, 12.0, 2], 50, { shadow: 50 }) },
    { o: DAY, s(k, t) { yardKids(t, 'smile', [4]); }, c: mv([-6.75, 3.3, 15.0], [-6.95, 3.3, 14.4], [-9.5, 3.3, 7.5], null, 48, { shadow: 10 }) }],
   // 1 Für eine Eins:
   [{ o: SUN, s(k, t) { yardKids(t, 'smile', [0]); place(lara, [-2, 0, 12], 0.3, {}, 'grin'); showSheet(R.sheet1, lara, 1.6, 0.12); }, c: faceCam(lara, 1.9, 0.3, -0.3, 48) }],
@@ -236,6 +238,6 @@ window.renderFrame = (n) => {
   const c = sh.c(k);
   const m = E.setMode('day', sh.o || DAY);
   if (c.shake) { const a = c.shake; c.target = c.target.clone().add(new THREE.Vector3(Math.sin(t * 83) * 0.05 * a, Math.sin(t * 71) * 0.05 * a, 0)); }
-  E.render(c, m); return [sh.sent, sh.idx];
+  R.sch.userData.coin.rotation.y = t * 1.4; E.render(c, m); return [sh.sent, sh.idx];
 };
 window.R = R; window.ready = true;

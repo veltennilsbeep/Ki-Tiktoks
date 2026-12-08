@@ -14,8 +14,9 @@
 
 ## Voice-over (226 Wörter) – `plan/skript.txt`, Prompt `plan/prompt.txt` (Adam, eleven_v4, 1 Take, 1.622 Credits, roh 88,6 s → geschnitten 67,1 s)
 
-## VARIABLE 2 – Welt/Orte
-- TALERSCHULE: große weiße Schule (U-Form, 3 Etagen), bunte Schrift, goldene/grüne €-Fahnen, Noten-Kurs-Tafel wie an der Börse, goldene „1“ auf Sockel, Sportplatz, dichte Stadt ringsum.
+## VARIABLE 2 – Welt/Orte (v2, 08.12. abends nach Nils' Feedback neu gestaltet)
+**Look-Konzept v2:** Talerschule = Gold-Bank-Palast: Marmor-Tempelfront mit 10 Säulen und Gold-Kapitellen, riesiger Gold-Schriftzug TALERSCHULE im Fries, Kuppel mit drehender 1-€-Riesenmünze, offene runde Tresortür als Eingang, roter Teppich, Palmen in Goldkübeln, Münzbrunnen, goldenes Tor „WILLKOMMEN“. Licht: goldene Stunde draußen (tiefe Sonne, lange Schatten, Gold glänzt), Klasse/Mensa warm, Stromausfall kalt-blau, Fahrradkeller kalt und karg mit einer warmen Glühbirne (Arm gegen Reich). Wiedererkennung: Tresortür, drehende Münze, roter Teppich.
+**v1 (verworfen):** - TALERSCHULE: große weiße Schule (U-Form, 3 Etagen), bunte Schrift, goldene/grüne €-Fahnen, Noten-Kurs-Tafel wie an der Börse, goldene „1“ auf Sockel, Sportplatz, dichte Stadt ringsum.
 - Villa Emil direkt rechts neben dem Schulhof: weiße Glas-Villa mit Goldrahmen, Pool mit Rutsche und Schwimmringen, Palmen, Liegen, Sonnenschirme, goldenes Auto, Glaszaun zum Schulhof.
 - Fahrradkeller: Beton, Rohre, Glühbirne, Kellerfenster, 13 Fahrräder, Schild; mein Karton („MEIN ZIMMER“, ZERBRECHLICH) mit Kissen, Kiste als Tisch, Taschenlampe, Spardose.
 - Mensa: gelbe Wände, Fliesen, Theke mit Essen, Preistafel und Aufsteller „SCHNITZEL 300 €“, goldener Tisch der Reichen, normaler Tisch, Kartenterminal.
