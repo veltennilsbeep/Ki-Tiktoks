@@ -86,6 +86,16 @@ Drei Tracks in `formate/meine-schule/musik/`, frei kombinierbar, auch Wechsel in
 - **cry.mp3** (Cigarettes After Sex – „Cry“): **der Song für wirklich traurige Momente** (Freundschaft zerbricht, allein, ausgelacht, Backstory). Immer nehmen, wenn es richtig traurig wird.
 Im Skript pro Abschnitt notieren, welcher Track läuft (z. B. „0–12 s numbers → 12–30 s cry → 30–45 s fallen_down → ab Wendung numbers“).
 
+## 5b. Welt, Gebäude und Licht – jedes Mal neu erfinden (Nils, 08.12., verbindlich)
+Nils: „Die Schulen sehen immer gleich aus.“ Weltbau kostet keine Credits, nur Zeit – hier wird **richtig Mühe und Zeit** investiert. Gilt für jede Folge, auch für Video 2 des Tages.
+1. **Alles neu ausdenken.** Schulgebäude, Orte, Requisiten und Licht werden für jede Folge **neu entworfen und neu gebaut**, passend zum Schulkonzept. **Verboten:** den Schulbau der vorigen Folge mit anderem Schild/anderen Fahnen wiederverwenden (so passiert bei Monsterschule und Talerschule = dieselbe weiße U-Schule). Wiederverwenden darf man nur Technik (Engine, Avatare, Texturen, Stadt-Generator ganz hinten am Horizont).
+2. **Look-Konzept vor dem Bauen** (im Skript unter „VARIABLE 2“ ausschreiben): Architektur-Idee, die das Konzept sofort erzählt (Monsterschule = schiefes Spukschloss auf dem Hügel; Noten-Geld = protziger Goldpalast mit Bankfassade und Tresor-Tor …), Tageszeit, Farbpalette (3–4 Farben), Lichtstimmung pro Ort, **3 Wiedererkennungs-Elemente**, die es nur in dieser Folge gibt.
+3. **Licht ist Regie, kein Standardmodus.** Pro Ort eigenes Licht passend zur Stimmung: Gegenlicht/Rim-Light auf Figuren, echte Lichtquellen im Bild (Fenster, Lampen, Laternen, Kerzen, Bildschirme), Nebel und Lichtstrahlen, warm gegen kalt. Gruselige/düstere Konzepte sind auch wirklich düster und cinematisch (Dämmerung, Nebel, Mondlicht, warme Einzelquellen), lustige knallig und sonnig. Gesichter bleiben immer lesbar. Lichtwechsel im Verlauf, wenn die Stimmung kippt.
+4. **Schulname groß und lesbar:** Schriftzug/Schild so platzieren, dass die erste Einstellung ihn komplett und deutlich zeigt (nicht nur als kleine Buchstaben auf der Fassade).
+5. **Look-Check vor dem Shot-Plan:** 3–4 Testbilder in voller Qualität (Schule total, Hauptinnenraum, eine Nahaufnahme Gesicht, eine Stimmungs-Szene) rendern und ehrlich prüfen: Sieht es nach etwas Eigenem aus oder nach „Standard“? Sieht man sofort, was an dieser Schule besonders ist? Wenn nein: weiter bauen. Erst danach Kameras planen.
+6. **Zeitbudget:** mindestens **60–90 Minuten nur für Welt und Licht** pro Folge (ohne Renderzeit). Es ist genug Zeit bis 14 Uhr – lieber hier investieren als bei Korrekturen sparen.
+7. **Im Prüfdurchgang 1 zusätzlich der Look:** Jede Einstellung auch auf Licht/Stimmung prüfen (flach? langweilig? gleiche Grundhelligkeit überall?) – nicht nur auf Kamerafehler.
+
 ## 6. Ausgabeformat
 ```
 # Meine Schule – Folge N: „<Hook-Satz>“
@@ -125,4 +135,6 @@ Danach die **vier Variablen** für roblox-schule-video: VARIABLE 1 Voice-over (w
 - [ ] Länge passend zur Stimmung (lustig/episch ≤ 230 Wörter)?
 - [ ] Kindgerecht, hell, Farben satt, aber nicht cartoonig (kein Blut, nichts Brutales, keine Romanze)?
 - [ ] Musik-Plan pro Abschnitt notiert?
+- [ ] Schule/Welt komplett neu entworfen (nicht der Bau der letzten Folge), Look-Konzept + Look-Check gemacht, Licht pro Ort passend zur Stimmung, Schulname groß lesbar?
+- [ ] Story-Skelett in ≥ 3 von 5 Punkten anders als die letzten 3 Folgen?
 - [ ] Folgen-Log im LERNLOG ergänzt?

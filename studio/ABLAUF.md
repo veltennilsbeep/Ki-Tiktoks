@@ -72,6 +72,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 1. Auf den Plan warten: bis zu 30 Min. alle 2 Min. `git fetch` und nach `studio/plan/<datum>/<format>.md` schauen. Fehlt er danach: selbst kurz analysieren (A1–A3 nur für dieses Format).
 2. Skills des Formats laden und befolgen. Neuer Ordner `formate/<format>/folgen/<datum>-<thema>/`, Vorlage = neueste Folge.
 3. Skript → ElevenLabs-Voice-Over (Stimme laut Skill) → Downloader-Auftrag (siehe CLAUDE.md) → Szene bauen.
+3b. **Welt und Licht (Nils, 08.12., alle Formate):** jede Folge neu entwerfen statt den Bau der letzten Folge umzuschildern, Look-Konzept + Look-Check mit 3–4 Testbildern vor dem Shot-Plan, Licht pro Ort passend zur Stimmung, mindestens 60–90 min nur für Welt/Licht. Details für Meine Schule: `formate/meine-schule/BAUKASTEN.md` Abschnitt 5b.
 4. Vorschau 540×960 rendern. **Prüfdurchgang 1:** Kontaktblatt (alle ~1 s ein Bild) ansehen, Hook in den ersten 1–2 s, Kamera/Bildausschnitt, Licht, Untertitel lesbar und synchron, Flacker- und Schwarzbild-Check per Skript, Tonpegel (Stimme klar, Musik darunter). Alles Gefundene beheben.
 4b. Videoende prüfen: Das Video endet ≤ 0,3 s nach dem letzten gesprochenen Wort (kein Musik-Ausklang).
 5. **Prüfdurchgang 2** auf dem korrigierten Stand. Dann final 1080×1920 laut Skill rendern. Datei muss < 95 MB sein (sonst neu kodieren).
