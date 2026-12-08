@@ -19,7 +19,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 | in-dieser-stadt | „In dieser Stadt“ (Roblox, eingestellt 05.12.) | in-dieser-stadt-* |
 | tier-doku | Tier-Doku | tier-doku-skript, tier-doku-video |
 | frutiger-aero | Frutiger Aero / Zukunft | aero-zukunft-skript, aero-zukunft-video |
-| erfindungen | Erfindungen bauen | erfindungen-skript, erfindungen-video |
+| erfindungen | **eingestellt 08.12.** (Kanal ron.films pausiert, wartet auf neues Format von Nils) | – |
 | raum-design | Raum Design | raumdesign-skript, raumdesign-video |
 | twitch-papierkorb-clipbot | Twitch-Clips → Shorts (läuft lokal auf Nils’ PC) | twitch-papierkorb-clips |
 
@@ -29,6 +29,8 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 - **Entscheidung 05.12. (später am Tag):** Der Kanal macht **nur noch Erfindungen im Toaster-Stil** („Zack-D.-Films-Stil“ = blauer/Cyan-Hintergrund, Format `erfindungen`, Skills erfindungen-skript/-video). Täglich 1 Video, fertig bis 14 Uhr, Nils schaut bis 18 Uhr drüber, ohne Einwand wird um 18 Uhr für TikTok + YouTube eingeplant.
 - Den Stil aus Nils’ Beispielvideos (EngineeredWithin, „How does a drill work“: Pixel-Art-3D, Schnitt auf den Beat, ohne Stimme; Instagram /p/DgNncIuxUZg, /p/DeoeR6dAacz, /p/Dgd3pwvysUe) nutzt Nils evtl. später auf einem anderen Kanal – nicht hier.
 - Jedes Video soll besser werden als das vorige (Zahlen im Lernlog `formate/erfindungen/LERNLOG.md`).
+
+- **Neue Entscheidung 08.12. (nachmittags): Erfindungen ist auch eingestellt** – performt nicht, kein Video ist wirklich gut gegangen. Für den Kanal (Brand 8268711, ron.films / TikTok @ueberlebens_quiz) **nichts mehr produzieren**, bis Nils ein neues Format vorgibt. Die Punkte oben zum Erfindungs-Format gelten nur noch als Historie.
 
 ## Regeln
 - Neue Folge = neuer Ordner `formate/<format>/folgen/<name>/`. Als Vorlage die neueste Folge desselben Formats kopieren.
