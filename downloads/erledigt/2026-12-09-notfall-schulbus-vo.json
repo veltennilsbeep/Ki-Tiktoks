@@ -1,0 +1,97 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_l01.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_f01.mp3",
+  "bytes": 89893,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_r1.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_b01.mp3",
+  "bytes": 69413,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_f02.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_l02.mp3",
+  "bytes": 97417,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_t01.mp3",
+  "bytes": 91147,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_r2.mp3",
+  "bytes": 73175,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_f03.mp3",
+  "bytes": 107866,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_r3.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_f04.mp3",
+  "bytes": 57711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_t02.mp3",
+  "bytes": 76937,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_k01.mp3",
+  "bytes": 109120,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_k02.mp3",
+  "bytes": 73175,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_t03.mp3",
+  "bytes": 74429,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_r4.mp3",
+  "bytes": 69413,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_k03.mp3",
+  "bytes": 63144,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_t04.mp3",
+  "bytes": 86132,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-09-schulbus-teil1/audio/vo/vo_end.mp3",
+  "bytes": 78191,
+  "ok": true
+ }
+]
