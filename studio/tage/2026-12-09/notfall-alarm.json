@@ -19,14 +19,16 @@
         "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
       "upload": {
         "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
         "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
         "tiktok_titel": "Der Schulbus – Teil 1"
       },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4"
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+      "geplant_fuer": "2026-12-10 10:00",
+      "metricool_post": 461186263
     }
   ]
 }

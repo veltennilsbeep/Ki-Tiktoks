@@ -1,62 +1,66 @@
 {
- "videos": [
-  {
-   "id": "2026-12-09-ronblox-meine-schule-zauberschule",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "Heute bin ich von der Zauberschule geflogen.",
-   "dauer": "64 s",
-   "was_neu": [
-    "Erste Folge in der Bauart B3 „rückwärts erzählt“ (laut Plan): Der erste Satz ist das Ende – „Heute bin ich von der Zauberschule geflogen. Weil ich die ganze Schule weggezaubert hab. Mit allen Lehrern drin.“ – dazu im ersten Bild: ich fliege auf dem Besen aus dem Fenster",
-    "Skelett in 5 von 5 Punkten anders als Tauben/Monster/Noten-Geld: Ich bin diesmal Täter statt Außenseiter, Auslöser ist mein eigener Fehler, Eskalation in Stufen (Knurz → Eisenberg → ganze Schule), ein anderer (Mika, den ich auslache) löst es, Ende ist ein Gag gegen mich – kein „Freundschaft heilt“",
-    "Gepflanzte Hinweise statt Zufall: „Wer selbst lernt, kann zurückzaubern“ (Mikas Lösung), „alles landet im Fundbüro“ (Knurz korrigiert drei Stunden alle Hausaufgaben – meine waren leer), Pointe greift den Hook auf („geflogen – auf einem Besen, durchs Fenster“)",
-    "Komplett neue Welt (BAUKASTEN 5b): Märchenschloss aus Sandstein mit schiefen Türmen und goldenen Sternen, schwebender Bücherring um den Hauptturm, Buntglas-Rosette, riesiges Schild ZAUBERSCHULE FUNKELSTEIN im ersten Bild, Zauberbrunnen, Erkerfenster, Altstadt mit Giebelhäusern rundum; Klasse mit schwebenden Kerzen und Buntglas-Licht, Fundbüro-Gewölbe mit Hausaufgaben-Berg",
-    "Licht als Regie: sonniger Märchen-Vormittag, warme Kerzen-Klasse, kalt-blaues Fundbüro mit warmen Laternen, bei „Und das Fundbüro?“ kippt es ins Bewölkt-Kühle, beim Zurückzaubern Glanz",
-    "Kürzer: 64 s (Tauben 68, Noten-Geld 67); Musik numbers → fallen_down (Direktor, Panik, Wiese) → numbers, kein „Cry“ (weniger YouTube-Risiko)"
-   ],
-   "pruefung": [
-    "Durchgang 1: Look-Check mit 4 Testbildern, 61 Einstellungen in 4 Runden – Kameras in Hüten/Armen/einem Haus, zu große Puff-Wolken, überstrahltes Fundbüro, spiegelverkehrter Test, Bart wie ein Block korrigiert; check_sync 0/52",
-    "Durchgang 2: MP4-Kontaktblatt, Hook + 2 Einstellungen neu gerendert (Schild jetzt komplett im ersten Bild); flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 11,7 / 14,1 / 11,9 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 64,4 s, 72 MB"
-   ],
-   "slot": "10:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-zauberschule.mp4",
-   "upload": {
-    "text": "Heute bin ich von der Zauberschule geflogen … weil ich die ganze Schule weggezaubert hab 🪄 Hättet ihr die Mathearbeit auch weggezaubert? #roblox #robloxstory #meineschule #storytime #schule #fyp",
-    "youtube_titel": "Ich hab meine ganze Zauberschule weggezaubert 🪄 #roblox #shorts",
-    "tiktok_titel": "Ganze Schule weggezaubert",
-    "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-zauberschule.mp4"
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-09-zauberschule"
-  },
-  {
-   "id": "2026-12-09-ronblox-meine-schule-tierschule",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "An meiner Schule gehen nur Tiere – und alle glauben, ich hab den Pokal geklaut.",
-   "dauer": "71 s",
-   "was_neu": [
-    "Erste Folge in der Bauart B2 „Krimi zum Mitraten“ (laut Plan): Ich bin ein Waschbär und werde wegen der Maske verdächtigt, 3 Verdächtige mit Alibis aus dem Tier-Konzept (Elster klaut Glänzendes – Pokal zu schwer; Maulwurf-Loch unter der Vitrine – führt zum Pudding; Chamäleon seit heute früh verschwunden)",
-    "Echtes Mitraten: Vor der Auflösung „Na? Wer war's? Schreibt's in die Kommentare“ über der Gegenüberstellung – und der Hinweis ist fair: Cleo steht in JEDER Hallen-Einstellung getarnt in der Tapete neben der Vitrine (blinzelt sogar), Hugo sagt früh „Die … Wand …“",
-    "Skelett 5/5 anders als Monster/Noten-Geld/Zauber: Ich = Verdächtiger + Ermittler, Auslöser von außen, Ermittlung gegen die Zeit, ich kombiniere einen gepflanzten Hinweis, Ende = Twist (die Wand ist die Täterin) + Gag („Die Wand … hat … den Pokal.“ – „Danke, Hugo.“); Cleo bekommt ein Motiv (nie gewonnen, weil sie nie einer sieht)",
-    "Komplett neue Welt: Holz-Schulhaus, durch dessen Dach ein Riesenbaum mit Nest-Klassenzimmern und Hängebrücken wächst, Türen in drei Größen (Maus/normal/Giraffe), Maulwurfshügel, Ententeich, Schild TIERSCHULE PFOTENHOF im ersten Bild; Pokalhalle mit Streifentapete und Vitrine im Spot, Mensa mit Pudding-Berg, Gegenüberstellungs-Wand",
-    "Erste Tier-Figuren im Format (Waschbär, Faultier, Elster, Maulwurf, Chamäleon, Eule + Hase/Fuchs/Schwein/Panda), alle mit Streetwear-Details (Zip-Hoodie, Goldketten, Bauhelm mit Lampe, Schärpe …)",
-    "Licht als Regie: sonniger Morgen draußen, Krimi-Licht in der Halle (Spot mit Lichtkegel), harte Spots in der Gegenüberstellung, „Wer war's?“ entsättigt, Erinnerungen sepia, nach der Enthüllung warm; Musik numbers → fallen_down → numbers, kein „Cry“"
-   ],
-   "pruefung": [
-    "Durchgang 1: Look-Check + 68 Einstellungen in 3 Runden – Elster/Maulwurf-Gesichter zu dunkel, Spind massiv statt hohl, Halle links zu dunkel, Rasen-Flimmern im Innenboden, 7 Kameras hinter/in Figuren korrigiert; check_sync 0/54",
-    "Durchgang 2: MP4-Kontaktblatt + Hook-/Enthüllungs-Standbild; flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9 / 13,5 / 11,2 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 70,7 s, 68 MB"
-   ],
-   "slot": "18:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-tierschule.mp4",
-   "upload": {
-    "text": "An meiner Schule gehen nur Tiere … und alle glauben, ich hab den goldenen Pokal geklaut 🦝🏆 Wer war's? Schreibt's in die Kommentare! #roblox #robloxstory #meineschule #storytime #krimi #fyp",
-    "youtube_titel": "Wer hat den Pokal geklaut? 🦝🏆 Krimi an der Tierschule #roblox #shorts",
-    "tiktok_titel": "Wer hat den Pokal geklaut?",
-    "erster_kommentar": "Wer war's? Habt ihr's vor der Auflösung gewusst? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-tierschule.mp4"
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-09-tierschule"
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-09-ronblox-meine-schule-zauberschule",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "Heute bin ich von der Zauberschule geflogen.",
+      "dauer": "64 s",
+      "was_neu": [
+        "Erste Folge in der Bauart B3 „rückwärts erzählt“ (laut Plan): Der erste Satz ist das Ende – „Heute bin ich von der Zauberschule geflogen. Weil ich die ganze Schule weggezaubert hab. Mit allen Lehrern drin.“ – dazu im ersten Bild: ich fliege auf dem Besen aus dem Fenster",
+        "Skelett in 5 von 5 Punkten anders als Tauben/Monster/Noten-Geld: Ich bin diesmal Täter statt Außenseiter, Auslöser ist mein eigener Fehler, Eskalation in Stufen (Knurz → Eisenberg → ganze Schule), ein anderer (Mika, den ich auslache) löst es, Ende ist ein Gag gegen mich – kein „Freundschaft heilt“",
+        "Gepflanzte Hinweise statt Zufall: „Wer selbst lernt, kann zurückzaubern“ (Mikas Lösung), „alles landet im Fundbüro“ (Knurz korrigiert drei Stunden alle Hausaufgaben – meine waren leer), Pointe greift den Hook auf („geflogen – auf einem Besen, durchs Fenster“)",
+        "Komplett neue Welt (BAUKASTEN 5b): Märchenschloss aus Sandstein mit schiefen Türmen und goldenen Sternen, schwebender Bücherring um den Hauptturm, Buntglas-Rosette, riesiges Schild ZAUBERSCHULE FUNKELSTEIN im ersten Bild, Zauberbrunnen, Erkerfenster, Altstadt mit Giebelhäusern rundum; Klasse mit schwebenden Kerzen und Buntglas-Licht, Fundbüro-Gewölbe mit Hausaufgaben-Berg",
+        "Licht als Regie: sonniger Märchen-Vormittag, warme Kerzen-Klasse, kalt-blaues Fundbüro mit warmen Laternen, bei „Und das Fundbüro?“ kippt es ins Bewölkt-Kühle, beim Zurückzaubern Glanz",
+        "Kürzer: 64 s (Tauben 68, Noten-Geld 67); Musik numbers → fallen_down (Direktor, Panik, Wiese) → numbers, kein „Cry“ (weniger YouTube-Risiko)"
+      ],
+      "pruefung": [
+        "Durchgang 1: Look-Check mit 4 Testbildern, 61 Einstellungen in 4 Runden – Kameras in Hüten/Armen/einem Haus, zu große Puff-Wolken, überstrahltes Fundbüro, spiegelverkehrter Test, Bart wie ein Block korrigiert; check_sync 0/52",
+        "Durchgang 2: MP4-Kontaktblatt, Hook + 2 Einstellungen neu gerendert (Schild jetzt komplett im ersten Bild); flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 11,7 / 14,1 / 11,9 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 64,4 s, 72 MB"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-zauberschule.mp4",
+      "upload": {
+        "text": "Heute bin ich von der Zauberschule geflogen … weil ich die ganze Schule weggezaubert hab 🪄 Hättet ihr die Mathearbeit auch weggezaubert? #roblox #robloxstory #meineschule #storytime #schule #fyp",
+        "youtube_titel": "Ich hab meine ganze Zauberschule weggezaubert 🪄 #roblox #shorts",
+        "tiktok_titel": "Ganze Schule weggezaubert",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-zauberschule.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-09-zauberschule",
+      "geplant_fuer": "2026-12-10 10:00",
+      "metricool_post": 461185956
+    },
+    {
+      "id": "2026-12-09-ronblox-meine-schule-tierschule",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule gehen nur Tiere – und alle glauben, ich hab den Pokal geklaut.",
+      "dauer": "71 s",
+      "was_neu": [
+        "Erste Folge in der Bauart B2 „Krimi zum Mitraten“ (laut Plan): Ich bin ein Waschbär und werde wegen der Maske verdächtigt, 3 Verdächtige mit Alibis aus dem Tier-Konzept (Elster klaut Glänzendes – Pokal zu schwer; Maulwurf-Loch unter der Vitrine – führt zum Pudding; Chamäleon seit heute früh verschwunden)",
+        "Echtes Mitraten: Vor der Auflösung „Na? Wer war's? Schreibt's in die Kommentare“ über der Gegenüberstellung – und der Hinweis ist fair: Cleo steht in JEDER Hallen-Einstellung getarnt in der Tapete neben der Vitrine (blinzelt sogar), Hugo sagt früh „Die … Wand …“",
+        "Skelett 5/5 anders als Monster/Noten-Geld/Zauber: Ich = Verdächtiger + Ermittler, Auslöser von außen, Ermittlung gegen die Zeit, ich kombiniere einen gepflanzten Hinweis, Ende = Twist (die Wand ist die Täterin) + Gag („Die Wand … hat … den Pokal.“ – „Danke, Hugo.“); Cleo bekommt ein Motiv (nie gewonnen, weil sie nie einer sieht)",
+        "Komplett neue Welt: Holz-Schulhaus, durch dessen Dach ein Riesenbaum mit Nest-Klassenzimmern und Hängebrücken wächst, Türen in drei Größen (Maus/normal/Giraffe), Maulwurfshügel, Ententeich, Schild TIERSCHULE PFOTENHOF im ersten Bild; Pokalhalle mit Streifentapete und Vitrine im Spot, Mensa mit Pudding-Berg, Gegenüberstellungs-Wand",
+        "Erste Tier-Figuren im Format (Waschbär, Faultier, Elster, Maulwurf, Chamäleon, Eule + Hase/Fuchs/Schwein/Panda), alle mit Streetwear-Details (Zip-Hoodie, Goldketten, Bauhelm mit Lampe, Schärpe …)",
+        "Licht als Regie: sonniger Morgen draußen, Krimi-Licht in der Halle (Spot mit Lichtkegel), harte Spots in der Gegenüberstellung, „Wer war's?“ entsättigt, Erinnerungen sepia, nach der Enthüllung warm; Musik numbers → fallen_down → numbers, kein „Cry“"
+      ],
+      "pruefung": [
+        "Durchgang 1: Look-Check + 68 Einstellungen in 3 Runden – Elster/Maulwurf-Gesichter zu dunkel, Spind massiv statt hohl, Halle links zu dunkel, Rasen-Flimmern im Innenboden, 7 Kameras hinter/in Figuren korrigiert; check_sync 0/54",
+        "Durchgang 2: MP4-Kontaktblatt + Hook-/Enthüllungs-Standbild; flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9 / 13,5 / 11,2 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 70,7 s, 68 MB"
+      ],
+      "slot": "18:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-tierschule.mp4",
+      "upload": {
+        "text": "An meiner Schule gehen nur Tiere … und alle glauben, ich hab den goldenen Pokal geklaut 🦝🏆 Wer war's? Schreibt's in die Kommentare! #roblox #robloxstory #meineschule #storytime #krimi #fyp",
+        "youtube_titel": "Wer hat den Pokal geklaut? 🦝🏆 Krimi an der Tierschule #roblox #shorts",
+        "tiktok_titel": "Wer hat den Pokal geklaut?",
+        "erster_kommentar": "Wer war's? Habt ihr's vor der Auflösung gewusst? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-tierschule.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-09-tierschule",
+      "geplant_fuer": "2026-12-10 18:00",
+      "metricool_post": 461186084
+    }
+  ]
 }

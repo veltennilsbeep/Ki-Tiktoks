@@ -21,15 +21,17 @@
         "Durchgang 2 (finale 1080er-Frames, Kontaktblätter alle 0,3 s + Schwarzbild-/Sprung-Check): angeschnittene Regel-Schilder in 8 Einstellungen, Kabel durch die Schrift, Lichtsprung in einer Einstellung, nach dem Sprung stand die Figur auf der falschen Rolltreppe, Puppen sanken unten in den Boden → korrigiert, 450 Frames neu gerendert",
         "Automatisch: keine Schwarzbilder; Ton −14,5 LUFS, Spitze −2,3 dBFS, Musik 13,6 dB unter der Stimme (alle drei Musik-Abschnitte), kein SFX lauter als die Stimme, erste 2 s nur Raumton (−33 dB); Untertitel an 13 Stellen ±1 Frame; Ende 0,2 s nach dem letzten Wort; 1080×1920"
       ],
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-09-backrooms-level33-tag4.mp4",
       "upload": {
         "text": "Tag 4 in Level 33 – die Rolltreppe hört nie auf 😱 Und dann fährt sie plötzlich rückwärts … direkt zu den Puppen. Treppe hochrennen oder übers Geländer springen – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
         "youtube_titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33 #shorts",
         "tiktok_titel": "Tag 4: Die Rolltreppe hört nie auf 😱",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level33-tag4.mp4",
-        "hinweis": "Produktionslauf hatte keinen Schreibzugriff aufs Uploads-Repo. Final-MP4 liegt im Arbeits-Repo auf dem Zweig upload-tmp-backrooms-tag4 unter videos/2026-12-09-backrooms-level33-tag4.mp4 → vor dem Einplanen nach ki-tiktoks-uploads/videos/ kopieren (falls der Zweig fehlt: aus dem Folgen-Ordner neu rendern, siehe PASSLOG)."
-      }
+        "hinweis_erledigt": "09.12. 18:13: MP4 vom Zweig upload-tmp-backrooms-tag4 ins Uploads-Repo kopiert"
+      },
+      "geplant_fuer": "2026-12-10 10:00",
+      "metricool_post": 461189244
     }
   ]
 }

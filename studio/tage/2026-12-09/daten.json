@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-09",
- "stand": "10:49 – Produktion Backrooms",
+ "stand": "18:17 – Upload",
  "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
  "kanaele": [
   {
@@ -107,7 +107,7 @@
     "Durchgang 2: MP4-Kontaktblatt, Hook + 2 Einstellungen neu gerendert (Schild jetzt komplett im ersten Bild); flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 11,7 / 14,1 / 11,9 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 64,4 s, 72 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-zauberschule.mp4",
    "upload": {
     "text": "Heute bin ich von der Zauberschule geflogen … weil ich die ganze Schule weggezaubert hab 🪄 Hättet ihr die Mathearbeit auch weggezaubert? #roblox #robloxstory #meineschule #storytime #schule #fyp",
@@ -116,7 +116,9 @@
     "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-zauberschule.mp4"
    },
-   "ordner": "formate/meine-schule/folgen/2026-12-09-zauberschule"
+   "ordner": "formate/meine-schule/folgen/2026-12-09-zauberschule",
+   "geplant_fuer": "2026-12-10 10:00",
+   "metricool_post": 461185956
   },
   {
    "id": "2026-12-09-ronblox-meine-schule-tierschule",
@@ -136,7 +138,7 @@
     "Durchgang 2: MP4-Kontaktblatt + Hook-/Enthüllungs-Standbild; flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9 / 13,5 / 11,2 dB unter der Stimme; Ende 0,25 s nach dem letzten Wort; 70,7 s, 68 MB"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-09-ronblox-meine-schule-tierschule.mp4",
    "upload": {
     "text": "An meiner Schule gehen nur Tiere … und alle glauben, ich hab den goldenen Pokal geklaut 🦝🏆 Wer war's? Schreibt's in die Kommentare! #roblox #robloxstory #meineschule #storytime #krimi #fyp",
@@ -145,35 +147,9 @@
     "erster_kommentar": "Wer war's? Habt ihr's vor der Auflösung gewusst? 👀",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-ronblox-meine-schule-tierschule.mp4"
    },
-   "ordner": "formate/meine-schule/folgen/2026-12-09-tierschule"
-  },
-  {
-   "id": "2026-12-09-notfall-alarm-schulbus-teil1",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Der Schulbus – Teil 1",
-   "dauer": "75 s",
-   "was_neu": [
-    "Neue Geschichte statt Arztpraxis Teil 4 (höchstens 3 Teile pro Story): Ben im Schulbus, ein fremder Fahrer will ihn an der Haltestelle rauslassen",
-    "Hook nach Nils’ Regeln: Bus bremst (Bewegung draußen), Mia: „Ben! Das ist nicht unser Busfahrer!“, dann die Aufforderung des Fahrers, erst danach Regel 1",
-    "3 Orte statt Gerede: Bus innen → Notausstieg (roter Hebel, Alarm, Hecktür) → Dorfstraße bis zur Bäckerei, Bus fährt ab und wendet am Ende",
-    "Ben wird gezwungen („Entweder du kommst freiwillig, oder ich hol dich“), neue Figuren Mia und der echte Fahrer Kowalski mit Schnurrbart",
-    "Welt komplett gebaut: Häuserreihen auf beiden Seiten bis zum Horizont, Querstraßen, Kirchturm, Haltestelle „Lindenweg“, Bäckerei Krause",
-    "Neue Frage: A Herr Kowalski (ins Auto steigen) / B Der Nachricht (zu Fuß weglaufen)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Vorschau ss1, 1 Bild/s + Flacker-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → leere Bank im Bild; zwei 180°-Kameraschwenks in 0,2–0,4 s → langsamer; flimmernder Türrahmen behoben",
-    "Durchgang 2 (final 1080×1920, ss2, 80 MB): keine Schwarzbilder, größte Helligkeitssprünge nur bei schnellen Kopfdrehungen draußen; Musik 12,6 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,2 / Musik −28,8 LUFS), Gesamt −14,4 LUFS; Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
-    "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
-   ],
-   "slot": "10:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
-   "upload": {
-    "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
-    "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
-    "tiktok_titel": "Der Schulbus – Teil 1"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4"
+   "ordner": "formate/meine-schule/folgen/2026-12-09-tierschule",
+   "geplant_fuer": "2026-12-10 18:00",
+   "metricool_post": 461186084
   },
   {
    "id": "2026-12-09-tier-doku-hund",
@@ -194,14 +170,16 @@
     "Ton: −14,3 LUFS, Peak −1,3 dBFS, Musik 13,9 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 74 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-09-tier-doku-hund.mp4",
    "upload": {
     "text": "Dein Hund braucht KEINEN Garten 🐶 Was ihn wirklich müde macht, ist seine Nase – wir bauen ihm Schnüffelteppich, Suchstrecke, Buddelkiste & mehr. Und am Ende: Wie viele Riechzellen hat ein Hund? 🤯 #tierarchitekt #hund #hundetipps #haustiere #animation #shorts",
     "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
     "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-10 10:00",
+   "metricool_post": 461186434
   },
   {
    "id": "2026-12-09-backrooms-level33-tag4",
@@ -224,15 +202,47 @@
     "Durchgang 2 (finale 1080er-Frames, Kontaktblätter alle 0,3 s + Schwarzbild-/Sprung-Check): angeschnittene Regel-Schilder in 8 Einstellungen, Kabel durch die Schrift, Lichtsprung in einer Einstellung, nach dem Sprung stand die Figur auf der falschen Rolltreppe, Puppen sanken unten in den Boden → korrigiert, 450 Frames neu gerendert",
     "Automatisch: keine Schwarzbilder; Ton −14,5 LUFS, Spitze −2,3 dBFS, Musik 13,6 dB unter der Stimme (alle drei Musik-Abschnitte), kein SFX lauter als die Stimme, erste 2 s nur Raumton (−33 dB); Untertitel an 13 Stellen ±1 Frame; Ende 0,2 s nach dem letzten Wort; 1080×1920"
    ],
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-09-backrooms-level33-tag4.mp4",
    "upload": {
     "text": "Tag 4 in Level 33 – die Rolltreppe hört nie auf 😱 Und dann fährt sie plötzlich rückwärts … direkt zu den Puppen. Treppe hochrennen oder übers Geländer springen – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
     "youtube_titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33 #shorts",
     "tiktok_titel": "Tag 4: Die Rolltreppe hört nie auf 😱",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level33-tag4.mp4",
-    "hinweis": "Produktionslauf hatte keinen Schreibzugriff aufs Uploads-Repo. Final-MP4 liegt im Arbeits-Repo auf dem Zweig upload-tmp-backrooms-tag4 unter videos/2026-12-09-backrooms-level33-tag4.mp4 → vor dem Einplanen nach ki-tiktoks-uploads/videos/ kopieren (falls der Zweig fehlt: aus dem Folgen-Ordner neu rendern, siehe PASSLOG)."
-   }
+    "hinweis_erledigt": "09.12. 18:13: MP4 vom Zweig upload-tmp-backrooms-tag4 ins Uploads-Repo kopiert"
+   },
+   "geplant_fuer": "2026-12-10 10:00",
+   "metricool_post": 461189244
+  },
+  {
+   "id": "2026-12-09-notfall-alarm-schulbus-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Der Schulbus – Teil 1",
+   "dauer": "75 s",
+   "was_neu": [
+    "Neue Geschichte statt Arztpraxis Teil 4 (höchstens 3 Teile pro Story): Ben im Schulbus, ein fremder Fahrer will ihn an der Haltestelle rauslassen",
+    "Hook nach Nils’ Regeln: Bus bremst (Bewegung draußen), Mia: „Ben! Das ist nicht unser Busfahrer!“, dann die Aufforderung des Fahrers, erst danach Regel 1",
+    "3 Orte statt Gerede: Bus innen → Notausstieg (roter Hebel, Alarm, Hecktür) → Dorfstraße bis zur Bäckerei, Bus fährt ab und wendet am Ende",
+    "Ben wird gezwungen („Entweder du kommst freiwillig, oder ich hol dich“), neue Figuren Mia und der echte Fahrer Kowalski mit Schnurrbart",
+    "Welt komplett gebaut: Häuserreihen auf beiden Seiten bis zum Horizont, Querstraßen, Kirchturm, Haltestelle „Lindenweg“, Bäckerei Krause",
+    "Neue Frage: A Herr Kowalski (ins Auto steigen) / B Der Nachricht (zu Fuß weglaufen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau ss1, 1 Bild/s + Flacker-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → leere Bank im Bild; zwei 180°-Kameraschwenks in 0,2–0,4 s → langsamer; flimmernder Türrahmen behoben",
+    "Durchgang 2 (final 1080×1920, ss2, 80 MB): keine Schwarzbilder, größte Helligkeitssprünge nur bei schnellen Kopfdrehungen draußen; Musik 12,6 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,2 / Musik −28,8 LUFS), Gesamt −14,4 LUFS; Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+    "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+   "upload": {
+    "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
+    "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
+    "tiktok_titel": "Der Schulbus – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+   "geplant_fuer": "2026-12-10 10:00",
+   "metricool_post": 461186263
   },
   {
    "id": "2026-12-08-ronblox-meine-schule-monsterschule",

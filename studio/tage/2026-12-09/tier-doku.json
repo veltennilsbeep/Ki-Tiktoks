@@ -19,14 +19,16 @@
         "Ton: −14,3 LUFS, Peak −1,3 dBFS, Musik 13,9 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 74 MB"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-09-tier-doku-hund.mp4",
       "upload": {
         "text": "Dein Hund braucht KEINEN Garten 🐶 Was ihn wirklich müde macht, ist seine Nase – wir bauen ihm Schnüffelteppich, Suchstrecke, Buddelkiste & mehr. Und am Ende: Wie viele Riechzellen hat ein Hund? 🤯 #tierarchitekt #hund #hundetipps #haustiere #animation #shorts",
         "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
         "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
-      }
+      },
+      "geplant_fuer": "2026-12-10 10:00",
+      "metricool_post": 461186434
     }
   ]
 }
