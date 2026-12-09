@@ -1,0 +1,32 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-09-tier-doku-hund",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-09-hund",
+      "titel": "Dein Hund braucht KEINEN Garten",
+      "dauer": "86 s",
+      "was_neu": [
+        "Hund = das meistgehaltene Haustier, Hook dreht einen echten Halter-Irrtum um („braucht KEINEN Garten“) – Kaninchen-Muster, groß ab Bild 1; davor Einzug: Transportbox mit Gittertür geht auf, Beagle tapst raus",
+        "Komplett neue Welt statt umgebauter Wohnung: Altbau-Wohnung im Hochparterre mit langem Flur und Balkon zum Hinterhof, Straße mit Häuserzeilen, Bäckerei, Seitenstraßen, Park mit Kleingarten, Kanal mit Brücke, Häuser-Ring am Horizont",
+        "6 sachliche Bauten ohne Witz-Lösungen: Schnüffelteppich (Matte + 7 Reihen Stoffstreifen), Suchstrecke (10 Kartons klappen im Flur auf), Futterbrett (12 Mulden, Klappen + Schieber), Buddelkiste auf dem Balkon (100 L Sand), Höhle als Rückzugsort mit Namensschild, Gassi-Plan (3 Routen wachsen über die Stadt, Pins Mo/Di/Mi)",
+        "Mehr Orte, mehr Abwechslung: Szenen in Wohnung, Flur, Balkon, Straße, Park, am Kanal und vor der Bäckerei",
+        "Payoff-Frage mit Zähler: „Wie viele Riechzellen hat ein Hund? Bis zu dreihundert Millionen. Du hast nur fünf Millionen.“"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Standbilder + Vorschau, Kontaktblatt 1 Bild/s, Flacker-/Schwarzbild-Skripte): Hund ragte oben aus der Box → Box größer; Kamera steckte mehrmals im Hund → Mindestabstand 0,42 m + Kamerawinkel relativ zur Blickrichtung des Hundes; Straßen-Totale zeigte nur Baumkrone → höher von gegenüber; Stoffstreifen zu klobig → feiner, 7 Reihen; Höhle/Futterbrett-Einstellungen zu eng → weiter weg; Esstisch stand in der Höhlen-Ecke → umgestellt, Bild + Pflanze über die Ecke; Balkon-Einstellungen durchs Geländer → Kamera im Zimmer durch die Balkontür; Bäckerei-Front lag im Haus → nach vorne; Laterne stand im Hauseingang → versetzt",
+        "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt ok, erste 4 Bilder = Hook mit Titel, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur bei der wackelnden Box und Nahaufnahmen mit Bewegung – kein echtes Flackern. Ehrlich: die Höhlen-Ecke bleibt etwas leer, Balkon-Einstellungen eng",
+        "Ton: −14,3 LUFS, Peak −1,3 dBFS, Musik 13,9 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 74 MB"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-09-tier-doku-hund.mp4",
+      "upload": {
+        "text": "Dein Hund braucht KEINEN Garten 🐶 Was ihn wirklich müde macht, ist seine Nase – wir bauen ihm Schnüffelteppich, Suchstrecke, Buddelkiste & mehr. Und am Ende: Wie viele Riechzellen hat ein Hund? 🤯 #tierarchitekt #hund #hundetipps #haustiere #animation #shorts",
+        "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
+        "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
+      }
+    }
+  ]
+}
