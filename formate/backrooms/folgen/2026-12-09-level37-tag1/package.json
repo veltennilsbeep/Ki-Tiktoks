@@ -1,0 +1,19 @@
+{
+  "name": "br5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "n8ao": "^1.9.3",
+    "playwright-core": "^1.49.1",
+    "postprocessing": "^6.36.4",
+    "three": "^0.170.0"
+  }
+}
