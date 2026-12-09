@@ -65,11 +65,11 @@ export function buildBad(E) {
   sh.add(box(0.2, 0.02, 0.1, chrome, -0.4, 1.35, -0.4)); // Ablage
   [0x3ac08a, 0xf05a7a, 0xf0d03a].forEach((c, i) => sh.add(cyl(0.025, 0.028, 0.17, M({ color: c, roughness: 0.3 }), -0.47 + 0.05 + i * 0.06, 1.45, -0.4, 10)));
   // Duschwasser (Strahlen) + braune Pfütze + Dampf
-  const water = new THREE.Group(); sh.add(water); A.water = water; const wm = new THREE.MeshBasicMaterial({ color: 0xcfeaff, transparent: true, opacity: 0.45, depthWrite: false }); const streams = [];
-  for (let i = 0; i < 60; i++) { const s = new THREE.Mesh(new THREE.CylinderGeometry(0.0025, 0.0025, 0.35, 4), wm); s.userData.o = [(r() - 0.5) * 0.18, (r() - 0.5) * 0.18, r()]; water.add(s); streams.push(s); }
-  const pud = new THREE.Mesh(new THREE.CircleGeometry(0.3, 32), new THREE.MeshStandardMaterial({ color: 0x6a4a22, transparent: true, opacity: 0.75, roughness: 0.1, depthWrite: false })); pud.rotation.x = -Math.PI / 2; pud.position.set(0.05, 0.104, 0.05); sh.add(pud); A.puddle = pud;
+  const water = new THREE.Group(); sh.add(water); A.water = water; const wm = new THREE.MeshBasicMaterial({ color: 0xdff2ff, transparent: true, opacity: 0.7, depthWrite: false }); const streams = [];
+  for (let i = 0; i < 80; i++) { const s = new THREE.Mesh(new THREE.CylinderGeometry(0.005, 0.005, 0.4, 5), wm); s.userData.o = [(r() - 0.5) * 0.18, (r() - 0.5) * 0.18, r()]; water.add(s); streams.push(s); }
+  const pud = new THREE.Mesh(new THREE.CircleGeometry(0.3, 32), new THREE.MeshStandardMaterial({ color: 0x6a4a22, roughness: 0.1, polygonOffset: true, polygonOffsetFactor: -2 })); pud.rotation.x = -Math.PI / 2; pud.position.set(0.05, 0.106, 0.05); sh.add(pud); A.puddle = pud;
   A.setWater = (on, t, brown = 1) => { water.visible = on > 0; pud.visible = on > 0; if (!on) return; const hx = -0.46 + 0.3, hz = -0.15; streams.forEach(s => { const [ox, oz, ph] = s.userData.o; const y = 2.05 - ((t * 3.2 + ph) % 1) * 1.9; s.position.set(hx + ox * (1 + (2.05 - y) * 0.5), y, hz + oz * (1 + (2.05 - y) * 0.5)); });
-    pud.scale.setScalar(0.4 + on * 0.6); pud.material.color.setHex(0x6a4a22).lerp(new THREE.Color(0x9ac8e0), 1 - brown); pud.material.opacity = 0.75 * on; };
+    pud.scale.setScalar(0.4 + on * 0.6); pud.material.color.setHex(0x6a4a22).lerp(new THREE.Color(0x9ac8e0), 1 - brown); };
   A.setWater(0, 0);
   const hb2 = hairball(); hb2.position.set(0.05, 0.1, 0.05); hb2.scale.setScalar(0.9); sh.add(hb2); A.hairball = hb2; hb2.visible = false;
   // Klo hinten rechts
@@ -101,8 +101,8 @@ export function buildBad(E) {
   const mat = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.5), M({ color: 0x5ab0c0, roughness: 1 })); mat.rotation.x = -Math.PI / 2; mat.position.set(-0.3, 0.004, 0.1); root.add(mat);
   root.add(cyl(0.2, 0.17, 0.5, M({ color: 0xd8c8a8, roughness: 0.9 }), -BW + 0.3, 0.25, -0.15, 14));
   // Deckenlampe
-  root.add(sphere(0.16, new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff0d8, emissiveIntensity: 1.2 }), 0, BH - 0.08, 0, 16));
-  const lamp = new THREE.PointLight(0xfff0dc, 9, 7, 1.3); lamp.position.set(0, BH - 0.3, 0); root.add(lamp); const fill = new THREE.PointLight(0xe8f4ff, 3, 4, 1.5); fill.position.set(-0.6, 1.8, -0.6); root.add(fill);
+  root.add(sphere(0.16, new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff0d8, emissiveIntensity: 0.8 }), 0, BH - 0.08, 0, 16));
+  const lamp = new THREE.PointLight(0xfff0dc, 2.2, 7, 1.3); lamp.position.set(0, BH - 0.3, 0); root.add(lamp); const fill = new THREE.PointLight(0xe8f4ff, 0.6, 4, 1.5); fill.position.set(-0.6, 1.8, -0.6); root.add(fill);
   root.traverse(o => { if (o.isMesh && o.castShadow === undefined) o.castShadow = false; });
   [sh, wc, sink, wm2, socks].forEach(g => g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }));
   return { root, A, BW, BD, BH, toWorld: (x, y, z) => new THREE.Vector3(40 + x, y, z) };

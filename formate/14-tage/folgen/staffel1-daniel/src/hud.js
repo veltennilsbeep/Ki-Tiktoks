@@ -174,3 +174,13 @@ export function chadMeter(x, s, von, nach, k = 1, o = {}) {
   x.save(); x.translate(px + wob, by + bh / 2); x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 12; x.fillStyle = '#fff'; x.beginPath(); x.arc(0, 0, 40, 0, 7); x.fill(); x.shadowColor = 'transparent'; x.lineWidth = 6; x.strokeStyle = '#111'; x.stroke(); emo(x, v < 20 ? '🤢' : v < 45 ? '😬' : v < 75 ? '🙂' : '😎', 0, 2, 50); x.restore();
   txt(x, 'UNGEPFLEGT', bx, by + bh + 52, { px: 38, col: COL.rot }); txt(x, 'CHAD', bx + bw, by + bh + 52, { px: 38, align: 'right', col: COL.gruen }); x.restore();
 }
+
+// ---------- Abstimmungsergebnis über der alten Abstimmungskarte ----------
+export function voteResult(x, s, W, H, win, n = 2, k = 1) { const a = ease(k / 0.4); if (a <= 0) return; x.save(); x.scale(s, s); const cw = 1080 / n;
+  for (let i = 0; i < n; i++) if (i !== win) { x.fillStyle = `rgba(0,0,0,${0.62 * a})`; x.fillRect(i * cw, 0, cw, 1920); }
+  const sc = k < 0.3 ? 2.2 - 1.2 * ease(k / 0.3) : 1; x.translate((win + 0.5) * cw, 1000); x.rotate(-0.14); x.scale(sc, sc); x.globalAlpha = Math.min(1, k * 4);
+  x.lineWidth = 12; x.strokeStyle = COL.gelb; rr(x, -230, -70, 460, 140, 24); x.stroke(); x.fillStyle = 'rgba(30,24,0,0.55)'; x.fill(); txt(x, 'GEWONNEN ✓', 0, 26, { px: 70, align: 'center', col: COL.gelb, stroke: 10 }); x.restore(); }
+
+// ---------- „Fest eingeplant“-Karte ----------
+export function lockedPanel(x, s, W, H, titel, zeile, k = 1, o = {}) { const a = back(k * 1.4); if (k <= 0) return; x.save(); x.scale(s, s); x.translate(540, o.y ?? 560); x.rotate(-0.04); x.scale(a, a); x.globalAlpha = Math.min(1, k * 4);
+  panel(x, -430, -120, 860, 240, 34, 'rgba(14,16,24,0.92)'); txt(x, titel, 0, -22, { px: 84, align: 'center', col: COL.gelb }); txt(x, zeile, 0, 66, { px: 44, align: 'center', col: COL.gruen }); x.restore(); }

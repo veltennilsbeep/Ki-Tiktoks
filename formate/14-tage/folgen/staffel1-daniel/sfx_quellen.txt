@@ -12,3 +12,8 @@ fail_ton.mp3         mixkit_2876 Funny fail low tone
 fehler_summer.mp3    mixkit_2964 System beep buzzer fail
 uebergang_swoosh.mp3 mixkit_1474 Transition windy swoosh
 pop_cluster.mp3      mixkit_2359 Silly pop cluster
+dusche.mp3           mixkit_1870 Shower water            (Folge 2)
+tuer_knarzt.mp3      mixkit_1163 Door creak opened by the wind (Folge 2)
+knipser_klick.mp3    mixkit_1131 Mechanical tool click   (Folge 2)
+blubb.mp3            mixkit_1317 Water bubble            (Folge 2)
+schluck.mp3          mixkit_1307 Sip of water            (Folge 2)

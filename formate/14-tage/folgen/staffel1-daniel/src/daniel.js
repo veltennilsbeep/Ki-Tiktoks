@@ -220,8 +220,10 @@ function buildHand(h, s, skin, st) {
   const th = capsule(0.012, 0.035, skin, 8); th.position.set(-s * 0.035, -0.03, 0.018); th.rotation.set(0.3, 0, -s * 0.7); h.add(th);
 }
 function buildFoot(f, s, st, skin) {
+  if (st.schuhe === 'barfuss') { f.add(rbox(0.11, 0.07, 0.22, 0.035, skin, 0, -0.012, 0.05)); for (let k = 0; k < 4; k++) f.add(ball(0.013 - k * 0.0015, skin, s * (0.012 + k * 0.022) - s * 0.02, -0.02, 0.155 - k * 0.006, 1, 0.9, 1.1, 8)); f.add(ball(0.02, skin, -s * 0.03, -0.012, 0.16, 1, 0.9, 1.1, 12));
+    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.002, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nail = n; } return; }
   if (st.schuhe === 'socken') { const sockM = std({ color: 0xd9d6cc, roughness: 0.95 }); f.add(rbox(0.12, 0.085, 0.235, 0.04, sockM, 0, -0.005, 0.045)); const toe = ball(0.02, skin, -s * 0.03, -0.01, 0.16, 1, 0.9, 1.1, 12); f.add(toe); const rim = new THREE.Mesh(new THREE.TorusGeometry(0.022, 0.005, 6, 14), sockM); rim.position.set(-s * 0.03, -0.01, 0.155); f.add(rim);
-    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.0, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); } return; }
+    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.0, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nail = n; } return; }
   if (st.schuhe === 'latschen') {
     const sockM = std({ color: 0xd9d6cc, roughness: 0.95 }); const sole = std({ color: 0x1d3f7a, roughness: 0.6 }); const strap = std({ color: 0x1d3f7a, roughness: 0.5 });
     f.add(rbox(0.12, 0.085, 0.235, 0.04, sockM, 0, -0.005, 0.045)); // Socke
@@ -231,7 +233,7 @@ function buildFoot(f, s, st, skin) {
     // großer Zeh durchs Sockenloch + Nagel
     const toe = ball(0.02, skin, -s * 0.03, -0.01, 0.16, 1, 0.9, 1.1, 12); f.add(toe);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(0.019, 0.004, 6, 14), sockM); rim.position.set(-s * 0.03, -0.01, 0.155); f.add(rim);
-    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.0, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); }
+    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.0, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nail = n; }
   } else {
     const up = std({ color: 0xf2f2f2, roughness: 0.6 }), so = std({ color: 0xe0e0e0, roughness: 0.7 }), acc = std({ color: 0xd8432f, roughness: 0.5 });
     f.add(rbox(0.125, 0.09, 0.28, 0.045, up, 0, -0.005, 0.05)); f.add(rbox(0.135, 0.035, 0.295, 0.014, so, 0, -0.045, 0.052));
@@ -349,11 +351,11 @@ function mouth(root) {
 function animFx(root, t) {
   const U = root.userData; U.t = t; const fx = U.fx; if (!fx.userData.flies) return;
   root.updateMatrixWorld(true); const hp = U.head.localToWorld(new THREE.Vector3(0, 0.18, 0)); const lp = root.worldToLocal(hp.clone());
-  fx.userData.flies.forEach((f, i) => { const s = f.userData.seed; const a = t * (1.6 + i * 0.13) + s * 3; const R = 0.24 + 0.06 * Math.sin(t * 2.3 + s);
+  fx.userData.flies.forEach((f, i) => { f.visible = !U.hideFlies; const s = f.userData.seed; const a = t * (1.6 + i * 0.13) + s * 3; const R = 0.24 + 0.06 * Math.sin(t * 2.3 + s);
     f.position.set(lp.x + Math.cos(a) * R, lp.y + 0.05 + 0.07 * Math.sin(t * 3.1 + s * 2), lp.z + Math.sin(a) * R * 0.8); f.rotation.y = -a; const fl = Math.sin(t * 90 + s) * 0.8; f.userData['w1'].rotation.z = 0.5 + fl; f.userData['w-1'].rotation.z = -0.5 - fl; });
   const tp = U.torso.localToWorld(new THREE.Vector3(0, 0.3, 0)); const tl = root.worldToLocal(tp.clone());
   fx.userData.stink.forEach((m, i) => { const a = i / Math.max(1, fx.userData.stink.length) * Math.PI * 2 + 0.6; const ph = (t * 0.35 + i * 0.27) % 1;
-    m.position.set(tl.x + Math.cos(a) * 0.4, tl.y - 0.15 + ph * 0.45, tl.z + Math.sin(a) * 0.3); m.rotation.y = -a + Math.PI / 2; m.material.opacity = 0.85 * Math.sin(ph * Math.PI); });
+    m.position.set(tl.x + Math.cos(a) * 0.4, tl.y - 0.15 + ph * 0.45, tl.z + Math.sin(a) * 0.3); m.rotation.y = -a + Math.PI / 2; m.material.opacity = 0.85 * Math.sin(ph * Math.PI) * (U.stinkMul ?? 1); m.visible = (U.stinkMul ?? 1) > 0.01; });
 }
 
 // ---------- Posen ----------
@@ -373,6 +375,8 @@ export function pose(root, ps = {}) {
   if (ps.phone) { const i = 1; arms[i].rotation.set(-0.5, 0, -0.25); elbows[i].rotation.set(-1.9, 0, 0.2); }
   if (ps.armsUp) arms.forEach((a, i) => { a.rotation.set(-2.9, 0, (i ? -1 : 1) * 0.3); elbows[i].rotation.set(0, 0, 0); });
   if (ps.present) { arms.forEach((a, i) => { a.rotation.set(-0.35, 0, (i ? -1 : 1) * 0.7); elbows[i].rotation.set(-0.6, 0, 0); }); }
+  if (ps.drink) { arms[1].rotation.set(-2.0, 0, -0.55); elbows[1].rotation.set(-2.1, 0.3, 0); }
+  if (ps.scrub) { const w = Math.sin((ps.scrub) * 12); arms.forEach((a, i) => { a.rotation.set(-2.5 + w * 0.15 * (i ? 1 : -1), 0, (i ? -1 : 1) * 0.5); elbows[i].rotation.set(-1.6, 0, 0); }); }
   if (ps.hold) { arms[0].rotation.set(-1.1, 0, 0.35); elbows[0].rotation.set(-0.5, 0, 0); }
   root.updateMatrixWorld(true); animFx(root, U.t || 0);
 }
