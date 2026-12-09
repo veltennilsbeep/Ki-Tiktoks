@@ -1,0 +1,22 @@
+magic_trans.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/magic_trans.mp3
+glitter.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/glitter.mp3
+hoch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/hoch_glitzer.mp3
+bubble_pop.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/bubble_pop.mp3
+poof.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/poof.mp3
+jubel.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/jubel.mp3
+gasp_male.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/gasp_male.mp3
+gasp_female.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/gasp_female.mp3
+door_slam.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/door_slam.mp3
+whoosh_fast.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/whoosh_fast.mp3
+hoch_whoosh.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/hoch_whoosh.mp3
+holz.mp3 | kopiert aus formate/tier-doku/Videos/04 Kampffisch/audio/sfx/holz.mp3
+choir.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/choir.mp3
+kids_laugh.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/kids_laugh.mp3
+giggle_kid.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/giggle_kid.mp3
+page_turn.mp3 | kopiert aus formate/frutiger-aero/Plastikhaus vd3/sfx/page_turn.mp3
+fail_klavier.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-notengeld/sfx/fail_klavier.mp3
+elec_charge.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/elec_charge.mp3
+riser.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/riser.mp3
+glocke.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-notengeld/sfx/glocke.mp3
+wunsch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/wunsch_glitzer.mp3
+traurige_troete.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/traurige_troete.mp3

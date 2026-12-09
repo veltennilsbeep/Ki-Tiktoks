@@ -1,0 +1,1476 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Heute bin ich von der Zauberschule geflogen.",
+"start": 0.073,
+"end": 2.085,
+"words": [
+{
+"w": "Heute",
+"start": 0.073,
+"end": 0.409
+},
+{
+"w": "bin",
+"start": 0.409,
+"end": 0.578
+},
+{
+"w": "ich",
+"start": 0.578,
+"end": 0.71
+},
+{
+"w": "von",
+"start": 0.71,
+"end": 0.86
+},
+{
+"w": "der",
+"start": 0.86,
+"end": 1.01
+},
+{
+"w": "Zauberschule",
+"start": 1.01,
+"end": 1.647
+},
+{
+"w": "geflogen.",
+"start": 1.647,
+"end": 2.085
+}
+]
+},
+{
+"text": "Weil ich die ganze Schule weggezaubert hab.",
+"start": 2.345,
+"end": 4.073,
+"words": [
+{
+"w": "Weil",
+"start": 2.345,
+"end": 2.48
+},
+{
+"w": "ich",
+"start": 2.48,
+"end": 2.633
+},
+{
+"w": "die",
+"start": 2.633,
+"end": 2.8
+},
+{
+"w": "ganze",
+"start": 2.8,
+"end": 3.089
+},
+{
+"w": "Schule",
+"start": 3.089,
+"end": 3.362
+},
+{
+"w": "weggezaubert",
+"start": 3.362,
+"end": 3.938
+},
+{
+"w": "hab.",
+"start": 3.938,
+"end": 4.073
+}
+]
+},
+{
+"text": "Mit allen Lehrern drin.",
+"start": 4.265,
+"end": 5.173,
+"words": [
+{
+"w": "Mit",
+"start": 4.265,
+"end": 4.443
+},
+{
+"w": "allen",
+"start": 4.443,
+"end": 4.703
+},
+{
+"w": "Lehrern",
+"start": 4.703,
+"end": 5.008
+},
+{
+"w": "drin.",
+"start": 5.008,
+"end": 5.173
+}
+]
+},
+{
+"text": "Und so ist es passiert.",
+"start": 5.203,
+"end": 6.28,
+"words": [
+{
+"w": "Und",
+"start": 5.203,
+"end": 5.413
+},
+{
+"w": "so",
+"start": 5.413,
+"end": 5.575
+},
+{
+"w": "ist",
+"start": 5.575,
+"end": 5.738
+},
+{
+"w": "es",
+"start": 5.738,
+"end": 5.918
+},
+{
+"w": "passiert.",
+"start": 5.918,
+"end": 6.28
+}
+]
+},
+{
+"text": "An meiner Schule darf jeder seine Hausaufgaben wegzaubern.",
+"start": 6.31,
+"end": 8.905,
+"words": [
+{
+"w": "An",
+"start": 6.31,
+"end": 6.467
+},
+{
+"w": "meiner",
+"start": 6.467,
+"end": 6.747
+},
+{
+"w": "Schule",
+"start": 6.747,
+"end": 7.045
+},
+{
+"w": "darf",
+"start": 7.045,
+"end": 7.248
+},
+{
+"w": "jeder",
+"start": 7.248,
+"end": 7.546
+},
+{
+"w": "seine",
+"start": 7.546,
+"end": 7.808
+},
+{
+"w": "Hausaufgaben",
+"start": 7.808,
+"end": 8.423
+},
+{
+"w": "wegzaubern.",
+"start": 8.423,
+"end": 8.905
+}
+]
+},
+{
+"text": "Ein Schwung, „Weg!“, und das Heft ist leer.",
+"start": 8.935,
+"end": 10.728,
+"words": [
+{
+"w": "Ein",
+"start": 8.935,
+"end": 9.15
+},
+{
+"w": "Schwung,",
+"start": 9.15,
+"end": 9.454
+},
+{
+"w": "„Weg!“,",
+"start": 9.454,
+"end": 9.746
+},
+{
+"w": "und",
+"start": 9.746,
+"end": 9.919
+},
+{
+"w": "das",
+"start": 9.919,
+"end": 10.103
+},
+{
+"w": "Heft",
+"start": 10.103,
+"end": 10.325
+},
+{
+"w": "ist",
+"start": 10.325,
+"end": 10.509
+},
+{
+"w": "leer.",
+"start": 10.509,
+"end": 10.728
+}
+]
+},
+{
+"text": "Alles Weggezauberte landet im Fundbüro im Keller.",
+"start": 10.758,
+"end": 13.116,
+"words": [
+{
+"w": "Alles",
+"start": 10.758,
+"end": 11.064
+},
+{
+"w": "Weggezauberte",
+"start": 11.064,
+"end": 11.814
+},
+{
+"w": "landet",
+"start": 11.814,
+"end": 12.071
+},
+{
+"w": "im",
+"start": 12.071,
+"end": 12.272
+},
+{
+"w": "Fundbüro",
+"start": 12.272,
+"end": 12.693
+},
+{
+"w": "im",
+"start": 12.693,
+"end": 12.839
+},
+{
+"w": "Keller.",
+"start": 12.839,
+"end": 13.116
+}
+]
+},
+{
+"text": "Ich bin der Beste darin.",
+"start": 13.146,
+"end": 14.246,
+"words": [
+{
+"w": "Ich",
+"start": 13.146,
+"end": 13.316
+},
+{
+"w": "bin",
+"start": 13.316,
+"end": 13.485
+},
+{
+"w": "der",
+"start": 13.485,
+"end": 13.673
+},
+{
+"w": "Beste",
+"start": 13.673,
+"end": 13.976
+},
+{
+"w": "darin.",
+"start": 13.976,
+"end": 14.246
+}
+]
+},
+{
+"text": "Mein Zauberstab ist mit Klebeband geflickt, aber er trifft.",
+"start": 14.276,
+"end": 16.915,
+"words": [
+{
+"w": "Mein",
+"start": 14.276,
+"end": 14.473
+},
+{
+"w": "Zauberstab",
+"start": 14.473,
+"end": 15.052
+},
+{
+"w": "ist",
+"start": 15.052,
+"end": 15.214
+},
+{
+"w": "mit",
+"start": 15.214,
+"end": 15.358
+},
+{
+"w": "Klebeband",
+"start": 15.358,
+"end": 15.9
+},
+{
+"w": "geflickt,",
+"start": 15.9,
+"end": 16.296
+},
+{
+"w": "aber",
+"start": 16.296,
+"end": 16.585
+},
+{
+"w": "er",
+"start": 16.585,
+"end": 16.729
+},
+{
+"w": "trifft.",
+"start": 16.729,
+"end": 16.915
+}
+]
+},
+{
+"text": "Meistens.",
+"start": 16.915,
+"end": 17.295,
+"words": [
+{
+"w": "Meistens.",
+"start": 16.915,
+"end": 17.295
+}
+]
+},
+{
+"text": "Mein bester Freund Mika macht seine Hausaufgaben noch selbst.",
+"start": 17.295,
+"end": 20.164,
+"words": [
+{
+"w": "Mein",
+"start": 17.295,
+"end": 17.506
+},
+{
+"w": "bester",
+"start": 17.506,
+"end": 17.857
+},
+{
+"w": "Freund",
+"start": 17.857,
+"end": 18.092
+},
+{
+"w": "Mika",
+"start": 18.092,
+"end": 18.482
+},
+{
+"w": "macht",
+"start": 18.482,
+"end": 18.678
+},
+{
+"w": "seine",
+"start": 18.678,
+"end": 19.008
+},
+{
+"w": "Hausaufgaben",
+"start": 19.008,
+"end": 19.709
+},
+{
+"w": "noch",
+"start": 19.709,
+"end": 19.903
+},
+{
+"w": "selbst.",
+"start": 19.903,
+"end": 20.164
+}
+]
+},
+{
+"text": "Ich lach ihn jeden Tag aus.",
+"start": 20.194,
+"end": 21.61,
+"words": [
+{
+"w": "Ich",
+"start": 20.194,
+"end": 20.394
+},
+{
+"w": "lach",
+"start": 20.394,
+"end": 20.604
+},
+{
+"w": "ihn",
+"start": 20.604,
+"end": 20.778
+},
+{
+"w": "jeden",
+"start": 20.778,
+"end": 21.18
+},
+{
+"w": "Tag",
+"start": 21.18,
+"end": 21.372
+},
+{
+"w": "aus.",
+"start": 21.372,
+"end": 21.61
+}
+]
+},
+{
+"text": "Er sagt nur:",
+"start": 21.64,
+"end": 22.263,
+"words": [
+{
+"w": "Er",
+"start": 21.64,
+"end": 21.824
+},
+{
+"w": "sagt",
+"start": 21.824,
+"end": 22.055
+},
+{
+"w": "nur:",
+"start": 22.055,
+"end": 22.263
+}
+]
+},
+{
+"text": "„Wer selbst lernt, kann irgendwann zurückzaubern.“",
+"start": 22.293,
+"end": 24.547,
+"words": [
+{
+"w": "„Wer",
+"start": 22.293,
+"end": 22.551
+},
+{
+"w": "selbst",
+"start": 22.551,
+"end": 22.781
+},
+{
+"w": "lernt,",
+"start": 22.781,
+"end": 23.065
+},
+{
+"w": "kann",
+"start": 23.065,
+"end": 23.277
+},
+{
+"w": "irgendwann",
+"start": 23.277,
+"end": 23.802
+},
+{
+"w": "zurückzaubern.“",
+"start": 23.802,
+"end": 24.547
+}
+]
+},
+{
+"text": "Ja, ja.",
+"start": 24.69,
+"end": 25.37,
+"words": [
+{
+"w": "Ja,",
+"start": 24.69,
+"end": 25.086
+},
+{
+"w": "ja.",
+"start": 25.086,
+"end": 25.37
+}
+]
+},
+{
+"text": "Montag.",
+"start": 25.38,
+"end": 25.9,
+"words": [
+{
+"w": "Montag.",
+"start": 25.38,
+"end": 25.9
+}
+]
+},
+{
+"text": "Mathearbeit bei Herrn Knurz.",
+"start": 25.95,
+"end": 27.411,
+"words": [
+{
+"w": "Mathearbeit",
+"start": 25.95,
+"end": 26.609
+},
+{
+"w": "bei",
+"start": 26.609,
+"end": 26.796
+},
+{
+"w": "Herrn",
+"start": 26.796,
+"end": 27.061
+},
+{
+"w": "Knurz.",
+"start": 27.061,
+"end": 27.411
+}
+]
+},
+{
+"text": "Ich zieh den Stab.",
+"start": 27.441,
+"end": 28.225,
+"words": [
+{
+"w": "Ich",
+"start": 27.441,
+"end": 27.651
+},
+{
+"w": "zieh",
+"start": 27.651,
+"end": 27.827
+},
+{
+"w": "den",
+"start": 27.827,
+"end": 28.003
+},
+{
+"w": "Stab.",
+"start": 28.003,
+"end": 28.225
+}
+]
+},
+{
+"text": "„Weg!“",
+"start": 28.225,
+"end": 28.56,
+"words": [
+{
+"w": "„Weg!“",
+"start": 28.225,
+"end": 28.56
+}
+]
+},
+{
+"text": "Die Arbeit liegt noch da.",
+"start": 28.56,
+"end": 29.838,
+"words": [
+{
+"w": "Die",
+"start": 28.56,
+"end": 28.785
+},
+{
+"w": "Arbeit",
+"start": 28.785,
+"end": 29.18
+},
+{
+"w": "liegt",
+"start": 29.18,
+"end": 29.409
+},
+{
+"w": "noch",
+"start": 29.409,
+"end": 29.638
+},
+{
+"w": "da.",
+"start": 29.638,
+"end": 29.838
+}
+]
+},
+{
+"text": "Herr Knurz ist weg!",
+"start": 30.03,
+"end": 30.8,
+"words": [
+{
+"w": "Herr",
+"start": 30.03,
+"end": 30.235
+},
+{
+"w": "Knurz",
+"start": 30.235,
+"end": 30.495
+},
+{
+"w": "ist",
+"start": 30.495,
+"end": 30.71
+},
+{
+"w": "weg!",
+"start": 30.71,
+"end": 30.8
+}
+]
+},
+{
+"text": "Die Klasse jubelt.",
+"start": 30.8,
+"end": 31.905,
+"words": [
+{
+"w": "Die",
+"start": 30.8,
+"end": 31.024
+},
+{
+"w": "Klasse",
+"start": 31.024,
+"end": 31.504
+},
+{
+"w": "jubelt.",
+"start": 31.504,
+"end": 31.905
+}
+]
+},
+{
+"text": "Dann kommt die Vertretung, Frau Eisenberg.",
+"start": 31.905,
+"end": 33.85,
+"words": [
+{
+"w": "Dann",
+"start": 31.905,
+"end": 32.127
+},
+{
+"w": "kommt",
+"start": 32.127,
+"end": 32.324
+},
+{
+"w": "die",
+"start": 32.324,
+"end": 32.502
+},
+{
+"w": "Vertretung,",
+"start": 32.502,
+"end": 33.133
+},
+{
+"w": "Frau",
+"start": 33.133,
+"end": 33.311
+},
+{
+"w": "Eisenberg.",
+"start": 33.311,
+"end": 33.85
+}
+]
+},
+{
+"text": "„Jetzt schreibt ihr zwei Arbeiten.“",
+"start": 33.85,
+"end": 35.31,
+"words": [
+{
+"w": "„Jetzt",
+"start": 33.85,
+"end": 34.103
+},
+{
+"w": "schreibt",
+"start": 34.103,
+"end": 34.379
+},
+{
+"w": "ihr",
+"start": 34.379,
+"end": 34.583
+},
+{
+"w": "zwei",
+"start": 34.583,
+"end": 34.853
+},
+{
+"w": "Arbeiten.“",
+"start": 34.853,
+"end": 35.31
+}
+]
+},
+{
+"text": "Ich ziel noch mal.",
+"start": 35.31,
+"end": 36.341,
+"words": [
+{
+"w": "Ich",
+"start": 35.31,
+"end": 35.615
+},
+{
+"w": "ziel",
+"start": 35.615,
+"end": 35.852
+},
+{
+"w": "noch",
+"start": 35.852,
+"end": 36.112
+},
+{
+"w": "mal.",
+"start": 36.112,
+"end": 36.341
+}
+]
+},
+{
+"text": "Der Stab knackt.",
+"start": 36.371,
+"end": 37.3,
+"words": [
+{
+"w": "Der",
+"start": 36.371,
+"end": 36.632
+},
+{
+"w": "Stab",
+"start": 36.632,
+"end": 36.969
+},
+{
+"w": "knackt.",
+"start": 36.969,
+"end": 37.3
+}
+]
+},
+{
+"text": "Frau Eisenberg:",
+"start": 37.33,
+"end": 38.08,
+"words": [
+{
+"w": "Frau",
+"start": 37.33,
+"end": 37.543
+},
+{
+"w": "Eisenberg:",
+"start": 37.543,
+"end": 38.08
+}
+]
+},
+{
+"text": "weg.",
+"start": 38.13,
+"end": 38.45,
+"words": [
+{
+"w": "weg.",
+"start": 38.13,
+"end": 38.45
+}
+]
+},
+{
+"text": "Dann stürmt der Direktor rein.",
+"start": 38.531,
+"end": 39.809,
+"words": [
+{
+"w": "Dann",
+"start": 38.531,
+"end": 38.75
+},
+{
+"w": "stürmt",
+"start": 38.75,
+"end": 38.969
+},
+{
+"w": "der",
+"start": 38.969,
+"end": 39.114
+},
+{
+"w": "Direktor",
+"start": 39.114,
+"end": 39.606
+},
+{
+"w": "rein.",
+"start": 39.606,
+"end": 39.809
+}
+]
+},
+{
+"text": "„Wer zaubert hier Lehrer weg?“",
+"start": 39.839,
+"end": 41.105,
+"words": [
+{
+"w": "„Wer",
+"start": 39.839,
+"end": 40.059
+},
+{
+"w": "zaubert",
+"start": 40.059,
+"end": 40.46
+},
+{
+"w": "hier",
+"start": 40.46,
+"end": 40.643
+},
+{
+"w": "Lehrer",
+"start": 40.643,
+"end": 40.984
+},
+{
+"w": "weg?“",
+"start": 40.984,
+"end": 41.105
+}
+]
+},
+{
+"text": "Alle zeigen auf mich.",
+"start": 41.105,
+"end": 42.231,
+"words": [
+{
+"w": "Alle",
+"start": 41.105,
+"end": 41.463
+},
+{
+"w": "zeigen",
+"start": 41.463,
+"end": 41.816
+},
+{
+"w": "auf",
+"start": 41.816,
+"end": 42.013
+},
+{
+"w": "mich.",
+"start": 42.013,
+"end": 42.231
+}
+]
+},
+{
+"text": "Ich krieg Panik und schrei:",
+"start": 42.615,
+"end": 43.425,
+"words": [
+{
+"w": "Ich",
+"start": 42.615,
+"end": 42.747
+},
+{
+"w": "krieg",
+"start": 42.747,
+"end": 42.891
+},
+{
+"w": "Panik",
+"start": 42.891,
+"end": 43.152
+},
+{
+"w": "und",
+"start": 43.152,
+"end": 43.258
+},
+{
+"w": "schrei:",
+"start": 43.258,
+"end": 43.425
+}
+]
+},
+{
+"text": "„Alles weg!“",
+"start": 43.425,
+"end": 43.985,
+"words": [
+{
+"w": "„Alles",
+"start": 43.425,
+"end": 43.841
+},
+{
+"w": "weg!“",
+"start": 43.841,
+"end": 43.985
+}
+]
+},
+{
+"text": "Zack.",
+"start": 43.985,
+"end": 44.5,
+"words": [
+{
+"w": "Zack.",
+"start": 43.985,
+"end": 44.5
+}
+]
+},
+{
+"text": "Keine Schule mehr.",
+"start": 44.53,
+"end": 45.412,
+"words": [
+{
+"w": "Keine",
+"start": 44.53,
+"end": 44.914
+},
+{
+"w": "Schule",
+"start": 44.914,
+"end": 45.218
+},
+{
+"w": "mehr.",
+"start": 45.218,
+"end": 45.412
+}
+]
+},
+{
+"text": "Nur noch Wiese.",
+"start": 45.442,
+"end": 46.228,
+"words": [
+{
+"w": "Nur",
+"start": 45.442,
+"end": 45.682
+},
+{
+"w": "noch",
+"start": 45.682,
+"end": 45.853
+},
+{
+"w": "Wiese.",
+"start": 45.853,
+"end": 46.228
+}
+]
+},
+{
+"text": "Und das Fundbüro?",
+"start": 46.258,
+"end": 47.145,
+"words": [
+{
+"w": "Und",
+"start": 46.258,
+"end": 46.443
+},
+{
+"w": "das",
+"start": 46.443,
+"end": 46.605
+},
+{
+"w": "Fundbüro?",
+"start": 46.605,
+"end": 47.145
+}
+]
+},
+{
+"text": "Das war in der Schule.",
+"start": 47.145,
+"end": 48.024,
+"words": [
+{
+"w": "Das",
+"start": 47.145,
+"end": 47.32
+},
+{
+"w": "war",
+"start": 47.32,
+"end": 47.45
+},
+{
+"w": "in",
+"start": 47.45,
+"end": 47.579
+},
+{
+"w": "der",
+"start": 47.579,
+"end": 47.709
+},
+{
+"w": "Schule.",
+"start": 47.709,
+"end": 48.024
+}
+]
+},
+{
+"text": "Alle starren mich an.",
+"start": 48.054,
+"end": 48.978,
+"words": [
+{
+"w": "Alle",
+"start": 48.054,
+"end": 48.336
+},
+{
+"w": "starren",
+"start": 48.336,
+"end": 48.659
+},
+{
+"w": "mich",
+"start": 48.659,
+"end": 48.821
+},
+{
+"w": "an.",
+"start": 48.821,
+"end": 48.978
+}
+]
+},
+{
+"text": "Nur Mika nicht.",
+"start": 49.008,
+"end": 49.811,
+"words": [
+{
+"w": "Nur",
+"start": 49.008,
+"end": 49.22
+},
+{
+"w": "Mika",
+"start": 49.22,
+"end": 49.566
+},
+{
+"w": "nicht.",
+"start": 49.566,
+"end": 49.811
+}
+]
+},
+{
+"text": "Er hebt seinen Stab.",
+"start": 49.841,
+"end": 50.815,
+"words": [
+{
+"w": "Er",
+"start": 49.841,
+"end": 50.051
+},
+{
+"w": "hebt",
+"start": 50.051,
+"end": 50.26
+},
+{
+"w": "seinen",
+"start": 50.26,
+"end": 50.587
+},
+{
+"w": "Stab.",
+"start": 50.587,
+"end": 50.815
+}
+]
+},
+{
+"text": "Und zaubert alles zurück.",
+"start": 50.815,
+"end": 52.111,
+"words": [
+{
+"w": "Und",
+"start": 50.815,
+"end": 51.019
+},
+{
+"w": "zaubert",
+"start": 51.019,
+"end": 51.432
+},
+{
+"w": "alles",
+"start": 51.432,
+"end": 51.769
+},
+{
+"w": "zurück.",
+"start": 51.769,
+"end": 52.111
+}
+]
+},
+{
+"text": "Die Schule.",
+"start": 52.141,
+"end": 52.685,
+"words": [
+{
+"w": "Die",
+"start": 52.141,
+"end": 52.301
+},
+{
+"w": "Schule.",
+"start": 52.301,
+"end": 52.685
+}
+]
+},
+{
+"text": "Den Direktor.",
+"start": 52.685,
+"end": 53.389,
+"words": [
+{
+"w": "Den",
+"start": 52.685,
+"end": 52.853
+},
+{
+"w": "Direktor.",
+"start": 52.853,
+"end": 53.389
+}
+]
+},
+{
+"text": "Die Lehrer.",
+"start": 53.419,
+"end": 53.966,
+"words": [
+{
+"w": "Die",
+"start": 53.419,
+"end": 53.595
+},
+{
+"w": "Lehrer.",
+"start": 53.595,
+"end": 53.966
+}
+]
+},
+{
+"text": "Herr Knurz war übrigens bester Laune.",
+"start": 54.14,
+"end": 55.766,
+"words": [
+{
+"w": "Herr",
+"start": 54.14,
+"end": 54.315
+},
+{
+"w": "Knurz",
+"start": 54.315,
+"end": 54.563
+},
+{
+"w": "war",
+"start": 54.563,
+"end": 54.694
+},
+{
+"w": "übrigens",
+"start": 54.694,
+"end": 55.139
+},
+{
+"w": "bester",
+"start": 55.139,
+"end": 55.452
+},
+{
+"w": "Laune.",
+"start": 55.452,
+"end": 55.766
+}
+]
+},
+{
+"text": "Er saß drei Stunden im Fundbüro, auf einem Berg aus Hausaufgaben.",
+"start": 55.796,
+"end": 59.215,
+"words": [
+{
+"w": "Er",
+"start": 55.796,
+"end": 55.975
+},
+{
+"w": "saß",
+"start": 55.975,
+"end": 56.197
+},
+{
+"w": "drei",
+"start": 56.197,
+"end": 56.455
+},
+{
+"w": "Stunden",
+"start": 56.455,
+"end": 56.827
+},
+{
+"w": "im",
+"start": 56.827,
+"end": 56.995
+},
+{
+"w": "Fundbüro,",
+"start": 56.995,
+"end": 57.607
+},
+{
+"w": "auf",
+"start": 57.607,
+"end": 57.787
+},
+{
+"w": "einem",
+"start": 57.787,
+"end": 58.122
+},
+{
+"w": "Berg",
+"start": 58.122,
+"end": 58.35
+},
+{
+"w": "aus",
+"start": 58.35,
+"end": 58.518
+},
+{
+"w": "Hausaufgaben.",
+"start": 58.518,
+"end": 59.215
+}
+]
+},
+{
+"text": "Und hat alle korrigiert.",
+"start": 59.215,
+"end": 60.295,
+"words": [
+{
+"w": "Und",
+"start": 59.215,
+"end": 59.41
+},
+{
+"w": "hat",
+"start": 59.41,
+"end": 59.563
+},
+{
+"w": "alle",
+"start": 59.563,
+"end": 59.84
+},
+{
+"w": "korrigiert.",
+"start": 59.84,
+"end": 60.295
+}
+]
+},
+{
+"text": "Meine waren leer.",
+"start": 60.295,
+"end": 61.27,
+"words": [
+{
+"w": "Meine",
+"start": 60.295,
+"end": 60.694
+},
+{
+"w": "waren",
+"start": 60.694,
+"end": 61.052
+},
+{
+"w": "leer.",
+"start": 61.052,
+"end": 61.27
+}
+]
+},
+{
+"text": "Deshalb bin ich heute geflogen.",
+"start": 61.3,
+"end": 62.596,
+"words": [
+{
+"w": "Deshalb",
+"start": 61.3,
+"end": 61.641
+},
+{
+"w": "bin",
+"start": 61.641,
+"end": 61.768
+},
+{
+"w": "ich",
+"start": 61.768,
+"end": 61.895
+},
+{
+"w": "heute",
+"start": 61.895,
+"end": 62.166
+},
+{
+"w": "geflogen.",
+"start": 62.166,
+"end": 62.596
+}
+]
+},
+{
+"text": "Auf einem Besen.",
+"start": 62.626,
+"end": 63.427,
+"words": [
+{
+"w": "Auf",
+"start": 62.626,
+"end": 62.794
+},
+{
+"w": "einem",
+"start": 62.794,
+"end": 63.082
+},
+{
+"w": "Besen.",
+"start": 63.082,
+"end": 63.427
+}
+]
+},
+{
+"text": "Durchs Fenster.",
+"start": 63.457,
+"end": 64.188,
+"words": [
+{
+"w": "Durchs",
+"start": 63.457,
+"end": 63.722
+},
+{
+"w": "Fenster.",
+"start": 63.722,
+"end": 64.188
+}
+]
+}
+],
+"duration": 64.44
+}
