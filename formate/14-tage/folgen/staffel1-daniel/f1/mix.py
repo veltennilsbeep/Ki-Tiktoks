@@ -49,10 +49,10 @@ q('fehler_summer.mp3', S(26) + 0.05, 0.22)
 q('swoosh_kurz.mp3', S(27) - 0.08, 0.25)
 q('uebergang_swoosh.mp3', S(29) - 0.15, 0.28, length=1.3); q('pop_cluster.mp3', S(29) + 0.1, 0.22)
 
-# Musik: funny_main (Nils 09.12., mono, ab Einsatz des Main-Parts), -27 LUFS (>= 10 dB unter der Stimme)
+# Musik: better_to_wait (Nils 09.12. abends: Marimba-Song der Tier-Doku, mono, ausgeglichen), -27 LUFS (>= 10 dB unter der Stimme)
 # Kurzfassung (Nils 09.12.): Video startet bei „Das ist Daniel.“ (S(3) - 0,04), Musik setzt dort mit dem Main-Part ein
 CUT0 = S(3) - 0.04
-MUSIK = [('funny_main.mp3', CUT0, None, 0.0, 0.0, 0.25, -27.0)]
+MUSIK = [('better_to_wait.mp3', CUT0, None, 0.0, 0.0, 0.25, -27.0)]
 
 def lufs(f):
     o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr

@@ -11,3 +11,5 @@
 - Start bei „Das ist Daniel.“, Ende nach „Duschen oder Aufräumen?“ (Bonus-Satz Kakerlake raus), 37,6 s
 - Musik neu: funny_main.mp3 (mono, ab Main-Part), Abstand zur Stimme 11,8 dB
 - flimmer.py: 0 Schwarzbilder, 0 Ausreißer; gesamt -14,0 LUFS, Spitze -1,0 dBFS; letztes Bild ohne Untertitel/Kakerlake geprüft
+
+- Musik getauscht (Nils 18:20): better_to_wait.mp3, Abstand zur Stimme 11,9 dB, gesamt -14,0 LUFS / -1,0 dBFS, Musik hörbar bis zum Schluss
