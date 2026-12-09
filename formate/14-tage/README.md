@@ -16,4 +16,4 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - Jede Folge endet mit genau einer Abstimmung mit zwei festen Optionen (Staffelplan).
 - Untertitel 1–3 Wörter, klein geschrieben, Schlüsselwort farbig.
 - Stimme: ElevenLabs „Richard – Calm Documentary Narrator“ (LDCdGI9VBV7e0FNytPbb), eleven_v4, Tempo 1,08.
-- Musik: musik/better_to_wait.mp3 (Marimba-Song der Tier-Doku, mono), -27 LUFS (≥ 10 dB unter der Stimme), startet direkt mit dem Video.
+- Musik: musik/animal_crossing_6am.mp3 (Animal Crossing 6 AM, mono; Test seit 09.12.), -27 LUFS (≥ 10 dB unter der Stimme), startet direkt mit dem Video.

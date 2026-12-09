@@ -13,3 +13,4 @@
 - flimmer.py: 0 Schwarzbilder, 0 Ausreißer; gesamt -14,0 LUFS, Spitze -1,0 dBFS; letztes Bild ohne Untertitel/Kakerlake geprüft
 
 - Musik getauscht (Nils 18:20): better_to_wait.mp3, Abstand zur Stimme 11,9 dB, gesamt -14,0 LUFS / -1,0 dBFS, Musik hörbar bis zum Schluss
+- Musik getauscht (Nils 18:28): animal_crossing_6am.mp3, Abstand 11,8 dB, gesamt -13,9 LUFS / -1,0 dBFS
