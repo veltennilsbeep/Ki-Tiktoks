@@ -51,15 +51,16 @@
         "Durchgang 1 (Look-Check + Standbild jeder Einstellung, 4 Runden, + komplette 540er-Vorschau): 20 Einstellungen zu nah am Anzug, Kamera in Wänden/Säulen, Kabine als Kasten, Spuren zu hell, Wasserkante an der Treppe → neu; Mindestabstand-Sicherung eingebaut",
         "Durchgang 2 (finale 1080er-Frames als Kontaktblätter + fertiges MP4 1 Bild/s): seltene Schwarzbilder (NaN im Post) automatisch abgefangen, keine Schwarzbilder mehr; Ton −14,5 LUFS, Musik 14,9 dB unter der Stimme, kein SFX lauter als die Stimme (außer Original-Intro-Effekten), Untertitel ±1 Frame, Ende 0,2 s nach dem letzten Wort; 1080×1920, 83,6 MB"
       ],
-      "status": "wartet",
+      "status": "gestoppt",
       "vorschau": "vorschau/2026-12-09-backrooms-level37-tag1.mp4",
       "upload": {
         "text": "Level 37 – die Poolrooms 🌊 Weiße Kacheln, warmes Wasser, kein Geräusch … bis das Wasser plötzlich ganz still wird. Hättest du die Spuren verfolgt? 👇 Idee: Backrooms Wiki („Level 37 – Sublimity“), CC BY-SA 3.0. Modell: „Eric“ von Renderpeople (CC BY 4.0). Sounds: Mixkit. #backrooms #poolrooms #liminalspaces #horror #gruselig #deutsch #creepypasta #shorts",
         "youtube_titel": "Wenn das Wasser still wird … 🌊 Backrooms Level 37 Poolrooms #shorts",
         "tiktok_titel": "Wenn das Wasser still wird … 🌊",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level37-tag1.mp4",
-        "hinweis": "Ersetzt Tag 4 (gestoppt, Metricool-Post 461210003 als Entwurf). Final-MP4 liegt im Arbeits-Repo auf Zweig upload-tmp-backrooms-l37 (videos/2026-12-09-backrooms-level37-tag1.mp4) → ins Uploads-Repo kopieren und für 10.12. 10:00 einplanen (TikTok + YouTube), sobald ein Lauf mit Zugriff aufs Uploads-Repo da ist."
-      }
+        "hinweis": "NICHT einplanen: Nils hat Backrooms ab 10.12. pausiert. Nur auf Nils’ ausdrückliches Wort im Chat. MP4 auf Zweig upload-tmp-backrooms-l37."
+      },
+      "geplant_fuer": "nicht eingeplant – Backrooms pausiert (Nils 09.12. spätabends)"
     }
   ]
 }

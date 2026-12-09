@@ -49,6 +49,7 @@ YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 - Nächster Tag (Tag 2): neuer Raum im OG (z. B. Food-Court oder Kino), andere Gefahr als „Große Halle“, Puppen-Variante mit neuer Regel.
 
 ## Nils’ Feedback
+- 09.12. spätabends (Chat): „nicht zufrieden“ – **Produktionsstopp ab 10.12.**, bis Nils sich wieder mit dem Format auseinandersetzt. Lauf „Studio 2d: Produktion Backrooms“ deaktiviert. Level 37 Tag 1 nicht eingeplant (liegt auf Zweig upload-tmp-backrooms-l37).
 - 09.12. abends (Chat) zu Level 33 Tag 4 Rolltreppe: „nicht so gut“, „sah echt scheiße aus“, Puppen sahen nicht gut aus. → Tag 4 gestoppt (Metricool-Post 461210003 auf Entwurf gesetzt, Dashboard „Nicht hochladen“). Neue Leitlinie in FORMAT-TAGE.md oben: Ästhetik/Liminal-Vibe zuerst, Entitäten nur andeuten, Regeln subtil und nie die Lösung. Neustart mit neuem Level: **Level 37 Poolrooms** (Nils’ Wahl), Slot 10.12. 10:00.
 - 06.12.: Neues Format „Tage“ (siehe FORMAT-TAGE.md): pro Tag ein Raum, eine Gefahr, eine Regel; jeder Tag für sich verständlich; am Ende „Würdest du eher A oder B?“, erst danach nimmt der Kollege eine Option und es geht schief; „Folge für Tag X+1“.
 - 06.12.: Gelbe Forscher sind das Alleinstellungsmerkmal → immer im ersten Bild zeigen. Nicht mit einer Regel-Tafel starten.
