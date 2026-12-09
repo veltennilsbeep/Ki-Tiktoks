@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-09",
- "stand": "18:17 – Upload",
+ "stand": "20:43 – Backrooms Neustart (Level 37 Poolrooms)",
  "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
  "kanaele": [
   {
@@ -182,39 +182,6 @@
    "metricool_post": 461186434
   },
   {
-   "id": "2026-12-09-backrooms-level33-tag4",
-   "format": "Backrooms (Tage)",
-   "ordner": "formate/backrooms/folgen/2026-12-09-level33-tag4",
-   "titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33",
-   "dauer": "59 s",
-   "slot": "10:00",
-   "was_neu": [
-    "Umbau nach zwei schwachen TikTok-Tagen (211/231 Views): Frame 0 ist die Gefahr – eine Puppe greift dir auf der Rolltreppe von hinten an die Schulter, keine Raum-Totale, kein Reinlaufen",
-    "Hook-Text oben ist die Gefahr in Worten („LAUF NIE GEGEN DIE ROLLTREPPE“), „TAG 4“ nur noch klein darüber; Regel schon nach 6 s gesprochen und auf Hängeschildern unter jeder Brücke",
-    "Komplett neue Welt statt Umschilderung: endlose Rolltreppen-Halle mit 9 Galerie-Stockwerken, Läden, Brücken mit Stockwerksnummern 11–17, zwei Rolltreppen mit echt laufenden Stufen, Ausstieg mit AUSGANG oben",
-    "Neue Gefahr (nicht wie gestern): Hindernis/Wahl des Weges – Puppen als Fahrgäste, die Rolltreppe ruckt, bleibt stehen und fährt rückwärts zu den wartenden Puppen",
-    "Frage mit Falle: A „Treppe hochrennen“ / B „übers Geländer springen“ – nach dem Richtungswechsel ist hoch = gegen die Fahrtrichtung. Neuer Kollege Orange „05“ rennt hoch, wird zu den Puppen gezogen, nur seine Taschenlampe leuchtet zwischen ihren Füßen",
-    "Gruselmomente: Puppen auf der Gegenrolltreppe drehen beim Vorbeifahren die Köpfe, unten warten sie mit offenen Armen, die Puppe vor dir dreht den Kopf ganz nach hinten",
-    "67 Einstellungen, Ø 0,88 s; Figuren im Standbild-Stil, fahren aber mit den Stufen mit"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Standbilder je Einstellung in 3 Runden + komplette 540er-Vorschau): Regel-Schild zu tief und Schrift über den Rand, 9 Kameras in Decken/Brücken/Säulen/hinter Handläufen, 6 Einstellungen zu nah, Puppen zeigten beim Kopfdrehen den Hinterkopf, Taschenlampe unsichtbar, Kugelleuchte vor der Linse, Kollege rannte unlogisch 11 m weg → alles behoben, Kamera-Sicherung eingebaut",
-    "Durchgang 2 (finale 1080er-Frames, Kontaktblätter alle 0,3 s + Schwarzbild-/Sprung-Check): angeschnittene Regel-Schilder in 8 Einstellungen, Kabel durch die Schrift, Lichtsprung in einer Einstellung, nach dem Sprung stand die Figur auf der falschen Rolltreppe, Puppen sanken unten in den Boden → korrigiert, 450 Frames neu gerendert",
-    "Automatisch: keine Schwarzbilder; Ton −14,5 LUFS, Spitze −2,3 dBFS, Musik 13,6 dB unter der Stimme (alle drei Musik-Abschnitte), kein SFX lauter als die Stimme, erste 2 s nur Raumton (−33 dB); Untertitel an 13 Stellen ±1 Frame; Ende 0,2 s nach dem letzten Wort; 1080×1920"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-09-backrooms-level33-tag4.mp4",
-   "upload": {
-    "text": "Tag 4 in Level 33 – die Rolltreppe hört nie auf 😱 Und dann fährt sie plötzlich rückwärts … direkt zu den Puppen. Treppe hochrennen oder übers Geländer springen – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
-    "youtube_titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33 #shorts",
-    "tiktok_titel": "Tag 4: Die Rolltreppe hört nie auf 😱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level33-tag4.mp4",
-    "hinweis_erledigt": "09.12. 18:13: MP4 vom Zweig upload-tmp-backrooms-tag4 ins Uploads-Repo kopiert"
-   },
-   "geplant_fuer": "2026-12-10 10:00",
-   "metricool_post": 461189244
-  },
-  {
    "id": "2026-12-09-notfall-alarm-schulbus-teil1",
    "format": "Notfall-Alarm (Frutiger Professor)",
    "titel": "Der Schulbus – Teil 1",
@@ -243,6 +210,67 @@
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
    "geplant_fuer": "2026-12-10 10:00",
    "metricool_post": 461186263
+  },
+  {
+   "id": "2026-12-09-backrooms-level33-tag4",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-09-level33-tag4",
+   "titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33",
+   "dauer": "59 s",
+   "slot": "10:00",
+   "was_neu": [
+    "Umbau nach zwei schwachen TikTok-Tagen (211/231 Views): Frame 0 ist die Gefahr – eine Puppe greift dir auf der Rolltreppe von hinten an die Schulter, keine Raum-Totale, kein Reinlaufen",
+    "Hook-Text oben ist die Gefahr in Worten („LAUF NIE GEGEN DIE ROLLTREPPE“), „TAG 4“ nur noch klein darüber; Regel schon nach 6 s gesprochen und auf Hängeschildern unter jeder Brücke",
+    "Komplett neue Welt statt Umschilderung: endlose Rolltreppen-Halle mit 9 Galerie-Stockwerken, Läden, Brücken mit Stockwerksnummern 11–17, zwei Rolltreppen mit echt laufenden Stufen, Ausstieg mit AUSGANG oben",
+    "Neue Gefahr (nicht wie gestern): Hindernis/Wahl des Weges – Puppen als Fahrgäste, die Rolltreppe ruckt, bleibt stehen und fährt rückwärts zu den wartenden Puppen",
+    "Frage mit Falle: A „Treppe hochrennen“ / B „übers Geländer springen“ – nach dem Richtungswechsel ist hoch = gegen die Fahrtrichtung. Neuer Kollege Orange „05“ rennt hoch, wird zu den Puppen gezogen, nur seine Taschenlampe leuchtet zwischen ihren Füßen",
+    "Gruselmomente: Puppen auf der Gegenrolltreppe drehen beim Vorbeifahren die Köpfe, unten warten sie mit offenen Armen, die Puppe vor dir dreht den Kopf ganz nach hinten",
+    "67 Einstellungen, Ø 0,88 s; Figuren im Standbild-Stil, fahren aber mit den Stufen mit"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder je Einstellung in 3 Runden + komplette 540er-Vorschau): Regel-Schild zu tief und Schrift über den Rand, 9 Kameras in Decken/Brücken/Säulen/hinter Handläufen, 6 Einstellungen zu nah, Puppen zeigten beim Kopfdrehen den Hinterkopf, Taschenlampe unsichtbar, Kugelleuchte vor der Linse, Kollege rannte unlogisch 11 m weg → alles behoben, Kamera-Sicherung eingebaut",
+    "Durchgang 2 (finale 1080er-Frames, Kontaktblätter alle 0,3 s + Schwarzbild-/Sprung-Check): angeschnittene Regel-Schilder in 8 Einstellungen, Kabel durch die Schrift, Lichtsprung in einer Einstellung, nach dem Sprung stand die Figur auf der falschen Rolltreppe, Puppen sanken unten in den Boden → korrigiert, 450 Frames neu gerendert",
+    "Automatisch: keine Schwarzbilder; Ton −14,5 LUFS, Spitze −2,3 dBFS, Musik 13,6 dB unter der Stimme (alle drei Musik-Abschnitte), kein SFX lauter als die Stimme, erste 2 s nur Raumton (−33 dB); Untertitel an 13 Stellen ±1 Frame; Ende 0,2 s nach dem letzten Wort; 1080×1920"
+   ],
+   "status": "gestoppt",
+   "vorschau": "vorschau/2026-12-09-backrooms-level33-tag4.mp4",
+   "upload": {
+    "text": "Tag 4 in Level 33 – die Rolltreppe hört nie auf 😱 Und dann fährt sie plötzlich rückwärts … direkt zu den Puppen. Treppe hochrennen oder übers Geländer springen – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+    "youtube_titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33 #shorts",
+    "tiktok_titel": "Tag 4: Die Rolltreppe hört nie auf 😱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level33-tag4.mp4",
+    "hinweis_erledigt": "09.12. 18:13: MP4 vom Zweig upload-tmp-backrooms-tag4 ins Uploads-Repo kopiert"
+   },
+   "geplant_fuer": "gestoppt (Nils 09.12. abends) – Metricool-Post 461210003 als Entwurf, ersetzt durch Level 37 Poolrooms Tag 1",
+   "metricool_post": 461189244
+  },
+  {
+   "id": "2026-12-09-backrooms-level37-tag1",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-09-level37-tag1",
+   "titel": "Level 37 – die Poolrooms 🌊 Wenn das Wasser still wird …",
+   "dauer": "64 s",
+   "slot": "10:00",
+   "was_neu": [
+    "Neustart nach Nils’ Feedback (09.12. abends): neues Level, Ästhetik zuerst – helle Kachelhallen, knöcheltiefes türkises Wasser mit Spiegelung, Sonne durch Oberlichter, Lichtmuster vom Wasser an den Wänden, Rundbögen, trockener Kachelgang mit hellem Ende",
+    "Entität wird nie gezeigt: nasse Barfuß-Spuren, eine Silhouette im Gegenlicht für einen Augenblick, Wasser wird plötzlich spiegelglatt, Wellen hinter dir ohne Ursache, ein Platschen um die Ecke",
+    "Regel nur nebenbei (Zettel: „Wenn das Wasser still wird, bist du nicht allein.“) – erklärt die Stille, ist keine Lösung",
+    "Frage nach Bauchgefühl: Spuren folgen oder zurück in die leeren Hallen; Kollege folgt → nur sein blaues Band treibt im Wasser; oben neben dir frische nasse Fußabdrücke",
+    "Fahrstuhl-Intro wie bei Tag 1 (Effekte dumpf, Stimme klar); keine Puppen mehr"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Look-Check + Standbild jeder Einstellung, 4 Runden, + komplette 540er-Vorschau): 20 Einstellungen zu nah am Anzug, Kamera in Wänden/Säulen, Kabine als Kasten, Spuren zu hell, Wasserkante an der Treppe → neu; Mindestabstand-Sicherung eingebaut",
+    "Durchgang 2 (finale 1080er-Frames als Kontaktblätter + fertiges MP4 1 Bild/s): seltene Schwarzbilder (NaN im Post) automatisch abgefangen, keine Schwarzbilder mehr; Ton −14,5 LUFS, Musik 14,9 dB unter der Stimme, kein SFX lauter als die Stimme (außer Original-Intro-Effekten), Untertitel ±1 Frame, Ende 0,2 s nach dem letzten Wort; 1080×1920, 83,6 MB"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-09-backrooms-level37-tag1.mp4",
+   "upload": {
+    "text": "Level 37 – die Poolrooms 🌊 Weiße Kacheln, warmes Wasser, kein Geräusch … bis das Wasser plötzlich ganz still wird. Hättest du die Spuren verfolgt? 👇 Idee: Backrooms Wiki („Level 37 – Sublimity“), CC BY-SA 3.0. Modell: „Eric“ von Renderpeople (CC BY 4.0). Sounds: Mixkit. #backrooms #poolrooms #liminalspaces #horror #gruselig #deutsch #creepypasta #shorts",
+    "youtube_titel": "Wenn das Wasser still wird … 🌊 Backrooms Level 37 Poolrooms #shorts",
+    "tiktok_titel": "Wenn das Wasser still wird … 🌊",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level37-tag1.mp4",
+    "hinweis": "Ersetzt Tag 4 (gestoppt, Metricool-Post 461210003 als Entwurf). Final-MP4 liegt im Arbeits-Repo auf Zweig upload-tmp-backrooms-l37 (videos/2026-12-09-backrooms-level37-tag1.mp4) → ins Uploads-Repo kopieren und für 10.12. 10:00 einplanen (TikTok + YouTube), sobald ein Lauf mit Zugriff aufs Uploads-Repo da ist."
+   }
   },
   {
    "id": "2026-12-08-ronblox-meine-schule-monsterschule",
