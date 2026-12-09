@@ -774,123 +774,123 @@
 ]
 },
 {
-"text": "Und ihr entscheidet, was er fixt.",
+"text": "Und ihr entscheidet, was er verbessert.",
 "start": 37.008,
-"end": 38.545,
+"end": 38.971,
 "words": [
 {
 "w": "Und",
 "start": 37.008,
-"end": 37.209
+"end": 37.156
 },
 {
 "w": "ihr",
-"start": 37.209,
-"end": 37.397
+"start": 37.23,
+"end": 37.378
 },
 {
 "w": "entscheidet,",
-"start": 37.397,
-"end": 37.932
+"start": 37.489,
+"end": 38.045
 },
 {
 "w": "was",
-"start": 37.932,
-"end": 38.078
+"start": 38.119,
+"end": 38.267
 },
 {
 "w": "er",
-"start": 38.078,
-"end": 38.248
+"start": 38.304,
+"end": 38.341
 },
 {
-"w": "fixt.",
-"start": 38.248,
-"end": 38.545
+"w": "verbessert.",
+"start": 38.415,
+"end": 38.971
 }
 ]
 },
 {
 "text": "Kommentiert ein Wort:",
-"start": 38.589,
-"end": 39.612,
+"start": 39.019,
+"end": 40.042,
 "words": [
 {
 "w": "Kommentiert",
-"start": 38.589,
-"end": 39.151
+"start": 39.019,
+"end": 39.581
 },
 {
 "w": "ein",
-"start": 39.151,
-"end": 39.328
+"start": 39.581,
+"end": 39.758
 },
 {
 "w": "Wort:",
-"start": 39.328,
-"end": 39.612
+"start": 39.758,
+"end": 40.042
 }
 ]
 },
 {
 "text": "Duschen oder Aufräumen?",
-"start": 39.642,
-"end": 40.816,
+"start": 40.072,
+"end": 41.246,
 "words": [
 {
 "w": "Duschen",
-"start": 39.642,
-"end": 40.06
+"start": 40.072,
+"end": 40.49
 },
 {
 "w": "oder",
-"start": 40.06,
-"end": 40.301
+"start": 40.49,
+"end": 40.731
 },
 {
 "w": "Aufräumen?",
-"start": 40.301,
-"end": 40.816
+"start": 40.731,
+"end": 41.246
 }
 ]
 },
 {
 "text": "Und gebt seinem Mitbewohner einen Namen.",
-"start": 40.846,
-"end": 42.704,
+"start": 41.276,
+"end": 43.134,
 "words": [
 {
 "w": "Und",
-"start": 40.846,
-"end": 41.065
+"start": 41.276,
+"end": 41.495
 },
 {
 "w": "gebt",
-"start": 41.065,
-"end": 41.253
+"start": 41.495,
+"end": 41.683
 },
 {
 "w": "seinem",
-"start": 41.253,
-"end": 41.556
+"start": 41.683,
+"end": 41.986
 },
 {
 "w": "Mitbewohner",
-"start": 41.556,
-"end": 42.107
+"start": 41.986,
+"end": 42.537
 },
 {
 "w": "einen",
-"start": 42.107,
-"end": 42.391
+"start": 42.537,
+"end": 42.821
 },
 {
 "w": "Namen.",
-"start": 42.391,
-"end": 42.704
+"start": 42.821,
+"end": 43.134
 }
 ]
 }
 ],
-"duration": 42.95
+"duration": 43.384
 }

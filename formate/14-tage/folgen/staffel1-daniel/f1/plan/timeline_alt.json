@@ -1,0 +1,896 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Vier Uhr morgens.",
+"start": 0.077,
+"end": 1.078,
+"words": [
+{
+"w": "Vier",
+"start": 0.077,
+"end": 0.313
+},
+{
+"w": "Uhr",
+"start": 0.313,
+"end": 0.531
+},
+{
+"w": "morgens.",
+"start": 0.531,
+"end": 1.078
+}
+]
+},
+{
+"text": "Zwei Menschen in einem Bett.",
+"start": 1.134,
+"end": 2.534,
+"words": [
+{
+"w": "Zwei",
+"start": 1.134,
+"end": 1.36
+},
+{
+"w": "Menschen",
+"start": 1.36,
+"end": 1.819
+},
+{
+"w": "in",
+"start": 1.819,
+"end": 1.993
+},
+{
+"w": "einem",
+"start": 1.993,
+"end": 2.286
+},
+{
+"w": "Bett.",
+"start": 2.286,
+"end": 2.534
+}
+]
+},
+{
+"text": "Falsch.",
+"start": 2.875,
+"end": 3.271,
+"words": [
+{
+"w": "Falsch.",
+"start": 2.875,
+"end": 3.271
+}
+]
+},
+{
+"text": "Das ist Daniel.",
+"start": 3.502,
+"end": 4.249,
+"words": [
+{
+"w": "Das",
+"start": 3.502,
+"end": 3.683
+},
+{
+"w": "ist",
+"start": 3.683,
+"end": 3.85
+},
+{
+"w": "Daniel.",
+"start": 3.85,
+"end": 4.249
+}
+]
+},
+{
+"text": "Und das ist ein Kissen mit Socken.",
+"start": 4.305,
+"end": 5.882,
+"words": [
+{
+"w": "Und",
+"start": 4.305,
+"end": 4.535
+},
+{
+"w": "das",
+"start": 4.535,
+"end": 4.734
+},
+{
+"w": "ist",
+"start": 4.734,
+"end": 4.896
+},
+{
+"w": "ein",
+"start": 4.896,
+"end": 5.057
+},
+{
+"w": "Kissen",
+"start": 5.057,
+"end": 5.381
+},
+{
+"w": "mit",
+"start": 5.381,
+"end": 5.543
+},
+{
+"w": "Socken.",
+"start": 5.543,
+"end": 5.882
+}
+]
+},
+{
+"text": "Daniel ist sechsundzwanzig.",
+"start": 5.938,
+"end": 7.176,
+"words": [
+{
+"w": "Daniel",
+"start": 5.938,
+"end": 6.29
+},
+{
+"w": "ist",
+"start": 6.29,
+"end": 6.434
+},
+{
+"w": "sechsundzwanzig.",
+"start": 6.434,
+"end": 7.176
+}
+]
+},
+{
+"text": "Und Daniel hat eine Freundin.",
+"start": 7.34,
+"end": 8.678,
+"words": [
+{
+"w": "Und",
+"start": 7.34,
+"end": 7.58
+},
+{
+"w": "Daniel",
+"start": 7.58,
+"end": 7.877
+},
+{
+"w": "hat",
+"start": 7.877,
+"end": 8.016
+},
+{
+"w": "eine",
+"start": 8.016,
+"end": 8.276
+},
+{
+"w": "Freundin.",
+"start": 8.276,
+"end": 8.678
+}
+]
+},
+{
+"text": "Naja.",
+"start": 8.734,
+"end": 9.298,
+"words": [
+{
+"w": "Naja.",
+"start": 8.734,
+"end": 9.298
+}
+]
+},
+{
+"text": "Ein Discord-Kitten.",
+"start": 9.354,
+"end": 10.369,
+"words": [
+{
+"w": "Ein",
+"start": 9.354,
+"end": 9.56
+},
+{
+"w": "Discord-Kitten.",
+"start": 9.56,
+"end": 10.369
+}
+]
+},
+{
+"text": "Sie heißt Lea, kommt aus Wien und hat gerade gebucht.",
+"start": 10.424,
+"end": 13.062,
+"words": [
+{
+"w": "Sie",
+"start": 10.424,
+"end": 10.585
+},
+{
+"w": "heißt",
+"start": 10.585,
+"end": 10.798
+},
+{
+"w": "Lea,",
+"start": 10.798,
+"end": 11.14
+},
+{
+"w": "kommt",
+"start": 11.14,
+"end": 11.334
+},
+{
+"w": "aus",
+"start": 11.334,
+"end": 11.546
+},
+{
+"w": "Wien",
+"start": 11.546,
+"end": 11.796
+},
+{
+"w": "und",
+"start": 11.796,
+"end": 12.008
+},
+{
+"w": "hat",
+"start": 12.008,
+"end": 12.184
+},
+{
+"w": "gerade",
+"start": 12.184,
+"end": 12.655
+},
+{
+"w": "gebucht.",
+"start": 12.655,
+"end": 13.062
+}
+]
+},
+{
+"text": "In vierzehn Tagen steht sie vor seiner Tür.",
+"start": 13.177,
+"end": 14.998,
+"words": [
+{
+"w": "In",
+"start": 13.177,
+"end": 13.331
+},
+{
+"w": "vierzehn",
+"start": 13.331,
+"end": 13.682
+},
+{
+"w": "Tagen",
+"start": 13.682,
+"end": 13.995
+},
+{
+"w": "steht",
+"start": 13.995,
+"end": 14.189
+},
+{
+"w": "sie",
+"start": 14.189,
+"end": 14.346
+},
+{
+"w": "vor",
+"start": 14.346,
+"end": 14.484
+},
+{
+"w": "seiner",
+"start": 14.484,
+"end": 14.78
+},
+{
+"w": "Tür.",
+"start": 14.78,
+"end": 14.998
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 15.053,
+"end": 15.714,
+"words": [
+{
+"w": "Das",
+"start": 15.053,
+"end": 15.342
+},
+{
+"w": "Problem:",
+"start": 15.342,
+"end": 15.714
+}
+]
+},
+{
+"text": "Lea kennt nur dieses Foto.",
+"start": 15.769,
+"end": 17.37,
+"words": [
+{
+"w": "Lea",
+"start": 15.769,
+"end": 16.074
+},
+{
+"w": "kennt",
+"start": 16.074,
+"end": 16.318
+},
+{
+"w": "nur",
+"start": 16.318,
+"end": 16.543
+},
+{
+"w": "dieses",
+"start": 16.543,
+"end": 16.939
+},
+{
+"w": "Foto.",
+"start": 16.939,
+"end": 17.37
+}
+]
+},
+{
+"text": "Und das ist Daniel heute.",
+"start": 17.425,
+"end": 18.941,
+"words": [
+{
+"w": "Und",
+"start": 17.425,
+"end": 17.674
+},
+{
+"w": "das",
+"start": 17.674,
+"end": 17.894
+},
+{
+"w": "ist",
+"start": 17.894,
+"end": 18.169
+},
+{
+"w": "Daniel",
+"start": 18.169,
+"end": 18.515
+},
+{
+"w": "heute.",
+"start": 18.515,
+"end": 18.941
+}
+]
+},
+{
+"text": "Letzte Dusche:",
+"start": 18.996,
+"end": 19.709,
+"words": [
+{
+"w": "Letzte",
+"start": 18.996,
+"end": 19.345
+},
+{
+"w": "Dusche:",
+"start": 19.345,
+"end": 19.709
+}
+]
+},
+{
+"text": "vor neunzehn Tagen.",
+"start": 19.875,
+"end": 20.772,
+"words": [
+{
+"w": "vor",
+"start": 19.875,
+"end": 20.059
+},
+{
+"w": "neunzehn",
+"start": 20.059,
+"end": 20.431
+},
+{
+"w": "Tagen.",
+"start": 20.431,
+"end": 20.772
+}
+]
+},
+{
+"text": "Sein Rollladen ist seit zweitausendzweiundzwanzig unten.",
+"start": 20.827,
+"end": 23.438,
+"words": [
+{
+"w": "Sein",
+"start": 20.827,
+"end": 21.023
+},
+{
+"w": "Rollladen",
+"start": 21.023,
+"end": 21.525
+},
+{
+"w": "ist",
+"start": 21.525,
+"end": 21.692
+},
+{
+"w": "seit",
+"start": 21.692,
+"end": 21.897
+},
+{
+"w": "zweitausendzweiundzwanzig",
+"start": 21.897,
+"end": 23.086
+},
+{
+"w": "unten.",
+"start": 23.086,
+"end": 23.438
+}
+]
+},
+{
+"text": "Und er hat einen Mitbewohner.",
+"start": 23.494,
+"end": 24.979,
+"words": [
+{
+"w": "Und",
+"start": 23.494,
+"end": 23.772
+},
+{
+"w": "er",
+"start": 23.772,
+"end": 23.928
+},
+{
+"w": "hat",
+"start": 23.928,
+"end": 24.066
+},
+{
+"w": "einen",
+"start": 24.066,
+"end": 24.361
+},
+{
+"w": "Mitbewohner.",
+"start": 24.361,
+"end": 24.979
+}
+]
+},
+{
+"text": "Mama stellt ihm das Essen vor die Tür.",
+"start": 25.034,
+"end": 26.606,
+"words": [
+{
+"w": "Mama",
+"start": 25.034,
+"end": 25.342
+},
+{
+"w": "stellt",
+"start": 25.342,
+"end": 25.532
+},
+{
+"w": "ihm",
+"start": 25.532,
+"end": 25.685
+},
+{
+"w": "das",
+"start": 25.685,
+"end": 25.837
+},
+{
+"w": "Essen",
+"start": 25.837,
+"end": 26.105
+},
+{
+"w": "vor",
+"start": 26.105,
+"end": 26.258
+},
+{
+"w": "die",
+"start": 26.258,
+"end": 26.429
+},
+{
+"w": "Tür.",
+"start": 26.429,
+"end": 26.606
+}
+]
+},
+{
+"text": "Er ist Moderator.",
+"start": 26.661,
+"end": 27.537,
+"words": [
+{
+"w": "Er",
+"start": 26.661,
+"end": 26.809
+},
+{
+"w": "ist",
+"start": 26.809,
+"end": 26.974
+},
+{
+"w": "Moderator.",
+"start": 26.974,
+"end": 27.537
+}
+]
+},
+{
+"text": "Auf drei Discord-Servern.",
+"start": 27.593,
+"end": 28.974,
+"words": [
+{
+"w": "Auf",
+"start": 27.593,
+"end": 27.83
+},
+{
+"w": "drei",
+"start": 27.83,
+"end": 28.112
+},
+{
+"w": "Discord-Servern.",
+"start": 28.112,
+"end": 28.974
+}
+]
+},
+{
+"text": "Dann schreibt Lea:",
+"start": 29.03,
+"end": 29.854,
+"words": [
+{
+"w": "Dann",
+"start": 29.03,
+"end": 29.262
+},
+{
+"w": "schreibt",
+"start": 29.262,
+"end": 29.548
+},
+{
+"w": "Lea:",
+"start": 29.548,
+"end": 29.854
+}
+]
+},
+{
+"text": "Du siehst bestimmt noch aus wie auf dem Foto, oder?",
+"start": 29.91,
+"end": 31.91,
+"words": [
+{
+"w": "Du",
+"start": 29.91,
+"end": 30.04
+},
+{
+"w": "siehst",
+"start": 30.04,
+"end": 30.265
+},
+{
+"w": "bestimmt",
+"start": 30.265,
+"end": 30.549
+},
+{
+"w": "noch",
+"start": 30.549,
+"end": 30.7
+},
+{
+"w": "aus",
+"start": 30.7,
+"end": 30.869
+},
+{
+"w": "wie",
+"start": 30.869,
+"end": 30.983
+},
+{
+"w": "auf",
+"start": 30.983,
+"end": 31.116
+},
+{
+"w": "dem",
+"start": 31.116,
+"end": 31.341
+},
+{
+"w": "Foto,",
+"start": 31.341,
+"end": 31.606
+},
+{
+"w": "oder?",
+"start": 31.606,
+"end": 31.91
+}
+]
+},
+{
+"text": "Daniel schreibt:",
+"start": 31.935,
+"end": 32.71,
+"words": [
+{
+"w": "Daniel",
+"start": 31.935,
+"end": 32.366
+},
+{
+"w": "schreibt:",
+"start": 32.366,
+"end": 32.71
+}
+]
+},
+{
+"text": "Ja klar.",
+"start": 32.766,
+"end": 33.392,
+"words": [
+{
+"w": "Ja",
+"start": 32.766,
+"end": 33.045
+},
+{
+"w": "klar.",
+"start": 33.045,
+"end": 33.392
+}
+]
+},
+{
+"text": "Stand heute:",
+"start": 33.447,
+"end": 34.143,
+"words": [
+{
+"w": "Stand",
+"start": 33.447,
+"end": 33.703
+},
+{
+"w": "heute:",
+"start": 33.703,
+"end": 34.143
+}
+]
+},
+{
+"text": "komplett ungepflegt.",
+"start": 34.198,
+"end": 35.498,
+"words": [
+{
+"w": "komplett",
+"start": 34.198,
+"end": 34.778
+},
+{
+"w": "ungepflegt.",
+"start": 34.778,
+"end": 35.498
+}
+]
+},
+{
+"text": "Daniel hat vierzehn Tage.",
+"start": 35.553,
+"end": 36.978,
+"words": [
+{
+"w": "Daniel",
+"start": 35.553,
+"end": 35.995
+},
+{
+"w": "hat",
+"start": 35.995,
+"end": 36.208
+},
+{
+"w": "vierzehn",
+"start": 36.208,
+"end": 36.578
+},
+{
+"w": "Tage.",
+"start": 36.578,
+"end": 36.978
+}
+]
+},
+{
+"text": "Und ihr entscheidet, was er fixt.",
+"start": 37.008,
+"end": 38.545,
+"words": [
+{
+"w": "Und",
+"start": 37.008,
+"end": 37.209
+},
+{
+"w": "ihr",
+"start": 37.209,
+"end": 37.397
+},
+{
+"w": "entscheidet,",
+"start": 37.397,
+"end": 37.932
+},
+{
+"w": "was",
+"start": 37.932,
+"end": 38.078
+},
+{
+"w": "er",
+"start": 38.078,
+"end": 38.248
+},
+{
+"w": "fixt.",
+"start": 38.248,
+"end": 38.545
+}
+]
+},
+{
+"text": "Kommentiert ein Wort:",
+"start": 38.589,
+"end": 39.612,
+"words": [
+{
+"w": "Kommentiert",
+"start": 38.589,
+"end": 39.151
+},
+{
+"w": "ein",
+"start": 39.151,
+"end": 39.328
+},
+{
+"w": "Wort:",
+"start": 39.328,
+"end": 39.612
+}
+]
+},
+{
+"text": "Duschen oder Aufräumen?",
+"start": 39.642,
+"end": 40.816,
+"words": [
+{
+"w": "Duschen",
+"start": 39.642,
+"end": 40.06
+},
+{
+"w": "oder",
+"start": 40.06,
+"end": 40.301
+},
+{
+"w": "Aufräumen?",
+"start": 40.301,
+"end": 40.816
+}
+]
+},
+{
+"text": "Und gebt seinem Mitbewohner einen Namen.",
+"start": 40.846,
+"end": 42.704,
+"words": [
+{
+"w": "Und",
+"start": 40.846,
+"end": 41.065
+},
+{
+"w": "gebt",
+"start": 41.065,
+"end": 41.253
+},
+{
+"w": "seinem",
+"start": 41.253,
+"end": 41.556
+},
+{
+"w": "Mitbewohner",
+"start": 41.556,
+"end": 42.107
+},
+{
+"w": "einen",
+"start": 42.107,
+"end": 42.391
+},
+{
+"w": "Namen.",
+"start": 42.391,
+"end": 42.704
+}
+]
+}
+],
+"duration": 42.95
+}

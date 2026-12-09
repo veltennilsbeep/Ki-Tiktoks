@@ -432,637 +432,637 @@
 ]
 },
 {
-"text": "Fix Nummer eins:",
+"text": "Verbesserung Nummer eins:",
 "start": 22.789,
-"end": 23.834,
+"end": 24.149,
 "words": [
 {
-"w": "Fix",
+"w": "Verbesserung",
 "start": 22.789,
-"end": 23.058
+"end": 23.229
 },
 {
 "w": "Nummer",
-"start": 23.058,
-"end": 23.44
+"start": 23.309,
+"end": 23.469
 },
 {
 "w": "eins:",
-"start": 23.44,
-"end": 23.834
+"start": 23.549,
+"end": 24.149
 }
 ]
 },
 {
 "text": "erledigt.",
-"start": 23.864,
-"end": 24.71,
+"start": 24.349,
+"end": 24.949,
 "words": [
 {
 "w": "erledigt.",
-"start": 23.864,
-"end": 24.71
+"start": 24.349,
+"end": 24.949
 }
 ]
 },
 {
 "text": "Aber jetzt sieht man, was das T-Shirt die ganze Zeit versteckt hat.",
-"start": 24.746,
-"end": 27.885,
+"start": 24.995,
+"end": 28.134,
 "words": [
 {
 "w": "Aber",
-"start": 24.746,
-"end": 25.057
+"start": 24.995,
+"end": 25.306
 },
 {
 "w": "jetzt",
-"start": 25.057,
-"end": 25.302
+"start": 25.306,
+"end": 25.551
 },
 {
 "w": "sieht",
-"start": 25.302,
-"end": 25.547
+"start": 25.551,
+"end": 25.796
 },
 {
 "w": "man,",
-"start": 25.547,
-"end": 25.745
+"start": 25.796,
+"end": 25.994
 },
 {
 "w": "was",
-"start": 25.745,
-"end": 25.916
+"start": 25.994,
+"end": 26.165
 },
 {
 "w": "das",
-"start": 25.916,
-"end": 26.121
+"start": 26.165,
+"end": 26.37
 },
 {
 "w": "T-Shirt",
-"start": 26.121,
-"end": 26.425
+"start": 26.37,
+"end": 26.674
 },
 {
 "w": "die",
-"start": 26.425,
-"end": 26.59
+"start": 26.674,
+"end": 26.839
 },
 {
 "w": "ganze",
-"start": 26.59,
-"end": 26.959
+"start": 26.839,
+"end": 27.208
 },
 {
 "w": "Zeit",
-"start": 26.959,
-"end": 27.184
+"start": 27.208,
+"end": 27.433
 },
 {
 "w": "versteckt",
-"start": 27.184,
-"end": 27.593
+"start": 27.433,
+"end": 27.842
 },
 {
 "w": "hat.",
-"start": 27.593,
-"end": 27.885
+"start": 27.842,
+"end": 28.134
 }
 ]
 },
 {
 "text": "Rückenhaare.",
-"start": 27.915,
-"end": 28.935,
+"start": 28.164,
+"end": 29.184,
 "words": [
 {
 "w": "Rückenhaare.",
-"start": 27.915,
-"end": 28.935
+"start": 28.164,
+"end": 29.184
 }
 ]
 },
 {
 "text": "So dicht, dass man sie kämmen könnte.",
-"start": 28.965,
-"end": 30.943,
+"start": 29.214,
+"end": 31.192,
 "words": [
 {
 "w": "So",
-"start": 28.965,
-"end": 29.257
+"start": 29.214,
+"end": 29.506
 },
 {
 "w": "dicht,",
-"start": 29.257,
-"end": 29.547
+"start": 29.506,
+"end": 29.796
 },
 {
 "w": "dass",
-"start": 29.547,
-"end": 29.737
+"start": 29.796,
+"end": 29.986
 },
 {
 "w": "man",
-"start": 29.737,
-"end": 29.907
+"start": 29.986,
+"end": 30.156
 },
 {
 "w": "sie",
-"start": 29.907,
-"end": 30.11
+"start": 30.156,
+"end": 30.359
 },
 {
 "w": "kämmen",
-"start": 30.11,
-"end": 30.49
+"start": 30.359,
+"end": 30.739
 },
 {
 "w": "könnte.",
-"start": 30.49,
-"end": 30.943
+"start": 30.739,
+"end": 31.192
 }
 ]
 },
 {
 "text": "Dazu kommen wir noch.",
-"start": 30.996,
-"end": 31.955,
+"start": 31.245,
+"end": 32.204,
 "words": [
 {
 "w": "Dazu",
-"start": 30.996,
-"end": 31.329
+"start": 31.245,
+"end": 31.578
 },
 {
 "w": "kommen",
-"start": 31.329,
-"end": 31.569
+"start": 31.578,
+"end": 31.818
 },
 {
 "w": "wir",
-"start": 31.569,
-"end": 31.749
+"start": 31.818,
+"end": 31.998
 },
 {
 "w": "noch.",
-"start": 31.749,
-"end": 31.955
+"start": 31.998,
+"end": 32.204
 }
 ]
 },
 {
-"text": "Fix Nummer zwei:",
-"start": 32.009,
-"end": 33.145,
+"text": "Verbesserung Nummer zwei:",
+"start": 32.258,
+"end": 33.818,
 "words": [
 {
-"w": "Fix",
-"start": 32.009,
-"end": 32.284
+"w": "Verbesserung",
+"start": 32.258,
+"end": 32.698
 },
 {
 "w": "Nummer",
-"start": 32.284,
-"end": 32.729
+"start": 32.738,
+"end": 32.938
 },
 {
 "w": "zwei:",
-"start": 32.729,
-"end": 33.145
+"start": 33.018,
+"end": 33.818
 }
 ]
 },
 {
 "text": "Wäsche.",
-"start": 33.145,
-"end": 33.731,
+"start": 33.898,
+"end": 34.458,
 "words": [
 {
 "w": "Wäsche.",
-"start": 33.145,
-"end": 33.731
+"start": 33.898,
+"end": 34.458
 }
 ]
 },
 {
 "text": "Zum ersten Mal landen Daniels Klamotten in einer Waschmaschine.",
-"start": 33.791,
-"end": 36.937,
+"start": 34.528,
+"end": 37.674,
 "words": [
 {
 "w": "Zum",
-"start": 33.791,
-"end": 33.989
+"start": 34.528,
+"end": 34.726
 },
 {
 "w": "ersten",
-"start": 33.989,
-"end": 34.343
+"start": 34.726,
+"end": 35.08
 },
 {
 "w": "Mal",
-"start": 34.343,
-"end": 34.611
+"start": 35.08,
+"end": 35.348
 },
 {
 "w": "landen",
-"start": 34.611,
-"end": 34.926
+"start": 35.348,
+"end": 35.663
 },
 {
 "w": "Daniels",
-"start": 34.926,
-"end": 35.3
+"start": 35.663,
+"end": 36.037
 },
 {
 "w": "Klamotten",
-"start": 35.3,
-"end": 35.782
+"start": 36.037,
+"end": 36.519
 },
 {
 "w": "in",
-"start": 35.782,
-"end": 35.93
+"start": 36.519,
+"end": 36.667
 },
 {
 "w": "einer",
-"start": 35.93,
-"end": 36.225
+"start": 36.667,
+"end": 36.962
 },
 {
 "w": "Waschmaschine.",
-"start": 36.225,
-"end": 36.937
+"start": 36.962,
+"end": 37.674
 }
 ]
 },
 {
 "text": "Die Socken stehen danach trotzdem noch von allein.",
-"start": 36.997,
-"end": 39.243,
+"start": 37.734,
+"end": 39.98,
 "words": [
 {
 "w": "Die",
-"start": 36.997,
-"end": 37.173
+"start": 37.734,
+"end": 37.91
 },
 {
 "w": "Socken",
-"start": 37.173,
-"end": 37.506
+"start": 37.91,
+"end": 38.243
 },
 {
 "w": "stehen",
-"start": 37.506,
-"end": 37.819
+"start": 38.243,
+"end": 38.556
 },
 {
 "w": "danach",
-"start": 37.819,
-"end": 38.158
+"start": 38.556,
+"end": 38.895
 },
 {
 "w": "trotzdem",
-"start": 38.158,
-"end": 38.544
+"start": 38.895,
+"end": 39.281
 },
 {
 "w": "noch",
-"start": 38.544,
-"end": 38.691
+"start": 39.281,
+"end": 39.428
 },
 {
 "w": "von",
-"start": 38.691,
-"end": 38.837
+"start": 39.428,
+"end": 39.574
 },
 {
 "w": "allein.",
-"start": 38.837,
-"end": 39.243
+"start": 39.574,
+"end": 39.98
 }
 ]
 },
 {
 "text": "Aber das T-Shirt ist fast wieder grau.",
-"start": 39.27,
-"end": 41.356,
+"start": 40.007,
+"end": 42.093,
 "words": [
 {
 "w": "Aber",
-"start": 39.27,
-"end": 39.593
+"start": 40.007,
+"end": 40.33
 },
 {
 "w": "das",
-"start": 39.593,
-"end": 39.79
+"start": 40.33,
+"end": 40.527
 },
 {
 "w": "T-Shirt",
-"start": 39.79,
-"end": 40.15
+"start": 40.527,
+"end": 40.887
 },
 {
 "w": "ist",
-"start": 40.15,
-"end": 40.388
+"start": 40.887,
+"end": 41.125
 },
 {
 "w": "fast",
-"start": 40.388,
-"end": 40.666
+"start": 41.125,
+"end": 41.403
 },
 {
 "w": "wieder",
-"start": 40.666,
-"end": 40.999
+"start": 41.403,
+"end": 41.736
 },
 {
 "w": "grau.",
-"start": 40.999,
-"end": 41.356
+"start": 41.736,
+"end": 42.093
 }
 ]
 },
 {
-"text": "Fix Nummer drei:",
-"start": 41.42,
-"end": 42.486,
+"text": "Verbesserung Nummer drei:",
+"start": 42.157,
+"end": 43.677,
 "words": [
 {
-"w": "Fix",
-"start": 41.42,
-"end": 41.703
+"w": "Verbesserung",
+"start": 42.157,
+"end": 42.557
 },
 {
 "w": "Nummer",
-"start": 41.703,
-"end": 42.086
+"start": 42.637,
+"end": 42.797
 },
 {
 "w": "drei:",
-"start": 42.086,
-"end": 42.486
+"start": 42.877,
+"end": 43.677
 }
 ]
 },
 {
 "text": "Fußnägel.",
-"start": 42.575,
-"end": 43.348,
+"start": 43.757,
+"end": 44.534,
 "words": [
 {
 "w": "Fußnägel.",
-"start": 42.575,
-"end": 43.348
+"start": 43.757,
+"end": 44.534
 }
 ]
 },
 {
 "text": "Ein Nagel landet in seiner Energy-Dose.",
-"start": 43.418,
-"end": 45.57,
+"start": 44.584,
+"end": 46.736,
 "words": [
 {
 "w": "Ein",
-"start": 43.418,
-"end": 43.626
+"start": 44.584,
+"end": 44.792
 },
 {
 "w": "Nagel",
-"start": 43.626,
-"end": 43.991
+"start": 44.792,
+"end": 45.157
 },
 {
 "w": "landet",
-"start": 43.991,
-"end": 44.297
+"start": 45.157,
+"end": 45.463
 },
 {
 "w": "in",
-"start": 44.297,
-"end": 44.44
+"start": 45.463,
+"end": 45.606
 },
 {
 "w": "seiner",
-"start": 44.44,
-"end": 44.725
+"start": 45.606,
+"end": 45.891
 },
 {
 "w": "Energy-Dose.",
-"start": 44.725,
-"end": 45.57
+"start": 45.891,
+"end": 46.736
 }
 ]
 },
 {
 "text": "Er trinkt trotzdem weiter.",
-"start": 45.641,
-"end": 46.82,
+"start": 46.807,
+"end": 47.986,
 "words": [
 {
 "w": "Er",
-"start": 45.641,
-"end": 45.804
+"start": 46.807,
+"end": 46.97
 },
 {
 "w": "trinkt",
-"start": 45.804,
-"end": 46.029
+"start": 46.97,
+"end": 47.195
 },
 {
 "w": "trotzdem",
-"start": 46.029,
-"end": 46.419
+"start": 47.195,
+"end": 47.585
 },
 {
 "w": "weiter.",
-"start": 46.419,
-"end": 46.82
+"start": 47.585,
+"end": 47.986
 }
 ]
 },
 {
 "text": "Stand nach Tag zwei:",
-"start": 46.91,
-"end": 48.29,
+"start": 48.076,
+"end": 49.456,
 "words": [
 {
 "w": "Stand",
-"start": 46.91,
-"end": 47.272
+"start": 48.076,
+"end": 48.438
 },
 {
 "w": "nach",
-"start": 47.272,
-"end": 47.584
+"start": 48.438,
+"end": 48.75
 },
 {
 "w": "Tag",
-"start": 47.584,
-"end": 47.856
+"start": 48.75,
+"end": 49.022
 },
 {
 "w": "zwei:",
-"start": 47.856,
-"end": 48.29
+"start": 49.022,
+"end": 49.456
 }
 ]
 },
 {
 "text": "Er riecht wieder wie ein Mensch.",
-"start": 48.295,
-"end": 49.925,
+"start": 49.461,
+"end": 51.091,
 "words": [
 {
 "w": "Er",
-"start": 48.295,
-"end": 48.493
+"start": 49.461,
+"end": 49.659
 },
 {
 "w": "riecht",
-"start": 48.493,
-"end": 48.793
+"start": 49.659,
+"end": 49.959
 },
 {
 "w": "wieder",
-"start": 48.793,
-"end": 49.149
+"start": 49.959,
+"end": 50.315
 },
 {
 "w": "wie",
-"start": 49.149,
-"end": 49.347
+"start": 50.315,
+"end": 50.513
 },
 {
 "w": "ein",
-"start": 49.347,
-"end": 49.545
+"start": 50.513,
+"end": 50.711
 },
 {
 "w": "Mensch.",
-"start": 49.545,
-"end": 49.925
+"start": 50.711,
+"end": 51.091
 }
 ]
 },
 {
 "text": "Aufräumen ist für morgen fest eingeplant.",
-"start": 49.987,
-"end": 52.215,
+"start": 51.153,
+"end": 53.381,
 "words": [
 {
 "w": "Aufräumen",
-"start": 49.987,
-"end": 50.62
+"start": 51.153,
+"end": 51.786
 },
 {
 "w": "ist",
-"start": 50.62,
-"end": 50.801
+"start": 51.786,
+"end": 51.967
 },
 {
 "w": "für",
-"start": 50.801,
-"end": 50.962
+"start": 51.967,
+"end": 52.128
 },
 {
 "w": "morgen",
-"start": 50.962,
-"end": 51.365
+"start": 52.128,
+"end": 52.531
 },
 {
 "w": "fest",
-"start": 51.365,
-"end": 51.566
+"start": 52.531,
+"end": 52.732
 },
 {
 "w": "eingeplant.",
-"start": 51.566,
-"end": 52.215
+"start": 52.732,
+"end": 53.381
 }
 ]
 },
 {
 "text": "Und jetzt seid ihr dran:",
-"start": 52.255,
-"end": 53.684,
+"start": 53.421,
+"end": 54.85,
 "words": [
 {
 "w": "Und",
-"start": 52.255,
-"end": 52.485
+"start": 53.421,
+"end": 53.651
 },
 {
 "w": "jetzt",
-"start": 52.485,
-"end": 52.832
+"start": 53.651,
+"end": 53.998
 },
 {
 "w": "seid",
-"start": 52.832,
-"end": 53.098
+"start": 53.998,
+"end": 54.264
 },
 {
 "w": "ihr",
-"start": 53.098,
-"end": 53.322
+"start": 54.264,
+"end": 54.488
 },
 {
 "w": "dran:",
-"start": 53.322,
-"end": 53.684
+"start": 54.488,
+"end": 54.85
 }
 ]
 },
 {
 "text": "Haare oder Zähne?",
-"start": 53.714,
-"end": 54.951,
+"start": 54.88,
+"end": 56.117,
 "words": [
 {
 "w": "Haare",
-"start": 53.714,
-"end": 54.206
+"start": 54.88,
+"end": 55.372
 },
 {
 "w": "oder",
-"start": 54.206,
-"end": 54.533
+"start": 55.372,
+"end": 55.699
 },
 {
 "w": "Zähne?",
-"start": 54.533,
-"end": 54.951
+"start": 55.699,
+"end": 56.117
 }
 ]
 },
 {
 "text": "Kommentiert ein Wort.",
-"start": 55.041,
-"end": 56.134,
+"start": 56.207,
+"end": 57.3,
 "words": [
 {
 "w": "Kommentiert",
-"start": 55.041,
-"end": 55.613
+"start": 56.207,
+"end": 56.779
 },
 {
 "w": "ein",
-"start": 55.613,
-"end": 55.822
+"start": 56.779,
+"end": 56.988
 },
 {
 "w": "Wort.",
-"start": 55.822,
-"end": 56.134
+"start": 56.988,
+"end": 57.3
 }
 ]
 }
 ],
-"duration": 56.38
+"duration": 57.55
 }
