@@ -220,8 +220,11 @@ function buildHand(h, s, skin, st) {
   const th = capsule(0.012, 0.035, skin, 8); th.position.set(-s * 0.035, -0.03, 0.018); th.rotation.set(0.3, 0, -s * 0.7); h.add(th);
 }
 function buildFoot(f, s, st, skin) {
-  if (st.schuhe === 'barfuss') { f.add(rbox(0.11, 0.07, 0.22, 0.035, skin, 0, -0.012, 0.05)); for (let k = 0; k < 4; k++) f.add(ball(0.013 - k * 0.0015, skin, s * (0.012 + k * 0.022) - s * 0.02, -0.02, 0.155 - k * 0.006, 1, 0.9, 1.1, 8)); f.add(ball(0.02, skin, -s * 0.03, -0.012, 0.16, 1, 0.9, 1.1, 12));
-    if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.002, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nail = n; } return; }
+  if (st.schuhe === 'barfuss') { f.add(rbox(0.11, 0.07, 0.22, 0.035, skin, 0, -0.012, 0.05)); const toes = [[-s * 0.03, -0.012, 0.16, 0.02]]; for (let k = 0; k < 4; k++) toes.push([s * (0.012 + k * 0.022) - s * 0.02, -0.02, 0.155 - k * 0.006, 0.013 - k * 0.0015]);
+    toes.forEach(([tx, ty, tz, tr]) => f.add(ball(tr, skin, tx, ty, tz, 1, 0.9, 1.1, tr > 0.015 ? 12 : 8)));
+    f.userData.nails = []; if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 });
+      toes.forEach(([tx, ty, tz, tr], i) => { const big = i === 0; const nl = (0.012 + st.naegel * 0.035) * (big ? 1 : 0.7); const nw = big ? 0.026 : tr * 1.25; const n = rbox(nw, big ? 0.007 : 0.005, nl, 0.002, nm, tx, ty + tr * 0.75, tz + tr * 0.5 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nails.push(n); if (big) f.userData.nail = n; }); }
+    return; }
   if (st.schuhe === 'socken') { const sockM = std({ color: 0xd9d6cc, roughness: 0.95 }); f.add(rbox(0.12, 0.085, 0.235, 0.04, sockM, 0, -0.005, 0.045)); const toe = ball(0.02, skin, -s * 0.03, -0.01, 0.16, 1, 0.9, 1.1, 12); f.add(toe); const rim = new THREE.Mesh(new THREE.TorusGeometry(0.022, 0.005, 6, 14), sockM); rim.position.set(-s * 0.03, -0.01, 0.155); f.add(rim);
     if (st.naegel > 0.02) { const nm = std({ color: mixC(0xf3e6c4, 0xd9b84a, st.naegel), roughness: 0.35 }); const nl = 0.012 + st.naegel * 0.035; const n = rbox(0.026, 0.007, nl, 0.003, nm, -s * 0.03, 0.0, 0.17 + nl / 2); n.rotation.x = 0.35 * st.naegel; f.add(n); f.userData.nail = n; } return; }
   if (st.schuhe === 'latschen') {

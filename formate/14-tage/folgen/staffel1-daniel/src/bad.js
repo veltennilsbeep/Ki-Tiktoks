@@ -39,7 +39,10 @@ export function buildBad(E) {
     const lo = new THREE.Mesh(g, tileM); const hi = new THREE.Mesh(g.clone(), paintM); lo.material = tileM; lo.position.set(x, 0, z); lo.rotation.y = ry; root.add(lo);
     lo.onBeforeRender = () => {}; const clipLo = new THREE.Plane(new THREE.Vector3(0, -1, 0), TH); const clipHi = new THREE.Plane(new THREE.Vector3(0, 1, 0), -TH);
     lo.material = tileM.clone(); lo.material.clippingPlanes = [clipLo]; hi.material = paintM.clone(); hi.material.clippingPlanes = [clipHi]; hi.position.copy(lo.position); hi.rotation.copy(lo.rotation); root.add(hi); lo.receiveShadow = hi.receiveShadow = true;
-    const bord = new THREE.Mesh(new THREE.PlaneGeometry(w, 0.05), new THREE.MeshStandardMaterial({ color: 0x2a7a8a, roughness: 0.3 })); bord.position.set(0, TH, 0.003); const bg = new THREE.Group(); bg.position.set(x, 0, z); bg.rotation.y = ry; bg.add(bord); root.add(bg);
+    // Bordüre nur dort, wo Wand ist (endet an der Türzarge)
+    const bg = new THREE.Group(); bg.position.set(x, 0, z); bg.rotation.y = ry; root.add(bg); const bm = new THREE.MeshStandardMaterial({ color: 0x2a7a8a, roughness: 0.3 });
+    let segs = [[-w / 2, w / 2]]; holes.forEach(([hx, hw, hh]) => { if (hh < TH) return; const a = hx - hw / 2 - 0.06, b = hx + hw / 2 + 0.06; segs = segs.flatMap(([u, v]) => (b <= u || a >= v) ? [[u, v]] : [[u, a], [b, v]].filter(([p, q]) => q - p > 0.01)); });
+    segs.forEach(([u, v]) => { const bord = new THREE.Mesh(new THREE.PlaneGeometry(v - u, 0.05), bm); bord.position.set((u + v) / 2, TH, 0.003); bg.add(bord); });
     return bg; };
   E.renderer.localClippingEnabled = true;
   const DX = -0.6, DWd = 0.86, DH = 2.05; // Tür vorne links
