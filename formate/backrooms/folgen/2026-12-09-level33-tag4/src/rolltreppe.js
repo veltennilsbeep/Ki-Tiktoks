@@ -207,8 +207,8 @@ export function buildHall(M) {
   U.globes = [];
   for (let j = 1; j <= 8; j++) for (const sx of [-1.75, 1.75]) {
     const z = bridgeZ(j) - 4.4, y = j * FH - 1.6; if (y < stepY(z) + 2.6) continue;
-    const gl = new THREE.Mesh(new THREE.SphereGeometry(0.22, 20, 14), M.warm); gl.position.set(sx, y, z); G.add(gl); U.globes.push(gl);
-    G.add(box(0.01, 1.6, 0.01, M.bsteel, sx, y + 0.9, z));
+    const gl = new THREE.Mesh(new THREE.SphereGeometry(0.22, 20, 14), M.warm); gl.position.set(sx, y, z); gl.userData.keep = true; G.add(gl); U.globes.push(gl);
+    { const cb = box(0.01, 1.6, 0.01, M.bsteel, sx, y + 0.9, z); cb.userData.keep = true; G.add(cb); gl.userData.cable = cb; }
     lamps.push([sx, y - 0.2, z]);
   }
   U.ZA = ZA; U.ZB = ZB;

@@ -18,7 +18,7 @@ export function build(ctx) {
   const RUCK = W(14, 2) - 0.05, REV = W(16, 1), E2REV = W(20, 4), RUN = s(22) + 0.15, FAST = s(25), STUM = W(27, 1) + 0.1, PULL = W(27, 4), GONE = s(29), JUMP0 = W(31, 1) - 0.15, JUMP1 = JUMP0 + 0.75, TOP = s(35), OFF = s(36);
   // ---------- Stufen-Geschwindigkeiten (m/s in z) und Wege ----------
   const V0 = 0.5 * Math.cos(PI / 6);
-  const v1 = t => t < RUCK ? V0 : t < RUCK + 0.15 ? V0 * (1 - (t - RUCK) / 0.15) : t < REV ? 0 : t < REV + 0.6 ? -0.6 * (t - REV) / 0.6 : t < FAST ? -0.6 : t < STUM ? -0.6 - 1.4 * (t - FAST) / (STUM - FAST) : t < GONE ? -2.0 : t < GONE + 1.5 ? -2.0 + 1.2 * (t - GONE) / 1.5 : -0.8;
+  const v1 = t => t < RUCK ? V0 : t < RUCK + 0.15 ? V0 * (1 - (t - RUCK) / 0.15) : t < REV ? 0 : t < REV + 0.6 ? -0.6 * (t - REV) / 0.6 : t < FAST ? -0.6 : t < STUM ? -0.6 - 1.4 * (t - FAST) / (STUM - FAST) : t < GONE ? -2.0 : t < GONE + 1.5 ? -2.0 + 1.2 * (t - GONE) / 1.5 : t < JUMP1 + 0.5 ? -0.8 : t < JUMP1 + 1.0 ? -0.8 * (1 - (t - JUMP1 - 0.5) / 0.5) : 0;
   const v2 = t => t < RUCK ? -V0 : t < RUCK + 0.15 ? -V0 * (1 - (t - RUCK) / 0.15) : t < E2REV ? 0 : t < E2REV + 0.6 ? V0 * (t - E2REV) / 0.6 : V0;
   const DT = 1 / 240, NS = Math.ceil((DUR + 1) / DT); const S1 = new Float32Array(NS + 1), S2 = new Float32Array(NS + 1);
   for (let i = 1; i <= NS; i++) { const t = (i - 0.5) * DT; S1[i] = S1[i - 1] + v1(t) * DT; S2[i] = S2[i - 1] + v2(t) * DT; }
@@ -79,12 +79,13 @@ export function build(ctx) {
   }
   function place(T0, t) {
     // Du
-    const du = crew.du; let x = EX[0], z = youZ(T0), y;
+    const du = crew.du; if (t >= JUMP0 && t <= JUMP1) T0 = t; // Sprung-Einstellungen: Position zum eingefrorenen Moment
+    let x = EX[0], z = youZ(T0), y;
     if (T0 < JUMP0) y = treadY(z, s1(T0));
     else if (T0 < JUMP1) { const u = (T0 - JUMP0) / (JUMP1 - JUMP0); x = lerp(EX[0], EX[1], ease(u)); y = lerp(treadY(z, s1(T0)), treadY(snapZ(z, s2(T0)), s2(T0)), u) + Math.sin(u * PI) * 0.95; }
-    else if (T0 < TOP) y = treadY(z, s2(T0));
-    else if (T0 < OFF) y = Math.min(ZTOP * TAN, treadY(z, s2(T0)));
-    else y = ZTOP * TAN;
+    else if (T0 < TOP) { x = EX[1]; y = treadY(z, s2(T0)); }
+    else if (T0 < OFF) { x = EX[1]; y = Math.min(ZTOP * TAN, treadY(z, s2(T0))); }
+    else { x = EX[1]; y = ZTOP * TAN; }
     du.position.set(x, y, z); du.rotation.y = T0 >= OFF ? 0.25 : 0;
     pose(du, { walk: { ph: 0, amp: 0, run: 0 }, phase: 1, ...duP(t) }, t);
     // Orange
@@ -102,7 +103,7 @@ export function build(ctx) {
     // Taschenlampe
     const sp = lamp.userData.spot;
     if (t < GONE) { const w = or.userData.bones.wristR; w.getWorldPosition(_v); lamp.position.copy(_v); or.getWorldQuaternion(_q); lamp.quaternion.copy(_q); lamp.rotateX(running ? 0.6 : 0.35); lamp.scale.setScalar(1); lamp.visible = or.visible; sp.intensity = 2.5; }
-    else { const zl = zD0 + s1(T0) - 6 * SD; lamp.position.set(EX[0] + 0.28, treadY(zl, s1(T0)) + 0.03, zl); lamp.rotation.set(0, PI * 0.93, 0); lamp.scale.setScalar(1.8); lamp.visible = true; sp.intensity = 4; }
+    else { const zl = zD0 + s1(T0) - 6 * SD; lamp.position.set(EX[0] + 0.28, Math.max(0.03, treadY(zl, s1(T0)) + 0.03), zl); lamp.rotation.set(0, PI * 0.93, 0); lamp.scale.setScalar(1.8); lamp.visible = true; sp.intensity = 4; }
   }
   const _v = new THREE.Vector3(), _q = new THREE.Quaternion();
 
@@ -121,24 +122,24 @@ export function build(ctx) {
   // 0 Hook: Gefahr ab Frame 0 – Puppe greift nach deiner Schulter
   F(0, 'Hook: Puppe greift von hinten nach dir (seitlich vorn)', k => ({ p: add(R('du'), -2.0, 2.1 - k * 0.15, 1.9 - k * 0.5), l: add(R('du'), 0.0, 1.15, -0.5) }), 50);
   F(W(0, 4), 'seitlich: Hand an deiner Schulter, Treppe ins Endlose', k => ({ p: add(R('du'), -2.05, 1.5, -0.9 + k * 0.3), l: add(R('du'), 0.1, 1.25, -0.55) }), 48);
-  F(s(1), 'Tag 4: Totale von der Galerie', k => ({ p: add(R('du'), -1.25, 2.6, -4.5 + k * 0.4), l: add(R('du'), 0, 0.9, 1.0) }), 50);
+  F(s(1), 'Tag 4: Totale von der Galerie', k => ({ p: add(R('du'), -1.25, 2.3, -4.0 + k * 0.4), l: add(R('du'), 0, 0.0, 1.6) }), 50);
   F(s(2), 'Puppen auf den Stufen (tief von unten)', k => ({ p: add(Dd(1), 0.3, 0.55, -2.4 + k * 0.3), l: add(R('du'), 0, 1.3, 0) }), 50);
   F(W(2, 3), 'Puppen-Reihe seitlich (über das Mitteldeck)', k => ({ p: add(Dd(0), 1.85, 1.75, 1.0 - k * 0.3), l: add(Dd(0), -0.2, 1.2, -0.3) }), 46);
   F(s(3), 'Direkt hinter dir: über deine Schulter auf das Puppengesicht', k => ({ p: add(R('du'), -1.1, 2.0, 0.9 - k * 0.1), l: mix(hp('du'), dh(0), 0.55) }), 46);
   F(W(3, 1) + 0.05, 'Puppengesicht frontal', k => ({ p: add(dh(0), 1.35, 0.15, 0.5 - k * 0.1), l: dh(0) }), 44);
   F(s(4), 'Über euch: Brücke mit Regel-Schild kommt näher', k => ({ p: add(R('du'), -1.3, 0.9, -2.2 + k * 0.2), l: [0, 3 * FH - 1.12, bridgeZ(3) - 0.7] }), 54);
   F(s(5), 'Regel frontal lesbar', k => ({ p: [0.05, 3 * FH - 1.6, bridgeZ(3) - 6.2 + k * 0.4], l: [0, 3 * FH - 1.12, bridgeZ(3) - 0.7] }), 44);
-  F(W(5, 3), 'Fahrtrichtung: ihr fahrt unter dem Schild durch (seitlich)', k => ({ p: [-2.15, 3 * FH - 2.0, bridgeZ(3) - 3.4 + k * 0.5], l: [-0.6, 3 * FH - 2.5, bridgeZ(3) - 0.4] }), 50);
-  F(s(6), 'seit Stunden nach oben: hinter euch, Treppe ins Endlose', k => ({ p: add(R('du'), -1.25, 1.4, -1.6 + k * 0.3), l: at(R('du')[2] + 14, -0.5, 1.4) }), 46);
+  F(W(5, 3), 'Fahrtrichtung: ihr fahrt unter dem Schild durch (seitlich)', k => ({ p: [-2.0, 3 * FH - 1.3, bridgeZ(3) - 5.5 + k * 0.5], l: [-0.4, 3 * FH - 1.7, bridgeZ(3) - 0.7] }), 50);
+  F(s(6), 'seit Stunden nach oben: hinter euch, Treppe ins Endlose', k => ({ p: add(R('du'), -1.1, 1.2, -1.6 + k * 0.3), l: at(R('du')[2] + 14, 0.3, 0.2) }), 46);
   F(W(6, 4), 'von der Brücke: Treppe zieht nach unten in den Dunst', k => ({ p: [0.4, 4 * FH + 1.5, bridgeZ(4) + 0.2], l: add(R('du'), 0, 0.8, -3 + k * 1.2) }), 50);
   F(s(7), 'neuer Kollege mit orangem Band (von vorn)', k => ({ p: add(R('orange'), 0.65, 1.45 + k * 0.05, 2.2 - k * 0.2), l: add(R('orange'), 0, 1.2, 0) }), 46);
   F(W(7, 5), 'oranges Band am Arm (seitlich)', k => ({ p: add(R('orange'), -1.9, 1.5, 0.4 - k * 0.2), l: add(R('orange'), 0, 1.25, 0) }), 44);
   F(W(7, 8), 'er zählt: zeigt hoch zu den Stockwerken', k => ({ p: add(R('orange'), -1.1, 0.6, -1.4), l: add(R('orange'), 0, 2.4, 2.5) }), 52);
   F(s(8), 'Zwölf: Brücke 12 unten im Dunst', k => ({ p: [0.0, 2 * FH + 0.4, bridgeZ(2) + 4.0 - k * 0.3], l: [0, 2 * FH - 0.3, bridgeZ(2) + 1.1] }), 46);
   F(s(9), 'Dreizehn: Brücke 13 von unten', k => ({ p: [-3.2, 3 * FH + 1.7, bridgeZ(3) + 5.5 - k * 0.3], l: [0, 3 * FH - 0.3, bridgeZ(3) + 1.13] }), 50);
-  F(s(10), 'Vierzehn: ihr fahrt auf Brücke 14 zu', k => ({ p: add(R('du'), -1.25, 0.6, -1.8 + k * 0.2), l: [-1.75, 4 * FH - 0.3, bridgeZ(4) - 1.13] }), 52);
+  F(s(10), 'Vierzehn: ihr fahrt auf Brücke 14 zu', k => ({ p: add(R('du'), -1.0, 0.4, -2.6 + k * 0.2), l: [0, 4 * FH - 0.9, bridgeZ(4) - 1.1] }), 60);
   F(s(11), 'Sie hört nie auf: Atrium von oben, Stockwerke endlos', k => ({ p: [1.9, 6 * FH + 2.0 - k * 0.3, R('du')[2] + 9.0], l: add(R('du'), 0, 0, -2.0) }), 54);
-  F(W(11, 2), 'Treppe nach oben im Dunst (Galerie-Blick)', k => ({ p: add(R('du'), 3.0, 2.6, -1.0 + k * 0.3), l: at(R('du')[2] + 12, 0, 1.0) }), 48);
+  F(W(11, 2), 'Treppe nach oben im Dunst (Galerie-Blick)', k => ({ p: add(R('du'), -1.1, 3.0, 3.6 - k * 0.3), l: add(R('du'), 0, 0.6, -0.8) }), 48);
   F(s(12), 'Daneben: Puppen fahren nach unten (von vorn)', k => ({ p: add(Dd(2), 0.6, 1.25, -3.0 + k * 0.3), l: add(Dd(2), 0, 1.35, 0) }), 46);
   F(W(12, 4), 'Puppen-Kolonne auf E2, ihr daneben', k => ({ p: add(Dd(2), 2.2, 2.0, 1.4 - k * 0.2), l: add(Dd(2), -0.6, 0.9, -1.2) }), 50);
   F(s(13), 'sie fahren an euch vorbei (von hinten oben)', k => ({ p: add(R('du'), 0.0, 2.6, -2.8 + k * 0.2), l: add(R('du'), 0.5, 1.1, 1.4) }), 50);
@@ -146,11 +147,11 @@ export function build(ctx) {
   F(W(13, 7), 'drehen die Köpfe: über deine Schulter auf die Puppen', k => ({ p: add(dh(3), -1.2, 0.25, -0.9), l: dh(3) }), 50);
   F(s(14), 'Dann ein Ruck (Totale, Wackler)', k => ({ p: add(R('du'), -3.4, 1.6, 2.6), l: add(R('du'), 0.2, 1.0, -0.3) }), 50, { shake: 0.05, shakeAt: RUCK, shakeDur: 0.35 });
   F(s(15), 'Stufen stehen: alle stehen still (seitlich)', k => ({ p: add(R('du'), 0.75, 2.6, -2.2), l: add(R('du'), 0, 1.0, 1.0) }), 50);
-  F(W(15, 2), 'alle stehen still (von unten)', k => ({ p: add(R('du'), 0.35, 0.4, -3.2 + k * 0.2), l: add(R('du'), 0, 1.4, 0.6) }), 50);
+  F(W(15, 2), 'alle stehen still (von unten)', k => ({ p: add(R('du'), 0.35, 0.4, -3.2 + k * 0.2), l: add(R('du'), 0, 0.9, 0.6) }), 50);
   F(s(16), 'Und fährt rückwärts: Stufen laufen nach unten', k => ({ p: add(R('du'), -1.75, 0.9, -1.0), l: add(R('du'), -0.1, 0.25, -1.8) }), 48);
   F(W(16, 2), 'du drehst dich um (frontal)', k => ({ p: add(R('du'), 2.0, 2.2, 1.8 - k * 0.1), l: add(R('du'), 0, 1.3, 0) }), 46);
-  F(s(17), 'Nach unten: Blick die Treppe runter in den Dunst', k => ({ p: add(R('du'), 0.3, 2.2, 0.8), l: at(R('du')[2] - 12, -0.6, 0.0) }), 50);
-  F(s(18), 'Unten: Puppen steigen aus (an der Landung)', k => ({ p: [2.6, 1.45, -6.6 + k * 0.3], l: [0, 1.0, -1.8] }), 50);
+  F(s(17), 'Nach unten: Blick die Treppe runter in den Dunst', k => ({ p: add(R('du'), 0.9, 2.8, 0.2), l: at(R('du')[2] - 12, -0.6, 0.0) }), 50);
+  F(s(18), 'Unten: Puppen steigen aus (an der Landung)', k => ({ p: [1.2, 1.1, -7.3 + k * 0.3], l: [-0.5, 0.0, -2.4] }), 50);
   F(W(18, 3), 'Puppen an der Landung (seitlich)', k => ({ p: [2.3, 1.4, 0.8 - k * 0.2], l: [0, 0.9, -2.8] }), 50);
   F(s(19), 'warten mit offenen Armen (hinter ihnen, Treppe hoch)', k => ({ p: [0.2, 1.75, -7.2 + k * 0.4], l: [0, 2.8, 6.0] }), 50);
   F(W(19, 2), 'offene Arme frontal (von der Treppe)', k => ({ p: [0.25, 2.3, 1.8 - k * 0.2], l: [0, 1.3, -2.8] }), 48);
@@ -158,10 +159,10 @@ export function build(ctx) {
   F(W(20, 4), 'du schaust rüber (über das Mitteldeck)', k => ({ p: add(hp('du'), 1.6, 0.4, 0.6 - k * 0.1), l: hp('du') }), 46);
   // Frage
   F(s(21), 'Frage: ihr beide, Puppen hinter euch', k => ({ p: add(R('du'), -1.1, 2.4, 2.6 - k * 0.3), l: add(R('du'), 0, 1.0, -0.4) }), 52);
-  F(W(21, 4), 'A: Treppe hoch – gegen die Fahrtrichtung', k => ({ p: add(R('du'), -0.65, 1.85, 0.4 + k * 0.4), l: at(R('du')[2] + 10, -0.8, 1.2) }), 48);
+  F(W(21, 4), 'A: Treppe hoch – gegen die Fahrtrichtung', k => ({ p: add(R('du'), -0.65, 1.85, 0.4 + k * 0.4), l: at(R('du')[2] + 10, 0.3, -1.6) }), 48);
   F(W(21, 6), 'B: über das Geländer auf E2', k => ({ p: add(R('du'), 2.2, 1.9, -1.0), l: add(R('du'), 1.4, 0.6, 1.6) }), 50);
-  F(W(21, 10), 'B: die andere Rolltreppe fährt hoch', k => ({ p: add(R('du'), 1.6, 1.3, -2.6 + k * 0.3), l: add(R('du'), 1.4, 1.2, 3.0) }), 48);
-  F(W(21, 13), 'Frage: von unten zwischen den Puppen', k => ({ p: add(Dd(1), 0.4, 1.5, -1.6), l: add(R('du'), 0, 1.3, 0) }), 50);
+  F(W(21, 10), 'B: die andere Rolltreppe fährt hoch', k => ({ p: add(R('du'), 1.6, 1.3, -2.6 + k * 0.3), l: add(R('du'), 1.4, 0.3, 3.0) }), 48);
+  F(W(21, 13), 'Frage: von unten zwischen den Puppen', k => ({ p: add(Dd(1), 0.4, 1.5, -1.6), l: add(R('du'), 0, 0.7, 0) }), 50);
   // Auflösung
   F(s(22), 'Kollege rennt los (von oben vorn)', k => ({ p: add(R('orange'), 0.6, 2.4, 3.0 - k * 0.3), l: add(R('orange'), 0, 1.0, 0) }), 48);
   F(s(23), 'Nach oben: von hinten', k => ({ p: add(R('orange'), -1.1, 1.9, -2.4 + k * 0.3), l: add(R('orange'), 0, 1.0, 0.8) }), 48);
@@ -178,16 +179,16 @@ export function build(ctx) {
   F(s(31), 'Du springst (frontal, mitten im Sprung)', k => ({ p: add(R('du'), 0.0, 1.4, 3.2 - k * 0.3), l: add(R('du'), 0, 0.9, 0) }), 52, { tf: JUMP0 + 0.35 });
   F(W(31, 3), 'über das Geländer (seitlich von E2-Seite)', k => ({ p: add(R('du'), 1.1, 2.0, 2.4), l: add(R('du'), 0, 0.9, 0) }), 50, { tf: JUMP0 + 0.45 });
   F(s(32), 'Die andere Treppe trägt dich hoch (E1 unten mit Puppen)', k => ({ p: add(R('du'), 1.25, 2.2, -1.6 + k * 0.2), l: add(R('du'), -0.5, 0.6, 0.6) }), 52);
-  F(W(32, 3), 'Puppen unten bleiben zurück (von dir aus)', k => ({ p: add(hp('du'), 0.4, 0.4, 0.9), l: add(Dd(0), 0, 1.0, 0) }), 50);
-  F(s(33), 'Eine Puppe vor dir (über deine Schulter)', k => ({ p: add(hp('du'), -0.35, 0.3, -1.2 + k * 0.1), l: dh(4) }), 46, { lk: 0.65 });
+  F(W(32, 3), 'Puppen unten bleiben zurück (von dir aus)', k => ({ p: add(hp('du'), 0.5, 0.6, 1.4), l: add(Dd(0), 0, 1.0, 0) }), 50);
+  F(s(33), 'Eine Puppe vor dir (über deine Schulter)', k => ({ p: add(hp('du'), -0.8, -0.1, -1.2 + k * 0.1), l: add(dh(4), -0.3, 0.2, 0) }), 60, { lk: 0.65 });
   F(W(33, 4), 'sie dreht langsam den Kopf (frontal)', k => ({ p: add(dh(4), 0.85, 0.25, -1.45), l: dh(4) }), 44, { tf: W(33, 6) + 0.2 });
-  F(s(34), 'Aber du rennst nicht zurück (du, frontal)', k => ({ p: add(hp('du'), 1.1, 0.2, 2.0 - k * 0.1), l: add(hp('du'), 0, -0.3, 0) }), 46);
-  F(W(34, 2), 'du bleibst stehen (seitlich weit)', k => ({ p: add(R('du'), 3.2, 1.5, -0.3), l: add(R('du'), 0, 1.0, 0.6) }), 50);
+  F(s(34), 'Aber du rennst nicht zurück (du, frontal)', k => ({ p: add(hp('du'), -0.9, 0.5, 2.0 - k * 0.1), l: add(hp('du'), 0, -0.3, 0) }), 46);
+  F(W(34, 2), 'du bleibst stehen (seitlich weit)', k => ({ p: add(R('du'), 1.25, 2.6, -2.6 + k * 0.2), l: add(R('du'), 0, 1.0, 0.6) }), 50);
   F(TOP, 'Zum ersten Mal: Ende der Treppe, Ausgang oben', k => ({ p: [1.9, ZTOP * TAN + 2.4, ZTOP + 3.5 - k * 0.3], l: add(R('du'), 0, 1.0, 0) }), 52);
   F(W(35, 4), 'oben: du steigst von der Treppe', k => ({ p: [-1.6, ZTOP * TAN + 1.7, ZTOP + 3.0], l: add(R('du'), 0, 0.5, 0) }), 48);
   F(s(36), 'Kommentiere: du stehst oben, schaust zurück', k => ({ p: add(R('du'), 1.2, 1.6, 2.4 - k * 0.2), l: add(R('du'), 0, 1.25, 0) }), 46);
   F(W(36, 2), 'vom Ausgang: du vor der endlosen Treppe', k => ({ p: [0.4, ZTOP * TAN + 1.8, ZTOP + 7.0 - k * 0.4], l: add(R('du'), 0, 0.9, -2.0) }), 50);
-  F(s(37), 'Folge für Tag 5: Blick die Treppe hinab, Puppen fahren hoch', k => ({ p: add(R('du'), 0.3, 1.9, 0.2), l: at(ZTOP - 10, 0.6, 0.2) }), 50);
+  F(s(37), 'Folge für Tag 5: Blick die Treppe hinab, Puppen fahren hoch', k => ({ p: add(R('du'), -0.5, 2.5, 1.8 - k * 0.2), l: at(ZTOP - 10, 0.8, 0.2) }), 50);
   SHOTS.forEach((x, i) => { x.t1 = i < SHOTS.length - 1 ? SHOTS[i + 1].t0 : DUR; });
 
   function apply(t) {
@@ -205,10 +206,10 @@ export function build(ctx) {
       if (Math.abs(c.x) > 2.12) { const j = Math.floor((c.y + 0.5) / FH); const lo = j * FH + 0.25, hi = (j + 1) * FH - 0.75; if (c.y < lo || c.y > hi) { c.y = clamp(c.y, lo, hi); moved = true; } }
       for (let j = 1; j <= 7; j++) { const bz = bridgeZ(j), zs = bz - 0.7, ys = j * FH - 1.12;
         if (Math.abs(c.x) < 1.35 && Math.abs(c.z - zs) < 0.3 && Math.abs(c.y - ys) < 0.75) { c.z = c.z < zs ? zs - 0.3 : zs + 0.3; moved = true; }
-        if (Math.abs(c.x) < 2.4 && c.z > bz - 1.2 && c.z < bz + 1.2 && c.y > j * FH - 0.65 && c.y < j * FH + 0.15) { c.y = j * FH - 0.9; moved = true; } }
+        if (Math.abs(c.x) < 2.4 && c.z > bz - 1.2 && c.z < bz + 1.2 && c.y > j * FH - 0.65 && c.y < j * FH + 1.4) { c.y = j * FH - 0.9; moved = true; } }
       if (moved) { camera.lookAt(ll[0], ll[1], ll[2]); camera.updateProjectionMatrix(); sh._moved = (sh._moved || 0) + 1; } }
     for (const n of ['du', 'orange']) { const ex = crew[n]; if (!ex.visible) continue; if (camera.position.distanceTo(ex.position.clone().setY(ex.position.y + 1.0)) < 0.6) ex.visible = false; }
-    U.globes.forEach(g => { g.visible = g.position.distanceTo(camera.position) > 1.6; });
+    U.globes.forEach(g => { g.visible = g.position.distanceTo(camera.position) > 4.0; g.userData.cable.visible = g.visible; });
     // Licht
     const side = (SHOTS.indexOf(sh) % 2) ? 1 : -1;
     shotLights(ctx, 'fc', sh._anchor, { lamp: 7, key: 13, rim: 12, hemi: 0.12, fog: 0.034, col: 0xffdcb4, keySide: side, k: sh.lk ?? 1 });

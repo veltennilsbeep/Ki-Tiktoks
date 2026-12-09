@@ -20,3 +20,13 @@ Neu gebaut (keine Umschilderung von Tag 3): endlose Rolltreppen-Halle `src/rollt
 - Helligkeitssprung bei 33,2 s (Kamera fuhr beim Runterfahren in eine Brücke) → Kamera neu, Brücken-Sicherung schiebt jetzt weiter nach unten.
 - Licht sprang mitten in „Eine Puppe vor dir“ (Lampen-Pool wechselte, weil das Ziel mitfährt) → Licht pro Einstellung fest an der Shot-Mitte verankert (gilt für alle Einstellungen); Decke dort überstrahlt → Licht 0,65.
 - „Direkt hinter dir“ zeigte nur die Puppe → Kamera seitlich, du + Puppe im Bild.
+
+## Durchgang 2b – finale 1080er-Frames (Kontaktblätter alle 0,3 s während des Renders + Schwarzbild-/Sprung-Check am Ende)
+- Kugelleuchten waren mit der Halle zusammengeführt und ließen sich nicht ausblenden (große Lichtkugel vor der Linse) → bleiben eigene Objekte, verschwinden unter 4 m Kameraabstand; Final-Render deshalb einmal neu gestartet.
+- Seil einer Kugelleuchte lief durch die Regel-Schrift → Seil wird mit der Kugel ausgeblendet.
+- Text im Bild angeschnitten (Nils: Schrift immer komplett lesbar): Regel-Schild in „Vierzehn“, „Sie hört nie auf“, „alle stehen still“, „Unten steigen aus“, „A: Treppe hoch“, „B: andere Rolltreppe“, „Frage von unten“ und in der Totale → Kameras neu, Schild ganz drin oder ganz draußen.
+- „Nach unten“ und „du bleibst stehen“ zu nah bzw. Säule im Bild → neu.
+- Nach dem Sprung stand die Figur auf der linken statt der rechten Rolltreppe (x blieb stehen) und die Puppen unten sanken in den Boden (Treppe lief weiter) → korrigiert, Sprung-Einstellungen zeigen jetzt den Moment über dem Geländer, Schluss-Einstellung neu (du oben, Blick die endlose Treppe hinab).
+- Lichtsprung bei 50,4 s (Kamera fuhr in eine Brücke) → mit der Korrektur oben weg.
+- Neu gerendert: ~450 Frames. Prüfung danach siehe unten.
+- Nach den Korrekturen: Schwarzbild-/Sprung-Check auf allen 1768 finalen Frames ohne Befund; fertiges MP4 als Kontaktblatt (1 Bild/s) angesehen. Ton am fertigen MP4: −14,5 LUFS integriert. 1080×1920, 30 fps, H.264 + AAC 48 kHz, 61 MB, 58,9 s.
