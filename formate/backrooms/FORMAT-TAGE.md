@@ -2,6 +2,14 @@
 
 Entschieden von Nils im Chat am 06.12.2026. **Hat Vorrang vor den Skills backrooms-skript / backrooms-fahrstuhl**, wo diese noch „Part 1 / Part 2“ beschreiben. Alles Technische (Look, Kamera, Ton, Untertitel, Prüfungen) gilt weiter aus backrooms-fahrstuhl.
 
+## ⚠️ Neue Leitlinie (Nils, 09.12. abends – gilt ab sofort, hat Vorrang vor allem darunter)
+Anlass: Level 33 Tag 4 (Rolltreppe) – „sah echt scheiße aus“, Puppen sahen nicht gut aus, Regel war nur eine Lösungsanleitung. Tag 4 wurde gestoppt.
+1. **Ästhetik zuerst.** Mit dem cinematischen Standbild-Look (Figuren eingefroren, Kamera + Licht leben) ist der Look das einzige Unterhaltungsmittel. Jedes einzelne Bild muss stimmig und schön sein: Licht passt, Farben passen, Komposition sitzt, es entsteht ein Vibe.
+2. **Echte Liminal Spaces nachbauen:** leer, still, vertraut-falsch, endlos. Lieber wenige, perfekt ausgeleuchtete Räume als viel Zeug. Keine Puppen-/Figuren-Massen.
+3. **Entitäten nie zeigen, nur andeuten:** Gestalt verschwindet hinter einer Ecke, nasse Spuren, Geräusch, Licht geht aus, der Kollege ist plötzlich weg. Unsicherheit erzeugen: Ist etwas hier oder sind wir allein? Woher kommt die Gefahr? Verloren im Raum.
+4. **Regeln nur noch subtil.** Eine Regel darf erklären, warum etwas passiert (z. B. „Mach keine Geräusche“ → später macht jemand ein Geräusch, etwas kommt). Der Plot darf sich nicht daran orientieren, und die Regel ist **nie einfach die Lösung** („bleib stehen und spring rüber“). Regeln nicht wiederholen.
+5. Die A/B-Frage bleibt erlaubt, darf aber nicht „befolge die Regel“ sein – eher Spannung/Bauchgefühl im Raum.
+
 ## Warum
 Auswertung der ersten 4 Levels (2 Parts je Level):
 - TikTok: nach 7 s nur noch ~29 % der Zuschauer da, ganz angesehen nur 4–9 %, Ø 13–24 s.
