@@ -42,7 +42,8 @@ for f in range(nf):
         else: p.stdin.write(blank)
         continue
     c = chunks[k]; u = t - c['start'] + 0.02
-    s = 1 - 0.5 * math.exp(-8.5 * u) * math.cos(27 * u); rot = 5 * math.exp(-7 * u) * math.sin(31 * u); a = min(1, u / 0.05)
+    # Nils 09.12.: Plop deutlich subtiler – startet bei 84 %, federt sanft mit ~1,5 % Überschwinger auf 100 %, kaum Wackeln (< 0,6°), weiches Einblenden
+    s = 1 - 0.16 * math.exp(-13 * u) * math.cos(17 * u); rot = 1.0 * math.exp(-11 * u) * math.sin(19 * u); a = min(1, u / 0.07)
     key = (k, round(s, 3), round(rot, 2), round(a, 2))
     if key not in cache:
         im = imgs[k]; im2 = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.BICUBIC).rotate(rot, Image.BICUBIC, expand=True)
