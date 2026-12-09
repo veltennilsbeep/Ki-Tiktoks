@@ -9,9 +9,9 @@ DIRS = ['../sfx/']
 # cry (Cigarettes After Sex – traurige Stellen, z. B. die Backstory am Ende). Darf innerhalb einer Folge wechseln.
 # MUSIK = Liste von Abschnitten: (Datei, Start im Video, Ende im Video, Startpunkt im Song, Blende rein, Blende raus, Ziel-LUFS)
 # Jeder Abschnitt wird einzeln auf sein Ziel gemessen und per Gain exakt eingestellt (ebur128), Standard -26 LUFS = >= 10 dB unter der Stimme (-16).
-MDIR = B + 'formate/meine-schule/musik/'
+MDIR = B + 'formate/14-tage/musik/'
 MUSIK = None   # wird unten nach dem Timing gesetzt
-VO = 'audio/voiceover_cut.wav'   # Richard, ohne Pitch
+VO = 'audio/voiceover_kurz.wav'   # Richard, ohne Pitch; Kurzfassung: Stimme endet nach „Aufräumen?“ (40,8 s)
 SFX_GAIN = 0.6
 S = lambda i: SN[i]['start']
 def shot(i, j, n):   # Zeitraum der Einstellung j (von n) in Satz i – wie im Video
@@ -48,10 +48,11 @@ q('nachricht.mp3', S(22) + 0.02, 0.3); q('nachricht.mp3', S(24) + 0.0, 0.25); q(
 q('fehler_summer.mp3', S(26) + 0.05, 0.22)
 q('swoosh_kurz.mp3', S(27) - 0.08, 0.25)
 q('uebergang_swoosh.mp3', S(29) - 0.15, 0.28, length=1.3); q('pop_cluster.mp3', S(29) + 0.1, 0.22)
-q('insekt_rennt.mp3', S(31) + 0.05, 0.25)
 
-# Musik: „numbers“ (lustig/neutral) durchgehend, -27 LUFS (>= 10 dB unter der Stimme)
-MUSIK = [('numbers.mp3', 0.0, None, 0.0, 0.1, 0.25, -27.0)]
+# Musik: funny_main (Nils 09.12., mono, ab Einsatz des Main-Parts), -27 LUFS (>= 10 dB unter der Stimme)
+# Kurzfassung (Nils 09.12.): Video startet bei „Das ist Daniel.“ (S(3) - 0,04), Musik setzt dort mit dem Main-Part ein
+CUT0 = S(3) - 0.04
+MUSIK = [('funny_main.mp3', CUT0, None, 0.0, 0.0, 0.25, -27.0)]
 
 def lufs(f):
     o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr

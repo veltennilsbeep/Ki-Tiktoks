@@ -6,3 +6,8 @@
 - Ton: gesamt -14,0 LUFS, Spitze -1,0 dBFS; Musik numbers -27,1 LUFS, Abstand zur Stimme 12,1 dB
 - Ende: 0,25 s nach dem letzten Wort („Namen.“)
 - MP4-Kontaktblatt (1 Bild/s) angesehen: Untertitel lesbar, keine leeren Bilder
+
+# Kurzfassung (09.12. abends, Nils)
+- Start bei „Das ist Daniel.“, Ende nach „Duschen oder Aufräumen?“ (Bonus-Satz Kakerlake raus), 37,6 s
+- Musik neu: funny_main.mp3 (mono, ab Main-Part), Abstand zur Stimme 11,8 dB
+- flimmer.py: 0 Schwarzbilder, 0 Ausreißer; gesamt -14,0 LUFS, Spitze -1,0 dBFS; letztes Bild ohne Untertitel/Kakerlake geprüft
