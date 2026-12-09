@@ -124,8 +124,26 @@ export function comment(x, s, W, H, user, text, k = 1, o = {}) {
   const a = ease(k); x.save(); x.scale(s, s); x.globalAlpha = a; const X = 70, Y = (o.y ?? 470) - (1 - a) * 40, w = 940; x.font = F('bold', 40); const lines = wrap(x, text, w - 190, 40); const h = 110 + lines.length * 52;
   panel(x, X, Y, w, h, 30, '#ffffff', null); x.fillStyle = '#e8743a'; x.beginPath(); x.arc(X + 70, Y + 70, 38, 0, 7); x.fill(); txt(x, user[0].toUpperCase(), X + 70, Y + 84, { px: 40, align: 'center' });
   txt(x, user, X + 130, Y + 58, { px: 32, col: '#555' }); txt(x, o.tag ?? '· Folge 1', X + 140 + x.measureText(user).width * 0.82, Y + 58, { px: 26, w: 'bold', col: '#9a9a9a' });
-  lines.forEach((l, i) => txt(x, l, X + 130, Y + 112 + i * 52, { px: 40, col: '#111' })); x.restore();
+  lines.forEach((l, i) => txt(x, l, X + 130, Y + 112 + i * 52, { px: 40, col: '#111' }));
+  if (o.likes) { const lk = String(o.likes); const pop = 1 + 0.25 * Math.sin(clamp((k - 0.3) / 0.4, 0, 1) * Math.PI); x.save(); x.translate(X + w - 60, Y + h / 2 - 8); x.scale(pop, pop); emo(x, '❤️', 0, 0, 44); x.restore(); txt(x, lk, X + w - 60, Y + h / 2 + 48, { px: 28, align: 'center', col: '#666' }); }
+  if (o.antwort) txt(x, 'Antworten', X + 130, Y + h - 18, { px: 24, col: '#9a9a9a' });
+  x.restore();
 }
+
+// ---------- Kleines Badge oben links (z. B. „TAG 1“ in der Rückblende) ----------
+export function badge(x, s, text, k = 1, col = COL.gelb) { if (k <= 0) return; x.save(); x.scale(s, s); x.globalAlpha = Math.min(1, k * 4); x.font = F('bold', 40); const w = x.measureText(text).width + 50; panel(x, 40, 160, w, 72, 20, 'rgba(14,16,24,0.85)'); txt(x, text, 40 + w / 2, 210, { px: 40, align: 'center', col }); x.restore(); }
+
+// ---------- Pfandbon ----------
+export function receipt(x, s, W, H, k = 1) { const a = back(k * 1.3); if (k <= 0) return; x.save(); x.scale(s, s); x.translate(540, 820); x.rotate(0.05); x.scale(a, a); x.globalAlpha = Math.min(1, k * 3);
+  const w = 560, h = 760; x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 30; x.fillStyle = '#fbfbf6'; x.beginPath(); x.moveTo(-w / 2, -h / 2); for (let i = 0; i <= 14; i++) x.lineTo(-w / 2 + i * w / 14, -h / 2 + (i % 2 ? 14 : 0)); x.lineTo(w / 2, h / 2); for (let i = 14; i >= 0; i--) x.lineTo(-w / 2 + i * w / 14, h / 2 - (i % 2 ? 14 : 0)); x.closePath(); x.fill(); x.shadowColor = 'transparent';
+  const L = (t, y, o = {}) => txt(x, t, o.r ? w / 2 - 40 : -w / 2 + 40, y, { px: o.px ?? 34, col: '#222', align: o.r ? 'right' : 'left', w: o.w ?? 'bold' });
+  txt(x, 'PFANDBON', 0, -h / 2 + 90, { px: 56, align: 'center', col: '#222' }); txt(x, 'Getränkemarkt Kalle', 0, -h / 2 + 140, { px: 28, align: 'center', col: '#666' });
+  x.strokeStyle = '#999'; x.setLineDash([8, 8]); x.lineWidth = 3; x.beginPath(); x.moveTo(-w / 2 + 30, -h / 2 + 175); x.lineTo(w / 2 - 30, -h / 2 + 175); x.stroke();
+  L('Einweg 0,25 € × 186', -120); L('46,50 €', -120, { r: 1 }); L('Mehrweg 0,25 € × 26', -60); L('6,50 €', -60, { r: 1 });
+  x.beginPath(); x.moveTo(-w / 2 + 30, 0); x.lineTo(w / 2 - 30, 0); x.stroke(); x.setLineDash([]);
+  txt(x, 'SUMME', -w / 2 + 40, 90, { px: 52, col: '#222' }); txt(x, '53,00 €', w / 2 - 40, 90, { px: 62, align: 'right', col: '#c0392b' });
+  for (let i = 0; i < 40; i++) { x.fillStyle = '#222'; x.fillRect(-180 + i * 9, 200, [3, 6, 2, 5][i % 4], 120); } x.restore(); }
+
 
 // ---------- Abstimmungskarte (2D-Teil über der 3D-Szene) ----------
 // opts: [{ wort, zeile, col }], bonus: Text unten

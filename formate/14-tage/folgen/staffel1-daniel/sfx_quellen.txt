@@ -17,3 +17,4 @@ tuer_knarzt.mp3      mixkit_1163 Door creak opened by the wind (Folge 2)
 knipser_klick.mp3    mixkit_1131 Mechanical tool click   (Folge 2)
 blubb.mp3            mixkit_1317 Water bubble            (Folge 2)
 schluck.mp3          mixkit_1307 Sip of water            (Folge 2)
+geld.mp3 <- shared/sound-effects/money_bag.mp3
