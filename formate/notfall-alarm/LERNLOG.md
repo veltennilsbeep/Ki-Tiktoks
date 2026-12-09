@@ -38,6 +38,15 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 
 **Nils zu v2 (07.12. 18:55):** Plot „richtig gut“, Treppe nach oben „unnormal geil, clean, Lichteinfall, grüner Handlauf“, Rausgehen mit Polizei passt. ABER: Welt draußen nicht fertig gebaut (z. B. 0:30 Blick rechts aus dem Fenster, beim Fahren hinten/links nur grüne Fläche), Tankstelle zu wenig ausgebaut/gezeigt. → Regel „Welt immer vollständig bauen“ in CLAUDE.md + FORMAT.md. v3: Stadt rundherum (Raster aus Häusern, Horizont-Ring, Straßen laufen weiter), Tankstelle ausgebaut und beim Reinfahren gezeigt.
 
+## Neue Geschichte „Der Schulbus“ – Teil 1 (gebaut 09.12., Lauf 1, Slot 10.12. 10:00)
+- Arztpraxis hatte ihre 3 Teile → neue Geschichte (Nils 09.12. 07:15 im Chat bestätigt: „maximal 3 Teile pro Story Line“; der Plan vom 09.12. wollte Teil 4 „Bahnhof“ – gilt nicht).
+- Basis: Nils’ Probeszene Schulbus (Look aus `probeszene-schulbus/scene.html`), Engine/Post/Overlays aus Arztpraxis Teil 3 per `tools/assemble.sh` zusammengesetzt (Teile `part_timeline.js` + `part_world.js`).
+- Ablauf: Bus bremst an der Haltestelle (Hook mit Bewegung + „Ben! Das ist nicht unser Busfahrer!“) → fremder Fahrer fordert Ben zum Aussteigen auf → Regel 1–3 → Drohung „oder ich hol dich“ → roter Hebel, Hecktür, Sprung raus → Dorfstraße → Bäckerei, echter Fahrer Kowalski (Schnurrbart) will ihn ins Auto holen → Regel 4 → Bus wendet → A Kowalski / B Nachricht. 3 Orte, 75 s.
+- Welt: ganze Dorfstraße mit Häuserreihen (2 Reihen hinten), Querstraßen mit Häusern, Hügelring + Kirchturm, Häuserriegel am Straßenende, Haltestelle „Lindenweg“, Bäckerei Krause mit Markise/Schaufenster.
+- Prüfdurchgang 1 (Vorschau ss1, 1 Bild/s + Helligkeitssprung-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → Haltestelle verschoben, Blick auf leere Bank; Kamera-Wischer (180° in 0,2–0,4 s) beim Umdrehen draußen und am Ende → langsamer; Türrahmen der Hecktür flimmerte (gleiche Ebene wie Wand) → nach vorn gesetzt.
+- Neue Stimmen: Mia = Lotte, falscher Fahrer = Leonard Berger (Lpl4mdZ3QP3R1V6iShDZ), Kowalski = Bastian (l1MmkbjOiSIpNzsgSH4R). SFX neu aus dem Repo: Notalarm (zug/mixkit_991), Tür (mixkit_1637), Bremse (hydraulic_hiss), Vögel, Kinder im Bus (people_indoor).
+- Render: 1 fps bei ss2 in 4 Prozessen (diese Umgebung hat 4 Kerne) → 2251 Bilder ≈ 45 min.
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|

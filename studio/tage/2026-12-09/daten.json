@@ -1,558 +1,586 @@
 {
- "datum": "2026-12-09",
- "stand": "07:45 – Produktion Tier-Doku (Video 1)",
- "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
- "kanaele": [
-  {
-   "name": "Frutiger Professor",
-   "format": "Notfall-Alarm",
-   "ampel": "gruen",
-   "plattformen": [
+  "datum": "2026-12-09",
+  "stand": "07:56 – Produktion Notfall-Alarm",
+  "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
+  "kanaele": [
     {
-     "p": "TikTok",
-     "views": "Teil 2 3.597 · Teil 1 1.391",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "37 Kommentare (Teil 1: 5)"
+      "name": "Frutiger Professor",
+      "format": "Notfall-Alarm",
+      "ampel": "gruen",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Teil 2 3.597 · Teil 1 1.391",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "37 Kommentare (Teil 1: 5)"
+        },
+        {
+          "p": "YouTube",
+          "views": "Teil 1/2 noch nicht da · 7 Abos",
+          "wiedergabe": "–",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Stärkstes Format im Studio: Teil 2 hat Teil 1 um das 2,6-Fache geschlagen und holt echte Kommentare. Nils’ Regeln vom 07.12. wirken.",
+      "aenderung": "Kurs halten, Serie weiterziehen: Teil 4 Bahnhof 10:00, Teil 5 Nachtzug 18:00. Fehlt: zweiter Produktionslauf – und der Lauf „Studio 2e“ lief gestern in 0 s durch (keine Connectoren), bitte prüfen."
     },
     {
-     "p": "YouTube",
-     "views": "Teil 1/2 noch nicht da · 7 Abos",
-     "wiedergabe": "–",
-     "quote": "–"
-    }
-   ],
-   "urteil": "Stärkstes Format im Studio: Teil 2 hat Teil 1 um das 2,6-Fache geschlagen und holt echte Kommentare. Nils’ Regeln vom 07.12. wirken.",
-   "aenderung": "Kurs halten, Serie weiterziehen: Teil 4 Bahnhof 10:00, Teil 5 Nachtzug 18:00. Fehlt: zweiter Produktionslauf – und der Lauf „Studio 2e“ lief gestern in 0 s durch (keine Connectoren), bitte prüfen."
-  },
-  {
-   "name": "Tier Architekt",
-   "format": "Tier-Doku",
-   "ampel": "gruen",
-   "plattformen": [
-    {
-     "p": "YouTube",
-     "views": "Kaninchen 143.496 · Schildkröte 35.766 · Elefant 12.259 · Abos 662 (+149)",
-     "wiedergabe": "Ø 47–52 s (52–57 %)",
-     "quote": "Studio-Wert fehlt (kein Browser)"
+      "name": "Tier Architekt",
+      "format": "Tier-Doku",
+      "ampel": "gruen",
+      "plattformen": [
+        {
+          "p": "YouTube",
+          "views": "Kaninchen 143.496 · Schildkröte 35.766 · Elefant 12.259 · Abos 662 (+149)",
+          "wiedergabe": "Ø 47–52 s (52–57 %)",
+          "quote": "Studio-Wert fehlt (kein Browser)"
+        },
+        {
+          "p": "TikTok",
+          "views": "Hamster 83 · Katze 88",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Kein Ein-Treffer-Kanal mehr: drei Videos über 10k. Elefant zeigt, dass Spezial-Tiere auf YouTube gut laufen (4× normale Haustier-Folgen).",
+      "aenderung": "Kurs halten. Morgen Hund 10:00, Chinchilla 18:00. Vorschlag: 1 Spezial-Tier pro Woche. 18:00 heute leer (kein Lauf 2)."
     },
     {
-     "p": "TikTok",
-     "views": "Hamster 83 · Katze 88",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "–"
-    }
-   ],
-   "urteil": "Kein Ein-Treffer-Kanal mehr: drei Videos über 10k. Elefant zeigt, dass Spezial-Tiere auf YouTube gut laufen (4× normale Haustier-Folgen).",
-   "aenderung": "Kurs halten. Morgen Hund 10:00, Chinchilla 18:00. Vorschlag: 1 Spezial-Tier pro Woche. 18:00 heute leer (kein Lauf 2)."
-  },
-  {
-   "name": "Ronblox",
-   "format": "Meine Schule",
-   "ampel": "gelb",
-   "plattformen": [
-    {
-     "p": "TikTok",
-     "views": "Monsterschule 865 (10 h) · Leuchtturm 643 · Tauben 3.178",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "–"
+      "name": "Ronblox",
+      "format": "Meine Schule",
+      "ampel": "gelb",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Monsterschule 865 (10 h) · Leuchtturm 643 · Tauben 3.178",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "–"
+        },
+        {
+          "p": "YouTube",
+          "views": "Abos 10 → 38 · neue Videos noch nicht in Metricool",
+          "wiedergabe": "See Ø 50 % · Nebelwald Ø 32 %",
+          "quote": "Studio-Wert fehlt (kein Browser)"
+        }
+      ],
+      "urteil": "Story-System: 1 Treffer (Tauben), 1 Mittelmaß (Monsterschule knapp über altem Niveau). Tauben hatte ein Konzept, das jedes Kind sofort will – das fehlt Monsterschule. Noten-Geld heute 18:00 ist Datenpunkt 3.",
+      "aenderung": "Rotation: Zauberschule rückwärts (B3) 10:00, Pokal-Krimi Tierschule (B2) 18:00. Hook-Prüfung: muss so begehrenswert/unglaublich sein wie „Superkraft mit 12“. Heute 10:00 kein Ronblox-Video."
     },
     {
-     "p": "YouTube",
-     "views": "Abos 10 → 38 · neue Videos noch nicht in Metricool",
-     "wiedergabe": "See Ø 50 % · Nebelwald Ø 32 %",
-     "quote": "Studio-Wert fehlt (kein Browser)"
+      "name": "Backrooms Geschichten",
+      "format": "Backrooms (Tage)",
+      "ampel": "rot",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Tag 2 211 · Tag 1 231",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "–"
+        },
+        {
+          "p": "YouTube",
+          "views": "Tage noch nicht da · 25 Abos (+4)",
+          "wiedergabe": "–",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Zwei Tage-Videos in Folge exakt auf altem Niveau (210–290 seit 10 Tagen). Weder Format noch direkter Einstieg haben auf TikTok etwas bewegt – Nils’ Umbau-Regel greift. YouTube fehlt noch.",
+      "aenderung": "Kräftig: Frame 0 = Gefahr in Aktion (Forscher rennt, Puppe dicht dahinter), Regel in den ersten 5 s, Gefahr als Hook-Text. Tag 4 Rolltreppe 10:00, Tag 5 Parkhaus 18:00. 18:00 heute leer (kein Lauf 2)."
     }
-   ],
-   "urteil": "Story-System: 1 Treffer (Tauben), 1 Mittelmaß (Monsterschule knapp über altem Niveau). Tauben hatte ein Konzept, das jedes Kind sofort will – das fehlt Monsterschule. Noten-Geld heute 18:00 ist Datenpunkt 3.",
-   "aenderung": "Rotation: Zauberschule rückwärts (B3) 10:00, Pokal-Krimi Tierschule (B2) 18:00. Hook-Prüfung: muss so begehrenswert/unglaublich sein wie „Superkraft mit 12“. Heute 10:00 kein Ronblox-Video."
-  },
-  {
-   "name": "Backrooms Geschichten",
-   "format": "Backrooms (Tage)",
-   "ampel": "rot",
-   "plattformen": [
+  ],
+  "videos": [
     {
-     "p": "TikTok",
-     "views": "Tag 2 211 · Tag 1 231",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "–"
+      "id": "2026-12-09-notfall-alarm-schulbus-teil1",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Der Schulbus – Teil 1",
+      "dauer": "75 s",
+      "was_neu": [
+        "Neue Geschichte statt Arztpraxis Teil 4 (höchstens 3 Teile pro Story): Ben im Schulbus, ein fremder Fahrer will ihn an der Haltestelle rauslassen",
+        "Hook nach Nils’ Regeln: Bus bremst (Bewegung draußen), Mia: „Ben! Das ist nicht unser Busfahrer!“, dann die Aufforderung des Fahrers, erst danach Regel 1",
+        "3 Orte statt Gerede: Bus innen → Notausstieg (roter Hebel, Alarm, Hecktür) → Dorfstraße bis zur Bäckerei, Bus fährt ab und wendet am Ende",
+        "Ben wird gezwungen („Entweder du kommst freiwillig, oder ich hol dich“), neue Figuren Mia und der echte Fahrer Kowalski mit Schnurrbart",
+        "Welt komplett gebaut: Häuserreihen auf beiden Seiten bis zum Horizont, Querstraßen, Kirchturm, Haltestelle „Lindenweg“, Bäckerei Krause",
+        "Neue Frage: A Herr Kowalski (ins Auto steigen) / B Der Nachricht (zu Fuß weglaufen)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau ss1, 1 Bild/s + Flacker-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → leere Bank im Bild; zwei 180°-Kameraschwenks in 0,2–0,4 s → langsamer; flimmernder Türrahmen behoben",
+        "Durchgang 2 (final 1080×1920, ss2, 80 MB): keine Schwarzbilder, größte Helligkeitssprünge nur bei schnellen Kopfdrehungen draußen; Musik 12,6 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,2 / Musik −28,8 LUFS), Gesamt −14,4 LUFS; Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+        "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+      "upload": {
+        "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
+        "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
+        "tiktok_titel": "Der Schulbus – Teil 1"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4"
     },
     {
-     "p": "YouTube",
-     "views": "Tage noch nicht da · 25 Abos (+4)",
-     "wiedergabe": "–",
-     "quote": "–"
+      "id": "2026-12-08-ronblox-meine-schule-monsterschule",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "Ich bin der einzige Mensch an einer Monsterschule.",
+      "dauer": "63 s",
+      "was_neu": [
+        "v2 (Nils' Feedback): komplett neue Welt – Spukschloss auf dem Hügel mit schiefen Türmen, glühenden gotischen Fenstern, grüner Turmuhr, Vollmond; großes leuchtendes Tor-Schild MONSTERSCHULE gleich im ersten Bild; Kürbis-Laternen-Weg, Grabstein-Bänke, Fledermäuse, Dorf im Tal",
+        "Licht als Regie: Dämmerung mit lila Nebel und Gegenlicht, goldener Sonnenmoment, Kerzen-Kronleuchter + Trank-Regal im Klassenzimmer, Mondnacht beim Elternabend, warmes helles Zuhause als Kontrast",
+        "Neues Schulkonzept „Bewohner“ + Bauart B4 Perspektivwechsel (laut Plan): Ich bin der einzige Mensch, Pappe-Hörner, für die Monster sind Menschen das Gruseligste – kein Ort, keine Regel, kein Verschwinden, keine Backstory-Erzählung",
+        "Zwei echte Beziehungen nach Tauben-Machart: Außenseiter Tilo (Werwolf, haart überall) klebt mir die Hörner mit Kaugummi fest und stellt sich knurrend vor mich; die Bedrohung (schnüffelnder Vampir-Lehrer Fangmann) kippt zum Verbündeten – er ist selbst Mensch, versteckt sich seit 30 Jahren und hat mich gesucht",
+        "Smarter Switch-up statt Zufall: Elternabend dreht die Rollen um (Monster schreien vor Mama und Papa), Pointe greift einen gepflanzten Hinweis auf (Mama schenkt Tilo eine Bürste)",
+        "Figuren mit mehr Details (dein Feedback): gelber Zip-Hoodie mit Rucksack, Cargo, Sneaker mit pinker Sohle; Tilo im schwarzen Mond-Hoodie mit Silberkette, roten Sneakern, Fell, Ohren; Fangmann mit Umhang (rot gefüttert), Stehkragen, Brosche; Mumie, Zombie mit Narbe, Kyklop, Teufelchen mit echten Hörnern, Frankenstein mit Schrauben, Geist; Monster-Eltern",
+        "Neue Orte voll gebaut: Monsterschule (weiß, bunte Schrift, lila Fahnen, Kürbisse, Fledermaus-Girlande, Stadt rundum), Klassenzimmer mit Rollos (wegen Vampiren), Tafel „GEFAHR: MENSCH!“, Flur mit Spinden, Regen auf dem Schulhof, Abendlicht, Esszimmer",
+        "Kürzer als Tauben (63 s statt 68 s, 226 Wörter), fünf Musikwechsel: numbers → fallen_down → numbers (Klasse schreit) → fallen_down → cry (Ich bin auch einer) → numbers; jeder Abschnitt ≥ 12,1 dB unter der Stimme"
+      ],
+      "pruefung": [
+        "v2 Durchgang 1: 53 Einstellungen in 2 Runden, Schriftzug/Kaugummi-Szene/Brunnen-Licht korrigiert",
+        "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −0,9, Musik 12,1–13,4 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort, 62,5 s, 61 MB",
+        "Durchgang 1: 53 Einstellungen in 4 Runden als Kontaktblatt; ~25 Kamera-/Bau-Fehler behoben (Rasen schimmerte durch den Klassenboden, Hörner im Haar versteckt, Kameras in Armen/Köpfen/Rücken, Fangmann nur von hinten, Hook-Startbild in einem Haus) und betroffene Bilder neu gerendert",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s; flimmer.py erst 4 Ausreißer (Geist/Regentropfen vor der Linse) → behoben, dann 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 12,1–13,4 dB unter der Stimme; check_cut.py bestanden; Ende 0,26 s nach dem letzten Wort; 62,5 s, 65 MB",
+        "Bekannt: Schriftzug in der ersten Totale am Rand leicht angeschnitten; Plastik-Zähne in der Nahaufnahme nicht super lesbar; „Cry“ läuft ~9 s (YouTube-Risiko wie bei Tauben)"
+      ],
+      "slot": "20:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
+      "upload": {
+        "text": "Ich bin der einzige Mensch an einer Monsterschule … und keiner darf es wissen. 🧛‍♂️🐺 Hättet ihr Herrn Fangmann durchschaut? #roblox #robloxstory #meineschule #monster #storytime #fyp",
+        "youtube_titel": "Ich bin der einzige Mensch an einer Monsterschule 🧛 #roblox #shorts",
+        "tiktok_titel": "Einziger Mensch an der Monsterschule",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
+        "hinweis": "Neufassung v2 vom Chat bereits eingeplant (08.12. 20:00) – NICHT noch einmal einplanen."
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule",
+      "geplant_fuer": "08.12. 20:00 (TikTok + YouTube, Post 459577369)"
+    },
+    {
+      "id": "2026-12-08-ronblox-meine-schule-notengeld",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule kriegst du für jede Note Geld.",
+      "dauer": "67 s",
+      "was_neu": [
+        "v2 (Nils' Feedback): Talerschule komplett neu als Gold-Bank-Palast – Marmor-Säulenfront, riesiger Gold-Schriftzug im Fries, Kuppel mit drehender Riesenmünze, offene Tresortür als Eingang, roter Teppich, Münzbrunnen, Palmen in Goldkübeln",
+        "Licht als Regie: goldene Stunde draußen, warm in Klasse/Mensa, kalt-blauer Stromausfall, kalter Keller mit einer warmen Glühbirne (Arm gegen Reich)",
+        "Andere Schule + andere Bauart als Video 1 (Monsterschule = Bewohner/B4): Schulkonzept „System“ – für jede Note Geld (Eins +1.000 €, Sechs −1.000 €), Bauart B1 Switch-up; kein Monster, keine Regel, kein Verschwinden",
+        "Beziehung mit Wendung: Emil war mein bester Freund (Rückblende sepia, geteiltes Pausenbrot), wird reich und wirft mir einen Cent hin („Für dein Schnitzel.“) – beim Stromausfall-Mathetest bin ich der Einzige, der im Kopf rechnen kann, und lege ihm danach 1.000 € für seine Sechs hin („Für deine Sechs.“)",
+        "Smarter Switch-up mit gepflanzten Hinweisen: „Ich zähl jeden Cent. Im Kopf.“ / „Emil rechnet nie selbst“ – Pointe greift das Pausenbrot auf („Kostet dreihundert Euro … oder ein halbes Pausenbrot.“)",
+        "Neue Orte voll gebaut: Talerschule mit €-Fahnen, Noten-Kurs-Tafel wie an der Börse, goldene 1; Emils Glas-Villa mit Pool, Rutsche, Palmen, goldenem Auto direkt neben dem Schulhof; Fahrradkeller mit 13 Rädern und meinem Karton „MEIN ZIMMER“; Mensa mit „SCHNITZEL 300 €“; Klassenzimmer mit Tablets und goldenen Taschenrechnern, echter Stromausfall-Look",
+        "Figuren mit Streetwear-Details: Emil im cremefarbenen Blazer mit Goldkette + Golduhr + Goldsohle, reiche Kids mit Ketten, €-Shirt, goldener Krawatte; ich im orangeroten Zip-Hoodie mit Rucksack",
+        "Musik fünfmal gewechselt: numbers → cry (Freundschaft zerbricht) → fallen_down (Stromausfall) → numbers (einzige Eins) → fallen_down (Emil allein) → numbers (Pausenbrot); jeder Abschnitt ≥ 11,9 dB unter der Stimme; neue Geld-SFX (Kaching, Jackpot, Münzen, Stromschlag)"
+      ],
+      "pruefung": [
+        "v2 Durchgang 1: 61 Einstellungen, Überstrahlung korrigiert, Hook neu gerahmt",
+        "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −1,0, Ende 0,25 s nach dem letzten Wort, 67,4 s, 64 MB",
+        "Durchgang 1: 61 Einstellungen in 5 Runden als Kontaktblatt; ~30 Fehler behoben (Stromausfall nicht dunkel, Kameras in Köpfen/Kartonwand, Figuren außerhalb des Hochformats, Noten auf Blättern unlesbar, Goldkette vor dem Mund, z-fighting an der Preistafel)",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, Schlussbild neu gerahmt; flimmer.py 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9–13,6 dB unter der Stimme; check_cut + check_sync (0 von 52 daneben) bestanden; Ende 0,25 s nach dem letzten Wort; 67,4 s, 62 MB",
+        "Bekannt: Schriftzug in Hook-Sekunde 2 rechts minimal angeschnitten; Cent-Wurf klein im Bild; „Cry“ läuft ~10 s (YouTube-Risiko wie bei Tauben/Monster)"
+      ],
+      "slot": "18:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-notengeld.mp4",
+      "upload": {
+        "text": "An meiner Schule kriegst du für jede Note Geld … und ich hab nur Fünfen. 💸 Hättet ihr Emil geholfen? #roblox #robloxstory #meineschule #storytime #schule #fyp",
+        "youtube_titel": "An meiner Schule gibt's für jede Note Geld 💸 #roblox #shorts",
+        "tiktok_titel": "Für jede Note Geld",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4",
+        "hinweis": "Neufassung v2 vom Chat bereits eingeplant (09.12. 18:00) – NICHT noch einmal einplanen."
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld",
+      "geplant_fuer": "09.12. 18:00 (TikTok + YouTube, Post 459650705)"
+    },
+    {
+      "id": "2026-12-07-ronblox-meine-schule-leuchtturm",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "Meine Schule ist ein Leuchtturm. Mitten im Meer.",
+      "dauer": "76 s",
+      "was_neu": [
+        "Neuer Ort Leuchtturm mitten im Meer (Insel, See, Nebelwald, Wüste gab es schon) – Klassenzimmer im obersten Stock mit echtem Blick aufs Meer, Balkon, verschlossener Lampenraum, Wendeltreppe, Fischerboot als Schulbus",
+        "Hook nach der See-Formel aus der heutigen Analyse: Ort selbst gefährlich + Regel mit Sinnesreiz schon im Hook („Wenn das Licht ausgeht, schaut niemals aufs Meer.“), erster Satz nach 1,9 s verstanden",
+        "Neue Achsen: Durchhalten bis das Licht wiederkommt, Ich ist nur Zeuge, keine erwachsene Retterin mit Schuld – das Ich findet die Wahrheit selbst (Foto im Schularchiv), Traurigkeit = Opfer (Lars rettete vor 70 Jahren seinen Vater)",
+        "Bedrohung erst nur als Lichter auf dem Wasser + Spiegelung in Finns Brille, einmal ganz im Lichtstrahl (Rücken voller Augen), dann taucht es ab",
+        "Etwas kürzer als Wüste (76 s statt 78 s), Adam normal ohne Pitch, Satzanfänge jetzt per Pegel auf den echten Spracheinsatz gesetzt (0 von 54 Sätzen > 0,08 s daneben)",
+        "Musik am fertigen Video gemessen: 13,0 dB unter Stimme+SFX (Regel ≥ 10 dB, YouTube-Puffer ≥ 12 dB erfüllt)"
+      ],
+      "pruefung": [
+        "Durchgang 1: 66 Einstellungen in 4 Runden als Kontaktblatt + MP4 1 Bild/s; 14 Kamera-/Licht-Fehler behoben (u. a. Kamera in der Turmwand, unter der Wendeltreppe, im Lichtkegel; Lars überbelichtet; Lichtkegel als heller Kreis) und 769 Bilder neu gerendert",
+        "Durchgang 2: Hook 0,2/1,0 s ok, Untertitel 1 Wort lesbar; 0 Schwarzbilder, 3 Helligkeitssprünge nur bei Blitz/Lampe (gewollt); −14,1 LUFS / TP −0,9 dBFS; Stimme −16 / Musik −26 LUFS, musikpegel.py 13,0 dB; check_cut.py bestanden; Ende 0,27 s nach dem letzten Wort; 75,9 s, 77 MB",
+        "Bekannt: Archiv-Foto wirkt eher „live“ als alt; Vater am Steg nur als Silhouette"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-leuchtturm.mp4",
+      "upload": {
+        "text": "Meine Schule ist ein Leuchtturm mitten im Meer … und wenn das Licht ausgeht, schaut niemand aufs Wasser. 🌊🔦 Hättest du hingeschaut? #roblox #robloxstory #gruselgeschichte #meineschule #storytime #fyp",
+        "youtube_titel": "Meine Schule ist ein Leuchtturm mitten im Meer 🌊 #roblox #shorts",
+        "tiktok_titel": "Meine Schule ist ein Leuchtturm",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-leuchtturm.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-07-leuchtturm",
+      "geplant_fuer": "08.12. 16:00 · TikTok + YouTube (Metricool-Post 458099660, mit erstem Kommentar; Musik 13,0 dB unter Stimme)",
+      "slot": "16:00"
+    },
+    {
+      "id": "2026-12-07-ronblox-meine-schule-tauben",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule bekommt jeder mit 12 eine Superkraft (Tauben) – v2",
+      "dauer": "68 s",
+      "was_neu": [
+        "v2 nach deinem Feedback: Story mit Tiefe – Lena war meine beste Freundin, wechselt zu Ben, lacht mit; Ben versteckt den Schlüssel selbst, um der Held zu sein; die Tauben verraten es mir, ich petze nicht, sondern hole den Schlüssel mit Lena zusammen → Ben sagt leise „Danke“, Lena sitzt wieder neben mir, Ben füttert freiwillig die Tauben",
+        "Musik nach deiner Einteilung: Numbers (Superkräfte) → Cry (Lena geht, ausgelacht, allein) → Fallen Down (Schlüssel weg) → Numbers (gemeinsamer Flug, Happy End); jeder Abschnitt ≥ 11,9 dB unter der Stimme",
+        "Welt neu und realistischer: große weiße Schule in U-Form (3 Etagen) mit bunter Schrift, Schulhof, oranger Basketballplatz, Sportplatz mit roter Bahn, Turnhalle; ringsum Stadt mit Häuserblocks, Läden mit Markisen, Straßen, Zebrastreifen, Autos, Bäumen, Laternen und eine Kirche mit hohem Turm",
+        "Figuren mit mehr Details: Ich (oranger Hoodie, Rucksack), Lena (türkise Jacke, Stern-Spange, Armband), Ben (rote College-Jacke, Stirnband), Jonas (grüner Pulli, Brille, Röntgenblick)",
+        "Farben satt, aber nicht cartoonig; Rückblende auf die Freundschaft leicht sepia"
+      ],
+      "pruefung": [
+        "Durchgang 1: 59 Einstellungen in 3 Runden, 11 Kamera-/Licht-Fehler behoben, während des Renders 2 Stellen nachgebessert und 96 Bilder neu gerendert",
+        "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, 0 Schwarzbilder, 0 Flacker-Ausreißer, −14,0 LUFS / TP −0,9, Musikabstand 11,9–12,1 dB, check_cut + check_sync bestanden (0 von 53 Sätzen daneben), Ende 0,22 s nach dem letzten Wort, 67,8 s, 75 MB",
+        "Bekannt: „Interessiert nur keinen“ – Lena/Ben laufen erst spät ins Bild; „Danke“-Moment halbnah von der Seite; Ben auf dem Kirchturm recht klein"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-tauben.mp4",
+      "geplant_fuer": "heute 07.12. 21:05 (TikTok + YouTube), Metricool-Post 458337499 – nach Nils’ Freigabe im Studio",
+      "upload": {
+        "text": "An meiner Schule bekommt jeder mit 12 eine Superkraft … meine ist die peinlichste. Aber nur ich wusste, wer den Schlüssel versteckt hat. 🐦⚡ Hättest du ihn verraten? #roblox #robloxstory #superkraft #meineschule #storytime #fyp",
+        "youtube_titel": "An meiner Schule hat jeder eine Superkraft – meine ist die peinlichste 🐦 #roblox #shorts",
+        "tiktok_titel": "Meine Superkraft: Tauben 🐦",
+        "erster_kommentar": "Hättest du Ben verraten? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-tauben.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-07-tauben",
+      "version": "v2 (07.12. 19:25, nach Nils’ Feedback)",
+      "slot": "21:05"
+    },
+    {
+      "id": "2026-12-07-notfall-alarm-arztpraxis-teil1",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Die Arztpraxis – Teil 1",
+      "dauer": "80 s",
+      "was_neu": [
+        "Erstes Video im neuen Format auf Frutiger Professor",
+        "Nils' Musik „Day“, Nachrichten-Sound, Wort-Untertitel mit Sprecherfarben",
+        "Kamera-Hook, Schlag-auf-Schlag-Tempo, flüssige Kamerafahrt"
+      ],
+      "pruefung": [
+        "Untertitel am Ende gegen Ton geprüft (Ärztin 73,8 s = Stimme 73,77 s)",
+        "Musik 12,4 dB unter Stimme (Spuren mit ebur128)",
+        "Standbilder Hook/Wartezimmer/Treppenhaus angesehen"
+      ],
+      "status": "eingeplant",
+      "geplant_fuer": "07.12. 10:00 (TikTok + YouTube, Metricool-Post 456957288)",
+      "vorschau": null,
+      "upload": {
+        "text": "Eine unbekannte Nummer schickt dir Regeln im Wartezimmer… und dann taucht die echte Ärztin auf. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #arztpraxis #werdirschreibt",
+        "youtube_titel": "Eine unbekannte Nummer warnt dich vor deiner Ärztin… (Teil 1) #shorts"
+      },
+      "slot": "10:00"
+    },
+    {
+      "id": "2026-12-07-notfall-alarm-arztpraxis-teil2",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Die Arztpraxis – Teil 2",
+      "dauer": "62 s",
+      "was_neu": [
+        "v3 (Nils 18:55): Welt rundherum fertig gebaut – Häuserraster in alle Richtungen, Straßen laufen weiter, Horizont-Ring; Tankstelle ausgebaut (TANK 24, Shop mit Regalen, Kundin, 2. Auto, Waschanlage), Kamera zeigt sie beim Reinfahren; Hartmann beim Losfahren im Fenster",
+        "NEU nach Nils' Feedback (v2): erst Ort + Lage, dann die Nachricht – Hook „Frau Dr. Hartmann! Was ist hier los?!“, sie fasst zusammen (falscher Arzt, Polizei gerufen, komm mit)",
+        "Versteht man ohne Teil 1; Schild „ARZTPRAXIS Dr. Hartmann“ im Bild",
+        "Ben wird gezwungen: will nach oben fliehen (Regel 6), Hartmann droht „sag ich der Polizei, du gehörst zu ihm“",
+        "4 Orte: Treppenhaus → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, er biegt rechts ab) → Tankstelle",
+        "Neue Frage: A Kommissar Brandt (sitzen bleiben) / B Der Nachricht (Tür auf und weglaufen)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau 1080, ss1): Kontaktblatt 1 Bild/s; 9 s gleiche Einstellung am Anfang → Blick aufs Praxisschild ergänzt; Schild im Auto vom Dach verdeckt → tiefer gesetzt; Blaulicht im Auto zu stark → aus, sobald Ben sitzt",
+        "Durchgang 2 (final 1080×1920, ss2, 75 MB): keine Schwarzbilder, Helligkeitssprünge nur bei schnellen Kopfdrehungen (kein Flackern); Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,8 / Musik −29,0 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+        "Ehrlich: 62 s, unter Ziel 75–85 s – dafür ohne Leerlauf; Autoszenen sind schlichter als das Treppenhaus",
+        "Durchgang 3 (v3, final): Kontaktblatt jede Sekunde auf 'Welt zu Ende' geprüft – keine leeren Grünflächen mehr hinter Fenstern/beim Fahren; keine Schwarzbilder, Sprünge nur bei schnellen Kopfdrehungen; Ton unverändert (Musik 12,2 dB unter Stimme), 75 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+      "upload": {
+        "text": "Die Ärztin droht dir… und der Polizist fährt NICHT zur Wache. Jetzt hält er an der Tankstelle. Wem vertraust du – A oder B? 👇 Teil 2 #notfallalarm #story #gruselig #polizei #werdirschreibt",
+        "youtube_titel": "Der Polizist fährt nicht zur Wache… (Teil 2) #shorts",
+        "tiktok_titel": "Die Arztpraxis – Teil 2"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
+      "geplant_fuer_vorschlag": "08.12. 10:00 (TikTok + YouTube, Frutiger Professor)",
+      "geplant_fuer": "08.12. 10:00 · TikTok + YouTube (Metricool-Post 458837006, v3 – im Analyse-Lauf 08.12. nachgeholt, Nils hatte 20:49 freigegeben)",
+      "slot": "10:00"
+    },
+    {
+      "id": "2026-12-08-notfall-alarm-arztpraxis-teil3",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Die Arztpraxis – Teil 3: Die Tankstelle",
+      "dauer": "70 s",
+      "was_neu": [
+        "Voting aus Teil 2 angenommen (B): Ben reißt die Tür auf und rennt in den Tankstellen-Laden – Hook „Ich bin aus dem Streifenwagen raus! Der Typ ist kein echter Polizist!“ mit Kamera in Bewegung",
+        "4 Orte statt Gerede: Streifenwagen → Laden innen (begehbar, Kassiererin als neue Figur/Zeugin, Tür „NUR PERSONAL“) → Waschanlage (Bürsten, Düsen laufen an) → Fahrt zur Ampel mit „Bahnhof“-Schild",
+        "Auflösung: graue Hose + braune Schuhe → Brandt ist der falsche Arzt aus Zimmer 3",
+        "Neue Wendung: Brandt telefoniert mit „Frau Doktor“ – eine Minute später holt Hartmann Ben ab; Ampel springt am Ende gelb → rot",
+        "Neue Frage: A Dr. Hartmann (mitfahren zum Bahnhof) / B Der Nachricht (an der Ampel rausspringen)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau ss1, Kontaktblatt 1 Bild/s): Ampel am Ende lag umgekippt im Boden (Code-Fehler) → repariert und Auto hält weiter weg, damit sie im Bild ist; Arme der Ärztin im Auto zu hoch → gesenkt; Welt rundherum geprüft (Häuser auf beiden Straßenseiten, Querstraße)",
+        "Durchgang 2 (final 1080×1920, ss2, 77 MB): keine Schwarzbilder, ein Helligkeitssprung nur beim schnellen Schwenk auf das ankommende Auto (39,8 s); Musik 12,5 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,3 / Musik −28,8 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+        "Ehrlich: 70 s, knapp unter 75 – dafür ohne Leerlauf; Brandt-Figur ist im Waschanlagen-Teil recht steif"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
+      "upload": {
+        "text": "Du fliehst aus dem Streifenwagen… und der Polizist ist der falsche Arzt aus Zimmer 3. Dann holt dich die Ärztin ab. Wem vertraust du – A oder B? 👇 Teil 3 #notfallalarm #story #gruselig #tankstelle #werdirschreibt",
+        "youtube_titel": "Der Polizist war der falsche Arzt… (Teil 3) #shorts",
+        "tiktok_titel": "Die Arztpraxis – Teil 3"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
+      "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635280)"
+    },
+    {
+      "id": "2026-12-07-tier-doku-hamster",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-07-hamster",
+      "titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel",
+      "dauer": "74 s",
+      "was_neu": [
+        "v2 nach Nils-Feedback (Chat 07.12.): neuer Anfang – Hamster wird aus einem Karton ins Zimmer gelassen; Mini-Laufrad größer und sauber (Hamster ragt nicht mehr durch); Glas filtert die Farben nicht mehr (nur Glanzstreifen, in Nahaufnahmen weg) → Farben wieder knallig; 35-€-/Klopapierrollen-Gag raus, stattdessen: „Du baust ihm ein Haus mit vier Kammern und mehreren Eingängen … Das ist das Schlafhaus.“ (Satz neu eingesprochen, Hamster geht ins Haus)",
+        "Hook nach dem Kaninchen-Muster (dem viralen Video): großer Titel „Dein Hamster braucht KEIN Laufrad aus dem Zoohandel“ ab dem ersten Bild, darunter der Hamster mit krummem Rücken im Mini-Rad",
+        "Kürzer: 74 s statt 88 s (Katze) – Ø-Wiedergabe lag bisher unter 60 %",
+        "9 animierte Bauten: Laufrad aus Teilen (Ständer, Achse, Speichen, Lauffläche), Gehege (Wanne, Glaswände fahren hoch, Gitterdeckel), Einstreu in 3 Schichten, Futtersuche (Körner, Korkröhren, Heu, Papierrollen), 4-Kammer-Haus, Sandbad, Luftmatratze im Flur",
+        "Payoff als Frage wie bei der Katze: „Wie weit rennt ein Hamster in einer Nacht? Bis zu fünf Kilometer.“ mit km-Zähler"
+      ],
+      "pruefung": [
+        "v2 Durchgang 1 (Standbilder Intro, Mini-Rad, Glas, Haus): Karton-Kamera näher an den Raum, Mini-Rad-Einstellungen weiter weg, damit das Rad ganz drin ist",
+        "v2 Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge; Ton −14,1 LUFS, Peak −1,5 dBFS, Musik 14,4 dB unter Stimme, neuer Satz gleich laut wie der Rest (−23,3 vs −22,8 LUFS roh), endet 0,27 s nach „Bewohner!“, 64 MB",
+        "Durchgang 1 (Vorschau, Kontaktblatt 1 Bild/s + Flacker-Skript): Rad stand vor dem Gehege und verdeckte die 1,20-m-Einblendung → versetzt; Papierrollen verdeckten den Hamster in 3 Einstellungen → Kamera/Position geändert; Glaswände kaum sichtbar → Glas kräftiger + Kante fährt mit hoch; Hamster beim Schlafen nur von hinten → von vorne; Sandbad-Wälzen zu hektisch → ruhiger; Tunnel-Decal wirkte von oben wie ein Fleck → nach der Vorrat-Szene ausgeblendet",
+        "Durchgang 2 (Standbilder alle 1,5 s auf dem korrigierten Stand, dann final 1080×1920): Kontaktblatt ok, erste 4 Bilder gleich (Hook), 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck)",
+        "Ton: −14,1 LUFS, Peak −1,4 dBFS, Musik 14,5 dB unter Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-tier-doku-hamster.mp4",
+      "upload": {
+        "text": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹 Wir bauen ihm alles neu – und am Ende die Frage: Wie weit rennt ein Hamster in EINER Nacht? 🤯 #tierarchitekt #hamster #haustiere #animation #shorts",
+        "youtube_titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹",
+        "tiktok_titel": "Dein Hamster braucht KEIN Zoohandel-Laufrad 🐹",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-tier-doku-hamster.mp4"
+      },
+      "version": "v2 (07.12., im Chat)",
+      "geplant_fuer": "08.12. 18:00 · TikTok + YouTube (Metricool-Post 458099867, v2)",
+      "slot": "18:00"
+    },
+    {
+      "id": "2026-12-08-tier-doku-wellensittich",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-08-wellensittich",
+      "titel": "Halte einen Wellensittich NIEMALS allein im Käfig",
+      "dauer": "83 s",
+      "was_neu": [
+        "Erstes Video mit ZWEI Tieren: zweiter Vogel zieht ein, die beiden zwitschern (Noten), am Ende Sprechblasen „Hallo!“, „Küsschen!“, „Hübscher Vogel!“",
+        "Kaninchen-Hook-Muster: großer Titel „Halte einen Wellensittich NIEMALS allein im Käfig“ ab Bild 1; davor Einzug – Transportbox auf dem Schreibtisch geht auf, Vogel schaut raus (Nils 07.12.)",
+        "Keine Witz-Lösungen, keine Preis-Gags: 7 sachliche Bauten – zweiter Vogel, Voliere 1,90 m (Beine, Wanne, Pfosten, 4 Gitterwände, Dach), Flugzimmer (Vogel-Aufkleber an den Scheiben, Kabelkanal Stück für Stück, Landeplatz auf dem Schrank), echte Äste + Kletterbaum, Futterstation (Kolbenhirse, Gräser, Papierpäckchen), Badestelle (Schale, Wasser aus der Kanne, Salatblätter), UV-Vogellampe",
+        "Mehr Abwechslung im Bild: Schwarm am Himmel über der Straße, Freiflug durchs Zimmer, UV-Strahlen, die an der Scheibe enden",
+        "Payoff-Frage mit Zähler: „Wie viele Wörter kann ein Wellensittich lernen? Manche schaffen über hundert.“ (100+), dann Abspann"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Standbilder + Vorschau 1080×1920 ss1, Kontaktblätter je 0,5 s, Flacker-Skripte): Schwarm-Einstellung zeigte nur die Baumkrone → Schwarm an den Himmel über der Straße; Vogel in der Box war unter dem Rand → höher; Nahaufnahmen durch Gitter direkt vor der Linse → Kamera in die Voliere bzw. Frontgitter in Nahaufnahmen ausgeblendet; Verfolgerkamera beim Freiflug fuhr durch die Voliere → feste Totalen; Kabel kaum sichtbar → höher an der Wand, dicker; Wasserstrahl kam aus dem Nichts → Kanne; Wasser ragte durch die Schale → Wasserspiegel als Fläche; Sticker hatten eckige Umrisse → ohne Kontur; Glas filterte Farben → fast durchsichtig; Lampe kaum zu erkennen → größer, türkis, schräge Kamera; Vögel verdeckten sich gegenseitig → Kamera von der anderen Seite; Sprechblasen über dem Zähler → früher weg",
+        "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt 1 Bild/s ok, erste 4 Bilder = Hook, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur an bewegten Gitterstäben/Schütteln geprüft – kein echtes Flackern",
+        "Ton: −13,8 LUFS, Peak −1,5 dBFS, Musik 15,0 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 81 MB"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-tier-doku-wellensittich.mp4",
+      "upload": {
+        "text": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜 Wir bauen zwei Wellis das perfekte Zuhause – und am Ende: Wie viele Wörter kann ein Wellensittich lernen? 🤯 #tierarchitekt #wellensittich #haustiere #animation #shorts",
+        "youtube_titel": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜",
+        "tiktok_titel": "Wellensittich NIEMALS allein halten 🦜",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-tier-doku-wellensittich.mp4"
+      },
+      "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635031)"
+    },
+    {
+      "id": "2026-12-08-backrooms-level33-tag3",
+      "format": "Backrooms (Tage)",
+      "ordner": "formate/backrooms/folgen/2026-12-08-level33-tag3",
+      "titel": "Tag 3: Köche ohne Augen 😱 Backrooms Level 33",
+      "dauer": "58 s",
+      "slot": "10:00",
+      "was_neu": [
+        "Neuer Raum: Food-Court im EG – 16 Tische, auf jedem ein dampfendes Tablett, Küche mit Herd-Insel, Kühlraum (−18 °C), Mall-Gang mit Läden vor dem Eingang (Welt rundum geschlossen)",
+        "Neue Gefahr (nicht wie gestern): Verstecken – die Puppen kommen als Köche ohne Augen aus der Küche und riechen alles Warme",
+        "Neuer Kollege mit grünem Band („04“, anderes Team) sitzt am Tisch und isst – er bricht die Regel, bevor er sie kennt",
+        "Frage ergibt sich indirekt aus Regel + Monster: A warme Küche / B eiskalter Kühlraum; Kollege nimmt die Küche → Topf scheppert, nur sein Funkgerät rauscht noch auf den Fliesen",
+        "Mehr Handlung pro Sekunde (Nils’ Kritik an Tag 2): du kommst ab Frame 0 zügig rein, Dampf, Neon flackert, Stuhl dreht sich noch, Gabel fällt, Küchenglocke klingelt von allein, Schwingtüren schlagen auf, Köche schnüffeln an den Tabletts, Koch schnüffelt am Türspalt",
+        "Nils’ feste Sätze: „Du bist in den Backrooms gefangen. Tag 3.“ … „Kommentiere, wenn du überlebt hättest. Folge für Tag 4.“, kein Countdown",
+        "57,5 s, 59 Einstellungen (Ø 0,98 s), Untertitel diesmal auf ±0,5 Frames genau"
+      ],
+      "pruefung": [
+        "Durchgang 1 (6 Runden Standbilder + komplette 540er-Vorschau): Kochmützen schwebten hinter den Köpfen, Dampf als weiße Kugeln vor dem Visier, 3 Totalen von Säulen verdeckt, 1 Einstellung ohne Figur, Kühlraum fast schwarz, 2 Kameras in Arbeitsplatte/Regal, Kollege kam in der Küche erst nach dem Schnitt an, Untertitel 1,2 Frames zu früh → alles behoben",
+        "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter alle 0,3 s, danach fertiges MP4 1 Bild/s): Regel-Tafel und KÜHLRAUM-Schild in 8 Einstellungen angeschnitten → Kameras neu, 300 Frames neu gerendert",
+        "Automatisch: keine Schwarzbilder; Ton −14,6 LUFS, Spitze −1,9 dBFS, Musik 13,8 dB unter der Stimme (Musikspur beim Mischen gemessen), kein SFX lauter als die Stimme, erste 2 s nur Raumton; Ende 0,2 s nach dem letzten Wort; 1080×1920, 79,6 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-backrooms-level33-tag3.mp4",
+      "upload": {
+        "text": "Tag 3 in Level 33 – der Food-Court 😱 Die Köche haben keine Augen … aber sie riechen alles, was warm ist. Warme Küche oder eiskalter Kühlraum – wo hättest du dich versteckt? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+        "youtube_titel": "Tag 3: Köche ohne Augen 😱 Backrooms Level 33 #shorts",
+        "tiktok_titel": "Tag 3: Köche ohne Augen 😱",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-backrooms-level33-tag3.mp4",
+        "hinweis": "FINAL-MP4 FEHLT im Uploads-Repo: Der Produktionslauf 08.12. durfte weder ins Uploads-Repo noch einen Upload-Zweig pushen (Zugriff verweigert). Vor dem Einplanen das Final neu erzeugen: cd formate/backrooms/folgen/2026-12-08-level33-tag3 && bash scripts/setup.sh && (npx http-server -p 8765 -s . &) && node scripts/render.mjs video out/frames 1080 1920 (≈50 Min.) && python3 scripts/captions.py 1080 out/cap && python3 scripts/mix.py && bash scripts/mux.sh out/frames out/cap out/final.mp4 → als videos/2026-12-08-backrooms-level33-tag3.mp4 ins Uploads-Repo. Geht das nicht: Nils Bescheid geben, nicht ohne Video einplanen."
+      },
+      "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459726820, v2 – Final im Upload-Lauf neu gerendert)"
+    },
+    {
+      "id": "2026-12-07-backrooms-level33-tag2",
+      "format": "Backrooms (Tage)",
+      "ordner": "formate/backrooms/folgen/2026-12-07-level33-tag2",
+      "titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33",
+      "dauer": "50 s",
+      "was_neu": [
+        "v3 (Nils: Anfang zu langsam): Forscher kommen zügig rein statt langsam zu laufen; Ereignisse ab dem ersten Satz – eine Puppe am Gang hat den Kopf nach euch umgedreht, der Projektor flackert auf, Blau zeigt auf die Leinwand, nach der Regel schaut die Puppe plötzlich wieder nach vorn",
+        "v2 nach Nils’ Feedback (Chat 07.12.): Einstieg gesprochen „Du bist in den Backrooms gefangen. Tag 2.“ (passt zur Einblendung TAG 2)",
+        "v2: kein Countdown und kein Ticken/Herzschlag mehr bei der Frage – direkt nach „… anleuchten?“ rennt der Kollege los",
+        "v2: neues Ende „Kommentiere, wenn du überlebt hättest. Folge für Tag 3.“ – du lehnst dich im Flur gegen die zugefallene Tür",
+        "Erster Tag ohne Fahrstuhl-Intro: groß „TAG 2 / LEVEL 33“ und die gelben Forscher kommen ab Frame 0 durch die Kinotür (Test: Intro vs. direkter Einstieg)",
+        "Neuer Raum: altes Kino im OG, in jedem der 36 Sessel sitzt eine Puppe; Regel steht als Stummfilm-Zwischentitel auf der Leinwand",
+        "Neue Gefahr (nicht wie gestern): Starrer – die Puppen bewegen sich nur, wenn niemand hinsieht; dann reißt der Film und es wird dunkel",
+        "Frage ergibt sich indirekt aus der Regel: A im Dunkeln rennen / B rückwärts gehen und die Puppen anleuchten",
+        "Taschenlampen mit echtem Lichtkegel, Kollege Blau rennt – nur seine Lampe rollt den Gang hinunter (kein Gore)",
+        "Musik im Dunkeln komplett aus, nur Herzschlag/Atmen; kein lauter Effekt am Anfang (nur leiser Projektor)",
+        "49,6 s, 48 Einstellungen (Ø 1,08 s)"
+      ],
+      "pruefung": [
+        "v3: 481 Bilder des Einstiegs neu gerendert, Standbilder + Kontaktblatt geprüft, Ton unverändert gut (−14,6 LUFS, Musik 13,4 dB unter der Stimme)",
+        "v2: neue Bilder (Einstieg 2,7 s, Ende 2,6 s) als Standbilder + Kontaktblatt geprüft, Countdown sauber rausgeschnitten (kein Rest-Bild), Untertitel der neuen Sätze 3–4 Frames korrigiert, keine Schwarzbilder, −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme, Ende 0,21 s nach dem letzten Wort",
+        "Durchgang 1 (Standbilder je Einstellung, 3 Runden): Figuren mit Rücken zur Kamera, Taschenlampen ausgefressen, Dunkelszenen zu schwarz, 9 Kameras in Köpfen/Sesseln, Leiste durchs Notausgang-Schild → behoben",
+        "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter): 0,2 s Schwarzbild, 3 verdeckte Einstellungen, Plakette kollidiert mit Schild, A/B zu klein, Untertitel 1–2 Frames zu spät → behoben, 129 Frames neu gerendert",
+        "Automatisch: keine Schwarzbilder, Helligkeitssprünge nur an Schnitten/Filmriss; Ton −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-backrooms-level33-tag2.mp4",
+      "upload": {
+        "text": "Tag 2 in Level 33 – das Kino 😱 Die Puppen bewegen sich nur, wenn niemand hinsieht … und dann reißt der Film. Rennen oder rückwärts mit Lampe – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+        "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
+        "tiktok_titel": "Tag 2: Puppen im Kino 😱",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4"
+      },
+      "geplant_fuer": "08.12. 19:00 · TikTok + YouTube (Metricool-Post 458099751, v3)",
+      "version": "v3 (07.12., im Chat)",
+      "slot": "19:00"
+    },
+    {
+      "id": "2026-12-07-erfindungen-staubsauger",
+      "format": "Erfindungen (ron.films)",
+      "titel": "Wir erfinden den Staubsauger nach",
+      "dauer": "62,6 s",
+      "ordner": "formate/erfindungen/Audio 12 Staubsauger",
+      "was_neu": [
+        "Alltagsgerät, das jeder in der Hand hat (Plan 07.12.): Blasebalg → Handsauger mit Taschentuch-Filter → Motor + Kissenbezug (echter Hausmeister-Trick von 1907) → beutelloser Zyklon",
+        "Hook ab Bild 1: Bretter fliegen ein, Leder legt sich rundum, erster Hammerschlag nach 1,45 s",
+        "Früher Gag bei 10 s: Staubwolke fliegt auf die Kamera zu, Bild wird kurz staubig („fliegt dir direkt ins Gesicht“) – soll die Abspringer um 8–12 s halten",
+        "Kommentar-Köder: „5127 Prototypen“ mit einer Wand aus bunten Prototyp-Bechern, die hinter dem Gerät wächst",
+        "Saugkraft-Balken als Grafik (fällt beim verstopften Beutel, voll beim Zyklon) statt Text-Einblendungen; nur dezente weiße Labels",
+        "Neuer Payoff-Ort: Wohnzimmer am Filmabend – Bodendüse saugt Chipskrümel vom Teppich, gelbe Krümel wirbeln im Becher",
+        "Kürzer: 62,6 s (Kühlschrank 63,3 s) – Voiceover ohne Pausen > 0,1 s, leicht gestrafft (atempo 1,05), Video endet 0,14 s nach dem letzten Wort"
+      ],
+      "pruefung": [
+        "Vorab: Kamera-Check 0 Funde (max. 124°/s, < 1,4 m/s), Flacker-Test A-B-A an 10 Zeitpunkten → Teppich-Unterseite auf dem Boden (Z-Fighting an der Kante) und Schlauch-Riffelung (Moiré) behoben",
+        "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1–2 Bilder/s): bei 10 s war das Bild 0,6 s komplett grau (Staubwolke zu dicht) und die Draufsicht auf die Lederklappe überstrahlt → Staub dünner, Kamera flacher, 8–16 s neu gerendert",
+        "Durchgang 2 (finales MP4): 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Hook in den ersten 1–2 s, Ende 0,14 s nach dem letzten Wort; Ton gesamt −15,5 LUFS, Spitze −3,1 dBFS; musikpegel.py: Musik −27,6 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,9 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; 62,6 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-07-erfindungen-staubsauger.mp4",
+      "upload": {
+        "text": "Wir erfinden den Staubsauger nach 🌪️ Vom Blasebalg über den Kissenbezug bis zum Zyklon – und warum dafür 5127 Prototypen nötig waren. Welche Erfindung als Nächstes? 👇 #staubsauger #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
+        "youtube_titel": "Wir erfinden den Staubsauger nach 🌪️ #shorts",
+        "tiktok_titel": "Wir erfinden den Staubsauger nach",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-erfindungen-staubsauger.mp4"
+      },
+      "geplant_fuer": "08.12. 20:00 · TikTok + YouTube (Metricool-Post 458099981)",
+      "slot": "20:00"
+    },
+    {
+      "id": "2026-12-08-erfindungen-wasserkocher",
+      "format": "Erfindungen (ron.films)",
+      "titel": "Warum macht dein Wasserkocher von selbst KLACK?",
+      "dauer": "60,4 s",
+      "ordner": "formate/erfindungen/Audio 13 Wasserkocher",
+      "slot": "10:00",
+      "was_neu": [
+        "Frage-Hook statt „Wir erfinden … nach“ (A/B-Test laut Plan): erster Satz „Warum macht dein Wasserkocher von selbst KLACK?“, Bild 1 = fertige Kanne kocht, das KLACK passiert bei 2,3 s im Makro am Schalter",
+        "Auflösung erst kurz vor Schluss: Makro in den Schalterkasten – Dampf läuft durchs Röhrchen, der Bimetall-Streifen biegt sich und drückt den Hebel hoch (52,7 s: „Genau das ist das KLACK“), danach KLACK noch mal im Payoff",
+        "Neues Gerät + neue Stufen: Topf auf Steinen mit Feuer → Tauchsieder (Kupferrohr biegt sich Stück für Stück, Heizdraht läuft von der Spule rein, glüht) → Elektro-Kanne mit Bakelit-Griff (Röntgen: Wasser kocht weg, Schlaufe glüht durch) → Bimetall-Schalter",
+        "Neuer Payoff-Ort: Schreibtisch am Winterabend (Fenster mit verschneiter Stadt, Tasse Tee)",
+        "Kürzer: 60,4 s (Staubsauger 62,6 s), Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels + Grafik-Pfeile (Kupfer dehnt sich weiter als Stahl)"
+      ],
+      "pruefung": [
+        "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (29,5 / 37,5 / 41,5 / 44 / 51,5 s) 0 Verdachtsbilder",
+        "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Kanne glühte in Stufe 3 so rotbraun, dass sie wie Kupfer aussah; schwarzer Schalterkasten spiegelte bei 41 s fast weiß → Hitze-Tönung auf ein Drittel, Kunststoff matter; 0–8 s und 32–60 s neu gerendert",
+        "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Hook + KLACK in den ersten 2,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,6 LUFS, Spitze −3,3 dBFS; musikpegel.py: Musik −27,3 LUFS, Stimme+SFX −15,8 LUFS → Abstand 11,5 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 44,5 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-erfindungen-wasserkocher.mp4",
+      "upload": {
+        "text": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 Wir erfinden ihn nach – vom Topf überm Feuer bis zum Bimetall-Schalter. Welches Gerät als Nächstes? 👇 #wasserkocher #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
+        "youtube_titel": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 #shorts",
+        "tiktok_titel": "Warum macht dein Wasserkocher KLACK?",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-wasserkocher.mp4"
+      },
+      "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635105) – vorletztes Erfindungen-Video"
+    },
+    {
+      "id": "2026-12-08-erfindungen-mikrowelle",
+      "format": "Erfindungen (ron.films)",
+      "titel": "Wir erfinden die Mikrowelle nach",
+      "dauer": "60,9 s",
+      "ordner": "formate/erfindungen/Audio 14 Mikrowelle",
+      "slot": "18:00",
+      "was_neu": [
+        "Kontrollgruppe zum Frage-Hook von Video 1: Föhn-Einstieg – erster Handgriff ab Bild 1 (Kupferblock fliegt ein, Hufeisen-Magnete werden bei 1,4 s angeschraubt), Name erst im letzten Satz",
+        "Neues Gerät + neue Stufen: Radar-Röhre (Schokoriegel schmilzt, Wasser-Teilchen zappeln und glühen) → Metallkasten (Röntgen: Strahlen prallen an den Wänden ab) → Tür mit Lochblech (Makro + Label „LOCH 1 mm · WELLE 12 cm“) → Drehteller (Motor, Rollenring, Glasteller)",
+        "Erklärt eine Alltagsfrage nebenbei: „Darum dreht sich der Teller“ – Wärmebild der Lasagne erst fleckig (heiß/eiskalt), mit Drehteller gleichmäßig; heiße Punkte als Glühpunkte im Garraum",
+        "Neuer Payoff-Ort: Büroküche in der Mittagspause (Fliesenspiegel, Kaffeemaschine, Tassen, Pflanze, Spüle, Kühlschrank), PLING bei 57,5 s mit Tür, die aufspringt",
+        "Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels; keine Whooshes"
+      ],
+      "pruefung": [
+        "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (3,5 / 13 / 24 / 33,5 / 44 / 52 / 56 s) 0 Verdachtsbilder",
+        "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Schmelz-Moment bei 10–11 s zu nah (nur Schokofläche), Röhre bei 26 s und 37–41 s oben abgeschnitten, Bedienteil im Payoff/Heldenshot rechts angeschnitten → Kamera korrigiert, 8–16 s, 24–61 s neu gerendert",
+        "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Handgriff ab Bild 1, Magnete bei 0,6–1,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,4 LUFS, Spitze −3,6 dBFS; musikpegel.py: Musik −27,5 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,8 dB (Regel ≥ 10 dB); Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 64,6 MB"
+      ],
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-08-erfindungen-mikrowelle.mp4",
+      "upload": {
+        "text": "Wir erfinden die Mikrowelle nach 🍕 – vom Radar-Zufall mit dem Schokoriegel bis zum Drehteller. Wusstest du, warum der Teller sich dreht? 👇 #mikrowelle #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
+        "youtube_titel": "Wir erfinden die Mikrowelle nach – darum dreht sich der Teller 🍕 #shorts",
+        "tiktok_titel": "Wir erfinden die Mikrowelle nach",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-mikrowelle.mp4"
+      },
+      "geplant_fuer": "09.12. 18:00 · TikTok + YouTube (Metricool-Post 459635178) – letztes Erfindungen-Video"
+    },
+    {
+      "id": "2026-12-09-tier-doku-hund",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-09-hund",
+      "titel": "Dein Hund braucht KEINEN Garten",
+      "dauer": "86 s",
+      "was_neu": [
+        "Hund = das meistgehaltene Haustier, Hook dreht einen echten Halter-Irrtum um („braucht KEINEN Garten“) – Kaninchen-Muster, groß ab Bild 1; davor Einzug: Transportbox mit Gittertür geht auf, Beagle tapst raus",
+        "Komplett neue Welt statt umgebauter Wohnung: Altbau-Wohnung im Hochparterre mit langem Flur und Balkon zum Hinterhof, Straße mit Häuserzeilen, Bäckerei, Seitenstraßen, Park mit Kleingarten, Kanal mit Brücke, Häuser-Ring am Horizont",
+        "6 sachliche Bauten ohne Witz-Lösungen: Schnüffelteppich (Matte + 7 Reihen Stoffstreifen), Suchstrecke (10 Kartons klappen im Flur auf), Futterbrett (12 Mulden, Klappen + Schieber), Buddelkiste auf dem Balkon (100 L Sand), Höhle als Rückzugsort mit Namensschild, Gassi-Plan (3 Routen wachsen über die Stadt, Pins Mo/Di/Mi)",
+        "Mehr Orte, mehr Abwechslung: Szenen in Wohnung, Flur, Balkon, Straße, Park, am Kanal und vor der Bäckerei",
+        "Payoff-Frage mit Zähler: „Wie viele Riechzellen hat ein Hund? Bis zu dreihundert Millionen. Du hast nur fünf Millionen.“"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Standbilder + Vorschau, Kontaktblatt 1 Bild/s, Flacker-/Schwarzbild-Skripte): Hund ragte oben aus der Box → Box größer; Kamera steckte mehrmals im Hund → Mindestabstand 0,42 m + Kamerawinkel relativ zur Blickrichtung des Hundes; Straßen-Totale zeigte nur Baumkrone → höher von gegenüber; Stoffstreifen zu klobig → feiner, 7 Reihen; Höhle/Futterbrett-Einstellungen zu eng → weiter weg; Esstisch stand in der Höhlen-Ecke → umgestellt, Bild + Pflanze über die Ecke; Balkon-Einstellungen durchs Geländer → Kamera im Zimmer durch die Balkontür; Bäckerei-Front lag im Haus → nach vorne; Laterne stand im Hauseingang → versetzt",
+        "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt ok, erste 4 Bilder = Hook mit Titel, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur bei der wackelnden Box und Nahaufnahmen mit Bewegung – kein echtes Flackern. Ehrlich: die Höhlen-Ecke bleibt etwas leer, Balkon-Einstellungen eng",
+        "Ton: −14,3 LUFS, Peak −1,3 dBFS, Musik 13,9 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 74 MB"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-09-tier-doku-hund.mp4",
+      "upload": {
+        "text": "Dein Hund braucht KEINEN Garten 🐶 Was ihn wirklich müde macht, ist seine Nase – wir bauen ihm Schnüffelteppich, Suchstrecke, Buddelkiste & mehr. Und am Ende: Wie viele Riechzellen hat ein Hund? 🤯 #tierarchitekt #hund #hundetipps #haustiere #animation #shorts",
+        "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
+        "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
+      }
     }
-   ],
-   "urteil": "Zwei Tage-Videos in Folge exakt auf altem Niveau (210–290 seit 10 Tagen). Weder Format noch direkter Einstieg haben auf TikTok etwas bewegt – Nils’ Umbau-Regel greift. YouTube fehlt noch.",
-   "aenderung": "Kräftig: Frame 0 = Gefahr in Aktion (Forscher rennt, Puppe dicht dahinter), Regel in den ersten 5 s, Gefahr als Hook-Text. Tag 4 Rolltreppe 10:00, Tag 5 Parkhaus 18:00. 18:00 heute leer (kein Lauf 2)."
-  }
- ],
- "videos": [
-  {
-   "id": "2026-12-08-ronblox-meine-schule-monsterschule",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "Ich bin der einzige Mensch an einer Monsterschule.",
-   "dauer": "63 s",
-   "was_neu": [
-    "v2 (Nils' Feedback): komplett neue Welt – Spukschloss auf dem Hügel mit schiefen Türmen, glühenden gotischen Fenstern, grüner Turmuhr, Vollmond; großes leuchtendes Tor-Schild MONSTERSCHULE gleich im ersten Bild; Kürbis-Laternen-Weg, Grabstein-Bänke, Fledermäuse, Dorf im Tal",
-    "Licht als Regie: Dämmerung mit lila Nebel und Gegenlicht, goldener Sonnenmoment, Kerzen-Kronleuchter + Trank-Regal im Klassenzimmer, Mondnacht beim Elternabend, warmes helles Zuhause als Kontrast",
-    "Neues Schulkonzept „Bewohner“ + Bauart B4 Perspektivwechsel (laut Plan): Ich bin der einzige Mensch, Pappe-Hörner, für die Monster sind Menschen das Gruseligste – kein Ort, keine Regel, kein Verschwinden, keine Backstory-Erzählung",
-    "Zwei echte Beziehungen nach Tauben-Machart: Außenseiter Tilo (Werwolf, haart überall) klebt mir die Hörner mit Kaugummi fest und stellt sich knurrend vor mich; die Bedrohung (schnüffelnder Vampir-Lehrer Fangmann) kippt zum Verbündeten – er ist selbst Mensch, versteckt sich seit 30 Jahren und hat mich gesucht",
-    "Smarter Switch-up statt Zufall: Elternabend dreht die Rollen um (Monster schreien vor Mama und Papa), Pointe greift einen gepflanzten Hinweis auf (Mama schenkt Tilo eine Bürste)",
-    "Figuren mit mehr Details (dein Feedback): gelber Zip-Hoodie mit Rucksack, Cargo, Sneaker mit pinker Sohle; Tilo im schwarzen Mond-Hoodie mit Silberkette, roten Sneakern, Fell, Ohren; Fangmann mit Umhang (rot gefüttert), Stehkragen, Brosche; Mumie, Zombie mit Narbe, Kyklop, Teufelchen mit echten Hörnern, Frankenstein mit Schrauben, Geist; Monster-Eltern",
-    "Neue Orte voll gebaut: Monsterschule (weiß, bunte Schrift, lila Fahnen, Kürbisse, Fledermaus-Girlande, Stadt rundum), Klassenzimmer mit Rollos (wegen Vampiren), Tafel „GEFAHR: MENSCH!“, Flur mit Spinden, Regen auf dem Schulhof, Abendlicht, Esszimmer",
-    "Kürzer als Tauben (63 s statt 68 s, 226 Wörter), fünf Musikwechsel: numbers → fallen_down → numbers (Klasse schreit) → fallen_down → cry (Ich bin auch einer) → numbers; jeder Abschnitt ≥ 12,1 dB unter der Stimme"
-   ],
-   "pruefung": [
-    "v2 Durchgang 1: 53 Einstellungen in 2 Runden, Schriftzug/Kaugummi-Szene/Brunnen-Licht korrigiert",
-    "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −0,9, Musik 12,1–13,4 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort, 62,5 s, 61 MB",
-    "Durchgang 1: 53 Einstellungen in 4 Runden als Kontaktblatt; ~25 Kamera-/Bau-Fehler behoben (Rasen schimmerte durch den Klassenboden, Hörner im Haar versteckt, Kameras in Armen/Köpfen/Rücken, Fangmann nur von hinten, Hook-Startbild in einem Haus) und betroffene Bilder neu gerendert",
-    "Durchgang 2: MP4-Kontaktblatt 1 Bild/s; flimmer.py erst 4 Ausreißer (Geist/Regentropfen vor der Linse) → behoben, dann 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 12,1–13,4 dB unter der Stimme; check_cut.py bestanden; Ende 0,26 s nach dem letzten Wort; 62,5 s, 65 MB",
-    "Bekannt: Schriftzug in der ersten Totale am Rand leicht angeschnitten; Plastik-Zähne in der Nahaufnahme nicht super lesbar; „Cry“ läuft ~9 s (YouTube-Risiko wie bei Tauben)"
-   ],
-   "slot": "20:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
-   "upload": {
-    "text": "Ich bin der einzige Mensch an einer Monsterschule … und keiner darf es wissen. 🧛‍♂️🐺 Hättet ihr Herrn Fangmann durchschaut? #roblox #robloxstory #meineschule #monster #storytime #fyp",
-    "youtube_titel": "Ich bin der einzige Mensch an einer Monsterschule 🧛 #roblox #shorts",
-    "tiktok_titel": "Einziger Mensch an der Monsterschule",
-    "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-monsterschule.mp4",
-    "hinweis": "Neufassung v2 vom Chat bereits eingeplant (08.12. 20:00) – NICHT noch einmal einplanen."
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-08-monsterschule",
-   "geplant_fuer": "08.12. 20:00 (TikTok + YouTube, Post 459577369)"
-  },
-  {
-   "id": "2026-12-08-ronblox-meine-schule-notengeld",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "An meiner Schule kriegst du für jede Note Geld.",
-   "dauer": "67 s",
-   "was_neu": [
-    "v2 (Nils' Feedback): Talerschule komplett neu als Gold-Bank-Palast – Marmor-Säulenfront, riesiger Gold-Schriftzug im Fries, Kuppel mit drehender Riesenmünze, offene Tresortür als Eingang, roter Teppich, Münzbrunnen, Palmen in Goldkübeln",
-    "Licht als Regie: goldene Stunde draußen, warm in Klasse/Mensa, kalt-blauer Stromausfall, kalter Keller mit einer warmen Glühbirne (Arm gegen Reich)",
-    "Andere Schule + andere Bauart als Video 1 (Monsterschule = Bewohner/B4): Schulkonzept „System“ – für jede Note Geld (Eins +1.000 €, Sechs −1.000 €), Bauart B1 Switch-up; kein Monster, keine Regel, kein Verschwinden",
-    "Beziehung mit Wendung: Emil war mein bester Freund (Rückblende sepia, geteiltes Pausenbrot), wird reich und wirft mir einen Cent hin („Für dein Schnitzel.“) – beim Stromausfall-Mathetest bin ich der Einzige, der im Kopf rechnen kann, und lege ihm danach 1.000 € für seine Sechs hin („Für deine Sechs.“)",
-    "Smarter Switch-up mit gepflanzten Hinweisen: „Ich zähl jeden Cent. Im Kopf.“ / „Emil rechnet nie selbst“ – Pointe greift das Pausenbrot auf („Kostet dreihundert Euro … oder ein halbes Pausenbrot.“)",
-    "Neue Orte voll gebaut: Talerschule mit €-Fahnen, Noten-Kurs-Tafel wie an der Börse, goldene 1; Emils Glas-Villa mit Pool, Rutsche, Palmen, goldenem Auto direkt neben dem Schulhof; Fahrradkeller mit 13 Rädern und meinem Karton „MEIN ZIMMER“; Mensa mit „SCHNITZEL 300 €“; Klassenzimmer mit Tablets und goldenen Taschenrechnern, echter Stromausfall-Look",
-    "Figuren mit Streetwear-Details: Emil im cremefarbenen Blazer mit Goldkette + Golduhr + Goldsohle, reiche Kids mit Ketten, €-Shirt, goldener Krawatte; ich im orangeroten Zip-Hoodie mit Rucksack",
-    "Musik fünfmal gewechselt: numbers → cry (Freundschaft zerbricht) → fallen_down (Stromausfall) → numbers (einzige Eins) → fallen_down (Emil allein) → numbers (Pausenbrot); jeder Abschnitt ≥ 11,9 dB unter der Stimme; neue Geld-SFX (Kaching, Jackpot, Münzen, Stromschlag)"
-   ],
-   "pruefung": [
-    "v2 Durchgang 1: 61 Einstellungen, Überstrahlung korrigiert, Hook neu gerahmt",
-    "v2 Durchgang 2: flimmer.py 0/0, −14,0 LUFS / TP −1,0, Ende 0,25 s nach dem letzten Wort, 67,4 s, 64 MB",
-    "Durchgang 1: 61 Einstellungen in 5 Runden als Kontaktblatt; ~30 Fehler behoben (Stromausfall nicht dunkel, Kameras in Köpfen/Kartonwand, Figuren außerhalb des Hochformats, Noten auf Blättern unlesbar, Goldkette vor dem Mund, z-fighting an der Preistafel)",
-    "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, Schlussbild neu gerahmt; flimmer.py 0 Schwarzbilder, 0 Ausreißer; −14,0 LUFS / TP −1,0; Musik 11,9–13,6 dB unter der Stimme; check_cut + check_sync (0 von 52 daneben) bestanden; Ende 0,25 s nach dem letzten Wort; 67,4 s, 62 MB",
-    "Bekannt: Schriftzug in Hook-Sekunde 2 rechts minimal angeschnitten; Cent-Wurf klein im Bild; „Cry“ läuft ~10 s (YouTube-Risiko wie bei Tauben/Monster)"
-   ],
-   "slot": "18:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-ronblox-meine-schule-notengeld.mp4",
-   "upload": {
-    "text": "An meiner Schule kriegst du für jede Note Geld … und ich hab nur Fünfen. 💸 Hättet ihr Emil geholfen? #roblox #robloxstory #meineschule #storytime #schule #fyp",
-    "youtube_titel": "An meiner Schule gibt's für jede Note Geld 💸 #roblox #shorts",
-    "tiktok_titel": "Für jede Note Geld",
-    "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-ronblox-meine-schule-notengeld.mp4",
-    "hinweis": "Neufassung v2 vom Chat bereits eingeplant (09.12. 18:00) – NICHT noch einmal einplanen."
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-08-notengeld",
-   "geplant_fuer": "09.12. 18:00 (TikTok + YouTube, Post 459650705)"
-  },
-  {
-   "id": "2026-12-07-ronblox-meine-schule-leuchtturm",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "Meine Schule ist ein Leuchtturm. Mitten im Meer.",
-   "dauer": "76 s",
-   "was_neu": [
-    "Neuer Ort Leuchtturm mitten im Meer (Insel, See, Nebelwald, Wüste gab es schon) – Klassenzimmer im obersten Stock mit echtem Blick aufs Meer, Balkon, verschlossener Lampenraum, Wendeltreppe, Fischerboot als Schulbus",
-    "Hook nach der See-Formel aus der heutigen Analyse: Ort selbst gefährlich + Regel mit Sinnesreiz schon im Hook („Wenn das Licht ausgeht, schaut niemals aufs Meer.“), erster Satz nach 1,9 s verstanden",
-    "Neue Achsen: Durchhalten bis das Licht wiederkommt, Ich ist nur Zeuge, keine erwachsene Retterin mit Schuld – das Ich findet die Wahrheit selbst (Foto im Schularchiv), Traurigkeit = Opfer (Lars rettete vor 70 Jahren seinen Vater)",
-    "Bedrohung erst nur als Lichter auf dem Wasser + Spiegelung in Finns Brille, einmal ganz im Lichtstrahl (Rücken voller Augen), dann taucht es ab",
-    "Etwas kürzer als Wüste (76 s statt 78 s), Adam normal ohne Pitch, Satzanfänge jetzt per Pegel auf den echten Spracheinsatz gesetzt (0 von 54 Sätzen > 0,08 s daneben)",
-    "Musik am fertigen Video gemessen: 13,0 dB unter Stimme+SFX (Regel ≥ 10 dB, YouTube-Puffer ≥ 12 dB erfüllt)"
-   ],
-   "pruefung": [
-    "Durchgang 1: 66 Einstellungen in 4 Runden als Kontaktblatt + MP4 1 Bild/s; 14 Kamera-/Licht-Fehler behoben (u. a. Kamera in der Turmwand, unter der Wendeltreppe, im Lichtkegel; Lars überbelichtet; Lichtkegel als heller Kreis) und 769 Bilder neu gerendert",
-    "Durchgang 2: Hook 0,2/1,0 s ok, Untertitel 1 Wort lesbar; 0 Schwarzbilder, 3 Helligkeitssprünge nur bei Blitz/Lampe (gewollt); −14,1 LUFS / TP −0,9 dBFS; Stimme −16 / Musik −26 LUFS, musikpegel.py 13,0 dB; check_cut.py bestanden; Ende 0,27 s nach dem letzten Wort; 75,9 s, 77 MB",
-    "Bekannt: Archiv-Foto wirkt eher „live“ als alt; Vater am Steg nur als Silhouette"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-leuchtturm.mp4",
-   "upload": {
-    "text": "Meine Schule ist ein Leuchtturm mitten im Meer … und wenn das Licht ausgeht, schaut niemand aufs Wasser. 🌊🔦 Hättest du hingeschaut? #roblox #robloxstory #gruselgeschichte #meineschule #storytime #fyp",
-    "youtube_titel": "Meine Schule ist ein Leuchtturm mitten im Meer 🌊 #roblox #shorts",
-    "tiktok_titel": "Meine Schule ist ein Leuchtturm",
-    "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-leuchtturm.mp4"
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-07-leuchtturm",
-   "geplant_fuer": "08.12. 16:00 · TikTok + YouTube (Metricool-Post 458099660, mit erstem Kommentar; Musik 13,0 dB unter Stimme)",
-   "slot": "16:00"
-  },
-  {
-   "id": "2026-12-07-ronblox-meine-schule-tauben",
-   "format": "Meine Schule (Ronblox)",
-   "titel": "An meiner Schule bekommt jeder mit 12 eine Superkraft (Tauben) – v2",
-   "dauer": "68 s",
-   "was_neu": [
-    "v2 nach deinem Feedback: Story mit Tiefe – Lena war meine beste Freundin, wechselt zu Ben, lacht mit; Ben versteckt den Schlüssel selbst, um der Held zu sein; die Tauben verraten es mir, ich petze nicht, sondern hole den Schlüssel mit Lena zusammen → Ben sagt leise „Danke“, Lena sitzt wieder neben mir, Ben füttert freiwillig die Tauben",
-    "Musik nach deiner Einteilung: Numbers (Superkräfte) → Cry (Lena geht, ausgelacht, allein) → Fallen Down (Schlüssel weg) → Numbers (gemeinsamer Flug, Happy End); jeder Abschnitt ≥ 11,9 dB unter der Stimme",
-    "Welt neu und realistischer: große weiße Schule in U-Form (3 Etagen) mit bunter Schrift, Schulhof, oranger Basketballplatz, Sportplatz mit roter Bahn, Turnhalle; ringsum Stadt mit Häuserblocks, Läden mit Markisen, Straßen, Zebrastreifen, Autos, Bäumen, Laternen und eine Kirche mit hohem Turm",
-    "Figuren mit mehr Details: Ich (oranger Hoodie, Rucksack), Lena (türkise Jacke, Stern-Spange, Armband), Ben (rote College-Jacke, Stirnband), Jonas (grüner Pulli, Brille, Röntgenblick)",
-    "Farben satt, aber nicht cartoonig; Rückblende auf die Freundschaft leicht sepia"
-   ],
-   "pruefung": [
-    "Durchgang 1: 59 Einstellungen in 3 Runden, 11 Kamera-/Licht-Fehler behoben, während des Renders 2 Stellen nachgebessert und 96 Bilder neu gerendert",
-    "Durchgang 2: MP4-Kontaktblatt 1 Bild/s, 0 Schwarzbilder, 0 Flacker-Ausreißer, −14,0 LUFS / TP −0,9, Musikabstand 11,9–12,1 dB, check_cut + check_sync bestanden (0 von 53 Sätzen daneben), Ende 0,22 s nach dem letzten Wort, 67,8 s, 75 MB",
-    "Bekannt: „Interessiert nur keinen“ – Lena/Ben laufen erst spät ins Bild; „Danke“-Moment halbnah von der Seite; Ben auf dem Kirchturm recht klein"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-ronblox-meine-schule-tauben.mp4",
-   "geplant_fuer": "heute 07.12. 21:05 (TikTok + YouTube), Metricool-Post 458337499 – nach Nils’ Freigabe im Studio",
-   "upload": {
-    "text": "An meiner Schule bekommt jeder mit 12 eine Superkraft … meine ist die peinlichste. Aber nur ich wusste, wer den Schlüssel versteckt hat. 🐦⚡ Hättest du ihn verraten? #roblox #robloxstory #superkraft #meineschule #storytime #fyp",
-    "youtube_titel": "An meiner Schule hat jeder eine Superkraft – meine ist die peinlichste 🐦 #roblox #shorts",
-    "tiktok_titel": "Meine Superkraft: Tauben 🐦",
-    "erster_kommentar": "Hättest du Ben verraten? 👀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-ronblox-meine-schule-tauben.mp4"
-   },
-   "ordner": "formate/meine-schule/folgen/2026-12-07-tauben",
-   "version": "v2 (07.12. 19:25, nach Nils’ Feedback)",
-   "slot": "21:05"
-  },
-  {
-   "id": "2026-12-07-notfall-alarm-arztpraxis-teil1",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Arztpraxis – Teil 1",
-   "dauer": "80 s",
-   "was_neu": [
-    "Erstes Video im neuen Format auf Frutiger Professor",
-    "Nils' Musik „Day“, Nachrichten-Sound, Wort-Untertitel mit Sprecherfarben",
-    "Kamera-Hook, Schlag-auf-Schlag-Tempo, flüssige Kamerafahrt"
-   ],
-   "pruefung": [
-    "Untertitel am Ende gegen Ton geprüft (Ärztin 73,8 s = Stimme 73,77 s)",
-    "Musik 12,4 dB unter Stimme (Spuren mit ebur128)",
-    "Standbilder Hook/Wartezimmer/Treppenhaus angesehen"
-   ],
-   "status": "eingeplant",
-   "geplant_fuer": "07.12. 10:00 (TikTok + YouTube, Metricool-Post 456957288)",
-   "vorschau": null,
-   "upload": {
-    "text": "Eine unbekannte Nummer schickt dir Regeln im Wartezimmer… und dann taucht die echte Ärztin auf. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #arztpraxis #werdirschreibt",
-    "youtube_titel": "Eine unbekannte Nummer warnt dich vor deiner Ärztin… (Teil 1) #shorts"
-   },
-   "slot": "10:00"
-  },
-  {
-   "id": "2026-12-07-notfall-alarm-arztpraxis-teil2",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Arztpraxis – Teil 2",
-   "dauer": "62 s",
-   "was_neu": [
-    "v3 (Nils 18:55): Welt rundherum fertig gebaut – Häuserraster in alle Richtungen, Straßen laufen weiter, Horizont-Ring; Tankstelle ausgebaut (TANK 24, Shop mit Regalen, Kundin, 2. Auto, Waschanlage), Kamera zeigt sie beim Reinfahren; Hartmann beim Losfahren im Fenster",
-    "NEU nach Nils' Feedback (v2): erst Ort + Lage, dann die Nachricht – Hook „Frau Dr. Hartmann! Was ist hier los?!“, sie fasst zusammen (falscher Arzt, Polizei gerufen, komm mit)",
-    "Versteht man ohne Teil 1; Schild „ARZTPRAXIS Dr. Hartmann“ im Bild",
-    "Ben wird gezwungen: will nach oben fliehen (Regel 6), Hartmann droht „sag ich der Polizei, du gehörst zu ihm“",
-    "4 Orte: Treppenhaus → Hinterhof mit Streifenwagen + Blaulicht → Fahrt (Schild „← POLIZEI / Tankstelle →“, er biegt rechts ab) → Tankstelle",
-    "Neue Frage: A Kommissar Brandt (sitzen bleiben) / B Der Nachricht (Tür auf und weglaufen)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Vorschau 1080, ss1): Kontaktblatt 1 Bild/s; 9 s gleiche Einstellung am Anfang → Blick aufs Praxisschild ergänzt; Schild im Auto vom Dach verdeckt → tiefer gesetzt; Blaulicht im Auto zu stark → aus, sobald Ben sitzt",
-    "Durchgang 2 (final 1080×1920, ss2, 75 MB): keine Schwarzbilder, Helligkeitssprünge nur bei schnellen Kopfdrehungen (kein Flackern); Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,8 / Musik −29,0 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
-    "Ehrlich: 62 s, unter Ziel 75–85 s – dafür ohne Leerlauf; Autoszenen sind schlichter als das Treppenhaus",
-    "Durchgang 3 (v3, final): Kontaktblatt jede Sekunde auf 'Welt zu Ende' geprüft – keine leeren Grünflächen mehr hinter Fenstern/beim Fahren; keine Schwarzbilder, Sprünge nur bei schnellen Kopfdrehungen; Ton unverändert (Musik 12,2 dB unter Stimme), 75 MB"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
-   "upload": {
-    "text": "Die Ärztin droht dir… und der Polizist fährt NICHT zur Wache. Jetzt hält er an der Tankstelle. Wem vertraust du – A oder B? 👇 Teil 2 #notfallalarm #story #gruselig #polizei #werdirschreibt",
-    "youtube_titel": "Der Polizist fährt nicht zur Wache… (Teil 2) #shorts",
-    "tiktok_titel": "Die Arztpraxis – Teil 2"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-notfall-alarm-arztpraxis-teil2.mp4",
-   "geplant_fuer_vorschlag": "08.12. 10:00 (TikTok + YouTube, Frutiger Professor)",
-   "geplant_fuer": "08.12. 10:00 · TikTok + YouTube (Metricool-Post 458837006, v3 – im Analyse-Lauf 08.12. nachgeholt, Nils hatte 20:49 freigegeben)",
-   "slot": "10:00"
-  },
-  {
-   "id": "2026-12-08-notfall-alarm-arztpraxis-teil3",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Arztpraxis – Teil 3: Die Tankstelle",
-   "dauer": "70 s",
-   "was_neu": [
-    "Voting aus Teil 2 angenommen (B): Ben reißt die Tür auf und rennt in den Tankstellen-Laden – Hook „Ich bin aus dem Streifenwagen raus! Der Typ ist kein echter Polizist!“ mit Kamera in Bewegung",
-    "4 Orte statt Gerede: Streifenwagen → Laden innen (begehbar, Kassiererin als neue Figur/Zeugin, Tür „NUR PERSONAL“) → Waschanlage (Bürsten, Düsen laufen an) → Fahrt zur Ampel mit „Bahnhof“-Schild",
-    "Auflösung: graue Hose + braune Schuhe → Brandt ist der falsche Arzt aus Zimmer 3",
-    "Neue Wendung: Brandt telefoniert mit „Frau Doktor“ – eine Minute später holt Hartmann Ben ab; Ampel springt am Ende gelb → rot",
-    "Neue Frage: A Dr. Hartmann (mitfahren zum Bahnhof) / B Der Nachricht (an der Ampel rausspringen)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Vorschau ss1, Kontaktblatt 1 Bild/s): Ampel am Ende lag umgekippt im Boden (Code-Fehler) → repariert und Auto hält weiter weg, damit sie im Bild ist; Arme der Ärztin im Auto zu hoch → gesenkt; Welt rundherum geprüft (Häuser auf beiden Straßenseiten, Querstraße)",
-    "Durchgang 2 (final 1080×1920, ss2, 77 MB): keine Schwarzbilder, ein Helligkeitssprung nur beim schnellen Schwenk auf das ankommende Auto (39,8 s); Musik 12,5 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,3 / Musik −28,8 LUFS); Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
-    "Ehrlich: 70 s, knapp unter 75 – dafür ohne Leerlauf; Brandt-Figur ist im Waschanlagen-Teil recht steif"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
-   "upload": {
-    "text": "Du fliehst aus dem Streifenwagen… und der Polizist ist der falsche Arzt aus Zimmer 3. Dann holt dich die Ärztin ab. Wem vertraust du – A oder B? 👇 Teil 3 #notfallalarm #story #gruselig #tankstelle #werdirschreibt",
-    "youtube_titel": "Der Polizist war der falsche Arzt… (Teil 3) #shorts",
-    "tiktok_titel": "Die Arztpraxis – Teil 3"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-notfall-alarm-arztpraxis-teil3.mp4",
-   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635280)"
-  },
-  {
-   "id": "2026-12-07-tier-doku-hamster",
-   "format": "Tier-Doku",
-   "ordner": "formate/tier-doku/folgen/2026-12-07-hamster",
-   "titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel",
-   "dauer": "74 s",
-   "was_neu": [
-    "v2 nach Nils-Feedback (Chat 07.12.): neuer Anfang – Hamster wird aus einem Karton ins Zimmer gelassen; Mini-Laufrad größer und sauber (Hamster ragt nicht mehr durch); Glas filtert die Farben nicht mehr (nur Glanzstreifen, in Nahaufnahmen weg) → Farben wieder knallig; 35-€-/Klopapierrollen-Gag raus, stattdessen: „Du baust ihm ein Haus mit vier Kammern und mehreren Eingängen … Das ist das Schlafhaus.“ (Satz neu eingesprochen, Hamster geht ins Haus)",
-    "Hook nach dem Kaninchen-Muster (dem viralen Video): großer Titel „Dein Hamster braucht KEIN Laufrad aus dem Zoohandel“ ab dem ersten Bild, darunter der Hamster mit krummem Rücken im Mini-Rad",
-    "Kürzer: 74 s statt 88 s (Katze) – Ø-Wiedergabe lag bisher unter 60 %",
-    "9 animierte Bauten: Laufrad aus Teilen (Ständer, Achse, Speichen, Lauffläche), Gehege (Wanne, Glaswände fahren hoch, Gitterdeckel), Einstreu in 3 Schichten, Futtersuche (Körner, Korkröhren, Heu, Papierrollen), 4-Kammer-Haus, Sandbad, Luftmatratze im Flur",
-    "Payoff als Frage wie bei der Katze: „Wie weit rennt ein Hamster in einer Nacht? Bis zu fünf Kilometer.“ mit km-Zähler"
-   ],
-   "pruefung": [
-    "v2 Durchgang 1 (Standbilder Intro, Mini-Rad, Glas, Haus): Karton-Kamera näher an den Raum, Mini-Rad-Einstellungen weiter weg, damit das Rad ganz drin ist",
-    "v2 Durchgang 2 (final 1080×1920): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge; Ton −14,1 LUFS, Peak −1,5 dBFS, Musik 14,4 dB unter Stimme, neuer Satz gleich laut wie der Rest (−23,3 vs −22,8 LUFS roh), endet 0,27 s nach „Bewohner!“, 64 MB",
-    "Durchgang 1 (Vorschau, Kontaktblatt 1 Bild/s + Flacker-Skript): Rad stand vor dem Gehege und verdeckte die 1,20-m-Einblendung → versetzt; Papierrollen verdeckten den Hamster in 3 Einstellungen → Kamera/Position geändert; Glaswände kaum sichtbar → Glas kräftiger + Kante fährt mit hoch; Hamster beim Schlafen nur von hinten → von vorne; Sandbad-Wälzen zu hektisch → ruhiger; Tunnel-Decal wirkte von oben wie ein Fleck → nach der Vorrat-Szene ausgeblendet",
-    "Durchgang 2 (Standbilder alle 1,5 s auf dem korrigierten Stand, dann final 1080×1920): Kontaktblatt ok, erste 4 Bilder gleich (Hook), 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck)",
-    "Ton: −14,1 LUFS, Peak −1,4 dBFS, Musik 14,5 dB unter Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-tier-doku-hamster.mp4",
-   "upload": {
-    "text": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹 Wir bauen ihm alles neu – und am Ende die Frage: Wie weit rennt ein Hamster in EINER Nacht? 🤯 #tierarchitekt #hamster #haustiere #animation #shorts",
-    "youtube_titel": "Dein Hamster braucht KEIN Laufrad aus dem Zoohandel 🐹",
-    "tiktok_titel": "Dein Hamster braucht KEIN Zoohandel-Laufrad 🐹",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-tier-doku-hamster.mp4"
-   },
-   "version": "v2 (07.12., im Chat)",
-   "geplant_fuer": "08.12. 18:00 · TikTok + YouTube (Metricool-Post 458099867, v2)",
-   "slot": "18:00"
-  },
-  {
-   "id": "2026-12-08-tier-doku-wellensittich",
-   "format": "Tier-Doku",
-   "ordner": "formate/tier-doku/folgen/2026-12-08-wellensittich",
-   "titel": "Halte einen Wellensittich NIEMALS allein im Käfig",
-   "dauer": "83 s",
-   "was_neu": [
-    "Erstes Video mit ZWEI Tieren: zweiter Vogel zieht ein, die beiden zwitschern (Noten), am Ende Sprechblasen „Hallo!“, „Küsschen!“, „Hübscher Vogel!“",
-    "Kaninchen-Hook-Muster: großer Titel „Halte einen Wellensittich NIEMALS allein im Käfig“ ab Bild 1; davor Einzug – Transportbox auf dem Schreibtisch geht auf, Vogel schaut raus (Nils 07.12.)",
-    "Keine Witz-Lösungen, keine Preis-Gags: 7 sachliche Bauten – zweiter Vogel, Voliere 1,90 m (Beine, Wanne, Pfosten, 4 Gitterwände, Dach), Flugzimmer (Vogel-Aufkleber an den Scheiben, Kabelkanal Stück für Stück, Landeplatz auf dem Schrank), echte Äste + Kletterbaum, Futterstation (Kolbenhirse, Gräser, Papierpäckchen), Badestelle (Schale, Wasser aus der Kanne, Salatblätter), UV-Vogellampe",
-    "Mehr Abwechslung im Bild: Schwarm am Himmel über der Straße, Freiflug durchs Zimmer, UV-Strahlen, die an der Scheibe enden",
-    "Payoff-Frage mit Zähler: „Wie viele Wörter kann ein Wellensittich lernen? Manche schaffen über hundert.“ (100+), dann Abspann"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Standbilder + Vorschau 1080×1920 ss1, Kontaktblätter je 0,5 s, Flacker-Skripte): Schwarm-Einstellung zeigte nur die Baumkrone → Schwarm an den Himmel über der Straße; Vogel in der Box war unter dem Rand → höher; Nahaufnahmen durch Gitter direkt vor der Linse → Kamera in die Voliere bzw. Frontgitter in Nahaufnahmen ausgeblendet; Verfolgerkamera beim Freiflug fuhr durch die Voliere → feste Totalen; Kabel kaum sichtbar → höher an der Wand, dicker; Wasserstrahl kam aus dem Nichts → Kanne; Wasser ragte durch die Schale → Wasserspiegel als Fläche; Sticker hatten eckige Umrisse → ohne Kontur; Glas filterte Farben → fast durchsichtig; Lampe kaum zu erkennen → größer, türkis, schräge Kamera; Vögel verdeckten sich gegenseitig → Kamera von der anderen Seite; Sprechblasen über dem Zähler → früher weg",
-    "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt 1 Bild/s ok, erste 4 Bilder = Hook, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur an bewegten Gitterstäben/Schütteln geprüft – kein echtes Flackern",
-    "Ton: −13,8 LUFS, Peak −1,5 dBFS, Musik 15,0 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 81 MB"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-tier-doku-wellensittich.mp4",
-   "upload": {
-    "text": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜 Wir bauen zwei Wellis das perfekte Zuhause – und am Ende: Wie viele Wörter kann ein Wellensittich lernen? 🤯 #tierarchitekt #wellensittich #haustiere #animation #shorts",
-    "youtube_titel": "Halte einen Wellensittich NIEMALS allein im Käfig 🦜",
-    "tiktok_titel": "Wellensittich NIEMALS allein halten 🦜",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-tier-doku-wellensittich.mp4"
-   },
-   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635031)"
-  },
-  {
-   "id": "2026-12-08-backrooms-level33-tag3",
-   "format": "Backrooms (Tage)",
-   "ordner": "formate/backrooms/folgen/2026-12-08-level33-tag3",
-   "titel": "Tag 3: Köche ohne Augen 😱 Backrooms Level 33",
-   "dauer": "58 s",
-   "slot": "10:00",
-   "was_neu": [
-    "Neuer Raum: Food-Court im EG – 16 Tische, auf jedem ein dampfendes Tablett, Küche mit Herd-Insel, Kühlraum (−18 °C), Mall-Gang mit Läden vor dem Eingang (Welt rundum geschlossen)",
-    "Neue Gefahr (nicht wie gestern): Verstecken – die Puppen kommen als Köche ohne Augen aus der Küche und riechen alles Warme",
-    "Neuer Kollege mit grünem Band („04“, anderes Team) sitzt am Tisch und isst – er bricht die Regel, bevor er sie kennt",
-    "Frage ergibt sich indirekt aus Regel + Monster: A warme Küche / B eiskalter Kühlraum; Kollege nimmt die Küche → Topf scheppert, nur sein Funkgerät rauscht noch auf den Fliesen",
-    "Mehr Handlung pro Sekunde (Nils’ Kritik an Tag 2): du kommst ab Frame 0 zügig rein, Dampf, Neon flackert, Stuhl dreht sich noch, Gabel fällt, Küchenglocke klingelt von allein, Schwingtüren schlagen auf, Köche schnüffeln an den Tabletts, Koch schnüffelt am Türspalt",
-    "Nils’ feste Sätze: „Du bist in den Backrooms gefangen. Tag 3.“ … „Kommentiere, wenn du überlebt hättest. Folge für Tag 4.“, kein Countdown",
-    "57,5 s, 59 Einstellungen (Ø 0,98 s), Untertitel diesmal auf ±0,5 Frames genau"
-   ],
-   "pruefung": [
-    "Durchgang 1 (6 Runden Standbilder + komplette 540er-Vorschau): Kochmützen schwebten hinter den Köpfen, Dampf als weiße Kugeln vor dem Visier, 3 Totalen von Säulen verdeckt, 1 Einstellung ohne Figur, Kühlraum fast schwarz, 2 Kameras in Arbeitsplatte/Regal, Kollege kam in der Küche erst nach dem Schnitt an, Untertitel 1,2 Frames zu früh → alles behoben",
-    "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter alle 0,3 s, danach fertiges MP4 1 Bild/s): Regel-Tafel und KÜHLRAUM-Schild in 8 Einstellungen angeschnitten → Kameras neu, 300 Frames neu gerendert",
-    "Automatisch: keine Schwarzbilder; Ton −14,6 LUFS, Spitze −1,9 dBFS, Musik 13,8 dB unter der Stimme (Musikspur beim Mischen gemessen), kein SFX lauter als die Stimme, erste 2 s nur Raumton; Ende 0,2 s nach dem letzten Wort; 1080×1920, 79,6 MB"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-backrooms-level33-tag3.mp4",
-   "upload": {
-    "text": "Tag 3 in Level 33 – der Food-Court 😱 Die Köche haben keine Augen … aber sie riechen alles, was warm ist. Warme Küche oder eiskalter Kühlraum – wo hättest du dich versteckt? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
-    "youtube_titel": "Tag 3: Köche ohne Augen 😱 Backrooms Level 33 #shorts",
-    "tiktok_titel": "Tag 3: Köche ohne Augen 😱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-backrooms-level33-tag3.mp4",
-    "hinweis": "FINAL-MP4 FEHLT im Uploads-Repo: Der Produktionslauf 08.12. durfte weder ins Uploads-Repo noch einen Upload-Zweig pushen (Zugriff verweigert). Vor dem Einplanen das Final neu erzeugen: cd formate/backrooms/folgen/2026-12-08-level33-tag3 && bash scripts/setup.sh && (npx http-server -p 8765 -s . &) && node scripts/render.mjs video out/frames 1080 1920 (≈50 Min.) && python3 scripts/captions.py 1080 out/cap && python3 scripts/mix.py && bash scripts/mux.sh out/frames out/cap out/final.mp4 → als videos/2026-12-08-backrooms-level33-tag3.mp4 ins Uploads-Repo. Geht das nicht: Nils Bescheid geben, nicht ohne Video einplanen."
-   },
-   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459726820, v2 – Final im Upload-Lauf neu gerendert)"
-  },
-  {
-   "id": "2026-12-07-backrooms-level33-tag2",
-   "format": "Backrooms (Tage)",
-   "ordner": "formate/backrooms/folgen/2026-12-07-level33-tag2",
-   "titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33",
-   "dauer": "50 s",
-   "was_neu": [
-    "v3 (Nils: Anfang zu langsam): Forscher kommen zügig rein statt langsam zu laufen; Ereignisse ab dem ersten Satz – eine Puppe am Gang hat den Kopf nach euch umgedreht, der Projektor flackert auf, Blau zeigt auf die Leinwand, nach der Regel schaut die Puppe plötzlich wieder nach vorn",
-    "v2 nach Nils’ Feedback (Chat 07.12.): Einstieg gesprochen „Du bist in den Backrooms gefangen. Tag 2.“ (passt zur Einblendung TAG 2)",
-    "v2: kein Countdown und kein Ticken/Herzschlag mehr bei der Frage – direkt nach „… anleuchten?“ rennt der Kollege los",
-    "v2: neues Ende „Kommentiere, wenn du überlebt hättest. Folge für Tag 3.“ – du lehnst dich im Flur gegen die zugefallene Tür",
-    "Erster Tag ohne Fahrstuhl-Intro: groß „TAG 2 / LEVEL 33“ und die gelben Forscher kommen ab Frame 0 durch die Kinotür (Test: Intro vs. direkter Einstieg)",
-    "Neuer Raum: altes Kino im OG, in jedem der 36 Sessel sitzt eine Puppe; Regel steht als Stummfilm-Zwischentitel auf der Leinwand",
-    "Neue Gefahr (nicht wie gestern): Starrer – die Puppen bewegen sich nur, wenn niemand hinsieht; dann reißt der Film und es wird dunkel",
-    "Frage ergibt sich indirekt aus der Regel: A im Dunkeln rennen / B rückwärts gehen und die Puppen anleuchten",
-    "Taschenlampen mit echtem Lichtkegel, Kollege Blau rennt – nur seine Lampe rollt den Gang hinunter (kein Gore)",
-    "Musik im Dunkeln komplett aus, nur Herzschlag/Atmen; kein lauter Effekt am Anfang (nur leiser Projektor)",
-    "49,6 s, 48 Einstellungen (Ø 1,08 s)"
-   ],
-   "pruefung": [
-    "v3: 481 Bilder des Einstiegs neu gerendert, Standbilder + Kontaktblatt geprüft, Ton unverändert gut (−14,6 LUFS, Musik 13,4 dB unter der Stimme)",
-    "v2: neue Bilder (Einstieg 2,7 s, Ende 2,6 s) als Standbilder + Kontaktblatt geprüft, Countdown sauber rausgeschnitten (kein Rest-Bild), Untertitel der neuen Sätze 3–4 Frames korrigiert, keine Schwarzbilder, −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,4 dB unter der Stimme, Ende 0,21 s nach dem letzten Wort",
-    "Durchgang 1 (Standbilder je Einstellung, 3 Runden): Figuren mit Rücken zur Kamera, Taschenlampen ausgefressen, Dunkelszenen zu schwarz, 9 Kameras in Köpfen/Sesseln, Leiste durchs Notausgang-Schild → behoben",
-    "Durchgang 2 (finale 1080er-Frames + Overlay, Kontaktblätter): 0,2 s Schwarzbild, 3 verdeckte Einstellungen, Plakette kollidiert mit Schild, A/B zu klein, Untertitel 1–2 Frames zu spät → behoben, 129 Frames neu gerendert",
-    "Automatisch: keine Schwarzbilder, Helligkeitssprünge nur an Schnitten/Filmriss; Ton −14,6 LUFS, Spitze −1,5 dBFS, Musik 13,5 dB unter der Stimme, Ende 0,03 s nach dem letzten Wort"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-backrooms-level33-tag2.mp4",
-   "upload": {
-    "text": "Tag 2 in Level 33 – das Kino 😱 Die Puppen bewegen sich nur, wenn niemand hinsieht … und dann reißt der Film. Rennen oder rückwärts mit Lampe – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“, CC BY-SA 3.0). Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven. Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
-    "youtube_titel": "Tag 2: Puppen im Kino 😱 Backrooms Level 33 #shorts",
-    "tiktok_titel": "Tag 2: Puppen im Kino 😱",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-backrooms-level33-tag2.mp4"
-   },
-   "geplant_fuer": "08.12. 19:00 · TikTok + YouTube (Metricool-Post 458099751, v3)",
-   "version": "v3 (07.12., im Chat)",
-   "slot": "19:00"
-  },
-  {
-   "id": "2026-12-07-erfindungen-staubsauger",
-   "format": "Erfindungen (ron.films)",
-   "titel": "Wir erfinden den Staubsauger nach",
-   "dauer": "62,6 s",
-   "ordner": "formate/erfindungen/Audio 12 Staubsauger",
-   "was_neu": [
-    "Alltagsgerät, das jeder in der Hand hat (Plan 07.12.): Blasebalg → Handsauger mit Taschentuch-Filter → Motor + Kissenbezug (echter Hausmeister-Trick von 1907) → beutelloser Zyklon",
-    "Hook ab Bild 1: Bretter fliegen ein, Leder legt sich rundum, erster Hammerschlag nach 1,45 s",
-    "Früher Gag bei 10 s: Staubwolke fliegt auf die Kamera zu, Bild wird kurz staubig („fliegt dir direkt ins Gesicht“) – soll die Abspringer um 8–12 s halten",
-    "Kommentar-Köder: „5127 Prototypen“ mit einer Wand aus bunten Prototyp-Bechern, die hinter dem Gerät wächst",
-    "Saugkraft-Balken als Grafik (fällt beim verstopften Beutel, voll beim Zyklon) statt Text-Einblendungen; nur dezente weiße Labels",
-    "Neuer Payoff-Ort: Wohnzimmer am Filmabend – Bodendüse saugt Chipskrümel vom Teppich, gelbe Krümel wirbeln im Becher",
-    "Kürzer: 62,6 s (Kühlschrank 63,3 s) – Voiceover ohne Pausen > 0,1 s, leicht gestrafft (atempo 1,05), Video endet 0,14 s nach dem letzten Wort"
-   ],
-   "pruefung": [
-    "Vorab: Kamera-Check 0 Funde (max. 124°/s, < 1,4 m/s), Flacker-Test A-B-A an 10 Zeitpunkten → Teppich-Unterseite auf dem Boden (Z-Fighting an der Kante) und Schlauch-Riffelung (Moiré) behoben",
-    "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1–2 Bilder/s): bei 10 s war das Bild 0,6 s komplett grau (Staubwolke zu dicht) und die Draufsicht auf die Lederklappe überstrahlt → Staub dünner, Kamera flacher, 8–16 s neu gerendert",
-    "Durchgang 2 (finales MP4): 0 Schwarzbilder, 0 Einzelbild-Ausreißer, Hook in den ersten 1–2 s, Ende 0,14 s nach dem letzten Wort; Ton gesamt −15,5 LUFS, Spitze −3,1 dBFS; musikpegel.py: Musik −27,6 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,9 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; 62,6 MB"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-07-erfindungen-staubsauger.mp4",
-   "upload": {
-    "text": "Wir erfinden den Staubsauger nach 🌪️ Vom Blasebalg über den Kissenbezug bis zum Zyklon – und warum dafür 5127 Prototypen nötig waren. Welche Erfindung als Nächstes? 👇 #staubsauger #erfindung #erfindungen #geschichte #wissen #technik #lernenmittiktok #3danimation #fyp",
-    "youtube_titel": "Wir erfinden den Staubsauger nach 🌪️ #shorts",
-    "tiktok_titel": "Wir erfinden den Staubsauger nach",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-07-erfindungen-staubsauger.mp4"
-   },
-   "geplant_fuer": "08.12. 20:00 · TikTok + YouTube (Metricool-Post 458099981)",
-   "slot": "20:00"
-  },
-  {
-   "id": "2026-12-08-erfindungen-wasserkocher",
-   "format": "Erfindungen (ron.films)",
-   "titel": "Warum macht dein Wasserkocher von selbst KLACK?",
-   "dauer": "60,4 s",
-   "ordner": "formate/erfindungen/Audio 13 Wasserkocher",
-   "slot": "10:00",
-   "was_neu": [
-    "Frage-Hook statt „Wir erfinden … nach“ (A/B-Test laut Plan): erster Satz „Warum macht dein Wasserkocher von selbst KLACK?“, Bild 1 = fertige Kanne kocht, das KLACK passiert bei 2,3 s im Makro am Schalter",
-    "Auflösung erst kurz vor Schluss: Makro in den Schalterkasten – Dampf läuft durchs Röhrchen, der Bimetall-Streifen biegt sich und drückt den Hebel hoch (52,7 s: „Genau das ist das KLACK“), danach KLACK noch mal im Payoff",
-    "Neues Gerät + neue Stufen: Topf auf Steinen mit Feuer → Tauchsieder (Kupferrohr biegt sich Stück für Stück, Heizdraht läuft von der Spule rein, glüht) → Elektro-Kanne mit Bakelit-Griff (Röntgen: Wasser kocht weg, Schlaufe glüht durch) → Bimetall-Schalter",
-    "Neuer Payoff-Ort: Schreibtisch am Winterabend (Fenster mit verschneiter Stadt, Tasse Tee)",
-    "Kürzer: 60,4 s (Staubsauger 62,6 s), Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels + Grafik-Pfeile (Kupfer dehnt sich weiter als Stahl)"
-   ],
-   "pruefung": [
-    "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (29,5 / 37,5 / 41,5 / 44 / 51,5 s) 0 Verdachtsbilder",
-    "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Kanne glühte in Stufe 3 so rotbraun, dass sie wie Kupfer aussah; schwarzer Schalterkasten spiegelte bei 41 s fast weiß → Hitze-Tönung auf ein Drittel, Kunststoff matter; 0–8 s und 32–60 s neu gerendert",
-    "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Hook + KLACK in den ersten 2,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,6 LUFS, Spitze −3,3 dBFS; musikpegel.py: Musik −27,3 LUFS, Stimme+SFX −15,8 LUFS → Abstand 11,5 dB (Regel ≥ 10 dB); keine Whooshes, Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 44,5 MB"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-erfindungen-wasserkocher.mp4",
-   "upload": {
-    "text": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 Wir erfinden ihn nach – vom Topf überm Feuer bis zum Bimetall-Schalter. Welches Gerät als Nächstes? 👇 #wasserkocher #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
-    "youtube_titel": "Warum macht dein Wasserkocher von selbst KLACK? 🫖 #shorts",
-    "tiktok_titel": "Warum macht dein Wasserkocher KLACK?",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-wasserkocher.mp4"
-   },
-   "geplant_fuer": "09.12. 10:00 · TikTok + YouTube (Metricool-Post 459635105) – vorletztes Erfindungen-Video"
-  },
-  {
-   "id": "2026-12-08-erfindungen-mikrowelle",
-   "format": "Erfindungen (ron.films)",
-   "titel": "Wir erfinden die Mikrowelle nach",
-   "dauer": "60,9 s",
-   "ordner": "formate/erfindungen/Audio 14 Mikrowelle",
-   "slot": "18:00",
-   "was_neu": [
-    "Kontrollgruppe zum Frage-Hook von Video 1: Föhn-Einstieg – erster Handgriff ab Bild 1 (Kupferblock fliegt ein, Hufeisen-Magnete werden bei 1,4 s angeschraubt), Name erst im letzten Satz",
-    "Neues Gerät + neue Stufen: Radar-Röhre (Schokoriegel schmilzt, Wasser-Teilchen zappeln und glühen) → Metallkasten (Röntgen: Strahlen prallen an den Wänden ab) → Tür mit Lochblech (Makro + Label „LOCH 1 mm · WELLE 12 cm“) → Drehteller (Motor, Rollenring, Glasteller)",
-    "Erklärt eine Alltagsfrage nebenbei: „Darum dreht sich der Teller“ – Wärmebild der Lasagne erst fleckig (heiß/eiskalt), mit Drehteller gleichmäßig; heiße Punkte als Glühpunkte im Garraum",
-    "Neuer Payoff-Ort: Büroküche in der Mittagspause (Fliesenspiegel, Kaffeemaschine, Tassen, Pflanze, Spüle, Kühlschrank), PLING bei 57,5 s mit Tür, die aufspringt",
-    "Ende 0,2 s nach dem letzten Wort; nur dezente weiße Labels; keine Whooshes"
-   ],
-   "pruefung": [
-    "Vorab: Standbilder aller Abschnitte, Kamera-Check 0 Funde, Flacker-Test A-B-A (3,5 / 13 / 24 / 33,5 / 44 / 52 / 56 s) 0 Verdachtsbilder",
-    "Durchgang 1 (Vollrender 1080×1920, Kontaktblatt 1 Bild/s): Schmelz-Moment bei 10–11 s zu nah (nur Schokofläche), Röhre bei 26 s und 37–41 s oben abgeschnitten, Bedienteil im Payoff/Heldenshot rechts angeschnitten → Kamera korrigiert, 8–16 s, 24–61 s neu gerendert",
-    "Durchgang 2 (finales MP4, Kontaktblatt 2 Bilder/s): Handgriff ab Bild 1, Magnete bei 0,6–1,3 s, keine Schwarzbilder, Mechanik in jedem Bild schlüssig; Ton gesamt −15,4 LUFS, Spitze −3,6 dBFS; musikpegel.py: Musik −27,5 LUFS, Stimme+SFX −15,7 LUFS → Abstand 11,8 dB (Regel ≥ 10 dB); Stimme ungefiltert; Ende 0,2 s nach dem letzten Wort; 64,6 MB"
-   ],
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-08-erfindungen-mikrowelle.mp4",
-   "upload": {
-    "text": "Wir erfinden die Mikrowelle nach 🍕 – vom Radar-Zufall mit dem Schokoriegel bis zum Drehteller. Wusstest du, warum der Teller sich dreht? 👇 #mikrowelle #erfindung #erfindungen #wiefunktioniertdas #technik #wissen #lernenmittiktok #3danimation #fyp",
-    "youtube_titel": "Wir erfinden die Mikrowelle nach – darum dreht sich der Teller 🍕 #shorts",
-    "tiktok_titel": "Wir erfinden die Mikrowelle nach",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-08-erfindungen-mikrowelle.mp4"
-   },
-   "geplant_fuer": "09.12. 18:00 · TikTok + YouTube (Metricool-Post 459635178) – letztes Erfindungen-Video"
-  },
-  {
-   "id": "2026-12-09-tier-doku-hund",
-   "format": "Tier-Doku",
-   "ordner": "formate/tier-doku/folgen/2026-12-09-hund",
-   "titel": "Dein Hund braucht KEINEN Garten",
-   "dauer": "86 s",
-   "was_neu": [
-    "Hund = das meistgehaltene Haustier, Hook dreht einen echten Halter-Irrtum um („braucht KEINEN Garten“) – Kaninchen-Muster, groß ab Bild 1; davor Einzug: Transportbox mit Gittertür geht auf, Beagle tapst raus",
-    "Komplett neue Welt statt umgebauter Wohnung: Altbau-Wohnung im Hochparterre mit langem Flur und Balkon zum Hinterhof, Straße mit Häuserzeilen, Bäckerei, Seitenstraßen, Park mit Kleingarten, Kanal mit Brücke, Häuser-Ring am Horizont",
-    "6 sachliche Bauten ohne Witz-Lösungen: Schnüffelteppich (Matte + 7 Reihen Stoffstreifen), Suchstrecke (10 Kartons klappen im Flur auf), Futterbrett (12 Mulden, Klappen + Schieber), Buddelkiste auf dem Balkon (100 L Sand), Höhle als Rückzugsort mit Namensschild, Gassi-Plan (3 Routen wachsen über die Stadt, Pins Mo/Di/Mi)",
-    "Mehr Orte, mehr Abwechslung: Szenen in Wohnung, Flur, Balkon, Straße, Park, am Kanal und vor der Bäckerei",
-    "Payoff-Frage mit Zähler: „Wie viele Riechzellen hat ein Hund? Bis zu dreihundert Millionen. Du hast nur fünf Millionen.“"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Standbilder + Vorschau, Kontaktblatt 1 Bild/s, Flacker-/Schwarzbild-Skripte): Hund ragte oben aus der Box → Box größer; Kamera steckte mehrmals im Hund → Mindestabstand 0,42 m + Kamerawinkel relativ zur Blickrichtung des Hundes; Straßen-Totale zeigte nur Baumkrone → höher von gegenüber; Stoffstreifen zu klobig → feiner, 7 Reihen; Höhle/Futterbrett-Einstellungen zu eng → weiter weg; Esstisch stand in der Höhlen-Ecke → umgestellt, Bild + Pflanze über die Ecke; Balkon-Einstellungen durchs Geländer → Kamera im Zimmer durch die Balkontür; Bäckerei-Front lag im Haus → nach vorne; Laterne stand im Hauseingang → versetzt",
-    "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt ok, erste 4 Bilder = Hook mit Titel, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck); Flacker-Treffer nur bei der wackelnden Box und Nahaufnahmen mit Bewegung – kein echtes Flackern. Ehrlich: die Höhlen-Ecke bleibt etwas leer, Balkon-Einstellungen eng",
-    "Ton: −14,3 LUFS, Peak −1,3 dBFS, Musik 13,9 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 74 MB"
-   ],
-   "slot": "10:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-09-tier-doku-hund.mp4",
-   "upload": {
-    "text": "Dein Hund braucht KEINEN Garten 🐶 Was ihn wirklich müde macht, ist seine Nase – wir bauen ihm Schnüffelteppich, Suchstrecke, Buddelkiste & mehr. Und am Ende: Wie viele Riechzellen hat ein Hund? 🤯 #tierarchitekt #hund #hundetipps #haustiere #animation #shorts",
-    "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
-    "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
-   }
-  }
- ]
+  ]
 }
