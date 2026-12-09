@@ -1,0 +1,176 @@
+[
+ {
+  "n": 1,
+  "titel": "Vorstellung",
+  "option": null,
+  "abstimmung_ende": [
+   "DUSCHEN",
+   "AUFRÄUMEN"
+  ],
+  "slot": "2026-12-10 10:00",
+  "metricool_id": 461410505,
+  "status": "eingeplant"
+ },
+ {
+  "n": 2,
+  "titel": "Duschen",
+  "option": "Gewinner Abstimmung 1",
+  "abstimmung_ende": [
+   "HAARE",
+   "ZÄHNE"
+  ],
+  "slot": "2026-12-10 18:00",
+  "metricool_id": 461410638,
+  "status": "eingeplant"
+ },
+ {
+  "n": 3,
+  "titel": "Aufräumen",
+  "option": "Verlierer Abstimmung 1",
+  "abstimmung_ende": [
+   "HAARE",
+   "ZÄHNE"
+  ],
+  "slot": "2026-12-11 10:00",
+  "metricool_id": 461495236,
+  "status": "eingeplant"
+ },
+ {
+  "n": 4,
+  "titel": "Gewinner aus HAARE / ZÄHNE",
+  "option": "Gewinner",
+  "abstimmung_ende": [
+   "HAUT",
+   "BRILLE"
+  ],
+  "slot": "2026-12-11 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 5,
+  "titel": "Verlierer aus HAARE / ZÄHNE",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "HAUT",
+   "BRILLE"
+  ],
+  "slot": "2026-12-12 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 6,
+  "titel": "Gewinner aus HAUT / BRILLE",
+  "option": "Gewinner",
+  "abstimmung_ende": [
+   "OUTFIT",
+   "BART & KÖRPERHAARE"
+  ],
+  "slot": "2026-12-12 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 7,
+  "titel": "Verlierer aus HAUT / BRILLE",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "OUTFIT",
+   "BART & KÖRPERHAARE"
+  ],
+  "slot": "2026-12-13 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 8,
+  "titel": "Gewinner aus OUTFIT / BART & KÖRPERHAARE",
+  "option": "Gewinner",
+  "abstimmung_ende": [
+   "ERNÄHRUNG",
+   "TRAINING"
+  ],
+  "slot": "2026-12-13 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 9,
+  "titel": "Verlierer aus OUTFIT / BART & KÖRPERHAARE",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "ERNÄHRUNG",
+   "TRAINING"
+  ],
+  "slot": "2026-12-14 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 10,
+  "titel": "Gewinner aus ERNÄHRUNG / TRAINING",
+  "option": "Gewinner",
+  "abstimmung_ende": [
+   "FÜHRERSCHEIN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-14 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 11,
+  "titel": "Verlierer aus ERNÄHRUNG / TRAINING",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "FÜHRERSCHEIN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-15 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 12,
+  "titel": "Gewinner aus FÜHRERSCHEIN / SCHLAF",
+  "option": "Gewinner",
+  "abstimmung_ende": [
+   "HALTUNG",
+   "DATE-VORBEREITUNG"
+  ],
+  "slot": "2026-12-15 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 13,
+  "titel": "Verlierer aus FÜHRERSCHEIN / SCHLAF",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "HALTUNG",
+   "DATE-VORBEREITUNG"
+  ],
+  "slot": "2026-12-16 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 14,
+  "titel": "Gewinner aus HALTUNG / DATE-VORBEREITUNG",
+  "option": "Gewinner",
+  "abstimmung_ende": null,
+  "slot": "2026-12-16 18:00",
+  "metricool_id": null,
+  "status": "offen"
+ },
+ {
+  "n": 15,
+  "titel": "Verlierer aus HALTUNG / DATE-VORBEREITUNG + Lea kommt (Finale)",
+  "option": "Verlierer",
+  "abstimmung_ende": null,
+  "slot": "2026-12-17 10:00",
+  "metricool_id": null,
+  "status": "offen"
+ }
+]

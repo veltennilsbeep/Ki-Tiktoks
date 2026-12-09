@@ -1,6 +1,72 @@
 {
  "videos": [
-  {"id": "2026-12-10-14tage-daniel-folge1", "format": "14 Tage bis sie kommt", "titel": "Daniel – Tag 1 (Vorstellung)", "dauer": "38 s", "was_neu": ["Neues Format, im Chat mit Nils gebaut", "Satz jetzt: „was er verbessert“"], "pruefung": ["Durchgang 1: Standbilder/Kontaktblatt im Chat mit Nils", "Durchgang 2: flimmer.py 0 Ausreißer, -14,0 LUFS / -1,0 dBTP, Musik 11,8 dB unter Stimme"], "slot": "10:00", "status": "eingeplant", "geplant_fuer": "2026-12-10T10:00 Europe/Berlin", "metricool_id": 461410505, "upload": {"text": "In 14 Tagen kommt Lea. Sie kennt nur sein Abifoto 😭 Duschen oder aufräumen? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp", "youtube_titel": "14 Tage bis sie kommt – Tag 1 #shorts"}},
-  {"id": "2026-12-10-14tage-daniel-folge2", "format": "14 Tage bis sie kommt", "titel": "Daniel – Tag 2 (Duschen)", "dauer": "58 s", "was_neu": ["„Verbesserung“ statt „Fix“", "Fliesenkante endet am Türrahmen", "5 Zehennägel pro Fuß"], "pruefung": ["Durchgang 1: Standbilder Tür (5 s) und Nägel geprüft", "Durchgang 2: flimmer.py 0 Ausreißer, -14,0 LUFS / -1,0 dBTP, Musik 11,9 dB unter Stimme"], "slot": "18:00", "status": "eingeplant", "geplant_fuer": "2026-12-10T18:00 Europe/Berlin", "metricool_id": 461410638, "upload": {"text": "Ihr habt gewählt: Daniel duscht. Zum ersten Mal seit Wochen 🚿 Haare oder Zähne? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp", "youtube_titel": "14 Tage bis sie kommt – Tag 2 #shorts"}}
+  {
+   "id": "2026-12-10-14tage-daniel-folge1",
+   "format": "14 Tage bis sie kommt",
+   "titel": "Daniel – Tag 1 (Vorstellung)",
+   "dauer": "38 s",
+   "was_neu": [
+    "Neues Format, im Chat mit Nils gebaut",
+    "Satz jetzt: „was er verbessert“"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder/Kontaktblatt im Chat mit Nils",
+    "Durchgang 2: flimmer.py 0 Ausreißer, -14,0 LUFS / -1,0 dBTP, Musik 11,8 dB unter Stimme"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-10T10:00 Europe/Berlin",
+   "metricool_id": 461410505,
+   "upload": {
+    "text": "In 14 Tagen kommt Lea. Sie kennt nur sein Abifoto 😭 Duschen oder aufräumen? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 1 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-10-14tage-daniel-folge2",
+   "format": "14 Tage bis sie kommt",
+   "titel": "Daniel – Tag 2 (Duschen)",
+   "dauer": "58 s",
+   "was_neu": [
+    "„Verbesserung“ statt „Fix“",
+    "Fliesenkante endet am Türrahmen",
+    "5 Zehennägel pro Fuß"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder Tür (5 s) und Nägel geprüft",
+    "Durchgang 2: flimmer.py 0 Ausreißer, -14,0 LUFS / -1,0 dBTP, Musik 11,9 dB unter Stimme"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-10T18:00 Europe/Berlin",
+   "metricool_id": 461410638,
+   "upload": {
+    "text": "Ihr habt gewählt: Daniel duscht. Zum ersten Mal seit Wochen 🚿 Haare oder Zähne? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 2 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-11-14tage-daniel-folge3",
+   "format": "14 Tage bis sie kommt",
+   "titel": "Daniel – Tag 3 (Aufräumen)",
+   "dauer": "54 s",
+   "was_neu": [
+    "Neuer Hook mit Tag-1-Daniel + altem Zimmer",
+    "Kommentar-Karte lena.xo",
+    "Abstimmung wie Folge 2: Haare oder Zähne"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder aller Einstellungen",
+    "Durchgang 2: Kontaktblatt 1 Bild/s, flimmer.py 0 Ausreißer, -14,0 LUFS / -0,9 dBTP, Musik 11,7 dB unter Stimme"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-11T10:00 Europe/Berlin",
+   "metricool_id": 461495236,
+   "upload": {
+    "text": "Ihr habt kommentiert: Zimmer aufräumen 🧹 Die Kakerlake ist jetzt obdachlos. Haare oder Zähne? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 3 #shorts"
+   }
+  }
  ]
 }

@@ -27,18 +27,26 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - **Länge:** ~1 Minute, möglichst schnell gesprochen wie Folge 1 (Tempo 1,08, kurze Pausen) – dafür genug Inhalt einplanen.
 - **Füße barfuß:** fünf Zehennägel pro Fuß.
 
-## Abstimmungs-System + Staffelplan (Nils, 09.12. 21:53 – gilt, ersetzt die Abstimmungen im Doc)
-- **7 Abstimmungen, 14 Verbesserungs-Folgen.** Nach jeder Abstimmung kommt zuerst die Folge mit der Gewinner-Option, danach die mit der Verlierer-Option. **Beide Folgen eines Paars enden mit derselben neuen Abstimmung.** Dann wieder Gewinner → Verlierer usw.
-- Alle 14 Optionen sind echte, sinnvolle Verbesserungen (keine Varianten derselben Sache wie „Wachs oder Rasierer“). Am Ende sieht Daniel wirklich gut aus.
-- **Intro jeder Folge:** zuerst der Anfangsstand (Daniel Tag 1, ungepflegt, Fliegen, Stink-Linien, altes unaufgeräumtes Zimmer, „TAG 1“), dann direkt die aktuelle Version.
-- Folge n = Tag n, „Lea kommt in (15 − n) Tagen“. Folge 1 ist die Vorstellung ohne Verbesserung, daher **15 Folgen**: Folge 15 = letzte Verbesserung + Lea kommt (Finale, keine Abstimmung). *(Vorschlag, von Nils noch zu bestätigen)*
+## Abstimmungs-System + Staffelplan (Nils, 09.12. abends – gilt)
+- **7 Abstimmungen, 14 Verbesserungs-Folgen + Folge 1 (Vorstellung) = 15 Folgen** (Nils: „stabiler Plan“). Folge n = Tag n, „Lea kommt in (15 − n) Tagen“. Folge 15 = letzte Verbesserung + Lea kommt, keine Abstimmung.
+- Nach jeder Abstimmung zuerst die Folge mit der Gewinner-Option, danach die mit der Verlierer-Option. **Beide Folgen eines Paars enden mit derselben neuen Abstimmung.**
+- Alle Optionen sind echte, sinnvolle Verbesserungen (keine Varianten derselben Sache wie „Wachs oder Rasierer“). Am Ende sieht Daniel wirklich gut aus.
+- **Cartoon-Sketch, nicht realistisch:** Ergebnisse dürfen über Nacht kommen.
+- **Intro jeder Folge:** zuerst der Anfangsstand (Daniel Tag 1, Fliegen, Stink-Linien, altes vermülltes Zimmer, Badge „TAG 1“), dann direkt die aktuelle Version. Danach „Ihr habt kommentiert: …“ + Kommentar-Karte (fiktiver Name, Likes) – in der Verlierer-Folge z. B. „Und jetzt das, was knapp verloren hat: …“.
 
-| Abstimmung (am Ende von) | Option A | Option B | Folgen (Gewinner, Verlierer) | Regler danach |
+| Abstimmung (am Ende von) | Option A | Option B | Folgen | Regler |
 |---|---|---|---|---|
-| 1 (F1) | Duschen (+ Wäsche, Nägel) ✔ | Aufräumen (Rollladen, Müll, Bett) ✔ | F2, F3 | 12 → 22 |
-| 2 (F2 + F3) | Haare (Friseur, Mittelscheitel, Monobraue) | Zähne (Zahnarzt, Bleaching, Zahnseide-Schock) | F4, F5 | 28 → 34 |
-| 3 (F4 + F5) | Training (Gym, abnehmen – Bauch/Doppelkinn schrumpfen danach in jeder Folge sichtbar weiter) | Haut (Pickel, Hautarzt, Skincare, Augenringe-Patches) | F6, F7 | 40 → 46 |
-| 4 (F6 + F7) | Outfit (Gameshirt weg, Shopping, Hemd, Sneaker) | Brille (neue Brille oder Kontaktlinsen, Optiker) | F8, F9 | 53 → 60 |
-| 5 (F8 + F9) | Bart & Körperhaare (Bart trimmen, Rücken, Bauch) | Schlaf (Gaming-Entzug, Schlafrhythmus, Augenringe weg) | F10, F11 | 66 → 72 |
-| 6 (F10 + F11) | Führerschein (Crashkurs, um Lea abzuholen) | Ernährung (Energy-Entzug, kochen lernen) | F12, F13 | 78 → 84 |
-| 7 (F12 + F13) | Haltung & Selbstbewusstsein (Buckel, Physio, Reden üben) | Date-Vorbereitung (Parfum, Blumen, Restaurant, Gesprächsthemen) | F14, F15 (+ Lea kommt) | 90 → 97 |
+| 1 (F1) | Duschen ✔ | Aufräumen ✔ | F2, F3 | 0 → 12 → 22 |
+| 2 (F2 + F3) | Haare (Friseur, Mittelscheitel, Monobraue weg) | Zähne (Zahnarzt, Bleaching, Zahnseide-Schock) | F4, F5 | 28, 34 |
+| 3 (F4 + F5) | Haut (Pickel, Hautarzt, Skincare-Routine) | Brille (Optiker, neue Brille/Kontaktlinsen) | F6, F7 | 40, 46 |
+| 4 (F6 + F7) | Outfit (Gameshirt weg, Shopping, Hemd, Sneaker) | Bart & Körperhaare (trimmen, Rücken, Bauch) | F8, F9 | 52, 58 |
+| 5 (F8 + F9) | Ernährung (keine Energys mehr, Umstellung → über Nacht richtig dünn; Klamotten plötzlich zu groß) | Training (Hanteln; Gag: Laufband vor den PC gestellt, moderiert weiter Discord → muskulös) | F10, F11 | 66, 74 |
+| 6 (F10 + F11) | Führerschein (Crashkurs, um Lea abzuholen) | Schlaf (Gaming-Entzug, Augenringe weg) | F12, F13 | 80, 86 |
+| 7 (F12 + F13) | Haltung & Selbstbewusstsein (Buckel weg, Reden üben) | Date-Vorbereitung (Parfum, Blumen, Restaurant) | F14, F15 (+ Lea kommt) | 92, 97 |
+
+- Ernährung/Training: Kommt Ernährung zuerst → erst dünn, dann dünn + muskulös. Kommt Training zuerst → erst dick + muskulös, dann lean + muskulös.
+
+## Posting-Takt + Produktion (Nils, 09.12. 22:06 – ab 10.12.)
+- Eingeplant: F1 10.12. 10:00, F2 10.12. 18:00, F3 11.12. 10:00 (Metricool 461410505, 461410638, 461495236).
+- Danach jeden Tag 2 Folgen, fortlaufend: **F4 11.12. 18:00, F5 12.12. 10:00, F6 12.12. 18:00, …, F15 16.12. 10:00.** Gewinner-Folgen (gerade Nummer) laufen um 18:00, Verlierer-Folgen (ungerade) am nächsten Tag um 10:00.
+- **Jeden Morgen produzieren zwei Läufe** (siehe `PRODUKTION.md`): Lauf A macht die Gewinner-Folge für **heute 18:00** (Abstimmung kurz vorher auswerten), Lauf B die Verlierer-Folge desselben Paars für **morgen 10:00**. Beide planen ihr Video selbst über Metricool ein (der 18-Uhr-Upload-Lauf fasst 14 Tage nicht an).
