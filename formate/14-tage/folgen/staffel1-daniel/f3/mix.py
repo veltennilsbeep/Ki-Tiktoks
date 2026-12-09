@@ -50,8 +50,7 @@ q('platte_kratzer.mp3', S(28) - 0.05, 0.25)
 q('insekt_rennt.mp3', S(29), 0.3, trim=(0.0, 1.4)); q('pop_klick.mp3', W('zuhause'), 0.28)
 q('pop_klick.mp3', S(30) + 0.1, 0.28)
 q('pop_cluster.mp3', S(31) + 0.4, 0.18)
-q('pop_klick.mp3', S(35) + 0.1, 0.28)
-q('uebergang_swoosh.mp3', S(36) - 0.15, 0.28, length=1.3); q('pop_cluster.mp3', S(36) + 0.1, 0.22)
+q('uebergang_swoosh.mp3', S(35) - 0.15, 0.28, length=1.3); q('pop_cluster.mp3', S(35) + 0.1, 0.22)
 
 # Musik: animal_crossing_6am (Nils 09.12.), ab Videostart
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]

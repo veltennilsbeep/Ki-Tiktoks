@@ -1,0 +1,1083 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.077,
+"end": 1.029,
+"words": [
+{
+"w": "Das",
+"start": 0.077,
+"end": 0.307
+},
+{
+"w": "ist",
+"start": 0.307,
+"end": 0.5
+},
+{
+"w": "Daniel.",
+"start": 0.5,
+"end": 1.029
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 1.085,
+"end": 3.92,
+"words": [
+{
+"w": "Er",
+"start": 1.085,
+"end": 1.311
+},
+{
+"w": "stinkt,",
+"start": 1.311,
+"end": 1.726
+},
+{
+"w": "er",
+"start": 1.726,
+"end": 1.899
+},
+{
+"w": "hat",
+"start": 1.899,
+"end": 2.091
+},
+{
+"w": "Fliegen,",
+"start": 2.091,
+"end": 2.625
+},
+{
+"w": "und",
+"start": 2.625,
+"end": 2.872
+},
+{
+"w": "er",
+"start": 2.872,
+"end": 3.065
+},
+{
+"w": "hat",
+"start": 3.065,
+"end": 3.238
+},
+{
+"w": "ein",
+"start": 3.238,
+"end": 3.412
+},
+{
+"w": "Problem:",
+"start": 3.412,
+"end": 3.92
+}
+]
+},
+{
+"text": "In zwölf Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.955,
+"end": 6.298,
+"words": [
+{
+"w": "In",
+"start": 3.955,
+"end": 4.146
+},
+{
+"w": "zwölf",
+"start": 4.146,
+"end": 4.392
+},
+{
+"w": "Tagen",
+"start": 4.392,
+"end": 4.772
+},
+{
+"w": "kommt",
+"start": 4.772,
+"end": 4.963
+},
+{
+"w": "seine",
+"start": 4.963,
+"end": 5.306
+},
+{
+"w": "Discord-Freundin",
+"start": 5.306,
+"end": 6.011
+},
+{
+"w": "Lea.",
+"start": 6.011,
+"end": 6.298
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.354,
+"end": 8.092,
+"words": [
+{
+"w": "Sie",
+"start": 6.354,
+"end": 6.527
+},
+{
+"w": "weiß",
+"start": 6.527,
+"end": 6.772
+},
+{
+"w": "nicht,",
+"start": 6.772,
+"end": 6.979
+},
+{
+"w": "wie",
+"start": 6.979,
+"end": 7.15
+},
+{
+"w": "er",
+"start": 7.15,
+"end": 7.308
+},
+{
+"w": "wirklich",
+"start": 7.308,
+"end": 7.662
+},
+{
+"w": "aussieht.",
+"start": 7.662,
+"end": 8.092
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.147,
+"end": 9.527,
+"words": [
+{
+"w": "Und",
+"start": 8.147,
+"end": 8.371
+},
+{
+"w": "ihr",
+"start": 8.371,
+"end": 8.671
+},
+{
+"w": "müsst",
+"start": 8.671,
+"end": 8.854
+},
+{
+"w": "ihm",
+"start": 8.854,
+"end": 9.043
+},
+{
+"w": "helfen.",
+"start": 9.043,
+"end": 9.527
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 9.557,
+"end": 10.574,
+"words": [
+{
+"w": "Ihr",
+"start": 9.557,
+"end": 9.741
+},
+{
+"w": "habt",
+"start": 9.741,
+"end": 9.935
+},
+{
+"w": "kommentiert:",
+"start": 9.935,
+"end": 10.574
+}
+]
+},
+{
+"text": "Zimmer aufräumen.",
+"start": 10.604,
+"end": 11.482,
+"words": [
+{
+"w": "Zimmer",
+"start": 10.604,
+"end": 10.952
+},
+{
+"w": "aufräumen.",
+"start": 10.952,
+"end": 11.482
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 11.512,
+"end": 12.207,
+"words": [
+{
+"w": "Also",
+"start": 11.512,
+"end": 11.886
+},
+{
+"w": "gut.",
+"start": 11.886,
+"end": 12.207
+}
+]
+},
+{
+"text": "Das Zimmer hat folgende Schäden:",
+"start": 12.237,
+"end": 13.732,
+"words": [
+{
+"w": "Das",
+"start": 12.237,
+"end": 12.422
+},
+{
+"w": "Zimmer",
+"start": 12.422,
+"end": 12.736
+},
+{
+"w": "hat",
+"start": 12.736,
+"end": 12.931
+},
+{
+"w": "folgende",
+"start": 12.931,
+"end": 13.365
+},
+{
+"w": "Schäden:",
+"start": 13.365,
+"end": 13.732
+}
+]
+},
+{
+"text": "Zweihundertzwölf Pfandflaschen.",
+"start": 13.762,
+"end": 15.275,
+"words": [
+{
+"w": "Zweihundertzwölf",
+"start": 13.762,
+"end": 14.611
+},
+{
+"w": "Pfandflaschen.",
+"start": 14.611,
+"end": 15.275
+}
+]
+},
+{
+"text": "Sechs Pizzakartons.",
+"start": 15.275,
+"end": 16.566,
+"words": [
+{
+"w": "Sechs",
+"start": 15.275,
+"end": 15.571
+},
+{
+"w": "Pizzakartons.",
+"start": 15.571,
+"end": 16.566
+}
+]
+},
+{
+"text": "Schimmel hinterm Bett.",
+"start": 16.596,
+"end": 17.605,
+"words": [
+{
+"w": "Schimmel",
+"start": 16.596,
+"end": 17.024
+},
+{
+"w": "hinterm",
+"start": 17.024,
+"end": 17.355
+},
+{
+"w": "Bett.",
+"start": 17.355,
+"end": 17.605
+}
+]
+},
+{
+"text": "Und ein Rollladen, der seit zweitausendzweiundzwanzig unten ist.",
+"start": 17.66,
+"end": 20.742,
+"words": [
+{
+"w": "Und",
+"start": 17.66,
+"end": 17.871
+},
+{
+"w": "ein",
+"start": 17.871,
+"end": 18.041
+},
+{
+"w": "Rollladen,",
+"start": 18.041,
+"end": 18.571
+},
+{
+"w": "der",
+"start": 18.571,
+"end": 18.723
+},
+{
+"w": "seit",
+"start": 18.723,
+"end": 18.93
+},
+{
+"w": "zweitausendzweiundzwanzig",
+"start": 18.93,
+"end": 20.137
+},
+{
+"w": "unten",
+"start": 20.137,
+"end": 20.478
+},
+{
+"w": "ist.",
+"start": 20.478,
+"end": 20.742
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 20.772,
+"end": 21.939,
+"words": [
+{
+"w": "Verbesserung",
+"start": 20.772,
+"end": 21.354
+},
+{
+"w": "Nummer",
+"start": 21.354,
+"end": 21.632
+},
+{
+"w": "eins:",
+"start": 21.632,
+"end": 21.939
+}
+]
+},
+{
+"text": "Rollladen hoch.",
+"start": 21.969,
+"end": 22.781,
+"words": [
+{
+"w": "Rollladen",
+"start": 21.969,
+"end": 22.52
+},
+{
+"w": "hoch.",
+"start": 22.52,
+"end": 22.781
+}
+]
+},
+{
+"text": "Zum ersten Mal seit drei Jahren sieht Daniel die Sonne.",
+"start": 22.811,
+"end": 25.386,
+"words": [
+{
+"w": "Zum",
+"start": 22.811,
+"end": 23.039
+},
+{
+"w": "ersten",
+"start": 23.039,
+"end": 23.371
+},
+{
+"w": "Mal",
+"start": 23.371,
+"end": 23.574
+},
+{
+"w": "seit",
+"start": 23.574,
+"end": 23.777
+},
+{
+"w": "drei",
+"start": 23.777,
+"end": 23.98
+},
+{
+"w": "Jahren",
+"start": 23.98,
+"end": 24.35
+},
+{
+"w": "sieht",
+"start": 24.35,
+"end": 24.59
+},
+{
+"w": "Daniel",
+"start": 24.59,
+"end": 24.885
+},
+{
+"w": "die",
+"start": 24.885,
+"end": 25.032
+},
+{
+"w": "Sonne.",
+"start": 25.032,
+"end": 25.386
+}
+]
+},
+{
+"text": "Er zischt wie ein Vampir.",
+"start": 25.442,
+"end": 26.921,
+"words": [
+{
+"w": "Er",
+"start": 25.442,
+"end": 25.681
+},
+{
+"w": "zischt",
+"start": 25.681,
+"end": 25.99
+},
+{
+"w": "wie",
+"start": 25.99,
+"end": 26.169
+},
+{
+"w": "ein",
+"start": 26.169,
+"end": 26.347
+},
+{
+"w": "Vampir.",
+"start": 26.347,
+"end": 26.921
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 26.96,
+"end": 28.132,
+"words": [
+{
+"w": "Verbesserung",
+"start": 26.96,
+"end": 27.535
+},
+{
+"w": "Nummer",
+"start": 27.535,
+"end": 27.85
+},
+{
+"w": "zwei:",
+"start": 27.85,
+"end": 28.132
+}
+]
+},
+{
+"text": "Müll raus.",
+"start": 28.171,
+"end": 28.859,
+"words": [
+{
+"w": "Müll",
+"start": 28.171,
+"end": 28.472
+},
+{
+"w": "raus.",
+"start": 28.472,
+"end": 28.859
+}
+]
+},
+{
+"text": "Neun Müllsäcke.",
+"start": 28.889,
+"end": 29.92,
+"words": [
+{
+"w": "Neun",
+"start": 28.889,
+"end": 29.241
+},
+{
+"w": "Müllsäcke.",
+"start": 29.241,
+"end": 29.92
+}
+]
+},
+{
+"text": "Unter dem Bett findet er drei Teller von Mama und eine Socke von zweitausendneunzehn.",
+"start": 29.971,
+"end": 33.907,
+"words": [
+{
+"w": "Unter",
+"start": 29.971,
+"end": 30.258
+},
+{
+"w": "dem",
+"start": 30.258,
+"end": 30.395
+},
+{
+"w": "Bett",
+"start": 30.395,
+"end": 30.607
+},
+{
+"w": "findet",
+"start": 30.607,
+"end": 30.919
+},
+{
+"w": "er",
+"start": 30.919,
+"end": 31.075
+},
+{
+"w": "drei",
+"start": 31.075,
+"end": 31.268
+},
+{
+"w": "Teller",
+"start": 31.268,
+"end": 31.58
+},
+{
+"w": "von",
+"start": 31.58,
+"end": 31.718
+},
+{
+"w": "Mama",
+"start": 31.718,
+"end": 32.086
+},
+{
+"w": "und",
+"start": 32.086,
+"end": 32.266
+},
+{
+"w": "eine",
+"start": 32.266,
+"end": 32.517
+},
+{
+"w": "Socke",
+"start": 32.517,
+"end": 32.866
+},
+{
+"w": "von",
+"start": 32.866,
+"end": 33.004
+},
+{
+"w": "zweitausendneunzehn.",
+"start": 33.004,
+"end": 33.907
+}
+]
+},
+{
+"text": "Die Pfandflaschen bringen dreiundfünfzig Euro.",
+"start": 33.963,
+"end": 36.039,
+"words": [
+{
+"w": "Die",
+"start": 33.963,
+"end": 34.116
+},
+{
+"w": "Pfandflaschen",
+"start": 34.116,
+"end": 34.714
+},
+{
+"w": "bringen",
+"start": 34.714,
+"end": 35.032
+},
+{
+"w": "dreiundfünfzig",
+"start": 35.032,
+"end": 35.667
+},
+{
+"w": "Euro.",
+"start": 35.667,
+"end": 36.039
+}
+]
+},
+{
+"text": "Davon kauft Daniel:",
+"start": 36.095,
+"end": 37.152,
+"words": [
+{
+"w": "Davon",
+"start": 36.095,
+"end": 36.475
+},
+{
+"w": "kauft",
+"start": 36.475,
+"end": 36.71
+},
+{
+"w": "Daniel:",
+"start": 36.71,
+"end": 37.152
+}
+]
+},
+{
+"text": "Energy.",
+"start": 37.207,
+"end": 37.711,
+"words": [
+{
+"w": "Energy.",
+"start": 37.207,
+"end": 37.711
+}
+]
+},
+{
+"text": "Natürlich.",
+"start": 37.895,
+"end": 38.447,
+"words": [
+{
+"w": "Natürlich.",
+"start": 37.895,
+"end": 38.447
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 38.549,
+"end": 39.697,
+"words": [
+{
+"w": "Verbesserung",
+"start": 38.549,
+"end": 39.128
+},
+{
+"w": "Nummer",
+"start": 39.128,
+"end": 39.403
+},
+{
+"w": "drei:",
+"start": 39.403,
+"end": 39.697
+}
+]
+},
+{
+"text": "Schimmel weg und Bett neu bezogen.",
+"start": 39.727,
+"end": 41.469,
+"words": [
+{
+"w": "Schimmel",
+"start": 39.727,
+"end": 40.106
+},
+{
+"w": "weg",
+"start": 40.106,
+"end": 40.357
+},
+{
+"w": "und",
+"start": 40.357,
+"end": 40.565
+},
+{
+"w": "Bett",
+"start": 40.565,
+"end": 40.754
+},
+{
+"w": "neu",
+"start": 40.754,
+"end": 40.962
+},
+{
+"w": "bezogen.",
+"start": 40.962,
+"end": 41.469
+}
+]
+},
+{
+"text": "Die alte Bettwäsche steht von allein.",
+"start": 41.525,
+"end": 43.073,
+"words": [
+{
+"w": "Die",
+"start": 41.525,
+"end": 41.702
+},
+{
+"w": "alte",
+"start": 41.702,
+"end": 41.95
+},
+{
+"w": "Bettwäsche",
+"start": 41.95,
+"end": 42.404
+},
+{
+"w": "steht",
+"start": 42.404,
+"end": 42.593
+},
+{
+"w": "von",
+"start": 42.593,
+"end": 42.763
+},
+{
+"w": "allein.",
+"start": 42.763,
+"end": 43.073
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 43.111,
+"end": 43.649,
+"words": [
+{
+"w": "Aber",
+"start": 43.111,
+"end": 43.419
+},
+{
+"w": "dann:",
+"start": 43.419,
+"end": 43.649
+}
+]
+},
+{
+"text": "Die Kakerlake hat kein Zuhause mehr.",
+"start": 43.725,
+"end": 45.578,
+"words": [
+{
+"w": "Die",
+"start": 43.725,
+"end": 43.894
+},
+{
+"w": "Kakerlake",
+"start": 43.894,
+"end": 44.539
+},
+{
+"w": "hat",
+"start": 44.539,
+"end": 44.695
+},
+{
+"w": "kein",
+"start": 44.695,
+"end": 44.887
+},
+{
+"w": "Zuhause",
+"start": 44.887,
+"end": 45.339
+},
+{
+"w": "mehr.",
+"start": 45.339,
+"end": 45.578
+}
+]
+},
+{
+"text": "Sie zieht jetzt in sein Bett.",
+"start": 45.608,
+"end": 46.913,
+"words": [
+{
+"w": "Sie",
+"start": 45.608,
+"end": 45.817
+},
+{
+"w": "zieht",
+"start": 45.817,
+"end": 46.037
+},
+{
+"w": "jetzt",
+"start": 46.037,
+"end": 46.257
+},
+{
+"w": "in",
+"start": 46.257,
+"end": 46.458
+},
+{
+"w": "sein",
+"start": 46.458,
+"end": 46.659
+},
+{
+"w": "Bett.",
+"start": 46.659,
+"end": 46.913
+}
+]
+},
+{
+"text": "Stand nach Tag drei:",
+"start": 46.943,
+"end": 48.061,
+"words": [
+{
+"w": "Stand",
+"start": 46.943,
+"end": 47.245
+},
+{
+"w": "nach",
+"start": 47.245,
+"end": 47.533
+},
+{
+"w": "Tag",
+"start": 47.533,
+"end": 47.746
+},
+{
+"w": "drei:",
+"start": 47.746,
+"end": 48.061
+}
+]
+},
+{
+"text": "Das Zimmer ist sauber.",
+"start": 48.116,
+"end": 49.162,
+"words": [
+{
+"w": "Das",
+"start": 48.116,
+"end": 48.278
+},
+{
+"w": "Zimmer",
+"start": 48.278,
+"end": 48.601
+},
+{
+"w": "ist",
+"start": 48.601,
+"end": 48.799
+},
+{
+"w": "sauber.",
+"start": 48.799,
+"end": 49.162
+}
+]
+},
+{
+"text": "Daniel noch nicht ganz.",
+"start": 49.217,
+"end": 50.398,
+"words": [
+{
+"w": "Daniel",
+"start": 49.217,
+"end": 49.687
+},
+{
+"w": "noch",
+"start": 49.687,
+"end": 49.904
+},
+{
+"w": "nicht",
+"start": 49.904,
+"end": 50.109
+},
+{
+"w": "ganz.",
+"start": 50.109,
+"end": 50.398
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 50.428,
+"end": 51.283,
+"words": [
+{
+"w": "Und",
+"start": 50.428,
+"end": 50.682
+},
+{
+"w": "jetzt",
+"start": 50.682,
+"end": 50.972
+},
+{
+"w": "ihr:",
+"start": 50.972,
+"end": 51.283
+}
+]
+},
+{
+"text": "Seine Rückenhaare.",
+"start": 51.313,
+"end": 52.269,
+"words": [
+{
+"w": "Seine",
+"start": 51.313,
+"end": 51.623
+},
+{
+"w": "Rückenhaare.",
+"start": 51.623,
+"end": 52.269
+}
+]
+},
+{
+"text": "Wachs oder Rasierer?",
+"start": 52.324,
+"end": 53.557,
+"words": [
+{
+"w": "Wachs",
+"start": 52.324,
+"end": 52.685
+},
+{
+"w": "oder",
+"start": 52.685,
+"end": 52.965
+},
+{
+"w": "Rasierer?",
+"start": 52.965,
+"end": 53.557
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 53.61,
+"end": 54.729,
+"words": [
+{
+"w": "Kommentiert",
+"start": 53.61,
+"end": 54.216
+},
+{
+"w": "ein",
+"start": 54.216,
+"end": 54.439
+},
+{
+"w": "Wort.",
+"start": 54.439,
+"end": 54.729
+}
+]
+}
+],
+"duration": 54.98
+}

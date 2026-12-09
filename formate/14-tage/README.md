@@ -26,3 +26,19 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - **Wortwahl:** „Verbesserung“ statt „Fix“ („Verbesserung Nummer eins: erledigt“).
 - **Länge:** ~1 Minute, möglichst schnell gesprochen wie Folge 1 (Tempo 1,08, kurze Pausen) – dafür genug Inhalt einplanen.
 - **Füße barfuß:** fünf Zehennägel pro Fuß.
+
+## Abstimmungs-System + Staffelplan (Nils, 09.12. 21:53 – gilt, ersetzt die Abstimmungen im Doc)
+- **7 Abstimmungen, 14 Verbesserungs-Folgen.** Nach jeder Abstimmung kommt zuerst die Folge mit der Gewinner-Option, danach die mit der Verlierer-Option. **Beide Folgen eines Paars enden mit derselben neuen Abstimmung.** Dann wieder Gewinner → Verlierer usw.
+- Alle 14 Optionen sind echte, sinnvolle Verbesserungen (keine Varianten derselben Sache wie „Wachs oder Rasierer“). Am Ende sieht Daniel wirklich gut aus.
+- **Intro jeder Folge:** zuerst der Anfangsstand (Daniel Tag 1, ungepflegt, Fliegen, Stink-Linien, altes unaufgeräumtes Zimmer, „TAG 1“), dann direkt die aktuelle Version.
+- Folge n = Tag n, „Lea kommt in (15 − n) Tagen“. Folge 1 ist die Vorstellung ohne Verbesserung, daher **15 Folgen**: Folge 15 = letzte Verbesserung + Lea kommt (Finale, keine Abstimmung). *(Vorschlag, von Nils noch zu bestätigen)*
+
+| Abstimmung (am Ende von) | Option A | Option B | Folgen (Gewinner, Verlierer) | Regler danach |
+|---|---|---|---|---|
+| 1 (F1) | Duschen (+ Wäsche, Nägel) ✔ | Aufräumen (Rollladen, Müll, Bett) ✔ | F2, F3 | 12 → 22 |
+| 2 (F2 + F3) | Haare (Friseur, Mittelscheitel, Monobraue) | Zähne (Zahnarzt, Bleaching, Zahnseide-Schock) | F4, F5 | 28 → 34 |
+| 3 (F4 + F5) | Training (Gym, abnehmen – Bauch/Doppelkinn schrumpfen danach in jeder Folge sichtbar weiter) | Haut (Pickel, Hautarzt, Skincare, Augenringe-Patches) | F6, F7 | 40 → 46 |
+| 4 (F6 + F7) | Outfit (Gameshirt weg, Shopping, Hemd, Sneaker) | Brille (neue Brille oder Kontaktlinsen, Optiker) | F8, F9 | 53 → 60 |
+| 5 (F8 + F9) | Bart & Körperhaare (Bart trimmen, Rücken, Bauch) | Schlaf (Gaming-Entzug, Schlafrhythmus, Augenringe weg) | F10, F11 | 66 → 72 |
+| 6 (F10 + F11) | Führerschein (Crashkurs, um Lea abzuholen) | Ernährung (Energy-Entzug, kochen lernen) | F12, F13 | 78 → 84 |
+| 7 (F12 + F13) | Haltung & Selbstbewusstsein (Buckel, Physio, Reden üben) | Date-Vorbereitung (Parfum, Blumen, Restaurant, Gesprächsthemen) | F14, F15 (+ Lea kommt) | 90 → 97 |

@@ -1018,66 +1018,49 @@
 ]
 },
 {
-"text": "Seine Rückenhaare.",
+"text": "Haare oder Zähne?",
 "start": 51.313,
-"end": 52.269,
+"end": 52.55,
 "words": [
 {
-"w": "Seine",
+"w": "Haare",
 "start": 51.313,
-"end": 51.623
-},
-{
-"w": "Rückenhaare.",
-"start": 51.623,
-"end": 52.269
-}
-]
-},
-{
-"text": "Wachs oder Rasierer?",
-"start": 52.324,
-"end": 53.557,
-"words": [
-{
-"w": "Wachs",
-"start": 52.324,
-"end": 52.685
+"end": 51.805
 },
 {
 "w": "oder",
-"start": 52.685,
-"end": 52.965
+"start": 51.805,
+"end": 52.132
 },
 {
-"w": "Rasierer?",
-"start": 52.965,
-"end": 53.557
+"w": "Zähne?",
+"start": 52.132,
+"end": 52.55
 }
 ]
 },
 {
 "text": "Kommentiert ein Wort.",
-"start": 53.61,
-"end": 54.729,
+"start": 52.613,
+"end": 53.732,
 "words": [
 {
 "w": "Kommentiert",
-"start": 53.61,
-"end": 54.216
+"start": 52.613,
+"end": 53.219
 },
 {
 "w": "ein",
-"start": 54.216,
-"end": 54.439
+"start": 53.219,
+"end": 53.442
 },
 {
 "w": "Wort.",
-"start": 54.439,
-"end": 54.729
+"start": 53.442,
+"end": 53.732
 }
 ]
 }
 ],
-"duration": 54.98
+"duration": 53.982
 }

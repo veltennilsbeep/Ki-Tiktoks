@@ -49,7 +49,7 @@ const oldSheet = new THREE.Mesh(new THREE.BoxGeometry(0.85, 1.25, 0.06), Z.A.bla
 const puffs = new THREE.Group(); E.scene.add(puffs); const pm = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.7, roughness: 1, depthWrite: false }); for (let i = 0; i < 14; i++) { const p = sphere(0.05, pm, 0, 0, 0, 10); p.userData.o = [Math.cos(i * 2.4) * 0.22, (i % 5) * 0.08, Math.sin(i * 2.4) * 0.15 + 0.1, i * 0.13]; puffs.add(p); }
 // Koffer für die Kakerlake
 const roachCase = box(0.07, 0.05, 0.025, M({ color: 0x8a4a1a, roughness: 0.6 }), 0, 0, 0); Z.root.add(roachCase);
-// Abstimmung (x = 300): WACHS vs RASIERER
+// Abstimmung (x = 300): HAARE vs ZÄHNE (gleiche Abstimmung wie Folge 2, Nils 09.12.)
 function voteSet(x, st, propL, propR) { const g = new THREE.Group(); g.position.set(x, 0, 0); E.scene.add(g);
   const bg = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 6.0), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(HUD.voteBackground()), toneMapped: false })); bg.material.map.colorSpace = THREE.SRGBColorSpace; bg.position.set(0, 1.1, -1.2); g.add(bg);
   const fl = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), new THREE.ShadowMaterial({ opacity: 0.35 })); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; g.add(fl);
@@ -57,7 +57,9 @@ function voteSet(x, st, propL, propR) { const g = new THREE.Group(); g.position.
   L.userData.hands[0].add(propL); R.userData.hands[0].add(propR); return { g, L, R }; }
 const wax = new THREE.Group(); wax.add(box(0.08, 0.2, 0.008, M({ color: 0xf0d8a0, roughness: 0.5 }), 0, -0.02, 0)); wax.add(box(0.08, 0.04, 0.009, M({ color: 0xe84a8a }), 0, 0.09, 0)); wax.position.set(0, -0.05, 0.05);
 const razor = new THREE.Group(); razor.add(box(0.025, 0.18, 0.02, M({ color: 0x2a6ad0, roughness: 0.4 }), 0, -0.02, 0)); razor.add(box(0.07, 0.02, 0.025, M({ color: 0xdadfe6, metalness: 0.8, roughness: 0.2 }), 0, 0.08, 0.01)); razor.position.set(0, -0.05, 0.05);
-const VS = voteSet(300, RUECKEN, wax, razor);
+const combP = new THREE.Group(); { const cm = M({ color: 0xe84a8a, roughness: 0.4 }); combP.add(box(0.2, 0.045, 0.012, cm, 0, 0, 0)); for (let i = 0; i < 16; i++) combP.add(box(0.005, 0.05, 0.008, cm, -0.09 + i * 0.012, -0.045, 0)); } combP.rotation.set(0, 0, 1.2); combP.position.set(0, -0.05, 0.05);
+const brushP = new THREE.Group(); { brushP.add(box(0.022, 0.2, 0.018, M({ color: 0x2a9af0, roughness: 0.3 }), 0, 0.02, 0)); brushP.add(box(0.026, 0.035, 0.03, M({ color: 0xffffff, roughness: 0.8 }), 0, 0.11, 0.015)); } brushP.position.set(0, -0.05, 0.04); brushP.rotation.set(-0.6, 0, 0);
+const VS = voteSet(300, HEUTE, combP, brushP);
 
 // ---------- Helfer ----------
 const persons = [d1, dH, dR, dY];
@@ -147,18 +149,17 @@ const meter = t => x => HUD.chadMeter(x, s, 12, 22, clamp((t - S(31)) / 2.6), { 
 SH[31] = [(k, t) => { hideAll(); DAY({ muell: 0, schimmel: 0, bettAlt: 0 }); roachAt(PIL, Math.PI * 0.9); place(dH, ROOMSTAND, -0.12, {}, 'neutral', t); return { c: cam([-0.05, 1.1, 3.3], [-0.05, 1.1, 3.1], [0.1, 0.95, 0.3], [0.1, 0.95, 0.3], k, 50, 5), mode: DAYROOM, draw: meter(t) }; }];
 SH[32] = [(k, t) => { hideAll(); DAY({ muell: 0, schimmel: 0, bettAlt: 0 }); roachAt(PIL, Math.PI * 0.9); return { c: cam([0.55, 1.75, 1.9], [0.45, 1.8, 1.7], [-0.75, 0.75, -1.3], [-0.75, 0.75, -1.3], k, 64, 6), mode: DAYROOM, draw: meter(t) }; }];
 SH[33] = [(k, t) => { hideAll(); DAY({ muell: 0, schimmel: 0, bettAlt: 0 }); place(dH, ROOMSTAND, -0.12, {}, 'smug', t); return { c: cam([0.25, 1.2, 2.6], [0.25, 1.2, 2.4], [0.12, 1.05, 0.3], [0.12, 1.05, 0.3], k, 50, 5), mode: DAYROOM, draw: meter(t) }; }];
-// 34 Und jetzt ihr: / 35 Seine Rückenhaare. – Blick in die Kamera, Rücken
+// 34 Und jetzt ihr: – Blick in die Kamera
 SH[34] = [(k, t) => { hideAll(); DAY({ muell: 0, schimmel: 0, bettAlt: 0 }); const d = place(dH, ROOMSTAND, 0.0, {}, 'grin', t); const h = head(d); return { c: cam([h.x, h.y - 0.05, h.z + 1.9], [h.x, h.y - 0.02, h.z + 1.15], [h.x, h.y - 0.12, h.z], [h.x, h.y - 0.05, h.z], k, 42, 3), mode: DAYROOM }; }];
-SH[35] = [(k, t) => { hideAll(); DAY({ muell: 0, schimmel: 0, bettAlt: 0 }); const d = place(dR, ROOMSTAND, Math.PI, {}, 'neutral', t); const b = wpos(d.userData.torso, [0, 0.35, -0.22]); return { c: cam([b.x + 0.1, b.y + 0.05, b.z - 1.0], [b.x + 0.08, b.y + 0.05, b.z - 0.8], [b.x, b.y - 0.05, b.z], [b.x, b.y - 0.05, b.z], k, 46, 3), mode: DAYROOM, draw: x => HUD.arrowLabel(x, s, 'TEPPICH', proj(b), [300, 560], since(t, S(35) + 0.1, 0.25)) }; }];
-// 36 Wachs oder Rasierer? / 37 Kommentiert ein Wort.
-const VOPTS = [{ wort: 'WACHS', zeile: 'Schnell. Laut. Der Nachbarshund heult mit.' }, { wort: 'RASIERER', zeile: 'Langsam. Juckt danach drei Tage.' }];
+// 35 Haare oder Zähne? / 36 Kommentiert ein Wort.
+const VOPTS = [{ wort: 'HAARE', zeile: 'Fettig seit 2023. Glänzt im Dunkeln.' }, { wort: 'ZÄHNE', zeile: 'Gelb wie seine Energy-Dosen.' }];
 const v = (k, t, p0, p1) => { hideAll(); [VS.L, VS.R].forEach((d, i) => d.userData.update(t + i)); return { c: cam(p0, p1, [300, 1.0, 0], [300, 1.0, 0], k, 33, 3), mode: STUDIO, draw: x => HUD.voteOverlay(x, s, W, H, VOPTS, { t }) }; };
-SH[36] = [(k, t) => v(k, t, [300, 1.0, 8.4], [300, 1.0, 7.8])];
-SH[37] = [(k, t) => v(k, t, [300, 1.0, 7.8], [300, 1.0, 7.4])];
+SH[35] = [(k, t) => v(k, t, [300, 1.0, 8.4], [300, 1.0, 7.8])];
+SH[36] = [(k, t) => v(k, t, [300, 1.0, 7.8], [300, 1.0, 7.4])];
 
 // ---------- Untertitel ----------
 const NUM = { zwölf: '12', zweihundertzwölf: '212', sechs: '6', zweitausendzweiundzwanzig: '2022', eins: '1', drei: '3', zwei: '2', neun: '9', zweitausendneunzehn: '2019', dreiundfünfzig: '53' };
-const KEY = { daniel: 'gelb', stinkt: 'rot', fliegen: 'rot', problem: 'rot', '12': 'gelb', 'discord-freundin': 'lila', lea: 'pink', wirklich: 'rot', helfen: 'gruen', ihr: 'gruen', kommentiert: 'gelb', aufräumen: 'gruen', schäden: 'rot', '212': 'rot', pfandflaschen: 'rot', '6': 'rot', pizzakartons: 'rot', schimmel: 'rot', '2022': 'rot', verbesserung: 'gelb', '1': 'gruen', '2': 'gruen', '3': 'gruen', hoch: 'gruen', sonne: 'gelb', vampir: 'rot', müll: 'gruen', '9': 'gelb', müllsäcke: 'gelb', teller: 'gelb', mama: 'gelb', socke: 'rot', '2019': 'rot', '53': 'gruen', euro: 'gruen', energy: 'gruen', natürlich: 'gelb', weg: 'gruen', bezogen: 'gruen', allein: 'rot', kakerlake: 'gelb', zuhause: 'rot', bett: 'gelb', sauber: 'gruen', ganz: 'rot', rückenhaare: 'rot', wachs: 'blau', rasierer: 'gruen', wort: 'gelb' };
+const KEY = { haare: 'gelb', zähne: 'gelb', daniel: 'gelb', stinkt: 'rot', fliegen: 'rot', problem: 'rot', '12': 'gelb', 'discord-freundin': 'lila', lea: 'pink', wirklich: 'rot', helfen: 'gruen', ihr: 'gruen', kommentiert: 'gelb', aufräumen: 'gruen', schäden: 'rot', '212': 'rot', pfandflaschen: 'rot', '6': 'rot', pizzakartons: 'rot', schimmel: 'rot', '2022': 'rot', verbesserung: 'gelb', '1': 'gruen', '2': 'gruen', '3': 'gruen', hoch: 'gruen', sonne: 'gelb', vampir: 'rot', müll: 'gruen', '9': 'gelb', müllsäcke: 'gelb', teller: 'gelb', mama: 'gelb', socke: 'rot', '2019': 'rot', '53': 'gruen', euro: 'gruen', energy: 'gruen', natürlich: 'gelb', weg: 'gruen', bezogen: 'gruen', allein: 'rot', kakerlake: 'gelb', zuhause: 'rot', bett: 'gelb', sauber: 'gruen', ganz: 'rot', rückenhaare: 'rot', wachs: 'blau', rasierer: 'gruen', wort: 'gelb' };
 const CAPS = [];
 SN.forEach((se, si) => { const ws = se.words; let g = [];
   const flush = (endT) => { if (!g.length) return; CAPS.push({ t0: g[0].start, t1: endT, si, words: g.map(w => { let raw = w.w.toLowerCase(); const core = raw.replace(/[^a-zäöüß0-9-]/g, ''); const disp = NUM[core] ? raw.replace(core, NUM[core]) : raw; const key = NUM[core] || core; return [disp, KEY[key] || 0]; }) }); g = []; };
