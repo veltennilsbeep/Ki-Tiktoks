@@ -1,0 +1,26 @@
+glitter.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/glitter.mp3
+hoch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/hoch_glitzer.mp3
+bubble_pop.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/bubble_pop.mp3
+poof.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/poof.mp3
+gasp_male.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/gasp_male.mp3
+gasp_female.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/gasp_female.mp3
+door_slam.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/door_slam.mp3
+whoosh_fast.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/whoosh_fast.mp3
+hoch_whoosh.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/hoch_whoosh.mp3
+kids_laugh.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/kids_laugh.mp3
+giggle_kid.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/giggle_kid.mp3
+riser.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/riser.mp3
+wunsch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/wunsch_glitzer.mp3
+traurige_troete.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-07-tauben/sfx/traurige_troete.mp3
+mk1430_camera_shutter_click.mp3 | kopiert aus formate/in-dieser-stadt/Fototag/audio/sfx/mk1430_camera_shutter_click.mp3
+mk1485_magic_sparkle_whoosh.mp3 | kopiert aus formate/in-dieser-stadt/Fototag/audio/sfx/mk1485_magic_sparkle_whoosh.mp3
+drawer.mp3 | kopiert aus shared/sound-effects/drawer.mp3
+run_indoor.mp3 | kopiert aus shared/sound-effects/run_indoor.mp3
+klick.mp3 | kopiert aus formate/tier-doku/Videos/04 Kampffisch/audio/sfx/klick.mp3
+latch_click.mp3 | kopiert aus formate/frutiger-aero/Plastikhaus vd3/sfx/latch_click.mp3
+boing.mp3 | kopiert aus formate/tier-doku/folgen/2026-12-06-katze/audio/sfx/boing.mp3
+impact_cine.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/impact_cine.mp3
+heart_hit.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/heart_hit.mp3
+cheer.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/cheer.mp3
+mk1045_tick_tock_clock_close_up.mp3 | kopiert aus formate/in-dieser-stadt/Haustier/audio/sfx/mk1045_tick_tock_clock_close_up.mp3
+door_open.mp3 | kopiert aus formate/in-dieser-stadt/folgen/fototag/audio/sfx/door_open.mp3

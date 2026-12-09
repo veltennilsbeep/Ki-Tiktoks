@@ -1,0 +1,1570 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "An meiner Schule gehen nur Tiere.",
+"start": 0.02,
+"end": 1.77,
+"words": [
+{
+"w": "An",
+"start": 0.02,
+"end": 0.182
+},
+{
+"w": "meiner",
+"start": 0.182,
+"end": 0.508
+},
+{
+"w": "Schule",
+"start": 0.508,
+"end": 0.87
+},
+{
+"w": "gehen",
+"start": 0.87,
+"end": 1.176
+},
+{
+"w": "nur",
+"start": 1.176,
+"end": 1.395
+},
+{
+"w": "Tiere.",
+"start": 1.395,
+"end": 1.77
+}
+]
+},
+{
+"text": "Und alle glauben, ich hab den goldenen Pokal geklaut.",
+"start": 1.955,
+"end": 4.35,
+"words": [
+{
+"w": "Und",
+"start": 1.955,
+"end": 2.143
+},
+{
+"w": "alle",
+"start": 2.143,
+"end": 2.411
+},
+{
+"w": "glauben,",
+"start": 2.411,
+"end": 2.798
+},
+{
+"w": "ich",
+"start": 2.798,
+"end": 2.984
+},
+{
+"w": "hab",
+"start": 2.984,
+"end": 3.134
+},
+{
+"w": "den",
+"start": 3.134,
+"end": 3.32
+},
+{
+"w": "goldenen",
+"start": 3.32,
+"end": 3.703
+},
+{
+"w": "Pokal",
+"start": 3.703,
+"end": 4.039
+},
+{
+"w": "geklaut.",
+"start": 4.039,
+"end": 4.35
+}
+]
+},
+{
+"text": "Weil ich ein Waschbär bin.",
+"start": 4.35,
+"end": 5.522,
+"words": [
+{
+"w": "Weil",
+"start": 4.35,
+"end": 4.559
+},
+{
+"w": "ich",
+"start": 4.559,
+"end": 4.717
+},
+{
+"w": "ein",
+"start": 4.717,
+"end": 4.896
+},
+{
+"w": "Waschbär",
+"start": 4.896,
+"end": 5.351
+},
+{
+"w": "bin.",
+"start": 5.351,
+"end": 5.522
+}
+]
+},
+{
+"text": "Wir haben halt diese Maske.",
+"start": 5.552,
+"end": 6.736,
+"words": [
+{
+"w": "Wir",
+"start": 5.552,
+"end": 5.725
+},
+{
+"w": "haben",
+"start": 5.725,
+"end": 5.982
+},
+{
+"w": "halt",
+"start": 5.982,
+"end": 6.129
+},
+{
+"w": "diese",
+"start": 6.129,
+"end": 6.386
+},
+{
+"w": "Maske.",
+"start": 6.386,
+"end": 6.736
+}
+]
+},
+{
+"text": "Und mein bester Freund Hugo soll mir geholfen haben.",
+"start": 6.766,
+"end": 9.027,
+"words": [
+{
+"w": "Und",
+"start": 6.766,
+"end": 6.932
+},
+{
+"w": "mein",
+"start": 6.932,
+"end": 7.121
+},
+{
+"w": "bester",
+"start": 7.121,
+"end": 7.447
+},
+{
+"w": "Freund",
+"start": 7.447,
+"end": 7.655
+},
+{
+"w": "Hugo",
+"start": 7.655,
+"end": 7.998
+},
+{
+"w": "soll",
+"start": 7.998,
+"end": 8.151
+},
+{
+"w": "mir",
+"start": 8.151,
+"end": 8.305
+},
+{
+"w": "geholfen",
+"start": 8.305,
+"end": 8.765
+},
+{
+"w": "haben.",
+"start": 8.765,
+"end": 9.027
+}
+]
+},
+{
+"text": "Hugo ist ein Faultier.",
+"start": 9.057,
+"end": 10.154,
+"words": [
+{
+"w": "Hugo",
+"start": 9.057,
+"end": 9.395
+},
+{
+"w": "ist",
+"start": 9.395,
+"end": 9.559
+},
+{
+"w": "ein",
+"start": 9.559,
+"end": 9.814
+},
+{
+"w": "Faultier.",
+"start": 9.814,
+"end": 10.154
+}
+]
+},
+{
+"text": "Für einen Satz braucht er einen ganzen Vormittag.",
+"start": 10.184,
+"end": 12.41,
+"words": [
+{
+"w": "Für",
+"start": 10.184,
+"end": 10.381
+},
+{
+"w": "einen",
+"start": 10.381,
+"end": 10.704
+},
+{
+"w": "Satz",
+"start": 10.704,
+"end": 10.938
+},
+{
+"w": "braucht",
+"start": 10.938,
+"end": 11.154
+},
+{
+"w": "er",
+"start": 11.154,
+"end": 11.298
+},
+{
+"w": "einen",
+"start": 11.298,
+"end": 11.603
+},
+{
+"w": "ganzen",
+"start": 11.603,
+"end": 11.944
+},
+{
+"w": "Vormittag.",
+"start": 11.944,
+"end": 12.41
+}
+]
+},
+{
+"text": "Heute früh wollte er mir was sagen.",
+"start": 12.41,
+"end": 14.045,
+"words": [
+{
+"w": "Heute",
+"start": 12.41,
+"end": 12.772
+},
+{
+"w": "früh",
+"start": 12.772,
+"end": 12.971
+},
+{
+"w": "wollte",
+"start": 12.971,
+"end": 13.272
+},
+{
+"w": "er",
+"start": 13.272,
+"end": 13.412
+},
+{
+"w": "mir",
+"start": 13.412,
+"end": 13.553
+},
+{
+"w": "was",
+"start": 13.553,
+"end": 13.752
+},
+{
+"w": "sagen.",
+"start": 13.752,
+"end": 14.045
+}
+]
+},
+{
+"text": "Er hat zwei Wörter geschafft:",
+"start": 14.075,
+"end": 15.412,
+"words": [
+{
+"w": "Er",
+"start": 14.075,
+"end": 14.273
+},
+{
+"w": "hat",
+"start": 14.273,
+"end": 14.441
+},
+{
+"w": "zwei",
+"start": 14.441,
+"end": 14.682
+},
+{
+"w": "Wörter",
+"start": 14.682,
+"end": 15.055
+},
+{
+"w": "geschafft:",
+"start": 15.055,
+"end": 15.412
+}
+]
+},
+{
+"text": "„Die… Wand…“",
+"start": 16.17,
+"end": 17.285,
+"words": [
+{
+"w": "„Die…",
+"start": 16.17,
+"end": 16.551
+},
+{
+"w": "Wand…“",
+"start": 16.551,
+"end": 17.285
+}
+]
+},
+{
+"text": "Ich hatte keine Zeit.",
+"start": 17.315,
+"end": 18.15,
+"words": [
+{
+"w": "Ich",
+"start": 17.315,
+"end": 17.491
+},
+{
+"w": "hatte",
+"start": 17.491,
+"end": 17.736
+},
+{
+"w": "keine",
+"start": 17.736,
+"end": 18.017
+},
+{
+"w": "Zeit.",
+"start": 18.017,
+"end": 18.15
+}
+]
+},
+{
+"text": "Direktorin Uhl, die Eule, sagt:",
+"start": 18.15,
+"end": 20.115,
+"words": [
+{
+"w": "Direktorin",
+"start": 18.15,
+"end": 18.934
+},
+{
+"w": "Uhl,",
+"start": 18.934,
+"end": 19.291
+},
+{
+"w": "die",
+"start": 19.291,
+"end": 19.467
+},
+{
+"w": "Eule,",
+"start": 19.467,
+"end": 19.923
+},
+{
+"w": "sagt:",
+"start": 19.923,
+"end": 20.115
+}
+]
+},
+{
+"text": "„Bis Schulschluss findet ihr den Dieb.",
+"start": 20.115,
+"end": 21.774,
+"words": [
+{
+"w": "„Bis",
+"start": 20.115,
+"end": 20.351
+},
+{
+"w": "Schulschluss",
+"start": 20.351,
+"end": 20.845
+},
+{
+"w": "findet",
+"start": 20.845,
+"end": 21.206
+},
+{
+"w": "ihr",
+"start": 21.206,
+"end": 21.385
+},
+{
+"w": "den",
+"start": 21.385,
+"end": 21.566
+},
+{
+"w": "Dieb.",
+"start": 21.566,
+"end": 21.774
+}
+]
+},
+{
+"text": "Sonst fliegt ihr.“",
+"start": 21.804,
+"end": 22.706,
+"words": [
+{
+"w": "Sonst",
+"start": 21.804,
+"end": 22.174
+},
+{
+"w": "fliegt",
+"start": 22.174,
+"end": 22.488
+},
+{
+"w": "ihr.“",
+"start": 22.488,
+"end": 22.706
+}
+]
+},
+{
+"text": "Also ermitteln wir.",
+"start": 22.736,
+"end": 23.656,
+"words": [
+{
+"w": "Also",
+"start": 22.736,
+"end": 23.091
+},
+{
+"w": "ermitteln",
+"start": 23.091,
+"end": 23.503
+},
+{
+"w": "wir.",
+"start": 23.503,
+"end": 23.656
+}
+]
+},
+{
+"text": "Verdächtige Nummer eins:",
+"start": 23.686,
+"end": 24.76,
+"words": [
+{
+"w": "Verdächtige",
+"start": 23.686,
+"end": 24.245
+},
+{
+"w": "Nummer",
+"start": 24.245,
+"end": 24.508
+},
+{
+"w": "eins:",
+"start": 24.508,
+"end": 24.76
+}
+]
+},
+{
+"text": "Elsa, die Elster.",
+"start": 24.79,
+"end": 25.823,
+"words": [
+{
+"w": "Elsa,",
+"start": 24.79,
+"end": 25.295
+},
+{
+"w": "die",
+"start": 25.295,
+"end": 25.477
+},
+{
+"w": "Elster.",
+"start": 25.477,
+"end": 25.823
+}
+]
+},
+{
+"text": "Sie klaut alles, was glänzt.",
+"start": 25.853,
+"end": 27.282,
+"words": [
+{
+"w": "Sie",
+"start": 25.853,
+"end": 26.074
+},
+{
+"w": "klaut",
+"start": 26.074,
+"end": 26.355
+},
+{
+"w": "alles,",
+"start": 26.355,
+"end": 26.739
+},
+{
+"w": "was",
+"start": 26.739,
+"end": 26.967
+},
+{
+"w": "glänzt.",
+"start": 26.967,
+"end": 27.282
+}
+]
+},
+{
+"text": "In ihrem Spind:",
+"start": 27.312,
+"end": 28.045,
+"words": [
+{
+"w": "In",
+"start": 27.312,
+"end": 27.481
+},
+{
+"w": "ihrem",
+"start": 27.481,
+"end": 27.809
+},
+{
+"w": "Spind:",
+"start": 27.809,
+"end": 28.045
+}
+]
+},
+{
+"text": "Löffel, Schlüssel, die Brille vom Hausmeister.",
+"start": 28.075,
+"end": 30.294,
+"words": [
+{
+"w": "Löffel,",
+"start": 28.075,
+"end": 28.599
+},
+{
+"w": "Schlüssel,",
+"start": 28.599,
+"end": 29.051
+},
+{
+"w": "die",
+"start": 29.051,
+"end": 29.207
+},
+{
+"w": "Brille",
+"start": 29.207,
+"end": 29.536
+},
+{
+"w": "vom",
+"start": 29.536,
+"end": 29.71
+},
+{
+"w": "Hausmeister.",
+"start": 29.71,
+"end": 30.294
+}
+]
+},
+{
+"text": "Kein Pokal.",
+"start": 30.324,
+"end": 31.075,
+"words": [
+{
+"w": "Kein",
+"start": 30.324,
+"end": 30.67
+},
+{
+"w": "Pokal.",
+"start": 30.67,
+"end": 31.075
+}
+]
+},
+{
+"text": "„Der ist viel zu schwer zum Fliegen“, sagt sie.",
+"start": 31.105,
+"end": 33.125,
+"words": [
+{
+"w": "„Der",
+"start": 31.105,
+"end": 31.304
+},
+{
+"w": "ist",
+"start": 31.304,
+"end": 31.478
+},
+{
+"w": "viel",
+"start": 31.478,
+"end": 31.688
+},
+{
+"w": "zu",
+"start": 31.688,
+"end": 31.843
+},
+{
+"w": "schwer",
+"start": 31.843,
+"end": 32.09
+},
+{
+"w": "zum",
+"start": 32.09,
+"end": 32.282
+},
+{
+"w": "Fliegen“,",
+"start": 32.282,
+"end": 32.729
+},
+{
+"w": "sagt",
+"start": 32.729,
+"end": 32.952
+},
+{
+"w": "sie.",
+"start": 32.952,
+"end": 33.125
+}
+]
+},
+{
+"text": "Verdächtiger Nummer zwei:",
+"start": 33.155,
+"end": 34.257,
+"words": [
+{
+"w": "Verdächtiger",
+"start": 33.155,
+"end": 33.744
+},
+{
+"w": "Nummer",
+"start": 33.744,
+"end": 34.029
+},
+{
+"w": "zwei:",
+"start": 34.029,
+"end": 34.257
+}
+]
+},
+{
+"text": "Moritz, der Maulwurf.",
+"start": 34.287,
+"end": 35.587,
+"words": [
+{
+"w": "Moritz,",
+"start": 34.287,
+"end": 34.892
+},
+{
+"w": "der",
+"start": 34.892,
+"end": 35.082
+},
+{
+"w": "Maulwurf.",
+"start": 35.082,
+"end": 35.587
+}
+]
+},
+{
+"text": "Unter der Vitrine ist ein Loch!",
+"start": 35.617,
+"end": 37.011,
+"words": [
+{
+"w": "Unter",
+"start": 35.617,
+"end": 35.912
+},
+{
+"w": "der",
+"start": 35.912,
+"end": 36.044
+},
+{
+"w": "Vitrine",
+"start": 36.044,
+"end": 36.495
+},
+{
+"w": "ist",
+"start": 36.495,
+"end": 36.645
+},
+{
+"w": "ein",
+"start": 36.645,
+"end": 36.831
+},
+{
+"w": "Loch!",
+"start": 36.831,
+"end": 37.011
+}
+]
+},
+{
+"text": "Aber das Loch führt in die Mensa.",
+"start": 37.041,
+"end": 38.565,
+"words": [
+{
+"w": "Aber",
+"start": 37.041,
+"end": 37.345
+},
+{
+"w": "das",
+"start": 37.345,
+"end": 37.503
+},
+{
+"w": "Loch",
+"start": 37.503,
+"end": 37.733
+},
+{
+"w": "führt",
+"start": 37.733,
+"end": 37.89
+},
+{
+"w": "in",
+"start": 37.89,
+"end": 38.048
+},
+{
+"w": "die",
+"start": 38.048,
+"end": 38.205
+},
+{
+"w": "Mensa.",
+"start": 38.205,
+"end": 38.565
+}
+]
+},
+{
+"text": "Zum Pudding.",
+"start": 38.595,
+"end": 39.27,
+"words": [
+{
+"w": "Zum",
+"start": 38.595,
+"end": 38.869
+},
+{
+"w": "Pudding.",
+"start": 38.869,
+"end": 39.27
+}
+]
+},
+{
+"text": "Moritz sagt:",
+"start": 39.27,
+"end": 39.975,
+"words": [
+{
+"w": "Moritz",
+"start": 39.27,
+"end": 39.74
+},
+{
+"w": "sagt:",
+"start": 39.74,
+"end": 39.975
+}
+]
+},
+{
+"text": "„Welcher Pokal?",
+"start": 40.005,
+"end": 40.912,
+"words": [
+{
+"w": "„Welcher",
+"start": 40.005,
+"end": 40.525
+},
+{
+"w": "Pokal?",
+"start": 40.525,
+"end": 40.912
+}
+]
+},
+{
+"text": "Ich seh nicht mal dich.“",
+"start": 40.942,
+"end": 41.915,
+"words": [
+{
+"w": "Ich",
+"start": 40.942,
+"end": 41.144
+},
+{
+"w": "seh",
+"start": 41.144,
+"end": 41.32
+},
+{
+"w": "nicht",
+"start": 41.32,
+"end": 41.521
+},
+{
+"w": "mal",
+"start": 41.521,
+"end": 41.691
+},
+{
+"w": "dich.“",
+"start": 41.691,
+"end": 41.915
+}
+]
+},
+{
+"text": "Verdächtige Nummer drei:",
+"start": 41.945,
+"end": 43.012,
+"words": [
+{
+"w": "Verdächtige",
+"start": 41.945,
+"end": 42.537
+},
+{
+"w": "Nummer",
+"start": 42.537,
+"end": 42.799
+},
+{
+"w": "drei:",
+"start": 42.799,
+"end": 43.012
+}
+]
+},
+{
+"text": "Cleo, das Chamäleon.",
+"start": 43.042,
+"end": 44.299,
+"words": [
+{
+"w": "Cleo,",
+"start": 43.042,
+"end": 43.49
+},
+{
+"w": "das",
+"start": 43.49,
+"end": 43.658
+},
+{
+"w": "Chamäleon.",
+"start": 43.658,
+"end": 44.299
+}
+]
+},
+{
+"text": "Klassensprecherin.",
+"start": 44.329,
+"end": 45.225,
+"words": [
+{
+"w": "Klassensprecherin.",
+"start": 44.329,
+"end": 45.225
+}
+]
+},
+{
+"text": "Seit heute früh hat sie keiner gesehen.",
+"start": 45.255,
+"end": 47.11,
+"words": [
+{
+"w": "Seit",
+"start": 45.255,
+"end": 45.471
+},
+{
+"w": "heute",
+"start": 45.471,
+"end": 45.803
+},
+{
+"w": "früh",
+"start": 45.803,
+"end": 45.996
+},
+{
+"w": "hat",
+"start": 45.996,
+"end": 46.153
+},
+{
+"w": "sie",
+"start": 46.153,
+"end": 46.347
+},
+{
+"w": "keiner",
+"start": 46.347,
+"end": 46.661
+},
+{
+"w": "gesehen.",
+"start": 46.661,
+"end": 47.11
+}
+]
+},
+{
+"text": "Na?",
+"start": 47.14,
+"end": 47.57,
+"words": [
+{
+"w": "Na?",
+"start": 47.14,
+"end": 47.57
+}
+]
+},
+{
+"text": "Wer war's?",
+"start": 47.6,
+"end": 48.103,
+"words": [
+{
+"w": "Wer",
+"start": 47.6,
+"end": 47.858
+},
+{
+"w": "war's?",
+"start": 47.858,
+"end": 48.103
+}
+]
+},
+{
+"text": "Schreibt's in die Kommentare.",
+"start": 48.133,
+"end": 49.171,
+"words": [
+{
+"w": "Schreibt's",
+"start": 48.133,
+"end": 48.383
+},
+{
+"w": "in",
+"start": 48.383,
+"end": 48.494
+},
+{
+"w": "die",
+"start": 48.494,
+"end": 48.623
+},
+{
+"w": "Kommentare.",
+"start": 48.623,
+"end": 49.171
+}
+]
+},
+{
+"text": "Dann denk ich an Hugo.",
+"start": 49.201,
+"end": 50.199,
+"words": [
+{
+"w": "Dann",
+"start": 49.201,
+"end": 49.421
+},
+{
+"w": "denk",
+"start": 49.421,
+"end": 49.595
+},
+{
+"w": "ich",
+"start": 49.595,
+"end": 49.732
+},
+{
+"w": "an",
+"start": 49.732,
+"end": 49.888
+},
+{
+"w": "Hugo.",
+"start": 49.888,
+"end": 50.199
+}
+]
+},
+{
+"text": "„Die Wand.“",
+"start": 50.229,
+"end": 50.824,
+"words": [
+{
+"w": "„Die",
+"start": 50.229,
+"end": 50.494
+},
+{
+"w": "Wand.“",
+"start": 50.494,
+"end": 50.824
+}
+]
+},
+{
+"text": "Ich renn zurück zur Vitrine.",
+"start": 50.854,
+"end": 52.067,
+"words": [
+{
+"w": "Ich",
+"start": 50.854,
+"end": 51.03
+},
+{
+"w": "renn",
+"start": 51.03,
+"end": 51.215
+},
+{
+"w": "zurück",
+"start": 51.215,
+"end": 51.488
+},
+{
+"w": "zur",
+"start": 51.488,
+"end": 51.624
+},
+{
+"w": "Vitrine.",
+"start": 51.624,
+"end": 52.067
+}
+]
+},
+{
+"text": "Ich starr die Wand an.",
+"start": 52.097,
+"end": 53.068,
+"words": [
+{
+"w": "Ich",
+"start": 52.097,
+"end": 52.314
+},
+{
+"w": "starr",
+"start": 52.314,
+"end": 52.521
+},
+{
+"w": "die",
+"start": 52.521,
+"end": 52.691
+},
+{
+"w": "Wand",
+"start": 52.691,
+"end": 52.897
+},
+{
+"w": "an.",
+"start": 52.897,
+"end": 53.068
+}
+]
+},
+{
+"text": "Und die Wand starrt zurück.",
+"start": 53.22,
+"end": 54.619,
+"words": [
+{
+"w": "Und",
+"start": 53.22,
+"end": 53.431
+},
+{
+"w": "die",
+"start": 53.431,
+"end": 53.597
+},
+{
+"w": "Wand",
+"start": 53.597,
+"end": 53.865
+},
+{
+"w": "starrt",
+"start": 53.865,
+"end": 54.115
+},
+{
+"w": "zurück.",
+"start": 54.115,
+"end": 54.619
+}
+]
+},
+{
+"text": "Es ist Cleo.",
+"start": 54.649,
+"end": 55.509,
+"words": [
+{
+"w": "Es",
+"start": 54.649,
+"end": 54.886
+},
+{
+"w": "ist",
+"start": 54.886,
+"end": 55.175
+},
+{
+"w": "Cleo.",
+"start": 55.175,
+"end": 55.509
+}
+]
+},
+{
+"text": "Gestreift wie die Tapete.",
+"start": 55.539,
+"end": 56.876,
+"words": [
+{
+"w": "Gestreift",
+"start": 55.539,
+"end": 56.044
+},
+{
+"w": "wie",
+"start": 56.044,
+"end": 56.194
+},
+{
+"w": "die",
+"start": 56.194,
+"end": 56.362
+},
+{
+"w": "Tapete.",
+"start": 56.362,
+"end": 56.876
+}
+]
+},
+{
+"text": "Mit dem Pokal im Arm.",
+"start": 56.906,
+"end": 58.079,
+"words": [
+{
+"w": "Mit",
+"start": 56.906,
+"end": 57.117
+},
+{
+"w": "dem",
+"start": 57.117,
+"end": 57.324
+},
+{
+"w": "Pokal",
+"start": 57.324,
+"end": 57.702
+},
+{
+"w": "im",
+"start": 57.702,
+"end": 57.872
+},
+{
+"w": "Arm.",
+"start": 57.872,
+"end": 58.079
+}
+]
+},
+{
+"text": "Sie hat noch nie was gewonnen.",
+"start": 58.365,
+"end": 59.369,
+"words": [
+{
+"w": "Sie",
+"start": 58.365,
+"end": 58.514
+},
+{
+"w": "hat",
+"start": 58.514,
+"end": 58.635
+},
+{
+"w": "noch",
+"start": 58.635,
+"end": 58.785
+},
+{
+"w": "nie",
+"start": 58.785,
+"end": 58.905
+},
+{
+"w": "was",
+"start": 58.905,
+"end": 59.069
+},
+{
+"w": "gewonnen.",
+"start": 59.069,
+"end": 59.369
+}
+]
+},
+{
+"text": "Weil sie nie einer sieht.",
+"start": 59.399,
+"end": 60.416,
+"words": [
+{
+"w": "Weil",
+"start": 59.399,
+"end": 59.588
+},
+{
+"w": "sie",
+"start": 59.588,
+"end": 59.746
+},
+{
+"w": "nie",
+"start": 59.746,
+"end": 59.952
+},
+{
+"w": "einer",
+"start": 59.952,
+"end": 60.255
+},
+{
+"w": "sieht.",
+"start": 60.255,
+"end": 60.416
+}
+]
+},
+{
+"text": "Sie wollte ihn nur einmal halten.",
+"start": 60.446,
+"end": 61.926,
+"words": [
+{
+"w": "Sie",
+"start": 60.446,
+"end": 60.619
+},
+{
+"w": "wollte",
+"start": 60.619,
+"end": 60.91
+},
+{
+"w": "ihn",
+"start": 60.91,
+"end": 61.102
+},
+{
+"w": "nur",
+"start": 61.102,
+"end": 61.293
+},
+{
+"w": "einmal",
+"start": 61.293,
+"end": 61.639
+},
+{
+"w": "halten.",
+"start": 61.639,
+"end": 61.926
+}
+]
+},
+{
+"text": "Direktorin Uhl lässt sie.",
+"start": 62.195,
+"end": 63.318,
+"words": [
+{
+"w": "Direktorin",
+"start": 62.195,
+"end": 62.801
+},
+{
+"w": "Uhl",
+"start": 62.801,
+"end": 62.971
+},
+{
+"w": "lässt",
+"start": 62.971,
+"end": 63.242
+},
+{
+"w": "sie.",
+"start": 63.242,
+"end": 63.318
+}
+]
+},
+{
+"text": "Für das Schulfoto.",
+"start": 63.348,
+"end": 64.262,
+"words": [
+{
+"w": "Für",
+"start": 63.348,
+"end": 63.554
+},
+{
+"w": "das",
+"start": 63.554,
+"end": 63.718
+},
+{
+"w": "Schulfoto.",
+"start": 63.718,
+"end": 64.262
+}
+]
+},
+{
+"text": "Und Hugo?",
+"start": 64.292,
+"end": 64.829,
+"words": [
+{
+"w": "Und",
+"start": 64.292,
+"end": 64.493
+},
+{
+"w": "Hugo?",
+"start": 64.493,
+"end": 64.829
+}
+]
+},
+{
+"text": "Der ist gerade mit seinem Satz fertig:",
+"start": 64.859,
+"end": 66.519,
+"words": [
+{
+"w": "Der",
+"start": 64.859,
+"end": 65.04
+},
+{
+"w": "ist",
+"start": 65.04,
+"end": 65.188
+},
+{
+"w": "gerade",
+"start": 65.188,
+"end": 65.578
+},
+{
+"w": "mit",
+"start": 65.578,
+"end": 65.708
+},
+{
+"w": "seinem",
+"start": 65.708,
+"end": 65.986
+},
+{
+"w": "Satz",
+"start": 65.986,
+"end": 66.189
+},
+{
+"w": "fertig:",
+"start": 66.189,
+"end": 66.519
+}
+]
+},
+{
+"text": "„Die Wand… hat… den Pokal.“",
+"start": 66.549,
+"end": 69.677,
+"words": [
+{
+"w": "„Die",
+"start": 66.549,
+"end": 66.978
+},
+{
+"w": "Wand…",
+"start": 66.978,
+"end": 67.884
+},
+{
+"w": "hat…",
+"start": 67.884,
+"end": 68.263
+},
+{
+"w": "den",
+"start": 68.263,
+"end": 68.724
+},
+{
+"w": "Pokal.“",
+"start": 68.724,
+"end": 69.677
+}
+]
+},
+{
+"text": "Danke, Hugo.",
+"start": 69.707,
+"end": 70.41,
+"words": [
+{
+"w": "Danke,",
+"start": 69.707,
+"end": 70.086
+},
+{
+"w": "Hugo.",
+"start": 70.086,
+"end": 70.41
+}
+]
+}
+],
+"duration": 70.66
+}
