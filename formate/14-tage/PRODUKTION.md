@@ -1,4 +1,4 @@
-# 14 Tage bis sie kommt – tägliche Produktion (Läufe „Studio 2f-A“ und „Studio 2f-B“)
+# 14 Tage bis sie kommt – tägliche Produktion (Läufe „Studio 2f-A“ 06:37 und „Studio 2f-B“ 09:37, Europe/Warsaw)
 
 Gilt ab 10.12.2026. Regeln, Staffelplan und Takt: `README.md` (hat Vorrang). Kanal ron.films, Metricool-Brand 8268711, TikTok + YouTube, Zeitzone Europe/Warsaw.
 
@@ -18,6 +18,7 @@ Gilt ab 10.12.2026. Regeln, Staffelplan und Takt: `README.md` (hat Vorrang). Kan
 - Daniels Stand: `src/daniel.js` Regler; Stand nach jeder Folge in `plan/zustaende.json` fortschreiben. Änderungen sind dauerhaft (Kettenreaktion): was einmal verbessert ist, bleibt so.
 - Aufbau ~1 Minute: Hook mit Tag-1-Daniel im alten Zimmer → „In X Tagen kommt seine Discord-Freundin Lea … Sie weiß nicht, wie er wirklich aussieht … ihr müsst ihm helfen“ → aktuelle Version → „Ihr habt kommentiert: …“ + Kommentar-Karte → Probleme aufzählen → „Verbesserung Nummer eins/zwei/drei“ mit Stempel → Gag/Kettenreaktion → Regler „STAND NACH TAG n“ → Abstimmung (2 Optionen, Karte wie F2/F3) → „Kommentiert ein Wort.“
 - Stimme Richard (LDCdGI9VBV7e0FNytPbb, eleven_v4), 1 Take, Tempo 1,08, Download über den Downloader aus CLAUDE.md, Scribe-Timing. Musik animal_crossing_6am −27 LUFS. SFX nur aus `sfx/` bzw. `shared/sound-effects/`. Wort „Verbesserung“, nie „Fix“. Barfuß: 5 Zehennägel. Welt vollständig bauen (neue Orte wie Friseur, Zahnarzt, Gym, Fahrschule detailreich, mit Umgebung).
+- Untertitel-Animation subtil laut CLAUDE.md (Nils, 09.12.): Start ~84 % Größe, ≤ 2 % Überschwinger, Drehung < 1°, weich einblenden ~0,07 s – den Untertitel-Code in `src/hud.js`/`video_f<n>.js` beim ersten neuen Video daran anpassen.
 - Rendern 720×1280 mit 2 Workern (`PAGE=video<n>.html node scripts/vrender.mjs …`), Export 1080×1920.
 - Prüfen: Standbilder/Kontaktblatt (Hook, Licht, Untertitel, Welt fertig), `scripts/flimmer.py`, −14 LUFS / −1 dBTP, Musik ≥ 10 dB unter der Stimme, Ende ≤ 0,3 s nach dem letzten Wort. In `f<n>/PASSLOG.md` festhalten.
 
