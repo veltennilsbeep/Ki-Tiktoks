@@ -23,8 +23,16 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-06 | Katze (88 s) | TikTok | 78 | – | – | 19 Likes nach ~13 h (Stand 08.12.) |
 | 2026-12-05/06 | Elefant, Katze | YouTube | noch nicht da | – | – | Metricool zeigt YouTube-Videos weiter nur bis 04.12. |
 | 2026-12-05 | (Kanal gesamt) | YouTube | 42.680 Kanal-Aufrufe an einem Tag | – | – | Abos 470 → **513** (08.12.) |
+| 2026-12-03 | Kaninchen | YouTube | 143.496 | Ø 52 s (57 %) | – | 2.924 Likes (Stand 09.12., +25.600 seit 07.12.) |
+| 2026-12-04 | **Schildkröte (94 s)** | YouTube | **35.766** | Ø 51 s (54 %) | – | 846 Likes – vom 07.12. (3.698) auf fast das Zehnfache gewachsen |
+| 2026-12-05 | **Elefant (91 s)** | YouTube | **12.259** | Ø 47 s (52 %) | – | 343 Likes – Spezial-Tier läuft auf YouTube 4× besser als normale Haustier-Folgen (2.400–3.700) |
+| 2026-12-07 | Katze (88 s) | TikTok | 88 | – | – | 20 Likes |
+| 2026-12-08 | Hamster (73 s) | TikTok | 83 | – | – | 12 Likes nach ~13 h |
+| 2026-12-06/08 | Katze, Hamster | YouTube | noch nicht da | – | – | Metricool zeigt YouTube-Videos bis 05.12. |
+| 2026-12-06 | (Kanal gesamt) | YouTube | 28.937 Kanal-Aufrufe an einem Tag | – | – | Abos 513 → **662** (09.12., +149) |
 
 ## Erkenntnisse
+- 09.12. (Analyse): Der Kanal hat jetzt **mehrere Treffer**, nicht nur das Kaninchen: Schildkröte 35.766 (war 3.698), Elefant 12.259 – YouTube spielt Tier Architekt gerade breit aus, Abos +149 an einem Tag (662). Ø-Wiedergabe stabil 52–57 % bei 91–94 s. Wichtig: **Elefant (Spezial-Tier, Reiner-Spaß-Bau) liegt bei 12k** – Spezial-Folgen sind auf YouTube kein Flop, wie der TikTok-Wert (177) vermuten ließ. Vorschlag an Nils: 1 Spezial-Tier pro Woche als Video 2 einstreuen. TikTok bleibt bei ~85 – egal. **Für Tier-Doku gibt es keinen zweiten Produktionslauf** – der 18:00-Slot heute (Hund) bleibt leer.
 - 08.12. (Analyse): Keine neuen YouTube-Videodaten (Metricool steht bei 04.12.). Kanal wächst weiter: 42.680 Aufrufe am 05.12. (Kaninchen-Nachlauf), Abos 513 (+43 seit gestern). TikTok bleibt Nebenschauplatz (Katze 78). Kurs halten: Kaninchen-Hook-Muster, Hamster (74 s) geht heute 18:00 raus – erstes Video mit Einzug-Moment und ohne Witz-Lösungen (Nils 07.12.).
 - 07.12. (Analyse): **Metricool liefert jetzt YouTube-Videodaten für Tier Architekt.** Der virale Treffer ist das **Kaninchen („Dein Kaninchen braucht KEINEN Käfig“) mit 117.876 Aufrufen und 2.382 Likes**, Ø 52 s von 92 s. Alle anderen Haustier-Folgen 2.400–3.700 Aufrufe. Ø-Wiedergabe 36–57 % (Metricool-Wert; YouTube Studio zeigt erfahrungsgemäß höhere Werte, also nur relativ vergleichen). Muster des Gewinners: **Hook mit Verbot/Widerspruch zu dem, was fast jeder Halter falsch macht** („braucht KEINEN Käfig“) + sehr verbreitetes Haustier. Kampffisch/Meerschweinchen (kürzere Ø-Wiedergabe) hatten zwar auch „NIEMALS“, aber Nischen-Tiere bzw. weniger Überraschung. Abos 470.
 - 06.12. (Analyse): Metricool bestätigt Nils: YouTube-Kanal hatte am 03.12. **49.840 Aufrufe an einem Tag**, Abos 268 → 411 in zwei Tagen. TikTok bleibt Nebenschauplatz (~90 Views). Elefant hat auf TikTok nach 13 h schon 143 Views (+50 % ggü. Haustier-Folgen) – YouTube-Zahl entscheidet, ob Spezial-Tiere öfter kommen; die fehlt noch. Heute Katze wie geplant (normales Tier).

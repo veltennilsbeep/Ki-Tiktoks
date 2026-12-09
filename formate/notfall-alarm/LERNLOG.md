@@ -46,8 +46,12 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 | 07.12. | Arztpraxis Teil 1 (80 s) | TikTok + YouTube | geht 10:00 raus | – | – | erstes Video im neuen Format |
 | 07.12. | **Arztpraxis Teil 1 (80 s)** | TikTok | **1.161** | – | – | **98 Likes, 5 Kommentare, 3 Shares** nach ~20 h – 4× jedes Aero-Video (Stand 08.12. 06:00) |
 | 07.12. | Arztpraxis Teil 1 | YouTube | noch nicht da | – | – | Metricool hängt ~48 h hinterher; Kanal 7 Abos |
+| 07.12. | Arztpraxis Teil 1 | TikTok | 1.391 | – | – | 108 Likes, 5 Kommentare (Stand 09.12.) |
+| 08.12. | **Arztpraxis Teil 2 v3 (62 s, 10:00)** | TikTok | **3.597** | – | – | **197 Likes, 37 Kommentare, 8 Shares** nach ~20 h – bestes Video des Kanals, 2,6× Teil 1 |
+| 07./08.12. | Teil 1, Teil 2 | YouTube | noch nicht da | – | – | Metricool zeigt YouTube-Videos nur bis 04.12.; Kanal 7 Abos |
 
 ## Erkenntnisse
+- 09.12. (Analyse): **Teil 2 = 3.597 TikTok-Views, 37 Kommentare in ~20 h** – die Serie wächst statt zu bröckeln (Teil 1: 1.391). Die A/B-Frage + „ohne Teil 1 verständlich“ (Nils’ Regeln vom 07.12.) funktionieren: 37 Kommentare sind 7× Teil 1. Teil 3 geht heute 10:00 raus. **Problem:** Für Notfall-Alarm gibt es keinen zweiten Produktionslauf (18:00-Slot heute leer), und der Produktionslauf „Studio 2e“ lief am 08.12. in 0 Sekunden durch und hat keine Connectoren (ElevenLabs/Metricool) eingetragen – Teil 3 kam offenbar trotzdem zustande, aber Nils sollte den Lauf prüfen. Inhaltlich: Kurs halten, Serie weiterziehen, nicht zu früh abschließen.
 - 08.12. (Analyse): **Teil 1 = 1.161 TikTok-Views, 98 Likes, 5 Kommentare** – Messlatte (> 280) um das Vierfache geschlagen, bestes Video des Kanals auf TikTok und das erste mit echten Kommentaren. Die A/B-Frage am Ende zieht. Teil 2 v3 war von Nils um 20:49 im Studio freigegeben, aber nicht eingeplant (der Upload-Lauf um 18:15 hatte nur v1) → im Analyse-Lauf **für heute 08.12. 10:00 eingeplant** (Metricool 458837006, TikTok + YouTube). Lehre: Wenn ein Chat ein Video nach 18 Uhr fertig macht und Nils freigibt, muss der Chat es selbst einplanen.
 - 07.12. (Analyse): Noch keine Daten zum neuen Format. Messlatte: TikTok > 280, YouTube > 1.400 wäre besser als alles Aero. Teil 2 wird heute gebaut, bevor Teil-1-Zahlen da sind → Teil 2 muss auch ohne Teil 1 verständlich sein (Backrooms-Lehre: Teil 2 ohne Kontext floppt).
 

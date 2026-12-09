@@ -1,0 +1,89 @@
+{
+ "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
+ "kanaele": [
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Teil 2 3.597 · Teil 1 1.391",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "37 Kommentare (Teil 1: 5)"
+    },
+    {
+     "p": "YouTube",
+     "views": "Teil 1/2 noch nicht da · 7 Abos",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Stärkstes Format im Studio: Teil 2 hat Teil 1 um das 2,6-Fache geschlagen und holt echte Kommentare. Nils’ Regeln vom 07.12. wirken.",
+   "aenderung": "Kurs halten, Serie weiterziehen: Teil 4 Bahnhof 10:00, Teil 5 Nachtzug 18:00. Fehlt: zweiter Produktionslauf – und der Lauf „Studio 2e“ lief gestern in 0 s durch (keine Connectoren), bitte prüfen."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "YouTube",
+     "views": "Kaninchen 143.496 · Schildkröte 35.766 · Elefant 12.259 · Abos 662 (+149)",
+     "wiedergabe": "Ø 47–52 s (52–57 %)",
+     "quote": "Studio-Wert fehlt (kein Browser)"
+    },
+    {
+     "p": "TikTok",
+     "views": "Hamster 83 · Katze 88",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Kein Ein-Treffer-Kanal mehr: drei Videos über 10k. Elefant zeigt, dass Spezial-Tiere auf YouTube gut laufen (4× normale Haustier-Folgen).",
+   "aenderung": "Kurs halten. Morgen Hund 10:00, Chinchilla 18:00. Vorschlag: 1 Spezial-Tier pro Woche. 18:00 heute leer (kein Lauf 2)."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Monsterschule 865 (10 h) · Leuchtturm 643 · Tauben 3.178",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Abos 10 → 38 · neue Videos noch nicht in Metricool",
+     "wiedergabe": "See Ø 50 % · Nebelwald Ø 32 %",
+     "quote": "Studio-Wert fehlt (kein Browser)"
+    }
+   ],
+   "urteil": "Story-System: 1 Treffer (Tauben), 1 Mittelmaß (Monsterschule knapp über altem Niveau). Tauben hatte ein Konzept, das jedes Kind sofort will – das fehlt Monsterschule. Noten-Geld heute 18:00 ist Datenpunkt 3.",
+   "aenderung": "Rotation: Zauberschule rückwärts (B3) 10:00, Pokal-Krimi Tierschule (B2) 18:00. Hook-Prüfung: muss so begehrenswert/unglaublich sein wie „Superkraft mit 12“. Heute 10:00 kein Ronblox-Video."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Tage)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tag 2 211 · Tag 1 231",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Tage noch nicht da · 25 Abos (+4)",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Zwei Tage-Videos in Folge exakt auf altem Niveau (210–290 seit 10 Tagen). Weder Format noch direkter Einstieg haben auf TikTok etwas bewegt – Nils’ Umbau-Regel greift. YouTube fehlt noch.",
+   "aenderung": "Kräftig: Frame 0 = Gefahr in Aktion (Forscher rennt, Puppe dicht dahinter), Regel in den ersten 5 s, Gefahr als Hook-Text. Tag 4 Rolltreppe 10:00, Tag 5 Parkhaus 18:00. 18:00 heute leer (kein Lauf 2)."
+  }
+ ]
+}
