@@ -6,7 +6,7 @@ Gilt ab 10.12.2026. Regeln, Staffelplan und Takt: `README.md` (hat Vorrang). Kan
 - Folge-Liste und Status: `folgen/staffel1-daniel/plan/folgen.json` (`[{"n", "titel", "option", "abstimmung_ende", "slot", "metricool_id", "status"}]`). Fehlt sie, aus README + `studio/tage/*/14-tage.json` ableiten und anlegen.
 - **Lauf A (ab 06:37):** Gewinner-Folge (gerade Nummer n) für **heute 18:00**. Ist der Slot heute 18:00 schon belegt (z. B. 10.12.: F2) → nichts tun, kurz loggen, Ende.
 - **Lauf B (ab 09:37):** Verlierer-Folge n+1 für **morgen 10:00**. Wartet zuerst (bis 3 h, alle 5 Min. `git fetch`), bis Lauf A seine Folge n committet hat, denn Folge n+1 baut auf Daniels Stand nach Folge n auf. Ist der Slot morgen 10:00 belegt (z. B. 11.12. 10:00 = F3) → nichts tun.
-- Nach F15 (16.12. 10:00) ist die Staffel vorbei: nichts mehr produzieren, Nils fragen, wie es weitergeht.
+- Nach F15 (17.12. 10:00) ist die Staffel vorbei: nichts mehr produzieren, Nils fragen, wie es weitergeht.
 
 ## Abstimmung auswerten (nur Lauf A)
 - Die Abstimmung der beiden letzten Folgen (Paar) zählen: Kommentare unter den Posts auf TikTok und YouTube, die eines der beiden Wörter enthalten. Quellen: Metricool (Post-Daten/Kommentare, falls verfügbar), sonst eingebauter Browser bzw. Claude in Chrome, wenn in der Sitzung vorhanden (nur lesen, nichts posten).

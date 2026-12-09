@@ -48,5 +48,5 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 
 ## Posting-Takt + Produktion (Nils, 09.12. 22:06 – ab 10.12.)
 - Eingeplant: F1 10.12. 10:00, F2 10.12. 18:00, F3 11.12. 10:00 (Metricool 461410505, 461410638, 461495236).
-- Danach jeden Tag 2 Folgen, fortlaufend: **F4 11.12. 18:00, F5 12.12. 10:00, F6 12.12. 18:00, …, F15 16.12. 10:00.** Gewinner-Folgen (gerade Nummer) laufen um 18:00, Verlierer-Folgen (ungerade) am nächsten Tag um 10:00.
+- Danach jeden Tag 2 Folgen, fortlaufend: **F4 11.12. 18:00, F5 12.12. 10:00, F6 12.12. 18:00, …, F15 17.12. 10:00.** Gewinner-Folgen (gerade Nummer) laufen um 18:00, Verlierer-Folgen (ungerade) am nächsten Tag um 10:00.
 - **Jeden Morgen produzieren zwei Läufe** (siehe `PRODUKTION.md`): Lauf A macht die Gewinner-Folge für **heute 18:00** (Abstimmung kurz vorher auswerten), Lauf B die Verlierer-Folge desselben Paars für **morgen 10:00**. Beide planen ihr Video selbst über Metricool ein (der 18-Uhr-Upload-Lauf fasst 14 Tage nicht an).
