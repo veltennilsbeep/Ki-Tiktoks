@@ -1,0 +1,14 @@
+Alle Soundeffekte: Mixkit (kostenlose Lizenz), aus shared/sound-effects/
+wecker_piep.mp3      mixkit_989  Alarm digital clock beep
+platte_kratzer.mp3   mixkit_702  Record player vinyl scratch
+swoosh_kurz.mp3      mixkit_1464 Quick swoosh accent
+pop_klick.mp3        mixkit_2364 Hard pop click
+nachricht.mp3        mixkit_911  Interface hint notification
+stempel.mp3          mixkit_2151 Soft quick punch
+fliegen.mp3          mixkit_2697 Fly wings movement
+insekt_rennt.mp3     mixkit_37   Cartoon insect running fast
+pop_whoosh.mp3       mixkit_3005 Explainer video pops whoosh light pop
+fail_ton.mp3         mixkit_2876 Funny fail low tone
+fehler_summer.mp3    mixkit_2964 System beep buzzer fail
+uebergang_swoosh.mp3 mixkit_1474 Transition windy swoosh
+pop_cluster.mp3      mixkit_2359 Silly pop cluster

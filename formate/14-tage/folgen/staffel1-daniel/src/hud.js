@@ -149,3 +149,28 @@ export function voteBackground(cols = ['#2f6fe0', '#22a05a']) {
   x.strokeStyle = 'rgba(255,212,59,0.6)'; x.lineWidth = 6; for (const [px, py] of [[90, 900], [1000, 1100], [130, 1250], [960, 760]]) { x.beginPath(); for (let k = 0; k < 6; k++) x.lineTo(px + (k % 2 ? 18 : -18), py + k * 22); x.stroke(); }
   return c;
 }
+
+// ---------- Zug-Einblendung „Lea kommt in X Tagen“ (nur kurz, wenn die Tage gesagt werden) ----------
+// tage: Resttage, von: Gesamt, k: 0–1 Fortschritt der Einblendung (rein, Zug fährt, raus), y: Mitte in 1080er-Pixeln
+export function trainPanel(x, s, tage, k = 1, o = {}) {
+  const von = o.von ?? 14; const inK = ease(k / 0.18), outK = k > 0.85 ? ease((k - 0.85) / 0.15) : 0; if (inK <= 0 || outK >= 1) return;
+  x.save(); x.scale(s, s); const w = 900, h = 230, X = 90, Y = (o.y ?? 330) - h / 2 - (1 - inK) * 60 - outK * 60; x.globalAlpha = inK * (1 - outK);
+  panel(x, X, Y, w, h, 34, 'rgba(14,16,24,0.88)'); leaAvatar(x, X + 70, Y + 64, 34);
+  txt(x, 'LEA KOMMT IN', X + 124, Y + 78, { px: 44, col: '#fff' }); const tg = `${tage} ${tage === 1 ? 'TAG' : 'TAGEN'}`; txt(x, tg, X + w - 36, Y + 80, { px: 64, align: 'right', col: COL.gelb });
+  const ly = Y + 165, l0 = X + 170, l1 = X + w - 110; x.strokeStyle = 'rgba(255,255,255,0.3)'; x.lineWidth = 8; x.setLineDash([18, 14]); x.beginPath(); x.moveTo(l0, ly); x.lineTo(l1, ly); x.stroke(); x.setLineDash([]);
+  const p0 = 1 - Math.min(von, tage + 1) / von, p1 = 1 - tage / von; const pr = p0 + (p1 - p0) * ease((k - 0.15) / 0.45);
+  x.strokeStyle = COL.pink; x.lineWidth = 8; x.beginPath(); x.moveTo(l0, ly); x.lineTo(l0 + (l1 - l0) * pr, ly); x.stroke();
+  txt(x, 'WIEN', X + 36, ly + 14, { px: 36 }); emo(x, '🏠', X + w - 62, ly - 4, 64); emo(x, '🚆', l0 + (l1 - l0) * pr, ly - 8, 70); x.restore();
+}
+
+// ---------- Regler UNGEPFLEGT ↔ CHAD (am Ende jeder Folge) ----------
+// von/nach: 0–100 (0 = ganz ungepflegt), k: 0–1 Fortschritt (rein, Zeiger fährt), y: Mitte in 1080er-Pixeln
+export function chadMeter(x, s, von, nach, k = 1, o = {}) {
+  const inK = ease(k / 0.2); if (inK <= 0) return; x.save(); x.scale(s, s); const w = 960, h = 250, X = 60, Y = (o.y ?? 560) - h / 2 + (1 - inK) * 80; x.globalAlpha = inK;
+  panel(x, X, Y, w, h, 34, 'rgba(14,16,24,0.9)'); txt(x, o.titel ?? 'STAND HEUTE', X + w / 2, Y + 62, { px: 40, align: 'center', col: '#c9cbd6' });
+  const bx = X + 40, bw = w - 80, by = Y + 92, bh = 58; const g = x.createLinearGradient(bx, 0, bx + bw, 0); g.addColorStop(0, COL.rot); g.addColorStop(0.5, COL.gelb); g.addColorStop(1, COL.gruen);
+  rr(x, bx, by, bw, bh, 29); x.fillStyle = g; x.fill(); for (let i = 1; i < 10; i++) { x.fillStyle = 'rgba(0,0,0,0.18)'; x.fillRect(bx + bw * i / 10 - 2, by + 8, 4, bh - 16); }
+  const v = von + (nach - von) * ease((k - 0.25) / 0.5); const px = bx + 24 + (bw - 48) * v / 100; const wob = k > 0.75 ? Math.sin(k * 60) * 3 * (1 - k) : 0;
+  x.save(); x.translate(px + wob, by + bh / 2); x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 12; x.fillStyle = '#fff'; x.beginPath(); x.arc(0, 0, 40, 0, 7); x.fill(); x.shadowColor = 'transparent'; x.lineWidth = 6; x.strokeStyle = '#111'; x.stroke(); emo(x, v < 20 ? '🤢' : v < 45 ? '😬' : v < 75 ? '🙂' : '😎', 0, 2, 50); x.restore();
+  txt(x, 'UNGEPFLEGT', bx, by + bh + 52, { px: 38, col: COL.rot }); txt(x, 'CHAD', bx + bw, by + bh + 52, { px: 38, align: 'right', col: COL.gruen }); x.restore();
+}
