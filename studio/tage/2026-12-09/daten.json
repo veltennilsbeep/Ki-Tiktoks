@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-09",
- "stand": "10:50 – Produktion Meine Schule (Video 2)",
+ "stand": "10:49 – Produktion Backrooms",
  "zusammenfassung": "Notfall-Alarm Teil 2 knallt: 3.597 TikTok-Views und 37 Kommentare – die Serie wächst von Teil zu Teil. Tier Architekt hat jetzt drei YouTube-Treffer (Kaninchen 143k, Schildkröte 36k, Elefant 12k) und +149 Abos an einem Tag. Ronblox: Monsterschule nur 865 (Tauben 3.178) – das Story-System braucht stärkere Hooks. Backrooms bleibt trotz Tage-Format bei ~210 → heute kräftiger Umbau. Achtung: Für Tier-Doku, Backrooms und Notfall gibt es keinen zweiten Produktionslauf – die 18:00-Slots heute sind leer. Heute raus: Notfall Teil 3, Wellensittich, Backrooms Tag 3 (je 10:00), Noten-Geld 18:00.",
  "kanaele": [
   {
@@ -201,6 +201,37 @@
     "youtube_titel": "Dein Hund braucht KEINEN Garten 🐶",
     "tiktok_titel": "Dein Hund braucht KEINEN Garten 🐶",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-tier-doku-hund.mp4"
+   }
+  },
+  {
+   "id": "2026-12-09-backrooms-level33-tag4",
+   "format": "Backrooms (Tage)",
+   "ordner": "formate/backrooms/folgen/2026-12-09-level33-tag4",
+   "titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33",
+   "dauer": "59 s",
+   "slot": "10:00",
+   "was_neu": [
+    "Umbau nach zwei schwachen TikTok-Tagen (211/231 Views): Frame 0 ist die Gefahr – eine Puppe greift dir auf der Rolltreppe von hinten an die Schulter, keine Raum-Totale, kein Reinlaufen",
+    "Hook-Text oben ist die Gefahr in Worten („LAUF NIE GEGEN DIE ROLLTREPPE“), „TAG 4“ nur noch klein darüber; Regel schon nach 6 s gesprochen und auf Hängeschildern unter jeder Brücke",
+    "Komplett neue Welt statt Umschilderung: endlose Rolltreppen-Halle mit 9 Galerie-Stockwerken, Läden, Brücken mit Stockwerksnummern 11–17, zwei Rolltreppen mit echt laufenden Stufen, Ausstieg mit AUSGANG oben",
+    "Neue Gefahr (nicht wie gestern): Hindernis/Wahl des Weges – Puppen als Fahrgäste, die Rolltreppe ruckt, bleibt stehen und fährt rückwärts zu den wartenden Puppen",
+    "Frage mit Falle: A „Treppe hochrennen“ / B „übers Geländer springen“ – nach dem Richtungswechsel ist hoch = gegen die Fahrtrichtung. Neuer Kollege Orange „05“ rennt hoch, wird zu den Puppen gezogen, nur seine Taschenlampe leuchtet zwischen ihren Füßen",
+    "Gruselmomente: Puppen auf der Gegenrolltreppe drehen beim Vorbeifahren die Köpfe, unten warten sie mit offenen Armen, die Puppe vor dir dreht den Kopf ganz nach hinten",
+    "67 Einstellungen, Ø 0,88 s; Figuren im Standbild-Stil, fahren aber mit den Stufen mit"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Standbilder je Einstellung in 3 Runden + komplette 540er-Vorschau): Regel-Schild zu tief und Schrift über den Rand, 9 Kameras in Decken/Brücken/Säulen/hinter Handläufen, 6 Einstellungen zu nah, Puppen zeigten beim Kopfdrehen den Hinterkopf, Taschenlampe unsichtbar, Kugelleuchte vor der Linse, Kollege rannte unlogisch 11 m weg → alles behoben, Kamera-Sicherung eingebaut",
+    "Durchgang 2 (finale 1080er-Frames, Kontaktblätter alle 0,3 s + Schwarzbild-/Sprung-Check): angeschnittene Regel-Schilder in 8 Einstellungen, Kabel durch die Schrift, Lichtsprung in einer Einstellung, nach dem Sprung stand die Figur auf der falschen Rolltreppe, Puppen sanken unten in den Boden → korrigiert, 450 Frames neu gerendert",
+    "Automatisch: keine Schwarzbilder; Ton −14,5 LUFS, Spitze −2,3 dBFS, Musik 13,6 dB unter der Stimme (alle drei Musik-Abschnitte), kein SFX lauter als die Stimme, erste 2 s nur Raumton (−33 dB); Untertitel an 13 Stellen ±1 Frame; Ende 0,2 s nach dem letzten Wort; 1080×1920"
+   ],
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-09-backrooms-level33-tag4.mp4",
+   "upload": {
+    "text": "Tag 4 in Level 33 – die Rolltreppe hört nie auf 😱 Und dann fährt sie plötzlich rückwärts … direkt zu den Puppen. Treppe hochrennen oder übers Geländer springen – was hättest du gemacht? 👇 Idee: Backrooms Wiki (Fandom, „Liminal Retail“), CC BY-SA 3.0. Puppen-Modell: „Eric“ von Renderpeople (CC BY 4.0). Texturen: Yasu's Backrooms Material Pack (@mvyasu, CC BY 4.0), Poly Haven (CC0). Sounds: Mixkit. #backrooms #horror #gruselig #deutsch #liminalspaces #creepypasta #shorts",
+    "youtube_titel": "Tag 4: Die Rolltreppe hört nie auf 😱 Backrooms Level 33 #shorts",
+    "tiktok_titel": "Tag 4: Die Rolltreppe hört nie auf 😱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-backrooms-level33-tag4.mp4",
+    "hinweis": "Produktionslauf hatte keinen Schreibzugriff aufs Uploads-Repo. Final-MP4 liegt im Arbeits-Repo auf dem Zweig upload-tmp-backrooms-tag4 unter videos/2026-12-09-backrooms-level33-tag4.mp4 → vor dem Einplanen nach ki-tiktoks-uploads/videos/ kopieren (falls der Zweig fehlt: aus dem Folgen-Ordner neu rendern, siehe PASSLOG)."
    }
   },
   {
