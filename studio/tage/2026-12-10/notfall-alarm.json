@@ -4,18 +4,18 @@
       "id": "2026-12-10-notfall-alarm-schulbus-teil2",
       "format": "Notfall-Alarm (Frutiger Professor)",
       "titel": "Der Schulbus – Teil 2 (Schluss)",
-      "dauer": "80 s",
+      "dauer": "76 s",
       "was_neu": [
-        "Letzter Teil mit klarer Auflösung statt A/B-Karte (Nils’ Wunsch): Nachricht „POLIZEI – Wir sind da. Bleib, wo du bist.“, Martinshorn, zwei Beamte rennen durchs Gartentor, der Fahrer hebt die Hände",
-        "Schluss-Gedanke in den letzten 10 s: Die Nachrichten kamen die ganze Zeit von der Polizei, Kowalski und der Fahrer festgenommen, Mia gezwungen – „Und ich kam zum ersten Mal zu spät zur Schule.“ + Schild „DER SCHULBUS · ENDE“",
-        "4 Orte am Stück: Dorfstraße → begehbare Bäckerei (Laden, Theke, Brotregal) → Backstube mit Ofen → Hinterhof und Gärten",
-        "Wendung: Kowalski redet ganz ruhig mit dem falschen Fahrer – die beiden kennen sich; Fahrer sucht Ben im Laden, Bäckerin lügt für ihn",
-        "Neue Figur Bäckerin (Stimme Hannah), Untertitel-Animation ruhig nach der Regel vom 09.12."
+        "v2 nach Nils’ Feedback (Chat 10.12.): neue Hook – Ben steht vor Kowalskis Auto, Kowalski: „Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!“, schneller Dreh, der Bus ist 14 m weg, rast heran, schert knapp an Ben vorbei und bremst neben ihm (Hupe, Whoosh, Bremse)",
+        "Erklär-Satz und langsamer Kameraschwenk raus – Bäckerei schon bei 0:13 statt 0:17; ab der Bäckerei alles wie v1",
+        "Ende direkt nach der Festnahme gekappt („Mia hatten sie gezwungen“ und „zu spät zur Schule“ raus)",
+        "Neuer Schluss-Appell: „Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!“ + Chip „DER SCHULBUS · ENDE / Kommentieren · Folgen“",
+        "Bus hat jetzt Windschutzscheibe, geschlossene Frontecken und Zielanzeige „7 SCHULE“ (für die Nahaufnahme)"
       ],
       "pruefung": [
-        "Durchgang 1 (Kontaktblatt alle 2 s + Detailbilder Schluss): Polizist lief direkt an der Kamera vorbei (Kopf füllte das Bild) → Wege weiter weg; Festnahme zu nah → Kamera 1 m zurück; Mia-Einstellung verdeckte das Tor → Kamera versetzt",
-        "Durchgang 2 (final 1080×1920, ss2, 82 MB): keine Schwarzbilder; Musik 12,2 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,6 / Musik −28,8 LUFS), gesamt −16,8 LUFS; Stimme ungefiltert; Ende 0,28 s nach dem letzten Wort",
-        "Ehrlich: Beim Reinrennen in die Bäckerei (0:17) huscht für 2 Bilder ein Türpfosten durchs Bild; bei Kopfdrehungen sieht man kurz Wände; Polizeiauto hinter den Gärten ist kaum zu sehen, das Blaulicht wirkt bei Tageslicht schwach"
+        "Durchgang 1 (Testbilder Hook): Fahrer saß beim fahrenden, lenkenden Bus außerhalb der Karosserie → fährt jetzt mit Bus-Drehung mit; Bus vorn offen (keine Scheibe, offene Ecken) → ergänzt; Kamera 0,4 m weiter weg vom Bus",
+        "Durchgang 2 (final 1080×1920, ss2, 92 MB): Teil ab Bäckerei Bild für Bild wie v1; Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS), gesamt −16,5 LUFS; Bus-Geräusche im Hook +4 dB, Stimme bleibt ~5 dB drüber; Ende 0,29 s nach dem letzten Wort",
+        "Ehrlich: Beim Dreh zum Bus (0:02) sieht man für ein paar Bilder die Bäckerwand verwischt; während des Appells steht die Kamera auf der Festnahme (wenig Bewegung, 4 s)"
       ],
       "slot": "10:00",
       "status": "wartet",
