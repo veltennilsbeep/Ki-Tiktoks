@@ -2,11 +2,14 @@
 
 **Idee:** Ego-Perspektive, eine durchgehende Einstellung ohne Schnitt. Eine „Unbekannte Nummer“ schickt dir Regeln aufs Handy. Wer die Gefahr ist, bleibt offen – am Ende musst du dich entscheiden: „Wem vertraust du? A oder B“ (für die Kommentare).
 
-## NEUE GESCHICHTE NUR NACH FREIGABE (Nils, 10.12.) – gilt ab 11.12., hat Vorrang vor „Serie in Teilen“
+## TAGESABLAUF AB 11.12. (Nils, 10.12.) – hat Vorrang vor „Serie in Teilen“ und vor allem darunter
 - **Der Schulbus ist mit Teil 2 (10.12., Slot 11.12. 10:00) abgeschlossen** – mit Auflösung (Polizei schrieb die Nachrichten, Kowalski + Fahrer festgenommen) statt A/B-Karte. Nils fand das Szenario zu nah an seinem Beispielvideo kopiert und nicht wirklich gut.
-- **Ab jetzt wird für eine neue Geschichte erst das Skript vorgelegt, NICHT produziert.** Lauf: Story/Plot + komplettes Skript (Tabelle wie in `folgen/*/SKRIPT.md`, Orte, Figuren, Wendungen, wie die Teile enden) schreiben, committen und Nils im Thread zeigen. **Keine ElevenLabs-Generierung, keine Szene, kein Render, bevor Nils das Skript freigegeben hat.** Kommt bis zum Lauf-Ende keine Freigabe: an dem Tag kein Notfall-Alarm-Video (das ist okay).
-- Nach der Freigabe: Stimmen erst generieren, wenn das Skript final ist (ElevenLabs-Credits sind der Engpass, nicht Claude) – jede Zeile genau 1×, nichts doppelt.
-- Story-Qualität: eigene Szenarien ausdenken, nicht die Beispielvideos nachbauen. Jede Geschichte braucht von Anfang an eine geplante Auflösung (wer schreibt die Nachrichten und warum), die in den letzten 5–10 s des letzten Teils klar erzählt wird.
+- **Jeden Morgen zwei Dinge:**
+  1. **2 Videos produzieren** (Slot 10:00 und 18:00) – aus dem Skript, das Nils **am Vortag freigegeben** hat (z. B. Teil 1 + Teil 2 einer neuen Miniserie). Freigegebene Skripte liegen in `formate/notfall-alarm/skripte/<datum>-<story>.md` mit Zeile `Status: freigegeben` (oder Nils hat im Thread/Chat zugestimmt). Nichts anderes produzieren.
+  2. **Eine neue Skriptidee für den nächsten Tag vorlegen** (nächste 2 Teile derselben Miniserie oder eine neue Miniserie): komplettes Skript als `formate/notfall-alarm/skripte/<morgen>-<story>.md` mit `Status: wartet auf Nils`, committen, Nils im Thread kurz zeigen. Nils bestätigt oder ändert im Laufe des Tages.
+- **Ohne freigegebenes Skript: keine ElevenLabs-Generierung, kein Render** (an dem Tag dann kein Notfall-Alarm-Video – okay). ElevenLabs-Credits sind der Engpass: jede Zeile genau 1× generieren, erst wenn das Skript final ist; vorher Guthaben prüfen.
+- Story-Qualität: eigene Szenarien ausdenken, nicht die Beispielvideos nachbauen. Jede Miniserie braucht von Anfang an eine geplante Auflösung (wer schreibt die Nachrichten und warum), die in den letzten 5–10 s des letzten Teils klar erzählt wird.
+- Die erste neue Story (Teil 1+2 für den 11.12.) entsteht am 10.12. in einer eigenen Aufgabe „Neue Notfall-Alarm-Story planen“.
 
 ## FESTE REGELN FÜR JEDEN TEIL (Nils, 07.12.) – haben Vorrang vor allem darunter
 1. **Erst die Situation, dann die Nachricht.** Der Zuschauer muss in den ersten Sekunden sehen, WO er ist (Ort klar erkennbar: Schild, typische Möbel, Leute) und WAS er gerade tun soll (jemand fordert ihn zu etwas auf). **Erst danach** kommt die Nachricht und sagt ihm etwas anderes. So ist sofort klar: Du bist da, du sollst X, die Nachricht sagt Y.

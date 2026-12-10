@@ -71,7 +71,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 
 ## B) Produktion (zwei Läufe pro Format: Lauf 1 ab ca. 06:15 = Video 1/Slot 10:00, Lauf 2 ab ca. 09:15 = Video 2/Slot 18:00)
 0. **Lauf 2:** zuerst warten, bis Video 1 des Tages in `studio/tage/<datum>/<format>.json` steht (bis zu 2 h alle 5 Min. `git fetch`). Dann das zweite Thema aus dem Plan nehmen (nie dasselbe wie Video 1); bei Serien den nächsten Tag/Teil direkt nach Video 1. Ist Video 1 nach 2 h nicht da: trotzdem ein anderes Thema bauen und Nils in der Nachricht sagen, dass Video 1 fehlt. Video 2 wird an die `videos`-Liste derselben JSON-Datei **angehängt** (nie Video 1 überschreiben; vor dem Schreiben pullen, bei Push-Konflikt rebasen und die Liste zusammenführen).
-0b. **Notfall-Alarm (Nils, 10.12.):** Neue Geschichte = erst nur Skript zur Freigabe an Nils, keine Stimmen/kein Render ohne sein OK (Details `formate/notfall-alarm/FORMAT.md`, Abschnitt „NEUE GESCHICHTE NUR NACH FREIGABE“).
+0b. **Notfall-Alarm (Nils, 10.12., ab 11.12.):** Jeden Morgen 2 Videos (10:00 + 18:00) aus dem am Vortag von Nils freigegebenen Skript bauen und zusätzlich eine neue Skriptidee für den nächsten Tag zur Freigabe vorlegen. Ohne Freigabe keine Stimmen, kein Render. Details `formate/notfall-alarm/FORMAT.md`, Abschnitt „TAGESABLAUF AB 11.12.“.
 1. Auf den Plan warten: bis zu 30 Min. alle 2 Min. `git fetch` und nach `studio/plan/<datum>/<format>.md` schauen. Fehlt er danach: selbst kurz analysieren (A1–A3 nur für dieses Format).
 2. Skills des Formats laden und befolgen. Neuer Ordner `formate/<format>/folgen/<datum>-<thema>/`, Vorlage = neueste Folge.
 3. Skript → ElevenLabs-Voice-Over (Stimme laut Skill) → Downloader-Auftrag (siehe CLAUDE.md) → Szene bauen.
