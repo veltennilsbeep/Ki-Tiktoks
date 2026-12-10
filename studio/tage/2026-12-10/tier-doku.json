@@ -18,18 +18,21 @@
     "v3: nur Bild-Overlay geändert, Segmente 0–12 s neu gerendert; erste 8 s mit 3 Bildern/s geprüft (Titel erst bei „Aber dein Chinchilla …“), 0 Schwarzbilder/Ausreißer, Musik 14,5 dB unter der Stimme",
     "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s): Kamera steckte im Karton (braunes Bild) → Karton/Schüssel/Sandbad als Hindernis; Nordzimmer-Totale blickte gegen die Wand bzw. in die offene Tür/das Regal → feste Kameraposition; Gehege-Totalen zu eng → feste Ecken-Kameras; Sand-Strahl zu dick, Sack fehlte → dünner Strahl + Sandsack; Partner-Tier von hinten → dreht zur Kamera; Payoff-Nahaufnahmen zeigten nur graues Fell → Gesicht; Wälzen zu hektisch → ruhiger; Schnurrhaare zu dick → dünn ohne Kontur",
     "Durchgang 2 (final 1080×1920 ss1.5): Kontaktblatt ok, erste Bilder = Hook-Titel, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Wälzen, Sonnenstrahlen-Icon, Schnitten) – kein echtes Flackern. Ehrlich: Gehege-Aufbau-Totalen zeigen anfangs viel leere Wand, Kabel- und Parcours-Einstellungen sind eher schwach",
-    "Ton: −14,0 LUFS, Musik 14,5 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 44 MB"
+    "Ton: −14,0 LUFS, Musik 14,5 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 44 MB",
+    "Upload-Lauf 10.12.: Post-Text ohne „Am Ende: Wie viele Haare …“ eingeplant – die Payoff-Frage ist seit v2 raus (Video 78 s, words.json ohne Haarwurzel)."
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-10-tier-doku-chinchilla.mp4",
    "upload": {
-    "text": "Dein Chinchilla braucht KEIN Wasser 🐭 Es badet in Sand – und wir bauen ihm Kühlzone, Kletter-Gehege, Nage-Ecke & Abend-Auslauf. Am Ende: Wie viele Haare wachsen aus einer einzigen Haarwurzel? 🤯 #tierarchitekt #chinchilla #haustiere #tiertipps #animation #shorts",
+    "text": "Dein Chinchilla braucht KEIN Wasser 🐭 Es badet in Sand – und wir bauen ihm Kühlzone, Kletter-Gehege, Nage-Ecke & Abend-Auslauf. #tierarchitekt #chinchilla #haustiere #tiertipps #animation #shorts",
     "youtube_titel": "Dein Chinchilla braucht KEIN Wasser 🐭",
     "tiktok_titel": "Dein Chinchilla braucht KEIN Wasser 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-10-tier-doku-chinchilla.mp4"
    },
-   "version": "v3 (Chat mit Nils, 10.12.)"
+   "version": "v3 (Chat mit Nils, 10.12.)",
+   "geplant_fuer": "2026-12-11 10:00",
+   "metricool_post": 462749749
   }
  ]
 }
