@@ -33,6 +33,7 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
 
 ## Ende
+**Seit 10.12. (Nils):** Nach der A/B-Frage immer ein kurzer Appell „kommentieren + folgen“ (Ben, laut, Untertitel), siehe FORMAT.md Regel 8. Letzter Teil einer Geschichte: Auflösung in 1 Satz, dann Appell, dann Schluss.
 Notification-Karte im Stil der Regel-Karten: „UNBEKANNTE NUMMER · WEM VERTRAUST DU?“, Option A / Option B, „Schreib A oder B in die Kommentare“. Ben liest die Frage vor, Video endet 0,3 s nach dem letzten Wort.
 
 ## Ablauf Technik

@@ -16,12 +16,12 @@ s=s.replace(old,new); open(p,'w').write(s)
 # Teil 2 = Schluss der Geschichte (Nils 10.12.): no A/B card, instead a small "ENDE" chip during the last sentence
 s=open(p).read()
 old="const kt = easeOutBack((t-EV.CARD)/0.35); tk.style.opacity = t<EV.CARD?0:1; tk.style.transform = `scale(${0.6+0.4*kt}) rotate(-1deg)`;"
-new=("tk.style.opacity = 0; const T_END = LN.t05[0] + (LINES.find(l=>l[5]==='t05')[4][19]||7.2) - 0.1; const ke = easeOutBack((t-T_END)/0.4);"
+new=("tk.style.opacity = 0; const T_END = LN.cta[0] - 0.1; const ke = easeOutBack((t-T_END)/0.4);"
      " endchip.style.opacity = t<T_END?0:Math.min(1,(t-T_END)/0.15).toFixed(3); endchip.style.transform = `translateX(-50%) scale(${(0.7+0.3*ke).toFixed(4)}) rotate(-1deg)`;")
 assert old in s, 'card line not found'
 s=s.replace(old,new)
 old2="const WORDS = [];"
-new2=("const endchip = add(`<div style=\"position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#fff;color:#1b1b22;border-radius:22px;padding:18px 36px;font:900 46px 'Inter Display',Inter,sans-serif;letter-spacing:2px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-bottom:6px solid #ff7a1a;white-space:nowrap;opacity:0\">DER SCHULBUS · <span style=\"color:#ff7a1a\">ENDE</span></div>`);\n"
+new2=("const endchip = add(`<div style=\"position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#fff;color:#1b1b22;border-radius:22px;padding:18px 36px;font:900 46px 'Inter Display',Inter,sans-serif;letter-spacing:2px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-bottom:6px solid #ff7a1a;white-space:nowrap;opacity:0\">DER SCHULBUS · <span style=\"color:#ff7a1a\">ENDE</span><div style=\"font:800 30px Inter,sans-serif;letter-spacing:1px;color:#55555d;text-align:center;margin-top:6px\">Kommentieren · Folgen ▼</div></div>`);\n"
       "const WORDS = [];")
 assert s.count(old2)==1; s=s.replace(old2,new2)
 open(p,'w').write(s)

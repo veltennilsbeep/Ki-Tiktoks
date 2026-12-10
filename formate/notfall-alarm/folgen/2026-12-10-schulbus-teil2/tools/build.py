@@ -18,9 +18,9 @@ def align(path,txt):
         rel.append(round(r,3))
     return {'first':first,'end':a0['end'],'rel':rel}
 L=[ # key, who, text (alignment), subtitle html (None = message read), gap before
- ('k01','kow','Ben! Er kommt zurück! Steig sofort in mein Auto!','<b>Ben!</b> Er kommt <i>zurück!</i> Steig sofort in mein <b>Auto!</b>',0.35),
- ('b01','me','Nein! Ich steig in kein Auto!','<i>Nein!</i> Ich steig in <b>kein Auto!</b>',0.2),
- ('t01','think','Ein Fremder hat unseren Schulbus geklaut. Ich bin hinten rausgesprungen. Und jetzt kommt er zurück.','Ein <i>Fremder</i> hat unseren <b>Schulbus</b> geklaut. Ich bin hinten rausgesprungen. Und jetzt kommt er <i>zurück.</i>',0.2),
+ # v2 (Nils 10.12.): neue Hook - Kowalski am Auto, Dreh zum Bus, der Bus rast heran und bremst neben Ben; Zusammenfassung t01 raus
+ ('k00','kow','Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!','<b>Ben,</b> steig in mein <b>Auto!</b> Der <i>Bus</i> fährt direkt auf <i>dich</i> zu!',0.2),
+ ('b01','me','Nein! Ich steig in kein Auto!','<i>Nein!</i> Ich steig in <b>kein Auto!</b>',1.0),
  ('R5',None,None,None,0.2),
  ('r5','read','Lauf in die Bäckerei. Sofort.',None,0.38),
  ('k02','kow','Ben, nicht! Da drin kann ich dich nicht beschützen!','Ben, <i>nicht!</i> Da drin kann ich dich nicht <b>beschützen!</b>',0.3),
@@ -44,7 +44,9 @@ L=[ # key, who, text (alignment), subtitle html (None = message read), gap befor
  ('t04','think','Mia ist meine beste Freundin. Aber woher wusste der Fahrer, wie ich heiße?','Mia ist meine <b>beste Freundin.</b> Aber woher wusste der Fahrer, wie ich <i>heiße?</i>',0.25),
  ('R8',None,None,None,0.25),
  ('r8','read','Polizei. Wir sind da. Bleib, wo du bist.',None,0.38),
- ('t05','think','Die Nachrichten kamen die ganze Zeit von der Polizei. Kowalski und der Fahrer wurden festgenommen. Mia hatten sie gezwungen. Und ich kam zum ersten Mal zu spät zur Schule.','Die <b>Nachrichten</b> kamen die ganze Zeit von der <b>Polizei.</b> Kowalski und der Fahrer wurden <i>festgenommen.</i> Mia hatten sie <i>gezwungen.</i> Und ich kam zum ersten Mal zu <b>spät</b> zur Schule.',0.35),
+ # v2 (Nils 10.12.): Ende direkt nach der Festnahme kappen, dann Appell kommentieren + folgen (gilt für alle neuen Videos)
+ ('t05k','think','Die Nachrichten kamen die ganze Zeit von der Polizei. Kowalski und der Fahrer wurden festgenommen.','Die <b>Nachrichten</b> kamen die ganze Zeit von der <b>Polizei.</b> Kowalski und der Fahrer wurden <i>festgenommen.</i>',0.35),
+ ('cta','me','Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!','Hättest du den <b>Nachrichten</b> vertraut? <b>Kommentier</b> und <b>folg</b> für die nächste Geschichte!',0.3),
 ]
 TEMPO={}
 t=0.0; out={'lines':[],'events':{},'vo':{}}

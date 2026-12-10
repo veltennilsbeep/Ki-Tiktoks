@@ -47,6 +47,13 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 - Neue Stimmen: Mia = Lotte, falscher Fahrer = Leonard Berger (Lpl4mdZ3QP3R1V6iShDZ), Kowalski = Bastian (l1MmkbjOiSIpNzsgSH4R). SFX neu aus dem Repo: Notalarm (zug/mixkit_991), Tür (mixkit_1637), Bremse (hydraulic_hiss), Vögel, Kinder im Bus (people_indoor).
 - Render: 1 fps bei ss2 in 4 Prozessen (diese Umgebung hat 4 Kerne) → 2251 Bilder ≈ 45 min.
 
+**Nils’ Feedback 10.12. ~15:40 (Chat) → Schulbus Teil 2 v2:**
+- Story und Animation ab der Bäckerei „sehr schön“ → unverändert gelassen (nur zeitlich nach vorn gerückt).
+- Hook war langweilig: leere Straße, Bus 50 m weit weg mit 1 km/h, langsamer Kameradreh, Erklär-Satz. → Neu: Ben steht vor Kowalskis Auto, Kowalski „Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!“, Dreh in 0,7 s, der Bus ist 14 m weg, rast mit ~10 m/s heran, schert knapp an Ben vorbei und bremst neben ihm (Hupe, Whoosh, Bremse). Zusammenfassung t01 gestrichen. Bäckerei jetzt bei 13,3 s statt 17,1 s.
+- Ende: nach der Festnahme sofort Schluss („Mia hatten sie gezwungen“ und „zu spät zur Schule“ raus), dann Appell „Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!“ + Chip „DER SCHULBUS · ENDE / Kommentieren · Folgen“.
+- **Neue Dauerregel:** jedes neue Video endet mit Kommentar- + Folgen-Appell (FORMAT.md Regel 8–10).
+- Technik: Bus hatte kein Frontglas und offene Frontecken (war nur für Innen-/Fernansicht gebaut) → Windschutzscheibe, Eckwände, Zielanzeige „7 SCHULE“ ergänzt. Fahrer sitzt im Weltkoordinatensystem → bei fahrendem/lenkendem Bus über Bus-Position + Drehung mitführen. Kamera-Yaw nach dem neuen Hook um 2π verschoben (gleiches Bild, Drehung läuft stetig weiter). Nur 2 neue Stimmzeilen (85 Credits), t05 aus der alten Datei geschnitten.
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|

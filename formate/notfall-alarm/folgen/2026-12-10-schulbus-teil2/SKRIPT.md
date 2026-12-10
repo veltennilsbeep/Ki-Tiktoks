@@ -38,3 +38,8 @@ Untertitel-Farben: Mia mint `#9ff0d0`, Fahrer hellrot `#ff8f8f`, Kowalski orange
 ## Technik
 `tools/build.py` → `code/data.js`, `tools/assemble.sh` → `code/schulbus.html` (Engine aus Arztpraxis Teil 3 + `part_timeline.js` + `part_world.js`), `code/mix.py audio mix.wav`, Render `PAGE='schulbus.html?ss=2' node seq2.mjs x f0 f1 frames`.
 Neu: Bäckerei hohl gebaut (Laden mit Theke/Vitrine/Brotregal, Backstube mit Etagenofen, Mehlsäcken, Blechwagen), Hinterhof mit Ziegelmauern, Tonnen, Kisten, Fahrrad, Zaun mit Gartentor, dahinter Gärten bis zur Häuserreihe. Bus hat eine Fahrertür. Untertitel-Pop subtil (CLAUDE.md 09.12.).
+
+## v2 (10.12. nachmittags, Nils' Feedback im Chat)
+- **Hook neu:** k00 Kowalski (neu, Bastian): „Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!“ – Ben steht vor Kowalskis Auto, bei „Der Bus“ Dreh (0,7 s) zum Bus, der 14 m weg ist und mit ~10 m/s heranrast, knapp an Ben vorbeischert (Hupe, Whoosh) und direkt neben ihm bremst. Dann b01 „Nein! Ich steig in kein Auto!“ zu Kowalski, Regel 5. t01 (Zusammenfassung) gestrichen. Bäckerei bei 13,3 s statt 17,1 s; ab dort alles wie v1.
+- **Ende:** t05k = t05 nur bis „…wurden festgenommen.“ (aus vo_t05.mp3 geschnitten), dann cta (neu, Daniel): „Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!“ mit Chip „DER SCHULBUS · ENDE / Kommentieren · Folgen ▼“. 76 s.
+- Bus: Windschutzscheibe, geschlossene Frontecken, Zielanzeige „7 SCHULE“ (für die Nahaufnahme im Hook).

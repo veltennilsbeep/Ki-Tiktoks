@@ -747,6 +747,20 @@ bb(at(mesh(rbox(0.16,0.26,0.04,0.02),'#c9cbd0'), DW/2+0.17,1.5,Z0-0.01));
   bb(at(mesh(rbox(BUS_W,0.08,0.4,0.03), C.frame), 0,1.06,fz-0.45));
   bb(at(mesh(rbox(0.08,0.9,0.08,0.03), C.frame), 0,1.5,fz-0.62));
   bb(at(mesh(rbox(0.2,0.12,0.06,0.02), '#18181c'), 0.3,1.8,fz+0.02));
+  // v2: close the front corners (bus is now seen from outside up close): side walls between the side and the front face, roof cap, upper front panel
+  for (const sx of [-1,1]){ const x=sx*(BUS_W/2+0.03);
+    bb(at(mesh(new THREE.BoxGeometry(0.06,1.38,0.72), C.yellow), x,0.27,fz-0.33));
+    bb(at(mesh(new THREE.BoxGeometry(0.06,0.92,0.72), '#3b4a55'), x,1.42,fz-0.33));
+    bb(at(mesh(new THREE.BoxGeometry(0.07,0.06,0.74), '#1b1b20'), x,0.98,fz-0.33));
+    bb(at(mesh(new THREE.BoxGeometry(0.06,0.5,0.72), C.yellow), x,2.13,fz-0.33)); }
+  bb(at(mesh(new THREE.BoxGeometry(BUS_W+0.1,0.5,0.06), C.yellow), 0,2.13,fz-0.66));
+  bb(at(mesh(rbox(BUS_W+0.12,0.1,0.8,0.04), '#f4f3ef'), 0,2.38,fz-0.3));
+  // v2: windshield (the bus is now seen from the front, close up) - tinted glass, colour pass only, black rubber frame
+  { const ws=new THREE.Mesh(new THREE.BoxGeometry(BUS_W-0.08,0.86,0.02), new THREE.MeshStandardMaterial({color:'#9fc3d6', transparent:true, opacity:0.32, roughness:0.05, depthWrite:false}));
+    ws.position.set(0,1.5,fz-0.64); ws.layers.set(1); bus.add(ws);
+    bb(at(mesh(rbox(BUS_W,0.06,0.08,0.02),'#1b1b20'),0,1.92,fz-0.64)); for (const sx of [-1,1]) bb(at(mesh(rbox(0.07,0.9,0.08,0.02),'#1b1b20'),sx*(BUS_W/2-0.03),1.5,fz-0.64));
+    const dt=canvasTex(512,96,(x,w,h)=>{ x.fillStyle='#16161a'; x.fillRect(0,0,w,h); x.fillStyle='#ffb21e'; x.font='800 60px Inter'; x.textAlign='center'; x.fillText('7  SCHULE',w/2,70); });
+    const d=new THREE.Mesh(new THREE.PlaneGeometry(1.3,0.22), new THREE.MeshStandardMaterial({map:dt,emissive:'#ffffff',emissiveMap:dt,emissiveIntensity:0.5})); d.position.set(0,1.82,fz-0.66); d.rotation.y=Math.PI; bus.add(d); }
   bb(at(mesh(rbox(0.7,0.9,0.05,0.02), '#7d8a86'), -0.75,0.55,fz+0.9));
   bb(at(mesh(rbox(0.5,0.75,0.12,0.06), '#2a2a30'), -0.75,0.95,fz+0.4));
   bb(at(mesh(rbox(0.5,0.12,0.5,0.04), '#2a2a30'), -0.75,0.5,fz+0.15));
@@ -785,8 +799,11 @@ bb(at(mesh(rbox(0.5,0.08,GAP[1]-GAP[0],0.02),'#3f4046'), -BUS_W/2-0.1,-0.38,(GAP
 // ================= BUS MOTION (comes back down the street, stops opposite the bakery) =================
 const BXL = -1.9;                                  // returning lane
 const TB = EV.BUS;                                 // bus stands still
-const busZ = mono([[0,-21],[3,-16.5],[LN.t01[1],-11],[EV.IN-1.0,4],[TB-0.6,13.6],[TB,14.0],[DUR+1,14.0]]);
-UPD.push(t=>{ bus.position.set(BXL,0,busZ(t)[1]); bus.rotation.y = -R;
+// v2 (Nils 10.12.): the bus races in fast and close during Kowalski's line, swerves into its lane and brakes right beside Ben
+const busZ = mono([[0,-30.5],[1.9,-11.5],[2.55,-5],[3.2,1.5],[3.9,7],[4.6,11.5],[5.3,13.6],[6.0,14.0],[DUR+1,14.0]]);
+const busXm = mono([[0,-0.3],[3.2,-0.5],[4.8,BXL],[DUR+1,BXL]]);
+UPD.push(t=>{ const x=busXm(t)[1], z=busZ(t)[1]; bus.position.set(x,0,z);
+  const vx=(busXm(t+0.05)[1]-x)/0.05, vz=(busZ(t+0.05)[1]-z)/0.05; bus.rotation.y = -R + Math.atan2(vx, Math.max(vz,1.5));
   bdoor.rotation.y = -1.5*ease((t-(TB+0.1))/0.5)*(1-ease((t-(TB+3.2))/0.6)); });
 const busV = t=> (busZ(t+0.05)[1]-busZ(t)[1])/0.05;
 // world position of a point in bus-local coords (bus turned by PI)
@@ -830,10 +847,10 @@ world.add(kow.g);
 const kcar = carModel({police:false, body:'#8aa1b5', frontRightDoor:false}); world.add(kcar.g);
 kcar.g.position.set(3.25, G0, 24.0); kcar.dLF.rotation.y = -1.0;
 const DRVP = [1.95,21.6];                               // where the driver stands talking to Kowalski
-walker(kow, [[0,2.3,19.7],[0.4,2.3,19.7],[1.5,2.15,22.0],[LN.k01[1],2.15,22.2],[LN.k02[0],2.15,22.2],[LN.k02[0]+0.9,2.6,21.0],[TB,2.6,21.0],[TB+2.0,2.3,20.45],[DUR+1,2.3,20.45]],
+walker(kow, [[0,2.3,21.6],[LN.k02[0],2.3,21.6],[LN.k02[0]+0.9,2.6,21.0],[TB,2.6,21.0],[TB+2.0,2.3,20.45],[DUR+1,2.3,20.45]],
   {face:t=> t>TB+0.4 ? [busX(t), busZ2(t)] : [camera.position.x,camera.position.z]});
 function busX(t){ return drvPos(t)[1]; } function busZ2(t){ return drvPos(t)[2]; }
-UPD.push(t=>{ const wave=win(t,0.3,LN.k01[1]+0.3,0.25), wave2=win(t,LN.k02[0],LN.k02[1]+0.4,0.25), point=win(t,LN.bk02[0]-0.6,LN.bk02[0]+2.2,0.3), talk=win(t,LN.t02[0]-0.5,LN.t02[1]+0.3,0.4);
+UPD.push(t=>{ const wave=win(t,0.15,LN.b01[1]+0.3,0.25), wave2=win(t,LN.k02[0],LN.k02[1]+0.4,0.25), point=win(t,LN.bk02[0]-0.6,LN.bk02[0]+2.2,0.3), talk=win(t,LN.t02[0]-0.5,LN.t02[1]+0.3,0.4);
   if ((kow.__amt||0)<0.3){ kow.arms[1].up.rotation.set(-1.2*wave-1.3*wave2-1.45*point,0,0.2+0.6*wave+0.25*point); kow.arms[1].lo.rotation.set(-0.3*wave-0.1*point,0,0);
     kow.arms[0].up.rotation.set(-0.5*talk,0,-0.1-0.25*talk+0.2*Math.sin(t*3)*talk); kow.arms[0].lo.rotation.set(-1.1*talk,0,0); }
   if (point>0.01) kow.g.rotation.y = angLerp(kow.g.rotation.y, Math.atan2(BX0+1-kow.g.position.x, 23-kow.g.position.z), point);
@@ -851,10 +868,10 @@ const DK = [[0,SEATW[0],SEATW[1]],[TB+0.2,SEATW[0],SEATW[1]],[TB+0.7,BXL+0.95,22
   [LN.drv02[1]+0.2,8.9,19.0],[LN.t03[0]+0.4,9.55,20.0],[TOUT+0.9,10.6,20.0],[TOUT+2.2,10.9,19.6],[LN.t04[0]+2.6,12.9,19.25],[LN.t04[0]+3.7,13.3,19.15],[LN.t04[1]+0.7,14.25,19.3],[EV.R8+1.0,14.35,19.3],[DUR+1,14.35,19.3]];
 const drvPos = mono(DK);
 const drvY = t=>{ if (t<TB+0.45) return 0; if (t<TB+1.0) return lerp(0,G0,ease((t-(TB+0.45))/0.45)); if (t<TBELL-0.5) return G0; if (t<TBELL-0.3) return lerp(G0,FL,ease((t-(TBELL-0.5))/0.2)); return FL; };
-UPD.push(t=>{ const p=drvPos(t), q=drvPos(t+0.05); const sp=Math.hypot(q[1]-p[1],q[2]-p[2])/0.05; const seated = t<TB+0.2;
+UPD.push(t=>{ const p=drvPos(t).slice(), q=drvPos(t+0.05).slice(); if (t<TB+0.2){ const th=bus.rotation.y, lx=-0.75, lz=-8.65; p[1]=bus.position.x+lx*Math.cos(th)+lz*Math.sin(th); p[2]=bus.position.z-lx*Math.sin(th)+lz*Math.cos(th); q[1]=p[1]; q[2]=p[2]; } const sp=Math.hypot(q[1]-p[1],q[2]-p[2])/0.05; const seated = t<TB+0.2;
   drv.g.position.set(p[1], (p[1]>13.7 && t>TOUT ? G0+0.02 : drvY(t)) + (seated?-0.12:0), p[2]);
   let face; if (sp>0.15) face=Math.atan2(q[1]-p[1],q[2]-p[2]); else if (t<TBELL-1.5) face=Math.atan2(kow.g.position.x-p[1],kow.g.position.z-p[2]); else if (t>TOUT) face=Math.atan2(camera.position.x-p[1],camera.position.z-p[2]); else face=Math.atan2(9.0-p[1],21.5-p[2]);
-  if (seated) face = 0; drv.g.rotation.y = face;
+  if (seated) face = bus.rotation.y + R; drv.g.rotation.y = face;
   const amt = seated?0:clamp01(sp/0.8); drv.g.position.y += walkPose(drv, t*8.5, amt);
   drv.legs.forEach(L=>{ if (seated){ L.th.rotation.x=-R/2; L.kn.rotation.x=R/2; } });
   const lean = win(t,LN.drv01[0]-0.2,LN.bk03[1]+0.3,0.3);
@@ -884,13 +901,13 @@ world.add(mia.g);
 walker(mia, [[0,26.0,23.1],[TOUT-0.5,26.0,23.1],[TOUT+0.4,YX1+1.2,23.1],[TOUT+0.9,YX1-0.2,23.0],[LN.m01[0]+1.2,17.9,21.2],[LN.m01[1],17.6,21.0],[DUR+1,17.6,21.0]], {rate:10});
 UPD.push(t=>{ mia.g.visible = t>TOUT-0.6; const wave=win(t,LN.m02[0],LN.m02[1]+0.6,0.25), plead=win(t,LN.m01[0]+0.8,LN.m01[1]+0.3,0.3);
   if ((mia.__amt||0)<0.3){ mia.arms[1].up.rotation.set(-1.0*wave-0.5*plead,0,0.9*wave); mia.arms[1].lo.rotation.set(-0.4*wave-0.8*plead,0,0); mia.arms[0].up.rotation.set(-0.5*plead,0,-0.1); mia.arms[0].lo.rotation.set(-0.8*plead,0,0); }
-  const sad = t>EV.read_r8[1] ? clamp01((t-(LN.t05[0]+5.3))/0.5) : 0;
+  const sad = t>EV.read_r8[1] ? clamp01((t-(LN.t05k[0]+4.0))/0.5) : 0;
   mia.face.look(0,0.1-0.45*sad); mia.face.brow(0.4);
   if (sad>0 && (mia.__amt||0)<0.3){ mia.arms[0].up.rotation.set(-0.45*sad,0,0.35*sad); mia.arms[0].lo.rotation.set(-1.2*sad,0,0.3*sad); mia.arms[1].up.rotation.set(-0.45*sad,0,-0.35*sad); mia.arms[1].lo.rotation.set(-1.2*sad,0,-0.3*sad); } });
 mouthFor(mia,'mia'); blinks(mia,3.4,0.6);
 
 // police: two officers run in through the garden gate, blue light flashing behind the gardens
-const RS = EV.read_r8[1], T5 = LN.t05[0];
+const RS = EV.read_r8[1], T5 = LN.t05k[0];
 function cop(col){ const p = person({adult:true, seated:false, hairStyle:'buzz', hairCol:col, skin:SKIN.light, shirt:'#e6ecf3', jacket:'#23406e', pants:'#1d2840', shoes:'#1b1b1f', face:{mouth:'closed', brows:'angry', look:[0,0]}});
   const capc=mesh(new THREE.CylinderGeometry(0.135,0.14,0.08,22),'#1f3560'); capc.position.set(0,0.11,0); p.head.add(capc);
   const top=mesh(new THREE.CylinderGeometry(0.15,0.135,0.05,22),'#1f3560'); top.position.set(0,0.165,0.01); p.head.add(top);
@@ -926,18 +943,19 @@ const k=(t,p,yaw,pitch,fov,roll=0)=>[t,p[0],p[1],p[2],yaw,pitch,roll,fov];
 const E=G0+1.55, EI=FL+1.42, EC=FL+1.24;        // eye outside / inside / crouched
 const P0=[2.05,E,17.0];
 const K = [
- k(0.0,[2.0,E,17.9],0.14,0.03,64),                  // hook: looking down the street, the bus comes, Ben backs off
- k(0.7,[2.02,E,17.35],0.12,0.02,62),
- k(LN.k01[0]+1.2,[2.05,E,17.1],0.1,0.01,62),
- k(LN.k01[0]+2.45,P0,R+0.12,0.01,62),              // turn to Kowalski at his open car door ("Steig sofort in mein Auto")
- k(LN.k01[1],P0,R+0.1,0.01,58),
- k(LN.b01[1],[2.1,E,16.8],R+0.08,0.0,56),            // "Nein!" - steps back
- k(LN.t01[0]+0.9,[2.15,E,16.75],R+0.45,0.0,60),
- k(LN.t01[0]+2.6,[2.2,E,16.75],R+1.55,0.02,64),       // pans over the bakery ...
- k(LN.t01[1]-0.2,[2.2,E,16.75],2*R+0.15,0.0,58),     // ... to the bus coming closer
- k(EV.R5+0.2,[2.2,E,16.75],2*R+0.15,-0.32,66),
- k(EV.read_r5[1],[2.25,E,16.8],2*R+0.1,-0.3,66),
- k(LN.k02[0]+0.55,[2.4,E,17.3],4.6,0.0,70),          // turns and runs to the bakery
+ // v2 hook (Nils 10.12.): Kowalski at his car first, whip round to the bus that is already close and fast
+ k(0.0,[2.05,E,18.45],R+0.07,0.0,58),               // Ben in front of Kowalski's car: "Ben, steig in mein Auto!"
+ k(0.9,[2.05,E,18.35],R+0.09,0.0,56),
+ k(LN.k00[0]+1.65,[2.05,E,18.3],R+0.1,0.0,56),
+ k(LN.k00[0]+2.35,[2.15,E,18.3],2*R+0.06,0.02,66),  // "Der Bus fährt direkt auf dich zu!" - whip round, the bus is right there
+ k(3.2,[2.45,E,18.4],2*R+0.2,0.02,68),              // jumps back as it roars in
+ k(3.9,[2.95,E,18.6],2*R+0.95,0.0,66),              // the bus thunders past on the left
+ k(4.6,[3.15,E,18.5],2*R+2.0,0.0,64),               // ... and brakes beside Kowalski
+ k(LN.b01[0]+0.3,[3.1,E,17.9],2*R+2.8,0.0,64),      // "Nein! Ich steig in kein Auto!"
+ k(LN.b01[1],[3.1,E,17.85],2*R+2.82,0.0,60),
+ k(EV.R5+0.2,[3.1,E,17.85],2*R+2.82,-0.32,64),
+ k(EV.read_r5[1],[3.12,E,17.9],2*R+2.82,-0.3,64),
+ k(LN.k02[0]+0.55,[3.0,E,18.7],4.6,0.0,70),          // turns and runs to the bakery
  k(LN.k02[0]+1.6,[3.7,E,20.3],3.95,0.0,72),
  k(EV.IN-0.45,[4.75,E+0.03,22.5],4.55,0.0,72),
  k(EV.IN+0.15,[5.95,EI,23.0],4.72,0.0,72),          // through the door (bell)
@@ -989,10 +1007,10 @@ const K = [
  k(RS+2.4,[16.6,E,19.4],2.25,0.0,62),
  k(RS+2.95,[16.9,E,19.45],1.72,-0.02,64),              // they grab the driver at the back door
  k(T5+5.15,[16.9,E,19.45],1.7,-0.03,58),
- k(T5+6.0,[16.9,E,19.45],3.56,0.0,50),                 // "Mia hatten sie gezwungen"
- k(T5+7.1,[16.9,E,19.45],3.58,0.0,46),
- k(DUR+0.5,[16.0,E+0.35,18.3],3.85,-0.02,64),          // last sentence: pull back, Mia, the gate, the police car
+ k(LN.cta[0]+0.2,[16.85,E,19.4],1.72,-0.02,58),      // v2: story ends with the arrest, then the appeal over the scene
+ k(DUR+0.5,[16.5,E+0.15,18.8],1.95,-0.02,62),
 ];
+{ const i0=K.findIndex(q=>Math.abs(q[0]-(LN.k02[0]+0.55))<1e-6); for (let i=i0;i<K.length;i++) K[i][4]+=2*R; }
 for (let i=1;i<K.length;i++) if (K[i][0] < K[i-1][0]+0.12){ console.warn('cam key pushed', i, K[i][0]); K[i][0]=K[i-1][0]+0.12; }
 const camW = mono(K);
 camera.rotation.order='YXZ';
@@ -1126,7 +1144,7 @@ const tk = add(`<div class="endc"><div class="hd" style="background:#ff7a1a;colo
   <div class="op"><div class="l" style="background:#3a9ad9">A</div><div><div class="a">Mia</div><div class="b">mit ihr durch die Gärten</div></div></div>
   <div class="op"><div class="l" style="background:#ff7a1a">B</div><div><div class="a">Der Nachricht</div><div class="b">allein weiterlaufen</div></div></div>
   <div class="ft">Schreib A oder B in die Kommentare ▼</div><div style="text-align:center;font-weight:800;font-size:30px;color:#55555d;padding:0 0 26px;letter-spacing:2px">DER SCHULBUS · TEIL 2</div></div>`);
-const endchip = add(`<div style="position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#fff;color:#1b1b22;border-radius:22px;padding:18px 36px;font:900 46px 'Inter Display',Inter,sans-serif;letter-spacing:2px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-bottom:6px solid #ff7a1a;white-space:nowrap;opacity:0">DER SCHULBUS · <span style="color:#ff7a1a">ENDE</span></div>`);
+const endchip = add(`<div style="position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#fff;color:#1b1b22;border-radius:22px;padding:18px 36px;font:900 46px 'Inter Display',Inter,sans-serif;letter-spacing:2px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-bottom:6px solid #ff7a1a;white-space:nowrap;opacity:0">DER SCHULBUS · <span style="color:#ff7a1a">ENDE</span><div style="font:800 30px Inter,sans-serif;letter-spacing:1px;color:#55555d;text-align:center;margin-top:6px">Kommentieren · Folgen ▼</div></div>`);
 const WORDS = [];
 for (const [who,a,b,txt,st] of LINES){ let open=''; const toks = txt.split(' ');
   toks.forEach((w,i)=>{ let o=open; if (w.includes('<b>')) o='b'; if (w.includes('<i>')) o='i'; const clean=w.replace(/<\/?[bi]>/g,'');
@@ -1144,7 +1162,7 @@ OV.push(t=>{
   const W = WORDS.find(w=>t>=w[0] && t<w[1]);
   if (W!==lastW){ sub.innerHTML = W ? `<span>${W[3]}</span>` : ''; sub.className = 'sub' + (W? ' '+W[2] : ''); lastW=W; }
   if (W){ const u=Math.max(0,t-W[0]), sc=1-0.16*Math.exp(-13*u)*Math.cos(17*u), rot=1.0*Math.exp(-11*u)*Math.sin(19*u); const sp=sub.firstChild; sp.style.transform=`scale(${sc.toFixed(4)}) rotate(${rot.toFixed(3)}deg)`; sp.style.opacity=Math.min(1,u/0.07).toFixed(3); }
-  tk.style.opacity = 0; const T_END = LN.t05[0] + (LINES.find(l=>l[5]==='t05')[4][19]||7.2) - 0.1; const ke = easeOutBack((t-T_END)/0.4); endchip.style.opacity = t<T_END?0:Math.min(1,(t-T_END)/0.15).toFixed(3); endchip.style.transform = `translateX(-50%) scale(${(0.7+0.3*ke).toFixed(4)}) rotate(-1deg)`;
+  tk.style.opacity = 0; const T_END = LN.cta[0] - 0.1; const ke = easeOutBack((t-T_END)/0.4); endchip.style.opacity = t<T_END?0:Math.min(1,(t-T_END)/0.15).toFixed(3); endchip.style.transform = `translateX(-50%) scale(${(0.7+0.3*ke).toFixed(4)}) rotate(-1deg)`;
 });
 window.setT = (t)=>{ for (const f of UPD) f(t); for (const f of OV) f(t); render(); return true; };
 window.DUR = DUR; window.__render = render;
