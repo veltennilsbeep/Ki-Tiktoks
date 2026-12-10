@@ -562,6 +562,27 @@ for (const z of [21.4,27.4]) wbox(0.42,1.5,0.04,CB.dark,PX-0.28,FL+1.55,z);
   wsign(1.4,0.88,mb,PX-0.09,FL+2.62,24.4,-Math.PI/2); }
 { const ck=canvasTex(128,128,(x,w,h)=>{ x.fillStyle='#fdfaf2'; x.beginPath(); x.arc(64,64,60,0,7); x.fill(); x.strokeStyle='#3a2416'; x.lineWidth=6; x.stroke(); x.lineWidth=7; x.beginPath(); x.moveTo(64,64); x.lineTo(64,24); x.moveTo(64,64); x.lineTo(96,58); x.stroke(); });
   wsign(0.34,0.34,ck,PX-0.08,FL+2.55,20.1,-Math.PI/2); }
+// shop side walls: cake shelf + coffee machine (z=17), poster + plant (z=29)
+{ wbox(1.3,0.9,0.45,CB.wood,7.0,FL+0.45,BZ0+0.32); wbox(1.34,0.04,0.5,'#e9dfcf',7.0,FL+0.92,BZ0+0.32);
+  const cm=new THREE.Group(); cm.position.set(6.7,FL+0.94,BZ0+0.32); world.add(cm); wrb(0.42,0.5,0.36,0.04,'#c4c8cc',0,0.25,0,{},cm); wrb(0.3,0.1,0.2,0.02,'#2b2b31',0,0.42,0.08,{},cm); cm.add(at(mesh(new THREE.CylinderGeometry(0.05,0.04,0.09,12),'#f6f6f3'),0,0.06,0.1));
+  for (let i=0;i<3;i++){ const ck=mesh(new THREE.CylinderGeometry(0.16,0.16,0.12,24),['#f0d9a0','#7a4a2a','#d26f6f'][i]); ck.position.set(7.15+i*0.0,FL+1.0,BZ0+0.32); ck.position.x=7.05+i*0.28; world.add(ck); }
+  for (const y of [1.6,2.1]) wbox(1.6,0.04,0.3,CB.wood,7.2,FL+y,BZ0+0.25);
+  for (let i=0;i<6;i++){ const j=mesh(new THREE.CylinderGeometry(0.07,0.07,0.2,14),['#e8c07a','#c98a3c','#f4f1ea'][i%3]); j.position.set(6.6+i*0.24,FL+1.72,BZ0+0.25); world.add(j);
+    const b=mesh(rbox(0.2,0.24,0.14,0.02),['#c0392b','#3b5f9e','#f0c23b'][i%3]); b.position.set(6.6+i*0.24,FL+2.24,BZ0+0.25); world.add(b); }
+  const po=canvasTex(256,360,(x,w,h)=>{ x.fillStyle='#f4e2b8'; x.fillRect(0,0,w,h); x.fillStyle='#3a2416'; x.font='italic 900 44px Georgia'; x.textAlign='center'; x.fillText('Seit 1962',w/2,70); x.fillStyle='#c98a3c'; x.beginPath(); x.ellipse(w/2,190,90,60,0,0,7); x.fill(); x.fillStyle='#3a2416'; x.font='700 30px Inter'; x.fillText('Krause & Sohn',w/2,320); });
+  wsign(0.8,1.1,po,7.2,FL+1.9,BZ1-0.1,Math.PI);
+  const pt=mesh(new THREE.CylinderGeometry(0.2,0.16,0.4,16),'#a5523a'); pt.position.set(6.2,FL+0.2,BZ1-0.4); world.add(pt); for (let i=0;i<5;i++){ const l=mesh(new THREE.IcosahedronGeometry(0.22,0),'#4f7a3a'); l.position.set(6.2+(i%2-0.5)*0.2,FL+0.55+i*0.12,BZ1-0.4+(i%3-1)*0.12); world.add(l); } }
+// back facade (yard side): drain pipe, vent, sign, flour delivery
+{ wbox(0.1,FL+HB+3.2-G0,0.1,'#8e9196',BX1+0.12,(FL+HB+3.2+G0)/2,21.3); wbox(0.04,0.5,0.6,'#6e7378',BX1+0.1,FL+2.2,22.4);
+  for (let i=0;i<5;i++) wbox(0.05,0.03,0.5,'#4a4f57',BX1+0.12,FL+2.02+i*0.08,22.4);
+  const ls=canvasTex(256,96,(x,w,h)=>{ x.fillStyle='#fdfdfb'; x.fillRect(0,0,w,h); x.fillStyle='#1b1b22'; x.font='800 34px Inter'; x.textAlign='center'; x.fillText('LIEFERANTEN',w/2,60); });
+  wsign(0.7,0.26,ls,BX1+0.1,FL+2.45,19.1,Math.PI/2);
+  for (let i=0;i<3;i++){ const sk=mesh(rbox(0.55,0.3,0.4,0.12),'#e8dcc2'); sk.position.set(BX1+0.55,G0+0.18+i*0.28,21.9+(i%2)*0.05); world.add(sk); }
+  wbox(1.1,0.12,1.1,'#b8915e',BX1+0.6,G0+0.06,21.9); }
+{ const pt=mesh(new THREE.CylinderGeometry(0.22,0.17,0.45,16),'#3f5a4a'); pt.position.set(5.95,FL+0.22,BZ0+0.35); world.add(pt);
+  for (let i=0;i<9;i++){ const l=mesh(new THREE.IcosahedronGeometry(0.2+0.04*(i%3),0),['#4f7a3a','#5e8c3d','#3f6a2e'][i%3]); l.position.set(5.95+Math.sin(i*2.1)*0.22,FL+0.6+i*0.16,BZ0+0.35+Math.cos(i*2.1)*0.18); world.add(l); }
+  const um=canvasTex(256,256,(x,w,h)=>{ x.fillStyle='#fdfaf2'; x.fillRect(0,0,w,h); x.fillStyle='#c0392b'; x.font='900 52px Inter'; x.textAlign='center'; x.fillText('HEUTE',w/2,80); x.fillStyle='#3a2416'; x.font='800 40px Inter'; x.fillText('Zwiebel-',w/2,150); x.fillText('kuchen',w/2,200); });
+  wsign(0.6,0.6,um,6.1,FL+1.75,BZ0+0.1,0); }
 // pendant lamps in the shop
 for (const z of [19.6,23.0,26.4]){ world.add(at(mesh(new THREE.CylinderGeometry(0.008,0.008,0.6,6),'#2b2b31'),7.2,FL+2.8,z)); const sh=mesh(new THREE.ConeGeometry(0.22,0.18,24,1,true),'#2f4a3a',{side:THREE.DoubleSide}); sh.position.set(7.2,FL+2.45,z); world.add(sh);
   const bl=mesh(sph(0.06),'#fff6dc',{emissive:'#ffe7b0',emissiveIntensity:1.0}); bl.position.set(7.2,FL+2.38,z); world.add(bl); }
@@ -587,6 +608,24 @@ for (const rz of [25.2,26.3]){ const g=new THREE.Group(); g.position.set(10.5,FL
 for (const y of [1.5,2.0]) wbox(0.3,0.04,2.2,'#a8774a',BX1-0.24,FL+y,26.6);
 for (let i=0;i<6;i++) world.add(at(mesh(new THREE.CylinderGeometry(0.09,0.09,0.2,16),i%2?'#c4c8cc':'#9aa0a6'),BX1-0.24,FL+1.62+(i>2?0.5:0),25.8+(i%3)*0.5));
 for (const z of [22.2,22.7]){ const ap=mesh(rbox(0.04,0.7,0.36,0.02),'#f6f6f3'); ap.position.set(BX1-0.14,FL+1.5,z); world.add(ap); }
+
+// Backstube walls: white tile wainscot, shelf with tins and jars, calendar, dough mixer in the corner
+{ const tt=canvasTex(256,256,(x,w,h)=>{ x.fillStyle='#f4f2ec'; x.fillRect(0,0,w,h); x.strokeStyle='#cfcabe'; x.lineWidth=3; for(let i=0;i<=8;i++){ x.beginPath(); x.moveTo(i*32,0); x.lineTo(i*32,256); x.stroke(); x.beginPath(); x.moveTo(0,i*32); x.lineTo(256,i*32); x.stroke(); } });
+  tt.wrapS=tt.wrapT=THREE.RepeatWrapping;
+  const tile=(w,h,rx,ry)=>{ const t=tt.clone(); t.needsUpdate=true; t.repeat.set(rx,ry); return new THREE.MeshStandardMaterial({map:t,roughness:0.5}); };
+  const a=new THREE.Mesh(new THREE.BoxGeometry(BX1-PX-0.3,1.5,0.02),tile(0,0,(BX1-PX)/0.5,3)); a.position.set((PX+BX1)/2,FL+0.75,BZ0+0.1); a.receiveShadow=true; world.add(a);
+  for (const [z0,z1] of [[BZ0+0.1,BDZ0],[BDZ1,24.2],[25.6,BZ1-1.2]]){ const b=new THREE.Mesh(new THREE.BoxGeometry(0.02,1.5,z1-z0),tile(0,0,(z1-z0)/0.5,3)); b.position.set(BX1-0.11,FL+0.75,(z0+z1)/2); b.receiveShadow=true; world.add(b); }
+  wbox(2.4,0.04,0.3,'#a8774a',11.4,FL+1.85,BZ0+0.25); wbox(2.4,0.04,0.3,'#a8774a',11.4,FL+2.35,BZ0+0.25);
+  const jc=['#e9dfcf','#c4c8cc','#d9a15a','#a86a2c','#efe9dc','#9aa0a6']; for (let i=0;i<9;i++){ const j=mesh(new THREE.CylinderGeometry(0.09,0.09,0.24+0.06*(i%3),16),jc[i%jc.length]); j.position.set(10.4+i*0.25,FL+2.0+0.03*(i%3),BZ0+0.25); world.add(j); const l=mesh(new THREE.CylinderGeometry(0.095,0.095,0.03,16),'#5b3a26'); l.position.set(10.4+i*0.25,FL+2.14+0.06*(i%3),BZ0+0.25); world.add(l); }
+  for (let i=0;i<5;i++){ const b=mesh(rbox(0.32,0.26,0.24,0.03),['#c0392b','#f0c23b','#3b5f9e'][i%3]); b.position.set(10.5+i*0.45,FL+2.52,BZ0+0.25); world.add(b); }
+  const cal=canvasTex(256,320,(x,w,h)=>{ x.fillStyle='#fdfaf2'; x.fillRect(0,0,w,h); x.fillStyle='#c0392b'; x.fillRect(0,0,w,70); x.fillStyle='#fff'; x.font='900 44px Inter'; x.textAlign='center'; x.fillText('DEZEMBER',w/2,50); x.fillStyle='#333'; x.font='700 26px Inter';
+    for (let d=1; d<=31; d++){ const c=(d+1)%7, r=Math.floor((d+1)/7); x.fillStyle = d===9?'#c0392b':'#333'; x.fillText(String(d),24+c*34,110+r*42); } });
+  wsign(0.5,0.62,cal,BX1-0.13,FL+1.95,21.6,-Math.PI/2);
+  // dough mixer
+  const g=new THREE.Group(); g.position.set(12.85,FL,17.75); world.add(g);
+  wrb(0.6,0.9,0.6,0.06,'#d0d4d8',0,0.45,0,{},g); g.add(at(mesh(new THREE.CylinderGeometry(0.34,0.26,0.42,24,1,true),'#c4c8cc',{side:THREE.DoubleSide}),0,1.12,0.05));
+  wrb(0.24,1.3,0.24,0.04,'#d0d4d8',0,1.25,-0.32,{},g); wrb(0.3,0.26,0.62,0.06,'#d0d4d8',0,1.78,-0.08,{},g); g.add(at(mesh(new THREE.CylinderGeometry(0.03,0.03,0.4,8),'#8e9196'),0,1.45,0.08));
+  const dg=mesh(sph(0.28),'#f1e4c8'); dg.scale.y=0.45; dg.position.set(0,1.0,0.05); g.add(dg); }
 // back door (opens outward, hinge at BDZ0)
 const bkdoor = new THREE.Group(); bkdoor.position.set(BX1+0.06,FL,BDZ0+0.02); world.add(bkdoor);
 { const W=BDZ1-BDZ0-0.04; const lf=mesh(rbox(0.06,2.16,W,0.015),'#4f6b57'); lf.position.set(0,1.08,W/2); bkdoor.add(lf);
@@ -635,7 +674,7 @@ for (let i=0;i<30;i++){ const l=mesh(new THREE.IcosahedronGeometry(0.18+rnd()*0.
   for (let x=YX1+0.5; x<YX1+9.5; x+=0.7) wbox(0.55,0.04,0.55,'#cfc6b4',x,G0+0.03,23.1+Math.sin(x)*0.15);
   tree(YX1+3.6,19.3,0.8,['#e9b23a']); tree(YX1+4.2,27.4,0.9,['#d9572b']); }
 // filler houses where the old row met the bakery (street facade stays closed) – filled in from __RM log
-const FILL = [];
+const FILL = [[10.9,12.85,7.9,7.2,6.4]];
 for (const [x,z,w,d,h] of FILL) house(x,z,w,d,h,HCOLS[Math.floor(rnd()*HCOLS.length)],RCOLS[Math.floor(rnd()*RCOLS.length)],-Math.PI/2);
 
 tree(7.0,14.5,0.9,['#d9572b','#e8842f']); tree(7.0,32,0.9,['#e9b23a']);
@@ -789,8 +828,8 @@ const kow = person({adult:true, seated:false, hairStyle:'short', hairCol:'#5a3a2
 world.add(kow.g);
 const kcar = carModel({police:false, body:'#8aa1b5', frontRightDoor:false}); world.add(kcar.g);
 kcar.g.position.set(3.25, G0, 24.0); kcar.dLF.rotation.y = -1.0;
-const DRVP = [1.3,21.2];                               // where the driver stands talking to Kowalski
-walker(kow, [[0,2.3,19.7],[0.4,2.3,19.7],[1.5,2.15,22.0],[LN.k01[1],2.15,22.2],[LN.k02[0],2.15,22.2],[LN.k02[0]+0.9,2.6,21.0],[TB,2.6,21.0],[TB+2.0,2.4,21.4],[DUR+1,2.4,21.4]],
+const DRVP = [1.95,21.6];                               // where the driver stands talking to Kowalski
+walker(kow, [[0,2.3,19.7],[0.4,2.3,19.7],[1.5,2.15,22.0],[LN.k01[1],2.15,22.2],[LN.k02[0],2.15,22.2],[LN.k02[0]+0.9,2.6,21.0],[TB,2.6,21.0],[TB+2.0,2.3,20.45],[DUR+1,2.3,20.45]],
   {face:t=> t>TB+0.4 ? [busX(t), busZ2(t)] : [camera.position.x,camera.position.z]});
 function busX(t){ return drvPos(t)[1]; } function busZ2(t){ return drvPos(t)[2]; }
 UPD.push(t=>{ const wave=win(t,0.3,LN.k01[1]+0.3,0.25), wave2=win(t,LN.k02[0],LN.k02[1]+0.4,0.25), point=win(t,LN.bk02[0]-0.6,LN.bk02[0]+2.2,0.3), talk=win(t,LN.t02[0]-0.5,LN.t02[1]+0.3,0.4);
@@ -823,9 +862,8 @@ UPD.push(t=>{ const p=drvPos(t), q=drvPos(t+0.05); const sp=Math.hypot(q[1]-p[1]
 mouthFor(drv,'drv'); blinks(drv,4.1,1.3);
 
 // baker (Bäckerin): lilac shirt, white apron, behind the counter
-const bak = person({adult:true, seated:false, hairStyle:'bun', hairCol:'#7a4a2a', skin:SKIN.light, shirt:'#9b7fd1', pants:'#3d3f46', shoes:'#f2f2f2', shortSleeves:true, face:{mouth:'closed', brows:'worried', look:[0,0]}});
-{ const ap=mesh(rbox(0.3,0.62,0.03,0.02),'#f8f6f0'); ap.position.set(0,0.66,0.125); bak.g.add(ap); const bib=mesh(rbox(0.2,0.2,0.03,0.02),'#f8f6f0'); bib.position.set(0,0.92,0.12); bak.g.add(bib);
-  const hb=mesh(new THREE.TorusGeometry(0.135,0.018,8,28),'#f8f6f0'); hb.rotation.x=R/2-0.25; hb.position.set(0,0.06,-0.01); bak.head.add(hb); }
+const bak = person({adult:true, seated:false, hairStyle:'bun', hairCol:'#4a3426', skin:SKIN.light, shirt:'#9b7fd1', pants:'#3d3f46', shoes:'#f2f2f2', shortSleeves:true, face:{mouth:'closed', brows:'worried', look:[0,0]}});
+{ const ap=mesh(rbox(0.3,0.62,0.03,0.02),'#f8f6f0'); ap.position.set(0,0.66,0.125); bak.g.add(ap); const bib=mesh(rbox(0.2,0.2,0.03,0.02),'#f8f6f0'); bib.position.set(0,0.92,0.12); bak.g.add(bib); }
 world.add(bak.g);
 walker(bak, [[0,9.1,24.2],[EV.IN,9.1,24.2],[LN.bk01[0]+0.4,8.95,22.4],[EV.BUS+0.2,8.9,22.0],[LN.bk02[0]+0.2,8.95,21.6],[LN.bk02[1]+0.6,8.95,21.6],[TBELL-0.2,8.8,21.2],[TBELL+0.6,8.7,20.6],[DUR+1,8.7,20.6]],
   {y:FL, face:t=> t<EV.IN-0.2 ? [5,24.2] : (t>TBELL-0.3 ? [drv.g.position.x, drv.g.position.z] : (t>EV.BUS+0.3 && t<LN.bk02[0]-0.2 ? [2.0,21.5] : [camera.position.x,camera.position.z]))});
@@ -840,10 +878,9 @@ mouthFor(bak,'bak'); blinks(bak,3.6,0.4);
 const mia = person({adult:false, seated:false, hairStyle:'curly',hairCol:'#c4521f',shirt:'#9fd1b8',skin:SKIN.light, shortSleeves:true, pants:'#3d5a8a', face:{mouth:'closed', brows:'worried', look:[0,0]}});
 { const bp=mesh(rbox(0.26,0.32,0.12,0.04),'#e06a3a'); bp.position.set(0,0.82,-0.16); mia.g.add(bp); }
 world.add(mia.g);
-walker(mia, [[0,26.0,23.1],[TOUT-0.5,26.0,23.1],[TOUT+0.4,YX1+1.2,23.1],[TOUT+0.9,YX1-0.2,23.0],[LN.m01[0]+1.2,17.9,21.2],[LN.m01[1],17.6,21.0],[LN.m02[0]+0.2,17.6,21.0],[LN.m02[1]-0.3,18.3,21.6],[DUR+1,18.3,21.6]], {rate:10});
+walker(mia, [[0,26.0,23.1],[TOUT-0.5,26.0,23.1],[TOUT+0.4,YX1+1.2,23.1],[TOUT+0.9,YX1-0.2,23.0],[LN.m01[0]+1.2,17.9,21.2],[LN.m01[1],17.6,21.0],[DUR+1,17.6,21.0]], {rate:10});
 UPD.push(t=>{ mia.g.visible = t>TOUT-0.6; const wave=win(t,LN.m02[0],LN.m02[1]+0.6,0.25), plead=win(t,LN.m01[0]+0.8,LN.m01[1]+0.3,0.3);
-  if ((mia.__amt||0)<0.3){ mia.arms[1].up.rotation.set(-1.3*wave-0.5*plead,0,0.2+0.6*wave); mia.arms[1].lo.rotation.set(-0.4*wave-0.8*plead,0,0); mia.arms[0].up.rotation.set(-0.5*plead,0,-0.1); mia.arms[0].lo.rotation.set(-0.8*plead,0,0); }
-  if (wave>0.01) mia.g.rotation.y = angLerp(mia.g.rotation.y, Math.atan2(YX1+2-mia.g.position.x, 23.1-mia.g.position.z), 0.6*wave);
+  if ((mia.__amt||0)<0.3){ mia.arms[1].up.rotation.set(-1.0*wave-0.5*plead,0,0.9*wave); mia.arms[1].lo.rotation.set(-0.4*wave-0.8*plead,0,0); mia.arms[0].up.rotation.set(-0.5*plead,0,-0.1); mia.arms[0].lo.rotation.set(-0.8*plead,0,0); }
   mia.face.look(0,0.1); mia.face.brow(0.4); });
 mouthFor(mia,'mia'); blinks(mia,3.4,0.6);
 
@@ -859,7 +896,7 @@ UPD.push(t=>{ const o1 = ease((t-(EV.IN-0.55))/0.35)*(1-ease((t-(EV.IN+0.5))/0.5
 // ================= CAMERA =================
 // keys in world coords: [t, x, y, z, yaw, pitch, roll, fov]; yaw 0 looks to -z, PI/2 to -x, PI to +z, 3PI/2 to +x (values run continuously)
 const k=(t,p,yaw,pitch,fov,roll=0)=>[t,p[0],p[1],p[2],yaw,pitch,roll,fov];
-const E=G0+1.55, EI=FL+1.42, EC=FL+1.17;        // eye outside / inside / crouched
+const E=G0+1.55, EI=FL+1.42, EC=FL+1.24;        // eye outside / inside / crouched
 const P0=[2.05,E,17.0];
 const K = [
  k(0.0,[2.0,E,17.9],0.14,0.03,64),                  // hook: looking down the street, the bus comes, Ben backs off
@@ -891,30 +928,33 @@ const K = [
  k(LN.bk02[1]-0.4,[8.95,EC+0.05,20.5],10.4,0.08,64),
  k(LN.bk02[1]+0.35,[9.35,EI-0.1,20.15],10.95,0.0,70),
  k(LN.bk02[1]+1.0,[10.35,EI,20.15],11.1,0.0,72),       // into the Backstube (oven glow)
- k(EV.R6-0.15,[11.0,EI,20.5],11.35,-0.05,68),
- k(EV.R6+0.25,[11.3,EI-0.05,20.8],11.5,-0.32,66),
- k(EV.read_r6[1],[12.1,EI-0.15,21.55],11.9,-0.3,66),
- k(EV.read_r6[1]+0.9,[13.05,EC-0.05,22.3],13.5,0.04,60),   // crouched behind the flour sacks, eyes on the doorway
- k(LN.drv01[1],[13.05,EC-0.05,22.3],13.55,0.04,54),
- k(LN.bk03[1],[13.05,EC-0.05,22.3],13.56,0.04,50),
- k(LN.drv02[1],[13.05,EC-0.03,22.3],13.56,0.04,46),
- k(LN.t03[0]+0.5,[13.05,EC,22.25],13.5,0.04,50),
- k(LN.t03[0]+1.1,[13.0,EC+0.1,21.6],12.6,0.0,64),       // "Raus hier!" - to the back door
- k(LN.t03[1]+0.05,[13.05,EI-0.05,20.2],12.4,0.0,70),
- k(TOUT,[13.25,EI,19.35],11.3,0.0,72),
- k(TOUT+0.35,[13.8,EI,19.15],11.0,0.0,72),
- k(TOUT+0.9,[14.8,E,19.35],10.85,0.0,72),              // out into the yard: Mia at the garden gate
- k(TOUT+1.5,[15.45,E,19.8],10.55,0.0,64),
- k(LN.m01[0]+0.5,[15.6,E,19.9],10.42,0.0,60),
- k(LN.m01[1],[15.6,E,19.9],10.36,0.01,54),
- k(LN.m02[1],[15.6,E,19.9],10.3,0.0,52),
- k(EV.R7+0.2,[15.6,E,19.9],10.3,-0.32,66),
- k(EV.read_r7[1],[15.6,E,19.9],10.3,-0.3,66),
- k(LN.t04[0]+0.3,[15.6,E,19.9],10.36,0.01,56),
- k(LN.t04[0]+2.5,[15.6,E,19.9],10.38,0.01,50),
- k(LN.t04[0]+3.4,[15.75,E,20.0],7.6,0.0,60),         // "Aber woher wusste der Fahrer ..." - the back door opens behind him
- k(LN.t04[1],[15.8,E,20.05],7.55,0.0,54),
- k(DUR+0.5,[15.8,E,20.05],7.55,0.0,52),
+ k(EV.R6-0.15,[11.0,EI,20.5],10.6,-0.05,68),
+ k(EV.R6+0.25,[11.3,EI-0.05,20.8],9.75,-0.3,66),
+ k(EV.read_r6[1],[12.1,EI-0.15,21.55],9.6,-0.3,66),
+ k(EV.read_r6[1]+1.3,[13.05,EC-0.05,22.3],7.37,0.04,60),   // crouched behind the flour sacks, eyes on the doorway
+ k(LN.drv01[1],[13.05,EC-0.05,22.3],7.27,0.04,54),
+ k(LN.bk03[0]+0.2,[13.05,EC-0.05,22.3],7.28,0.04,52),
+ k(LN.bk03[0]+0.9,[12.9,EC-0.03,22.25],6.1,0.02,62),
+ k(LN.bk03[1]-0.3,[12.9,EC-0.03,22.25],6.12,0.02,60),
+ k(LN.bk03[1]+0.5,[13.05,EC-0.05,22.3],7.28,0.04,50),
+ k(LN.drv02[1],[13.05,EC-0.03,22.3],7.28,0.04,46),
+ k(LN.t03[0]+0.5,[13.05,EC,22.25],7.22,0.04,50),
+ k(LN.t03[0]+1.1,[13.0,EC+0.1,21.6],5.95,0.0,64),       // "Raus hier!" - to the back door
+ k(LN.t03[1]+0.05,[13.05,EI-0.05,20.2],6.12,0.0,70),
+ k(TOUT,[13.25,EI,19.35],5.02,0.0,72),
+ k(TOUT+0.35,[13.8,EI,19.15],4.72,0.0,72),
+ k(TOUT+0.9,[14.8,E,19.35],4.57,0.0,72),              // out into the yard: Mia at the garden gate
+ k(TOUT+1.5,[15.45,E,19.8],4.27,0.0,64),
+ k(LN.m01[0]+0.5,[15.6,E,19.9],4.14,0.0,60),
+ k(LN.m01[1],[15.6,E,19.9],4.08,0.01,54),
+ k(LN.m02[1],[15.6,E,19.9],4.02,0.0,52),
+ k(EV.R7+0.2,[15.6,E,19.9],4.02,-0.32,66),
+ k(EV.read_r7[1],[15.6,E,19.9],4.02,-0.3,66),
+ k(LN.t04[0]+0.3,[15.6,E,19.9],4.08,0.01,56),
+ k(LN.t04[0]+2.5,[15.6,E,19.9],4.1,0.01,50),
+ k(LN.t04[0]+3.7,[15.75,E,20.0],1.32,0.0,60),         // "Aber woher wusste der Fahrer ..." - the back door opens behind him
+ k(LN.t04[1],[15.8,E,20.05],1.27,0.0,54),
+ k(DUR+0.5,[15.8,E,20.05],1.27,0.0,52),
 ];
 const camW = mono(K);
 camera.rotation.order='YXZ';
