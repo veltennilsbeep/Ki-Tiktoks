@@ -129,11 +129,12 @@ export function drawOverlay(g, s) {
     for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2 + tf * 0.6; g.lineCap = 'round'; for (const [w, c] of [[24, '#1a1a21'], [12, '#ffd34d']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(x + Math.cos(a) * (r + 22), y + Math.sin(a) * (r + 22)); g.lineTo(x + Math.cos(a) * (r + 62), y + Math.sin(a) * (r + 62)); g.stroke(); } } g.restore(); }
   if (s.zzz) { for (const c of [s.a, s.b]) { const p = project([c.x, c.y + 0.15, c.z]); if (p[2] < 1) for (let k = 0; k < 3; k++) { const u = (tf * 0.5 + k / 3 + (c === s.b ? 0.5 : 0)) % 1; g.globalAlpha = Math.sin(u * Math.PI); outlined(g, 'z', p[0] + 30 + u * 70, p[1] - 50 - u * 170, 50 + u * 36, '#ffffff', '#1a1a21'); } } g.globalAlpha = 1; }
   if (s.title > 0) {   // Hook-Titel
-    g.globalAlpha = s.title;
+    const u = s.titleK ?? 1, k = 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * u);   // ruhiges Aufploppen wie die Untertitel
+    g.save(); g.globalAlpha = s.title; g.translate(OUT_W / 2, 380); g.scale(k, k); g.translate(-OUT_W / 2, -380);
     outlined(g, 'Dein Chinchilla braucht', OUT_W / 2, 250, 66, '#ffffff', '#1a1a21');
     outlined(g, 'KEIN', OUT_W / 2, 380, 160, '#ff4b4b', '#1a1a21');
     outlined(g, 'Wasser', OUT_W / 2, 515, 100, '#7fd0ff', '#1a1a21');
-    g.globalAlpha = 1;
+    g.restore(); g.globalAlpha = 1;
   }
   s.labels.forEach(L => {
     const [x, y] = L.screen; g.globalAlpha = L.alpha ?? 1; const sc2 = L.scale ?? 1;

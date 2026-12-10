@@ -371,7 +371,8 @@ export function stateAt(t, s, words) {
     .forEach(([a, b, n]) => lab(a, b, { text: n, screen: [540, 430], scale: 1.2 }));
   s.labels = Lb.filter(l => l.text);
   s.noWater = t >= 4.9 && t < 7.4 ? R(t, 4.95, 5.25) : 0;
-  s.title = t < 7.3 ? 1 - R(t, 7.0, 7.3) : 0;
+  // Nils 10.12.: Titel NICHT ab Bild 1 – erst wenn der Satz gesprochen wird („Aber dein Chinchilla braucht KEIN Wasser“)
+  s.title = UD(t, 4.9, 5.08, 7.45, 7.7); s.titleK = U(t, 4.9, 5.2);
   s.dust = t >= 1.9 && t < 4.3 ? 1 : 0;
   s.sandFly = t >= 17.12 && t < 20.6 ? 1 : 0;
   s.sunRays = t >= 26.68 && t < 28.2 ? 1 : 0;
