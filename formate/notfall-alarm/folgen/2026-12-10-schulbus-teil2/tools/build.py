@@ -19,8 +19,9 @@ def align(path,txt):
     return {'first':first,'end':a0['end'],'rel':rel}
 L=[ # key, who, text (alignment), subtitle html (None = message read), gap before
  # v2 (Nils 10.12.): neue Hook - Kowalski am Auto, Dreh zum Bus, der Bus rast heran und bremst neben Ben; Zusammenfassung t01 raus
- ('k00','kow','Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!','<b>Ben,</b> steig in mein <b>Auto!</b> Der <i>Bus</i> fährt direkt auf <i>dich</i> zu!',0.2),
- ('b01','me','Nein! Ich steig in kein Auto!','<i>Nein!</i> Ich steig in <b>kein Auto!</b>',1.0),
+ # v3 (Nils 10.12. abends): mehr Kontext im Hook-Satz; Bus bleibt weiter weg und rollt noch, wenn Ben sich zu Kowalski umdreht
+ ('k00b','kow','Ben, steig in mein Auto! Der Busfahrer, der dich entführen wollte, fährt direkt auf dich zu!','<b>Ben,</b> steig in mein <b>Auto!</b> Der <i>Busfahrer,</i> der dich <i>entführen</i> wollte, fährt direkt auf <i>dich</i> zu!',0.2),
+ ('b01','me','Nein! Ich steig in kein Auto!','<i>Nein!</i> Ich steig in <b>kein Auto!</b>',0.35),
  ('R5',None,None,None,0.2),
  ('r5','read','Lauf in die Bäckerei. Sofort.',None,0.38),
  ('k02','kow','Ben, nicht! Da drin kann ich dich nicht beschützen!','Ben, <i>nicht!</i> Da drin kann ich dich nicht <b>beschützen!</b>',0.3),
