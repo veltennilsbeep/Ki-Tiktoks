@@ -1,9 +1,9 @@
 # Tier-Doku #12 – Chinchilla (Produktion 10.12.2026, Slot 11.12. 10:00)
 
 **Titel/Hook (ab Bild 1):** „Dein Chinchilla braucht KEIN Wasser“ (+ gesprochen nach 5 s)
-**Länge:** 326 Wörter → 83,6 s (Roh 101,7 s, Pausen eng geschnitten)
+**Länge:** v2: 305 Wörter → 78,1 s (v1 326 Wörter / 83,6 s; Payoff-Frage auf Nils’ Wunsch rausgeschnitten)
 **Setting (neue Welt):** Reihenhaus-Zeile (Erdgeschoss innen: Wohnzimmer Süd mit Terrassentür + Sonnenfenster, Flur mit Haustür, Nordzimmer = Chinchilla-Zimmer), Vorgärten mit Hecken/Mülltonnen, Straße mit Laternen, Bäumen, geparkten Autos, Häuserzeile gegenüber; hinten Terrasse, Gärten mit Zäunen (Trampolin, Gemüsebeete, Sandkasten, Gartenhäuser), dahinter die nächste Reihenhaus-Zeile; Querstraßen mit Blocks, Horizont-Ring aus Hügeln und Häusern.
-**Payoff:** „Und wie viele Haare wachsen bei einem Chinchilla aus einer einzigen Haarwurzel? Bis zu sechzig. Bei dir sind es höchstens drei.“ (Zähler 60 Haare / du: höchstens 3)
+**Payoff:** v2 keiner mehr (Nils 10.12.: keine Frage, kein Random Fact) – nach „Das ist der Abend-Auslauf.“ direkt der Schlusssatz.
 **Schlusssatz:** „Folg mir für mehr flauschige Bewohner!“
 
 Umgesetzt nach Plan 10.12. + Nils 07.12.: Einzug zuerst (Umzugskarton hohl, Luftlöcher, Klappen gehen auf, Chinchilla springt raus), Kaninchen-Hook, keine Witz-/Preis-Gags, Bau-Sätze schlicht, nur Plopp-SFX, Decke im Raum, kein Filmen durch Glas, Welt komplett gebaut, Untertitel subtil (CLAUDE.md 09.12.).
@@ -18,4 +18,4 @@ Umgesetzt nach Plan 10.12. + Nils 07.12.: Einzug zuerst (Umzugskarton hohl, Luft
 | 4 | Gesellschaft | sitzt allein in der Ecke | zweites Chinchilla | Karton 2, Trenngitter fährt runter, Beschnuppern, 3 Tage später fährt es hoch | „allein“, „in der Natur: große Gruppen“, „Trenngitter“, „3 Tage später“ |
 | 5 | Zähne | orange Zähne, werden zu lang | Nage-Ecke | 3 Haselnuss-Äste wachsen quer durchs Gehege, Brücke (8 Bretter + Geländer), Holzhaus (Boden, 4 Wände, 2 Eingänge, Dach) | „wachsen ein Leben lang“, „zu lang“, „Haselnuss-Äste“, „2 Eingänge“, „unbehandeltes Holz“ |
 | 6 | Tag/Nacht | schläft tagsüber im Haus, Straße bei Nacht, abends hellwach | Abend-Auslauf | Tür geht auf, Kabelkanal schiebt sich über das Kabel, Rampe, 2 Kisten (Boden, Wände, Deckel), Röhre, Brett; läuft Rampe hoch | „tagsüber: schlafen“, „abends: hellwach“, „Kabelkanal“ |
-| 7 | Payoff | Fell-Nahaufnahmen, beide nebeneinander | – | – | „60 Haare aus einer Wurzel“, „du: höchstens 3“, Abspann |
+| 7 | Ende | beide nebeneinander | – | – | Abspann „Folg mir für mehr flauschige Bewohner“ |

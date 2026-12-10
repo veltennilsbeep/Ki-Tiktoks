@@ -60,12 +60,12 @@ const A0 = [
   // allein in der Ecke
   K(56.029, 1.98, 0.98, { tp: true, y: FYG, rot: 0.7, earsDown: 1, lie: 0.5, look: 0.3 }), K(62.44, 1.98, 0.98, { y: FYG, rot: 0.7, earsDown: 1, lie: 0.5, look: -0.1 }),
   // Trenngitter: schnuppert
-  K(62.449, 2.05, 2.02, { tp: true, y: FYG, rot: 0, look: 0.1 }), K(63.7, 2.05, 2.02, { y: FYG, rot: 0, sniff: 0.6 }), K(65.5, 2.05, 2.04, { y: FYG, rot: 0, sniff: 1 }),
+  K(62.449, 2.45, 2.02, { tp: true, y: FYG, rot: 0, look: 0.1 }), K(63.7, 2.45, 2.02, { y: FYG, rot: 0, sniff: 0.6 }), K(65.5, 2.45, 2.04, { y: FYG, rot: 0, sniff: 1 }),
   // ein paar Tage später: zusammen
-  K(65.839, 2.05, 1.95, { tp: true, y: FYG, rot: 0.3, look: 0.2 }), K(67.4, 2.05, 1.95, { y: FYG, rot: 0.3 }), K(67.9, 2.05, 2.06, { y: FYG, rot: 0.5, walk: 0.6 }),
+  K(65.839, 2.45, 1.95, { tp: true, y: FYG, rot: 0.3, look: 0.2 }), K(67.4, 2.45, 1.95, { y: FYG, rot: 0.3 }), K(67.9, 2.45, 2.08, { y: FYG, rot: 0.1, walk: 0.6 }),
   // Zähne: Nahaufnahme, kaut
-  K(67.917, 2.0, 1.15, { tp: true, y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 1, teeth: 1 }), K(70.5, 2.0, 1.15, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 1, teeth: 1 }),
-  K(71.4, 2.0, 1.15, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 0, teeth: 1.9, earsDown: 0.6 }), K(72.1, 2.0, 1.15, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, teeth: 1.9, earsDown: 0.6 }),
+  K(67.917, 2.6, 1.95, { tp: true, y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 1, teeth: 1 }), K(70.5, 2.6, 1.95, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 1, teeth: 1 }),
+  K(71.4, 2.6, 1.95, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, chew: 0, teeth: 1.9, earsDown: 0.6 }), K(72.1, 2.6, 1.95, { y: FYG, rot: -PI / 2 + 0.2, sitUp: 1, teeth: 1.9, earsDown: 0.6 }),
   // sieht dem Nage-Ecke-Bau zu (Etage 1)
   K(72.12, 2.55, 1.2, { tp: true, y: yE(0), rot: -1.3, sitUp: 0.4, look: 0.1 }), K(79.19, 2.55, 1.2, { y: yE(0), rot: -1.3, sitUp: 0.4, look: -0.2 }),
   // nagt am Haselnuss-Ast (auf Etage 2)
@@ -73,19 +73,18 @@ const A0 = [
   // schläft im Holzhaus (tagsüber)
   K(80.956, 2.38, 1.82, { tp: true, y: FYG + 0.023, rot: PI / 2 + 0.5, lie: 1, sleep: 1 }), K(82.47, 2.38, 1.82, { y: FYG + 0.023, rot: PI / 2 + 0.5, lie: 1, sleep: 1 }),
   // abends: hellwach auf Etage 1
-  K(83.6, 2.02, 1.85, { tp: true, y: FYG, rot: -PI / 2 + 0.5, sitUp: 1, look: 0.4 }), K(84.4, 2.02, 1.85, { y: FYG, rot: -PI / 2, sitUp: 1, look: -0.4 }),
+  K(83.6, 2.05, 2.45, { tp: true, y: FYG, rot: PI / 2 - 0.2, sitUp: 1, look: 0.4 }), K(84.4, 2.05, 2.45, { y: FYG, rot: PI / 2, sitUp: 1, look: -0.4 }),
   // Tür auf, springt raus
-  K(85.3, 2.0, 1.85, { y: FYG, rot: -PI / 2 }),
-  K(85.75, 1.45, 1.85, { y: FY, rot: -PI / 2, jump: 0.22, air: 1 }), K(85.85, 1.42, 1.85, { y: FY, rot: -PI / 2 }), K(86.6, 1.0, 1.25, { y: FY, rot: -2.4, walk: 1 }),
+  K(85.42, 2.05, 2.45, { y: FYG, rot: PI / 2, sitUp: 1 }), K(85.7, 1.93, 2.2, { y: FYG, rot: -PI / 2, walk: 0.6 }),
+  K(86.05, 1.43, 2.15, { y: FY, rot: -PI / 2, jump: 0.22, air: 1 }), K(86.15, 1.4, 2.15, { y: FY, rot: -PI / 2 }), K(86.6, 1.0, 1.4, { y: FY, rot: -2.4, walk: 1 }),
   // schnuppert am Kabel
   K(86.866, 1.2, 4.5, { tp: true, y: FY, rot: 0.2, sniff: 1, walk: 0.3 }), K(87.5, 1.25, 4.62, { y: FY, rot: 0.2, sniff: 1 }), K(88.44, 1.25, 4.5, { y: FY, rot: PI - 0.3, look: 0.3 }),
   // sitzt vor dem Parcours-Bau
   K(88.445, 1.2, 0.85, { tp: true, y: FY, rot: -1.2, sitUp: 0.5, look: -0.2 }), K(91.42, 1.2, 0.85, { y: FY, rot: -1.2, sitUp: 0.5, look: 0.2 }),
   // läuft die Rampe hoch und über das Brett
   K(91.428, PARC.ramp.x, 0.7, { tp: true, y: FY, rot: 0, walk: 1 }), K(91.75, PARC.ramp.x, 0.95, { y: FY + 0.02, rot: 0, walk: 1 }), K(92.35, PARC.ramp.x, 1.52, { y: FY + PARC.top + 0.004, rot: 0, walk: 1 }),
-  K(93.29, PARC.ramp.x, 2.35, { y: FY + PARC.top + 0.03, rot: 0, walk: 1 }),
+  K(92.9, PARC.ramp.x, 2.1, { y: FY + PARC.top + 0.03, rot: 0, walk: 1 }),
   // Payoff: Fell-Nahaufnahmen (auf dem Granit, abends)
-  K(93.297, 1.25, 1.7, { tp: true, y: FY, rot: -1.0, sitUp: 0.3, look: 0.1 }), K(99.98, 1.25, 1.7, { y: FY, rot: -1.0, sitUp: 0.6, look: -0.15 }),
   // Abspann: beide nebeneinander
   K(END_T, 1.25, 1.72, { tp: true, y: FY, rot: -1.25, sitUp: 1, look: 0.2 }), K(DURATION, 1.25, 1.72, { y: FY, rot: -1.25, sitUp: 1, look: -0.2 }),
 ];
@@ -95,19 +94,18 @@ const B0 = [
   K(60.325, BOX2.x, BOX2.z, { tp: true, show: 1, y: FY + 0.015, rot: -PI / 2, earsDown: 0.3 }), K(61.0, BOX2.x, BOX2.z, { show: 1, y: FY + 0.015, rot: -PI / 2, sitUp: 1, look: 0.3 }),
   K(61.35, BOX2.x, BOX2.z, { show: 1, y: FY + 0.015, rot: -PI / 2, sitUp: 1 }), K(61.85, BOX2.x - 0.42, BOX2.z, { show: 1, y: FY, rot: -PI / 2, jump: 0.28, air: 1 }), K(62.44, BOX2.x - 0.45, BOX2.z, { show: 1, y: FY, rot: -PI / 2 + 0.3 }),
   // auf der anderen Seite des Trenngitters
-  K(62.449, 2.05, 2.4, { tp: true, show: 1, y: FYG, rot: PI, look: -0.1 }), K(63.7, 2.05, 2.4, { show: 1, y: FYG, rot: PI, sniff: 0.6 }), K(65.5, 2.05, 2.38, { show: 1, y: FYG, rot: PI, sniff: 1 }),
+  K(62.449, 2.45, 2.38, { tp: true, show: 1, y: FYG, rot: PI, look: -0.1 }), K(63.7, 2.45, 2.38, { show: 1, y: FYG, rot: PI, sniff: 0.6 }), K(65.5, 2.45, 2.36, { show: 1, y: FYG, rot: PI, sniff: 1 }),
   // zusammen
-  K(65.839, 2.05, 2.5, { tp: true, show: 1, y: FYG, rot: PI + 0.2 }), K(67.35, 2.05, 2.5, { show: 1, y: FYG, rot: PI + 0.2 }), K(67.9, 2.05, 2.24, { show: 1, y: FYG, rot: PI - 0.4, walk: 0.6 }),
+  K(65.839, 2.45, 2.45, { tp: true, show: 1, y: FYG, rot: PI + 0.2 }), K(67.35, 2.45, 2.45, { show: 1, y: FYG, rot: PI + 0.2 }), K(67.9, 2.45, 2.3, { show: 1, y: FYG, rot: PI - 0.2, walk: 0.6 }),
   K(67.917, 2.45, 2.85, { tp: true, show: 1, y: FYG + 0.08, rot: -PI / 2, roll: 1, lie: 0.6 }), K(72.11, 2.4, 2.75, { show: 1, y: FYG + 0.08, rot: -PI / 2 + 0.6, roll: 1, lie: 0.6 }),
   // auf Etage 3 (rechts) beim Nage-Bau
   K(72.12, 2.55, 2.85, { tp: true, show: 1, y: yE(2), rot: PI + 0.6, sitUp: 0.4 }), K(80.95, 2.55, 2.85, { show: 1, y: yE(2), rot: PI + 0.6, sitUp: 0.4, look: 0.2 }),
   // schläft neben dem Holzhaus
   K(80.956, 2.25, 2.45, { tp: true, show: 1, y: FYG, rot: -0.4, lie: 1, sleep: 1 }), K(82.47, 2.25, 2.45, { show: 1, y: FYG, rot: -0.4, lie: 1, sleep: 1 }),
-  K(83.6, 2.5, 2.7, { tp: true, show: 1, y: FYG, rot: -PI / 2, sitUp: 1, look: 0.2 }), K(88.44, 2.5, 2.7, { show: 1, y: FYG, rot: -PI / 2 - 0.3, sitUp: 0.5, look: -0.2 }),
+  K(83.6, 2.55, 2.85, { tp: true, show: 1, y: yE(2), rot: -1.9, sitUp: 1, look: 0.2 }), K(88.44, 2.55, 2.85, { show: 1, y: yE(2), rot: -1.7, sitUp: 0.5, look: -0.2 }),
   // schaut aus der Röhre
   K(88.445, 2.15, 2.6, { tp: true, show: 1, y: FYG, rot: -PI / 2, look: 0.2 }), K(91.42, 2.15, 2.6, { show: 1, y: FYG, rot: -PI / 2 }),
-  K(91.428, PARC.ramp.x, 2.08, { tp: true, show: 1, y: FY + 0.005, rot: PI, sniff: 0.5 }), K(93.29, PARC.ramp.x, 2.02, { show: 1, y: FY + 0.005, rot: PI, sniff: 0.5, look: 0.3 }),
-  K(93.297, 1.45, 2.05, { tp: true, show: 1, y: FY, rot: -1.6, sitUp: 0.4 }), K(99.98, 1.45, 2.05, { show: 1, y: FY, rot: -1.6, sitUp: 0.4 }),
+  K(91.428, PARC.ramp.x, 2.08, { tp: true, show: 1, y: FY + 0.005, rot: PI, sniff: 0.5 }), K(92.9, PARC.ramp.x, 2.02, { show: 1, y: FY + 0.005, rot: PI, sniff: 0.5, look: 0.3 }),
   K(END_T, 1.32, 2.0, { tp: true, show: 1, y: FY, rot: -1.9, sitUp: 1, look: -0.2 }), K(DURATION, 1.32, 2.0, { show: 1, y: FY, rot: -1.9, sitUp: 1, look: 0.15 }),
 ];
 function lerpAngle(a, b, u) { let d = ((b - a + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI; return a + d * clamp01(u); }
@@ -131,14 +129,15 @@ export const chB = t => pathAt(B0, t, 1.7);
 // ---------------- Kamera ----------------
 const P1 = [BOX.x, FY + 0.18, BOX.z], LIV = [0.3, FY + 0.5, -2.4], SANDC = [SAND.x, FY + 0.1, SAND.z], POSTER = [-2.97, FY + 1.5, -1.3], THERM = [-0.4, FY + 1.35, 0.18];
 const NORD = [1.25, FY + 0.6, 2.6], GRANC = [2.3, FY + 0.05, 2.05], SOFA = [2.4, FY + 0.6, -1.6], CAGEC = [1.0, FY + 0.25, 2.2];
-const GC = [2.32, FY + 1.1, 2.0], GLOW = [2.32, FY + 0.35, 2.0], GMID = [2.32, FY + 0.8, 2.0], DIVC = [2.05, FYG + 0.12, 2.2], HUTC = [2.35, FYG + 0.18, 1.8];
-const CABLE = [1.0, FY + 0.05, 4.8], PARCC = [0.6, FY + 0.2, 1.9], DOORC = [1.55, FY + 0.3, 1.85];
-const NW = [-0.25, FY + 1.75, 4.7], SW = [-0.25, FY + 1.55, 0.55], NW2 = [0.35, FY + 1.3, 3.9], SW2 = [0.45, FY + 1.2, 0.75];
+const GC = [2.32, FY + 1.1, 2.0], GLOW = [2.32, FY + 0.35, 2.0], GMID = [2.32, FY + 0.8, 2.0], DIVC = [2.45, FYG + 0.12, 2.2], HUTC = [2.35, FYG + 0.18, 1.8];
+const CABLE = [1.0, FY + 0.05, 4.8], PARCC = [0.6, FY + 0.2, 1.9], DOORC = [1.55, FY + 0.3, 2.15];
+const IN1 = [1.83, FY + 1.95, 3.12], IN2 = [1.83, FY + 1.95, 0.88], IN3 = [1.83, FY + 0.7, 3.12], IN4 = [2.82, FY + 1.9, 3.1];
+const NW = [-0.25, FY + 1.6, 4.7], SW = [-0.25, FY + 1.55, 0.55], NW2 = [0.35, FY + 1.3, 3.9], SW2 = [0.45, FY + 1.2, 0.75];
 const GARDEN = [0, 2.5, -5.2], STREET = [-0.5, 2.6, 5.2];
 // [t, focus, yaw°, dist, elev°, fov, novar]  (Fokus-String: 'a' Körper, 'ah' Kopf A, 'b', 'bh', 'ab' zwischen beiden; Yaw dann relativ zur Blickrichtung, 0 = Gesicht)
 const MAIN = [
-  [0.0, P1, -55, 1.15, 22, 44, 1], [0.8, 'ah', 10, 0.45, 8, 44, 1], [1.5, P1, -110, 1.3, 18, 46, 1],
-  [1.916, 'ah', 20, 0.5, 10, 44, 1], [2.9, 'a', 60, 0.9, 20, 44, 1], [3.6, [BOWLW.x + 0.2, FY + 0.15, BOWLW.z - 0.1], 30, 1.3, 30, 44],
+  [0.0, P1, -40, 1.75, 26, 46, 1], [1.2, [-0.65, FY + 0.22, -2.3], 0, 1.4, 12, 46, 1],
+  [1.916, 'ah', 20, 0.72, 10, 44, 1], [2.9, 'a', 60, 0.9, 20, 44, 1], [3.6, [BOWLW.x + 0.2, FY + 0.15, BOWLW.z - 0.1], 30, 1.3, 30, 44],
   [4.911, 'ah', -25, 0.55, 10, 44, 1], [5.8, [BOWLW.x + 0.15, FY + 0.12, BOWLW.z - 0.1], 10, 1.25, 28, 44, 1],
   [7.512, 'a', 120, 0.34, 15, 44, 1], [8.6, 'a', 85, 0.42, 18, 44, 1], [9.5, 'ah', 40, 0.4, 8, 44, 1],
   [10.333, 'ah', -10, 0.42, 6, 44, 1], [10.98, 'a', 30, 0.9, 25, 44, 1],
@@ -156,28 +155,26 @@ const MAIN = [
   [37.024, 'a', 50, 0.6, 25, 44], [37.6, GRANC, -110, 2.4, 35, 46, 1],
   [38.696, SOFA, 185, 1.9, 15, 48, 1], [39.9, SOFA, 205, 1.7, 12, 48, 1],
   [41.366, CAGEC, -110, 1.1, 25, 44, 1], [42.4, CAGEC, -70, 1.0, 30, 44, 1],
-  [43.92, GMID, NW, 0, 0, 56], [45.964, GLOW, -80, 2.0, 32, 48, 1], [46.6, GLOW, -55, 2.2, 38, 48, 1],
+  [43.92, [1.5, FY + 0.35, 2.9], NW, 0, 0, 50], [45.964, GLOW, -80, 2.0, 32, 48, 1], [46.6, GLOW, -55, 2.2, 38, 48, 1],
   [47.345, GMID, SW, 0, 0, 56], [48.2, GC, NW, 0, 0, 58],
   [49.725, GC, SW, 0, 0, 58], [50.4, GC, NW, 0, 0, 58],
-  [52.035, GMID, SW2, 0, 0, 52], [52.9, GMID, NW2, 0, 0, 52], [53.7, GLOW, -80, 2.0, 22, 48, 1],
-  [54.671, [2.45, FY + 0.85, 1.35], SW2, 0, 0, 50],
-  [56.029, 'ah', 20, 0.5, 12, 44, 1], [57.2, GLOW, -110, 1.8, 20, 46, 1],
-  [58.304, GMID, NW, 0, 0, 56], [59.4, 'ah', -10, 0.55, 10, 44, 1],
+  [52.035, GMID, IN1, 0, 0, 62], [52.9, GMID, IN2, 0, 0, 62], [53.7, [2.3, FY + 0.6, 2.2], IN3, 0, 0, 60],
+  [54.671, [2.5, FY + 0.85, 1.35], IN1, 0, 0, 56],
+  [56.029, 'ah', 20, 0.5, 12, 44, 1], [57.2, [2.05, FYG + 0.1, 1.0], IN1, 0, 0, 58],
+  [58.304, [2.2, FY + 0.6, 1.4], IN4, 0, 0, 62], [59.4, 'ah', -10, 0.55, 10, 44, 1],
   [60.325, [BOX2.x, FY + 0.2, BOX2.z], -50, 1.35, 28, 46, 1], [61.3, 'bh', 40, 0.65, 12, 44, 1],
-  [62.449, DIVC, -90, 1.1, 18, 44, 1], [63.355, DIVC, -100, 0.75, 10, 44, 1], [64.4, DIVC, -75, 0.6, 8, 44, 1],
-  [65.839, DIVC, -95, 1.4, 15, 46, 1], [66.687, DIVC, -110, 1.1, 12, 46, 1],
+  [62.449, DIVC, -75, 0.66, 14, 50, 1], [63.355, DIVC, -100, 0.68, 26, 48, 1], [64.4, DIVC, -80, 0.62, 22, 46, 1],
+  [65.839, DIVC, -100, 0.66, 14, 50, 1], [66.687, DIVC, -78, 0.62, 18, 50, 1],
   [67.917, 'ah', 0, 0.36, 6, 44, 1], [68.9, 'ah', 25, 0.33, 4, 44, 1], [69.937, 'ah', -20, 0.35, 5, 44, 1], [70.9, 'ah', 10, 0.3, 3, 44, 1],
-  [72.12, GMID, NW, 0, 0, 56], [73.665, GMID, SW2, 0, 0, 52], [74.6, GC, NW2, 0, 0, 54], [75.4, GMID, -90, 2.2, 12, 48, 1],
+  [72.12, GMID, IN1, 0, 0, 62], [73.665, GMID, IN2, 0, 0, 62], [74.6, GC, IN3, 0, 0, 62], [75.4, GMID, IN4, 0, 0, 60],
   [76.219, [2.62, FY + 1.15, 2.2], -110, 1.2, 30, 46, 1], [77.415, HUTC, -95, 1.2, 25, 46, 1], [78.2, HUTC, -125, 1.0, 20, 46, 1],
   [79.203, 'ah', -20, 0.45, 8, 44, 1], [80.0, 'ah', 30, 0.42, 6, 44, 1],
   [80.956, [2.3, FYG + 0.15, 2.15], -55, 1.15, 22, 46, 1], [81.676, [2.3, FYG + 0.12, 2.2], -75, 0.95, 15, 44, 1],
-  [82.477, STREET, 10, 14, 20, 50, 1], [83.6, 'ah', 20, 0.5, 8, 44, 1],
+  [82.477, STREET, 10, 14, 20, 50, 1], [83.6, 'ah', -55, 0.5, 8, 44, 1],
   [84.381, DOORC, -55, 1.3, 16, 46, 1], [85.414, DOORC, -75, 1.25, 14, 46, 1], [86.1, [1.2, FY + 0.12, 1.5], -30, 1.3, 28, 46, 1],
-  [86.866, [1.0, FY + 0.05, 4.7], 200, 1.4, 45, 46, 1], [87.562, [0.9, FY, 4.8], 175, 1.7, 50, 46, 1], [88.0, [-0.2, FY + 0.02, 4.4], 130, 1.4, 45, 46, 1],
+  [86.866, [1.15, FY + 0.05, 4.75], 195, 1.0, 50, 46, 1], [87.562, [0.7, FY, 4.84], 175, 1.15, 58, 46, 1], [88.0, [-0.15, FY + 0.02, 4.45], 135, 1.1, 50, 46, 1],
   [88.445, PARCC, -120, 2.0, 30, 48, 1], [89.733, PARCC, -80, 1.6, 26, 46, 1], [90.5, PARCC, -140, 1.7, 28, 46, 1],
   [91.428, 'a', 70, 0.9, 20, 44, 1], [92.113, PARCC, -95, 1.7, 22, 46, 1],
-  [93.297, 'ah', 35, 0.5, 10, 44, 1], [94.2, 'ah', -45, 0.45, 8, 44, 1], [95.4, 'ah', 30, 0.4, 6, 44, 1],
-  [97.152, 'ah', -15, 0.42, 6, 44, 1], [98.406, 'ab', 0, 0.75, 10, 44, 1],
   [END_T, 'ab', 0, 0.62, 8, 44, 1], [101.0, 'ab', 15, 0.55, 6, 44, 1],
 ];
 const VAR = [[0, 1, 0], [35, 0.85, 6], [-30, 1.15, -4], [45, 0.9, 8], [-40, 1.1, -3]];
@@ -217,12 +214,15 @@ const blocked = (p, tg, t) => {
     for (const b of FURN) if (inBox(p, ...b)) return true;
     if (t < 33.6) for (const b of FURN_N) if (inBox(p, ...b)) return true;
     if (t > 45.9) {   // Gehege steht
-      const tIn = inBox(tg, ...GIN), pIn = inBox(p, ...GIN);
+      const tIn = inBox(tg, G.x0, G.x1, 0, 9, G.z0, G.z1), pIn = inBox(p, ...GIN);
+      if (t > 51.0 && tIn && !pIn) return true;   // Nils 10.12.: was im Gehege passiert, filmt die Kamera von innen
+      if (pIn && t > 77.6 && inBox(p, 2.0, 2.7, 0, FYG + 0.45, 1.45, 2.15)) return true;
+      if (pIn && t > 62.4 && t < 67.4 && Math.abs(p[2] - 2.2) < 0.06) return true;
       if (tIn && pIn) { for (const e of E) if (inBox(p, 2.26, 2.92, FY + e.y - 0.12, FY + e.y + 0.1, e.z0 - 0.04, e.z1 + 0.04)) return true; return false; }
       if (inBox(p, ...GBOX)) return true;
     }
     if (t > 41.0 && t < 43.95 && inBox(p, 0.66, 1.34, 0, FY + 0.6, 1.96, 2.44)) return true;
-    if (t < 11.9 && inBox(p, -0.7, -0.1, 0, FY + 0.45, -2.53, -2.07)) return true;          // Karton
+    if (t < 11.9 && inBox(p, -0.98, 0.18, 0, FY + 0.95, -2.62, -1.98)) return true;          // Karton + offene Klappen
     if (t > 3.5 && t < 11.9 && inBox(p, -1.3, -0.8, 0, FY + 0.16, -2.25, -1.75)) return true; // Schüssel
     if (t > 13.8 && inBox(p, SAND.x - 0.24, SAND.x + 0.24, 0, FY + 0.2, SAND.z - 0.24, SAND.z + 0.24)) return true;
     if (t > 60.2 && t < 62.5 && inBox(p, BOX2.x - 0.3, BOX2.x + 0.3, 0, FY + 0.4, BOX2.z - 0.24, BOX2.z + 0.24)) return true;
@@ -235,6 +235,7 @@ const blocked = (p, tg, t) => {
 };
 const occluded = (p, tg, t) => { const rt = roomOfT(tg);
   for (let i = 1; i < 14; i++) { const u = i / 14, q = [lerp(p[0], tg[0], u), lerp(p[1], tg[1], u), lerp(p[2], tg[2], u)];
+    if (rt && t > 52.5 && inBox(p, ...GIN)) for (const e of E) if (inBox(q, 2.28, 2.9, FY + e.y - 0.07, FY + e.y + 0.03, e.z0, e.z1)) return true;
     if (rt) { for (const b of FURN) { if (inBox(tg, b[0] - 0.05, b[1] + 0.05, b[2], b[3] + 0.3, b[4] - 0.05, b[5] + 0.05)) continue; if (inBox(q, ...b)) return true; }
       if (t < 33.6) for (const b of FURN_N) if (inBox(q, ...b)) return true; }
     else { if (inBox(q, ...HOUSEBOX) && !inBox(tg, ...HOUSEBOX)) return true; for (const b of BLOCKS) if (inBox(q, ...b)) return true; } } return false; };
@@ -312,7 +313,7 @@ export function stateAt(t, s, words) {
   s.etagen = [0, 1, 2, 3].map(k => R(t, 52.05 + k * 0.22, 52.45 + k * 0.22));
   s.sprung = [0, 1, 2].map(k => R(t, 53.0 + k * 0.18, 53.3 + k * 0.18));
   s.sb2 = R(t, 54.0, 54.3);
-  s.doorOpen = R(t, 84.6, 85.2);
+  s.doorOpen = R(t, 85.45, 85.8);
   // Partner-Karton + Trenngitter
   s.box2 = t >= 60.3 && t < 62.449 ? 1 : 0; s.box2Flaps = R(t, 60.5, 60.95);
   s.divider = t < 62.4 ? 0 : 1 - R(t, 62.55, 63.35) + R(t, 66.7, 67.35);   // 1 = oben/weg, 0 = unten
@@ -375,8 +376,7 @@ export function stateAt(t, s, words) {
   s.sandFly = t >= 17.12 && t < 20.6 ? 1 : 0;
   s.sunRays = t >= 26.68 && t < 28.2 ? 1 : 0;
   s.zzz = t >= 80.956 && t < 82.477 ? 1 : 0;
-  s.count = t >= 97.152 && t < END_T ? R(t, 97.152, 97.95) : 0;
-  s.you = t >= 98.406 && t < END_T ? R(t, 98.406, 98.7) : 0;
+  s.count = 0; s.you = 0;   // Nils 10.12.: keine Payoff-Frage / kein Fakt am Ende
   s.endCard = t >= END_T ? R(t, END_T, END_T + 0.3) : 0;
   const [w, wt] = words && !s.endCard ? wordAt(t, words) : ['', 0];
   s.sub = w; s.subU = Math.max(0, toNew(t) - toNew(wt));

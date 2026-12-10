@@ -75,7 +75,6 @@ export function buildWorld(scene) {
   for (const x of [-37, 37]) add(scene, new THREE.PlaneGeometry(6, 200), roadV, [x, 0.011, -10], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'roadV' });
   const walk = mat('#cfc8bc'), curb = mat('#b5afa5');
   for (const z of [9.5, 17.5]) addS(statics, boxB(260, 0.1, 2), walk, [0, 0, z], 0, 1, 'walk', NC);
-  for (const z of [10.45, 16.55]) addS(statics, boxB(260, 0.12, 0.12), curb, [0, 0, z], 0, 1, 'curb', NC);
   for (const x of [-33.5, 33.5]) addS(statics, boxB(1.6, 0.1, 140), walk, [x + (x > 0 ? 0.6 : -0.6), 0, -12], 0, 1, 'walkV', NC);
   const crowns = ['#6fae62', '#79b866', '#6aa85e', '#83c06e'];
   const tree = (x, z, r, k, trunkH = 3.0) => { addS(statics, new THREE.CylinderGeometry(0.15, 0.21, trunkH, 10), mat('#7a5a3c'), [x, trunkH / 2, z], 0, 1, 'trunk'); addS(statics, new THREE.SphereGeometry(r, 20, 14), mat(crowns[k % 4]), [x, trunkH + r * 0.55, z], 0, [1, 0.9, 1], 'crown' + (k % 4)); };
@@ -100,13 +99,13 @@ export function buildWorld(scene) {
       addS(statics, box(1.4, 0.08, 0.7), mat('#ffffff'), [cx - 1.6, 2.4, fz + face * 0.33], 0, 1, key + 'vd', NC);
     }
     // Dach (Satteldach, First entlang x) – auch über unserem Haus
-    const rg = prism(d + 0.6, 2.8, w + 0.02); rg.rotateY(Math.PI / 2);
+    const rg = prism(d + 0.6, 2.8, skip ? 6.38 : w); rg.rotateY(Math.PI / 2);   // Dächer stoßen exakt aneinander (keine überlappenden Dachflächen)
     addS(statics, rg, mat(ROOFC[i % 6]), [cx, h, cz], 0, 1, key + 'r' + (i % 6), NC);
     addS(statics, boxB(0.6, 1.4, 0.6), mat('#b5502a'), [cx + 1.8, h + 1.2, cz + 1.2], 0, 1, key + 'chim', NC);
     BLOCKS.push([cx - w / 2, cx + w / 2, 0, h + 2.8, z0, z1]);
   };
   let bi = 0;
-  for (let k = -5; k <= 5; k++) rowHouse(k * 6, -5, 5, bi++, 1, 'n', k === 0, k === 1 ? -1 : k === -1 ? 1 : 0);
+  for (let k = -5; k <= 5; k++) rowHouse(k * 6, -5.2, 5.2, bi++, 1, 'n', k === 0, k === 1 ? -1 : k === -1 ? 1 : 0);   // bündig mit unserer Hausfront (kein 20-cm-Versatz = kein Kanten-Flackern)
   // Zeile gegenüber (Front nach -z) z 22..31
   for (let k = -5; k <= 5; k++) rowHouse(k * 6 + 3, 22, 31, bi++ + 3, -1, 's');
   // Zeile Süd (hinter den Gärten, Rückseite zu uns) z -43..-34
@@ -133,10 +132,10 @@ export function buildWorld(scene) {
     add(scene, new THREE.PlaneGeometry(5.9, 3.4), mat(k % 2 ? '#a3d483' : '#9fd07e'), [cx, 0.012, 6.75], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'vg' + (k % 2 ? 1 : 0) });
     add(scene, new THREE.PlaneGeometry(1.1, 3.5), paveM(1, 3), [cx - 2.15, 0.02, 6.75], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'vgPath' });
     addS(statics, boxB(4.6, 0.75, 0.45), mat('#5f9f55'), [cx + 0.7, 0, 8.25], 0, 1, 'hedge');
-    addS(statics, boxB(0.12, 0.75, 3.3), mat('#5f9f55'), [cx + 2.95, 0, 6.75], 0, 1, 'hedgeS');
-    for (let b = 0; b < 2; b++) { addS(statics, boxB(0.6, 1.05, 0.65), mat(['#4f8f5a', '#3f78bd', '#5f6670'][(k + b + 6) % 3]), [cx - 0.9 + b * 0.7, 0, 5.5], 0, 1, 'bin' + ((k + b + 6) % 3)); addS(statics, box(0.64, 0.06, 0.7), mat('#2f2f37'), [cx - 0.9 + b * 0.7, 1.08, 5.5], 0, 1, 'binL'); }
+    addS(statics, boxB(0.12, 0.72, 2.6), mat('#5f9f55'), [cx + 2.92, 0, 6.65], 0, 1, 'hedgeS');
+    for (let b = 0; b < 2; b++) { addS(statics, boxB(0.6, 1.05, 0.65), mat(['#4f8f5a', '#3f78bd', '#5f6670'][(k + b + 6) % 3]), [cx - 0.9 + b * 0.7, 0, 5.7], 0, 1, 'bin' + ((k + b + 6) % 3)); addS(statics, box(0.64, 0.06, 0.7), mat('#2f2f37'), [cx - 0.9 + b * 0.7, 1.08, 5.7], 0, 1, 'binL'); }
     if (k !== 0) for (let i = 0; i < 4; i++) addS(statics, new THREE.SphereGeometry(0.18, 10, 8), mat(['#e98aa5', '#f2c14e', '#ffffff', '#b07fd0'][(i + k + 8) % 4]), [cx + 0.2 + i * 0.5, 0.18, 7.3], 0, 1, 'vgFl');
-    addS(statics, box(0.4, 0.3, 0.15), mat('#f2c14e'), [cx - 2.75, 1.3, 5.08], 0, 1, 'mailbox', NC); }
+    addS(statics, box(0.4, 0.3, 0.15), mat('#f2c14e'), [cx - 2.75, 1.3, 5.28], 0, 1, 'mailbox', NC); }
   // gegenüber: Vorgärten
   for (let k = -5; k <= 5; k++) { const cx = k * 6 + 3; add(scene, new THREE.PlaneGeometry(5.9, 3.4), mat('#9fd07e'), [cx, 0.012, 20.25], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'vg2' });
     addS(statics, boxB(4.6, 0.75, 0.45), mat('#5f9f55'), [cx + 0.7, 0, 18.75], 0, 1, 'hedge'); add(scene, new THREE.PlaneGeometry(1.1, 3.5), paveM(1, 3), [cx - 1.6, 0.02, 20.25], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'vgPath' }); }
@@ -146,13 +145,13 @@ export function buildWorld(scene) {
   for (let k = -5; k <= 5; k++) { const cx = k * 6;
     add(scene, new THREE.PlaneGeometry(6, 2.6), paveM(4, 2), [cx, 0.015, -6.3], [-Math.PI / 2, 0, 0], 1, { cast: false, group: 'terr' });
     // Zaun zum Nachbarn (x = cx + 3), Lattenzaun
-    for (let z = -7.6; z > -20; z -= 0.25) addS(statics, boxB(0.04, 1.2, 0.1), fenceM, [cx + 3, 0, z], 0, 1, 'fence');
+    for (let z = -7.6; z > -20; z -= 0.25) addS(statics, boxB(0.05, 1.2, 0.1), fenceM, [cx + 3, 0, z], 0, 1, 'fence');
     for (const y of [0.35, 0.95]) addS(statics, box(0.03, 0.07, 12.4), fenceM, [cx + 3 + 0.04, y, -13.8], 0, 1, 'fenceR');
-    for (let x = cx - 2.9; x < cx + 3; x += 0.25) addS(statics, boxB(0.1, 1.2, 0.04), fenceM, [x, 0, -20], 0, 1, 'fenceB');
+    for (let x = cx - 2.9; x < cx + 3; x += 0.25) addS(statics, boxB(0.1, 1.2, 0.05), fenceM, [x, 0, -20], 0, 1, 'fenceB');
     const v = (k + 10) % 4;
     if (v === 0) { addS(statics, new THREE.CylinderGeometry(1.2, 1.2, 0.08, 28), mat('#2f2f37'), [cx, 0.62, -13], 0, 1, 'tramp'); addS(statics, new THREE.TorusGeometry(1.2, 0.06, 8, 28), mat('#3f78bd'), [cx, 0.66, -13], [Math.PI / 2, 0, 0], 1, 'trampR'); for (let i = 0; i < 4; i++) addS(statics, boxB(0.05, 0.62, 0.05), lampM, [cx + Math.cos(i * 1.57 + 0.4) * 1.1, 0, -13 + Math.sin(i * 1.57 + 0.4) * 1.1], 0, 1, 'trampL'); }
     if (v === 1) { for (let b = 0; b < 3; b++) { addS(statics, boxB(1.6, 0.22, 0.8), mat('#8a6a4a'), [cx - 1, 0, -10 - b * 1.3], 0, 1, 'veg'); for (let i = 0; i < 5; i++) addS(statics, new THREE.SphereGeometry(0.14, 8, 6), mat('#5fa35a'), [cx - 1.6 + i * 0.3, 0.3, -10 - b * 1.3], 0, 1, 'vegP'); } }
-    if (v === 2) { addS(statics, boxB(1.4, 0.25, 1.4), mat('#c99a63'), [cx + 0.8, 0, -11.5], 0, 1, 'sbox'); addS(statics, boxB(1.25, 0.24, 1.25), mat('#efd9a0'), [cx + 0.8, 0.005, -11.5], 0, 1, 'sboxS'); addS(statics, new THREE.SphereGeometry(0.15, 12, 10), mat('#e0574b'), [cx, 0.15, -13], 0, 1, 'ball'); }
+    if (v === 2) { addS(statics, boxB(1.4, 0.25, 1.4), mat('#c99a63'), [cx + 0.8, 0, -11.5], 0, 1, 'sbox'); addS(statics, boxB(1.25, 0.19, 1.25), mat('#efd9a0'), [cx + 0.8, 0.005, -11.5], 0, 1, 'sboxS'); addS(statics, new THREE.SphereGeometry(0.15, 12, 10), mat('#e0574b'), [cx, 0.15, -13], 0, 1, 'ball'); }
     if (v === 3 && k !== 0) { addS(statics, boxB(1.6, 0.06, 0.6), mat('#ffffff'), [cx, 0.72, -9.5], 0, 1, 'gtab'); for (const dx of [-0.7, 0.7]) addS(statics, boxB(0.05, 0.72, 0.5), mat('#ffffff'), [cx + dx, 0, -9.5], 0, 1, 'gtab'); }
     // Gartenhaus hinten + Baum
     addS(statics, boxB(2.0, 2.0, 1.6), mat(['#a9b8c6', '#d8e8cf', '#e9c4c8', '#f3e6a8'][v]), [cx + 1.6, 0, -18.6], 0, 1, 'shed' + v); addS(statics, prism(2.3, 0.7, 1.9), mat('#7d8aa6'), [cx + 1.6, 2.0, -18.6], [0, Math.PI / 2, 0], 1, 'shedR');
@@ -175,7 +174,6 @@ export function buildWorld(scene) {
   { const fm = new THREE.MeshLambertMaterial({ color: '#ffffff', map: winTex(facC) }); fm.map.repeat.set(1, 1); fm.map.wrapS = fm.map.wrapT = THREE.RepeatWrapping;
     addS(statics, boxB(6.4, 5.8 - top - 0.1, 10.4), [facM, facM, facM, facM, fm, fm], [0, top + 0.1, 0], 0, 1, 'facTop', NC);
     BLOCKS.push([x0, x1, top, 8.6, z0, z1]); }
-  for (const z of [z1 + WT + 0.05, z0 - WT - 0.05]) addS(statics, box(6.1, 0.16, 0.14), mat('#ffffff'), [0, top + 0.08, z], 0, 1, 'facG', NC);
   // Haustür außen: Stufe, Vordach, Klingel
   addS(statics, boxB(1.4, FY - 0.02, 0.6), mat('#cfc8bc'), [(FDOOR.x0 + FDOOR.x1) / 2, 0, z1 + WT + 0.3], 0, 1, 'step', NC);
   addS(statics, box(1.5, 0.08, 0.8), mat('#ffffff'), [(FDOOR.x0 + FDOOR.x1) / 2, FY + 2.5, z1 + WT + 0.4], 0, 1, 'vd', NC);
@@ -192,8 +190,9 @@ export function buildWorld(scene) {
   // Südwand (z=-5): Terrassentür + Fenster
   W(wallGeo(x0 - 0.2, x1 + 0.2, WH + 0.1, WT, [[TDOOR.x0, 0.0001, TDOOR.x1, TDOOR.h], [WS[0], 0.6, WS[1], 2.2]]), wallM, [0, FY, z0 - WT], 0, 'wS');
   // Seitenwände (Brandwände zu den Nachbarn)
-  W(wallGeo(-5.2, 5.2, WH + 0.1, WT), wallM, [x0, FY, 0], [0, -Math.PI / 2, 0], 'wW');
-  W(wallGeo(-5.2, 5.2, WH + 0.1, WT), wallM, [x1 + WT, FY, 0], [0, -Math.PI / 2, 0], 'wE');
+  // Seitenwände nur zwischen Nord- und Südwand (z −5..5): sonst liegen ihre Stirnseiten deckungsgleich in der Fassade → Kanten flackern
+  W(wallGeo(-5.0, 5.0, WH + 0.1, WT), wallM, [x0, FY, 0], [0, -Math.PI / 2, 0], 'wW');
+  W(wallGeo(-5.0, 5.0, WH + 0.1, WT), wallM, [x1 + WT, FY, 0], [0, -Math.PI / 2, 0], 'wE');
   // Trennwand Wohnzimmer | Nordseite (z 0.2..0.32) mit Durchgang zum Flur
   W(wallGeo(x0, x1, WH + 0.04, 0.12, [[D1.x0, 0.0001, D1.x1, D1.h]]), wallFl, [0, FY, P1Z], 0, 'wP1');
   // Trennwand Flur | Nordzimmer (x -0.6..-0.48) mit Tür
@@ -328,7 +327,7 @@ export function buildWorld(scene) {
 
   // ================= Bau 2: Granit-Kühlzone (8 Platten) =================
   O.gran = [];
-  { const gt = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#9aa0a8'; g.fillRect(0, 0, w, h); for (let i = 0; i < 1400; i++) { g.fillStyle = ['rgba(60,62,70,0.5)', 'rgba(255,255,255,0.5)', 'rgba(150,120,120,0.4)'][i % 3]; g.fillRect(Math.random() * w, Math.random() * h, 3, 3); } });
+  { const gt = canvasTex(512, 512, (g, w, h) => { g.fillStyle = '#9aa0a8'; g.fillRect(0, 0, w, h); for (let i = 0; i < 5200; i++) { g.fillStyle = ['rgba(60,62,70,0.45)', 'rgba(255,255,255,0.45)', 'rgba(150,120,120,0.35)'][i % 3]; const r = 1.5 + (i % 4) * 0.6; g.beginPath(); g.arc(Math.random() * w, Math.random() * h, r, 0, 7); g.fill(); } });
     const nx = 2, nz = 4, tw = (GRAN.x1 - GRAN.x0) / nx, td = (GRAN.z1 - GRAN.z0) / nz;
     for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) { const k = j * nx + i;
       O.gran.push(add(scene, boxB(tw - 0.012, 0.03 + (k % 2) * 0.001, td - 0.012), [mat('#8a9098'), mat('#8a9098'), mat('#ffffff', { map: gt }), mat('#8a9098'), mat('#8a9098'), mat('#8a9098')], [GRAN.x0 + (i + 0.5) * tw, FY + 0.004, GRAN.z0 + (j + 0.5) * td], 0, 1, { group: 'gran' + k, cast: false })); } }

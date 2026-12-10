@@ -9,6 +9,8 @@
 ## Urteil (grün)
 Kanal läuft stabil, Abos wachsen täglich um ~90–150. Die neuen Folgen (Katze, Hamster, Welli) können wir auf YouTube noch nicht bewerten – Metricool hängt dort 4–5 Tage hinterher. Kein Grund umzubauen. Hund ist heute der wichtige Test: meistgehaltenes Haustier + Kaninchen-Hook.
 
+## Nils 10.12. (Chat, gilt ab sofort): KEINE Payoff-Frage und KEIN Random Fact am Ende – nach der letzten Stufe direkt „Folg mir für mehr … Bewohner!“ (knapp 1 Minute ist ideal). Gehege-Szenen mit der Kamera im Gehege filmen, nicht durch die Gitter. Details: LERNLOG, Nils’ Feedback 10.12.
+
 ## Änderung für heute (Produktion für 11.12.)
 - Kaninchen-Hook groß ab Bild 1 + gesprochen, kurzer Einzug davor (Transportbox/Karton hohl).
 - Sachliche, gebaute Lösungen, keine Witz-/Preis-Gags, nur Plopp-SFX, Decke im Raum, nicht durch Glas filmen, Welt komplett bauen.
