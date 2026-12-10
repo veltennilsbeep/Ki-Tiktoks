@@ -56,6 +56,21 @@ export async function createEngine() {
   const cam = new THREE.PerspectiveCamera(46, W / H, 0.05, 1500);
   const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, cam));
   const ao = new N8AOPass(scene, cam, W, H); Object.assign(ao.configuration, { aoRadius: 1, distanceFalloff: 0.5, intensity: 1.5, gammaCorrection: false, halfRes: false, aoSamples: 16, denoiseSamples: 8 }); composer.addPass(ao);
+  // Tiefenunschärfe (Nils 10.12.: Fokus soll automatisch auf das Wichtige fliegen) – nur in Nah-/Halbnah-Einstellungen, dezent
+  // eigene Tiefen-Pass: lineare Kameradistanz in eine Float-Textur (funktioniert mit logarithmicDepthBuffer und Instancing)
+  const depthRT = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+  const depthMat = new THREE.ShaderMaterial({ side: THREE.DoubleSide,
+    vertexShader: '#include <common>\n#include <logdepthbuf_pars_vertex>\nvarying float vD;\nvoid main(){\n#include <begin_vertex>\n#include <project_vertex>\nvD=-mvPosition.z;\n#include <logdepthbuf_vertex>\n}',
+    fragmentShader: '#include <logdepthbuf_pars_fragment>\nvarying float vD;\nvoid main(){\n#include <logdepthbuf_fragment>\ngl_FragColor=vec4(vD/100.,0.,0.,1.);\n}' });
+  const dof = new ShaderPass({ uniforms: { tDiffuse: { value: null }, tDepth: { value: depthRT.texture }, focus: { value: 5 }, ap: { value: 0 }, maxb: { value: 0.006 }, asp: { value: W / H } },
+    vertexShader: 'varying vec2 vUv; void main(){vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+    fragmentShader: `uniform sampler2D tDiffuse,tDepth; uniform float focus,ap,maxb,asp; varying vec2 vUv;
+    float coc(vec2 u){ float d=texture2D(tDepth,u).r*100.; return clamp(ap*abs(d-focus)/max(d,0.05),0.,maxb); }
+    void main(){ float c0=coc(vUv); vec4 acc=texture2D(tDiffuse,vUv); float wsum=1.;
+      for(int i=0;i<24;i++){ float a=float(i)*2.39996; float r=sqrt(float(i)+.5)/sqrt(24.); vec2 o=vec2(cos(a),sin(a)*asp)*r*c0; vec2 u=vUv+o;
+        float cs=coc(u); float w=cs>=c0*r*0.8?1.:cs/(c0*r+1e-4); acc+=texture2D(tDiffuse,u)*w; wsum+=w; }
+      gl_FragColor=acc/wsum; }` });
+  dof.uniforms.tDepth.value = depthRT.texture; composer.addPass(dof);
   const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.17, 0.5, 0.86); composer.addPass(bloom);
   composer.addPass(new OutputPass());
   const grade = new ShaderPass({ uniforms: { tDiffuse: { value: null }, c: { value: 1.06 }, s: { value: 1.1 }, v: { value: 0.17 }, sep: { value: 0 }, key: { value: 0 }, asp: { value: W / H }, blackout: { value: 0 } },
@@ -63,7 +78,7 @@ export async function createEngine() {
     fragmentShader: `uniform sampler2D tDiffuse; uniform float c,s,v,sep,key,asp,blackout; varying vec2 vUv;
     float hash(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453); }
     void main(){ vec3 col=texture2D(tDiffuse,vUv).rgb; col=(col-.5)*c+.5; float l=dot(col,vec3(.299,.587,.114)); col=mix(vec3(l),col,s);
-      col.r+= (col.r-l)*0.0; col=mix(col, col*vec3(1.02,1.0,0.985), smoothstep(.4,1.,l)); col=mix(col, col*vec3(0.98,1.0,1.025), 1.-smoothstep(0.,.4,l));
+      col=mix(col, col*vec3(1.035,1.0,0.965), smoothstep(.45,1.,l)); col=mix(col, col*vec3(0.965,1.0,1.04), 1.-smoothstep(0.,.45,l)); col=mix(col, col*col*(3.-2.*col), 0.18);
       if(sep>0.){ float L=dot(col,vec3(.299,.587,.114)); vec3 sp=vec3(L*1.07+.08,L*.95+.05,L*.8+.02); sp+=(hash(vUv*vec2(1080.,1920.))-.5)*.04; col=mix(col,sp,sep); }
       vec2 d=vUv-.5; d.x*=.75; col*=1.-(v+sep*.2)*smoothstep(.25,.85,length(d)*1.4);
       if(key>0.){ vec2 p=(vUv-vec2(.5,.56)); p.y/=asp; float circ=length(p-vec2(0.,.06))-.2; vec2 q=p-vec2(0.,-.1); float slot=max(abs(q.x)-.07-q.y*(-.25), abs(q.y)-.16);
@@ -88,12 +103,18 @@ export async function createEngine() {
     cam.position.copy(c.pos); cam.fov = c.fov || 46; cam.aspect = W / H;
     const dist = c.pos.distanceTo(c.target); cam.near = THREE.MathUtils.clamp(dist * 0.01, 0.05, 1.0); cam.far = 1500; cam.updateProjectionMatrix();
     cam.up.set(0, 1, 0); cam.lookAt(c.target); if (c.roll) cam.rotateZ(c.roll);
+    if (m.rimCam) { const bd = c.target.clone().sub(c.pos).setY(0).normalize(); rim.position.copy(bd.multiplyScalar(100)).add(new THREE.Vector3(0, 70, 0)); }   // Gegenlicht immer von hinten (Figuren lösen sich vom Hintergrund)
     const size = c.shadow ?? THREE.MathUtils.clamp(dist * 1.4, 12, 90); const ctr = c.shadowCenter || c.target;
     const dir = new THREE.Vector3(...m._dir).normalize();
     key.target.position.copy(ctr); key.position.copy(ctr).addScaledVector(dir, size * 2 + 60);
     Object.assign(key.shadow.camera, { left: -size, right: size, top: size, bottom: -size, near: 1, far: size * 4 + 200 }); key.shadow.camera.updateProjectionMatrix();
     key.shadow.normalBias = (2 * size / 4096) * 1.6; key.shadow.bias = -0.0002;
     ao.configuration.aoRadius = THREE.MathUtils.clamp(dist * 0.08, 0.3, 3); ao.configuration.distanceFalloff = ao.configuration.aoRadius * 0.5;
+    // DOF: Fokus = Kamera-Ziel; Stärke nach Abstand, aus in Totalen (dist > 14) oder per c.dof = false / Zahl (Faktor)
+    const df = c.dof === false ? 0 : (typeof c.dof === 'number' ? c.dof : 1);
+    dof.enabled = df > 0 && dist < 16;
+    if (dof.enabled) { dof.uniforms.focus.value = dist; dof.uniforms.ap.value = (window.DOFX || 1) * df * Math.min(0.016, 0.03 / dist); dof.uniforms.maxb.value = 0.0065;
+      const ov = scene.overrideMaterial, bg = scene.background; scene.overrideMaterial = depthMat; renderer.setRenderTarget(depthRT); renderer.setClearColor(0xffffff, 1); renderer.clear(); renderer.render(scene, cam); renderer.setRenderTarget(null); scene.overrideMaterial = ov; renderer.setClearColor(0x000000, 1); }
     composer.render();
   }
   return { scene, renderer, setMode, render, W, H, q };
