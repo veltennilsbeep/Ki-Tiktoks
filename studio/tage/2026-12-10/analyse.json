@@ -1,0 +1,29 @@
+{
+ "zusammenfassung": "Ronblox zieht an: Noten-Geld hat nach 13 h schon 2.454 TikTok-Views, Monsterschule ist auf 1.445 nachgerutscht – das Story-System schlägt jede Grusel-Folge. Tier Architekt wächst weiter (+91 Abos, jetzt 753). Notfall-Alarm Teil 3 ist dagegen auf 979 eingebrochen (Teil 2: 3.597) – heute startet passend eine neue Geschichte (Schulbus). 14 Tage startet heute auf ron.films. Offen: Tier-Doku und Notfall haben weiter keinen 18:00-Lauf, und „Studio 2e“ (Notfall) hat keine Connectoren.",
+ "kanaele": [
+  {"name": "Ronblox", "format": "Meine Schule", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "Noten-Geld 2.454 (13 h) · Monster 1.445 · Tauben 3.203", "wiedergabe": "nicht verfügbar", "quote": "52 / 61 / 125 Likes"},
+    {"p": "YouTube", "views": "Tauben 2.304 · Wüste 1.145 · See 10.771 · Abos 53 (+15)", "wiedergabe": "Tauben Ø 46 % · Wüste Ø 31 %", "quote": "Studio-Wert fehlt (kein Browser)"}],
+   "urteil": "Story-System trägt: alle drei Story-Folgen über den Grusel-Folgen. Die zwei besten haben ein Schulsystem, das jedes Kind sofort will (Superkraft, Geld für Noten).",
+   "aenderung": "Hook-Test „Da will ich hin“. Morgen Drachenrennen (B6) 10:00 + Direktor für einen Tag (B1, Ich = Star) 18:00. Heute laufen Zauberschule + Krimi."},
+  {"name": "Tier Architekt", "format": "Tier-Doku", "ampel": "gruen",
+   "plattformen": [
+    {"p": "YouTube", "views": "Kaninchen 143k · Schildkröte 36k · Elefant 12k · Abos 753 (+91)", "wiedergabe": "Ø 47–52 s (52–57 %)", "quote": "Katze/Hamster/Welli noch nicht da"},
+    {"p": "TikTok", "views": "Welli 83 · Hamster 104 · Katze 88", "wiedergabe": "nicht verfügbar", "quote": "–"}],
+   "urteil": "Stabil, Abos wachsen täglich. Neue Folgen auf YouTube noch nicht messbar (Metricool hängt ~5 Tage).",
+   "aenderung": "Kurs halten. Heute Hund 10:00 (großer Test). Morgen Chinchilla 10:00. 18:00 leer – kein Lauf 2."},
+  {"name": "Frutiger Professor", "format": "Notfall-Alarm", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Teil 3 979 · Teil 2 3.691 · Teil 1 1.438", "wiedergabe": "nicht verfügbar", "quote": "Kommentare 3 / 38 / 5"},
+    {"p": "YouTube", "views": "Teile noch nicht da · 7 Abos", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Teil 3 auf ein Viertel von Teil 2 gefallen – vermutlich zu viel Vorwissen nötig. Format bleibt 3× über altem Aero-Niveau, aber kein Selbstläufer.",
+   "aenderung": "Jeder Teil ohne Vorwissen, max. 3 Namen, A/B wirklich knapp. Heute Schulbus Teil 1, morgen Teil 2. Studio 2e ohne Connectoren – bitte prüfen."},
+  {"name": "ron.films", "format": "14 Tage", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Start heute (F1 10:00, F2 18:00) · Basis Erfindungen ~220", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "Start heute", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Noch keine Daten. Messlatte: > 250 besser als die letzten Erfindungen, > 1.000 echtes Signal.",
+   "aenderung": "Läuft nach Staffelplan (Läufe 2f-A/2f-B planen selbst ein)."}
+ ]
+}
