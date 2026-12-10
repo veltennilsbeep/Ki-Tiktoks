@@ -18,7 +18,7 @@ def sfx(n,t,g,flt='',trim=None,fin=0):
     items.append((f'sfx/{n}.mp3', t, g, 'silenceremove=start_periods=1:start_threshold=-45dB,'+tr+fi+flt))
 LOOP='aloop=loop=-1:size=2e6,'
 IN, TB, BELL, OUTT = EV['IN'], EV['BUS'], EV['BELL'], EV['OUT']
-for t in (EV['R5'],EV['R6'],EV['R7'],EV['CARD']): sfx('sfx_nachricht',t,0,'highpass=f=180,',1.6)
+for t in (EV['R5'],EV['R6'],EV['R7'],EV['R8']): sfx('sfx_nachricht',t,0,'highpass=f=180,',1.6)
 # street: birds, light traffic, the bus engine coming closer
 sfx('sfx_voegel',0.0,-27,LOOP,IN+0.3,0.3)
 sfx('sfx_stadt',0.0,-30,LOOP,IN+0.3,0.3)
@@ -52,7 +52,13 @@ sfx('sfx_atmen',OUTT,-18,'',3.0)
 sfx('sfx_tuer_knarr',OUTT-0.2,-22,'',1.4)
 sfx('sfx_tension',EV['R7'],-20,'',4.0)
 sfx('sfx_tuer_knarr',LN['t04'][0]+3.2,-15,'',1.6)
-sfx('sfx_herz',LN['t04'][0],-16,'aloop=loop=8:size=60000,',DUR-LN['t04'][0])
+sfx('sfx_herz',LN['t04'][0],-16,'aloop=loop=8:size=60000,',EV['R8']+1.5-LN['t04'][0])
+# Schluss: Polizei. Martinshorn (selbst synthetisiert, kein ElevenLabs) kommt hinter den Gärten näher, Beamte rennen durchs Tor
+RS=EV['read_r8'][1]
+sfx('sfx_sirene',EV['R8']+0.5,-17,'',DUR-EV['R8']-0.5)
+sfx('sfx_tuer_knarr',RS+0.1,-18,'',1.2)
+sfx('steps_boots',RS+0.3,-12,'',2.9)
+sfx('sfx_atmen',RS+2.4,-20,'',2.5)
 items.append(('musik/musik_day.mp3',0.0,-15.5,f'atrim=2.1:{DUR+2.1},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,afade=t=out:st={DUR-0.3}:d=0.3,'))
 if os.environ.get('VOONLY'): items=[x for x in items if x[0].startswith(os.environ['VOONLY'])]
 inp=[]; fc=[]; labs=[]

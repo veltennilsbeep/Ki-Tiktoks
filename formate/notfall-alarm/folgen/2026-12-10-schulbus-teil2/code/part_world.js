@@ -438,17 +438,19 @@ const SEATW = [BXL+0.75, 14.0+8.65];                   // driver seat in world c
 const TBELL = EV.BELL, TOUT = EV.OUT;
 const DK = [[0,SEATW[0],SEATW[1]],[TB+0.2,SEATW[0],SEATW[1]],[TB+0.7,BXL+0.95,22.4],[TB+1.2,BXL+1.55,22.4],[TB+2.4,DRVP[0],DRVP[1]],
   [LN.bk02[0]+0.6,DRVP[0],DRVP[1]],[TBELL-1.0,4.4,22.5],[TBELL-0.35,BX0-0.4,23.0],[TBELL+0.4,6.3,22.6],[LN.drv01[0]+0.2,7.35,19.05],[LN.drv02[0]+0.3,7.4,19.0],
-  [LN.drv02[1]+0.2,8.9,19.0],[LN.t03[0]+0.4,9.55,20.0],[TOUT+0.9,10.6,20.0],[TOUT+2.2,10.9,19.6],[LN.t04[0]+2.6,12.9,19.25],[DUR+1,13.25,19.15]];
+  [LN.drv02[1]+0.2,8.9,19.0],[LN.t03[0]+0.4,9.55,20.0],[TOUT+0.9,10.6,20.0],[TOUT+2.2,10.9,19.6],[LN.t04[0]+2.6,12.9,19.25],[LN.t04[0]+3.7,13.3,19.15],[LN.t04[1]+0.7,14.25,19.3],[EV.R8+1.0,14.35,19.3],[DUR+1,14.35,19.3]];
 const drvPos = mono(DK);
 const drvY = t=>{ if (t<TB+0.45) return 0; if (t<TB+1.0) return lerp(0,G0,ease((t-(TB+0.45))/0.45)); if (t<TBELL-0.5) return G0; if (t<TBELL-0.3) return lerp(G0,FL,ease((t-(TBELL-0.5))/0.2)); return FL; };
 UPD.push(t=>{ const p=drvPos(t), q=drvPos(t+0.05); const sp=Math.hypot(q[1]-p[1],q[2]-p[2])/0.05; const seated = t<TB+0.2;
-  drv.g.position.set(p[1], drvY(t) + (seated?-0.12:0), p[2]);
+  drv.g.position.set(p[1], (p[1]>13.7 && t>TOUT ? G0+0.02 : drvY(t)) + (seated?-0.12:0), p[2]);
   let face; if (sp>0.15) face=Math.atan2(q[1]-p[1],q[2]-p[2]); else if (t<TBELL-1.5) face=Math.atan2(kow.g.position.x-p[1],kow.g.position.z-p[2]); else if (t>TOUT) face=Math.atan2(camera.position.x-p[1],camera.position.z-p[2]); else face=Math.atan2(9.0-p[1],21.5-p[2]);
   if (seated) face = 0; drv.g.rotation.y = face;
   const amt = seated?0:clamp01(sp/0.8); drv.g.position.y += walkPose(drv, t*8.5, amt);
   drv.legs.forEach(L=>{ if (seated){ L.th.rotation.x=-R/2; L.kn.rotation.x=R/2; } });
   const lean = win(t,LN.drv01[0]-0.2,LN.bk03[1]+0.3,0.3);
-  if (amt<0.3 && !seated){ drv.arms[1].up.rotation.set(-0.5*lean,0,0.1); drv.arms[1].lo.rotation.set(-1.2*lean,0,0); drv.arms[0].up.rotation.set(-0.5*lean,0,-0.1); drv.arms[0].lo.rotation.set(-1.2*lean,0,0); }
+  const hup = ease((t-(EV.read_r8[1]+1.7))/0.45);
+  if (amt<0.3 && !seated){ drv.arms[1].up.rotation.set(-0.5*lean-2.7*hup,0,0.1+0.35*hup); drv.arms[1].lo.rotation.set(-1.2*lean-0.35*hup,0,0); drv.arms[0].up.rotation.set(-0.5*lean-2.7*hup,0,-0.1-0.35*hup); drv.arms[0].lo.rotation.set(-1.2*lean-0.35*hup,0,0); }
+  if (hup>0) drv.face.brow(0.5*hup);
   drv.visible = true; drv.face.look(0,-0.2); });
 mouthFor(drv,'drv'); blinks(drv,4.1,1.3);
 
@@ -472,8 +474,32 @@ world.add(mia.g);
 walker(mia, [[0,26.0,23.1],[TOUT-0.5,26.0,23.1],[TOUT+0.4,YX1+1.2,23.1],[TOUT+0.9,YX1-0.2,23.0],[LN.m01[0]+1.2,17.9,21.2],[LN.m01[1],17.6,21.0],[DUR+1,17.6,21.0]], {rate:10});
 UPD.push(t=>{ mia.g.visible = t>TOUT-0.6; const wave=win(t,LN.m02[0],LN.m02[1]+0.6,0.25), plead=win(t,LN.m01[0]+0.8,LN.m01[1]+0.3,0.3);
   if ((mia.__amt||0)<0.3){ mia.arms[1].up.rotation.set(-1.0*wave-0.5*plead,0,0.9*wave); mia.arms[1].lo.rotation.set(-0.4*wave-0.8*plead,0,0); mia.arms[0].up.rotation.set(-0.5*plead,0,-0.1); mia.arms[0].lo.rotation.set(-0.8*plead,0,0); }
-  mia.face.look(0,0.1); mia.face.brow(0.4); });
+  const sad = t>EV.read_r8[1] ? clamp01((t-(LN.t05[0]+5.3))/0.5) : 0;
+  mia.face.look(0,0.1-0.45*sad); mia.face.brow(0.4);
+  if (sad>0 && (mia.__amt||0)<0.3){ mia.arms[0].up.rotation.set(-0.45*sad,0,0.35*sad); mia.arms[0].lo.rotation.set(-1.2*sad,0,0.3*sad); mia.arms[1].up.rotation.set(-0.45*sad,0,-0.35*sad); mia.arms[1].lo.rotation.set(-1.2*sad,0,-0.3*sad); } });
 mouthFor(mia,'mia'); blinks(mia,3.4,0.6);
+
+// police: two officers run in through the garden gate, blue light flashing behind the gardens
+const RS = EV.read_r8[1], T5 = LN.t05[0];
+function cop(col){ const p = person({adult:true, seated:false, hairStyle:'buzz', hairCol:col, skin:SKIN.light, shirt:'#e6ecf3', jacket:'#23406e', pants:'#1d2840', shoes:'#1b1b1f', face:{mouth:'closed', brows:'angry', look:[0,0]}});
+  const capc=mesh(new THREE.CylinderGeometry(0.135,0.14,0.08,22),'#1f3560'); capc.position.set(0,0.11,0); p.head.add(capc);
+  const top=mesh(new THREE.CylinderGeometry(0.15,0.135,0.05,22),'#1f3560'); top.position.set(0,0.165,0.01); p.head.add(top);
+  const brim=mesh(rbox(0.2,0.02,0.1,0.01),'#15161a'); brim.position.set(0,0.08,0.14); p.head.add(brim);
+  const badge=mesh(rbox(0.04,0.04,0.01,0.005),'#e8c35a'); badge.position.set(0,0.12,0.14); p.head.add(badge);
+  const ref=mesh(new THREE.CylinderGeometry(0.17,0.17,0.035,22),'#c9ced6'); ref.scale.set(1.05,1,0.72); ref.position.set(0,0.66,0); p.g.add(ref);
+  const vest=mesh(rbox(0.26,0.1,0.03,0.01),'#e8edf3'); vest.position.set(0,0.98,-0.12); p.g.add(vest);
+  world.add(p.g); return p; }
+const cop1 = cop('#3b2a1e'), cop2 = cop('#8a6a48');
+walker(cop1, [[0,25.0,23.1],[RS-0.6,25.0,23.1],[RS+0.2,22.0,23.1],[RS+0.8,19.6,23.0],[RS+1.5,16.9,22.5],[RS+2.1,15.2,21.7],[RS+2.6,14.6,20.35],[DUR+1,14.6,20.3]], {rate:11, face:()=>[drv.g.position.x,drv.g.position.z]});
+walker(cop2, [[0,25.0,23.1],[RS-0.2,25.0,23.1],[RS+0.55,22.0,23.2],[RS+1.15,19.6,23.4],[RS+1.85,16.9,23.0],[RS+2.5,15.7,22.0],[RS+2.8,15.5,21.75],[DUR+1,15.5,21.75]], {rate:11, face:()=>[drv.g.position.x,drv.g.position.z]});
+for (const [c,d] of [[cop1,0],[cop2,0.35]]){ blinks(c,3.9+d,0.2+d);
+  UPD.push(t=>{ c.g.visible = t>RS-0.6; const grab = d? 0 : ease((t-(RS+2.6))/0.35);
+    if ((c.__amt||0)<0.3){ c.arms[1].up.rotation.set(-1.25*grab,0,0.1); c.arms[1].lo.rotation.set(-0.35*grab,0,0); c.arms[0].up.rotation.set(-0.6*grab,0,-0.1); c.arms[0].lo.rotation.set(-0.9*grab,0,0); } }); }
+const pcar = carModel({police:true}); pcar.g.position.set(29.6,G0,23.1); pcar.g.rotation.y = -Math.PI/2; world.add(pcar.g);
+UPD.push(t=>{ pcar.g.visible = t>TOUT-1; const on=t>EV.R8+0.9; pcar.blMat.forEach((m,i)=>{ const ph=(t*1.6+i*0.5)%1; m.emissiveIntensity = on && (ph<0.08||(ph>0.16&&ph<0.24)) ? 3.5 : 0.15; }); });
+const BLUE = [[28.5,G0+2.4,24.8],[27.0,G0+2.6,20.5],[12.0,G0+7.0,15.0]].map(p=>{ const L=new THREE.PointLight(0x3d6dff,0,22,1.4); L.position.set(...p); world.add(L); return L; });
+UPD.push(t=>{ const on = clamp01((t-(EV.R8+0.9))/0.3); BLUE.forEach((L,i)=>{ const ph=(t*1.6+i*0.37)%1; const fl = (ph<0.08||(ph>0.16&&ph<0.24)) ? 1 : 0.06;
+  L.intensity = on*fl*(i==2?40:28); L.visible = on>0; }); });
 
 // doors
 UPD.push(t=>{ const o1 = ease((t-(EV.IN-0.55))/0.35)*(1-ease((t-(EV.IN+0.5))/0.5)), o2 = ease((t-(TBELL-0.45))/0.35)*(1-ease((t-(TBELL+0.6))/0.5));
@@ -545,7 +571,17 @@ const K = [
  k(LN.t04[0]+2.2,[15.6,E,19.9],4.1,0.01,50),
  k(LN.t04[0]+3.7,[15.75,E,20.0],1.32,0.0,60),         // "Aber woher wusste der Fahrer ..." - the back door opens behind him
  k(LN.t04[1],[15.8,E,20.05],1.27,0.0,54),
- k(DUR+0.5,[15.8,E,20.05],1.27,0.0,52),
+ k(EV.R8+0.2,[15.8,E,20.05],1.27,-0.3,64),             // Regel/Nachricht 8: POLIZEI
+ k(RS-1.3,[15.8,E,20.05],1.33,-0.26,64),
+ k(RS+0.4,[16.2,E,19.25],4.15,0.0,62),                 // the siren - looks to the gate: police car, officers run in
+ k(RS+1.5,[16.2,E,19.25],4.05,0.0,58),
+ k(RS+1.95,[16.35,E,19.3],3.5,0.0,60),
+ k(RS+2.4,[16.6,E,19.4],2.25,0.0,62),
+ k(RS+2.95,[16.9,E,19.45],1.72,-0.02,64),              // they grab the driver at the back door
+ k(T5+5.15,[16.9,E,19.45],1.7,-0.03,58),
+ k(T5+6.0,[16.9,E,19.45],3.56,0.0,50),                 // "Mia hatten sie gezwungen"
+ k(T5+7.1,[16.9,E,19.45],3.58,0.0,46),
+ k(DUR+0.5,[16.0,E+0.35,18.3],3.85,-0.02,64),          // last sentence: pull back, Mia, the gate, the police car
 ];
 for (let i=1;i<K.length;i++) if (K[i][0] < K[i-1][0]+0.12){ console.warn('cam key pushed', i, K[i][0]); K[i][0]=K[i-1][0]+0.12; }
 const camW = mono(K);

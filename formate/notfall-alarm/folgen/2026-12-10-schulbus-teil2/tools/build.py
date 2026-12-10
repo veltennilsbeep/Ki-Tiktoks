@@ -42,8 +42,9 @@ L=[ # key, who, text (alignment), subtitle html (None = message read), gap befor
  ('R7',None,None,None,0.25),
  ('r7','read','Geh nicht mit Mia. Sie hat ihm verraten, wo du sitzt.',None,0.38),
  ('t04','think','Mia ist meine beste Freundin. Aber woher wusste der Fahrer, wie ich heiße?','Mia ist meine <b>beste Freundin.</b> Aber woher wusste der Fahrer, wie ich <i>heiße?</i>',0.25),
- ('CARD',None,None,None,0.25),
- ('end','read','Wem vertraust du? Mia oder der Nachricht?',None,0.35),
+ ('R8',None,None,None,0.25),
+ ('r8','read','Polizei. Wir sind da. Bleib, wo du bist.',None,0.38),
+ ('t05','think','Die Nachrichten kamen die ganze Zeit von der Polizei. Kowalski und der Fahrer wurden festgenommen. Mia hatten sie gezwungen. Und ich kam zum ersten Mal zu spät zur Schule.','Die <b>Nachrichten</b> kamen die ganze Zeit von der <b>Polizei.</b> Kowalski und der Fahrer wurden <i>festgenommen.</i> Mia hatten sie <i>gezwungen.</i> Und ich kam zum ersten Mal zu <b>spät</b> zur Schule.',0.35),
 ]
 TEMPO={}
 t=0.0; out={'lines':[],'events':{},'vo':{}}

@@ -14,6 +14,7 @@ const RULES = [
   [EV.R5, 'REGEL 5', 'Lauf in die <u>Bäckerei.</u> Sofort.', '07:45', EV.read_r5[1]],
   [EV.R6, 'REGEL 6', 'Versteck dich in der <u>Backstube.</u> Kein Laut.', '07:46', EV.read_r6[1]],
   [EV.R7, 'REGEL 7', 'Geh <u>NICHT</u> mit Mia. Sie hat ihm verraten, wo du sitzt.', '07:47', EV.read_r7[1]],
+  [EV.R8, 'POLIZEI', '<u>Polizei.</u> Wir sind da. Bleib, wo du bist.', '07:49', EV.read_r8[1]],
 ];
 const plain = h=>h.replace(/<[^>]+>/g,'');
 function phoneTex(rule){ return canvasTex(360,760,(x,w,h)=>{

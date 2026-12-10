@@ -25,7 +25,10 @@ Neueinsteiger: Hook-Satz von Kowalski + Bens Zusammenfassung (t01) reichen, um a
 | m02 | Mia | Komm mit! Durch die Gärten kommen wir zur Schule! | winkt Richtung Gärten |
 | R7 | Nachricht | Regel 7: Geh NICHT mit Mia. Sie hat ihm verraten, wo du sitzt. | Handy |
 | t04 | Ben (Gedanke) | Mia ist meine beste Freundin. Aber woher wusste der Fahrer, wie ich heiße? | Blick zurück: die Hintertür geht auf, der Fahrer |
-| end | Karte | Wem vertraust du? Mia oder der Nachricht? | A Mia (mit ihr durch die Gärten) / B Der Nachricht (allein weiterlaufen) |
+| R8 / r8 | Nachricht (Ben liest) | POLIZEI: Polizei. Wir sind da. Bleib, wo du bist. | Auflösung: Martinshorn, Blaulicht, zwei Beamte rennen durchs Gartentor |
+| t05 | Ben (Gedanke) | Die Nachrichten kamen die ganze Zeit von der Polizei. Kowalski und der Fahrer wurden festgenommen. Mia hatten sie gezwungen. Und ich kam zum ersten Mal zu spät zur Schule. | Fahrer hebt die Hände, Beamter packt ihn; Mia schaut zu Boden; Rückfahrt, „DER SCHULBUS · ENDE“ |
+
+**Änderung 10.12. (Nils):** statt A/B-Karte endet die Geschichte mit Teil 2 – klare Auflösung in den letzten ~10 s (Wunsch von Nils). Die alte Zeile `end` (vo_end.mp3) wird nicht mehr benutzt.
 
 Logik: Teil 1 offene Frage „Woher kennt der falsche Fahrer Bens Namen?“ wird zur Entscheidungsfrage. Beide Seiten glaubwürdig: Mia hat Ben in Teil 1 gewarnt, aber jemand muss dem Fahrer Bens Namen und Sitzplatz gesagt haben. Kowalski ist seit Teil 2 verdächtig (redet ruhig mit dem Fahrer). Für Teil 3 (letzter Teil): auflösen, wer schreibt (jemand, der alles sieht – z. B. die Bäckerin? oder Mia selbst?), Kowalski + Fahrer gehören zusammen.
 
