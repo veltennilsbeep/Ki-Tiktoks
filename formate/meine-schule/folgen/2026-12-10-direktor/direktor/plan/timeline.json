@@ -1,0 +1,1432 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "An meiner Schule wird jeden Morgen ausgelost, wer einen Tag lang Direktor ist.",
+"start": 0.0,
+"end": 4.51,
+"words": [
+{
+"w": "An",
+"start": 0.0,
+"end": 0.27
+},
+{
+"w": "meiner",
+"start": 0.27,
+"end": 0.64
+},
+{
+"w": "Schule",
+"start": 0.64,
+"end": 1.01
+},
+{
+"w": "wird",
+"start": 1.01,
+"end": 1.33
+},
+{
+"w": "jeden",
+"start": 1.33,
+"end": 1.675
+},
+{
+"w": "Morgen",
+"start": 1.675,
+"end": 2.045
+},
+{
+"w": "ausgelost,",
+"start": 2.045,
+"end": 2.515
+},
+{
+"w": "wer",
+"start": 2.515,
+"end": 2.81
+},
+{
+"w": "einen",
+"start": 2.81,
+"end": 3.155
+},
+{
+"w": "Tag",
+"start": 3.155,
+"end": 3.45
+},
+{
+"w": "lang",
+"start": 3.45,
+"end": 3.77
+},
+{
+"w": "Direktor",
+"start": 3.77,
+"end": 4.19
+},
+{
+"w": "ist.",
+"start": 4.19,
+"end": 4.51
+}
+]
+},
+{
+"text": "Heute bin ich's.",
+"start": 4.57,
+"end": 5.58,
+"words": [
+{
+"w": "Heute",
+"start": 4.57,
+"end": 4.915
+},
+{
+"w": "bin",
+"start": 4.915,
+"end": 5.21
+},
+{
+"w": "ich's.",
+"start": 5.21,
+"end": 5.58
+}
+]
+},
+{
+"text": "Im Lostopf sind alle:",
+"start": 5.64,
+"end": 6.97,
+"words": [
+{
+"w": "Im",
+"start": 5.64,
+"end": 5.91
+},
+{
+"w": "Lostopf",
+"start": 5.91,
+"end": 6.305
+},
+{
+"w": "sind",
+"start": 6.305,
+"end": 6.625
+},
+{
+"w": "alle:",
+"start": 6.625,
+"end": 6.97
+}
+]
+},
+{
+"text": "Schüler, Lehrer, sogar Eltern.",
+"start": 7.03,
+"end": 8.585,
+"words": [
+{
+"w": "Schüler,",
+"start": 7.03,
+"end": 7.45
+},
+{
+"w": "Lehrer,",
+"start": 7.45,
+"end": 7.845
+},
+{
+"w": "sogar",
+"start": 7.845,
+"end": 8.19
+},
+{
+"w": "Eltern.",
+"start": 8.19,
+"end": 8.585
+}
+]
+},
+{
+"text": "Ich krieg die goldene Krawatte, das Chefbüro und das Mikro für die ganze Schule.",
+"start": 8.645,
+"end": 13.4,
+"words": [
+{
+"w": "Ich",
+"start": 8.645,
+"end": 8.94
+},
+{
+"w": "krieg",
+"start": 8.94,
+"end": 9.285
+},
+{
+"w": "die",
+"start": 9.285,
+"end": 9.58
+},
+{
+"w": "goldene",
+"start": 9.58,
+"end": 9.975
+},
+{
+"w": "Krawatte,",
+"start": 9.975,
+"end": 10.42
+},
+{
+"w": "das",
+"start": 10.42,
+"end": 10.715
+},
+{
+"w": "Chefbüro",
+"start": 10.715,
+"end": 11.135
+},
+{
+"w": "und",
+"start": 11.135,
+"end": 11.43
+},
+{
+"w": "das",
+"start": 11.43,
+"end": 11.725
+},
+{
+"w": "Mikro",
+"start": 11.725,
+"end": 12.07
+},
+{
+"w": "für",
+"start": 12.07,
+"end": 12.365
+},
+{
+"w": "die",
+"start": 12.365,
+"end": 12.66
+},
+{
+"w": "ganze",
+"start": 12.66,
+"end": 13.005
+},
+{
+"w": "Schule.",
+"start": 13.005,
+"end": 13.4
+}
+]
+},
+{
+"text": "Erste Durchsage:",
+"start": 13.46,
+"end": 14.275,
+"words": [
+{
+"w": "Erste",
+"start": 13.46,
+"end": 13.805
+},
+{
+"w": "Durchsage:",
+"start": 13.805,
+"end": 14.275
+}
+]
+},
+{
+"text": "Hausaufgaben sind abgeschafft!",
+"start": 14.335,
+"end": 15.695,
+"words": [
+{
+"w": "Hausaufgaben",
+"start": 14.335,
+"end": 14.855
+},
+{
+"w": "sind",
+"start": 14.855,
+"end": 15.175
+},
+{
+"w": "abgeschafft!",
+"start": 15.175,
+"end": 15.695
+}
+]
+},
+{
+"text": "Die ganze Schule jubelt.",
+"start": 15.755,
+"end": 17.16,
+"words": [
+{
+"w": "Die",
+"start": 15.755,
+"end": 16.05
+},
+{
+"w": "ganze",
+"start": 16.05,
+"end": 16.395
+},
+{
+"w": "Schule",
+"start": 16.395,
+"end": 16.765
+},
+{
+"w": "jubelt.",
+"start": 16.765,
+"end": 17.16
+}
+]
+},
+{
+"text": "Zweite:",
+"start": 17.22,
+"end": 17.615,
+"words": [
+{
+"w": "Zweite:",
+"start": 17.22,
+"end": 17.615
+}
+]
+},
+{
+"text": "In der Mensa gibt's nur noch Pizza.",
+"start": 17.675,
+"end": 19.94,
+"words": [
+{
+"w": "In",
+"start": 17.675,
+"end": 17.945
+},
+{
+"w": "der",
+"start": 17.945,
+"end": 18.24
+},
+{
+"w": "Mensa",
+"start": 18.24,
+"end": 18.585
+},
+{
+"w": "gibt's",
+"start": 18.585,
+"end": 18.955
+},
+{
+"w": "nur",
+"start": 18.955,
+"end": 19.25
+},
+{
+"w": "noch",
+"start": 19.25,
+"end": 19.57
+},
+{
+"w": "Pizza.",
+"start": 19.57,
+"end": 19.94
+}
+]
+},
+{
+"text": "Dritte:",
+"start": 20.0,
+"end": 20.395,
+"words": [
+{
+"w": "Dritte:",
+"start": 20.0,
+"end": 20.395
+}
+]
+},
+{
+"text": "Statt Treppen gibt's Rutschen.",
+"start": 20.455,
+"end": 22.01,
+"words": [
+{
+"w": "Statt",
+"start": 20.455,
+"end": 20.8
+},
+{
+"w": "Treppen",
+"start": 20.8,
+"end": 21.195
+},
+{
+"w": "gibt's",
+"start": 21.195,
+"end": 21.565
+},
+{
+"w": "Rutschen.",
+"start": 21.565,
+"end": 22.01
+}
+]
+},
+{
+"text": "Und der echte Direktor, Herr Bock?",
+"start": 22.07,
+"end": 24.115,
+"words": [
+{
+"w": "Und",
+"start": 22.07,
+"end": 22.365
+},
+{
+"w": "der",
+"start": 22.365,
+"end": 22.66
+},
+{
+"w": "echte",
+"start": 22.66,
+"end": 23.005
+},
+{
+"w": "Direktor,",
+"start": 23.005,
+"end": 23.45
+},
+{
+"w": "Herr",
+"start": 23.45,
+"end": 23.77
+},
+{
+"w": "Bock?",
+"start": 23.77,
+"end": 24.115
+}
+]
+},
+{
+"text": "Der sitzt heute in meiner Klasse.",
+"start": 24.175,
+"end": 26.195,
+"words": [
+{
+"w": "Der",
+"start": 24.175,
+"end": 24.47
+},
+{
+"w": "sitzt",
+"start": 24.47,
+"end": 24.815
+},
+{
+"w": "heute",
+"start": 24.815,
+"end": 25.16
+},
+{
+"w": "in",
+"start": 25.16,
+"end": 25.43
+},
+{
+"w": "meiner",
+"start": 25.43,
+"end": 25.8
+},
+{
+"w": "Klasse.",
+"start": 25.8,
+"end": 26.195
+}
+]
+},
+{
+"text": "Letzte Reihe.",
+"start": 26.255,
+"end": 26.995,
+"words": [
+{
+"w": "Letzte",
+"start": 26.255,
+"end": 26.625
+},
+{
+"w": "Reihe.",
+"start": 26.625,
+"end": 26.995
+}
+]
+},
+{
+"text": "Mit Ranzen.",
+"start": 27.055,
+"end": 27.745,
+"words": [
+{
+"w": "Mit",
+"start": 27.055,
+"end": 27.35
+},
+{
+"w": "Ranzen.",
+"start": 27.35,
+"end": 27.745
+}
+]
+},
+{
+"text": "Von ihm hab ich letzte Woche eine Sechs gekriegt.",
+"start": 27.805,
+"end": 30.81,
+"words": [
+{
+"w": "Von",
+"start": 27.805,
+"end": 28.1
+},
+{
+"w": "ihm",
+"start": 28.1,
+"end": 28.395
+},
+{
+"w": "hab",
+"start": 28.395,
+"end": 28.69
+},
+{
+"w": "ich",
+"start": 28.69,
+"end": 28.985
+},
+{
+"w": "letzte",
+"start": 28.985,
+"end": 29.355
+},
+{
+"w": "Woche",
+"start": 29.355,
+"end": 29.7
+},
+{
+"w": "eine",
+"start": 29.7,
+"end": 30.02
+},
+{
+"w": "Sechs",
+"start": 30.02,
+"end": 30.365
+},
+{
+"w": "gekriegt.",
+"start": 30.365,
+"end": 30.81
+}
+]
+},
+{
+"text": "Jetzt muss er sich melden, wenn er aufs Klo will.",
+"start": 30.87,
+"end": 34.07,
+"words": [
+{
+"w": "Jetzt",
+"start": 30.87,
+"end": 31.215
+},
+{
+"w": "muss",
+"start": 31.215,
+"end": 31.535
+},
+{
+"w": "er",
+"start": 31.535,
+"end": 31.805
+},
+{
+"w": "sich",
+"start": 31.805,
+"end": 32.125
+},
+{
+"w": "melden,",
+"start": 32.125,
+"end": 32.52
+},
+{
+"w": "wenn",
+"start": 32.52,
+"end": 32.84
+},
+{
+"w": "er",
+"start": 32.84,
+"end": 33.11
+},
+{
+"w": "aufs",
+"start": 33.11,
+"end": 33.43
+},
+{
+"w": "Klo",
+"start": 33.43,
+"end": 33.725
+},
+{
+"w": "will.",
+"start": 33.725,
+"end": 34.07
+}
+]
+},
+{
+"text": "Um zehn ist die Pizza alle.",
+"start": 34.13,
+"end": 36.0,
+"words": [
+{
+"w": "Um",
+"start": 34.13,
+"end": 34.4
+},
+{
+"w": "zehn",
+"start": 34.4,
+"end": 34.72
+},
+{
+"w": "ist",
+"start": 34.72,
+"end": 35.015
+},
+{
+"w": "die",
+"start": 35.015,
+"end": 35.31
+},
+{
+"w": "Pizza",
+"start": 35.31,
+"end": 35.655
+},
+{
+"w": "alle.",
+"start": 35.655,
+"end": 36.0
+}
+]
+},
+{
+"text": "Um elf steckt die halbe Klasse in der Rutsche.",
+"start": 36.06,
+"end": 38.99,
+"words": [
+{
+"w": "Um",
+"start": 36.06,
+"end": 36.33
+},
+{
+"w": "elf",
+"start": 36.33,
+"end": 36.625
+},
+{
+"w": "steckt",
+"start": 36.625,
+"end": 36.995
+},
+{
+"w": "die",
+"start": 36.995,
+"end": 37.29
+},
+{
+"w": "halbe",
+"start": 37.29,
+"end": 37.635
+},
+{
+"w": "Klasse",
+"start": 37.635,
+"end": 38.005
+},
+{
+"w": "in",
+"start": 38.005,
+"end": 38.275
+},
+{
+"w": "der",
+"start": 38.275,
+"end": 38.57
+},
+{
+"w": "Rutsche.",
+"start": 38.57,
+"end": 38.99
+}
+]
+},
+{
+"text": "Um zwölf muss ich als Direktor Mama anrufen.",
+"start": 39.05,
+"end": 41.735,
+"words": [
+{
+"w": "Um",
+"start": 39.05,
+"end": 39.32
+},
+{
+"w": "zwölf",
+"start": 39.32,
+"end": 39.665
+},
+{
+"w": "muss",
+"start": 39.665,
+"end": 39.985
+},
+{
+"w": "ich",
+"start": 39.985,
+"end": 40.28
+},
+{
+"w": "als",
+"start": 40.28,
+"end": 40.575
+},
+{
+"w": "Direktor",
+"start": 40.575,
+"end": 40.995
+},
+{
+"w": "Mama",
+"start": 40.995,
+"end": 41.315
+},
+{
+"w": "anrufen.",
+"start": 41.315,
+"end": 41.735
+}
+]
+},
+{
+"text": "Wegen meiner Sechs.",
+"start": 41.795,
+"end": 42.88,
+"words": [
+{
+"w": "Wegen",
+"start": 41.795,
+"end": 42.14
+},
+{
+"w": "meiner",
+"start": 42.14,
+"end": 42.51
+},
+{
+"w": "Sechs.",
+"start": 42.51,
+"end": 42.88
+}
+]
+},
+{
+"text": "Ich verstell meine Stimme.",
+"start": 42.94,
+"end": 44.395,
+"words": [
+{
+"w": "Ich",
+"start": 42.94,
+"end": 43.235
+},
+{
+"w": "verstell",
+"start": 43.235,
+"end": 43.655
+},
+{
+"w": "meine",
+"start": 43.655,
+"end": 44.0
+},
+{
+"w": "Stimme.",
+"start": 44.0,
+"end": 44.395
+}
+]
+},
+{
+"text": "Dann steht die Schulinspektorin in der Tür.",
+"start": 44.455,
+"end": 46.92,
+"words": [
+{
+"w": "Dann",
+"start": 44.455,
+"end": 44.775
+},
+{
+"w": "steht",
+"start": 44.775,
+"end": 45.12
+},
+{
+"w": "die",
+"start": 45.12,
+"end": 45.415
+},
+{
+"w": "Schulinspektorin",
+"start": 45.415,
+"end": 46.035
+},
+{
+"w": "in",
+"start": 46.035,
+"end": 46.305
+},
+{
+"w": "der",
+"start": 46.305,
+"end": 46.6
+},
+{
+"w": "Tür.",
+"start": 46.6,
+"end": 46.92
+}
+]
+},
+{
+"text": "„Wenn hier Chaos ist, wird das Los abgeschafft.",
+"start": 46.98,
+"end": 49.74,
+"words": [
+{
+"w": "„Wenn",
+"start": 46.98,
+"end": 47.325
+},
+{
+"w": "hier",
+"start": 47.325,
+"end": 47.645
+},
+{
+"w": "Chaos",
+"start": 47.645,
+"end": 47.99
+},
+{
+"w": "ist,",
+"start": 47.99,
+"end": 48.31
+},
+{
+"w": "wird",
+"start": 48.31,
+"end": 48.63
+},
+{
+"w": "das",
+"start": 48.63,
+"end": 48.925
+},
+{
+"w": "Los",
+"start": 48.925,
+"end": 49.22
+},
+{
+"w": "abgeschafft.",
+"start": 49.22,
+"end": 49.74
+}
+]
+},
+{
+"text": "Für immer.“",
+"start": 49.8,
+"end": 50.49,
+"words": [
+{
+"w": "Für",
+"start": 49.8,
+"end": 50.095
+},
+{
+"w": "immer.“",
+"start": 50.095,
+"end": 50.49
+}
+]
+},
+{
+"text": "Überall Pizza.",
+"start": 50.55,
+"end": 51.315,
+"words": [
+{
+"w": "Überall",
+"start": 50.55,
+"end": 50.945
+},
+{
+"w": "Pizza.",
+"start": 50.945,
+"end": 51.315
+}
+]
+},
+{
+"text": "Kinder in der Rutsche.",
+"start": 51.375,
+"end": 52.73,
+"words": [
+{
+"w": "Kinder",
+"start": 51.375,
+"end": 51.745
+},
+{
+"w": "in",
+"start": 51.745,
+"end": 52.015
+},
+{
+"w": "der",
+"start": 52.015,
+"end": 52.31
+},
+{
+"w": "Rutsche.",
+"start": 52.31,
+"end": 52.73
+}
+]
+},
+{
+"text": "Ich hab keine Ahnung.",
+"start": 52.79,
+"end": 54.12,
+"words": [
+{
+"w": "Ich",
+"start": 52.79,
+"end": 53.085
+},
+{
+"w": "hab",
+"start": 53.085,
+"end": 53.38
+},
+{
+"w": "keine",
+"start": 53.38,
+"end": 53.725
+},
+{
+"w": "Ahnung.",
+"start": 53.725,
+"end": 54.12
+}
+]
+},
+{
+"text": "Da meldet sich Herr Bock.",
+"start": 54.18,
+"end": 55.805,
+"words": [
+{
+"w": "Da",
+"start": 54.18,
+"end": 54.45
+},
+{
+"w": "meldet",
+"start": 54.45,
+"end": 54.82
+},
+{
+"w": "sich",
+"start": 54.82,
+"end": 55.14
+},
+{
+"w": "Herr",
+"start": 55.14,
+"end": 55.46
+},
+{
+"w": "Bock.",
+"start": 55.46,
+"end": 55.805
+}
+]
+},
+{
+"text": "„Ein Direktor muss nicht alles allein machen.“",
+"start": 55.865,
+"end": 58.405,
+"words": [
+{
+"w": "„Ein",
+"start": 55.865,
+"end": 56.185
+},
+{
+"w": "Direktor",
+"start": 56.185,
+"end": 56.605
+},
+{
+"w": "muss",
+"start": 56.605,
+"end": 56.925
+},
+{
+"w": "nicht",
+"start": 56.925,
+"end": 57.27
+},
+{
+"w": "alles",
+"start": 57.27,
+"end": 57.615
+},
+{
+"w": "allein",
+"start": 57.615,
+"end": 57.985
+},
+{
+"w": "machen.“",
+"start": 57.985,
+"end": 58.405
+}
+]
+},
+{
+"text": "Ich nehm das Mikro.",
+"start": 58.465,
+"end": 59.745,
+"words": [
+{
+"w": "Ich",
+"start": 58.465,
+"end": 58.76
+},
+{
+"w": "nehm",
+"start": 58.76,
+"end": 59.08
+},
+{
+"w": "das",
+"start": 59.08,
+"end": 59.375
+},
+{
+"w": "Mikro.",
+"start": 59.375,
+"end": 59.745
+}
+]
+},
+{
+"text": "Letzte Durchsage:",
+"start": 59.805,
+"end": 60.645,
+"words": [
+{
+"w": "Letzte",
+"start": 59.805,
+"end": 60.175
+},
+{
+"w": "Durchsage:",
+"start": 60.175,
+"end": 60.645
+}
+]
+},
+{
+"text": "Wer jetzt aufräumt, kommt morgen zweimal in den Lostopf!",
+"start": 60.705,
+"end": 63.885,
+"words": [
+{
+"w": "Wer",
+"start": 60.705,
+"end": 61.0
+},
+{
+"w": "jetzt",
+"start": 61.0,
+"end": 61.345
+},
+{
+"w": "aufräumt,",
+"start": 61.345,
+"end": 61.79
+},
+{
+"w": "kommt",
+"start": 61.79,
+"end": 62.135
+},
+{
+"w": "morgen",
+"start": 62.135,
+"end": 62.505
+},
+{
+"w": "zweimal",
+"start": 62.505,
+"end": 62.9
+},
+{
+"w": "in",
+"start": 62.9,
+"end": 63.17
+},
+{
+"w": "den",
+"start": 63.17,
+"end": 63.465
+},
+{
+"w": "Lostopf!",
+"start": 63.465,
+"end": 63.885
+}
+]
+},
+{
+"text": "Zwei Minuten später glänzt die ganze Schule.",
+"start": 63.945,
+"end": 66.435,
+"words": [
+{
+"w": "Zwei",
+"start": 63.945,
+"end": 64.265
+},
+{
+"w": "Minuten",
+"start": 64.265,
+"end": 64.66
+},
+{
+"w": "später",
+"start": 64.66,
+"end": 65.03
+},
+{
+"w": "glänzt",
+"start": 65.03,
+"end": 65.4
+},
+{
+"w": "die",
+"start": 65.4,
+"end": 65.695
+},
+{
+"w": "ganze",
+"start": 65.695,
+"end": 66.04
+},
+{
+"w": "Schule.",
+"start": 66.04,
+"end": 66.435
+}
+]
+},
+{
+"text": "Die Inspektorin nickt.",
+"start": 66.495,
+"end": 67.655,
+"words": [
+{
+"w": "Die",
+"start": 66.495,
+"end": 66.79
+},
+{
+"w": "Inspektorin",
+"start": 66.79,
+"end": 67.285
+},
+{
+"w": "nickt.",
+"start": 67.285,
+"end": 67.655
+}
+]
+},
+{
+"text": "Das Los bleibt.",
+"start": 67.715,
+"end": 68.7,
+"words": [
+{
+"w": "Das",
+"start": 67.715,
+"end": 68.01
+},
+{
+"w": "Los",
+"start": 68.01,
+"end": 68.305
+},
+{
+"w": "bleibt.",
+"start": 68.305,
+"end": 68.7
+}
+]
+},
+{
+"text": "Herr Bock gibt mir die Hand.",
+"start": 68.76,
+"end": 70.655,
+"words": [
+{
+"w": "Herr",
+"start": 68.76,
+"end": 69.08
+},
+{
+"w": "Bock",
+"start": 69.08,
+"end": 69.4
+},
+{
+"w": "gibt",
+"start": 69.4,
+"end": 69.72
+},
+{
+"w": "mir",
+"start": 69.72,
+"end": 70.015
+},
+{
+"w": "die",
+"start": 70.015,
+"end": 70.31
+},
+{
+"w": "Hand.",
+"start": 70.31,
+"end": 70.655
+}
+]
+},
+{
+"text": "„Bester Schultag seit vierzig Jahren.“",
+"start": 70.715,
+"end": 72.665,
+"words": [
+{
+"w": "„Bester",
+"start": 70.715,
+"end": 71.11
+},
+{
+"w": "Schultag",
+"start": 71.11,
+"end": 71.53
+},
+{
+"w": "seit",
+"start": 71.53,
+"end": 71.85
+},
+{
+"w": "vierzig",
+"start": 71.85,
+"end": 72.245
+},
+{
+"w": "Jahren.“",
+"start": 72.245,
+"end": 72.665
+}
+]
+},
+{
+"text": "Am nächsten Morgen wird neu gelost.",
+"start": 72.725,
+"end": 74.795,
+"words": [
+{
+"w": "Am",
+"start": 72.725,
+"end": 72.995
+},
+{
+"w": "nächsten",
+"start": 72.995,
+"end": 73.415
+},
+{
+"w": "Morgen",
+"start": 73.415,
+"end": 73.785
+},
+{
+"w": "wird",
+"start": 73.785,
+"end": 74.105
+},
+{
+"w": "neu",
+"start": 74.105,
+"end": 74.4
+},
+{
+"w": "gelost.",
+"start": 74.4,
+"end": 74.795
+}
+]
+},
+{
+"text": "Die neue Direktorin ist … meine Mama.",
+"start": 74.855,
+"end": 77.17,
+"words": [
+{
+"w": "Die",
+"start": 74.855,
+"end": 75.15
+},
+{
+"w": "neue",
+"start": 75.15,
+"end": 75.47
+},
+{
+"w": "Direktorin",
+"start": 75.47,
+"end": 75.94
+},
+{
+"w": "ist",
+"start": 75.94,
+"end": 76.235
+},
+{
+"w": "…",
+"start": 76.235,
+"end": 76.48
+},
+{
+"w": "meine",
+"start": 76.48,
+"end": 76.825
+},
+{
+"w": "Mama.",
+"start": 76.825,
+"end": 77.17
+}
+]
+},
+{
+"text": "Erste Durchsage:",
+"start": 77.23,
+"end": 78.045,
+"words": [
+{
+"w": "Erste",
+"start": 77.23,
+"end": 77.575
+},
+{
+"w": "Durchsage:",
+"start": 77.575,
+"end": 78.045
+}
+]
+},
+{
+"text": "Hausaufgaben.",
+"start": 78.105,
+"end": 78.65,
+"words": [
+{
+"w": "Hausaufgaben.",
+"start": 78.105,
+"end": 78.65
+}
+]
+},
+{
+"text": "Doppelt.",
+"start": 78.71,
+"end": 79.13,
+"words": [
+{
+"w": "Doppelt.",
+"start": 78.71,
+"end": 79.13
+}
+]
+},
+{
+"text": "Für mich.",
+"start": 79.19,
+"end": 79.83,
+"words": [
+{
+"w": "Für",
+"start": 79.19,
+"end": 79.485
+},
+{
+"w": "mich.",
+"start": 79.485,
+"end": 79.83
+}
+]
+}
+],
+"duration": 80.09
+}
