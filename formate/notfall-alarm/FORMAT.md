@@ -2,6 +2,12 @@
 
 **Idee:** Ego-Perspektive, eine durchgehende Einstellung ohne Schnitt. Eine „Unbekannte Nummer“ schickt dir Regeln aufs Handy. Wer die Gefahr ist, bleibt offen – am Ende musst du dich entscheiden: „Wem vertraust du? A oder B“ (für die Kommentare).
 
+## NEUE GESCHICHTE NUR NACH FREIGABE (Nils, 10.12.) – gilt ab 11.12., hat Vorrang vor „Serie in Teilen“
+- **Der Schulbus ist mit Teil 2 (10.12., Slot 11.12. 10:00) abgeschlossen** – mit Auflösung (Polizei schrieb die Nachrichten, Kowalski + Fahrer festgenommen) statt A/B-Karte. Nils fand das Szenario zu nah an seinem Beispielvideo kopiert und nicht wirklich gut.
+- **Ab jetzt wird für eine neue Geschichte erst das Skript vorgelegt, NICHT produziert.** Lauf: Story/Plot + komplettes Skript (Tabelle wie in `folgen/*/SKRIPT.md`, Orte, Figuren, Wendungen, wie die Teile enden) schreiben, committen und Nils im Thread zeigen. **Keine ElevenLabs-Generierung, keine Szene, kein Render, bevor Nils das Skript freigegeben hat.** Kommt bis zum Lauf-Ende keine Freigabe: an dem Tag kein Notfall-Alarm-Video (das ist okay).
+- Nach der Freigabe: Stimmen erst generieren, wenn das Skript final ist (ElevenLabs-Credits sind der Engpass, nicht Claude) – jede Zeile genau 1×, nichts doppelt.
+- Story-Qualität: eigene Szenarien ausdenken, nicht die Beispielvideos nachbauen. Jede Geschichte braucht von Anfang an eine geplante Auflösung (wer schreibt die Nachrichten und warum), die in den letzten 5–10 s des letzten Teils klar erzählt wird.
+
 ## FESTE REGELN FÜR JEDEN TEIL (Nils, 07.12.) – haben Vorrang vor allem darunter
 1. **Erst die Situation, dann die Nachricht.** Der Zuschauer muss in den ersten Sekunden sehen, WO er ist (Ort klar erkennbar: Schild, typische Möbel, Leute) und WAS er gerade tun soll (jemand fordert ihn zu etwas auf). **Erst danach** kommt die Nachricht und sagt ihm etwas anderes. So ist sofort klar: Du bist da, du sollst X, die Nachricht sagt Y.
 2. **Hook = etwas Aufregendes in den ersten 1–2 s**, am besten ein Satz, der gleichzeitig erklärt (Teil 2 Arztpraxis: Ben „Frau Dr. Hartmann, was ist hier los?!“). Danach fasst eine Figur die Lage in 1–2 Sätzen zusammen („Ein Mann gibt sich als mich aus, ich hab die Polizei gerufen, komm mit“). **Jeder Teil muss ohne die vorigen Teile verständlich sein.**
