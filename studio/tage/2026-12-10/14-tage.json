@@ -10,5 +10,15 @@
     "metricool_id": 461410638,
     "metricool_status": "tiktok + youtube PENDING (geprüft 06:40)",
     "abstimmung": "nicht ausgewertet (F2 stand schon fest, nächste Auswertung HAARE/ZÄHNE in Lauf A am 11.12.)"
+  },
+  "lauf_b": {
+    "zeit": "09:42",
+    "slot": "2026-12-11 10:00",
+    "ergebnis": "nichts gebaut – Slot schon belegt",
+    "folge": 3,
+    "titel": "Aufräumen",
+    "metricool_id": 461495236,
+    "metricool_status": "tiktok + youtube PENDING (geprüft 09:42)",
+    "naechster_lauf": "11.12. Lauf B baut F5 (Verlierer HAARE/ZÄHNE) für 12.12. 10:00"
   }
 }
