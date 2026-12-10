@@ -1,4 +1,4 @@
-# Mix Drachenrennen (Vorlage Zauberschule): Stimme -16 LUFS, Musik numbers/fallen_down je Abschnitt exakt gemessen (>= 10 dB unter der Stimme), SFX als einzelne Ereignisse
+# Mix Direktor für einen Tag (Vorlage Drachenrennen): Stimme -16 LUFS, Musik numbers/fallen_down je Abschnitt exakt gemessen (>= 10 dB unter der Stimme), SFX als einzelne Ereignisse
 # Effekte: Spitzenpegel auf -6 dBFS normieren (kein loudnorm), relative Gains; Effekt-Bus ohne harten Begrenzer;
 # Zwischenmix mit Reserve (x0.5, alimiter 0.7 ohne Pegelanhebung) als 32-bit-WAV, danach -14 LUFS / TP -1.
 import json, os, re, subprocess, sys
@@ -32,55 +32,48 @@ def src(f):
 cues = []   # (Datei, Start, Gain, Optionen)
 def q(f, t, g, **o): cues.append((f, t, g, o))
 def at(i, k, j=0, n=1): a, b = shot(i, j, n); return a + (b - a) * k
-# --- Hook: Drachenschule, Drachen fliegen ---
-q('abflug.mp3', 0.0, 0.2, length=2.2); q('whoosh_fast.mp3', 0.25, 0.22)
-q('renn_whoosh.mp3', S(1) - 0.1, 0.12)
-q('bubble_pop.mp3', S(2) + 0.05, 0.18)
-# --- Unterricht: schnarchen, niesen ---
-q('giggle_kid.mp3', S(3) + 0.3, 0.1, length=1.2, lp=6000)
-q('niesen.mp3', at(3, 0.3, 1, 2), 0.32); q('glitter.mp3', at(3, 0.38, 1, 2), 0.14, length=1.0)
-# --- Rennen, Hausaufgaben, Donner ---
-q('cheer.mp3', S(4), 0.16, length=2.2, lp=6000)
-q('windstoss.mp3', S(5), 0.14, length=2.0)
-q('wunsch_glitzer.mp3', S(6), 0.16, length=1.4); q('jubel.mp3', at(6, 0, 1, 2), 0.2, length=1.5, lp=6000)
-q('whoosh_deep.mp3', S(7), 0.2, length=1.4); q('riesen_roar.mp3', S(7) + 0.7, 0.14, length=1.4, lp=4500)
-q('giggle_kid.mp3', S(9) + 1.1, 0.1, length=1.0, lp=6000)
-# --- Training, Brunnen, Auslachen ---
-q('renn_whoosh.mp3', S(10), 0.18); q('traurige_troete.mp3', at(10, 0.45, 1, 2), 0.14)
-q('mk263_jump_into_the_water.mp3', at(11, 0.52), 0.42)
-q('kids_laugh.mp3', S(12), 0.28, lp=6000); q('giggle_kid.mp3', S(12) + 0.3, 0.14, length=1.2, lp=6000)
-# --- Renntag ---
-q('cheer.mp3', S(16) - 0.05, 0.2, length=2.0, lp=6000)
-q('pfiff.mp3', S(17) + 0.25, 0.32); q('party_jubel.mp3', S(17) + 0.4, 0.18, length=1.4, lp=6000)
-q('abflug.mp3', S(18), 0.3, length=1.8); q('whoosh_fast.mp3', S(18) + 0.2, 0.2)
-q('windstoss.mp3', S(20), 0.12, length=1.6)
-q('renn_whoosh.mp3', S(21), 0.16)
-q('whoosh_deep.mp3', S(22), 0.18, length=1.4)
-q('renn_whoosh.mp3', S(24) + 0.15, 0.14); q('renn_whoosh.mp3', S(24) + 0.6, 0.12)
-q('riser.mp3', S(26), 0.22, trim=(0.6, 2.4))
-q('whoosh_fast.mp3', S(28) - 0.05, 0.25)
-q('whoosh_deep.mp3', S(28) + 0.35, 0.22, length=1.2, echo=True)
-q('renn_whoosh.mp3', S(29) + 0.1, 0.16, echo=True); q('renn_whoosh.mp3', S(29) + 1.0, 0.14, echo=True)
-q('whoosh_fast.mp3', S(30) + 0.2, 0.16, echo=True)
-q('hoch_whoosh.mp3', S(31) - 0.1, 0.28, length=1.4)
-q('cheer.mp3', S(33) - 0.1, 0.26, length=2.0, lp=6000); q('party_jubel.mp3', S(34), 0.28, length=2.2, lp=6000)
-q('gasp_male.mp3', S(35) + 0.45, 0.16, lp=5000)
-# --- Foto, Direktor, Schluss ---
-q('glitter.mp3', S(36) + 0.4, 0.1, length=1.2)
-q('wunsch_glitzer.mp3', S(37), 0.18, length=1.6)
-q('bubble_pop.mp3', S(41) + 0.05, 0.16)
-q('traurige_troete.mp3', S(46) + 0.5, 0.12)
+# --- Hook: Losziehung ---
+q('bubble_pop.mp3', 0.15, 0.14); q('pop.mp3', 0.9, 0.12); q('bubble_pop.mp3', 1.6, 0.12); q('pop.mp3', 2.3, 0.1)
+q('ding.mp3', at(0, 0.55, 2, 3), 0.22)
+q('party_jubel.mp3', S(1), 0.26, length=1.8, lp=6000); q('glitter.mp3', S(1), 0.12, length=1.2)
+q('bubble_pop.mp3', S(2) + 0.1, 0.12)
+# --- Krawatte, Chefbüro, Durchsagen ---
+q('wunsch_glitzer.mp3', at(4, 0.45, 0, 3), 0.16, length=1.2); q('whoosh_fast.mp3', at(4, 0.1, 1, 3), 0.18)
+q('gong_durchsage.mp3', S(5) - 0.15, 0.26, length=1.6)
+q('cheer.mp3', S(7) - 0.1, 0.24, length=2.0, lp=6000); q('jubel.mp3', S(7) + 0.2, 0.18, length=1.6, lp=6000)
+q('gong_durchsage.mp3', S(8) - 0.1, 0.18, length=1.0)
+q('gong_durchsage.mp3', S(10) - 0.1, 0.18, length=1.0); q('whoosh_deep.mp3', S(11), 0.2, length=1.4); q('giggle_kid.mp3', S(11) + 0.4, 0.12, length=1.0, lp=6000)
+# --- Herr Bock in der Klasse ---
+q('boing.mp3', S(15), 0.14, length=0.8)
+q('traurige_troete.mp3', at(16, 0.5, 0, 2), 0.12)
+q('giggle_kid.mp3', S(17) + 0.4, 0.12, length=1.0, lp=6000)
+# --- Chaos ---
+q('uhr_bleeps.mp3', S(18), 0.14, length=0.8); q('uhr_bleeps.mp3', S(19), 0.14, length=0.8); q('uhr_bleeps.mp3', S(20), 0.14, length=0.8)
+q('boing.mp3', at(19, 0.2, 1, 2), 0.14, length=0.9)
+q('door_creak.mp3', S(23), 0.2, length=1.6, lp=5000)
+q('gasp_male.mp3', at(24, 0.15, 1, 2), 0.16, lp=5000)
+q('riser.mp3', S(26) - 0.6, 0.18, trim=(0.6, 2.4))
+q('whoosh_fast.mp3', S(26), 0.18)
+# --- Bock hilft, letzte Durchsage, Aufräumen ---
+q('mic_feedback.mp3', S(31) + 0.5, 0.08, length=0.7, lp=5000)
+q('gong_durchsage.mp3', S(32) - 0.15, 0.26, length=1.6)
+q('whoosh_fast.mp3', at(33, 0.1, 1, 2), 0.18); q('whoosh_fast.mp3', at(33, 0.55, 1, 2), 0.14)
+q('glitter.mp3', S(34), 0.18, length=2.2); q('wunsch_glitzer.mp3', at(34, 0.0, 1, 2), 0.14, length=1.4)
+q('ding.mp3', S(35) + 0.3, 0.16)
+q('party_jubel.mp3', S(36) - 0.05, 0.26, length=1.8, lp=6000)
+q('whoosh_deep.mp3', S(38) - 0.2, 0.2, length=1.2); q('kids_laugh.mp3', S(38) + 0.3, 0.16, lp=6000)
+# --- Neuer Morgen: Mama ---
+q('bubble_pop.mp3', S(39) + 0.2, 0.12); q('ding.mp3', at(39, 0.7, 1, 2), 0.2)
+q('gasp_male.mp3', at(40, 0.6, 0, 2), 0.16, lp=5000); q('cheer.mp3', at(40, 0, 1, 2), 0.16, length=1.4, lp=6000)
+q('gong_durchsage.mp3', S(41) - 0.15, 0.24, length=1.4)
+q('traurige_troete.mp3', S(44) + 0.05, 0.12)
 
-# Musik-Plan Drachenrennen (Nils 07.12.: numbers = leicht/lustig, fallen_down = etwas melancholisch/angespannt, cry = wirklich traurig):
-#   numbers (Hook, Krümel, Rennen, Tim, Training) -> cry (ausgelacht, Krümel hinten in den Stall, Foto) -> numbers (Renntag, Start, Krümel gähnt)
-#   -> fallen_down (Letzter, Berg, Nebel, Felswand, Tunnel) -> numbers (ganz vorne, Ziel, Gewonnen) -> fallen_down (Abend, Foto, Direktor) -> numbers (vorne im Stall, Tim, Schnarchen)
-MUSIK = [('numbers.mp3', 0.0, S(12) + 0.3, 0.0, 0.2, 0.6, -27.0),
-         ('cry.mp3', S(12) - 0.3, S(16) + 0.3, 0.0, 0.5, 0.5, -31.0),
-         ('numbers.mp3', S(16) - 0.2, S(20) + 0.3, 20.0, 0.2, 0.5, -27.0),
-         ('fallen_down.mp3', S(20) - 0.2, S(31) + 0.2, 0.0, 0.3, 0.4, -28.0),
-         ('numbers.mp3', S(31) - 0.15, S(36) + 0.3, 40.0, 0.15, 0.5, -27.0),
-         ('fallen_down.mp3', S(36) - 0.2, S(44) + 0.3, 30.0, 0.4, 0.5, -29.0),
-         ('numbers.mp3', S(44) - 0.2, None, 60.0, 0.4, 0.25, -27.0)]
+# Musik-Plan Direktor (Nils 07.12.: numbers = leicht/lustig, fallen_down = etwas melancholisch/angespannt, cry = wirklich traurig – hier kein cry):
+#   numbers (Losziehung, Durchsagen, Bock in der Klasse, Chaos bis „Ich verstell meine Stimme“)
+#   -> fallen_down (Inspektorin, Drohung, Pizza überall, keine Ahnung, Bocks Tipp, Mikro) -> numbers (letzte Durchsage, Aufräumen, Handschlag, Mama-Gag)
+MUSIK = [('numbers.mp3', 0.0, S(23) + 0.3, 0.0, 0.2, 0.6, -27.0),
+         ('fallen_down.mp3', S(23) - 0.3, S(32) + 0.2, 0.0, 0.4, 0.4, -28.5),
+         ('numbers.mp3', S(32) - 0.15, None, 45.0, 0.15, 0.25, -27.0)]
 
 def lufs(f):
     o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr

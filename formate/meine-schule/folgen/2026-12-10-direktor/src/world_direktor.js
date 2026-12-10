@@ -34,7 +34,7 @@ function facadeBox(w, h, d, fac, roof, tw = 3, th = 3.2) {
 export const CAST = {
   ich:   { skin: 0xf0c49a, face: 'grin', hair: { style: 'spiky', color: 0x6a3a1a }, top: { type: 'hoodie', color: 0xe8202a, print: 'star', printColor: 0xffd23f }, bottom: { type: 'jogger', color: 0x22242c, stripe: 0xffd23f }, shoes: { color: 0xffffff, sole: 0xffc81e } },
   bock:  { skin: 0xf0c8a8, face: 'grim', hair: { style: 'fringe', color: 0xb8b8b8 }, top: { type: 'shirt', color: 0xf4f4f4, tie: 0x2a3a6a }, bottom: { type: 'slacks', color: 0x4a4e58 }, shoes: { color: 0x2a1a10, sole: 0x1a1008 }, glasses: 0x2a2a2a, brows: 0x9a9a9a, mustache: 0xa8a8a8, jacket: 0x5a5e6a },
-  insp:  { skin: 0xe8c0a0, face: 'grim', hair: { style: 'bun', color: 0x2a1a14 }, top: { type: 'coat', color: 0x4a2a6a }, bottom: { type: 'skirt', color: 0x2a2a34 }, shoes: { color: 0x111111, sole: 0x111111, tights: 0x2a2a34 }, glasses: 0xc8a050 },
+  insp:  { skin: 0xe8c0a0, face: 'grim', hair: { style: 'bun', color: 0x2a1a14 }, top: { type: 'coat', color: 0x7a3ab0 }, bottom: { type: 'skirt', color: 0x2a2a34 }, shoes: { color: 0x111111, sole: 0x111111, tights: 0x2a2a34 }, glasses: 0xc8a050 },
   mama:  { skin: 0xf0c49a, face: 'smile', hair: { style: 'ponytail', color: 0x6a3a1a }, top: { type: 'sweater', color: 0x2aa86a, inner: 0xffffff }, bottom: { type: 'jeans', color: 0x3a5a8a }, shoes: { color: 0xffffff, sole: 0x2aa86a } },
   hm:    { skin: 0xd8a07a, face: 'smile', hair: { style: 'curly', color: 0x2a1a10 }, top: { type: 'flannel', color: 0x2a6ad8, inner: 0x222222 }, bottom: { type: 'cargo', color: 0x4a4a3a }, shoes: { color: 0x3a2214, sole: 0x2a1a10 } },
 };

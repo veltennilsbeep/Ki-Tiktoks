@@ -1,0 +1,21 @@
+# SFX Direktor für einen Tag – nur echte Aufnahmen (Mixkit/Pixabay über Nils' Bibliothek), keine ElevenLabs-SFX
+kids_laugh.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/kids_laugh.mp3
+giggle_kid.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/giggle_kid.mp3
+cheer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/cheer.mp3
+jubel.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/jubel.mp3
+party_jubel.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/party_jubel.mp3
+glitter.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/glitter.mp3
+wunsch_glitzer.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/wunsch_glitzer.mp3
+whoosh_fast.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/whoosh_fast.mp3
+whoosh_deep.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/whoosh_deep.mp3
+bubble_pop.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/bubble_pop.mp3
+riser.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/riser.mp3
+traurige_troete.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/traurige_troete.mp3
+gasp_male.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/gasp_male.mp3
+pfiff.mp3 | kopiert aus formate/meine-schule/folgen/2026-12-10-drachenrennen/sfx/pfiff.mp3
+gong_durchsage.mp3 | shared/sound-effects/hotel/mixkit_112.mp3 (Mixkit 112 Elevator announcement bells)
+mic_feedback.mp3 | shared/sound-effects/schneesturm/mixkit_2129.mp3 (Mixkit 2129 Microphone distortion)
+uhr_bleeps.mp3 | shared/sound-effects/schneesturm/mixkit_916.mp3 (Mixkit 916 Clock countdown bleeps)
+ding.mp3 | shared/sound-effects/register_ding.mp3
+door_creak.mp3 | formate/meine-schule/folgen/2026-12-08-monsterschule/sfx/door_creak.mp3
+boing.mp3, pop.mp3 | formate/tier-doku/folgen/2026-12-06-katze/audio/sfx/
