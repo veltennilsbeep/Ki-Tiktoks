@@ -1,0 +1,1473 @@
+{
+"sentences": [
+{
+"text": "An meiner Schule bekommt jeder einen eigenen Drachen.",
+"start": 0.08,
+"end": 3.04,
+"words": [
+{
+"w": "An",
+"start": 0.08,
+"end": 0.16
+},
+{
+"w": "meiner",
+"start": 0.2,
+"end": 0.48
+},
+{
+"w": "Schule",
+"start": 0.56,
+"end": 0.8
+},
+{
+"w": "bekommt",
+"start": 0.88,
+"end": 1.28
+},
+{
+"w": "jeder",
+"start": 1.36,
+"end": 1.68
+},
+{
+"w": "einen",
+"start": 1.72,
+"end": 2.0
+},
+{
+"w": "eigenen",
+"start": 2.08,
+"end": 2.4
+},
+{
+"w": "Drachen.",
+"start": 2.48,
+"end": 3.04
+}
+]
+},
+{
+"text": "Meiner ist der kleinste und älteste.",
+"start": 3.28,
+"end": 5.387,
+"words": [
+{
+"w": "Meiner",
+"start": 3.28,
+"end": 3.6
+},
+{
+"w": "ist",
+"start": 3.68,
+"end": 3.76
+},
+{
+"w": "der",
+"start": 3.84,
+"end": 3.92
+},
+{
+"w": "kleinste",
+"start": 4.0,
+"end": 4.4
+},
+{
+"w": "und",
+"start": 4.48,
+"end": 4.56
+},
+{
+"w": "älteste.",
+"start": 4.64,
+"end": 5.387
+}
+]
+},
+{
+"text": "Er heißt Krümel.",
+"start": 5.413,
+"end": 6.613,
+"words": [
+{
+"w": "Er",
+"start": 5.413,
+"end": 5.44
+},
+{
+"w": "heißt",
+"start": 5.52,
+"end": 5.813
+},
+{
+"w": "Krümel.",
+"start": 5.867,
+"end": 6.613
+}
+]
+},
+{
+"text": "Er schnarcht im Unterricht und niest Funken statt Feuer.",
+"start": 6.667,
+"end": 10.12,
+"words": [
+{
+"w": "Er",
+"start": 6.667,
+"end": 6.72
+},
+{
+"w": "schnarcht",
+"start": 6.76,
+"end": 7.16
+},
+{
+"w": "im",
+"start": 7.2,
+"end": 7.28
+},
+{
+"w": "Unterricht",
+"start": 7.36,
+"end": 7.92
+},
+{
+"w": "und",
+"start": 8.0,
+"end": 8.16
+},
+{
+"w": "niest",
+"start": 8.32,
+"end": 8.48
+},
+{
+"w": "Funken",
+"start": 8.6,
+"end": 8.88
+},
+{
+"w": "statt",
+"start": 9.0,
+"end": 9.12
+},
+{
+"w": "Feuer.",
+"start": 9.2,
+"end": 10.12
+}
+]
+},
+{
+"text": "Einmal im Jahr ist das große Drachenrennen.",
+"start": 10.16,
+"end": 12.68,
+"words": [
+{
+"w": "Einmal",
+"start": 10.16,
+"end": 10.4
+},
+{
+"w": "im",
+"start": 10.48,
+"end": 10.56
+},
+{
+"w": "Jahr",
+"start": 10.64,
+"end": 10.8
+},
+{
+"w": "ist",
+"start": 10.88,
+"end": 10.96
+},
+{
+"w": "das",
+"start": 11.04,
+"end": 11.2
+},
+{
+"w": "große",
+"start": 11.32,
+"end": 11.6
+},
+{
+"w": "Drachenrennen.",
+"start": 11.68,
+"end": 12.68
+}
+]
+},
+{
+"text": "Um die ganze Stadt, über den Berg und zurück.",
+"start": 12.72,
+"end": 15.48,
+"words": [
+{
+"w": "Um",
+"start": 12.72,
+"end": 12.8
+},
+{
+"w": "die",
+"start": 12.88,
+"end": 12.96
+},
+{
+"w": "ganze",
+"start": 13.08,
+"end": 13.28
+},
+{
+"w": "Stadt,",
+"start": 13.36,
+"end": 13.8
+},
+{
+"w": "über",
+"start": 13.84,
+"end": 14.0
+},
+{
+"w": "den",
+"start": 14.08,
+"end": 14.16
+},
+{
+"w": "Berg",
+"start": 14.24,
+"end": 14.56
+},
+{
+"w": "und",
+"start": 14.64,
+"end": 14.72
+},
+{
+"w": "zurück.",
+"start": 14.76,
+"end": 15.48
+}
+]
+},
+{
+"text": "Wer gewinnt, hat ein Jahr lang keine Hausaufgaben.",
+"start": 15.52,
+"end": 18.76,
+"words": [
+{
+"w": "Wer",
+"start": 15.52,
+"end": 15.68
+},
+{
+"w": "gewinnt,",
+"start": 15.76,
+"end": 16.28
+},
+{
+"w": "hat",
+"start": 16.32,
+"end": 16.48
+},
+{
+"w": "ein",
+"start": 16.56,
+"end": 16.72
+},
+{
+"w": "Jahr",
+"start": 16.8,
+"end": 16.96
+},
+{
+"w": "lang",
+"start": 17.08,
+"end": 17.2
+},
+{
+"w": "keine",
+"start": 17.28,
+"end": 17.52
+},
+{
+"w": "Hausaufgaben.",
+"start": 17.56,
+"end": 18.76
+}
+]
+},
+{
+"text": "Tim fliegt Donner, den größten Drachen der Schule.",
+"start": 18.8,
+"end": 21.8,
+"words": [
+{
+"w": "Tim",
+"start": 18.8,
+"end": 19.04
+},
+{
+"w": "fliegt",
+"start": 19.12,
+"end": 19.44
+},
+{
+"w": "Donner,",
+"start": 19.52,
+"end": 20.0
+},
+{
+"w": "den",
+"start": 20.08,
+"end": 20.16
+},
+{
+"w": "größten",
+"start": 20.24,
+"end": 20.64
+},
+{
+"w": "Drachen",
+"start": 20.72,
+"end": 20.96
+},
+{
+"w": "der",
+"start": 21.04,
+"end": 21.12
+},
+{
+"w": "Schule.",
+"start": 21.2,
+"end": 21.8
+}
+]
+},
+{
+"text": "Er hat jedes Jahr gewonnen.",
+"start": 21.84,
+"end": 23.627,
+"words": [
+{
+"w": "Er",
+"start": 21.84,
+"end": 21.92
+},
+{
+"w": "hat",
+"start": 22.0,
+"end": 22.08
+},
+{
+"w": "jedes",
+"start": 22.16,
+"end": 22.48
+},
+{
+"w": "Jahr",
+"start": 22.56,
+"end": 22.72
+},
+{
+"w": "gewonnen.",
+"start": 22.8,
+"end": 23.627
+}
+]
+},
+{
+"text": "„Mit dem Opa kommst du nicht mal vom Boden hoch.“",
+"start": 23.653,
+"end": 26.4,
+"words": [
+{
+"w": "„Mit",
+"start": 23.653,
+"end": 23.76
+},
+{
+"w": "dem",
+"start": 23.88,
+"end": 24.0
+},
+{
+"w": "Opa",
+"start": 24.08,
+"end": 24.32
+},
+{
+"w": "kommst",
+"start": 24.36,
+"end": 24.56
+},
+{
+"w": "du",
+"start": 24.6,
+"end": 24.64
+},
+{
+"w": "nicht",
+"start": 24.72,
+"end": 24.88
+},
+{
+"w": "mal",
+"start": 24.96,
+"end": 25.04
+},
+{
+"w": "vom",
+"start": 25.093,
+"end": 25.2
+},
+{
+"w": "Boden",
+"start": 25.28,
+"end": 25.6
+},
+{
+"w": "hoch.“",
+"start": 25.64,
+"end": 26.4
+}
+]
+},
+{
+"text": "Beim Training schläft Krümel mitten in der Luft ein.",
+"start": 26.44,
+"end": 29.28,
+"words": [
+{
+"w": "Beim",
+"start": 26.44,
+"end": 26.64
+},
+{
+"w": "Training",
+"start": 26.84,
+"end": 27.04
+},
+{
+"w": "schläft",
+"start": 27.12,
+"end": 27.44
+},
+{
+"w": "Krümel",
+"start": 27.48,
+"end": 27.84
+},
+{
+"w": "mitten",
+"start": 27.88,
+"end": 28.16
+},
+{
+"w": "in",
+"start": 28.2,
+"end": 28.24
+},
+{
+"w": "der",
+"start": 28.32,
+"end": 28.4
+},
+{
+"w": "Luft",
+"start": 28.44,
+"end": 28.64
+},
+{
+"w": "ein.",
+"start": 28.72,
+"end": 29.28
+}
+]
+},
+{
+"text": "Wir landen im Brunnen.",
+"start": 29.36,
+"end": 30.68,
+"words": [
+{
+"w": "Wir",
+"start": 29.36,
+"end": 29.44
+},
+{
+"w": "landen",
+"start": 29.52,
+"end": 29.76
+},
+{
+"w": "im",
+"start": 29.84,
+"end": 29.92
+},
+{
+"w": "Brunnen.",
+"start": 30.0,
+"end": 30.68
+}
+]
+},
+{
+"text": "Die ganze Schule lacht.",
+"start": 31.027,
+"end": 32.56,
+"words": [
+{
+"w": "Die",
+"start": 31.027,
+"end": 31.04
+},
+{
+"w": "ganze",
+"start": 31.12,
+"end": 31.36
+},
+{
+"w": "Schule",
+"start": 31.52,
+"end": 31.76
+},
+{
+"w": "lacht.",
+"start": 31.84,
+"end": 32.56
+}
+]
+},
+{
+"text": "Ich schäm mich so, dass ich ihn ganz hinten in den Stall stelle.",
+"start": 32.64,
+"end": 36.16,
+"words": [
+{
+"w": "Ich",
+"start": 32.64,
+"end": 32.72
+},
+{
+"w": "schäm",
+"start": 32.8,
+"end": 33.04
+},
+{
+"w": "mich",
+"start": 33.08,
+"end": 33.2
+},
+{
+"w": "so,",
+"start": 33.28,
+"end": 33.68
+},
+{
+"w": "dass",
+"start": 33.76,
+"end": 33.84
+},
+{
+"w": "ich",
+"start": 33.92,
+"end": 34.0
+},
+{
+"w": "ihn",
+"start": 34.08,
+"end": 34.16
+},
+{
+"w": "ganz",
+"start": 34.2,
+"end": 34.48
+},
+{
+"w": "hinten",
+"start": 34.6,
+"end": 34.8
+},
+{
+"w": "in",
+"start": 34.88,
+"end": 34.92
+},
+{
+"w": "den",
+"start": 34.96,
+"end": 35.04
+},
+{
+"w": "Stall",
+"start": 35.12,
+"end": 35.36
+},
+{
+"w": "stelle.",
+"start": 35.44,
+"end": 36.16
+}
+]
+},
+{
+"text": "Neben ein altes, verstaubtes Foto.",
+"start": 36.2,
+"end": 38.16,
+"words": [
+{
+"w": "Neben",
+"start": 36.2,
+"end": 36.4
+},
+{
+"w": "ein",
+"start": 36.52,
+"end": 36.64
+},
+{
+"w": "altes,",
+"start": 36.72,
+"end": 37.093
+},
+{
+"w": "verstaubtes",
+"start": 37.147,
+"end": 37.68
+},
+{
+"w": "Foto.",
+"start": 37.76,
+"end": 38.16
+}
+]
+},
+{
+"text": "Hab ich nie genau angeschaut.",
+"start": 38.56,
+"end": 39.92,
+"words": [
+{
+"w": "Hab",
+"start": 38.56,
+"end": 38.64
+},
+{
+"w": "ich",
+"start": 38.72,
+"end": 38.8
+},
+{
+"w": "nie",
+"start": 38.88,
+"end": 38.96
+},
+{
+"w": "genau",
+"start": 39.04,
+"end": 39.2
+},
+{
+"w": "angeschaut.",
+"start": 39.28,
+"end": 39.92
+}
+]
+},
+{
+"text": "Renntag.",
+"start": 40.709,
+"end": 41.36,
+"words": [
+{
+"w": "Renntag.",
+"start": 40.709,
+"end": 41.36
+}
+]
+},
+{
+"text": "Startschuss!",
+"start": 41.52,
+"end": 42.36,
+"words": [
+{
+"w": "Startschuss!",
+"start": 41.52,
+"end": 42.36
+}
+]
+},
+{
+"text": "Donner ist sofort weg.",
+"start": 42.56,
+"end": 43.76,
+"words": [
+{
+"w": "Donner",
+"start": 42.56,
+"end": 42.8
+},
+{
+"w": "ist",
+"start": 42.88,
+"end": 43.04
+},
+{
+"w": "sofort",
+"start": 43.16,
+"end": 43.44
+},
+{
+"w": "weg.",
+"start": 43.52,
+"end": 43.76
+}
+]
+},
+{
+"text": "Krümel gähnt.",
+"start": 44.08,
+"end": 45.2,
+"words": [
+{
+"w": "Krümel",
+"start": 44.08,
+"end": 44.56
+},
+{
+"w": "gähnt.",
+"start": 44.64,
+"end": 45.2
+}
+]
+},
+{
+"text": "Wir sind Letzter.",
+"start": 45.36,
+"end": 46.36,
+"words": [
+{
+"w": "Wir",
+"start": 45.36,
+"end": 45.44
+},
+{
+"w": "sind",
+"start": 45.52,
+"end": 45.68
+},
+{
+"w": "Letzter.",
+"start": 45.76,
+"end": 46.36
+}
+]
+},
+{
+"text": "Über der Stadt.",
+"start": 46.56,
+"end": 47.48,
+"words": [
+{
+"w": "Über",
+"start": 46.56,
+"end": 46.8
+},
+{
+"w": "der",
+"start": 46.88,
+"end": 46.96
+},
+{
+"w": "Stadt.",
+"start": 47.04,
+"end": 47.48
+}
+]
+},
+{
+"text": "Dann der Berg.",
+"start": 47.6,
+"end": 48.6,
+"words": [
+{
+"w": "Dann",
+"start": 47.6,
+"end": 47.84
+},
+{
+"w": "der",
+"start": 47.92,
+"end": 48.0
+},
+{
+"w": "Berg.",
+"start": 48.08,
+"end": 48.6
+}
+]
+},
+{
+"text": "Nebel.",
+"start": 48.8,
+"end": 49.36,
+"words": [
+{
+"w": "Nebel.",
+"start": 48.8,
+"end": 49.36
+}
+]
+},
+{
+"text": "Alle fliegen außen rum.",
+"start": 49.52,
+"end": 51.04,
+"words": [
+{
+"w": "Alle",
+"start": 49.52,
+"end": 49.76
+},
+{
+"w": "fliegen",
+"start": 49.84,
+"end": 50.16
+},
+{
+"w": "außen",
+"start": 50.2,
+"end": 50.48
+},
+{
+"w": "rum.",
+"start": 50.6,
+"end": 51.04
+}
+]
+},
+{
+"text": "Krümel nicht.",
+"start": 51.08,
+"end": 52.0,
+"words": [
+{
+"w": "Krümel",
+"start": 51.08,
+"end": 51.36
+},
+{
+"w": "nicht.",
+"start": 51.44,
+"end": 52.0
+}
+]
+},
+{
+"text": "Er fliegt direkt auf die Felswand zu.",
+"start": 52.08,
+"end": 54.16,
+"words": [
+{
+"w": "Er",
+"start": 52.08,
+"end": 52.16
+},
+{
+"w": "fliegt",
+"start": 52.24,
+"end": 52.48
+},
+{
+"w": "direkt",
+"start": 52.64,
+"end": 52.96
+},
+{
+"w": "auf",
+"start": 53.04,
+"end": 53.12
+},
+{
+"w": "die",
+"start": 53.16,
+"end": 53.2
+},
+{
+"w": "Felswand",
+"start": 53.28,
+"end": 53.76
+},
+{
+"w": "zu.",
+"start": 53.88,
+"end": 54.16
+}
+]
+},
+{
+"text": "Ich schrei!",
+"start": 54.4,
+"end": 55.2,
+"words": [
+{
+"w": "Ich",
+"start": 54.4,
+"end": 54.56
+},
+{
+"w": "schrei!",
+"start": 54.64,
+"end": 55.2
+}
+]
+},
+{
+"text": "Da ist ein Spalt.",
+"start": 55.675,
+"end": 56.6,
+"words": [
+{
+"w": "Da",
+"start": 55.675,
+"end": 55.68
+},
+{
+"w": "ist",
+"start": 55.76,
+"end": 55.84
+},
+{
+"w": "ein",
+"start": 55.92,
+"end": 56.0
+},
+{
+"w": "Spalt.",
+"start": 56.08,
+"end": 56.6
+}
+]
+},
+{
+"text": "Ein alter Tunnel, mitten durch den Berg.",
+"start": 56.72,
+"end": 59.04,
+"words": [
+{
+"w": "Ein",
+"start": 56.72,
+"end": 56.88
+},
+{
+"w": "alter",
+"start": 56.96,
+"end": 57.2
+},
+{
+"w": "Tunnel,",
+"start": 57.28,
+"end": 57.76
+},
+{
+"w": "mitten",
+"start": 57.8,
+"end": 58.08
+},
+{
+"w": "durch",
+"start": 58.12,
+"end": 58.24
+},
+{
+"w": "den",
+"start": 58.32,
+"end": 58.4
+},
+{
+"w": "Berg.",
+"start": 58.48,
+"end": 59.04
+}
+]
+},
+{
+"text": "Krümel kennt jede Kurve.",
+"start": 59.12,
+"end": 60.72,
+"words": [
+{
+"w": "Krümel",
+"start": 59.12,
+"end": 59.44
+},
+{
+"w": "kennt",
+"start": 59.52,
+"end": 59.76
+},
+{
+"w": "jede",
+"start": 59.84,
+"end": 60.08
+},
+{
+"w": "Kurve.",
+"start": 60.16,
+"end": 60.72
+}
+]
+},
+{
+"text": "Auf der anderen Seite:",
+"start": 60.88,
+"end": 62.0,
+"words": [
+{
+"w": "Auf",
+"start": 60.88,
+"end": 60.96
+},
+{
+"w": "der",
+"start": 61.04,
+"end": 61.12
+},
+{
+"w": "anderen",
+"start": 61.24,
+"end": 61.44
+},
+{
+"w": "Seite:",
+"start": 61.52,
+"end": 62.0
+}
+]
+},
+{
+"text": "ganz vorne!",
+"start": 62.16,
+"end": 63.04,
+"words": [
+{
+"w": "ganz",
+"start": 62.16,
+"end": 62.4
+},
+{
+"w": "vorne!",
+"start": 62.48,
+"end": 63.04
+}
+]
+},
+{
+"text": "Ziel.",
+"start": 63.28,
+"end": 63.8,
+"words": [
+{
+"w": "Ziel.",
+"start": 63.28,
+"end": 63.8
+}
+]
+},
+{
+"text": "Gewonnen!",
+"start": 63.92,
+"end": 64.68,
+"words": [
+{
+"w": "Gewonnen!",
+"start": 63.92,
+"end": 64.68
+}
+]
+},
+{
+"text": "Tim landet mit offenem Mund.",
+"start": 64.88,
+"end": 66.72,
+"words": [
+{
+"w": "Tim",
+"start": 64.88,
+"end": 65.12
+},
+{
+"w": "landet",
+"start": 65.2,
+"end": 65.52
+},
+{
+"w": "mit",
+"start": 65.64,
+"end": 65.76
+},
+{
+"w": "offenem",
+"start": 65.84,
+"end": 66.16
+},
+{
+"w": "Mund.",
+"start": 66.24,
+"end": 66.72
+}
+]
+},
+{
+"text": "Am Abend wisch ich den Staub vom Foto.",
+"start": 67.04,
+"end": 69.24,
+"words": [
+{
+"w": "Am",
+"start": 67.04,
+"end": 67.12
+},
+{
+"w": "Abend",
+"start": 67.28,
+"end": 67.52
+},
+{
+"w": "wisch",
+"start": 67.6,
+"end": 67.76
+},
+{
+"w": "ich",
+"start": 67.8,
+"end": 67.84
+},
+{
+"w": "den",
+"start": 67.92,
+"end": 68.0
+},
+{
+"w": "Staub",
+"start": 68.08,
+"end": 68.4
+},
+{
+"w": "vom",
+"start": 68.453,
+"end": 68.56
+},
+{
+"w": "Foto.",
+"start": 68.64,
+"end": 69.24
+}
+]
+},
+{
+"text": "Ein kleiner Drache mit Pokal.",
+"start": 69.44,
+"end": 71.36,
+"words": [
+{
+"w": "Ein",
+"start": 69.44,
+"end": 69.6
+},
+{
+"w": "kleiner",
+"start": 69.68,
+"end": 70.0
+},
+{
+"w": "Drache",
+"start": 70.08,
+"end": 70.4
+},
+{
+"w": "mit",
+"start": 70.48,
+"end": 70.56
+},
+{
+"w": "Pokal.",
+"start": 70.64,
+"end": 71.36
+}
+]
+},
+{
+"text": "„Sieger 1974:",
+"start": 71.6,
+"end": 73.84,
+"words": [
+{
+"w": "„Sieger",
+"start": 71.6,
+"end": 72.0
+},
+{
+"w": "1974:",
+"start": 72.08,
+"end": 73.84
+}
+]
+},
+{
+"text": "Krümel.“",
+"start": 73.92,
+"end": 74.8,
+"words": [
+{
+"w": "Krümel.“",
+"start": 73.92,
+"end": 74.8
+}
+]
+},
+{
+"text": "Auf ihm sitzt ein Junge.",
+"start": 74.88,
+"end": 76.24,
+"words": [
+{
+"w": "Auf",
+"start": 74.88,
+"end": 75.04
+},
+{
+"w": "ihm",
+"start": 75.08,
+"end": 75.2
+},
+{
+"w": "sitzt",
+"start": 75.24,
+"end": 75.44
+},
+{
+"w": "ein",
+"start": 75.52,
+"end": 75.6
+},
+{
+"w": "Junge.",
+"start": 75.68,
+"end": 76.24
+}
+]
+},
+{
+"text": "Unser Direktor.",
+"start": 76.32,
+"end": 77.24,
+"words": [
+{
+"w": "Unser",
+"start": 76.32,
+"end": 76.48
+},
+{
+"w": "Direktor.",
+"start": 76.56,
+"end": 77.24
+}
+]
+},
+{
+"text": "Er hat mir Krümel gegeben.",
+"start": 77.52,
+"end": 79.12,
+"words": [
+{
+"w": "Er",
+"start": 77.52,
+"end": 77.6
+},
+{
+"w": "hat",
+"start": 77.68,
+"end": 77.84
+},
+{
+"w": "mir",
+"start": 77.92,
+"end": 78.0
+},
+{
+"w": "Krümel",
+"start": 78.04,
+"end": 78.32
+},
+{
+"w": "gegeben.",
+"start": 78.4,
+"end": 79.12
+}
+]
+},
+{
+"text": "Ich dachte immer, als Strafe.",
+"start": 79.2,
+"end": 81.04,
+"words": [
+{
+"w": "Ich",
+"start": 79.2,
+"end": 79.28
+},
+{
+"w": "dachte",
+"start": 79.36,
+"end": 79.52
+},
+{
+"w": "immer,",
+"start": 79.6,
+"end": 80.0
+},
+{
+"w": "als",
+"start": 80.08,
+"end": 80.16
+},
+{
+"w": "Strafe.",
+"start": 80.24,
+"end": 81.04
+}
+]
+},
+{
+"text": "Jetzt steht Krümel wieder ganz vorne im Stall.",
+"start": 81.504,
+"end": 84.0,
+"words": [
+{
+"w": "Jetzt",
+"start": 81.504,
+"end": 81.6
+},
+{
+"w": "steht",
+"start": 81.68,
+"end": 81.84
+},
+{
+"w": "Krümel",
+"start": 81.92,
+"end": 82.24
+},
+{
+"w": "wieder",
+"start": 82.32,
+"end": 82.56
+},
+{
+"w": "ganz",
+"start": 82.64,
+"end": 82.88
+},
+{
+"w": "vorne",
+"start": 82.96,
+"end": 83.2
+},
+{
+"w": "im",
+"start": 83.28,
+"end": 83.36
+},
+{
+"w": "Stall.",
+"start": 83.44,
+"end": 84.0
+}
+]
+},
+{
+"text": "Und Tim fragt jeden Tag, ob Krümel ihm den Tunnel zeigt.",
+"start": 84.08,
+"end": 87.44,
+"words": [
+{
+"w": "Und",
+"start": 84.08,
+"end": 84.16
+},
+{
+"w": "Tim",
+"start": 84.24,
+"end": 84.48
+},
+{
+"w": "fragt",
+"start": 84.6,
+"end": 84.8
+},
+{
+"w": "jeden",
+"start": 84.84,
+"end": 85.12
+},
+{
+"w": "Tag,",
+"start": 85.2,
+"end": 85.48
+},
+{
+"w": "ob",
+"start": 85.52,
+"end": 85.68
+},
+{
+"w": "Krümel",
+"start": 85.72,
+"end": 86.0
+},
+{
+"w": "ihm",
+"start": 86.08,
+"end": 86.16
+},
+{
+"w": "den",
+"start": 86.24,
+"end": 86.4
+},
+{
+"w": "Tunnel",
+"start": 86.48,
+"end": 86.64
+},
+{
+"w": "zeigt.",
+"start": 86.72,
+"end": 87.44
+}
+]
+},
+{
+"text": "Krümel schnarcht.",
+"start": 87.577,
+"end": 88.8,
+"words": [
+{
+"w": "Krümel",
+"start": 87.577,
+"end": 87.92
+},
+{
+"w": "schnarcht.",
+"start": 88.0,
+"end": 88.8
+}
+]
+}
+]
+}

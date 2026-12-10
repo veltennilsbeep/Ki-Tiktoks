@@ -1,0 +1,33 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-10-ronblox-meine-schule-drachenrennen",
+      "format": "Meine Schule (Ronblox)",
+      "titel": "An meiner Schule bekommt jeder einen eigenen Drachen – meiner ist der kleinste und älteste.",
+      "dauer": "67 s",
+      "was_neu": [
+        "Erste Folge in der Bauart B6 Wettkampf (laut Plan): jährliches Drachenrennen um die Stadt und über den Berg, Preis ein Jahr keine Hausaufgaben – ein Wunsch-System, das jedes Kind sofort will (Muster von Tauben/Noten-Geld), Konzept im ersten Satz",
+        "Skelett anders als Noten-Geld/Zauber/Tierschule: Ich als Teilnehmer gegen den Dauersieger, Auslöser ist ein Event, Wendepunkt ist verborgenes Wissen des Drachen (alter Tunnel durch den Berg) statt „meine Schwäche ist meine Stärke“, Ende = Triumph + Gag, keine Versöhnung",
+        "Gepflanzte Hinweise: verstaubtes Foto im Stall („hab ich nie genau angeschaut“), „der kleinste und älteste“, Schild „RENNSTRECKE 1974“ am Spalt und im Tunnel; Auflösung: Krümel war Sieger 1974 – mit dem Direktor als Jungen auf dem Rücken",
+        "Neu gebaut: eigene Block-Drachen (Flügelschlag, Kiefer, Augenlider, Brille, Schal, Sattel) mit Reitern; weiße Burg-Schule mit Stein-Drachenkopf über dem Tor, runde Stalltore, Landeturm mit Windsack, Start/Ziel-Bogen; Zackenberg mit Felswand, Kristall-Tunnel, Klasse „Flugkunde“, Drachenstall",
+        "Licht als Regie: sonniger Vormittag, Renntag kräftig-blau, Nebel am Berg, dunkler Tunnel mit Kristallen und Laternen, dämmrig-blauer Stall beim Schämen, goldene Abendsonne beim Foto, Rückblende 1974 sepia",
+        "Untertitel mit der neuen ruhigen Plop-Animation (Nils, 09.12.); Musik numbers → cry (ausgelacht) → numbers → fallen_down (Berg/Tunnel) → numbers (Sieg) → fallen_down (Foto) → numbers"
+      ],
+      "pruefung": [
+        "Durchgang 1: Look-Check mit 6 Testbildern + Drachen-Test, 61 Einstellungen in 4 Runden – zu nahe Drachen-Kameras, unsichtbare Kinder (NaN-Drehung), Drachen ineinander, Kameras hinter Wänden/Pfosten, Hook ohne Drachen korrigiert; check_sync 0/47",
+        "Durchgang 2: MP4-Kontaktblatt, 5 Einstellungen neu gerendert (Platscher-/Staubwolke zu groß, Lachen hinter dem Brunnenrand, Untertitel auf der Foto-Unterschrift); flimmer.py 0 Schwarzbilder/0 Ausreißer; −14,0 LUFS / TP −0,9; Musik 11,6–13,7 dB unter der Stimme (cry 12,2); Ende 0,25 s nach dem letzten Wort; 66,6 s, 84 MB"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-10-ronblox-meine-schule-drachenrennen.mp4",
+      "upload": {
+        "text": "An meiner Schule bekommt jeder einen eigenen Drachen 🐉 Meiner ist der kleinste und älteste … und dann kam das Drachenrennen. Welchen Drachen hättet ihr genommen? #roblox #robloxstory #meineschule #storytime #schule #drachen #fyp",
+        "youtube_titel": "Mein Drache ist der kleinste der Schule – dann kam das Rennen 🐉 #roblox #shorts",
+        "tiktok_titel": "Der kleinste Drache gewinnt?",
+        "erster_kommentar": "Würdet ihr gerne auf diese Schule gehen? 👀",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-10-ronblox-meine-schule-drachenrennen.mp4"
+      },
+      "ordner": "formate/meine-schule/folgen/2026-12-10-drachenrennen"
+    }
+  ]
+}
