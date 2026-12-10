@@ -1,33 +1,32 @@
 {
- "videos": [
-  {
-   "id": "2026-12-10-notfall-alarm-schulbus-teil2",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Der Schulbus – Teil 2 (Schluss)",
-   "dauer": "76 s",
-   "was_neu": [
-    "v2 nach Nils’ Feedback (Chat 10.12.): neue Hook – Ben steht vor Kowalskis Auto, Kowalski: „Ben, steig in mein Auto! Der Bus fährt direkt auf dich zu!“, schneller Dreh, der Bus ist 14 m weg, rast heran, schert knapp an Ben vorbei und bremst neben ihm (Hupe, Whoosh, Bremse)",
-    "Erklär-Satz und langsamer Kameraschwenk raus – Bäckerei schon bei 0:13 statt 0:17; ab der Bäckerei alles wie v1",
-    "Ende direkt nach der Festnahme gekappt („Mia hatten sie gezwungen“ und „zu spät zur Schule“ raus)",
-    "Neuer Schluss-Appell: „Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!“ + Chip „DER SCHULBUS · ENDE / Kommentieren · Folgen“",
-    "Bus hat jetzt Windschutzscheibe, geschlossene Frontecken und Zielanzeige „7 SCHULE“ (für die Nahaufnahme)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (Testbilder Hook): Fahrer saß beim fahrenden, lenkenden Bus außerhalb der Karosserie → fährt jetzt mit Bus-Drehung mit; Bus vorn offen (keine Scheibe, offene Ecken) → ergänzt; Kamera 0,4 m weiter weg vom Bus",
-    "Durchgang 2 (final 1080×1920, ss2, 92 MB): Teil ab Bäckerei Bild für Bild wie v1; Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS), gesamt −16,5 LUFS; Bus-Geräusche im Hook +4 dB, Stimme bleibt ~5 dB drüber; Ende 0,29 s nach dem letzten Wort",
-    "Ehrlich: Beim Dreh zum Bus (0:02) sieht man für ein paar Bilder die Bäckerwand verwischt; während des Appells steht die Kamera auf der Festnahme (wenig Bewegung, 4 s)"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-10-notfall-alarm-schulbus-teil2.mp4",
-   "upload": {
-    "text": "Die Nachrichten kamen die ganze Zeit von… 😳 Das Ende vom Schulbus. Hättest du’s gewusst? 👇 #notfallalarm #story #schulbus #plottwist #werdirschreibt",
-    "youtube_titel": "Wer hat mir die ganze Zeit geschrieben? (Teil 2 – Ende) #shorts",
-    "tiktok_titel": "Der Schulbus – Teil 2 (Ende)"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-10-notfall-alarm-schulbus-teil2.mp4",
-   "geplant_fuer": "2026-12-11 10:00",
-   "metricool_post": 462749680
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-10-notfall-alarm-schulbus-teil2",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Der Schulbus – Teil 2 (Schluss)",
+      "dauer": "77 s",
+      "was_neu": [
+        "v3 (Nils, Chat 10.12. abends): Kowalski sagt jetzt „Ben, steig in mein Auto! Der Busfahrer, der dich entführen wollte, fährt direkt auf dich zu!“ – mehr Kontext für Neueinsteiger",
+        "Bus weiter weg: beim Umdrehen ca. 26 m, kommt auf ~15 m ran und rollt noch, wenn Ben sich zu Kowalski zurückdreht; hält erst später gegenüber der Bäckerei",
+        "Aus v2: Erklär-Satz raus, Bäckerei schon bei 0:14, Ende direkt nach der Festnahme, Appell „Hättest du den Nachrichten vertraut? Kommentier und folg für die nächste Geschichte!“",
+        "Beste Qualität: 1080×1920, 2× Supersampling, 2-Pass x264 slow mit ~9 Mbit/s (88 MB, knapp unter der 95-MB-Grenze)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Testbilder Hook): Bus beim Dreh weit genug weg, beim Zurückdrehen außer Bild, aber hörbar; Fahrer sitzt im Bus",
+        "Durchgang 2 (final): Teil ab Bäckerei wie v1/v2; Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS), gesamt −16,4 LUFS, Spitze −1,1 dB; Ende 0,27 s nach dem letzten Wort",
+        "Metricool-Post (11.12. 10:00, TikTok + YouTube) auf diese Version umgestellt, neue Post-ID 462994737"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-10-notfall-alarm-schulbus-teil2.mp4",
+      "upload": {
+        "text": "Die Nachrichten kamen die ganze Zeit von… 😳 Das Ende vom Schulbus. Hättest du’s gewusst? 👇 #notfallalarm #story #schulbus #plottwist #werdirschreibt",
+        "youtube_titel": "Wer hat mir die ganze Zeit geschrieben? (Teil 2 – Ende) #shorts",
+        "tiktok_titel": "Der Schulbus – Teil 2 (Ende)"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-10-notfall-alarm-schulbus-teil2.mp4",
+      "geplant_fuer": "2026-12-11 10:00",
+      "metricool_post": 462994737
+    }
+  ]
 }

@@ -54,6 +54,8 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 - **Neue Dauerregel:** jedes neue Video endet mit Kommentar- + Folgen-Appell (FORMAT.md Regel 8–10).
 - Technik: Bus hatte kein Frontglas und offene Frontecken (war nur für Innen-/Fernansicht gebaut) → Windschutzscheibe, Eckwände, Zielanzeige „7 SCHULE“ ergänzt. Fahrer sitzt im Weltkoordinatensystem → bei fahrendem/lenkendem Bus über Bus-Position + Drehung mitführen. Kamera-Yaw nach dem neuen Hook um 2π verschoben (gleiches Bild, Drehung läuft stetig weiter). Nur 2 neue Stimmzeilen (85 Credits), t05 aus der alten Datei geschnitten.
 
+**Nils’ Feedback 10.12. ~20:15 → v3:** Hook-Satz braucht Kontext → „Der Busfahrer, der dich entführen wollte, fährt direkt auf dich zu!“ (statt nur „Der Bus …“). Bus nicht so nah vorbeirasen lassen: weiter weg, er rollt noch, wenn Ben sich zu Kowalski zurückdreht. **Rendern immer in bestmöglicher Qualität:** 1080×1920, ss=2, 2-Pass x264 `-preset slow -b:v 9000k -maxrate 14000k` (≈ 88 MB bei 77 s, unter 95 MB). Metricool-Post 11.12. 10:00 nach 18 Uhr per `updateScheduledPost` umgestellt (neue ID 462994737).
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|
