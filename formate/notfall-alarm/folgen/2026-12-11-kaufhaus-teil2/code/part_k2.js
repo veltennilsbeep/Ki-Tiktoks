@@ -620,7 +620,10 @@ const KA = [  // Lager + lift (Lager car coordinates)
  k(0.45,[12.5,EL-0.03,LZ0+2.62],0.03,-0.2,62),           // Ben rips the bag back
  k(LN.b01[0]+0.3,[12.5,EL,LZ0+2.62],0.0,-0.1,58),
  k(LN.r05[0]+1.0,[12.52,EL,LZ0+2.66],0.02,-0.06,54),
- k(LN.r05[1]-1.0,[12.52,EL,LZ0+2.75],0.0,-0.05,44),       // she comes closer, threatening
+ k(LN.r05[0]+4.4,[12.52,EL,LZ0+2.7],0.05,-0.1,54),
+ k(LN.r05[0]+5.4,[12.5,EL,LZ0+2.72],0.14,-0.6,58),        // looks down at the bag
+ k(LN.r05[0]+7.0,[12.5,EL,LZ0+2.74],0.12,-0.56,56),
+ k(LN.r05[1]-0.9,[12.52,EL,LZ0+2.75],0.0,-0.05,44),       // she comes closer, threatening
  k(EV.BELL+0.1,[12.7,EL,LZ0+2.75],-0.06,0.04,56),         // bell from the stairwell behind her
  k(LN.r06[1],[12.8,EL,LZ0+2.75],-0.08,0.06,58),
  k(EV.R5+0.25,[12.52,EL,LZ0+2.75],0.0,-0.3,62),           // Regel 5
@@ -633,13 +636,13 @@ const KA = [  // Lager + lift (Lager car coordinates)
  k(T_CLOSE+0.1,[6.35,EL,EZ+0.05],4.55,-0.04,62),           // turned round: Santa runs at the door
  k(T_GLOVE+0.3,[6.35,EL,EZ+0.05],4.71,-0.06,54),
  k(T_GLOVE+0.9,[6.35,EL,EZ+0.05],4.71,-0.02,60),
- k(LN.t05[0]+0.6,[6.3,EL,EZ+0.04],4.3,0.16,56),
- k(T_TELE+2,[6.3,EL,EZ+0.04],4.25,0.18,54),
+ k(LN.t05[0]+0.6,[6.3,EL,EZ+0.04],4.71,0.08,62),
+ k(T_TELE+2,[6.3,EL,EZ+0.04],4.71,0.08,62),
 ];
 const KB = [  // EG (world coordinates)
- k(T_TELE-2,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.3,0.16,56),
- k(T_TELE,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.3,0.16,56),
- k(LN.t05[1],[6.32+DELTA[0],E0,EZ+0.02+DELTA[2]],4.25,0.18,54),
+ k(T_TELE-2,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
+ k(T_TELE,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
+ k(LN.t05[1],[6.32+DELTA[0],E0,EZ+0.02+DELTA[2]],3.97,0.27,50),
  k(T_OPEN+0.6,[6.5+DELTA[0],E0,EZ+DELTA[2]],4.75,0.0,66),
  k(T_OPEN+1.3,[-11.4,E0,-6.6],5.0,0.0,70),                   // out into the dark EG, tree glittering
  k(LN.t06[0]+0.6,[-7.6,E0,-8.8],5.3,0.0,66),
@@ -696,7 +699,7 @@ const hbag = makeBag(); camera.add(hbag); hbag.scale.setScalar(0.55);
 const hgift = gift; camera.add(hgift);
 const lh = fpArm({phone:false, sleeve:'#2e4f7a'}); camera.add(lh); lh.scale.set(-1,1,1);
 UPD.push(t=>{ const yank = ease((t-0.15)/0.3); const hide = ease((t-(EV.ELEV+0.2))/0.4);
-  hbag.visible = t < EV.ELEV+0.7; hbag.position.set(0.16, -0.5 + 0.03*(1-yank) - 0.25*hide, -0.6 - 0.18*(1-yank)); hbag.rotation.set(0.1, R+0.3, 0.15*(1-yank));
+  hbag.visible = t < EV.ELEV+0.7; const look = win(t, LN.r05[0]+5.2, LN.r05[0]+7.4, 0.4); hbag.position.set(0.16-0.1*look, -0.5 + 0.03*(1-yank) - 0.25*hide + 0.12*look, -0.6 - 0.18*(1-yank)); hbag.rotation.set(0.1, R+0.3, 0.15*(1-yank));
   const push = win(t, T_PUSH-0.15, T_PUSH+0.6, 0.15);
   lh.visible = push>0.01; lh.position.set(0.1, -0.44 + push*0.3, -0.36 - push*0.1); lh.rotation.set(1.1, -0.2, -0.1);
   const gv = win(t, IN_WIN-0.6, DUR+1, 0.3); hgift.visible = gv>0.01 && !fp.visible; hgift.position.set(0.0, -0.62+0.12*gv, -0.42); hgift.rotation.set(0.35,0.1,0); });

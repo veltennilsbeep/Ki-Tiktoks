@@ -403,7 +403,7 @@ for (let z=-7;z<=7.01;z+=1.4) B(10,0.25,0.12,'#d8dde2',0,TOP+0.1,z);
   const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(sp,3)); const pts=new THREE.Points(g,new THREE.PointsMaterial({color:'#dfe8ff',size:2.2,sizeAttenuation:false})); pts.layers.set(1); world.add(pts); }
 // outer walls (all storeys)
 B(0.4,TOP+0.6,Z1-Z0,KC.wall,X0-0.2,TOP/2,(Z0+Z1)/2); B(0.4,TOP+0.6,Z1-Z0,KC.wall,X1+0.2,TOP/2,(Z0+Z1)/2);
-B(X1-X0,TOP+0.6,0.4,KC.wall,0,TOP/2,Z0-0.2); B(X1-X0,TOP+0.6,0.4,KC.wall,0,TOP/2,Z1+0.2);
+B(X1-X0,TOP+0.6,0.4,KC.wall,0,TOP/2,Z0-0.2); B(12.0-X0,TOP+0.6,0.4,KC.wall,(X0+12.0)/2,TOP/2,Z1+0.2); B(X1-13.0,TOP+0.6,0.4,KC.wall,(X1+13.0)/2,TOP/2,Z1+0.2); B(1.0,F2,0.4,KC.wall,12.5,F2/2,Z1+0.2); B(1.0,TOP+0.3-F2-2.2,0.4,KC.wall,12.5,F2+2.2+(TOP+0.3-F2-2.2)/2,Z1+0.2);
 // ceilings: light panels under each slab
 const ceilLamp = EM('#fff3d8',1.2);
 for (const y of [F1-0.52, F2-0.52, TOP-0.02]) for (let x=-14;x<=14;x+=4) for (let z=-12;z<=14;z+=4){
@@ -766,7 +766,8 @@ const K = [
  k(EV.R3+0.25,[8.65,EC2,12.0],2*R-0.05,-0.38,62),            // Regel 3
  k(EV.read_r3[1],[8.65,EC2,12.0],2*R-0.05,-0.36,62),
  k(DR+0.7,[10.8,E2,11.85],4.45,0.0,70),                      // up, to the doll wall
- k(DR+1.25,[12.3,E2,13.9],3.45,0.0,70),
+ k(DR+1.1,[12.2,E2,12.35],3.75,0.0,70),
+ k(DR+1.4,[12.25,E2,14.4],3.2,-0.05,70),
  k(DR+1.65,[12.5,E2,Z1+0.6],2*R-3.12,-0.15,72),                // through the staff door
  k(DR+2.05,[12.5,E2-0.25,ST0+0.4],2*R-3.14,-0.42,72),          // down the stairs
  k(DR+2.85,[12.5,EL+0.2,STEND-0.6],2*R-3.14,-0.3,72),

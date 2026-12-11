@@ -7,6 +7,6 @@ N=$(python3 -c "import math;print(math.ceil($DUR*$FPS))")
 rm -rf $FR; mkdir -p $FR
 STEP=$(( (N + NP - 1) / NP ))
 i=0; while [ $i -lt $NP ]; do F0=$((i*STEP)); F1=$(( (i+1)*STEP )); [ $F1 -gt $N ] && F1=$N
-  FPS=$FPS PAGE="$PG?ss=$SS" node seq2.mjs x $F0 $F1 $FR > /tmp/render_$i.log 2>&1 &
+  PORT=${PORT:-8765} FPS=$FPS PAGE="$PG?ss=$SS" node seq2.mjs x $F0 $F1 $FR > /tmp/render_${PORT:-8765}_$i.log 2>&1 &
   i=$((i+1)); done
-wait; cat /tmp/render_*.log | grep -v "^done" | head; ls $FR | wc -l
+wait; cat /tmp/render_${PORT:-8765}_*.log | grep -v "^done" | head; ls $FR | wc -l
