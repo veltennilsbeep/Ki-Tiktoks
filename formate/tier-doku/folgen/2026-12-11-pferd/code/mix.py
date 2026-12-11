@@ -52,6 +52,6 @@ F.append(f'[v]apad,atrim=0:{DUR}[vp]')
 F.append('[vp][duck]amix=inputs=2:normalize=0,alimiter=limit=0.89,loudnorm=I=-14:TP=-1.5[a]')
 open('mix_filter.txt', 'w').write(';'.join(F))
 cmd = ['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex_script', 'mix_filter.txt',
-       '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', str(DUR), OUT]
+       '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', str(DUR), '-movflags', '+faststart', OUT]
 subprocess.run(cmd, check=True)
 print('ok', len(shots), 'shots', len(beds), 'beds', 'dur', DUR)

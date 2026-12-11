@@ -50,11 +50,11 @@ export function buildWorld(scene) {
 
   // ================= Boden: Wiese, Felder, Wege =================
   const lawnTex = canvasTex(512, 512, (g, w, h) => { const n = 8; for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? '#93c874' : '#9cce7b'; g.fillRect(0, i * h / n, w, h / n + 1); } for (let i = 0; i < 900; i++) { g.fillStyle = 'rgba(70,120,50,0.14)'; g.fillRect(Math.random() * w, Math.random() * h, 3, 7); } }, [70, 70]);
-  add(scene, new THREE.PlaneGeometry(600, 600), mat('#ffffff', { map: lawnTex }), [0, -0.012, 0], [-PI / 2, 0, 0], 1, { cast: false, group: 'ground' });
+  add(scene, new THREE.PlaneGeometry(600, 600), mat('#ffffff', { map: lawnTex }), [0, -0.012, 0], [-PI / 2, 0, 0], 1, { cast: false, group: 'ground', noPass: true });
   const fieldTex = (a, b, n = 16) => canvasTex(256, 256, (g, w, h) => { for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? a : b; g.fillRect(i * w / n, 0, w / n + 1, h); } });
   const fields = [['#d9c46a', '#cdb75c'], ['#8fb860', '#86ae58'], ['#b98a5a', '#ad7f50'], ['#c8d76e', '#bccb62'], ['#9cc46c', '#92ba62']];
   const field = (x0, x1, z0, z1, k, rot = 0) => { const t = fieldTex(...fields[k % 5]); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(Math.max(1, Math.round((rot ? z1 - z0 : x1 - x0) / 10)), 1);
-    add(scene, new THREE.PlaneGeometry(x1 - x0, z1 - z0), mat('#ffffff', { map: t }), [(x0 + x1) / 2, -0.002, (z0 + z1) / 2], [-PI / 2, 0, rot], 1, { cast: false, group: 'field' + (k % 5) }); };
+    add(scene, new THREE.PlaneGeometry(x1 - x0, z1 - z0), mat('#ffffff', { map: t }), [(x0 + x1) / 2, -0.002, (z0 + z1) / 2], [-PI / 2, 0, rot], 1, { cast: false, group: 'field' + (k % 5), noPass: true }); };
   // Felder rund um den Hof (Lücken = Wiesenstreifen/Feldwege)
   [[-90, -34, -30, 22, 0], [-90, -34, -95, -34, 1], [-30, 4, -95, -58, 2], [8, 60, -95, -30, 3], [34, 90, -26, 22, 4], [60, 90, -95, -30, 0], [-90, -34, 60, 95, 2], [34, 90, 60, 95, 1], [-30, 30, 60, 95, 3]]
     .forEach(([x0, x1, z0, z1, k]) => field(x0, x1, z0, z1, k, (k % 2) * PI / 2));
@@ -63,13 +63,13 @@ export function buildWorld(scene) {
   // Hofplatz + Zufahrt + Feldweg
   add(scene, new THREE.PlaneGeometry(36, 16), gravelM(9, 4), [1, 0.012, 7.5], [-PI / 2, 0, 0], 1, { cast: false, group: 'yard' });
   add(scene, new THREE.PlaneGeometry(4.5, 14.5), gravelM(1, 4), [1, 0.03, 22.75], [-PI / 2, 0, 0], 1, { cast: false, group: 'yard2' });
-  add(scene, new THREE.PlaneGeometry(3.2, 70), gravelM(1, 20), [-30, 0.012, -40], [-PI / 2, 0, 0], 1, { cast: false, group: 'path' });
-  add(scene, new THREE.PlaneGeometry(64, 3.2), gravelM(20, 1), [2, 0.014, -28], [-PI / 2, 0, 0], 1, { cast: false, group: 'path2' });
+  add(scene, new THREE.PlaneGeometry(3.2, 70), gravelM(1, 20), [-30, 0.012, -40], [-PI / 2, 0, 0], 1, { cast: false, group: 'path', noPass: true });
+  add(scene, new THREE.PlaneGeometry(64, 3.2), gravelM(20, 1), [2, 0.014, -28], [-PI / 2, 0, 0], 1, { cast: false, group: 'path2', noPass: true });
   // Dorfstraße (z 30..36) mit Gehwegen, Querstraße x = 40
   const roadTex = canvasTex(512, 256, (g, w, h) => { g.fillStyle = '#7d7f86'; g.fillRect(0, 0, w, h); g.fillStyle = '#f2f0ea'; for (let x = 10; x < w; x += 128) g.fillRect(x, h / 2 - 5, 64, 10); }, [50, 1]);
-  add(scene, new THREE.PlaneGeometry(300, 6), mat('#ffffff', { map: roadTex }), [0, 0.04, 33], [-PI / 2, 0, 0], 1, { cast: false, group: 'road' });
+  add(scene, new THREE.PlaneGeometry(300, 6), mat('#ffffff', { map: roadTex }), [0, 0.04, 33], [-PI / 2, 0, 0], 1, { cast: false, group: 'road', noPass: true });
   const roadTexV = canvasTex(256, 512, (g, w, h) => { g.fillStyle = '#7d7f86'; g.fillRect(0, 0, w, h); g.fillStyle = '#f2f0ea'; for (let y = 10; y < h; y += 128) g.fillRect(w / 2 - 5, y, 10, 64); }, [1, 30]);
-  add(scene, new THREE.PlaneGeometry(6, 180), mat('#ffffff', { map: roadTexV }), [40, 0.06, -30], [-PI / 2, 0, 0], 1, { cast: false, group: 'roadV' });
+  add(scene, new THREE.PlaneGeometry(6, 180), mat('#ffffff', { map: roadTexV }), [40, 0.06, -30], [-PI / 2, 0, 0], 1, { cast: false, group: 'roadV', noPass: true });
   const walk = mat('#cfc8bc');
   for (const z of [29.2, 36.8]) addS(statics, boxB(300, 0.1, 1.6), walk, [0, 0, z], 0, 1, 'walk', NC);
 
