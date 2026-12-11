@@ -1,0 +1,11 @@
+import { chromium } from '/opt/npm-tools/node_modules/playwright/index.mjs';
+import { spawn } from 'child_process'; import fs from 'fs';
+const port = 8950 + Math.floor(Math.random() * 40);
+const server = spawn('python3', ['-m', 'http.server', String(port)], { stdio: 'ignore' }); await new Promise(r => setTimeout(r, 800));
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const page = await browser.newPage({ viewport: { width: 270, height: 480 } });
+page.on('pageerror', e => console.log('[err]', e.message));
+await page.goto(`http://localhost:${port}/look.html?ss=0.25`); await page.waitForFunction(() => window.__ready === true, null, { timeout: 120000 });
+const bl = await page.evaluate(() => window.BL.map(b => b.map(v => Math.round(v * 100) / 100)));
+fs.writeFileSync('pferd_blocks.js', '// generiert aus pferd.js (dumpblocks.mjs): Gebäude-Quader [x0,x1,y0,y1,z0,z1] für die Kamera-Kollision\nexport const BLOCKS = ' + JSON.stringify(bl) + ';\n');
+await browser.close(); server.kill(); console.log(bl.length);
