@@ -75,6 +75,7 @@ tick = norm(hp(S('mixkit_1117'), 250))  # ein einzelner, sauberer Klick (ganze A
 for i, t in enumerate(E['ticks']):
     put(tick, t, -6 + (2 if i > len(E['ticks']) - 5 else 0), pan=((i % 2) * 2 - 1) * 0.1)
 bed('mixkit_3081', 0, RL['push1'], -24, 0.3, 0.3)
+bed('mixkit_999', 0, RL['push1'] + 0.3, -13, 0.05, 0.2)   # Alarm läuft von Anfang an
 put(norm(S('riser')), RL['sel'] - 2.5, -12)
 put(norm(S('mixkit_2585')), RL['sel'], -6)
 put(norm(S('mixkit_2917')), RL['sel'], -6)
@@ -177,13 +178,13 @@ VO = 'audio/voiceover_level37.mp3'
 vo = np.zeros_like(mix)
 if os.path.exists(VO):
     seg = json.load(open('plan/vo_segments.json'))
-    def piece(a, b, tempo):
-        bb = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', VO, '-af', f'atempo={tempo}', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+    def piece(a, b, tempo, f=VO):
+        bb = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{a:.3f}', '-to', f'{b:.3f}', '-i', f, '-af', f'atempo={tempo}', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
         return np.frombuffer(bb, np.float32).reshape(-1, 2).copy()
     def place(y, t):
         i = int(t * SR); n = min(len(y), N - i)
         if n > 0: vo[i:i + n] += y[:n]
-    for g in seg['intro']: place(fade(piece(*g['src'], g['tempo']), 0.01, 0.03), g['at'])
+    for g in seg['intro']: y = fade(piece(*g['src'], g['tempo'], g.get('file', VO)), 0.005, 0.03); y = y * (0.12 / np.sqrt((y[np.abs(y).mean(1) > np.abs(y).mean(1).max() * 0.05] ** 2).mean())) * db(1.5); place(y, g['at'])
     # Geschichte: Stücke ohne Pausen hart aneinander (5 ms Blende), dann atempo
     raw = load(VO); parts = []
     for a, b in seg['story']['keep']:

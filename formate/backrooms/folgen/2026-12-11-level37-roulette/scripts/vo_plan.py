@@ -9,14 +9,13 @@ for ln in open('plan/words_raw2.txt', encoding='utf-8'):
     if len(p) == 3: W.append([p[0], float(p[1]), float(p[2])])
 iStory = 11  # erstes "Du"
 intro, story = W[:iStory], W[iStory:]
-# Intro: drei Stücke, jeweils schneller abgespielt und an feste Zeiten gelegt
-IA = [0.30, RL['sel'] + 0.02, RL['rise0'] + 0.05]
-groups = [intro[0:5], intro[5:7], intro[7:11]]
-segs, iw = [], []
-for g, at in zip(groups, IA):
-    a, b = g[0][1] - 0.03, g[-1][2] + 0.06
-    segs.append({'src': [a, b], 'at': at, 'tempo': TEMPO})
-    for w, s, e in g: iw.append({'w': w, 's': round(at + (s - a) / TEMPO, 3), 'e': round(at + (e - a) / TEMPO, 3)})
+# Intro: eigene energische Aufnahme (Clemens Hartmann, eleven_v4), unverändert ab 0,1 s
+INTRO_AT = 0.1
+IW = [('Welches', 0.16, 0.56), ('Backrooms-Level', 0.64, 1.36), ('musst', 1.44, 1.68), ('du', 1.76, 1.84), ('heute', 1.92, 2.16), ('überleben?!', 2.24, 2.92),
+      ('Du', 3.184, 3.2), ('landest', 3.28, 3.6), ('in', 3.64, 3.68), ('Level', 3.76, 4.0), ('siebenunddreißig!', 4.08, 5.12),
+      ('Mit', 5.344, 5.36), ('der', 5.44, 5.52), ('Entität:', 5.6, 6.4), ('der', 6.44, 6.48), ('Bademeister!', 6.64, 7.76)]
+segs = [{'src': [0, 7.68], 'at': INTRO_AT, 'tempo': 1.0, 'file': 'audio/intro_vo.mp3'}]
+iw = [{'w': w, 's': round(INTRO_AT + a, 3), 'e': round(INTRO_AT + b, 3)} for w, a, b in IW]
 # Geschichte: Pausen kürzen
 S0 = story[0][1] - 0.03; END = story[-1][2] + 0.25
 keep = []; cur = S0
@@ -33,7 +32,7 @@ for i in range(len(story) - 1):
         s = a[2] + min(0.04, tgt * 0.6); e = b[1] - (tgt - min(0.04, tgt * 0.6))
         if e > s: keep.append([cur, s]); cur = e
 keep.append([cur, END])
-STORY0 = RL['push1'] + 0.1
+STORY0 = RL['push1'] + 0.25
 def mapt(t):
     acc = 0.0
     for a, b in keep:

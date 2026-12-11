@@ -7,7 +7,9 @@ export async function preloadFonts() { await Promise.all(['40px Anton', '40px Mo
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const sm = (x) => { x = cl(x); return x * x * (3 - 2 * x); };
 const pop = (u) => u < 0 ? 0 : 1 - 0.45 * Math.exp(-9 * u) * Math.cos(24 * u);
-const popSoft = (u) => u < 0 ? 0 : 1 + 0.12 * Math.exp(-14 * u) * Math.cos(20 * u) - 0.12 * Math.exp(-14 * u);
+// Untertitel-Pop nach Nils' Vorgabe: Start ~84 %, kaum Überschwinger, weich einblenden
+const popSoft = (u) => u < 0 ? 0 : 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * u);
+const capA = (u) => Math.min(1, Math.max(0, u / 0.07));
 const RED = '#ff3b30', YEL = '#ffd23f';
 
 function rr(c, x, y, w, h, r) { c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); }
@@ -47,13 +49,15 @@ export function drawOverlay(c, W, H, t, st, cam) {
       c.beginPath(); c.moveTo(px - 13 * s, bot + 14 * s); c.lineTo(px + 13 * s, bot + 14 * s); c.lineTo(px, bot - 8 * s); c.closePath(); c.fill(); c.restore();
     }
     // Texte: Frage → Level → Entität
-    const iq = INTRO.slice(0, 5), tq1 = RL.sel - 0.05;
-    if (iq.length && t >= iq[0].s && t < tq1) { let i = 0; for (let k = 0; k < iq.length; k++) if (t >= iq[k].s) i = k; const u = t - iq[i].s;
-      word(c, W, iq[i].w.replace('?', '?').toUpperCase(), i === 4 ? YEL : '#fff', H * 0.74, 64 * s, popSoft(u)); }
-    if (t >= RL.sel && t < (INTRO[7] ? INTRO[7].s : RL.rise0)) word(c, W, 'LEVEL 37', YEL, H * 0.74, 84 * s, pop(t - RL.sel));
-    if (t >= Math.min(RL.rise0, INTRO[7] ? INTRO[7].s : 99) && t < RL.push0 + 0.25) {
-      const tD = INTRO[7] ? INTRO[7].s : RL.rise0, tB = INTRO[9] ? INTRO[9].s : RL.rise0 + 0.75; const u1 = t - tD, u2 = t - tB; const fo = 1 - sm((t - RL.push0) / 0.25);
-      c.save(); c.globalAlpha = fo; word(c, W, 'DIE ENTITÄT:', '#fff', H * 0.315, 40 * s, popSoft(u1)); if (u2 > 0) word(c, W, 'DER BADEMEISTER', RED, H * 0.375, 62 * s, pop(u2)); c.restore();
+    const fi = (w, n = 1) => { let k = 0; for (const x of INTRO) if (x.w.replace(/[.,:?!]/g, '') === w && ++k === n) return x.s; return 99; };
+    const tDu = fi('Du'), tLv = fi('Level'), tMit = fi('Mit'), tDer = fi('der', 2);
+    const iq = INTRO.filter(x => x.s < tDu);
+    if (iq.length && t >= iq[0].s && t < tLv) { let i = 0; for (let k = 0; k < INTRO.length; k++) if (INTRO[k].s < tLv && t >= INTRO[k].s) i = k; const x = INTRO[i], u = t - x.s;
+      c.save(); c.globalAlpha = capA(u); word(c, W, x.w.replace('?!', '?').replace('!', '').toUpperCase(), /überleben|Backrooms/.test(x.w) ? YEL : '#fff', H * 0.74, 64 * s, popSoft(u)); c.restore(); }
+    if (t >= tLv && t < tMit) word(c, W, 'LEVEL 37', YEL, H * 0.74, 84 * s, pop(t - tLv));
+    if (t >= tMit && t < RL.push0 + 0.25) {
+      const u1 = t - tMit, u2 = t - tDer; const fo = 1 - sm((t - RL.push0) / 0.25);
+      c.save(); c.globalAlpha = fo * capA(u1); word(c, W, 'DIE ENTITÄT:', '#fff', H * 0.315, 40 * s, popSoft(u1)); c.restore(); if (u2 > 0) { c.save(); c.globalAlpha = fo; word(c, W, 'DER BADEMEISTER', RED, H * 0.375, 62 * s, pop(u2)); c.restore(); }
     }
   }
   // Blitze
@@ -90,7 +94,7 @@ export function drawOverlay(c, W, H, t, st, cam) {
 
   // ---------- Untertitel: ein Wort, dezenter Pop ----------
   const capY = (t >= n0 && t < n1) ? H * 0.8 : t >= EV.q ? H * 0.6 : H * 0.72;
-  for (const w of CAPS) if (t >= w.s && t < w.e) { word(c, W, w.t, w.c, capY, 66 * s, popSoft(t - w.s)); break; }
+  for (const w of CAPS) if (t >= w.s && t < w.e) { c.save(); c.globalAlpha = capA(t - w.s); word(c, W, w.t, w.c, capY, 66 * s, popSoft(t - w.s)); c.restore(); break; }
 
   // ---------- Frage ----------
   if (t >= EV.q) {
