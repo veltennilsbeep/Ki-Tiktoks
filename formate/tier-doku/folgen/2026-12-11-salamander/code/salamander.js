@@ -95,8 +95,9 @@ export function buildWorld(scene) {
   // Gärten (Süden): Zäune, Schuppen, Bäume, Trampolin, Beete
   const fenceM = snowy(mat('#c99a63'), '#efe9df');
   for (let k = -5; k <= 5; k++) { const cx = k * 14;
-    for (let z = -5; z > -24.6; z -= 0.3) addS(statics, boxB(0.06, 1.2, 0.1), fenceM, [cx + 7, GY, z], 0, 1, 'fence');
-    for (let x = cx - 6.9; x < cx + 7; x += 0.3) addS(statics, boxB(0.1, 1.2, 0.06), fenceM, [x, GY, -24.8], 0, 1, 'fenceB');
+    // Sichtschutz-Zaun aus breiten Feldern (feine Latten flimmern durchs Fenster)
+    for (let z = -5.9; z > -24.6; z -= 1.9) { addS(statics, boxB(0.06, 1.25, 1.84), fenceM, [cx + 7, GY, z], 0, 1, 'fence'); addS(statics, boxB(0.1, 1.35, 0.1), mat('#a77a4c'), [cx + 7, GY, z + 0.95], 0, 1, 'fenceP'); }
+    for (let x = cx - 6.05; x < cx + 7; x += 1.9) { addS(statics, boxB(1.84, 1.25, 0.06), fenceM, [x, GY, -24.8], 0, 1, 'fenceB'); addS(statics, boxB(0.1, 1.35, 0.1), mat('#a77a4c'), [x + 0.95, GY, -24.8], 0, 1, 'fenceP'); }
     const v = (k + 10) % 3;
     addS(statics, boxB(2.2, 2.0, 1.8), mat(['#a9b8c6', '#d8e8cf', '#e9c4c8'][v]), [cx + 4.5, GY, -22], 0, 1, 'shed' + v); addS(statics, prism(2.5, 0.7, 2.1), roofMs[1], [cx + 4.5, GY + 2.0, -22], [0, PI / 2, 0], 1, 'shedR'); BLOCKS.push([cx + 3.4, cx + 5.6, 0, GY + 2.8, -22.9, -21.1]);
     tree(cx - 4, -18, 1.6, k + 10, 3.0); tree(cx + 2, -12.5, 1.3, k + 11, 2.6);
@@ -217,7 +218,7 @@ export function buildWorld(scene) {
     O.lThermBar = add(O.lTherm, boxB(0.025, 1, 0.022), mat('#ff4b4b'), [0, -0.17, 0.004], 0, [1, 0.15, 1], { group: 'lThermB', cast: false });
     // Transportbox (Einzug): durchsichtig wirkende Kunststoffbox als Rahmen + grüner Deckel, Moos innen
     const B = group(scene, [T.x - 0.25, FY + T.h, T.z]); O.tbox = B;
-    const bw = 0.3, bd = 0.2, bh = 0.14, frame = mat('#cfe3ef');
+    const bw = 0.3, bd = 0.2, bh = 0.075, frame = mat('#cfe3ef');
     add(B, boxB(bw, 0.01, bd), frame, [0, 0.002, 0], 0, 1, { group: 'tbox' });
     for (const s of [-1, 1]) { add(B, boxB(bw, bh, 0.01), frame, [0, 0.002, s * (bd / 2 - 0.005)], 0, 1, { group: 'tbox' }); add(B, boxB(0.01, bh, bd - 0.02), frame, [s * (bw / 2 - 0.005), 0.002, 0], 0, 1, { group: 'tbox' }); }
     for (let i = 0; i < 5; i++) add(B, new THREE.SphereGeometry(0.04, 10, 8), mat('#6aa85e'), [-0.11 + i * 0.055, 0.02, (i % 2 ? 0.04 : -0.04)], 0, [1, 0.5, 1], { group: 'tboxM', cast: false });

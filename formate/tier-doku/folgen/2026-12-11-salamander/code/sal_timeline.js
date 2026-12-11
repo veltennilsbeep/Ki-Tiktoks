@@ -22,8 +22,8 @@ const K = (t, x, y, z, o = {}) => ({ t, x, y, z, ...o });
 const A0 = [
   // Einzug: in der Transportbox, krabbelt raus auf den Couchtisch
   K(0, 0.3, TY + 0.012, -1.8, { rot: PI / 2 }), K(0.7, 0.3, TY + 0.012, -1.8, { rot: PI / 2, look: 0.2 }),
-  K(1.3, 0.47, TY + 0.155, -1.8, { rot: PI / 2, walk: 0.8 }), K(2.12, 0.64, TY + 0.002, -1.8, { rot: PI / 2, walk: 0.8 }),
-  K(2.6, 0.66, TY + 0.002, -1.82, { rot: PI / 2 + 0.2, look: 0.2 }), K(7.0, 0.66, TY + 0.002, -1.82, { rot: PI / 2 + 0.3, look: -0.2 }),
+  K(1.25, 0.5, TY + 0.09, -1.8, { rot: PI / 2, walk: 0.8 }), K(1.6, 0.6, TY + 0.06, -1.8, { rot: PI / 2, walk: 0.8 }), K(2.12, 0.7, TY + 0.002, -1.8, { rot: PI / 2, walk: 0.8 }),
+  K(2.6, 0.72, TY + 0.002, -1.82, { rot: PI / 2 + 0.2, look: 0.2 }), K(7.0, 0.72, TY + 0.002, -1.82, { rot: PI / 2 + 0.3, look: -0.2 }),
   // Keller: sitzt im neuen Terrarium (Glasboden)
   K(17.415, TCX - 0.05, TF, TCZ, { tp: true, rot: 0.5 }), K(24.13, TCX + 0.05, TF, TCZ + 0.02, { rot: 0.9, walk: 0.25 }),
   // Bodengrund: rausgenommen, kommt danach zurück

@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-11",
- "stand": "18:14 – Upload",
+ "stand": "20:55 – Tier-Doku: Pferd gestoppt, Salamander fertig",
  "zusammenfassung": "Volltreffer: „14 Tage bis sie kommt“ Folge 1 hat auf TikTok 455.505 Views, 11.349 Likes und 5.287 Shares in 20 h – mit Abstand das größte Video aller Kanäle, F2 liegt schon bei 41k. Tier Architekt hat zwei neue Hits: Katze 26,9k auf YouTube und Hund 3,8k auf TikTok (sonst ~100). Notfall-Alarm Schulbus Teil 1 solide mit 3,8k, aber wenig Kommentare. Ronblox (pausiert): Zauberschule/Krimi nur 236/280. Problem: Notfall-Lauf „Studio 2e“ hat keine Connectoren – Kaufhaus Teil 1+2 entsteht heute nicht automatisch.",
  "kanaele": [
   {
@@ -168,6 +168,37 @@
     "youtube_titel": "14 Tage bis sie kommt – Tag 3 #shorts"
    },
    "vorschau": "vorschau/2026-12-11-14tage-daniel-folge3.mp4"
+  },
+  {
+   "id": "2026-12-11-tier-doku-salamander",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-11-salamander",
+   "titel": "Dein Salamander braucht KEINE Wärmelampe",
+   "dauer": "62 s",
+   "was_neu": [
+    "Ersatz fürs Pferd (Nils, 11.12. abends): Zuschauerwunsch Feuersalamander, kleines Tier, alles im Terrarium",
+    "Erstes Video mit Abfrage am Ende: Split-Screen links Axolotl (türkis), rechts Leopardgecko (orange), „Welches Tier soll als nächstes einziehen? … Schreib es in die Kommentare!“, danach „Folg mir für mehr glitschige Bewohner!“",
+    "Neue Welt: Einfamilienhaus in Siedlung – Wohnzimmer (Einzug aus der Transportbox, Wärmelampe rot durchgestrichen) und Keller mit Kellerfenster/Lichtschacht; Außen-Totale im Sommer und im Schnee",
+    "6 Bauten: Kellerterrarium, Waldboden (Erde, Laub, Moos), Versteck-Ecke (Rinde, Stein, Wurzelhöhle), Badestelle (flach statt tief), Futterzucht (Würmer + Asseln), Winterquartier (Box mit Moos im Kühlschrank)",
+    "62 s, Kamera bei allem im Terrarium innen, Glas nur als Kanten + Glanzstreifen"
+   ],
+   "pruefung": [
+    "Durchgang 1 (5 Kontaktblätter Standbilder, 1 Bild/s): Kameras in Wurzelhöhle/zu nah an Stein, Schüssel, Futterkiste → Übersichts-Kameras im Terrarium; Rinde war falsch herum (Wand statt Dach); Stein lag mitten im Bild → nach hinten; Salamander saß beim Wurm unter der Rinde → umgesetzt; Winterbox stand neben dem Tisch in der Luft → auf den Kühlschrank; Box-Deckel verdeckte den Salamander → offen; Kellerwände zeichneten Konturen durch den Rasen → Boden wieder im Kontur-Pass; Haus hatte 4 Fensterreihen → 2",
+    "Durchgang 2 (final 1080×1920 ss2): Kontaktblatt ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge; Lattenzaun flimmerte durchs Wohnzimmerfenster (Flacker-Check 3346 Treffer in Sek. 2) → Sichtschutz-Felder, nachgerendert (134); Salamander krabbelte durch die Wand der Transportbox → niedrigere Box, nachgerendert. Ehrlich: Salamander-Modell ist einfach (Kette aus Kugeln), Einzug-Box wirkt etwas leer",
+    "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme, nur Plopp-SFX, Video endet 0,27 s nach „Bewohner!“; 41 MB"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-11-tier-doku-salamander.mp4",
+   "upload": {
+    "text": "Dein Salamander braucht KEINE Wärmelampe 🦎 Er ist ein Lurch – wir bauen ihm ein kühles Kellerterrarium mit Waldboden, Versteck, Badestelle & Winterquartier. Welches Tier als nächstes: Axolotl oder Leopardgecko? 👇 #tierarchitekt #salamander #feuersalamander #terrarium #haustiere #animation #shorts",
+    "youtube_titel": "Dein Salamander braucht KEINE Wärmelampe 🦎",
+    "tiktok_titel": "Dein Salamander braucht KEINE Wärmelampe 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-tier-doku-salamander.mp4",
+    "hinweis": "Ersatz für das gestoppte Pferd (Slot 12.12. 10:00). Einplanen nur nach Nils' Okay im Chat (nach 18 Uhr fertig geworden)."
+   },
+   "version": "v1",
+   "abfrage": "Axolotl vs. Leopardgecko"
   },
   {
    "id": "2026-12-11-tier-doku-pferd",
