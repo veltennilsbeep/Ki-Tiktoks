@@ -1,0 +1,15 @@
+<!doctype html><html><body style="margin:0;background:#9fd">
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<canvas id=c width=2048 height=1024></canvas>
+<script type="module">
+import { drawDu, drawBM } from '../src/chars.js';
+const c=document.getElementById('c').getContext('2d');c.fillStyle='#bfe';c.fillRect(0,0,2048,1024);
+const st=[['front',{expr:'neutral'}],['side',{dir:1,walk:1,phase:0.8}],['back',{}],['front',{expr:'panic',arms:'freeze',t:0.3}]];
+const tmp=document.createElement('canvas');tmp.width=512;tmp.height=1024;const t=tmp.getContext('2d');
+st.forEach(([v,s],i)=>{drawDu(t,{view:v,t:0,...s});c.drawImage(tmp,i*512*0.5,0,256,512);});
+const bm=[['front',{}],['side',{dir:-1,walk:1,phase:1.2}],['side',{dir:-1,lean:0.9,whistle:1}],['front',{whistle:1}]];
+bm.forEach(([v,s],i)=>{drawBM(t,{view:v,t:0.2,...s});c.drawImage(tmp,1024+i*256,0,256,512);});
+['confused','scared','worried','neutral'].forEach((e,i)=>{drawDu(t,{view:i==3?'side':'front',expr:e,t:0.2,dir:1});c.drawImage(tmp,0,0,512,512,i*256,512,256,256);});
+drawBM(t,{view:'front',t:0.2});c.drawImage(tmp,128,40,256,320,1024,512,400,500);
+window.READY=1;
+</script></body></html>
