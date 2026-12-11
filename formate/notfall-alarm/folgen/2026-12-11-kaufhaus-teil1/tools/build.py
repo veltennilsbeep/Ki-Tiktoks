@@ -39,8 +39,7 @@ L=[ # key, who, text (alignment), subtitle html (None = message read), gap befor
  ('R4',None,None,None,0.2),
  ('r4','read','Gib ihr nichts. Sie hat die Kette in deine Tüte gesteckt.',None,0.38),
  ('CARD',None,None,None,0.5),
- ('end1','read','Wem vertraust du? A: Frau Roth. B: Der Nachricht.',None,0.35),
- ('cta1','me','Schreib A oder B in die Kommentare. Und folg mir, damit du Teil 2 nicht verpasst.','Schreib <b>A</b> oder <b>B</b> in die <b>Kommentare.</b> Und <b>folg</b> mir, damit du Teil 2 nicht verpasst.',0.2),
+ ('fin1','me','Vertraust du Frau Roth oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!','Vertraust du <b>Frau Roth</b> oder der <b>Nachricht?</b> Schreib es in die <b>Kommentare</b> und <b>folge</b> für den nächsten Teil!',0.35),
 ]
 TEMPO={}
 t=0.0; out={'lines':[],'events':{},'vo':{}}

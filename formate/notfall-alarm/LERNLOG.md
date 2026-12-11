@@ -56,6 +56,12 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 
 **Nils’ Feedback 10.12. ~20:15 → v3:** Hook-Satz braucht Kontext → „Der Busfahrer, der dich entführen wollte, fährt direkt auf dich zu!“ (statt nur „Der Bus …“). Bus nicht so nah vorbeirasen lassen: weiter weg, er rollt noch, wenn Ben sich zu Kowalski zurückdreht. **Rendern immer in bestmöglicher Qualität:** 1080×1920, ss=2, 2-Pass x264 `-preset slow -b:v 9000k -maxrate 14000k` (≈ 88 MB bei 77 s, unter 95 MB). Metricool-Post 11.12. 10:00 nach 18 Uhr per `updateScheduledPost` umgestellt (neue ID 462994737).
 
+**Nils’ Feedback 11.12. ~11:00 (Chat) → Kaufhaus Teil 1 + 2 v2:**
+- **Stimme Ben zu monoton** (vorher energischer, mehr Ausdruck). Für diese zwei Videos bleibt sie (Credits sparen), ab dem nächsten Video wieder mit mehr Energie → Regie-Tags, siehe PRODUKTION.md „Stimmen“. Gleiche Voice-ID + Modell wie vorher; Tonhöhen-Spanne gemessen nicht kleiner – also Take/Text.
+- **Teil 1:** Tüte stand im Lager plötzlich auf einem Karton, obwohl Ben sie trägt → jetzt hält Ben die Tüte mit der linken Hand hoch ins Bild, die rechte greift hinein (Seidenpapier zur Seite), zieht das Etui heraus, hält es auf der Handfläche, Nahaufnahme mit Preisschild, beim Umdrehen zu Roth sinken beide Hände. Technik: Tüte + Etui als Kinder der Kamera (Kameraraum), Hand-Pfad mit Keyframes, Etui sitzt auf der Handfläche; Kamera dabei ohne Zoom (fov ~56–58), sonst wirken Hand-Objekte riesig.
+- **Teil 2:** Spiegelung im Schaufenster sah nicht gut aus → Ben schaut nach links durch den Vorhangspalt und sieht Weihnachtsmann + Roth direkt (beide in den Sichtkegel des Spalts gestellt, Roth x 5,6 / Santa x 6,5, Blick-Yaw 2π+2,33). Spiegel-Fokus aus.
+- **Ende viel zu lang** (4 Sätze) → nur noch „Vertraust du X oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“ (1 Zeile, 52–56 Credits). Teil 1 jetzt 71 s, Teil 2 76 s. Dauerregel in FORMAT.md 8, 11, 12.
+
 ## Zahlen (Kanal Frutiger Professor, Brand 8578997)
 | Datum | Titel | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|

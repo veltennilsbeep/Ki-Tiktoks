@@ -66,8 +66,7 @@ Uhrzeit im Bild: 16:28.
 | t02 | Ben (Gedanke) | Die wollen Geld von Papa. Für mich. | **Konklusion Teil 1** |
 | w02 | Wirtin | Da bist du ja! Ich hab deinen Skilehrer gerufen, der bringt dich runter. | Wirtin findet Ben hinterm Regal, hält ihn freundlich an der Schulter, „Toni“ dreht sich um |
 | R4 | Nachricht | Regel 4: Geh NICHT mit ihr. Notausgang hinten links, da steht ein Schneemobil. | Handy |
-| end1 | Karte (Ben liest) | Wem vertraust du? A: Der Wirtin. B: Der Nachricht. | Karte |
-| cta1 | Ben | Schreib A oder B in die Kommentare. Und folg mir, damit du Teil 2 nicht verpasst. | Karte bleibt, Ende 0,3 s nach dem letzten Wort, unten „DIE GONDEL · TEIL 1“ |
+| fin1 | Ben | Vertraust du der Wirtin oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil! | Karte „WEM VERTRAUST DU?“ A Wirtin / B Nachricht, Ende 0,3 s nach dem letzten Wort, unten „DIE GONDEL · TEIL 1“ (Nils 11.12.: Ende nur noch EIN kurzer Satz) |
 
 Sprechende Namen: „Toni“, Wirtin, Durchsage (+ Ben). Ben gezwungen: Toni hält die Gondeltür auf, die Wirtin stellt sich in den Weg, die Wirtin hat „Toni“ gerufen.
 

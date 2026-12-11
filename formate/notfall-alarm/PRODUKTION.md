@@ -13,7 +13,7 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 3. **Atmo-Schicht** leise unter allem: Raumton (−28 dB) + Uhr-Ticken (−32 dB), geloopt, bis der Ort wechselt.
 4. **Handlungs-SFX** nur, wo etwas passiert (Mixkit): Schritte, Schlüssel, Tür, Telefon, Atmen beim Rennen, Herzschlag + Spannungs-Hit beim Twist (−14 / −18 dB). Nie mit ElevenLabs.
 5. **Stimmen** (ElevenLabs, eleven_v4, je Zeile 1 Generierung, Wort-Zeitstempel aus der Antwort mitschreiben):
-   - Hauptfigur Ben = Daniel (Conversational & Podcast), relativ hoch.
+   - Hauptfigur Ben = Daniel (Conversational & Podcast), relativ hoch. **Nils 11.12.: Ben klang im Kaufhaus (T1+T2) monoton, in den Videos davor energischer und mit mehr Ausdruck.** Gleiche Stimme (FAwEESG8rjGW6mPw37Ds) und gleiches Modell (eleven_v4) wie vorher – gemessen war die Tonhöhen-Schwankung nicht kleiner, es liegt also an den Takes/den Texten. Ab jetzt: Ben-Zeilen mit Regie-Tags generieren (eleven_v4 versteht sie): Gedanken `[aufgeregt]`/`[gehetzt]`/`[flüsternd, angespannt]`, beim Rennen `[außer Atem]`, Entdeckungen `[schockiert]`; Nachrichten nicht neutral vorlesen, sondern `[hastig]`. Satzzeichen mit Energie (! statt .), kurze Sätze. Pro Video eine Ben-Zeile vorab mit dem Rest vergleichen (Lautstärke-/Tonhöhen-Spanne), bevor alle Zeilen generiert werden.
    - Gegenspielerin = Lola Young (tiefer, unheimlich ruhig); Mädchen = Lotte; „gute“ Ärztin = Marlena Lark (atempo 1.1).
    - **Innerer Monolog UND jede eingehende Nachricht** liest Ben mit derselben Monolog-Stimme vor, komplett (nur kürzen, wenn sehr lang). Nur −3 dB leiser, **kein Filter, kein Hall** (CLAUDE.md: Stimme nie dumpf filtern).
    - Jede Stimmzeile `loudnorm I=-16:TP=-2`, Ende `loudnorm I=-14:TP=-1.5`.
@@ -33,8 +33,7 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
 
 ## Ende
-**Seit 10.12. (Nils):** Nach der A/B-Frage immer ein kurzer Appell „kommentieren + folgen“ (Ben, laut, Untertitel), siehe FORMAT.md Regel 8. Letzter Teil einer Geschichte: Auflösung in 1 Satz, dann Appell, dann Schluss.
-Notification-Karte im Stil der Regel-Karten: „UNBEKANNTE NUMMER · WEM VERTRAUST DU?“, Option A / Option B, „Schreib A oder B in die Kommentare“. Ben liest die Frage vor, Video endet 0,3 s nach dem letzten Wort.
+**Seit 11.12. (Nils): nur noch EIN kurzer Satz** – „Vertraust du <X> oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“ (Ben, Stimmzeile `fin`, `who='me'`, Untertitel Wort für Wort). Kein Vorlesen der Optionen, kein extra Appell-Satz. Notification-Karte „UNBEKANNTE NUMMER · WEM VERTRAUST DU?“ mit A/B bleibt als Bild. Video endet 0,3 s nach dem letzten Wort.
 
 ## Ablauf Technik
 - Assets aus ElevenLabs/Mixkit per Downloader (`downloads/auftraege/*.json`, siehe CLAUDE.md), ElevenLabs-Links sofort beauftragen.

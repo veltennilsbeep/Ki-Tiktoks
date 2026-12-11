@@ -42,8 +42,7 @@ L=[ # key, who, text (alignment), subtitle html (None = message read), gap befor
  ('R7',None,None,None,0.25),
  ('r7','read','Glaub ihm nicht. Der Ausweis ist aus der Spielzeugabteilung.',None,0.38),
  ('CARD',None,None,None,0.5),
- ('end2','read','Wem vertraust du? A: Dem Weihnachtsmann. B: Der Nachricht.',None,0.35),
- ('cta2','me','A oder B? Ab in die Kommentare. Und folg mir für das große Finale in Teil 3.','<b>A</b> oder <b>B?</b> Ab in die <b>Kommentare.</b> Und <b>folg</b> mir für das große <i>Finale</i> in Teil 3.',0.2),
+ ('fin2','me','Vertraust du dem Weihnachtsmann oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!','Vertraust du dem <b>Weihnachtsmann</b> oder der <b>Nachricht?</b> Schreib es in die <b>Kommentare</b> und <b>folge</b> für den nächsten Teil!',0.35),
 ]
 TEMPO={}
 t=0.0; out={'lines':[],'events':{},'vo':{}}

@@ -309,8 +309,8 @@ function makeBag(){ const g=new THREE.Group(); const bm=new THREE.MeshStandardMa
   for (const q of [-1,1]){ const h=mesh(new THREE.TorusGeometry(0.06,0.008,6,16,R),'#1b1b22'); h.position.set(0,0.36,q*0.04); g.add(h); }
   const tissue=mesh(new THREE.ConeGeometry(0.09,0.12,6),'#f2efe8'); tissue.position.set(0.05,0.39,0); g.add(tissue); g.userData.tissue=tissue; return g; }
 const bag = makeBag(); world.add(bag);          // hand-over at the counter
-const bag2 = makeBag(); world.add(bag2); bag2.position.set(KNEEL[0]-0.02,LF+0.55,KNEEL[2]+0.6); bag2.rotation.y=R+0.1;
-const etui = new THREE.Group(); world.add(etui);
+const bag2 = makeBag();   // carried by Ben, held up in the Lager (camera space)
+const etui = new THREE.Group();   // camera space, taken out of the bag by the right hand
 { const base=RBX(0.2,0.05,0.16,0.012,'#1f2a5a',0,0.025,0,{roughness:0.95},etui); const inner=B(0.18,0.006,0.14,'#f2ede2',0,0.052,0,{},etui);
   const lidP=new THREE.Group(); lidP.position.set(0,0.05,0.08); etui.add(lidP); const lid=RBX(0.2,0.035,0.16,0.012,'#1f2a5a',0,0.018,-0.08,{roughness:0.95},lidP); const lidIn=B(0.18,0.005,0.14,'#f2ede2',0,0.0,-0.08,{},lidP);
   etui.userData.lid=lidP;
@@ -555,6 +555,7 @@ const IN_WIN = EV.CURT+2.4;                         // Ben stands in the window
 const T_SANTA_IN = LN.w03[0]+0.3;                   // Santa steps through the curtain
 const T_BEARD = LN.w03[0]+1.2, T_ID = LN.w03[0]+2.0;
 const WINPOS = [9.2, WFL, Z0+1.25];
+const YGAP = 2*Math.PI + 2.33;                    // from WINPOS through the curtain gap to Roth + Santa
 
 // lift doors + display
 UPD.push(t=>{ const closeL = ease((t-T_CLOSE)/0.7); const openG = ease((t-T_OPEN)/0.55);
@@ -571,8 +572,8 @@ UPD.push(t=>{ const closeL = ease((t-T_CLOSE)/0.7); const openG = ease((t-T_OPEN
 // Roth: in the Lager in front of Ben (hook), shouts over her shoulder, stays behind; later behind the curtain with Santa
 const ROTH_L=[12.45,LF,LZ0+1.6];
 walkerY(roth, [[0,12.45,LF,LZ0+1.55],[0.5,...ROTH_L],[LN.r05[0]+2.5,12.45,LF,LZ0+1.7],[LN.r05[1],12.45,LF,LZ0+1.75],[EV.ELEV+0.6,12.3,LF,LZ0+1.9],[EV.ELEV+2.6,10.6,LF,LZ0+3.4],[EV.ELEV+3.4,10.0,LF,LZ0+3.9],
-  [T_TELE,10.0,LF,LZ0+3.9],[T_TELE+0.1,6.4,0,-9.4],[LN.w02[0]-0.9,6.0,0,-9.4],[LN.w02[0]-0.2,6.55,0,-10.1],[DUR+1,6.55,0,-10.1]],
-  {face:t=> (t>LN.r06[0]-0.3 && t<LN.r06[1]+0.1) ? [12.5, LZ0-2] : (t>T_TELE ? (t<LN.k02[0]+1.5 ? [7.35,-10.25] : [8.0,-12]) : [camera.position.x,camera.position.z]), rate:7.5});
+  [T_TELE,10.0,LF,LZ0+3.9],[T_TELE+0.1,6.4,0,-9.4],[LN.w02[0]-0.9,5.4,0,-9.4],[LN.w02[0]-0.2,5.6,0,-10.1],[DUR+1,5.6,0,-10.1]],
+  {face:t=> (t>LN.r06[0]-0.3 && t<LN.r06[1]+0.1) ? [12.5, LZ0-2] : (t>T_TELE ? (t<LN.k02[0]+1.5 ? [6.5,-10.25] : [8.0,-12]) : [camera.position.x,camera.position.z]), rate:7.5});
 UPD.push(t=>{ const grab = 1-ease((t-0.45)/0.3), sh = win(t, LN.r06[0]-0.2, LN.r06[1]+0.2, 0.2), point = win(t, LN.r05[0]+0.5, LN.r05[1], 0.4);
   if ((roth.__amt||0)<0.3){ roth.arms[0].up.rotation.set(-1.3*grab-0.9*point, 0, -0.1); roth.arms[0].lo.rotation.set(-0.2*grab-0.3*point,0,0);
     roth.arms[1].up.rotation.set(-1.1+0.4*sh, 0, 0.12+0.5*sh); roth.arms[1].lo.rotation.set(-0.25,0,0); }
@@ -584,8 +585,8 @@ UPD.push(t=>{ const grab = 1-ease((t-0.45)/0.3), sh = win(t, LN.r06[0]-0.2, LN.r
 const SL0=[12.5,LF,LZ0-1.2];
 UPD.push(t=>{ santa.g.visible = t > EV.BELL-0.3; });
 walkerY(santa, [[0,12.5,LF+2,LZ0-4],[LN.r06[0]-0.1,12.5,LF+2,LZ0-4],[LN.r06[1]+0.4,...SL0],[EV.ELEV+0.5,12.4,LF,LZ0+0.2],[EV.ELEV+1.6,10.6,LF,LZ0+2.6],[T_GLOVE,LC[0]+1.75,LF,EZ+0.1],[T_GLOVE+0.6,LC[0]+1.78,LF,EZ+0.12],[T_TELE,LC[0]+1.78,LF,EZ+0.12],
-  [T_TELE+0.1,10.0,0,-6.0],[LN.w02[0]-1.6,10.0,0,-6.0],[LN.w02[0]-0.2,7.35,0,-10.25],[EV.TURN+0.2,7.35,0,-10.25],[T_SANTA_IN-0.1,7.6,0,-10.9],[T_SANTA_IN+0.7,7.75,WFL,WINPOS[2]+0.95],[DUR+1,7.8,WFL,WINPOS[2]+0.9]],
-  {face:t=> t>EV.TURN ? [WINPOS[0],WINPOS[2]] : (t>T_TELE ? [6.55,-10.1] : [camera.position.x,camera.position.z]), rate:7.5});
+  [T_TELE+0.1,10.0,0,-6.0],[LN.w02[0]-1.6,10.0,0,-6.0],[LN.w02[0]-0.2,6.5,0,-10.25],[EV.TURN+0.2,6.5,0,-10.25],[T_SANTA_IN-0.1,7.5,0,-10.9],[T_SANTA_IN+0.7,7.75,WFL,WINPOS[2]+0.95],[DUR+1,7.8,WFL,WINPOS[2]+0.9]],
+  {face:t=> t>EV.TURN ? [WINPOS[0],WINPOS[2]] : (t>T_TELE ? [5.6,-10.1] : [camera.position.x,camera.position.z]), rate:7.5});
 UPD.push(t=>{ // stairs: y from z while coming down
   if (t>LN.r06[0]-0.1 && t<LN.r06[1]+0.4){ const z=santa.g.position.z; santa.g.position.y = LF + clamp01((LZ0-0.2 - z)/3.4)*(F2-LF); }
   if (t>T_SANTA_IN-0.1 && t<T_SANTA_IN+0.6) santa.g.position.y = WFL*ease((t-T_SANTA_IN)/0.4);
@@ -655,13 +656,14 @@ const KB = [  // EG (world coordinates)
  k(IN_WIN,[WINPOS[0],EW,WINPOS[2]],6.28,-0.2,62),
  k(LN.k01[0]+0.1,[WINPOS[0],EW,WINPOS[2]],6.28,-0.36,58),     // the girl at the glass
  k(LN.k01[1]+0.4,[WINPOS[0],EW,WINPOS[2]],6.28,-0.3,58),
- k(LN.w02[0]+0.2,[WINPOS[0],EW,WINPOS[2]],6.28+0.3,-0.08,46),  // reflection: the two behind the curtain
- k(LN.r07[1],[WINPOS[0],EW,WINPOS[2]],6.28+0.36,-0.08,38),
- k(LN.t07[0]+2.5,[WINPOS[0],EW,WINPOS[2]],6.28+0.15,-0.1,52),  // tram passing outside
+ k(LN.w02[0]+0.3,[WINPOS[0],EW,WINPOS[2]],YGAP,-0.03,52),       // glance left: the two between the curtains
+ k(LN.r07[1],[WINPOS[0],EW,WINPOS[2]],YGAP+0.02,-0.03,46),
+ k(LN.t07[0]+1.6,[WINPOS[0],EW,WINPOS[2]],YGAP+0.02,-0.04,46),
+ k(LN.t07[0]+3.0,[WINPOS[0],EW,WINPOS[2]],6.28+0.15,-0.1,52),  // tram passing outside
  k(LN.t07[1],[WINPOS[0],EW,WINPOS[2]],6.28+0.08,-0.22,56),
  k(LN.k02[0]+0.3,[WINPOS[0],EW,WINPOS[2]],6.28,-0.38,58),     // she knocks
- k(EV.TURN+0.2,[WINPOS[0],EW,WINPOS[2]],6.28+0.3,-0.1,46),     // in the glass: Santa turns round
- k(LN.w03[0]-0.2,[WINPOS[0],EW,WINPOS[2]],6.28+0.32,-0.08,44),
+ k(EV.TURN+0.25,[WINPOS[0],EW,WINPOS[2]],YGAP,-0.04,52),        // glance left again: Santa turns round, between the curtains
+ k(LN.w03[0]-0.2,[WINPOS[0],EW,WINPOS[2]],YGAP-0.04,-0.04,50),
  k(LN.w03[0]+0.8,[WINPOS[0],EW,WINPOS[2]+0.05],8.25,-0.02,64),    // Ben turns round: Santa in the window
  k(T_ID+0.3,[WINPOS[0],EW,WINPOS[2]+0.05],8.3,-0.04,60),
  k(LN.w03[1],[WINPOS[0],EW,WINPOS[2]+0.05],8.32,-0.05,56),
@@ -713,7 +715,7 @@ const refl = new Reflector(new THREE.PlaneGeometry(WX1-WX0-0.1, 3.9), { textureW
 refl.material.transparent = true; refl.material.depthWrite = false;
 refl.position.set((WX0+WX1)/2, 2.0, Z0-0.17); refl.layers.set(1); world.add(refl);
 { const rc = refl.getReflectionCamera ? refl.getReflectionCamera(camera) : null; if (rc){ rc.layers.enable(3); rc.layers.enable(1); } }
-UPD.push(t=>{ refl.visible = t > EV.CURT-0.5; const f = Math.max(win(t,LN.w02[0]-0.4,LN.r07[1]+0.6,0.5), win(t,EV.TURN-0.3,LN.w03[0]+0.4,0.3));
+UPD.push(t=>{ refl.visible = t > EV.CURT-0.5; const f = 0;   // Nils 11.12.: no mirror trick any more, Ben looks through the curtain gap directly
   refl.material.uniforms.opacity.value = 0.32 + 0.5*f; refl.material.uniforms.focus.value = 0.85*f; });
 
 // ================= LIGHT =================
