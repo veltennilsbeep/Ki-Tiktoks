@@ -28,6 +28,34 @@
         "tiktok_titel": "Das Kaufhaus – Teil 1"
       },
       "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4"
+    },
+    {
+      "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Das Kaufhaus – Teil 2: Das Schaufenster",
+      "dauer": "81 s",
+      "was_neu": [
+        "Voting aus Teil 1 aufgegriffen (Der Nachricht vertraut): Frau Roth erwischt Ben im Lager, Weihnachtsmann klingelt an der Tür – Ben flieht im Lastenaufzug",
+        "4 Orte am Stück: Lager → Lastenaufzug (Handschuh greift in die Tür, Anzeige L → 1 → E) → dunkles Erdgeschoss mit Parfümtheken → Schaufenster „Winterzauber“",
+        "Ben steht als Puppe im Schaufenster, dahinter die verschneite Straße mit Tram, Glühweinstand, Passanten; ein Kind entdeckt ihn",
+        "Neue Technik: echte Spiegelung in der Schaufensterscheibe – man sieht Frau Roth und den Weihnachtsmann hinter dem Vorhang im Glas",
+        "Wendung: Weihnachtsmann zeigt einen Polizeiausweis, Regel 7 sagt „Glaub ihm NICHT“ – Ende A/B"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau): 14 s starre Lager-Totale → Blick runter auf die Tüte; Fahrt im Aufzug zeigte leere Wand → zur Anzeige gedreht; Ben drehte sich falsch herum zum Weihnachtsmann → korrigiert; Ausweis größer gezeigt; Spiegelung im Schaufenster war zu schwach → Licht hinter dem Vorhang, Spiegelung blendet bei den wichtigen Momenten auf",
+        "Durchgang 2 (finales Video): im Aufzug immer noch 2,5 s leere Tür, Anzeige zeigte zur Wand und der Handschuh steckte hinter der Tür → Anzeige gedreht und lesbar, Handschuh in den Spalt, Kamera fährt zur Anzeige; beim Wechsel der Kabinen sprang das Licht → Taschenlampe blendet während der Fahrt aus; 5,7 s neu gerendert; danach keine Einzelbild-Sprünge, kein Schwarzbild",
+        "Ton: Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −16,5 LUFS; Ende 0,2 s nach dem letzten Wort",
+        "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 93 MB"
+      ],
+      "slot": "18:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
+      "upload": {
+        "text": "Ich hab mich als Schaufensterpuppe versteckt… und dann zeigt der Weihnachtsmann einen Polizeiausweis 😳 Wem vertraust du? A oder B? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+        "youtube_titel": "Der Weihnachtsmann ist Polizist?! (Teil 2) #shorts",
+        "tiktok_titel": "Das Kaufhaus – Teil 2"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4"
     }
   ]
 }

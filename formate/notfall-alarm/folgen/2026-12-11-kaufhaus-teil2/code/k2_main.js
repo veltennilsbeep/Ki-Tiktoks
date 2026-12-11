@@ -16,7 +16,7 @@ UPD.push(t=>{ const closeL = ease((t-T_CLOSE)/0.7); const openG = ease((t-T_OPEN
   const u = ease((t-T_PUSH)/0.6); trolley.position.set(LC[0]+1.35+1.9*u, LF, EZ+0.1+0.5*u); trolley.rotation.y = R/2+0.5*u;
   // glove in the gap, slips off
   const g = clamp01((t-T_GLOVE)/0.12) * (1-ease((t-T_GLOVE-0.45)/0.25)); glove.visible = g>0.01;
-  glove.position.set(LC[0]+1.22 + 0.1*(1-g), LF+1.15 - 0.35*ease((t-T_GLOVE-0.2)/0.4), EZ); });
+  glove.position.set(LC[0]+1.06 + 0.1*(1-g), LF+1.15 - 0.35*ease((t-T_GLOVE-0.2)/0.4), EZ); });
 
 // ---- characters ----
 // Roth: in the Lager in front of Ben (hook), shouts over her shoulder, stays behind; later behind the curtain with Santa
@@ -28,9 +28,9 @@ UPD.push(t=>{ const grab = 1-ease((t-0.45)/0.3), sh = win(t, LN.r06[0]-0.2, LN.r
   if ((roth.__amt||0)<0.3){ roth.arms[0].up.rotation.set(-1.3*grab-0.9*point, 0, -0.1); roth.arms[0].lo.rotation.set(-0.2*grab-0.3*point,0,0);
     roth.arms[1].up.rotation.set(-1.1+0.4*sh, 0, 0.12+0.5*sh); roth.arms[1].lo.rotation.set(-0.25,0,0); }
   roth.face.brow(0.5); roth.head.rotation.set(0, 0, 0);
-  const inL = t < T_TELE; flash.visible = true; spot.intensity = (inL ? 60 : 22) * (0.92+0.08*Math.sin(t*37));
+  const inL = t < T_TELE; flash.visible = true; spot.intensity = (t < T_TELE ? 60*(1-ease((t-T_CLOSE)/0.8)) : 22*ease((t-T_OPEN)/0.4)) * (0.92+0.08*Math.sin(t*37));
   flash.getWorldPosition(spot.position);
-  if (inL){ spot.target.position.copy(camera.position); spot.target.position.y -= 0.25; } else { spot.target.position.set(8.6,1.2,-10.6); } });
+  if (inL || t < T_OPEN){ spot.target.position.copy(camera.position); spot.target.position.y -= 0.25; } else { spot.target.position.set(8.6,1.2,-10.6); } });
 // Santa: down the stairs into the Lager after r06, runs to the lift, glove in the gap; later behind the curtain, then into the window
 const SL0=[12.5,LF,LZ0-1.2];
 UPD.push(t=>{ santa.g.visible = t > EV.BELL-0.3; });
@@ -85,15 +85,15 @@ const KA = [  // Lager + lift (Lager car coordinates)
  k(T_PUSH+0.45,[8.4,EL,EZ],1.57,-0.2,68),
  k(T_PUSH+0.9,[6.5,EL,EZ+0.05],1.75,-0.05,68),             // in the car
  k(T_CLOSE+0.1,[6.35,EL,EZ+0.05],4.55,-0.04,62),           // turned round: Santa runs at the door
- k(T_GLOVE+0.3,[6.35,EL,EZ+0.05],4.71,-0.06,54),
- k(T_GLOVE+0.9,[6.35,EL,EZ+0.05],4.71,-0.02,60),
- k(LN.t05[0]+0.6,[6.3,EL,EZ+0.04],4.71,0.08,62),
- k(T_TELE+2,[6.3,EL,EZ+0.04],4.71,0.08,62),
+ k(T_GLOVE+0.3,[6.4,EL,EZ+0.05],4.71,-0.32,52),          // the glove in the gap
+ k(T_GLOVE+0.75,[6.45,EL,EZ+0.2],4.5,-0.05,50),
+ k(T_TELE-0.05,[6.6,EL,EZ+0.7],4.28,0.55,42),              // up to the floor display
+ k(LN.t05[1],[6.66,EL,EZ+0.76],4.29,0.57,38),
 ];
 const KB = [  // EG (world coordinates)
- k(T_TELE-2,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
- k(T_TELE,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
- k(LN.t05[1],[6.32+DELTA[0],E0,EZ+0.02+DELTA[2]],3.97,0.27,50),
+ k(T_GLOVE+0.75,[6.45+DELTA[0],E0,EZ+0.2+DELTA[2]],4.5,-0.05,50),
+ k(T_TELE-0.05,[6.6+DELTA[0],E0,EZ+0.7+DELTA[2]],4.28,0.55,42),
+ k(LN.t05[1],[6.66+DELTA[0],E0,EZ+0.76+DELTA[2]],4.29,0.57,38),
  k(T_OPEN+0.6,[6.5+DELTA[0],E0,EZ+DELTA[2]],4.75,0.0,66),
  k(T_OPEN+1.3,[-11.4,E0,-6.6],5.0,0.0,70),                   // out into the dark EG, tree glittering
  k(LN.t06[0]+0.6,[-7.6,E0,-8.8],5.3,0.0,66),
@@ -175,12 +175,12 @@ SG(0.7,0.22,label('⇦  NOTAUSGANG',{w:512,h:160,bg:'#1aa64a',fg:'#ffffff',font:
 streetPL.forEach(L=>L.userData.i=L.intensity);
 const backPL = new THREE.PointLight('#ffc890',0,5,1.6); backPL.position.set(7.5,2.5,-10.95); world.add(backPL);
 UPD.push(t=>{ const inLager = t < T_TELE;
-  const cx=camera.position.x, cz=camera.position.z;
+  const cx=camera.position.x, cz=camera.position.z; const eg = inLager ? 0 : ease((t-(T_OPEN-0.3))/0.5);
   sun.target.position.set(cx, inLager?LF:0, cz); sun.position.set(cx+3, (inLager?LF:0)+10, cz-6);
-  sun.intensity = inLager ? 0 : 0.5; HEMI.intensity = inLager ? 0.16 : 0.22;
+  sun.intensity = 0.5*eg; HEMI.intensity = 0.16 + 0.06*ease((t-T_CLOSE)/0.6);
   ceilLamp.emissiveIntensity = 0.0;
-  lagerLamp.intensity = inLager ? 0.9 : 0;
+  lagerLamp.intensity = inLager ? 0.9*(1-ease((t-T_CLOSE)/0.6)) : 0;
   carL.userData.light.intensity = inLager ? 2.2 : 0; carG.userData.light.intensity = inLager ? 0 : 2.2*(1-0.6*ease((t-T_OPEN-1.5)/1.0));
-  winPL.forEach(L=>L.intensity = inLager ? 0 : 3.2); backPL.intensity = inLager ? 0 : 3.0; streetPL.forEach(L=>L.intensity = inLager ? 0 : L.userData.i);
-  greenPL.forEach((L,i)=>L.intensity = inLager ? (i===0?0:0) : 2.6);
+  winPL.forEach(L=>L.intensity = 3.2*eg); backPL.intensity = 3.0*eg; streetPL.forEach(L=>L.intensity = L.userData.i*eg);
+  greenPL.forEach((L,i)=>L.intensity = 2.6*eg);
 });

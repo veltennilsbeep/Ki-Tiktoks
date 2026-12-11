@@ -77,7 +77,7 @@ function liftCar(c, outer){ const g=new THREE.Group(); g.position.set(c[0],c[1],
   B(2.4,0.08,2.2,'#7d838b',0,H,0,{},g);
   for (let i=0;i<5;i++) B(0.02,H-0.2,0.06,'#8e949c',-1.15,H/2,-0.9+i*0.45,{},g);                           // ribbed back wall
   B(0.05,0.05,1.9,'#c9ccd2',-1.12,0.95,0,{},g); for (const s of [-1,1]) B(2.0,0.05,0.05,'#c9ccd2',0.1,0.95,s*1.04,{},g);
-  B(0.06,0.3,0.22,'#2a2a30',0.9,1.95,1.05,{},g); const d=new THREE.Mesh(new THREE.PlaneGeometry(0.16,0.16),dispMat); d.position.set(0.9,1.98,1.01); d.rotation.y=R; g.add(d);
+  B(0.06,0.3,0.22,'#2a2a30',0.9,1.95,0.93,{},g); const d=new THREE.Mesh(new THREE.PlaneGeometry(0.19,0.19),dispMat); d.position.set(0.866,1.99,0.93); d.rotation.y=-R/2; g.add(d);
   B(0.06,0.6,0.25,'#3a3d44',0.95,1.25,1.05,{},g); for (let i=0;i<4;i++){ const b=mesh(new THREE.CylinderGeometry(0.03,0.03,0.02,12),EM(i===3?'#ffcf6b':'#dfe6ee',i===3?1.6:0.6)); b.rotation.x=R/2; b.position.set(0.95,1.45-i*0.12,1.02); g.add(b); }
   const lamp=B(0.8,0.03,0.3,EM('#e8f2ff',1.4),0,H-0.05,0,{},g);
   const L=new THREE.PointLight('#dfeaff',2.2,6,1.6); L.position.set(0,H-0.3,0); g.add(L);

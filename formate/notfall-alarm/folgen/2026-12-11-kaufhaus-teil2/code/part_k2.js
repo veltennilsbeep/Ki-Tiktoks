@@ -90,7 +90,7 @@ for (let z=-7;z<=7.01;z+=1.4) B(10,0.25,0.12,'#d8dde2',0,TOP+0.1,z);
   const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(sp,3)); const pts=new THREE.Points(g,new THREE.PointsMaterial({color:'#dfe8ff',size:2.2,sizeAttenuation:false})); pts.layers.set(1); world.add(pts); }
 // outer walls (all storeys)
 B(0.4,TOP+0.6,Z1-Z0,KC.wall,X0-0.2,TOP/2,(Z0+Z1)/2); B(0.4,TOP+0.6,Z1-Z0,KC.wall,X1+0.2,TOP/2,(Z0+Z1)/2);
- B(X1-X0,TOP+0.6,0.4,KC.wall,0,TOP/2,Z1+0.2);
+ B(12.0-X0,TOP+0.6,0.4,KC.wall,(X0+12.0)/2,TOP/2,Z1+0.2); B(X1-13.0,TOP+0.6,0.4,KC.wall,(X1+13.0)/2,TOP/2,Z1+0.2); B(1.0,F2,0.4,KC.wall,12.5,F2/2,Z1+0.2); B(1.0,TOP+0.3-F2-2.2,0.4,KC.wall,12.5,F2+2.2+(TOP+0.3-F2-2.2)/2,Z1+0.2);
 // ceilings: light panels under each slab
 const ceilLamp = EM('#fff3d8',1.2);
 for (const y of [F1-0.52, F2-0.52, TOP-0.02]) for (let x=-14;x<=14;x+=4) for (let z=-12;z<=14;z+=4){
@@ -434,7 +434,7 @@ function liftCar(c, outer){ const g=new THREE.Group(); g.position.set(c[0],c[1],
   B(2.4,0.08,2.2,'#7d838b',0,H,0,{},g);
   for (let i=0;i<5;i++) B(0.02,H-0.2,0.06,'#8e949c',-1.15,H/2,-0.9+i*0.45,{},g);                           // ribbed back wall
   B(0.05,0.05,1.9,'#c9ccd2',-1.12,0.95,0,{},g); for (const s of [-1,1]) B(2.0,0.05,0.05,'#c9ccd2',0.1,0.95,s*1.04,{},g);
-  B(0.06,0.3,0.22,'#2a2a30',0.9,1.95,1.05,{},g); const d=new THREE.Mesh(new THREE.PlaneGeometry(0.16,0.16),dispMat); d.position.set(0.9,1.98,1.01); d.rotation.y=R; g.add(d);
+  B(0.06,0.3,0.22,'#2a2a30',0.9,1.95,0.93,{},g); const d=new THREE.Mesh(new THREE.PlaneGeometry(0.19,0.19),dispMat); d.position.set(0.866,1.99,0.93); d.rotation.y=-R/2; g.add(d);
   B(0.06,0.6,0.25,'#3a3d44',0.95,1.25,1.05,{},g); for (let i=0;i<4;i++){ const b=mesh(new THREE.CylinderGeometry(0.03,0.03,0.02,12),EM(i===3?'#ffcf6b':'#dfe6ee',i===3?1.6:0.6)); b.rotation.x=R/2; b.position.set(0.95,1.45-i*0.12,1.02); g.add(b); }
   const lamp=B(0.8,0.03,0.3,EM('#e8f2ff',1.4),0,H-0.05,0,{},g);
   const L=new THREE.PointLight('#dfeaff',2.2,6,1.6); L.position.set(0,H-0.3,0); g.add(L);
@@ -565,7 +565,7 @@ UPD.push(t=>{ const closeL = ease((t-T_CLOSE)/0.7); const openG = ease((t-T_OPEN
   const u = ease((t-T_PUSH)/0.6); trolley.position.set(LC[0]+1.35+1.9*u, LF, EZ+0.1+0.5*u); trolley.rotation.y = R/2+0.5*u;
   // glove in the gap, slips off
   const g = clamp01((t-T_GLOVE)/0.12) * (1-ease((t-T_GLOVE-0.45)/0.25)); glove.visible = g>0.01;
-  glove.position.set(LC[0]+1.22 + 0.1*(1-g), LF+1.15 - 0.35*ease((t-T_GLOVE-0.2)/0.4), EZ); });
+  glove.position.set(LC[0]+1.06 + 0.1*(1-g), LF+1.15 - 0.35*ease((t-T_GLOVE-0.2)/0.4), EZ); });
 
 // ---- characters ----
 // Roth: in the Lager in front of Ben (hook), shouts over her shoulder, stays behind; later behind the curtain with Santa
@@ -577,9 +577,9 @@ UPD.push(t=>{ const grab = 1-ease((t-0.45)/0.3), sh = win(t, LN.r06[0]-0.2, LN.r
   if ((roth.__amt||0)<0.3){ roth.arms[0].up.rotation.set(-1.3*grab-0.9*point, 0, -0.1); roth.arms[0].lo.rotation.set(-0.2*grab-0.3*point,0,0);
     roth.arms[1].up.rotation.set(-1.1+0.4*sh, 0, 0.12+0.5*sh); roth.arms[1].lo.rotation.set(-0.25,0,0); }
   roth.face.brow(0.5); roth.head.rotation.set(0, 0, 0);
-  const inL = t < T_TELE; flash.visible = true; spot.intensity = (inL ? 60 : 22) * (0.92+0.08*Math.sin(t*37));
+  const inL = t < T_TELE; flash.visible = true; spot.intensity = (t < T_TELE ? 60*(1-ease((t-T_CLOSE)/0.8)) : 22*ease((t-T_OPEN)/0.4)) * (0.92+0.08*Math.sin(t*37));
   flash.getWorldPosition(spot.position);
-  if (inL){ spot.target.position.copy(camera.position); spot.target.position.y -= 0.25; } else { spot.target.position.set(8.6,1.2,-10.6); } });
+  if (inL || t < T_OPEN){ spot.target.position.copy(camera.position); spot.target.position.y -= 0.25; } else { spot.target.position.set(8.6,1.2,-10.6); } });
 // Santa: down the stairs into the Lager after r06, runs to the lift, glove in the gap; later behind the curtain, then into the window
 const SL0=[12.5,LF,LZ0-1.2];
 UPD.push(t=>{ santa.g.visible = t > EV.BELL-0.3; });
@@ -634,15 +634,15 @@ const KA = [  // Lager + lift (Lager car coordinates)
  k(T_PUSH+0.45,[8.4,EL,EZ],1.57,-0.2,68),
  k(T_PUSH+0.9,[6.5,EL,EZ+0.05],1.75,-0.05,68),             // in the car
  k(T_CLOSE+0.1,[6.35,EL,EZ+0.05],4.55,-0.04,62),           // turned round: Santa runs at the door
- k(T_GLOVE+0.3,[6.35,EL,EZ+0.05],4.71,-0.06,54),
- k(T_GLOVE+0.9,[6.35,EL,EZ+0.05],4.71,-0.02,60),
- k(LN.t05[0]+0.6,[6.3,EL,EZ+0.04],4.71,0.08,62),
- k(T_TELE+2,[6.3,EL,EZ+0.04],4.71,0.08,62),
+ k(T_GLOVE+0.3,[6.4,EL,EZ+0.05],4.71,-0.32,52),          // the glove in the gap
+ k(T_GLOVE+0.75,[6.45,EL,EZ+0.2],4.5,-0.05,50),
+ k(T_TELE-0.05,[6.6,EL,EZ+0.7],4.28,0.55,42),              // up to the floor display
+ k(LN.t05[1],[6.66,EL,EZ+0.76],4.29,0.57,38),
 ];
 const KB = [  // EG (world coordinates)
- k(T_TELE-2,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
- k(T_TELE,[6.3+DELTA[0],E0,EZ+0.04+DELTA[2]],4.71,0.08,62),
- k(LN.t05[1],[6.32+DELTA[0],E0,EZ+0.02+DELTA[2]],3.97,0.27,50),
+ k(T_GLOVE+0.75,[6.45+DELTA[0],E0,EZ+0.2+DELTA[2]],4.5,-0.05,50),
+ k(T_TELE-0.05,[6.6+DELTA[0],E0,EZ+0.7+DELTA[2]],4.28,0.55,42),
+ k(LN.t05[1],[6.66+DELTA[0],E0,EZ+0.76+DELTA[2]],4.29,0.57,38),
  k(T_OPEN+0.6,[6.5+DELTA[0],E0,EZ+DELTA[2]],4.75,0.0,66),
  k(T_OPEN+1.3,[-11.4,E0,-6.6],5.0,0.0,70),                   // out into the dark EG, tree glittering
  k(LN.t06[0]+0.6,[-7.6,E0,-8.8],5.3,0.0,66),
@@ -724,12 +724,12 @@ SG(0.7,0.22,label('⇦  NOTAUSGANG',{w:512,h:160,bg:'#1aa64a',fg:'#ffffff',font:
 streetPL.forEach(L=>L.userData.i=L.intensity);
 const backPL = new THREE.PointLight('#ffc890',0,5,1.6); backPL.position.set(7.5,2.5,-10.95); world.add(backPL);
 UPD.push(t=>{ const inLager = t < T_TELE;
-  const cx=camera.position.x, cz=camera.position.z;
+  const cx=camera.position.x, cz=camera.position.z; const eg = inLager ? 0 : ease((t-(T_OPEN-0.3))/0.5);
   sun.target.position.set(cx, inLager?LF:0, cz); sun.position.set(cx+3, (inLager?LF:0)+10, cz-6);
-  sun.intensity = inLager ? 0 : 0.5; HEMI.intensity = inLager ? 0.16 : 0.22;
+  sun.intensity = 0.5*eg; HEMI.intensity = 0.16 + 0.06*ease((t-T_CLOSE)/0.6);
   ceilLamp.emissiveIntensity = 0.0;
-  lagerLamp.intensity = inLager ? 0.9 : 0;
+  lagerLamp.intensity = inLager ? 0.9*(1-ease((t-T_CLOSE)/0.6)) : 0;
   carL.userData.light.intensity = inLager ? 2.2 : 0; carG.userData.light.intensity = inLager ? 0 : 2.2*(1-0.6*ease((t-T_OPEN-1.5)/1.0));
-  winPL.forEach(L=>L.intensity = inLager ? 0 : 3.2); backPL.intensity = inLager ? 0 : 3.0; streetPL.forEach(L=>L.intensity = inLager ? 0 : L.userData.i);
-  greenPL.forEach((L,i)=>L.intensity = inLager ? (i===0?0:0) : 2.6);
+  winPL.forEach(L=>L.intensity = 3.2*eg); backPL.intensity = 3.0*eg; streetPL.forEach(L=>L.intensity = L.userData.i*eg);
+  greenPL.forEach((L,i)=>L.intensity = 2.6*eg);
 });
