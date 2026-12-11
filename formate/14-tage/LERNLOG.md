@@ -4,6 +4,7 @@
 | Abstimmung | Optionen | Stimmen | Ergebnis |
 |---|---|---|---|
 | 1 (F1) | Duschen / Aufräumen | – (vor Start festgelegt) | Duschen |
+| 2 (F2 + F3) | Haare / Zähne | nicht zählbar (Metricool liefert keine Kommentartexte, kein Browser in der Cloud) → **Zufall** | Haare (F4 11.12. 18:00), Zähne → F5 |
 
 ## Zahlen
 | Datum | Folge | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
@@ -17,3 +18,5 @@
 
 - 11.12. (Analyse): **F1 ist viral: 455.505 TikTok-Views, 11.349 Likes, 5.287 Shares, 252 Kommentare in ~20 h.** Messlatte (> 1.000) um das 450-Fache geschlagen. F2 (Duschen) 41k in 13 h. Das Format trifft. Wichtig jetzt: (1) Takt halten – jede Folge muss raus, solange F1 Leute aufs Profil spült; (2) Folge 1 ist der Einstieg für alle Neuen → in jeder Folge Daniel Tag 1 + „Lea kommt in X Tagen“ klar im Hook (steht schon im README); (3) die Abstimmung HAARE/ZÄHNE hat jetzt echte Kommentare – Lauf A soll sie wirklich zählen (F2-Kommentare), nicht würfeln. Kein Themen-Plan (Staffelplan gilt).
 - 10.12. (Analyse): Start heute. Messlatte: > 250 TikTok-Views wäre besser als die letzten Erfindungen, > 1.000 wäre ein echtes Signal. Kommentare zählen hier doppelt – die Abstimmung braucht sie.
+
+- 11.12. (Lauf A): F4 Haare gebaut – neuer Ort Friseursalon „Schnittpunkt“ mit Straße. Abstimmung HAARE/ZÄHNE konnte trotz 174 F2-Kommentaren nicht gezählt werden (keine Quelle für Kommentartexte in der Cloud) → Zufall. Für echte Auswertung braucht der Lauf Browser-Zugriff (Aufgabe auf Nils’ PC mit „Require this computer“) oder Nils sagt das Ergebnis im Chat. Untertitel jetzt subtil (captionSoft in hud.js). Achtung Renderfehler: Kameras im Kinderzimmer, die frontal auf Daniel schauen (z ~1,7–2,4), lieferten bei 720p reproduzierbar schwarze Einzelbilder → immer flimmer.py am MP4.

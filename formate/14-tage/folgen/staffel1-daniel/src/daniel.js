@@ -293,10 +293,10 @@ function buildHead(root, st, skin) {
     const arm = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.008, 0.17), fm); arm.position.set(s * 0.115, 0.19, 0.095); arm.rotation.y = s * -0.12; H.add(arm); }
   const bridge = new THREE.Mesh(new THREE.TorusGeometry(0.014, 0.005, 6, 12, Math.PI), fm); bridge.position.set(0, 0.19, 0.182); H.add(bridge);
   // Headset
-  if (st.headset) { const hm = std({ color: 0x1c1c22, roughness: 0.4 }), acc = new THREE.MeshStandardMaterial({ color: 0x40ff60, emissive: 0x40ff60, emissiveIntensity: 1.2 });
-    const bandG = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.014, 10, 40, Math.PI), hm); bandG.position.set(0, 0.17, -0.01); bandG.scale.set(1, 1.08, 1); H.add(bandG);
-    for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.058, 0.045, 24), hm); cup.rotation.z = Math.PI / 2; cup.position.set(s * 0.18, 0.16, -0.01); H.add(cup); const ring = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.006, 6, 24), acc); ring.rotation.y = Math.PI / 2; ring.position.set(s * 0.204, 0.16, -0.01); H.add(ring); }
-    const boom = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.18, 0.14, 0.02), new THREE.Vector3(0.165, 0.07, 0.09), new THREE.Vector3(0.115, 0.05, 0.14)]), 12, 0.006, 6), hm); H.add(boom); H.add(ball(0.014, hm, 0.11, 0.05, 0.142, 1, 1, 1, 10)); }
+  if (st.headset) { const HS = new THREE.Group(); H.add(HS); root.userData.headsetG = HS; const hm = std({ color: 0x1c1c22, roughness: 0.4 }), acc = new THREE.MeshStandardMaterial({ color: 0x40ff60, emissive: 0x40ff60, emissiveIntensity: 1.2 });
+    const bandG = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.014, 10, 40, Math.PI), hm); bandG.position.set(0, 0.17, -0.01); bandG.scale.set(1, 1.08, 1); HS.add(bandG);
+    for (const s of [-1, 1]) { const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.058, 0.058, 0.045, 24), hm); cup.rotation.z = Math.PI / 2; cup.position.set(s * 0.18, 0.16, -0.01); HS.add(cup); const ring = new THREE.Mesh(new THREE.TorusGeometry(0.045, 0.006, 6, 24), acc); ring.rotation.y = Math.PI / 2; ring.position.set(s * 0.204, 0.16, -0.01); HS.add(ring); }
+    const boom = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(0.18, 0.14, 0.02), new THREE.Vector3(0.165, 0.07, 0.09), new THREE.Vector3(0.115, 0.05, 0.14)]), 12, 0.006, 6), hm); HS.add(boom); HS.add(ball(0.014, hm, 0.11, 0.05, 0.142, 1, 1, 1, 10)); }
 }
 
 function buildHair(H, st) {

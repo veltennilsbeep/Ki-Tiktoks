@@ -37,19 +37,27 @@
  },
  {
   "n": 4,
-  "titel": "Gewinner aus HAARE / ZÄHNE",
-  "option": "Gewinner",
+  "titel": "Haare (Friseur, Mittelscheitel, Monobraue weg)",
+  "option": "Gewinner Abstimmung 2 – HAARE (Zufall: keine Kommentar-Quelle erreichbar)",
   "abstimmung_ende": [
    "HAUT",
    "BRILLE"
   ],
   "slot": "2026-12-11 18:00",
-  "metricool_id": null,
-  "status": "offen"
+  "metricool_id": 463500698,
+  "status": "eingeplant",
+  "abstimmung_2": {
+   "optionen": [
+    "HAARE",
+    "ZÄHNE"
+   ],
+   "ergebnis": "HAARE",
+   "zaehlung": "nicht möglich – Metricool liefert keine Kommentartexte, kein Browser in der Cloud-Sitzung → Zufall"
+  }
  },
  {
   "n": 5,
-  "titel": "Verlierer aus HAARE / ZÄHNE",
+  "titel": "Zähne (Verlierer Abstimmung 2)",
   "option": "Verlierer",
   "abstimmung_ende": [
    "HAUT",

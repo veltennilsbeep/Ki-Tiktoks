@@ -1,0 +1,42 @@
+{
+ "datum": "2026-12-11",
+ "format": "14-tage",
+ "videos": [
+  {
+   "id": "2026-12-11-14tage-daniel-folge4",
+   "format": "14 Tage bis sie kommt",
+   "ordner": "formate/14-tage/folgen/staffel1-daniel (f4/, src/video_f4.js, src/friseur.js)",
+   "titel": "Daniel – Tag 4 (Haare)",
+   "dauer": "54 s",
+   "was_neu": [
+    "Abstimmung HAARE/ZÄHNE: Zufall → Haare (Kommentare nicht zählbar aus der Cloud)",
+    "Neuer Ort: Friseursalon „Schnittpunkt“ mit Straße, Nachbarläden, Autos, Häuserzeile gegenüber",
+    "Friseur als zweite Figur, Heckenschere, Waschen ×3 (Wasser wird klar), Haarhaufen mit Chips + USB-Stick, Wachsstreifen, Vögel fliegen beim Schrei auf",
+    "Ergebnis: Mittelscheitel, Monobraue weg; Gag: Headset rutscht runter",
+    "Untertitel jetzt mit subtiler Animation (Regel 09.12.)",
+    "Abstimmung am Ende: Haut oder Brille"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder aller 43 Einstellungen, 8 Einstellungen korrigiert",
+    "Durchgang 2: flimmer.py 0 Ausreißer (nach Neu-Render von 58 Bildern), Kontaktblatt 1 Bild/s, -14,0 LUFS / -1,0 dBTP, Musik 15,0 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-11T18:00 Europe/Berlin",
+   "metricool_id": 463500698,
+   "upload": {
+    "text": "Ihr habt kommentiert: Haare 💇 Daniel war beim Friseur – und im Haarhaufen lag ein USB-Stick. Haut oder Brille? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 4 #shorts"
+   },
+   "vorschau": "vorschau/2026-12-11-14tage-daniel-folge4.mp4"
+  }
+ ],
+ "lauf_a": {
+  "zeit": "06:40–08:00",
+  "slot": "2026-12-11 18:00",
+  "folge": 4,
+  "titel": "Haare",
+  "metricool_id": 463500698,
+  "abstimmung": "HAARE/ZÄHNE nicht zählbar → Zufall: HAARE"
+ }
+}

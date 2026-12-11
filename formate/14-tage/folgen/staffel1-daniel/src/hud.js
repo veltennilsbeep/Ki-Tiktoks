@@ -202,3 +202,13 @@ export function voteResult(x, s, W, H, win, n = 2, k = 1) { const a = ease(k / 0
 // ---------- „Fest eingeplant“-Karte ----------
 export function lockedPanel(x, s, W, H, titel, zeile, k = 1, o = {}) { const a = back(k * 1.4); if (k <= 0) return; x.save(); x.scale(s, s); x.translate(540, o.y ?? 560); x.rotate(-0.04); x.scale(a, a); x.globalAlpha = Math.min(1, k * 4);
   panel(x, -430, -120, 860, 240, 34, 'rgba(14,16,24,0.92)'); txt(x, titel, 0, -22, { px: 84, align: 'center', col: COL.gelb }); txt(x, zeile, 0, 66, { px: 44, align: 'center', col: COL.gruen }); x.restore(); }
+
+// ---------- Untertitel subtil (Nils 09.12.: Start ~84 %, ≤ 2 % Überschwinger, Drehung < 1°, Einblenden ~0,07 s) ----------
+// u = Sekunden seit Einblenden. Referenz: meine-schule/folgen/2026-12-09-zauberschule/zauber/captions.py
+export function captionSoft(x, s, W, H, words, u = 1, y = 0.6) {
+  x.save(); const px = 92 * s; x.font = F('bold', px); const sp = px * 0.28; const ws = words.map(([w]) => x.measureText(w).width); const tw = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1);
+  const fit = Math.min(1, W * 0.88 / tw); const sc = (1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * u)) * fit; const rot = 1.0 * Math.exp(-11 * u) * Math.sin(19 * u) * Math.PI / 180;
+  x.globalAlpha = Math.min(1, Math.max(0, u / 0.07)); x.translate(W / 2, H * y); x.rotate(rot); x.scale(sc, sc); let X = -tw / 2;
+  words.forEach(([w, c], i) => { x.lineJoin = 'round'; x.lineWidth = px * 0.2; x.strokeStyle = '#000'; x.textBaseline = 'middle'; x.shadowColor = 'rgba(0,0,0,0.5)'; x.shadowBlur = 0; x.shadowOffsetY = px * 0.08; x.strokeText(w, X, 0); x.shadowColor = 'transparent'; x.fillStyle = c ? COL[c] : '#fff'; x.fillText(w, X, 0); X += ws[i] + sp; });
+  x.restore();
+}

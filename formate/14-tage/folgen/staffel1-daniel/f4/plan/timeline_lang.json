@@ -1,0 +1,1085 @@
+{
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.06,
+"end": 0.9,
+"words": [
+{
+"w": "Das",
+"start": 0.06,
+"end": 0.2
+},
+{
+"w": "ist",
+"start": 0.26,
+"end": 0.38
+},
+{
+"w": "Daniel.",
+"start": 0.42,
+"end": 0.9
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 1.26,
+"end": 4.6,
+"words": [
+{
+"w": "Er",
+"start": 1.26,
+"end": 1.38
+},
+{
+"w": "stinkt,",
+"start": 1.42,
+"end": 1.92
+},
+{
+"w": "er",
+"start": 2.22,
+"end": 2.3
+},
+{
+"w": "hat",
+"start": 2.34,
+"end": 2.46
+},
+{
+"w": "Fliegen,",
+"start": 2.58,
+"end": 3.02
+},
+{
+"w": "und",
+"start": 3.42,
+"end": 3.64
+},
+{
+"w": "er",
+"start": 3.8,
+"end": 3.86
+},
+{
+"w": "hat",
+"start": 3.9,
+"end": 4.0
+},
+{
+"w": "ein",
+"start": 4.04,
+"end": 4.14
+},
+{
+"w": "Problem:",
+"start": 4.18,
+"end": 4.6
+}
+]
+},
+{
+"text": "In elf Tagen kommt seine Discord-Freundin Lea.",
+"start": 5.08,
+"end": 7.52,
+"words": [
+{
+"w": "In",
+"start": 5.08,
+"end": 5.22
+},
+{
+"w": "elf",
+"start": 5.28,
+"end": 5.5
+},
+{
+"w": "Tagen",
+"start": 5.54,
+"end": 5.86
+},
+{
+"w": "kommt",
+"start": 5.94,
+"end": 6.1
+},
+{
+"w": "seine",
+"start": 6.14,
+"end": 6.34
+},
+{
+"w": "Discord-Freundin",
+"start": 6.38,
+"end": 7.14
+},
+{
+"w": "Lea.",
+"start": 7.22,
+"end": 7.52
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 8.0,
+"end": 9.72,
+"words": [
+{
+"w": "Sie",
+"start": 8.0,
+"end": 8.1
+},
+{
+"w": "weiß",
+"start": 8.14,
+"end": 8.36
+},
+{
+"w": "nicht,",
+"start": 8.42,
+"end": 8.6
+},
+{
+"w": "wie",
+"start": 8.64,
+"end": 8.74
+},
+{
+"w": "er",
+"start": 8.76,
+"end": 8.88
+},
+{
+"w": "wirklich",
+"start": 8.92,
+"end": 9.26
+},
+{
+"w": "aussieht.",
+"start": 9.32,
+"end": 9.72
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 10.1,
+"end": 11.44,
+"words": [
+{
+"w": "Und",
+"start": 10.1,
+"end": 10.3
+},
+{
+"w": "ihr",
+"start": 10.4,
+"end": 10.68
+},
+{
+"w": "müsst",
+"start": 10.74,
+"end": 10.9
+},
+{
+"w": "ihm",
+"start": 10.92,
+"end": 11.04
+},
+{
+"w": "helfen.",
+"start": 11.08,
+"end": 11.44
+}
+]
+},
+{
+"text": "Inzwischen ist er geduscht, und sein Zimmer ist sauber.",
+"start": 12.04,
+"end": 14.5,
+"words": [
+{
+"w": "Inzwischen",
+"start": 12.04,
+"end": 12.42
+},
+{
+"w": "ist",
+"start": 12.46,
+"end": 12.56
+},
+{
+"w": "er",
+"start": 12.58,
+"end": 12.66
+},
+{
+"w": "geduscht,",
+"start": 12.68,
+"end": 13.2
+},
+{
+"w": "und",
+"start": 13.36,
+"end": 13.46
+},
+{
+"w": "sein",
+"start": 13.5,
+"end": 13.64
+},
+{
+"w": "Zimmer",
+"start": 13.7,
+"end": 13.92
+},
+{
+"w": "ist",
+"start": 13.98,
+"end": 14.1
+},
+{
+"w": "sauber.",
+"start": 14.16,
+"end": 14.5
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 15.0,
+"end": 15.88,
+"words": [
+{
+"w": "Ihr",
+"start": 15.0,
+"end": 15.08
+},
+{
+"w": "habt",
+"start": 15.12,
+"end": 15.28
+},
+{
+"w": "kommentiert:",
+"start": 15.32,
+"end": 15.88
+}
+]
+},
+{
+"text": "Haare.",
+"start": 16.3,
+"end": 16.66,
+"words": [
+{
+"w": "Haare.",
+"start": 16.3,
+"end": 16.66
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 17.2,
+"end": 17.66,
+"words": [
+{
+"w": "Also",
+"start": 17.2,
+"end": 17.38
+},
+{
+"w": "gut.",
+"start": 17.44,
+"end": 17.66
+}
+]
+},
+{
+"text": "Seine Haare haben folgende Probleme:",
+"start": 18.16,
+"end": 19.92,
+"words": [
+{
+"w": "Seine",
+"start": 18.16,
+"end": 18.34
+},
+{
+"w": "Haare",
+"start": 18.38,
+"end": 18.68
+},
+{
+"w": "haben",
+"start": 18.74,
+"end": 19.02
+},
+{
+"w": "folgende",
+"start": 19.1,
+"end": 19.44
+},
+{
+"w": "Probleme:",
+"start": 19.5,
+"end": 19.92
+}
+]
+},
+{
+"text": "Seit zwei Jahren nicht geschnitten.",
+"start": 20.42,
+"end": 21.94,
+"words": [
+{
+"w": "Seit",
+"start": 20.42,
+"end": 20.6
+},
+{
+"w": "zwei",
+"start": 20.68,
+"end": 20.9
+},
+{
+"w": "Jahren",
+"start": 20.96,
+"end": 21.26
+},
+{
+"w": "nicht",
+"start": 21.3,
+"end": 21.46
+},
+{
+"w": "geschnitten.",
+"start": 21.48,
+"end": 21.94
+}
+]
+},
+{
+"text": "Trotz Dusche immer noch fettig.",
+"start": 22.34,
+"end": 24.02,
+"words": [
+{
+"w": "Trotz",
+"start": 22.34,
+"end": 22.62
+},
+{
+"w": "Dusche",
+"start": 22.66,
+"end": 23.02
+},
+{
+"w": "immer",
+"start": 23.22,
+"end": 23.4
+},
+{
+"w": "noch",
+"start": 23.44,
+"end": 23.6
+},
+{
+"w": "fettig.",
+"start": 23.64,
+"end": 24.02
+}
+]
+},
+{
+"text": "Und eine Augenbraue, die einfach durchgeht.",
+"start": 24.42,
+"end": 27.2,
+"words": [
+{
+"w": "Und",
+"start": 24.42,
+"end": 24.66
+},
+{
+"w": "eine",
+"start": 24.9,
+"end": 25.1
+},
+{
+"w": "Augenbraue,",
+"start": 25.18,
+"end": 25.78
+},
+{
+"w": "die",
+"start": 25.88,
+"end": 26.12
+},
+{
+"w": "einfach",
+"start": 26.18,
+"end": 26.58
+},
+{
+"w": "durchgeht.",
+"start": 26.68,
+"end": 27.2
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 27.78,
+"end": 28.92,
+"words": [
+{
+"w": "Verbesserung",
+"start": 27.78,
+"end": 28.28
+},
+{
+"w": "Nummer",
+"start": 28.32,
+"end": 28.54
+},
+{
+"w": "eins:",
+"start": 28.62,
+"end": 28.92
+}
+]
+},
+{
+"text": "Ab zum Friseur.",
+"start": 29.34,
+"end": 30.18,
+"words": [
+{
+"w": "Ab",
+"start": 29.34,
+"end": 29.5
+},
+{
+"w": "zum",
+"start": 29.56,
+"end": 29.7
+},
+{
+"w": "Friseur.",
+"start": 29.76,
+"end": 30.18
+}
+]
+},
+{
+"text": "Der Friseur sieht ihn und holt die Heckenschere.",
+"start": 30.6,
+"end": 32.88,
+"words": [
+{
+"w": "Der",
+"start": 30.6,
+"end": 30.68
+},
+{
+"w": "Friseur",
+"start": 30.72,
+"end": 31.04
+},
+{
+"w": "sieht",
+"start": 31.12,
+"end": 31.34
+},
+{
+"w": "ihn",
+"start": 31.4,
+"end": 31.56
+},
+{
+"w": "und",
+"start": 31.82,
+"end": 31.94
+},
+{
+"w": "holt",
+"start": 31.98,
+"end": 32.14
+},
+{
+"w": "die",
+"start": 32.159,
+"end": 32.259
+},
+{
+"w": "Heckenschere.",
+"start": 32.28,
+"end": 32.88
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 33.46,
+"end": 34.6,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.46,
+"end": 33.96
+},
+{
+"w": "Nummer",
+"start": 34.0,
+"end": 34.22
+},
+{
+"w": "zwei:",
+"start": 34.32,
+"end": 34.6
+}
+]
+},
+{
+"text": "Waschen.",
+"start": 35.06,
+"end": 35.42,
+"words": [
+{
+"w": "Waschen.",
+"start": 35.06,
+"end": 35.42
+}
+]
+},
+{
+"text": "Dreimal.",
+"start": 35.84,
+"end": 36.44,
+"words": [
+{
+"w": "Dreimal.",
+"start": 35.84,
+"end": 36.44
+}
+]
+},
+{
+"text": "Erst beim dritten Mal ist das Wasser klar.",
+"start": 36.82,
+"end": 38.66,
+"words": [
+{
+"w": "Erst",
+"start": 36.82,
+"end": 36.98
+},
+{
+"w": "beim",
+"start": 37.0,
+"end": 37.16
+},
+{
+"w": "dritten",
+"start": 37.2,
+"end": 37.48
+},
+{
+"w": "Mal",
+"start": 37.54,
+"end": 37.72
+},
+{
+"w": "ist",
+"start": 37.78,
+"end": 37.86
+},
+{
+"w": "das",
+"start": 37.9,
+"end": 38.02
+},
+{
+"w": "Wasser",
+"start": 38.06,
+"end": 38.3
+},
+{
+"w": "klar.",
+"start": 38.38,
+"end": 38.66
+}
+]
+},
+{
+"text": "Dann wird geschnitten.",
+"start": 39.06,
+"end": 40.1,
+"words": [
+{
+"w": "Dann",
+"start": 39.06,
+"end": 39.26
+},
+{
+"w": "wird",
+"start": 39.44,
+"end": 39.58
+},
+{
+"w": "geschnitten.",
+"start": 39.62,
+"end": 40.1
+}
+]
+},
+{
+"text": "Im Haarhaufen findet der Friseur zwei Chips und einen USB-Stick.",
+"start": 40.42,
+"end": 44.04,
+"words": [
+{
+"w": "Im",
+"start": 40.42,
+"end": 40.54
+},
+{
+"w": "Haarhaufen",
+"start": 40.58,
+"end": 41.12
+},
+{
+"w": "findet",
+"start": 41.22,
+"end": 41.44
+},
+{
+"w": "der",
+"start": 41.46,
+"end": 41.56
+},
+{
+"w": "Friseur",
+"start": 41.6,
+"end": 41.96
+},
+{
+"w": "zwei",
+"start": 42.1,
+"end": 42.28
+},
+{
+"w": "Chips",
+"start": 42.4,
+"end": 42.74
+},
+{
+"w": "und",
+"start": 42.88,
+"end": 42.98
+},
+{
+"w": "einen",
+"start": 43.04,
+"end": 43.24
+},
+{
+"w": "USB-Stick.",
+"start": 43.3,
+"end": 44.04
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 44.66,
+"end": 45.78,
+"words": [
+{
+"w": "Verbesserung",
+"start": 44.66,
+"end": 45.18
+},
+{
+"w": "Nummer",
+"start": 45.22,
+"end": 45.42
+},
+{
+"w": "drei:",
+"start": 45.48,
+"end": 45.78
+}
+]
+},
+{
+"text": "Die Monobraue muss weg.",
+"start": 46.18,
+"end": 47.44,
+"words": [
+{
+"w": "Die",
+"start": 46.18,
+"end": 46.3
+},
+{
+"w": "Monobraue",
+"start": 46.36,
+"end": 46.96
+},
+{
+"w": "muss",
+"start": 47.02,
+"end": 47.18
+},
+{
+"w": "weg.",
+"start": 47.22,
+"end": 47.44
+}
+]
+},
+{
+"text": "Ein Wachsstreifen.",
+"start": 47.86,
+"end": 48.78,
+"words": [
+{
+"w": "Ein",
+"start": 47.86,
+"end": 48.02
+},
+{
+"w": "Wachsstreifen.",
+"start": 48.06,
+"end": 48.78
+}
+]
+},
+{
+"text": "Ein Ruck.",
+"start": 49.14,
+"end": 49.56,
+"words": [
+{
+"w": "Ein",
+"start": 49.14,
+"end": 49.3
+},
+{
+"w": "Ruck.",
+"start": 49.36,
+"end": 49.56
+}
+]
+},
+{
+"text": "Die ganze Straße hört ihn schreien.",
+"start": 49.92,
+"end": 51.74,
+"words": [
+{
+"w": "Die",
+"start": 49.92,
+"end": 50.1
+},
+{
+"w": "ganze",
+"start": 50.16,
+"end": 50.48
+},
+{
+"w": "Straße",
+"start": 50.56,
+"end": 50.96
+},
+{
+"w": "hört",
+"start": 51.02,
+"end": 51.16
+},
+{
+"w": "ihn",
+"start": 51.2,
+"end": 51.3
+},
+{
+"w": "schreien.",
+"start": 51.36,
+"end": 51.74
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 52.18,
+"end": 52.84,
+"words": [
+{
+"w": "Das",
+"start": 52.18,
+"end": 52.3
+},
+{
+"w": "Ergebnis:",
+"start": 52.32,
+"end": 52.84
+}
+]
+},
+{
+"text": "Mittelscheitel.",
+"start": 53.3,
+"end": 53.92,
+"words": [
+{
+"w": "Mittelscheitel.",
+"start": 53.3,
+"end": 53.92
+}
+]
+},
+{
+"text": "Daniel erkennt sich selbst nicht.",
+"start": 54.32,
+"end": 55.84,
+"words": [
+{
+"w": "Daniel",
+"start": 54.32,
+"end": 54.72
+},
+{
+"w": "erkennt",
+"start": 54.76,
+"end": 55.02
+},
+{
+"w": "sich",
+"start": 55.06,
+"end": 55.2
+},
+{
+"w": "selbst",
+"start": 55.24,
+"end": 55.56
+},
+{
+"w": "nicht.",
+"start": 55.6,
+"end": 55.84
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 56.18,
+"end": 56.58,
+"words": [
+{
+"w": "Aber",
+"start": 56.18,
+"end": 56.34
+},
+{
+"w": "dann:",
+"start": 56.38,
+"end": 56.58
+}
+]
+},
+{
+"text": "Ohne die fettigen Haare rutscht sein Headset runter.",
+"start": 56.98,
+"end": 59.32,
+"words": [
+{
+"w": "Ohne",
+"start": 56.98,
+"end": 57.16
+},
+{
+"w": "die",
+"start": 57.2,
+"end": 57.3
+},
+{
+"w": "fettigen",
+"start": 57.34,
+"end": 57.7
+},
+{
+"w": "Haare",
+"start": 57.74,
+"end": 58.08
+},
+{
+"w": "rutscht",
+"start": 58.16,
+"end": 58.4
+},
+{
+"w": "sein",
+"start": 58.44,
+"end": 58.6
+},
+{
+"w": "Headset",
+"start": 58.62,
+"end": 58.96
+},
+{
+"w": "runter.",
+"start": 59.02,
+"end": 59.32
+}
+]
+},
+{
+"text": "Stand nach Tag vier:",
+"start": 59.86,
+"end": 60.94,
+"words": [
+{
+"w": "Stand",
+"start": 59.86,
+"end": 60.16
+},
+{
+"w": "nach",
+"start": 60.22,
+"end": 60.38
+},
+{
+"w": "Tag",
+"start": 60.42,
+"end": 60.62
+},
+{
+"w": "vier:",
+"start": 60.72,
+"end": 60.94
+}
+]
+},
+{
+"text": "Die Haare sitzen.",
+"start": 61.38,
+"end": 62.24,
+"words": [
+{
+"w": "Die",
+"start": 61.38,
+"end": 61.48
+},
+{
+"w": "Haare",
+"start": 61.52,
+"end": 61.8
+},
+{
+"w": "sitzen.",
+"start": 61.88,
+"end": 62.24
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 62.62,
+"end": 63.82,
+"words": [
+{
+"w": "Der",
+"start": 62.62,
+"end": 62.72
+},
+{
+"w": "Rest",
+"start": 62.76,
+"end": 63.1
+},
+{
+"w": "noch",
+"start": 63.36,
+"end": 63.52
+},
+{
+"w": "nicht.",
+"start": 63.56,
+"end": 63.82
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 64.239,
+"end": 64.959,
+"words": [
+{
+"w": "Und",
+"start": 64.239,
+"end": 64.36
+},
+{
+"w": "jetzt",
+"start": 64.4,
+"end": 64.7
+},
+{
+"w": "ihr:",
+"start": 64.78,
+"end": 64.959
+}
+]
+},
+{
+"text": "Haut oder Brille?",
+"start": 65.4,
+"end": 66.42,
+"words": [
+{
+"w": "Haut",
+"start": 65.4,
+"end": 65.7
+},
+{
+"w": "oder",
+"start": 65.94,
+"end": 66.08
+},
+{
+"w": "Brille?",
+"start": 66.14,
+"end": 66.42
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 66.8,
+"end": 67.78,
+"words": [
+{
+"w": "Kommentiert",
+"start": 66.8,
+"end": 67.26
+},
+{
+"w": "ein",
+"start": 67.32,
+"end": 67.44
+},
+{
+"w": "Wort.",
+"start": 67.5,
+"end": 67.78
+}
+]
+}
+]
+}
