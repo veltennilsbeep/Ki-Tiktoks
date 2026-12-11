@@ -70,8 +70,15 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 | 09.12. | **Arztpraxis Teil 3 „Tankstelle“ (70 s, 10:00)** | TikTok | **979** | – | – | 52 Likes, 3 Kommentare, 1 Share nach ~20 h – nur ein Viertel von Teil 2 |
 | 08.12. | Arztpraxis Teil 2 | TikTok | 3.691 | – | – | 203 Likes, 38 Kommentare, 8 Shares (Stand 10.12.) |
 | 07.12. | Arztpraxis Teil 1 | TikTok | 1.438 | – | – | 109 Likes (Stand 10.12.) |
+| 10.12. | **Schulbus Teil 1 (75 s, 10:00)** | TikTok | **3.787** | – | – | 86 Likes, 7 Kommentare, 1 Share nach ~20 h – gleiche Reichweite wie Arztpraxis Teil 2, aber viel weniger Kommentare |
+| 09.12. | Arztpraxis Teil 3 | TikTok | 1.024 | – | – | 52 Likes, 3 Kommentare (Stand 11.12.) |
+| 08.12. | Arztpraxis Teil 2 | TikTok | 3.767 | – | – | 205 Likes, 38 Kommentare |
+| 07.12. | Arztpraxis Teil 1 | TikTok | 1.499 | – | – | 111 Likes |
+| 07.–10.12. | alle Notfall-Teile | YouTube | noch nicht da | – | – | Metricool zeigt Teil 1 mit 0; **Kanal-Abos laut Metricool 7 → 391 am 11.12.** – entweder ein Short zieht auf YouTube oder Metricool-Datenfehler, prüfen |
 
 ## Erkenntnisse
+- 11.12. (Analyse): **Schulbus Teil 1 = 3.787 TikTok-Views nach ~20 h** – ein neuer Story-Start mit ordentlicher Reichweite (2,5× Arztpraxis Teil 1). Aber nur 7 Kommentare (Teil 2 Arztpraxis: 38) und 86 Likes (2,3 %) – die A/B-Frage hat weniger gezogen. YouTube: Metricool meldet plötzlich **391 Abos (gestern 7)**, Videodaten fehlen noch – wenn das stimmt, läuft ein Notfall-Short auf YouTube. Heute 10:00 Schulbus Teil 2 (Auflösung). **Problem bleibt:** Produktionslauf „Studio 2e“ hat keine Connectoren und lief am 10.12. wieder in 0 s durch – die von Nils freigegebenen **Kaufhaus Teil 1 + 2** werden heute ohne funktionierenden Lauf nicht automatisch gebaut.
+
 - 10.12. (Analyse): **Teil 3 fiel ab: 979 Views / 3 Kommentare** gegen Teil 2 mit 3.597 / 37 im gleichen Zeitfenster. Vermutung: Teil 3 setzte zu viel Wissen voraus (Brandt = falscher Arzt, viele Figuren) – Neueinsteiger steigen aus; oder Teil 2 war ein Algorithmus-Glückstreffer. Format bleibt 3× über altem Aero-Niveau. Lehre: Jeder Teil muss ohne Vorwissen tragen, höchstens 3 Namen, A/B wirklich knapp. Heute startet Schulbus Teil 1 (neue Geschichte, gutes Timing). Produktionslauf „Studio 2e“ hat weiterhin **keine Connectoren** und lief am 09.12. in 0 s durch – bitte prüfen.
 
 - 09.12. (Analyse): **Teil 2 = 3.597 TikTok-Views, 37 Kommentare in ~20 h** – die Serie wächst statt zu bröckeln (Teil 1: 1.391). Die A/B-Frage + „ohne Teil 1 verständlich“ (Nils’ Regeln vom 07.12.) funktionieren: 37 Kommentare sind 7× Teil 1. Teil 3 geht heute 10:00 raus. **Problem:** Für Notfall-Alarm gibt es keinen zweiten Produktionslauf (18:00-Slot heute leer), und der Produktionslauf „Studio 2e“ lief am 08.12. in 0 Sekunden durch und hat keine Connectoren (ElevenLabs/Metricool) eingetragen – Teil 3 kam offenbar trotzdem zustande, aber Nils sollte den Lauf prüfen. Inhaltlich: Kurs halten, Serie weiterziehen, nicht zu früh abschließen.

@@ -1,0 +1,29 @@
+{
+ "zusammenfassung": "Volltreffer: „14 Tage bis sie kommt“ Folge 1 hat auf TikTok 455.505 Views, 11.349 Likes und 5.287 Shares in 20 h – mit Abstand das größte Video aller Kanäle, F2 liegt schon bei 41k. Tier Architekt hat zwei neue Hits: Katze 26,9k auf YouTube und Hund 3,8k auf TikTok (sonst ~100). Notfall-Alarm Schulbus Teil 1 solide mit 3,8k, aber wenig Kommentare. Ronblox (pausiert): Zauberschule/Krimi nur 236/280. Problem: Notfall-Lauf „Studio 2e“ hat keine Connectoren – Kaufhaus Teil 1+2 entsteht heute nicht automatisch.",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage bis sie kommt", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "F1 455.505 (20 h) · F2 Duschen 41.123 (13 h)", "wiedergabe": "nicht verfügbar", "quote": "F1: 11.349 Likes, 252 Komm., 5.287 Shares"},
+    {"p": "YouTube", "views": "F1/F2 noch nicht da · Abos 34 (+7)", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Viral. Das Format trifft voll – die Erfindungen hatten ~220. Jetzt zählt der Takt: jede Folge raus, solange F1 Leute aufs Profil spült.",
+   "aenderung": "Staffelplan läuft (2f-A/2f-B). Abstimmung HAARE/ZÄHNE hat jetzt echte Kommentare – wirklich zählen statt würfeln. Hook jeder Folge: Tag-1-Daniel + „Lea kommt in X Tagen“."},
+  {"name": "Tier Architekt", "format": "Tier-Doku", "ampel": "gruen",
+   "plattformen": [
+    {"p": "YouTube", "views": "Katze 26.873 · Kaninchen 155k · Schildkröte 51k · Hamster 3.282 · Abos 774 (+21)", "wiedergabe": "Ø 44–52 s (~50 %)", "quote": "Welli/Hund noch nicht da"},
+    {"p": "TikTok", "views": "Hund 3.802 (20 h) · Welli 101 · Hamster 109", "wiedergabe": "nicht verfügbar", "quote": "Hund 278 Likes"}],
+   "urteil": "Drei YouTube-Hits + erster TikTok-Hit, alle mit Massen-Haustieren (Kaninchen, Katze, Hund). Nischentiere bleiben bei ~3k. Abo-Zuwachs flacht ab – neue Treffer nötig.",
+   "aenderung": "Große, bekannte Tiere bevorzugen. Heute Chinchilla 10:00. Morgen Pferd 10:00 („braucht KEINE Box – eine Herde“). 18:00 leer – nur ein Produktionslauf."},
+  {"name": "Frutiger Professor", "format": "Notfall-Alarm", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Schulbus T1 3.787 (20 h) · Arztpraxis T3 1.024 · T2 3.767", "wiedergabe": "nicht verfügbar", "quote": "Kommentare 7 / 3 / 38"},
+    {"p": "YouTube", "views": "Videos noch nicht da · Abos laut Metricool 7 → 391 (?)", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Story-Starts holen 3–4k, aber Schulbus hatte kaum Kommentare – die A/B-Frage war nicht knapp genug. YouTube-Abosprung bitte in YouTube Studio prüfen.",
+   "aenderung": "Heute Schulbus T2 (Ende) 10:00. Kaufhaus T1+T2 ist freigegeben – aber Lauf „Studio 2e“ hat keine Connectoren und lief wieder in 0 s durch: bitte manuell starten oder Lauf reparieren."},
+  {"name": "Ronblox", "format": "Meine Schule", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Zauberschule 236 · Krimi 280 · Noten-Geld 2.850", "wiedergabe": "nicht verfügbar", "quote": "9 / 11 / 68 Likes"},
+    {"p": "YouTube", "views": "Abos 62 (+9)", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Pausiert. Fantasy (Zauberschule) und Krimi fielen klar ab; nur Wunsch-Systeme (Geld für Noten, Superkraft) kamen über 2.000.",
+   "aenderung": "Keine Produktion. Heute läuft noch Drachenrennen 10:00 (letztes eingeplantes)."}
+ ]
+}

@@ -34,8 +34,18 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 08.12. | Hamster | TikTok | 104 | – | – | 12 Likes (Stand 10.12.) |
 | 07.–09.12. | Katze, Hamster, Wellensittich | YouTube | noch nicht da | – | – | Metricool-Videoliste endet beim 05.12. |
 | 2026-12-10 | (Kanal gesamt) | YouTube | – | – | – | Abos 662 → **753** (+91) |
+| 2026-12-10 | **Hund (86 s, 10:00)** | TikTok | **3.802** | – | – | **278 Likes, 3 Shares nach ~20 h – 40× jede andere Haustier-Folge auf TikTok** (Stand 11.12.) |
+| 2026-12-09 | Wellensittich | TikTok | 101 | – | – | 9 Likes (Stand 11.12.) |
+| 2026-12-08 | Hamster | TikTok | 109 | – | – | 12 Likes |
+| 2026-12-07 | **Katze (88 s)** | YouTube | **26.873** | Ø 44 s (50 %) | – | **1.526 Likes – dritter großer Treffer** nach Kaninchen + Schildkröte (Stand 11.12.) |
+| 2026-12-08 | Hamster (73 s) | YouTube | 3.282 | Ø 36 s (49 %) | – | 108 Likes – normales Niveau |
+| 2026-12-03/04/05 | Kaninchen / Schildkröte / Elefant | YouTube | 155.066 / 51.489 / 13.854 | Ø 52 / 50 / 47 s | – | 3.150 / 1.162 / 388 Likes – wachsen weiter |
+| 09.–10.12. | Wellensittich, Hund | YouTube | noch nicht da | – | – | Metricool-Videoliste endet beim 08.12. |
+| 2026-12-11 | (Kanal gesamt) | YouTube | – | – | – | Abos 753 → **774** (+21, Zuwachs flacht ab) |
 
 ## Erkenntnisse
+- 11.12. (Analyse): **Zwei neue Treffer.** (1) **Katze auf YouTube 26.873 Aufrufe, 1.526 Likes** – nach Kaninchen (155k) und Schildkröte (51k) der dritte Hit; Hook war „Eine Katze zieht bei dir ein“ (kein „KEIN“-Hook!) → das Einzug-Muster + sehr verbreitetes Tier trägt auch ohne Verbot. (2) **Hund auf TikTok 3.802 Views, 278 Likes nach ~20 h** – das erste Tier-Doku-Video, das auf TikTok überhaupt läuft (sonst 80–180). Gemeinsam: die zwei beliebtesten Haustiere Deutschlands. Hamster (73 s, kürzestes Video) ist auf YouTube mit 3.282 normal, Welli/Hund dort noch nicht messbar. Abos nur +21 (774) – der Kaninchen-Nachlauf ebbt ab, neue Treffer müssen nachkommen. **Lehre:** Massen-Haustiere (Hund, Katze, Kaninchen) zuerst, Nischentiere (Hamster, Welli, Chinchilla) seltener. Es gibt weiterhin nur **einen** Produktionslauf (Studio 2b) → 18:00 bleibt leer.
+
 - 10.12. (Analyse): Abos 753 (+91 an einem Tag) – Kanal wächst weiter. YouTube-Zahlen für Katze/Hamster/Welli fehlen in Metricool noch (hängt 4–5 Tage), daher keine Bewertung der neuen Folgen. Heute 10:00 Hund (meistgehaltenes Haustier, Kaninchen-Hook) = wichtiger Test. Weiterhin **kein zweiter Produktionslauf** – 18:00 leer, bitte Lauf 2 anlegen, wenn 2 Videos/Tag gewollt sind.
 - 09.12. (Analyse): Der Kanal hat jetzt **mehrere Treffer**, nicht nur das Kaninchen: Schildkröte 35.766 (war 3.698), Elefant 12.259 – YouTube spielt Tier Architekt gerade breit aus, Abos +149 an einem Tag (662). Ø-Wiedergabe stabil 52–57 % bei 91–94 s. Wichtig: **Elefant (Spezial-Tier, Reiner-Spaß-Bau) liegt bei 12k** – Spezial-Folgen sind auf YouTube kein Flop, wie der TikTok-Wert (177) vermuten ließ. Vorschlag an Nils: 1 Spezial-Tier pro Woche als Video 2 einstreuen. TikTok bleibt bei ~85 – egal. **Für Tier-Doku gibt es keinen zweiten Produktionslauf** – der 18:00-Slot heute (Hund) bleibt leer.
 - 08.12. (Analyse): Keine neuen YouTube-Videodaten (Metricool steht bei 04.12.). Kanal wächst weiter: 42.680 Aufrufe am 05.12. (Kaninchen-Nachlauf), Abos 513 (+43 seit gestern). TikTok bleibt Nebenschauplatz (Katze 78). Kurs halten: Kaninchen-Hook-Muster, Hamster (74 s) geht heute 18:00 raus – erstes Video mit Einzug-Moment und ohne Witz-Lösungen (Nils 07.12.).
