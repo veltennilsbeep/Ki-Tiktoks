@@ -1,0 +1,33 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-11-notfall-alarm-kaufhaus-teil1",
+      "format": "Notfall-Alarm (Frutiger Professor)",
+      "titel": "Das Kaufhaus – Teil 1: Der Weihnachtsmann",
+      "dauer": "75 s",
+      "was_neu": [
+        "Neue Miniserie nach Nils' freigegebenem Skript (10.12.): Kaufhaus kurz vor Ladenschluss, 3 Orte (Schmuckabteilung 2. OG → Spielzeugabteilung → Personaltreppe/Lager)",
+        "Komplett neue Welt: Kaufhaus mit Atrium über 3 Etagen, Glasgalerien, Rolltreppen, 13-m-Weihnachtsbaum mit 420 Lichtern, Läden auf allen Etagen, Glasdach mit Nachthimmel",
+        "Licht erzählt mit: erst warmes Kaufhauslicht, beim Wegrennen Stromausfall mit grüner Notbeleuchtung, Rollgitter rasseln runter",
+        "Spuren für Teil 3 gelegt: Putzfrau an der Vitrine, Kundenbon, aufgerissenes Polizei-Set, Putzwagen",
+        "Ben versteckt sich hinter dem Regal, man sieht nur die Stiefel des Weihnachtsmanns unter dem Regal vorbeilaufen",
+        "Eigene Geräusche ohne ElevenLabs: Glöckchen, Rollgitter, Stromausfall mit numpy gebaut; Durchsage-Gong, Menge aus der Bibliothek"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Vorschau 540×960): Kamera lief beim Ducken in die Regalreihe durch ein Regal → Weg um das Regalende gelegt; Stiefel unter dem Regal waren kaum zu sehen → Regal angehoben, Kamera tiefer; Etui-Deckel klappte zur Kamera und verdeckte die Kette → Scharnier nach hinten; Länge auf 75 s gebracht",
+        "Durchgang 2 (finales Video): an der Personaltür ging die Kamera 0,2 s durch die Außenwand (grünes Bild) und streifte ein Regalende → Türöffnung in die Wand, Weg korrigiert, 2,5 s neu gerendert; danach keine Einzelbild-Sprünge mehr (Flacker-Skript), kein Schwarzbild",
+        "Ton: Musik 12 dB unter der Stimme (Stimme −16,8 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −17,3 LUFS; Ende 0,22 s nach dem letzten Wort",
+        "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 86 MB"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
+      "upload": {
+        "text": "Mir hat jemand eine Diamantkette in die Tüte gesteckt… 😳 Wem vertraust du? A oder B? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+        "youtube_titel": "Jemand hat mir 48.000 € in die Tüte gesteckt (Teil 1) #shorts",
+        "tiktok_titel": "Das Kaufhaus – Teil 1"
+      },
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4"
+    }
+  ]
+}
