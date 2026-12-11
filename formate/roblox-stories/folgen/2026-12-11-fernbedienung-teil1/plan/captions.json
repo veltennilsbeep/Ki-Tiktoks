@@ -1,0 +1,638 @@
+[
+ {
+  "text": "MEIN CHEF",
+  "start": 0.0,
+  "end": 0.557,
+  "hide": 0.577
+ },
+ {
+  "text": "STAND AUF",
+  "start": 0.577,
+  "end": 0.917,
+  "hide": 0.937
+ },
+ {
+  "text": "DER BÜHNE",
+  "start": 0.937,
+  "end": 1.422,
+  "hide": 1.442
+ },
+ {
+  "text": "UND BEDANKTE",
+  "start": 1.442,
+  "end": 2.035,
+  "hide": 2.055
+ },
+ {
+  "text": "SICH FÜR",
+  "start": 2.055,
+  "end": 2.359,
+  "hide": 2.379
+ },
+ {
+  "text": "DIE IDEE",
+  "start": 2.379,
+  "end": 2.864,
+  "hide": 2.884
+ },
+ {
+  "text": "DIE IHN",
+  "start": 2.884,
+  "end": 3.26,
+  "hide": 3.28
+ },
+ {
+  "text": "GERADE ZUM",
+  "start": 3.28,
+  "end": 3.909,
+  "hide": 3.929
+ },
+ {
+  "text": "PARTNER GEMACHT",
+  "start": 3.929,
+  "end": 4.45,
+  "hide": 4.47
+ },
+ {
+  "text": "HAT",
+  "start": 4.47,
+  "end": 4.737,
+  "hide": 4.769
+ },
+ {
+  "text": "MEINE IDEE",
+  "start": 4.769,
+  "end": 5.61,
+  "hide": 5.642
+ },
+ {
+  "text": "UND ICH",
+  "start": 5.642,
+  "end": 5.997,
+  "hide": 6.017
+ },
+ {
+  "text": "HATTE DIE",
+  "start": 6.017,
+  "end": 6.334,
+  "hide": 6.354
+ },
+ {
+  "text": "FERNBEDIENUNG",
+  "start": 6.354,
+  "end": 6.934,
+  "hide": 6.954
+ },
+ {
+  "text": "FÜR DEN",
+  "start": 6.954,
+  "end": 7.234,
+  "hide": 7.254
+ },
+ {
+  "text": "BEAMER IN",
+  "start": 7.254,
+  "end": 7.647,
+  "hide": 7.667
+ },
+ {
+  "text": "DER HAND",
+  "start": 7.667,
+  "end": 8.129,
+  "hide": 8.283
+ },
+ {
+  "text": "DREI MONATE",
+  "start": 8.283,
+  "end": 8.943,
+  "hide": 8.963
+ },
+ {
+  "text": "VORHER",
+  "start": 8.963,
+  "end": 9.323,
+  "hide": 9.355
+ },
+ {
+  "text": "ICH BIN",
+  "start": 9.355,
+  "end": 9.624,
+  "hide": 9.644
+ },
+ {
+  "text": "ARCHITEKT IN",
+  "start": 9.644,
+  "end": 10.201,
+  "hide": 10.221
+ },
+ {
+  "text": "EINEM KLEINEN",
+  "start": 10.221,
+  "end": 10.826,
+  "hide": 10.846
+ },
+ {
+  "text": "BÜRO",
+  "start": 10.846,
+  "end": 11.356,
+  "hide": 11.376
+ },
+ {
+  "text": "UND ICH",
+  "start": 11.376,
+  "end": 11.572,
+  "hide": 11.592
+ },
+ {
+  "text": "HAB DEN",
+  "start": 11.592,
+  "end": 11.897,
+  "hide": 11.917
+ },
+ {
+  "text": "ENTWURF FÜR",
+  "start": 11.917,
+  "end": 12.366,
+  "hide": 12.386
+ },
+ {
+  "text": "DAS NEUE",
+  "start": 12.386,
+  "end": 12.763,
+  "hide": 12.783
+ },
+ {
+  "text": "RATHAUS",
+  "start": 12.783,
+  "end": 13.232,
+  "hide": 13.252
+ },
+ {
+  "text": "GEZEICHNET",
+  "start": 13.252,
+  "end": 13.806,
+  "hide": 13.837
+ },
+ {
+  "text": "NACHTS",
+  "start": 13.837,
+  "end": 14.432,
+  "hide": 14.452
+ },
+ {
+  "text": "AM WOCHENENDE",
+  "start": 14.452,
+  "end": 15.145,
+  "hide": 15.165
+ },
+ {
+  "text": "GANZ ALLEIN",
+  "start": 15.165,
+  "end": 15.706,
+  "hide": 15.738
+ },
+ {
+  "text": "ICH HAB",
+  "start": 15.738,
+  "end": 15.937,
+  "hide": 15.957
+ },
+ {
+  "text": "EINE KOMISCHE",
+  "start": 15.957,
+  "end": 16.521,
+  "hide": 16.541
+ },
+ {
+  "text": "ANGEWOHNHEIT",
+  "start": 16.541,
+  "end": 17.247,
+  "hide": 17.267
+ },
+ {
+  "text": "JEDE VERSION",
+  "start": 17.267,
+  "end": 18.002,
+  "hide": 18.022
+ },
+ {
+  "text": "SCHICKE ICH",
+  "start": 18.022,
+  "end": 18.367,
+  "hide": 18.387
+ },
+ {
+  "text": "MIR SELBST",
+  "start": 18.387,
+  "end": 18.952,
+  "hide": 18.972
+ },
+ {
+  "text": "PER MAIL",
+  "start": 18.972,
+  "end": 19.393,
+  "hide": 19.447
+ },
+ {
+  "text": "MEIN CHEF",
+  "start": 19.447,
+  "end": 19.812,
+  "hide": 19.832
+ },
+ {
+  "text": "FAND DEN",
+  "start": 19.832,
+  "end": 20.127,
+  "hide": 20.147
+ },
+ {
+  "text": "ENTWURF GUT",
+  "start": 20.147,
+  "end": 20.866,
+  "hide": 20.898
+ },
+ {
+  "text": "SO GUT",
+  "start": 20.898,
+  "end": 21.475,
+  "hide": 21.495
+ },
+ {
+  "text": "DASS ER",
+  "start": 21.495,
+  "end": 21.737,
+  "hide": 21.757
+ },
+ {
+  "text": "MEINEN NAMEN",
+  "start": 21.757,
+  "end": 22.409,
+  "hide": 22.429
+ },
+ {
+  "text": "VOM PLAN",
+  "start": 22.429,
+  "end": 22.895,
+  "hide": 22.915
+ },
+ {
+  "text": "GELÖSCHT HAT",
+  "start": 22.915,
+  "end": 23.473,
+  "hide": 23.505
+ },
+ {
+  "text": "BEIM TERMIN",
+  "start": 23.505,
+  "end": 24.005,
+  "hide": 24.025
+ },
+ {
+  "text": "MIT DER",
+  "start": 24.025,
+  "end": 24.288,
+  "hide": 24.308
+ },
+ {
+  "text": "STADT HAT",
+  "start": 24.308,
+  "end": 24.678,
+  "hide": 24.698
+ },
+ {
+  "text": "ER IHN",
+  "start": 24.698,
+  "end": 24.926,
+  "hide": 24.946
+ },
+ {
+  "text": "ALS SEINEN",
+  "start": 24.946,
+  "end": 25.493,
+  "hide": 25.513
+ },
+ {
+  "text": "VERKAUFT",
+  "start": 25.513,
+  "end": 25.967,
+  "hide": 25.999
+ },
+ {
+  "text": "ICH DURFTE",
+  "start": 25.999,
+  "end": 26.415,
+  "hide": 26.435
+ },
+ {
+  "text": "KAFFEE BRINGEN",
+  "start": 26.435,
+  "end": 27.037,
+  "hide": 27.069
+ },
+ {
+  "text": "UND ALS",
+  "start": 27.069,
+  "end": 27.28,
+  "hide": 27.3
+ },
+ {
+  "text": "ICH NACH",
+  "start": 27.3,
+  "end": 27.536,
+  "hide": 27.556
+ },
+ {
+  "text": "MEINER",
+  "start": 27.556,
+  "end": 27.755,
+  "hide": 27.775
+ },
+ {
+  "text": "VERSPROCHENEN",
+  "start": 27.775,
+  "end": 28.304,
+  "hide": 28.324
+ },
+ {
+  "text": "GEHALTSERHÖHUNG",
+  "start": 28.324,
+  "end": 29.071,
+  "hide": 29.091
+ },
+ {
+  "text": "GEFRAGT HAB",
+  "start": 29.091,
+  "end": 29.802,
+  "hide": 29.822
+ },
+ {
+  "text": "HAT ER",
+  "start": 29.822,
+  "end": 30.021,
+  "hide": 30.041
+ },
+ {
+  "text": "VOR DEM",
+  "start": 30.041,
+  "end": 30.35,
+  "hide": 30.37
+ },
+ {
+  "text": "GANZEN TEAM",
+  "start": 30.37,
+  "end": 31.008,
+  "hide": 31.028
+ },
+ {
+  "text": "GELACHT",
+  "start": 31.028,
+  "end": 31.5,
+  "hide": 31.52
+ },
+ {
+  "text": "IDEEN HAT",
+  "start": 31.52,
+  "end": 32.195,
+  "hide": 32.215
+ },
+ {
+  "text": "HIER NUR",
+  "start": 32.215,
+  "end": 32.597,
+  "hide": 32.617
+ },
+ {
+  "text": "EINER",
+  "start": 32.617,
+  "end": 32.985,
+  "hide": 33.04
+ },
+ {
+  "text": "DANN KAM",
+  "start": 33.04,
+  "end": 33.417,
+  "hide": 33.437
+ },
+ {
+  "text": "DIE JAHRESFEIER",
+  "start": 33.437,
+  "end": 34.214,
+  "hide": 34.245
+ },
+ {
+  "text": "KUNDEN",
+  "start": 34.245,
+  "end": 34.833,
+  "hide": 34.853
+ },
+ {
+  "text": "PRESSE",
+  "start": 34.853,
+  "end": 35.441,
+  "hide": 35.461
+ },
+ {
+  "text": "DER",
+  "start": 35.461,
+  "end": 35.526,
+  "hide": 35.546
+ },
+ {
+  "text": "BÜRGERMEISTER",
+  "start": 35.546,
+  "end": 36.266,
+  "hide": 36.297
+ },
+ {
+  "text": "KURZ VORHER",
+  "start": 36.297,
+  "end": 36.891,
+  "hide": 36.911
+ },
+ {
+  "text": "DRÜCKT ER",
+  "start": 36.911,
+  "end": 37.215,
+  "hide": 37.235
+ },
+ {
+  "text": "MIR DIE",
+  "start": 37.235,
+  "end": 37.468,
+  "hide": 37.488
+ },
+ {
+  "text": "FERNBEDIENUNG",
+  "start": 37.488,
+  "end": 38.045,
+  "hide": 38.065
+ },
+ {
+  "text": "IN DIE",
+  "start": 38.065,
+  "end": 38.478,
+  "hide": 38.498
+ },
+ {
+  "text": "HAND",
+  "start": 38.498,
+  "end": 38.578,
+  "hide": 38.598
+ },
+ {
+  "text": "KLICK EINFACH",
+  "start": 38.598,
+  "end": 39.083,
+  "hide": 39.103
+ },
+ {
+  "text": "WEITER",
+  "start": 39.103,
+  "end": 39.612,
+  "hide": 39.632
+ },
+ {
+  "text": "DAS SCHAFFST",
+  "start": 39.632,
+  "end": 39.997,
+  "hide": 40.017
+ },
+ {
+  "text": "SOGAR DU",
+  "start": 40.017,
+  "end": 40.661,
+  "hide": 40.683
+ },
+ {
+  "text": "WAS ER",
+  "start": 40.683,
+  "end": 40.925,
+  "hide": 40.945
+ },
+ {
+  "text": "NICHT WUSSTE",
+  "start": 40.945,
+  "end": 41.637,
+  "hide": 41.657
+ },
+ {
+  "text": "IN MEINER",
+  "start": 41.657,
+  "end": 42.011,
+  "hide": 42.031
+ },
+ {
+  "text": "TASCHE STECKTE",
+  "start": 42.031,
+  "end": 42.725,
+  "hide": 42.745
+ },
+ {
+  "text": "EIN USB-STICK",
+  "start": 42.745,
+  "end": 43.871,
+  "hide": 43.903
+ },
+ {
+  "text": "MIT JEDER",
+  "start": 43.903,
+  "end": 44.49,
+  "hide": 44.51
+ },
+ {
+  "text": "EINZELNEN MAIL",
+  "start": 44.51,
+  "end": 45.356,
+  "hide": 45.388
+ },
+ {
+  "text": "UND DER",
+  "start": 45.388,
+  "end": 45.563,
+  "hide": 45.583
+ },
+ {
+  "text": "LAPTOP AM",
+  "start": 45.583,
+  "end": 46.15,
+  "hide": 46.17
+ },
+ {
+  "text": "BEAMER STAND",
+  "start": 46.17,
+  "end": 46.736,
+  "hide": 46.756
+ },
+ {
+  "text": "DIREKT NEBEN",
+  "start": 46.756,
+  "end": 47.469,
+  "hide": 47.489
+ },
+ {
+  "text": "MIR",
+  "start": 47.489,
+  "end": 47.701,
+  "hide": 47.732
+ },
+ {
+  "text": "EIN KLICK",
+  "start": 47.732,
+  "end": 48.427,
+  "hide": 48.447
+ },
+ {
+  "text": "UND JEDER",
+  "start": 48.447,
+  "end": 48.84,
+  "hide": 48.86
+ },
+ {
+  "text": "IM SAAL",
+  "start": 48.86,
+  "end": 49.205,
+  "hide": 49.225
+ },
+ {
+  "text": "HÄTTE ES",
+  "start": 49.225,
+  "end": 49.533,
+  "hide": 49.553
+ },
+ {
+  "text": "GESEHEN",
+  "start": 49.553,
+  "end": 49.941,
+  "hide": 50.05
+ },
+ {
+  "text": "HÄTTEST DU",
+  "start": 50.05,
+  "end": 50.399,
+  "hide": 50.419
+ },
+ {
+  "text": "IHN AUFFLIEGEN",
+  "start": 50.419,
+  "end": 51.247,
+  "hide": 51.267
+ },
+ {
+  "text": "LASSEN",
+  "start": 51.267,
+  "end": 51.266,
+  "hide": 51.286
+ },
+ {
+  "text": "TEIL ZWEI",
+  "start": 51.286,
+  "end": 51.841,
+  "hide": 51.861
+ },
+ {
+  "text": "KOMMT MORGEN",
+  "start": 51.861,
+  "end": 52.599,
+  "hide": 52.85
+ }
+]

@@ -1,0 +1,1138 @@
+{
+ "provisional": false,
+ "tempo": 1.1,
+ "duration": 52.85,
+ "audio": 52.708,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "Mein Chef stand auf der Bühne und bedankte sich für die Idee, die ihn gerade zum Partner gemacht hat.",
+   "start": 0.0,
+   "end": 4.737,
+   "f0": 0,
+   "f1": 142,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 0.0,
+     "end": 0.196
+    },
+    {
+     "w": "Chef",
+     "start": 0.216,
+     "end": 0.557
+    },
+    {
+     "w": "stand",
+     "start": 0.577,
+     "end": 0.773
+    },
+    {
+     "w": "auf",
+     "start": 0.793,
+     "end": 0.917
+    },
+    {
+     "w": "der",
+     "start": 0.937,
+     "end": 1.061
+    },
+    {
+     "w": "Bühne",
+     "start": 1.081,
+     "end": 1.422
+    },
+    {
+     "w": "und",
+     "start": 1.442,
+     "end": 1.674
+    },
+    {
+     "w": "bedankte",
+     "start": 1.694,
+     "end": 2.035
+    },
+    {
+     "w": "sich",
+     "start": 2.055,
+     "end": 2.215
+    },
+    {
+     "w": "für",
+     "start": 2.235,
+     "end": 2.359
+    },
+    {
+     "w": "die",
+     "start": 2.379,
+     "end": 2.503
+    },
+    {
+     "w": "Idee,",
+     "start": 2.523,
+     "end": 2.864
+    },
+    {
+     "w": "die",
+     "start": 2.884,
+     "end": 3.08
+    },
+    {
+     "w": "ihn",
+     "start": 3.1,
+     "end": 3.26
+    },
+    {
+     "w": "gerade",
+     "start": 3.28,
+     "end": 3.585
+    },
+    {
+     "w": "zum",
+     "start": 3.605,
+     "end": 3.909
+    },
+    {
+     "w": "Partner",
+     "start": 3.929,
+     "end": 4.161
+    },
+    {
+     "w": "gemacht",
+     "start": 4.181,
+     "end": 4.45
+    },
+    {
+     "w": "hat.",
+     "start": 4.47,
+     "end": 4.737
+    }
+   ]
+  },
+  {
+   "text": "Meine Idee.",
+   "start": 4.769,
+   "end": 5.61,
+   "f0": 143,
+   "f1": 168,
+   "words": [
+    {
+     "w": "Meine",
+     "start": 4.769,
+     "end": 5.187
+    },
+    {
+     "w": "Idee.",
+     "start": 5.207,
+     "end": 5.61
+    }
+   ]
+  },
+  {
+   "text": "Und ich hatte die Fernbedienung für den Beamer in der Hand.",
+   "start": 5.642,
+   "end": 8.129,
+   "f0": 169,
+   "f1": 244,
+   "words": [
+    {
+     "w": "Und",
+     "start": 5.642,
+     "end": 5.772
+    },
+    {
+     "w": "ich",
+     "start": 5.792,
+     "end": 5.997
+    },
+    {
+     "w": "hatte",
+     "start": 6.017,
+     "end": 6.222
+    },
+    {
+     "w": "die",
+     "start": 6.242,
+     "end": 6.334
+    },
+    {
+     "w": "Fernbedienung",
+     "start": 6.354,
+     "end": 6.934
+    },
+    {
+     "w": "für",
+     "start": 6.954,
+     "end": 7.084
+    },
+    {
+     "w": "den",
+     "start": 7.104,
+     "end": 7.234
+    },
+    {
+     "w": "Beamer",
+     "start": 7.254,
+     "end": 7.534
+    },
+    {
+     "w": "in",
+     "start": 7.554,
+     "end": 7.647
+    },
+    {
+     "w": "der",
+     "start": 7.667,
+     "end": 8.059
+    },
+    {
+     "w": "Hand.",
+     "start": 8.079,
+     "end": 8.129
+    }
+   ]
+  },
+  {
+   "text": "Drei Monate vorher.",
+   "start": 8.283,
+   "end": 9.323,
+   "f0": 248,
+   "f1": 280,
+   "words": [
+    {
+     "w": "Drei",
+     "start": 8.283,
+     "end": 8.506
+    },
+    {
+     "w": "Monate",
+     "start": 8.526,
+     "end": 8.943
+    },
+    {
+     "w": "vorher.",
+     "start": 8.963,
+     "end": 9.323
+    }
+   ]
+  },
+  {
+   "text": "Ich bin Architekt in einem kleinen Büro, und ich hab den Entwurf für das neue Rathaus gezeichnet.",
+   "start": 9.355,
+   "end": 13.806,
+   "f0": 281,
+   "f1": 414,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 9.355,
+     "end": 9.479
+    },
+    {
+     "w": "bin",
+     "start": 9.499,
+     "end": 9.624
+    },
+    {
+     "w": "Architekt",
+     "start": 9.644,
+     "end": 10.093
+    },
+    {
+     "w": "in",
+     "start": 10.113,
+     "end": 10.201
+    },
+    {
+     "w": "einem",
+     "start": 10.221,
+     "end": 10.49
+    },
+    {
+     "w": "kleinen",
+     "start": 10.51,
+     "end": 10.826
+    },
+    {
+     "w": "Büro,",
+     "start": 10.846,
+     "end": 11.356
+    },
+    {
+     "w": "und",
+     "start": 11.376,
+     "end": 11.464
+    },
+    {
+     "w": "ich",
+     "start": 11.484,
+     "end": 11.572
+    },
+    {
+     "w": "hab",
+     "start": 11.592,
+     "end": 11.716
+    },
+    {
+     "w": "den",
+     "start": 11.736,
+     "end": 11.897
+    },
+    {
+     "w": "Entwurf",
+     "start": 11.917,
+     "end": 12.258
+    },
+    {
+     "w": "für",
+     "start": 12.278,
+     "end": 12.366
+    },
+    {
+     "w": "das",
+     "start": 12.386,
+     "end": 12.51
+    },
+    {
+     "w": "neue",
+     "start": 12.53,
+     "end": 12.763
+    },
+    {
+     "w": "Rathaus",
+     "start": 12.783,
+     "end": 13.232
+    },
+    {
+     "w": "gezeichnet.",
+     "start": 13.252,
+     "end": 13.806
+    }
+   ]
+  },
+  {
+   "text": "Nachts, am Wochenende, ganz allein.",
+   "start": 13.837,
+   "end": 15.706,
+   "f0": 415,
+   "f1": 471,
+   "words": [
+    {
+     "w": "Nachts,",
+     "start": 13.837,
+     "end": 14.432
+    },
+    {
+     "w": "am",
+     "start": 14.452,
+     "end": 14.58
+    },
+    {
+     "w": "Wochenende,",
+     "start": 14.6,
+     "end": 15.145
+    },
+    {
+     "w": "ganz",
+     "start": 15.165,
+     "end": 15.428
+    },
+    {
+     "w": "allein.",
+     "start": 15.448,
+     "end": 15.706
+    }
+   ]
+  },
+  {
+   "text": "Ich hab eine komische Angewohnheit: Jede Version schicke ich mir selbst per Mail.",
+   "start": 15.738,
+   "end": 19.393,
+   "f0": 472,
+   "f1": 582,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 15.738,
+     "end": 15.827
+    },
+    {
+     "w": "hab",
+     "start": 15.847,
+     "end": 15.937
+    },
+    {
+     "w": "eine",
+     "start": 15.957,
+     "end": 16.156
+    },
+    {
+     "w": "komische",
+     "start": 16.176,
+     "end": 16.521
+    },
+    {
+     "w": "Angewohnheit:",
+     "start": 16.541,
+     "end": 17.247
+    },
+    {
+     "w": "Jede",
+     "start": 17.267,
+     "end": 17.491
+    },
+    {
+     "w": "Version",
+     "start": 17.511,
+     "end": 18.002
+    },
+    {
+     "w": "schicke",
+     "start": 18.022,
+     "end": 18.258
+    },
+    {
+     "w": "ich",
+     "start": 18.278,
+     "end": 18.367
+    },
+    {
+     "w": "mir",
+     "start": 18.387,
+     "end": 18.586
+    },
+    {
+     "w": "selbst",
+     "start": 18.606,
+     "end": 18.952
+    },
+    {
+     "w": "per",
+     "start": 18.972,
+     "end": 19.098
+    },
+    {
+     "w": "Mail.",
+     "start": 19.118,
+     "end": 19.393
+    }
+   ]
+  },
+  {
+   "text": "Mein Chef fand den Entwurf gut.",
+   "start": 19.447,
+   "end": 20.866,
+   "f0": 583,
+   "f1": 626,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 19.447,
+     "end": 19.672
+    },
+    {
+     "w": "Chef",
+     "start": 19.692,
+     "end": 19.812
+    },
+    {
+     "w": "fand",
+     "start": 19.832,
+     "end": 19.987
+    },
+    {
+     "w": "den",
+     "start": 20.007,
+     "end": 20.127
+    },
+    {
+     "w": "Entwurf",
+     "start": 20.147,
+     "end": 20.512
+    },
+    {
+     "w": "gut.",
+     "start": 20.532,
+     "end": 20.866
+    }
+   ]
+  },
+  {
+   "text": "So gut, dass er meinen Namen vom Plan gelöscht hat.",
+   "start": 20.898,
+   "end": 23.473,
+   "f0": 627,
+   "f1": 704,
+   "words": [
+    {
+     "w": "So",
+     "start": 20.898,
+     "end": 21.102
+    },
+    {
+     "w": "gut,",
+     "start": 21.122,
+     "end": 21.475
+    },
+    {
+     "w": "dass",
+     "start": 21.495,
+     "end": 21.625
+    },
+    {
+     "w": "er",
+     "start": 21.645,
+     "end": 21.737
+    },
+    {
+     "w": "meinen",
+     "start": 21.757,
+     "end": 22.073
+    },
+    {
+     "w": "Namen",
+     "start": 22.093,
+     "end": 22.409
+    },
+    {
+     "w": "vom",
+     "start": 22.429,
+     "end": 22.708
+    },
+    {
+     "w": "Plan",
+     "start": 22.728,
+     "end": 22.895
+    },
+    {
+     "w": "gelöscht",
+     "start": 22.915,
+     "end": 23.268
+    },
+    {
+     "w": "hat.",
+     "start": 23.288,
+     "end": 23.473
+    }
+   ]
+  },
+  {
+   "text": "Beim Termin mit der Stadt hat er ihn als seinen verkauft.",
+   "start": 23.505,
+   "end": 25.967,
+   "f0": 705,
+   "f1": 779,
+   "words": [
+    {
+     "w": "Beim",
+     "start": 23.505,
+     "end": 23.721
+    },
+    {
+     "w": "Termin",
+     "start": 23.741,
+     "end": 24.005
+    },
+    {
+     "w": "mit",
+     "start": 24.025,
+     "end": 24.147
+    },
+    {
+     "w": "der",
+     "start": 24.167,
+     "end": 24.288
+    },
+    {
+     "w": "Stadt",
+     "start": 24.308,
+     "end": 24.572
+    },
+    {
+     "w": "hat",
+     "start": 24.592,
+     "end": 24.678
+    },
+    {
+     "w": "er",
+     "start": 24.698,
+     "end": 24.784
+    },
+    {
+     "w": "ihn",
+     "start": 24.804,
+     "end": 24.926
+    },
+    {
+     "w": "als",
+     "start": 24.946,
+     "end": 25.139
+    },
+    {
+     "w": "seinen",
+     "start": 25.159,
+     "end": 25.493
+    },
+    {
+     "w": "verkauft.",
+     "start": 25.513,
+     "end": 25.967
+    }
+   ]
+  },
+  {
+   "text": "Ich durfte Kaffee bringen.",
+   "start": 25.999,
+   "end": 27.037,
+   "f0": 780,
+   "f1": 811,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 25.999,
+     "end": 26.088
+    },
+    {
+     "w": "durfte",
+     "start": 26.108,
+     "end": 26.415
+    },
+    {
+     "w": "Kaffee",
+     "start": 26.435,
+     "end": 26.706
+    },
+    {
+     "w": "bringen.",
+     "start": 26.726,
+     "end": 27.037
+    }
+   ]
+  },
+  {
+   "text": "Und als ich nach meiner versprochenen Gehaltserhöhung gefragt hab, hat er vor dem ganzen Team gelacht: Ideen hat hier nur einer.",
+   "start": 27.069,
+   "end": 32.985,
+   "f0": 812,
+   "f1": 990,
+   "words": [
+    {
+     "w": "Und",
+     "start": 27.069,
+     "end": 27.171
+    },
+    {
+     "w": "als",
+     "start": 27.191,
+     "end": 27.28
+    },
+    {
+     "w": "ich",
+     "start": 27.3,
+     "end": 27.39
+    },
+    {
+     "w": "nach",
+     "start": 27.41,
+     "end": 27.536
+    },
+    {
+     "w": "meiner",
+     "start": 27.556,
+     "end": 27.755
+    },
+    {
+     "w": "versprochenen",
+     "start": 27.775,
+     "end": 28.304
+    },
+    {
+     "w": "Gehaltserhöhung",
+     "start": 28.324,
+     "end": 29.071
+    },
+    {
+     "w": "gefragt",
+     "start": 29.091,
+     "end": 29.437
+    },
+    {
+     "w": "hab,",
+     "start": 29.457,
+     "end": 29.802
+    },
+    {
+     "w": "hat",
+     "start": 29.822,
+     "end": 29.912
+    },
+    {
+     "w": "er",
+     "start": 29.932,
+     "end": 30.021
+    },
+    {
+     "w": "vor",
+     "start": 30.041,
+     "end": 30.167
+    },
+    {
+     "w": "dem",
+     "start": 30.187,
+     "end": 30.35
+    },
+    {
+     "w": "ganzen",
+     "start": 30.37,
+     "end": 30.789
+    },
+    {
+     "w": "Team",
+     "start": 30.809,
+     "end": 31.008
+    },
+    {
+     "w": "gelacht:",
+     "start": 31.028,
+     "end": 31.5
+    },
+    {
+     "w": "Ideen",
+     "start": 31.52,
+     "end": 32.085
+    },
+    {
+     "w": "hat",
+     "start": 32.105,
+     "end": 32.195
+    },
+    {
+     "w": "hier",
+     "start": 32.215,
+     "end": 32.378
+    },
+    {
+     "w": "nur",
+     "start": 32.398,
+     "end": 32.597
+    },
+    {
+     "w": "einer.",
+     "start": 32.617,
+     "end": 32.985
+    }
+   ]
+  },
+  {
+   "text": "Dann kam die Jahresfeier.",
+   "start": 33.04,
+   "end": 34.214,
+   "f0": 991,
+   "f1": 1026,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 33.04,
+     "end": 33.237
+    },
+    {
+     "w": "kam",
+     "start": 33.257,
+     "end": 33.417
+    },
+    {
+     "w": "die",
+     "start": 33.437,
+     "end": 33.526
+    },
+    {
+     "w": "Jahresfeier.",
+     "start": 33.546,
+     "end": 34.214
+    }
+   ]
+  },
+  {
+   "text": "Kunden, Presse, der Bürgermeister.",
+   "start": 34.245,
+   "end": 36.266,
+   "f0": 1027,
+   "f1": 1088,
+   "words": [
+    {
+     "w": "Kunden,",
+     "start": 34.245,
+     "end": 34.833
+    },
+    {
+     "w": "Presse,",
+     "start": 34.853,
+     "end": 35.441
+    },
+    {
+     "w": "der",
+     "start": 35.461,
+     "end": 35.526
+    },
+    {
+     "w": "Bürgermeister.",
+     "start": 35.546,
+     "end": 36.266
+    }
+   ]
+  },
+  {
+   "text": "Kurz vorher drückt er mir die Fernbedienung in die Hand: Klick einfach weiter, das schaffst sogar du.",
+   "start": 36.297,
+   "end": 40.661,
+   "f0": 1089,
+   "f1": 1220,
+   "words": [
+    {
+     "w": "Kurz",
+     "start": 36.297,
+     "end": 36.602
+    },
+    {
+     "w": "vorher",
+     "start": 36.622,
+     "end": 36.891
+    },
+    {
+     "w": "drückt",
+     "start": 36.911,
+     "end": 37.107
+    },
+    {
+     "w": "er",
+     "start": 37.127,
+     "end": 37.215
+    },
+    {
+     "w": "mir",
+     "start": 37.235,
+     "end": 37.36
+    },
+    {
+     "w": "die",
+     "start": 37.38,
+     "end": 37.468
+    },
+    {
+     "w": "Fernbedienung",
+     "start": 37.488,
+     "end": 38.045
+    },
+    {
+     "w": "in",
+     "start": 38.065,
+     "end": 38.153
+    },
+    {
+     "w": "die",
+     "start": 38.173,
+     "end": 38.478
+    },
+    {
+     "w": "Hand:",
+     "start": 38.498,
+     "end": 38.578
+    },
+    {
+     "w": "Klick",
+     "start": 38.598,
+     "end": 38.758
+    },
+    {
+     "w": "einfach",
+     "start": 38.778,
+     "end": 39.083
+    },
+    {
+     "w": "weiter,",
+     "start": 39.103,
+     "end": 39.612
+    },
+    {
+     "w": "das",
+     "start": 39.632,
+     "end": 39.696
+    },
+    {
+     "w": "schaffst",
+     "start": 39.716,
+     "end": 39.997
+    },
+    {
+     "w": "sogar",
+     "start": 40.017,
+     "end": 40.591
+    },
+    {
+     "w": "du.",
+     "start": 40.611,
+     "end": 40.661
+    }
+   ]
+  },
+  {
+   "text": "Was er nicht wusste: In meiner Tasche steckte ein USB-Stick.",
+   "start": 40.683,
+   "end": 43.871,
+   "f0": 1220,
+   "f1": 1316,
+   "words": [
+    {
+     "w": "Was",
+     "start": 40.683,
+     "end": 40.782
+    },
+    {
+     "w": "er",
+     "start": 40.802,
+     "end": 40.925
+    },
+    {
+     "w": "nicht",
+     "start": 40.945,
+     "end": 41.139
+    },
+    {
+     "w": "wusste:",
+     "start": 41.159,
+     "end": 41.637
+    },
+    {
+     "w": "In",
+     "start": 41.657,
+     "end": 41.725
+    },
+    {
+     "w": "meiner",
+     "start": 41.745,
+     "end": 42.011
+    },
+    {
+     "w": "Tasche",
+     "start": 42.031,
+     "end": 42.332
+    },
+    {
+     "w": "steckte",
+     "start": 42.352,
+     "end": 42.725
+    },
+    {
+     "w": "ein",
+     "start": 42.745,
+     "end": 42.904
+    },
+    {
+     "w": "USB-Stick.",
+     "start": 42.924,
+     "end": 43.871
+    }
+   ]
+  },
+  {
+   "text": "Mit jeder einzelnen Mail.",
+   "start": 43.903,
+   "end": 45.356,
+   "f0": 1317,
+   "f1": 1361,
+   "words": [
+    {
+     "w": "Mit",
+     "start": 43.903,
+     "end": 44.035
+    },
+    {
+     "w": "jeder",
+     "start": 44.055,
+     "end": 44.49
+    },
+    {
+     "w": "einzelnen",
+     "start": 44.51,
+     "end": 45.021
+    },
+    {
+     "w": "Mail.",
+     "start": 45.041,
+     "end": 45.356
+    }
+   ]
+  },
+  {
+   "text": "Und der Laptop am Beamer stand direkt neben mir.",
+   "start": 45.388,
+   "end": 47.701,
+   "f0": 1362,
+   "f1": 1431,
+   "words": [
+    {
+     "w": "Und",
+     "start": 45.388,
+     "end": 45.453
+    },
+    {
+     "w": "der",
+     "start": 45.473,
+     "end": 45.563
+    },
+    {
+     "w": "Laptop",
+     "start": 45.583,
+     "end": 46.003
+    },
+    {
+     "w": "am",
+     "start": 46.023,
+     "end": 46.15
+    },
+    {
+     "w": "Beamer",
+     "start": 46.17,
+     "end": 46.516
+    },
+    {
+     "w": "stand",
+     "start": 46.536,
+     "end": 46.736
+    },
+    {
+     "w": "direkt",
+     "start": 46.756,
+     "end": 47.176
+    },
+    {
+     "w": "neben",
+     "start": 47.196,
+     "end": 47.469
+    },
+    {
+     "w": "mir.",
+     "start": 47.489,
+     "end": 47.701
+    }
+   ]
+  },
+  {
+   "text": "Ein Klick, und jeder im Saal hätte es gesehen.",
+   "start": 47.732,
+   "end": 49.941,
+   "f0": 1432,
+   "f1": 1498,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 47.732,
+     "end": 47.968
+    },
+    {
+     "w": "Klick,",
+     "start": 47.988,
+     "end": 48.427
+    },
+    {
+     "w": "und",
+     "start": 48.447,
+     "end": 48.548
+    },
+    {
+     "w": "jeder",
+     "start": 48.568,
+     "end": 48.84
+    },
+    {
+     "w": "im",
+     "start": 48.86,
+     "end": 48.986
+    },
+    {
+     "w": "Saal",
+     "start": 49.006,
+     "end": 49.205
+    },
+    {
+     "w": "hätte",
+     "start": 49.225,
+     "end": 49.423
+    },
+    {
+     "w": "es",
+     "start": 49.443,
+     "end": 49.533
+    },
+    {
+     "w": "gesehen.",
+     "start": 49.553,
+     "end": 49.941
+    }
+   ]
+  },
+  {
+   "text": "Hättest du ihn auffliegen lassen?",
+   "start": 50.05,
+   "end": 51.266,
+   "f0": 1502,
+   "f1": 1538,
+   "words": [
+    {
+     "w": "Hättest",
+     "start": 50.05,
+     "end": 50.288
+    },
+    {
+     "w": "du",
+     "start": 50.308,
+     "end": 50.399
+    },
+    {
+     "w": "ihn",
+     "start": 50.419,
+     "end": 50.546
+    },
+    {
+     "w": "auffliegen",
+     "start": 50.566,
+     "end": 51.247
+    },
+    {
+     "w": "lassen?",
+     "start": 51.267,
+     "end": 51.266
+    }
+   ]
+  },
+  {
+   "text": "Teil zwei kommt morgen.",
+   "start": 51.286,
+   "end": 52.599,
+   "f0": 1539,
+   "f1": 1578,
+   "words": [
+    {
+     "w": "Teil",
+     "start": 51.286,
+     "end": 51.554
+    },
+    {
+     "w": "zwei",
+     "start": 51.574,
+     "end": 51.841
+    },
+    {
+     "w": "kommt",
+     "start": 51.861,
+     "end": 52.128
+    },
+    {
+     "w": "morgen.",
+     "start": 52.148,
+     "end": 52.599
+    }
+   ]
+  }
+ ]
+}
