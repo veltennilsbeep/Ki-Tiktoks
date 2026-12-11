@@ -25,14 +25,16 @@
         "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 86 MB"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
       "upload": {
         "text": "Mir hat jemand eine Diamantkette in die Tüte gesteckt… 😳 Vertraust du Frau Roth oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
         "youtube_titel": "Jemand hat mir 48.000 € in die Tüte gesteckt (Teil 1) #shorts",
         "tiktok_titel": "Das Kaufhaus – Teil 1"
       },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4"
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
+      "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
+      "metricool_id": 464233975
     },
     {
       "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
@@ -57,14 +59,16 @@
         "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 93 MB"
       ],
       "slot": "18:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
       "upload": {
         "text": "Ich hab mich als Schaufensterpuppe versteckt… und dann zeigt der Weihnachtsmann einen Polizeiausweis 😳 Vertraust du dem Weihnachtsmann oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
         "youtube_titel": "Der Weihnachtsmann ist Polizist?! (Teil 2) #shorts",
         "tiktok_titel": "Das Kaufhaus – Teil 2"
       },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4"
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
+      "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
+      "metricool_id": 464234095
     }
   ]
 }

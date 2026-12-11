@@ -21,7 +21,7 @@
     "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 79 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-11-tier-doku-pferd.mp4",
    "upload": {
     "text": "Dein Pferd braucht KEINE Box 🐴 Es braucht Bewegung, Futter rund um die Uhr und eine Herde – wir bauen Offenstall, Paddock, Heuraufe, Tränke & Weide. #tierarchitekt #pferd #pferde #haustiere #tiertipps #animation #shorts",
@@ -29,7 +29,9 @@
     "tiktok_titel": "Dein Pferd braucht KEINE Box 🐴",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-tier-doku-pferd.mp4"
    },
-   "version": "v1"
+   "version": "v1",
+   "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
+   "metricool_id": 464234205
   }
  ]
 }

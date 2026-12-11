@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-11",
-  "stand": "14:05 – Chat: Notfall-Alarm Kaufhaus T1+T2 v2",
+  "stand": "18:14 – Upload",
   "zusammenfassung": "Volltreffer: „14 Tage bis sie kommt“ Folge 1 hat auf TikTok 455.505 Views, 11.349 Likes und 5.287 Shares in 20 h – mit Abstand das größte Video aller Kanäle, F2 liegt schon bei 41k. Tier Architekt hat zwei neue Hits: Katze 26,9k auf YouTube und Hund 3,8k auf TikTok (sonst ~100). Notfall-Alarm Schulbus Teil 1 solide mit 3,8k, aber wenig Kommentare. Ronblox (pausiert): Zauberschule/Krimi nur 236/280. Problem: Notfall-Lauf „Studio 2e“ hat keine Connectoren – Kaufhaus Teil 1+2 entsteht heute nicht automatisch.",
   "kanaele": [
     {
@@ -190,7 +190,7 @@
         "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 79 MB"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-11-tier-doku-pferd.mp4",
       "upload": {
         "text": "Dein Pferd braucht KEINE Box 🐴 Es braucht Bewegung, Futter rund um die Uhr und eine Herde – wir bauen Offenstall, Paddock, Heuraufe, Tränke & Weide. #tierarchitekt #pferd #pferde #haustiere #tiertipps #animation #shorts",
@@ -198,7 +198,9 @@
         "tiktok_titel": "Dein Pferd braucht KEINE Box 🐴",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-tier-doku-pferd.mp4"
       },
-      "version": "v1"
+      "version": "v1",
+      "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
+      "metricool_id": 464234205
     },
     {
       "id": "2026-12-11-notfall-alarm-kaufhaus-teil1",
@@ -225,14 +227,16 @@
         "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 86 MB"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
       "upload": {
         "text": "Mir hat jemand eine Diamantkette in die Tüte gesteckt… 😳 Vertraust du Frau Roth oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
         "youtube_titel": "Jemand hat mir 48.000 € in die Tüte gesteckt (Teil 1) #shorts",
         "tiktok_titel": "Das Kaufhaus – Teil 1"
       },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4"
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
+      "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
+      "metricool_id": 464233975
     },
     {
       "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
@@ -257,14 +261,16 @@
         "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 93 MB"
       ],
       "slot": "18:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
       "upload": {
         "text": "Ich hab mich als Schaufensterpuppe versteckt… und dann zeigt der Weihnachtsmann einen Polizeiausweis 😳 Vertraust du dem Weihnachtsmann oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
         "youtube_titel": "Der Weihnachtsmann ist Polizist?! (Teil 2) #shorts",
         "tiktok_titel": "Das Kaufhaus – Teil 2"
       },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4"
+      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
+      "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
+      "metricool_id": 464234095
     },
     {
       "id": "2026-12-10-tier-doku-chinchilla",
