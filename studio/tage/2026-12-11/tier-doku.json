@@ -18,10 +18,11 @@
    "pruefung": [
     "Durchgang 1 (6 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Box-Innenansicht zeigte nur den Pferdehintern → Box von oben; Anhänger hinten zu → offen gebaut, Pferd ragte übers Dach → Anhänger höher; Kameras in Wohnhaus-/Scheunendach und in einer Baumkrone → versetzt; Pferd verdeckte Heuraufe und Wälzplatz → umgestellt; Köpfe abgeschnitten → Einstellungen weiter; Pfützen stachen durch den Kies; blauer Streifen auf der Rampe flackerte; schwarze Flacker-Striche an fernen Feldkanten → Bodenebenen ohne Kontur-Pass + Near-Plane je Abstand",
     "Durchgang 2 (final 1080×1920 ss2): Kontaktblatt ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Regen/Bewegung; Weide-Pfosten-Einstellung (Scheunenwand + Traktor) noch mal neu gesetzt und nachgerendert. Ehrlich: Pferde-Modell ist einfach (rund, dünne Beine), das Wälzen sieht etwas klumpig aus, bei „zwei Reihen Band“ läuft kurz eine dünne schwarze Linie (Band von der Kante) durchs Bild",
-    "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 79 MB"
+    "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 79 MB",
+    "Nils im Chat 11.12. (vormittags): „nicht so gut“, nicht hochladen – bleibt Reserve. Ersatz für Slot 12.12. 10:00: Salamander mit Abfrage am Ende."
    ],
    "slot": "10:00",
-   "status": "eingeplant",
+   "status": "gestoppt",
    "vorschau": "vorschau/2026-12-11-tier-doku-pferd.mp4",
    "upload": {
     "text": "Dein Pferd braucht KEINE Box 🐴 Es braucht Bewegung, Futter rund um die Uhr und eine Herde – wir bauen Offenstall, Paddock, Heuraufe, Tränke & Weide. #tierarchitekt #pferd #pferde #haustiere #tiertipps #animation #shorts",
