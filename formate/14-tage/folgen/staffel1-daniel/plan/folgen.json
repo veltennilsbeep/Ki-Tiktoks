@@ -57,15 +57,15 @@
  },
  {
   "n": 5,
-  "titel": "Zähne (Verlierer Abstimmung 2)",
-  "option": "Verlierer",
+  "titel": "Zähne (Zahnarzt, Zahnseide, Bleaching)",
+  "option": "Verlierer Abstimmung 2 – ZÄHNE",
   "abstimmung_ende": [
    "HAUT",
    "BRILLE"
   ],
   "slot": "2026-12-12 10:00",
-  "metricool_id": null,
-  "status": "offen"
+  "metricool_id": 463650639,
+  "status": "eingeplant"
  },
  {
   "n": 6,

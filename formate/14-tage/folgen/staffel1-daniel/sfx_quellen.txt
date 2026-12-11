@@ -25,3 +25,6 @@ wachs_riss.mp3  = tape_peel.mp3 (aus in-dieser-stadt/folgen/haustier)
 schrei.mp3      = Mixkit 746 „Falling male scream“ (aus in-dieser-stadt/FuenfSekunden), dumpf gefiltert
 voegel.mp3      = birds.mp3 (aus frutiger-aero/Plastikhaus vd3)
 glitzer.mp3     = Mixkit 2533 „Magic key“ (aus in-dieser-stadt/FuenfSekunden)
+uhr_tick.mp3 – Mixkit 1045 Tick-tock clock close up (aus meine-schule/folgen/2026-12-09-tierschule/sfx)
+ding.mp3 – aus meine-schule/folgen/2026-12-10-direktor/sfx
+gasp_male.mp3 – aus shared/sound-effects

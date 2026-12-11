@@ -1,0 +1,1126 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.979,
+"end": 3.985,
+"words": [
+{
+"w": "Er",
+"start": 0.979,
+"end": 1.204
+},
+{
+"w": "stinkt,",
+"start": 1.204,
+"end": 1.628
+},
+{
+"w": "er",
+"start": 1.628,
+"end": 1.809
+},
+{
+"w": "hat",
+"start": 1.809,
+"end": 2.008
+},
+{
+"w": "Fliegen,",
+"start": 2.008,
+"end": 2.636
+},
+{
+"w": "und",
+"start": 2.636,
+"end": 2.909
+},
+{
+"w": "er",
+"start": 2.909,
+"end": 3.109
+},
+{
+"w": "hat",
+"start": 3.109,
+"end": 3.308
+},
+{
+"w": "ein",
+"start": 3.308,
+"end": 3.581
+},
+{
+"w": "Problem:",
+"start": 3.581,
+"end": 3.985
+}
+]
+},
+{
+"text": "In zehn Tagen kommt seine Discord-Freundin Lea.",
+"start": 4.005,
+"end": 6.404,
+"words": [
+{
+"w": "In",
+"start": 4.005,
+"end": 4.214
+},
+{
+"w": "zehn",
+"start": 4.214,
+"end": 4.427
+},
+{
+"w": "Tagen",
+"start": 4.427,
+"end": 4.815
+},
+{
+"w": "kommt",
+"start": 4.815,
+"end": 5.009
+},
+{
+"w": "seine",
+"start": 5.009,
+"end": 5.303
+},
+{
+"w": "Discord-Freundin",
+"start": 5.303,
+"end": 6.116
+},
+{
+"w": "Lea.",
+"start": 6.116,
+"end": 6.404
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.555,
+"end": 8.391,
+"words": [
+{
+"w": "Sie",
+"start": 6.555,
+"end": 6.751
+},
+{
+"w": "weiß",
+"start": 6.751,
+"end": 6.998
+},
+{
+"w": "nicht,",
+"start": 6.998,
+"end": 7.208
+},
+{
+"w": "wie",
+"start": 7.208,
+"end": 7.383
+},
+{
+"w": "er",
+"start": 7.383,
+"end": 7.539
+},
+{
+"w": "wirklich",
+"start": 7.539,
+"end": 7.942
+},
+{
+"w": "aussieht.",
+"start": 7.942,
+"end": 8.391
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.421,
+"end": 9.86,
+"words": [
+{
+"w": "Und",
+"start": 8.421,
+"end": 8.687
+},
+{
+"w": "ihr",
+"start": 8.687,
+"end": 9.0
+},
+{
+"w": "müsst",
+"start": 9.0,
+"end": 9.213
+},
+{
+"w": "ihm",
+"start": 9.213,
+"end": 9.407
+},
+{
+"w": "helfen.",
+"start": 9.407,
+"end": 9.86
+}
+]
+},
+{
+"text": "Inzwischen ist er geduscht, und die Haare sitzen.",
+"start": 9.962,
+"end": 12.538,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.962,
+"end": 10.456
+},
+{
+"w": "ist",
+"start": 10.456,
+"end": 10.611
+},
+{
+"w": "er",
+"start": 10.611,
+"end": 10.803
+},
+{
+"w": "geduscht,",
+"start": 10.803,
+"end": 11.371
+},
+{
+"w": "und",
+"start": 11.371,
+"end": 11.6
+},
+{
+"w": "die",
+"start": 11.6,
+"end": 11.773
+},
+{
+"w": "Haare",
+"start": 11.773,
+"end": 12.119
+},
+{
+"w": "sitzen.",
+"start": 12.119,
+"end": 12.538
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 12.593,
+"end": 14.459,
+"words": [
+{
+"w": "Und",
+"start": 12.593,
+"end": 12.761
+},
+{
+"w": "jetzt",
+"start": 12.761,
+"end": 13.05
+},
+{
+"w": "das,",
+"start": 13.05,
+"end": 13.319
+},
+{
+"w": "was",
+"start": 13.319,
+"end": 13.497
+},
+{
+"w": "knapp",
+"start": 13.497,
+"end": 13.748
+},
+{
+"w": "verloren",
+"start": 13.748,
+"end": 14.244
+},
+{
+"w": "hat:",
+"start": 14.244,
+"end": 14.459
+}
+]
+},
+{
+"text": "Zähne.",
+"start": 14.568,
+"end": 15.093,
+"words": [
+{
+"w": "Zähne.",
+"start": 14.568,
+"end": 15.093
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 15.195,
+"end": 15.829,
+"words": [
+{
+"w": "Also",
+"start": 15.195,
+"end": 15.53
+},
+{
+"w": "gut.",
+"start": 15.53,
+"end": 15.829
+}
+]
+},
+{
+"text": "Seine Zähne haben folgende Probleme:",
+"start": 15.931,
+"end": 17.775,
+"words": [
+{
+"w": "Seine",
+"start": 15.931,
+"end": 16.229
+},
+{
+"w": "Zähne",
+"start": 16.229,
+"end": 16.53
+},
+{
+"w": "haben",
+"start": 16.53,
+"end": 16.869
+},
+{
+"w": "folgende",
+"start": 16.869,
+"end": 17.322
+},
+{
+"w": "Probleme:",
+"start": 17.322,
+"end": 17.775
+}
+]
+},
+{
+"text": "Sie sind gelb wie Käse.",
+"start": 17.83,
+"end": 19.197,
+"words": [
+{
+"w": "Sie",
+"start": 17.83,
+"end": 17.998
+},
+{
+"w": "sind",
+"start": 17.998,
+"end": 18.223
+},
+{
+"w": "gelb",
+"start": 18.223,
+"end": 18.485
+},
+{
+"w": "wie",
+"start": 18.485,
+"end": 18.71
+},
+{
+"w": "Käse.",
+"start": 18.71,
+"end": 19.197
+}
+]
+},
+{
+"text": "Vorne ist eine Lücke.",
+"start": 19.33,
+"end": 20.468,
+"words": [
+{
+"w": "Vorne",
+"start": 19.33,
+"end": 19.723
+},
+{
+"w": "ist",
+"start": 19.723,
+"end": 19.897
+},
+{
+"w": "eine",
+"start": 19.897,
+"end": 20.14
+},
+{
+"w": "Lücke.",
+"start": 20.14,
+"end": 20.468
+}
+]
+},
+{
+"text": "Und sein Atem lässt Pflanzen welken.",
+"start": 20.523,
+"end": 22.721,
+"words": [
+{
+"w": "Und",
+"start": 20.523,
+"end": 20.862
+},
+{
+"w": "sein",
+"start": 20.862,
+"end": 21.096
+},
+{
+"w": "Atem",
+"start": 21.096,
+"end": 21.543
+},
+{
+"w": "lässt",
+"start": 21.543,
+"end": 21.78
+},
+{
+"w": "Pflanzen",
+"start": 21.78,
+"end": 22.265
+},
+{
+"w": "welken.",
+"start": 22.265,
+"end": 22.721
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 22.777,
+"end": 24.027,
+"words": [
+{
+"w": "Verbesserung",
+"start": 22.777,
+"end": 23.41
+},
+{
+"w": "Nummer",
+"start": 23.41,
+"end": 23.7
+},
+{
+"w": "eins:",
+"start": 23.7,
+"end": 24.027
+}
+]
+},
+{
+"text": "Ab zum Zahnarzt.",
+"start": 24.083,
+"end": 25.292,
+"words": [
+{
+"w": "Ab",
+"start": 24.083,
+"end": 24.393
+},
+{
+"w": "zum",
+"start": 24.393,
+"end": 24.655
+},
+{
+"w": "Zahnarzt.",
+"start": 24.655,
+"end": 25.292
+}
+]
+},
+{
+"text": "Der Zahnarzt schaut einmal rein und setzt eine Gasmaske auf.",
+"start": 25.347,
+"end": 28.674,
+"words": [
+{
+"w": "Der",
+"start": 25.347,
+"end": 25.518
+},
+{
+"w": "Zahnarzt",
+"start": 25.518,
+"end": 26.017
+},
+{
+"w": "schaut",
+"start": 26.017,
+"end": 26.258
+},
+{
+"w": "einmal",
+"start": 26.258,
+"end": 26.59
+},
+{
+"w": "rein",
+"start": 26.59,
+"end": 26.889
+},
+{
+"w": "und",
+"start": 26.889,
+"end": 27.181
+},
+{
+"w": "setzt",
+"start": 27.181,
+"end": 27.422
+},
+{
+"w": "eine",
+"start": 27.422,
+"end": 27.773
+},
+{
+"w": "Gasmaske",
+"start": 27.773,
+"end": 28.365
+},
+{
+"w": "auf.",
+"start": 28.365,
+"end": 28.674
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 28.776,
+"end": 29.919,
+"words": [
+{
+"w": "Verbesserung",
+"start": 28.776,
+"end": 29.378
+},
+{
+"w": "Nummer",
+"start": 29.378,
+"end": 29.652
+},
+{
+"w": "zwei:",
+"start": 29.652,
+"end": 29.919
+}
+]
+},
+{
+"text": "Zahnseide.",
+"start": 30.035,
+"end": 30.765,
+"words": [
+{
+"w": "Zahnseide.",
+"start": 30.035,
+"end": 30.765
+}
+]
+},
+{
+"text": "Zum allerersten Mal.",
+"start": 30.82,
+"end": 32.055,
+"words": [
+{
+"w": "Zum",
+"start": 30.82,
+"end": 31.059
+},
+{
+"w": "allerersten",
+"start": 31.059,
+"end": 31.804
+},
+{
+"w": "Mal.",
+"start": 31.804,
+"end": 32.055
+}
+]
+},
+{
+"text": "Zwischen den Zähnen hängt noch Pizza von Silvester.",
+"start": 32.131,
+"end": 34.446,
+"words": [
+{
+"w": "Zwischen",
+"start": 32.131,
+"end": 32.485
+},
+{
+"w": "den",
+"start": 32.485,
+"end": 32.648
+},
+{
+"w": "Zähnen",
+"start": 32.648,
+"end": 33.011
+},
+{
+"w": "hängt",
+"start": 33.011,
+"end": 33.211
+},
+{
+"w": "noch",
+"start": 33.211,
+"end": 33.374
+},
+{
+"w": "Pizza",
+"start": 33.374,
+"end": 33.738
+},
+{
+"w": "von",
+"start": 33.738,
+"end": 33.901
+},
+{
+"w": "Silvester.",
+"start": 33.901,
+"end": 34.446
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 34.547,
+"end": 35.707,
+"words": [
+{
+"w": "Verbesserung",
+"start": 34.547,
+"end": 35.162
+},
+{
+"w": "Nummer",
+"start": 35.162,
+"end": 35.439
+},
+{
+"w": "drei:",
+"start": 35.439,
+"end": 35.707
+}
+]
+},
+{
+"text": "Bleaching.",
+"start": 35.798,
+"end": 36.326,
+"words": [
+{
+"w": "Bleaching.",
+"start": 35.798,
+"end": 36.326
+}
+]
+},
+{
+"text": "Die blaue Lampe geht an.",
+"start": 36.382,
+"end": 37.547,
+"words": [
+{
+"w": "Die",
+"start": 36.382,
+"end": 36.538
+},
+{
+"w": "blaue",
+"start": 36.538,
+"end": 36.784
+},
+{
+"w": "Lampe",
+"start": 36.784,
+"end": 37.126
+},
+{
+"w": "geht",
+"start": 37.126,
+"end": 37.334
+},
+{
+"w": "an.",
+"start": 37.334,
+"end": 37.547
+}
+]
+},
+{
+"text": "Zehn Minuten später:",
+"start": 37.649,
+"end": 38.637,
+"words": [
+{
+"w": "Zehn",
+"start": 37.649,
+"end": 37.855
+},
+{
+"w": "Minuten",
+"start": 37.855,
+"end": 38.25
+},
+{
+"w": "später:",
+"start": 38.25,
+"end": 38.637
+}
+]
+},
+{
+"text": "Die Zähne sind so weiß, dass der Zahnarzt eine Sonnenbrille braucht.",
+"start": 38.754,
+"end": 42.225,
+"words": [
+{
+"w": "Die",
+"start": 38.754,
+"end": 38.917
+},
+{
+"w": "Zähne",
+"start": 38.917,
+"end": 39.306
+},
+{
+"w": "sind",
+"start": 39.306,
+"end": 39.556
+},
+{
+"w": "so",
+"start": 39.556,
+"end": 39.732
+},
+{
+"w": "weiß,",
+"start": 39.732,
+"end": 40.081
+},
+{
+"w": "dass",
+"start": 40.081,
+"end": 40.251
+},
+{
+"w": "der",
+"start": 40.251,
+"end": 40.446
+},
+{
+"w": "Zahnarzt",
+"start": 40.446,
+"end": 40.909
+},
+{
+"w": "eine",
+"start": 40.909,
+"end": 41.225
+},
+{
+"w": "Sonnenbrille",
+"start": 41.225,
+"end": 41.892
+},
+{
+"w": "braucht.",
+"start": 41.892,
+"end": 42.225
+}
+]
+},
+{
+"text": "Und die Lücke wird gefüllt.",
+"start": 42.269,
+"end": 43.873,
+"words": [
+{
+"w": "Und",
+"start": 42.269,
+"end": 42.584
+},
+{
+"w": "die",
+"start": 42.584,
+"end": 42.773
+},
+{
+"w": "Lücke",
+"start": 42.773,
+"end": 43.15
+},
+{
+"w": "wird",
+"start": 43.15,
+"end": 43.375
+},
+{
+"w": "gefüllt.",
+"start": 43.375,
+"end": 43.873
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 43.928,
+"end": 44.669,
+"words": [
+{
+"w": "Das",
+"start": 43.928,
+"end": 44.095
+},
+{
+"w": "Ergebnis:",
+"start": 44.095,
+"end": 44.669
+}
+]
+},
+{
+"text": "Ein Lächeln.",
+"start": 44.75,
+"end": 45.53,
+"words": [
+{
+"w": "Ein",
+"start": 44.75,
+"end": 45.007
+},
+{
+"w": "Lächeln.",
+"start": 45.007,
+"end": 45.53
+}
+]
+},
+{
+"text": "Daniel lächelt zum ersten Mal seit Jahren.",
+"start": 45.632,
+"end": 47.836,
+"words": [
+{
+"w": "Daniel",
+"start": 45.632,
+"end": 46.035
+},
+{
+"w": "lächelt",
+"start": 46.035,
+"end": 46.402
+},
+{
+"w": "zum",
+"start": 46.402,
+"end": 46.62
+},
+{
+"w": "ersten",
+"start": 46.62,
+"end": 47.006
+},
+{
+"w": "Mal",
+"start": 47.006,
+"end": 47.217
+},
+{
+"w": "seit",
+"start": 47.217,
+"end": 47.429
+},
+{
+"w": "Jahren.",
+"start": 47.429,
+"end": 47.836
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 47.892,
+"end": 48.443,
+"words": [
+{
+"w": "Aber",
+"start": 47.892,
+"end": 48.19
+},
+{
+"w": "dann:",
+"start": 48.19,
+"end": 48.443
+}
+]
+},
+{
+"text": "Neben den weißen Zähnen sieht man die Pickel noch mehr.",
+"start": 48.499,
+"end": 50.951,
+"words": [
+{
+"w": "Neben",
+"start": 48.499,
+"end": 48.832
+},
+{
+"w": "den",
+"start": 48.832,
+"end": 48.994
+},
+{
+"w": "weißen",
+"start": 48.994,
+"end": 49.354
+},
+{
+"w": "Zähnen",
+"start": 49.354,
+"end": 49.714
+},
+{
+"w": "sieht",
+"start": 49.714,
+"end": 49.894
+},
+{
+"w": "man",
+"start": 49.894,
+"end": 50.038
+},
+{
+"w": "die",
+"start": 50.038,
+"end": 50.199
+},
+{
+"w": "Pickel",
+"start": 50.199,
+"end": 50.523
+},
+{
+"w": "noch",
+"start": 50.523,
+"end": 50.721
+},
+{
+"w": "mehr.",
+"start": 50.721,
+"end": 50.951
+}
+]
+},
+{
+"text": "Stand nach Tag fünf:",
+"start": 51.007,
+"end": 52.211,
+"words": [
+{
+"w": "Stand",
+"start": 51.007,
+"end": 51.333
+},
+{
+"w": "nach",
+"start": 51.333,
+"end": 51.614
+},
+{
+"w": "Tag",
+"start": 51.614,
+"end": 51.875
+},
+{
+"w": "fünf:",
+"start": 51.875,
+"end": 52.211
+}
+]
+},
+{
+"text": "Die Zähne strahlen.",
+"start": 52.322,
+"end": 53.556,
+"words": [
+{
+"w": "Die",
+"start": 52.322,
+"end": 52.52
+},
+{
+"w": "Zähne",
+"start": 52.52,
+"end": 52.989
+},
+{
+"w": "strahlen.",
+"start": 52.989,
+"end": 53.556
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 53.611,
+"end": 54.703,
+"words": [
+{
+"w": "Der",
+"start": 53.611,
+"end": 53.82
+},
+{
+"w": "Rest",
+"start": 53.82,
+"end": 54.176
+},
+{
+"w": "noch",
+"start": 54.176,
+"end": 54.405
+},
+{
+"w": "nicht.",
+"start": 54.405,
+"end": 54.703
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 54.759,
+"end": 55.53,
+"words": [
+{
+"w": "Und",
+"start": 54.759,
+"end": 54.977
+},
+{
+"w": "jetzt",
+"start": 54.977,
+"end": 55.253
+},
+{
+"w": "ihr:",
+"start": 55.253,
+"end": 55.53
+}
+]
+},
+{
+"text": "Haut oder Brille?",
+"start": 55.63,
+"end": 56.743,
+"words": [
+{
+"w": "Haut",
+"start": 55.63,
+"end": 56.009
+},
+{
+"w": "oder",
+"start": 56.009,
+"end": 56.343
+},
+{
+"w": "Brille?",
+"start": 56.343,
+"end": 56.743
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 56.765,
+"end": 57.928,
+"words": [
+{
+"w": "Kommentiert",
+"start": 56.765,
+"end": 57.418
+},
+{
+"w": "ein",
+"start": 57.418,
+"end": 57.61
+},
+{
+"w": "Wort.",
+"start": 57.61,
+"end": 57.928
+}
+]
+}
+],
+"duration": 58.18
+}
