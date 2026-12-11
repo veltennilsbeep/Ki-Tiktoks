@@ -1,0 +1,77 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_d01.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r01.mp3",
+  "bytes": 89893,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r1.mp3",
+  "bytes": 82370,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_t01.mp3",
+  "bytes": 75683,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r02.mp3",
+  "bytes": 79444,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r2.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_w01.mp3",
+  "bytes": 71921,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_t02.mp3",
+  "bytes": 82370,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r3.mp3",
+  "bytes": 83624,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_t03.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_t04.mp3",
+  "bytes": 137123,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r03.mp3",
+  "bytes": 93655,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_r4.mp3",
+  "bytes": 71921,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_end1.mp3",
+  "bytes": 101596,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil1/audio/vo/vo_cta1.mp3",
+  "bytes": 98671,
+  "ok": true
+ }
+]
