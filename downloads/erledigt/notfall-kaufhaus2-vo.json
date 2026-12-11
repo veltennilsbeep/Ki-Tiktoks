@@ -1,0 +1,87 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r04.mp3",
+  "bytes": 48933,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_b01.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r05.mp3",
+  "bytes": 171813,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r06.mp3",
+  "bytes": 38484,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r5.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_t05.mp3",
+  "bytes": 55203,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_t06.mp3",
+  "bytes": 76937,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r6.mp3",
+  "bytes": 84878,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_k01.mp3",
+  "bytes": 69413,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_w02.mp3",
+  "bytes": 37231,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r07.mp3",
+  "bytes": 105358,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_t07.mp3",
+  "bytes": 130853,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_k02.mp3",
+  "bytes": 60636,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_w03.mp3",
+  "bytes": 107866,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_r7.mp3",
+  "bytes": 75683,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_end2.mp3",
+  "bytes": 104104,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-11-kaufhaus-teil2/audio/vo/vo_cta2.mp3",
+  "bytes": 109120,
+  "ok": true
+ }
+]
