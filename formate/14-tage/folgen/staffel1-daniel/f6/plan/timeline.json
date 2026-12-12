@@ -1,0 +1,1173 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.98,
+"end": 3.788,
+"words": [
+{
+"w": "Er",
+"start": 0.98,
+"end": 1.189
+},
+{
+"w": "stinkt,",
+"start": 1.189,
+"end": 1.607
+},
+{
+"w": "er",
+"start": 1.607,
+"end": 1.779
+},
+{
+"w": "hat",
+"start": 1.779,
+"end": 1.971
+},
+{
+"w": "Fliegen,",
+"start": 1.971,
+"end": 2.512
+},
+{
+"w": "und",
+"start": 2.512,
+"end": 2.759
+},
+{
+"w": "er",
+"start": 2.759,
+"end": 2.95
+},
+{
+"w": "hat",
+"start": 2.95,
+"end": 3.141
+},
+{
+"w": "ein",
+"start": 3.141,
+"end": 3.406
+},
+{
+"w": "Problem:",
+"start": 3.406,
+"end": 3.788
+}
+]
+},
+{
+"text": "In neun Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.843,
+"end": 6.133,
+"words": [
+{
+"w": "In",
+"start": 3.843,
+"end": 4.028
+},
+{
+"w": "neun",
+"start": 4.028,
+"end": 4.253
+},
+{
+"w": "Tagen",
+"start": 4.253,
+"end": 4.629
+},
+{
+"w": "kommt",
+"start": 4.629,
+"end": 4.817
+},
+{
+"w": "seine",
+"start": 4.817,
+"end": 5.156
+},
+{
+"w": "Discord-Freundin",
+"start": 5.156,
+"end": 5.89
+},
+{
+"w": "Lea.",
+"start": 5.89,
+"end": 6.133
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.285,
+"end": 8.003,
+"words": [
+{
+"w": "Sie",
+"start": 6.285,
+"end": 6.471
+},
+{
+"w": "weiß",
+"start": 6.471,
+"end": 6.675
+},
+{
+"w": "nicht,",
+"start": 6.675,
+"end": 6.867
+},
+{
+"w": "wie",
+"start": 6.867,
+"end": 7.011
+},
+{
+"w": "er",
+"start": 7.011,
+"end": 7.179
+},
+{
+"w": "wirklich",
+"start": 7.179,
+"end": 7.551
+},
+{
+"w": "aussieht.",
+"start": 7.551,
+"end": 8.003
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.059,
+"end": 9.338,
+"words": [
+{
+"w": "Und",
+"start": 8.059,
+"end": 8.245
+},
+{
+"w": "ihr",
+"start": 8.245,
+"end": 8.534
+},
+{
+"w": "müsst",
+"start": 8.534,
+"end": 8.733
+},
+{
+"w": "ihm",
+"start": 8.733,
+"end": 8.932
+},
+{
+"w": "helfen.",
+"start": 8.932,
+"end": 9.338
+}
+]
+},
+{
+"text": "Inzwischen ist er geduscht, die Haare sitzen, und die Zähne strahlen.",
+"start": 9.42,
+"end": 12.942,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.42,
+"end": 9.969
+},
+{
+"w": "ist",
+"start": 9.969,
+"end": 10.122
+},
+{
+"w": "er",
+"start": 10.122,
+"end": 10.293
+},
+{
+"w": "geduscht,",
+"start": 10.293,
+"end": 10.781
+},
+{
+"w": "die",
+"start": 10.781,
+"end": 10.933
+},
+{
+"w": "Haare",
+"start": 10.933,
+"end": 11.276
+},
+{
+"w": "sitzen,",
+"start": 11.276,
+"end": 11.709
+},
+{
+"w": "und",
+"start": 11.709,
+"end": 11.861
+},
+{
+"w": "die",
+"start": 11.861,
+"end": 12.032
+},
+{
+"w": "Zähne",
+"start": 12.032,
+"end": 12.447
+},
+{
+"w": "strahlen.",
+"start": 12.447,
+"end": 12.942
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 12.965,
+"end": 13.905,
+"words": [
+{
+"w": "Ihr",
+"start": 12.965,
+"end": 13.13
+},
+{
+"w": "habt",
+"start": 13.13,
+"end": 13.32
+},
+{
+"w": "kommentiert:",
+"start": 13.32,
+"end": 13.905
+}
+]
+},
+{
+"text": "Haut.",
+"start": 13.96,
+"end": 14.436,
+"words": [
+{
+"w": "Haut.",
+"start": 13.96,
+"end": 14.436
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 14.505,
+"end": 15.041,
+"words": [
+{
+"w": "Also",
+"start": 14.505,
+"end": 14.813
+},
+{
+"w": "gut.",
+"start": 14.813,
+"end": 15.041
+}
+]
+},
+{
+"text": "Seine Haut hat folgende Probleme:",
+"start": 15.241,
+"end": 16.817,
+"words": [
+{
+"w": "Seine",
+"start": 15.241,
+"end": 15.518
+},
+{
+"w": "Haut",
+"start": 15.518,
+"end": 15.745
+},
+{
+"w": "hat",
+"start": 15.745,
+"end": 15.897
+},
+{
+"w": "folgende",
+"start": 15.897,
+"end": 16.319
+},
+{
+"w": "Probleme:",
+"start": 16.319,
+"end": 16.817
+}
+]
+},
+{
+"text": "So viele Pickel, dass man Sternbilder draus machen kann.",
+"start": 16.873,
+"end": 19.5,
+"words": [
+{
+"w": "So",
+"start": 16.873,
+"end": 17.106
+},
+{
+"w": "viele",
+"start": 17.106,
+"end": 17.404
+},
+{
+"w": "Pickel,",
+"start": 17.404,
+"end": 17.765
+},
+{
+"w": "dass",
+"start": 17.765,
+"end": 17.945
+},
+{
+"w": "man",
+"start": 17.945,
+"end": 18.15
+},
+{
+"w": "Sternbilder",
+"start": 18.15,
+"end": 18.728
+},
+{
+"w": "draus",
+"start": 18.728,
+"end": 18.97
+},
+{
+"w": "machen",
+"start": 18.97,
+"end": 19.268
+},
+{
+"w": "kann.",
+"start": 19.268,
+"end": 19.5
+}
+]
+},
+{
+"text": "Die Stirn glänzt wie eine Pfanne.",
+"start": 19.555,
+"end": 21.348,
+"words": [
+{
+"w": "Die",
+"start": 19.555,
+"end": 19.737
+},
+{
+"w": "Stirn",
+"start": 19.737,
+"end": 20.108
+},
+{
+"w": "glänzt",
+"start": 20.108,
+"end": 20.424
+},
+{
+"w": "wie",
+"start": 20.424,
+"end": 20.573
+},
+{
+"w": "eine",
+"start": 20.573,
+"end": 20.926
+},
+{
+"w": "Pfanne.",
+"start": 20.926,
+"end": 21.348
+}
+]
+},
+{
+"text": "Und den größten Pickel nennt er Kevin.",
+"start": 21.415,
+"end": 23.224,
+"words": [
+{
+"w": "Und",
+"start": 21.415,
+"end": 21.595
+},
+{
+"w": "den",
+"start": 21.595,
+"end": 21.74
+},
+{
+"w": "größten",
+"start": 21.74,
+"end": 22.103
+},
+{
+"w": "Pickel",
+"start": 22.103,
+"end": 22.482
+},
+{
+"w": "nennt",
+"start": 22.482,
+"end": 22.681
+},
+{
+"w": "er",
+"start": 22.681,
+"end": 22.899
+},
+{
+"w": "Kevin.",
+"start": 22.899,
+"end": 23.224
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 23.326,
+"end": 24.413,
+"words": [
+{
+"w": "Verbesserung",
+"start": 23.326,
+"end": 23.884
+},
+{
+"w": "Nummer",
+"start": 23.884,
+"end": 24.15
+},
+{
+"w": "eins:",
+"start": 24.15,
+"end": 24.413
+}
+]
+},
+{
+"text": "Ab zur Hautärztin.",
+"start": 24.545,
+"end": 25.755,
+"words": [
+{
+"w": "Ab",
+"start": 24.545,
+"end": 24.811
+},
+{
+"w": "zur",
+"start": 24.811,
+"end": 25.043
+},
+{
+"w": "Hautärztin.",
+"start": 25.043,
+"end": 25.755
+}
+]
+},
+{
+"text": "Sie zählt die Pickel und holt einen Taschenrechner.",
+"start": 25.811,
+"end": 28.038,
+"words": [
+{
+"w": "Sie",
+"start": 25.811,
+"end": 25.987
+},
+{
+"w": "zählt",
+"start": 25.987,
+"end": 26.202
+},
+{
+"w": "die",
+"start": 26.202,
+"end": 26.343
+},
+{
+"w": "Pickel",
+"start": 26.343,
+"end": 26.737
+},
+{
+"w": "und",
+"start": 26.737,
+"end": 26.897
+},
+{
+"w": "holt",
+"start": 26.897,
+"end": 27.075
+},
+{
+"w": "einen",
+"start": 27.075,
+"end": 27.357
+},
+{
+"w": "Taschenrechner.",
+"start": 27.357,
+"end": 28.038
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 28.14,
+"end": 29.25,
+"words": [
+{
+"w": "Verbesserung",
+"start": 28.14,
+"end": 28.695
+},
+{
+"w": "Nummer",
+"start": 28.695,
+"end": 28.983
+},
+{
+"w": "zwei:",
+"start": 28.983,
+"end": 29.25
+}
+]
+},
+{
+"text": "Eine grüne Gesichtsmaske.",
+"start": 29.301,
+"end": 30.701,
+"words": [
+{
+"w": "Eine",
+"start": 29.301,
+"end": 29.599
+},
+{
+"w": "grüne",
+"start": 29.599,
+"end": 29.922
+},
+{
+"w": "Gesichtsmaske.",
+"start": 29.922,
+"end": 30.701
+}
+]
+},
+{
+"text": "Daniel sieht aus wie ein Ork aus seinem Spiel.",
+"start": 30.731,
+"end": 32.933,
+"words": [
+{
+"w": "Daniel",
+"start": 30.731,
+"end": 31.135
+},
+{
+"w": "sieht",
+"start": 31.135,
+"end": 31.327
+},
+{
+"w": "aus",
+"start": 31.327,
+"end": 31.539
+},
+{
+"w": "wie",
+"start": 31.539,
+"end": 31.694
+},
+{
+"w": "ein",
+"start": 31.694,
+"end": 31.862
+},
+{
+"w": "Ork",
+"start": 31.862,
+"end": 32.11
+},
+{
+"w": "aus",
+"start": 32.11,
+"end": 32.284
+},
+{
+"w": "seinem",
+"start": 32.284,
+"end": 32.596
+},
+{
+"w": "Spiel.",
+"start": 32.596,
+"end": 32.933
+}
+]
+},
+{
+"text": "Zwanzig Minuten später:",
+"start": 33.034,
+"end": 34.223,
+"words": [
+{
+"w": "Zwanzig",
+"start": 33.034,
+"end": 33.4
+},
+{
+"w": "Minuten",
+"start": 33.4,
+"end": 33.84
+},
+{
+"w": "später:",
+"start": 33.84,
+"end": 34.223
+}
+]
+},
+{
+"text": "Die Maske kommt ab, und Kevin ist weg.",
+"start": 34.278,
+"end": 36.318,
+"words": [
+{
+"w": "Die",
+"start": 34.278,
+"end": 34.441
+},
+{
+"w": "Maske",
+"start": 34.441,
+"end": 34.793
+},
+{
+"w": "kommt",
+"start": 34.793,
+"end": 35.006
+},
+{
+"w": "ab,",
+"start": 35.006,
+"end": 35.241
+},
+{
+"w": "und",
+"start": 35.241,
+"end": 35.418
+},
+{
+"w": "Kevin",
+"start": 35.418,
+"end": 35.844
+},
+{
+"w": "ist",
+"start": 35.844,
+"end": 36.057
+},
+{
+"w": "weg.",
+"start": 36.057,
+"end": 36.318
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 36.42,
+"end": 37.528,
+"words": [
+{
+"w": "Verbesserung",
+"start": 36.42,
+"end": 36.98
+},
+{
+"w": "Nummer",
+"start": 36.98,
+"end": 37.249
+},
+{
+"w": "drei:",
+"start": 37.249,
+"end": 37.528
+}
+]
+},
+{
+"text": "Eine Routine.",
+"start": 37.583,
+"end": 38.343,
+"words": [
+{
+"w": "Eine",
+"start": 37.583,
+"end": 37.856
+},
+{
+"w": "Routine.",
+"start": 37.856,
+"end": 38.343
+}
+]
+},
+{
+"text": "Waschen, Creme, Sonnenschutz.",
+"start": 38.434,
+"end": 40.177,
+"words": [
+{
+"w": "Waschen,",
+"start": 38.434,
+"end": 38.959
+},
+{
+"w": "Creme,",
+"start": 38.959,
+"end": 39.469
+},
+{
+"w": "Sonnenschutz.",
+"start": 39.469,
+"end": 40.177
+}
+]
+},
+{
+"text": "Jeden Abend.",
+"start": 40.232,
+"end": 41.214,
+"words": [
+{
+"w": "Jeden",
+"start": 40.232,
+"end": 40.747
+},
+{
+"w": "Abend.",
+"start": 40.747,
+"end": 41.214
+}
+]
+},
+{
+"text": "Er hat sich sogar einen Wecker gestellt.",
+"start": 41.27,
+"end": 42.758,
+"words": [
+{
+"w": "Er",
+"start": 41.27,
+"end": 41.387
+},
+{
+"w": "hat",
+"start": 41.387,
+"end": 41.51
+},
+{
+"w": "sich",
+"start": 41.51,
+"end": 41.633
+},
+{
+"w": "sogar",
+"start": 41.633,
+"end": 41.885
+},
+{
+"w": "einen",
+"start": 41.885,
+"end": 42.089
+},
+{
+"w": "Wecker",
+"start": 42.089,
+"end": 42.409
+},
+{
+"w": "gestellt.",
+"start": 42.409,
+"end": 42.758
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 42.86,
+"end": 43.524,
+"words": [
+{
+"w": "Das",
+"start": 42.86,
+"end": 43.016
+},
+{
+"w": "Ergebnis:",
+"start": 43.016,
+"end": 43.524
+}
+]
+},
+{
+"text": "Glatte Haut.",
+"start": 43.641,
+"end": 44.458,
+"words": [
+{
+"w": "Glatte",
+"start": 43.641,
+"end": 44.104
+},
+{
+"w": "Haut.",
+"start": 44.104,
+"end": 44.458
+}
+]
+},
+{
+"text": "Kein Glanz, keine Pickel.",
+"start": 44.56,
+"end": 45.969,
+"words": [
+{
+"w": "Kein",
+"start": 44.56,
+"end": 44.799
+},
+{
+"w": "Glanz,",
+"start": 44.799,
+"end": 45.182
+},
+{
+"w": "keine",
+"start": 45.182,
+"end": 45.528
+},
+{
+"w": "Pickel.",
+"start": 45.528,
+"end": 45.969
+}
+]
+},
+{
+"text": "Nur Kevin fehlt ihm ein bisschen.",
+"start": 46.025,
+"end": 47.729,
+"words": [
+{
+"w": "Nur",
+"start": 46.025,
+"end": 46.333
+},
+{
+"w": "Kevin",
+"start": 46.333,
+"end": 46.731
+},
+{
+"w": "fehlt",
+"start": 46.731,
+"end": 46.967
+},
+{
+"w": "ihm",
+"start": 46.967,
+"end": 47.129
+},
+{
+"w": "ein",
+"start": 47.129,
+"end": 47.291
+},
+{
+"w": "bisschen.",
+"start": 47.291,
+"end": 47.729
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 47.83,
+"end": 48.347,
+"words": [
+{
+"w": "Aber",
+"start": 47.83,
+"end": 48.109
+},
+{
+"w": "dann:",
+"start": 48.109,
+"end": 48.347
+}
+]
+},
+{
+"text": "Ohne Pickel sieht man erst, wie dick seine Brillengläser sind.",
+"start": 48.403,
+"end": 51.293,
+"words": [
+{
+"w": "Ohne",
+"start": 48.403,
+"end": 48.713
+},
+{
+"w": "Pickel",
+"start": 48.713,
+"end": 49.078
+},
+{
+"w": "sieht",
+"start": 49.078,
+"end": 49.28
+},
+{
+"w": "man",
+"start": 49.28,
+"end": 49.444
+},
+{
+"w": "erst,",
+"start": 49.444,
+"end": 49.646
+},
+{
+"w": "wie",
+"start": 49.646,
+"end": 49.827
+},
+{
+"w": "dick",
+"start": 49.827,
+"end": 50.029
+},
+{
+"w": "seine",
+"start": 50.029,
+"end": 50.321
+},
+{
+"w": "Brillengläser",
+"start": 50.321,
+"end": 51.034
+},
+{
+"w": "sind.",
+"start": 51.034,
+"end": 51.293
+}
+]
+},
+{
+"text": "Stand nach Tag sechs:",
+"start": 51.348,
+"end": 52.515,
+"words": [
+{
+"w": "Stand",
+"start": 51.348,
+"end": 51.67
+},
+{
+"w": "nach",
+"start": 51.67,
+"end": 51.927
+},
+{
+"w": "Tag",
+"start": 51.927,
+"end": 52.184
+},
+{
+"w": "sechs:",
+"start": 52.184,
+"end": 52.515
+}
+]
+},
+{
+"text": "Die Haut ist glatt.",
+"start": 52.625,
+"end": 53.55,
+"words": [
+{
+"w": "Die",
+"start": 52.625,
+"end": 52.829
+},
+{
+"w": "Haut",
+"start": 52.829,
+"end": 53.068
+},
+{
+"w": "ist",
+"start": 53.068,
+"end": 53.254
+},
+{
+"w": "glatt.",
+"start": 53.254,
+"end": 53.55
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 53.62,
+"end": 54.726,
+"words": [
+{
+"w": "Der",
+"start": 53.62,
+"end": 53.919
+},
+{
+"w": "Rest",
+"start": 53.919,
+"end": 54.207
+},
+{
+"w": "noch",
+"start": 54.207,
+"end": 54.464
+},
+{
+"w": "nicht.",
+"start": 54.464,
+"end": 54.726
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 54.782,
+"end": 55.582,
+"words": [
+{
+"w": "Und",
+"start": 54.782,
+"end": 55.019
+},
+{
+"w": "jetzt",
+"start": 55.019,
+"end": 55.301
+},
+{
+"w": "ihr:",
+"start": 55.301,
+"end": 55.582
+}
+]
+},
+{
+"text": "Outfit oder Bart?",
+"start": 55.656,
+"end": 56.896,
+"words": [
+{
+"w": "Outfit",
+"start": 55.656,
+"end": 56.214
+},
+{
+"w": "oder",
+"start": 56.214,
+"end": 56.573
+},
+{
+"w": "Bart?",
+"start": 56.573,
+"end": 56.896
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 56.915,
+"end": 57.991,
+"words": [
+{
+"w": "Kommentiert",
+"start": 56.915,
+"end": 57.512
+},
+{
+"w": "ein",
+"start": 57.512,
+"end": 57.696
+},
+{
+"w": "Wort.",
+"start": 57.696,
+"end": 57.991
+}
+]
+}
+],
+"duration": 58.24
+}

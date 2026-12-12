@@ -69,20 +69,28 @@
  },
  {
   "n": 6,
-  "titel": "Gewinner aus HAUT / BRILLE",
-  "option": "Gewinner",
+  "titel": "Haut (Hautärztin, grüne Maske, Skincare-Routine)",
+  "option": "Gewinner Abstimmung 3 – HAUT (Zufall: keine Kommentar-Quelle erreichbar)",
   "abstimmung_ende": [
    "OUTFIT",
    "BART & KÖRPERHAARE"
   ],
   "slot": "2026-12-12 18:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "in Produktion",
+  "abstimmung_3": {
+   "optionen": [
+    "HAUT",
+    "BRILLE"
+   ],
+   "ergebnis": "HAUT",
+   "zaehlung": "nicht möglich – Metricool liefert keine Kommentartexte, kein Browser in der Cloud-Sitzung → Zufall (random.choice)"
+  }
  },
  {
   "n": 7,
-  "titel": "Verlierer aus HAUT / BRILLE",
-  "option": "Verlierer",
+  "titel": "Brille (Verlierer Abstimmung 3)",
+  "option": "Verlierer Abstimmung 3 – BRILLE",
   "abstimmung_ende": [
    "OUTFIT",
    "BART & KÖRPERHAARE"

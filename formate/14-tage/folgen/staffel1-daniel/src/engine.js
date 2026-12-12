@@ -5,6 +5,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { N8AOPass } from 'n8ao';
 
@@ -54,7 +55,7 @@ export async function createEngine() {
   const rim = new THREE.DirectionalLight(0xcfe0ff, 0.5); scene.add(rim);
 
   const cam = new THREE.PerspectiveCamera(46, W / H, 0.05, 1500);
-  const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, cam));
+  const composer = new EffectComposer(renderer); // kein RenderPass: N8AO rendert die Szene selbst (Nils 12.12.)
   const ao = new N8AOPass(scene, cam, W, H); Object.assign(ao.configuration, { aoRadius: 1, distanceFalloff: 0.5, intensity: 1.5, gammaCorrection: false, halfRes: false, aoSamples: 16, denoiseSamples: 8 }); composer.addPass(ao);
   const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.17, 0.5, 0.86); composer.addPass(bloom);
   composer.addPass(new OutputPass());
@@ -71,6 +72,7 @@ export async function createEngine() {
       col=mix(col, vec3(0.), blackout);
       gl_FragColor=vec4(clamp(col,0.,1.),1.); }` });
   composer.addPass(grade);
+  composer.addPass(new SMAAPass(W, H)); // Kantenglättung als letzter Pass (Nils 12.12.)
 
   function setMode(name, o = {}) {
     const m = { ...MODES[name], ...o };
