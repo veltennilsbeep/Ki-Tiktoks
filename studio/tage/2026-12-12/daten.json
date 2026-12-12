@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-12",
- "stand": "08:00 – Produktion Tier-Doku (Video 1)",
+ "stand": "08:58 – 14 Tage Lauf A (F6 Haut)",
  "zusammenfassung": "14 Tage F1 steht bei 942k TikTok-Views (9,7k Shares), F4 Haare holt 110k in 13 h – die Serie trägt, YouTube-Abos ron.films +164. Tier Architekt: Chinchilla 34k auf TikTok (bestes Video dort) und Hamster auf YouTube von 3k auf 26k nachgezogen – kleine Gehege-Tiere laufen. ⚠ Salamander ist für heute 10:00 NICHT in Metricool eingeplant (wartet auf dein Okay). Notfall-Alarm: Enden fallen ab (Schulbus T2 1,6k), YouTube-Abos aber 391 → 903; Skript für morgen wartet auf Freigabe.",
  "kanaele": [
   {
@@ -89,6 +89,35 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-12-14tage-daniel-folge6",
+   "format": "14 Tage bis sie kommt",
+   "ordner": "formate/14-tage/folgen/staffel1-daniel (f6/, src/video_f6.js, src/hautarzt.js)",
+   "titel": "Daniel – Tag 6 (Haut)",
+   "dauer": "58 s",
+   "was_neu": [
+    "Abstimmung HAUT/BRILLE: Zufall → Haut (Kommentare aus der Cloud nicht zählbar)",
+    "Neuer Ort: Hautpraxis „Glatt“ mit Lupenleuchte, Hautanalyse-Leuchtkasten, Pflegewagen, Straße mit Bäckerei/Blumen/Drogerie/Optiker",
+    "Gags: Pickel als Sternbild („Großer Wagen“), Stirn glänzt wie eine Pfanne, größter Pickel heißt Kevin, Hautärztin zählt 112 Pickel → Taschenrechner zeigt ERROR, grüne Maske = Ork, Kevin-Polaroid „rip kevin“",
+    "Skincare-Routine im Bad (Waschen, Creme, SPF 50) + Wecker 21:30 SKINCARE",
+    "Kettenreaktion: ohne Pickel fallen die dicken Brillengläser auf (Augen vergrößert) → passt zur Verlierer-Folge Brille",
+    "Erstes Video mit neuer Render-Qualität (1,5× Supersampling + SMAA)",
+    "Regler 34 → 40, Abstimmung am Ende: Outfit oder Bart"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder aller 46 Einstellungen in 4 Runden, ~20 Einstellungen korrigiert; am laufenden Render 5 verdeckte Labels verschoben + 37 Bilder neu",
+    "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 14,8 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
+   "metricool_id": 464939503,
+   "upload": {
+    "text": "Ihr habt kommentiert: Haut 🧴 Die Hautärztin brauchte einen Taschenrechner – und sein größter Pickel hieß Kevin. Outfit oder Bart? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 6 #shorts"
+   },
+   "vorschau": "vorschau/2026-12-12-14tage-daniel-folge6.mp4"
+  },
   {
    "id": "2026-12-12-tier-doku-axolotl",
    "format": "Tier-Doku",
