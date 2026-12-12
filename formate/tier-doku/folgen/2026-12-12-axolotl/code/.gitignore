@@ -1,0 +1,11 @@
+stills/
+*.log
+seg/
+seg_prev/
+prev*.mp4
+fin*.log
+prev*.log
+seg_prev/
+*.mp4
+out/
+node_modules/
