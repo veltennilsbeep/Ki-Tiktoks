@@ -21,7 +21,7 @@
     "Ton: −14,4 LUFS, Musik 13,2 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 41 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-12-tier-doku-axolotl.mp4",
    "upload": {
     "text": "Dein Axolotl braucht KEINEN Kies 🦎 Er saugt beim Fressen alles ein – wir bauen Becken, Sandboden, Kühlung, Schattenecke, Schwammfilter & Futterstelle. Welches Tier als nächstes: Leopardgecko oder Ratte? #tierarchitekt #axolotl #aquarium #haustiere #tiertipps #animation #shorts",
@@ -30,7 +30,9 @@
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-12-tier-doku-axolotl.mp4"
    },
    "version": "v1",
-   "abfrage": "Leopardgecko vs. Ratte"
+   "abfrage": "Leopardgecko vs. Ratte",
+   "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
+   "metricool_id": 465394293
   }
  ]
 }
