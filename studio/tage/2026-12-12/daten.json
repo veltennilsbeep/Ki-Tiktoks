@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-12",
- "stand": "06:15 – Analyse",
+ "stand": "08:00 – Produktion Tier-Doku (Video 1)",
  "zusammenfassung": "14 Tage F1 steht bei 942k TikTok-Views (9,7k Shares), F4 Haare holt 110k in 13 h – die Serie trägt, YouTube-Abos ron.films +164. Tier Architekt: Chinchilla 34k auf TikTok (bestes Video dort) und Hamster auf YouTube von 3k auf 26k nachgezogen – kleine Gehege-Tiere laufen. ⚠ Salamander ist für heute 10:00 NICHT in Metricool eingeplant (wartet auf dein Okay). Notfall-Alarm: Enden fallen ab (Schulbus T2 1,6k), YouTube-Abos aber 391 → 903; Skript für morgen wartet auf Freigabe.",
  "kanaele": [
   {
@@ -89,6 +89,38 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-12-tier-doku-axolotl",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-12-axolotl",
+   "titel": "Dein Axolotl braucht KEINEN Kies",
+   "dauer": "64 s",
+   "was_neu": [
+    "Thema aus der Abfrage des Salamander-Videos (Axolotl vs. Leopardgecko) – kleines Tier, alles im Becken, Halter-Irrtum im ersten „Aber“: „Dein Axolotl braucht KEINEN Kies“ (Titel ploppt erst bei „Aber dein Axolotl …“, ~1,6 s)",
+    "Einzug in 1,3 s: Styropor-Box auf dem Schreibtisch, Deckel fliegt auf; der Axolotl saugt bunte Kiesel ein, Kies-Sack wird rot durchgestrichen",
+    "Komplett neue Welt: Altbau-Dachgeschoss mitten in der Stadt (Kniestock, Dachschrägen, 2 Dachfenster, Giebelfenster über das Nachbardach, Holzbalken) – außen Altbau-Zeilen, Hinterhof mit Bäumen, Querstraßen, Kirchturm, Fernsehturm; Sommerhitze unterm Dach ist der Grund für die Kühlung",
+    "6 sachliche Bauten: Becken (Unterschrank Teil für Teil, Glas, Wasser läuft ein), Sandboden, Kühlung (2 Lüfter + Kühlgerät im Schrank, 26 → 16 °C am Thermometer), Schattenecke (Steinhöhle, Tonröhre, Schwimmpflanzen), Schwammfilter statt starkem Filter (Kiemen werden nach vorne gedrückt), Futterstelle (Schale + Pinzette)",
+    "Kamera bei allem im Becken innen, unter Wasser leicht türkis statt durchs Glas",
+    "Abfrage am Ende: Leopardgecko (orange) vs. Ratte (blau), dann „Folg mir für mehr glitschige Bewohner!“",
+    "Erstes Tier-Doku-Video in der neuen Render-Qualität (1,5× Supersampling + Lanczos, SMAA, Export crf 15 bt709)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Axolotl in der Box hinter hohen Wänden verdeckt → Box flacher, Kameras höher; Deckel blieb riesig im Bild → fliegt weg; Kühlschläuche liefen durchs Becken → hinter das Becken; Lüfter sahen aus wie Scheiben → Gehäuse mit Rotor, zur Kamera geneigt; Dachfenster außen falsch gedreht (weiße Striche) → korrigiert; Mund als dicker schwarzer Bogen → dünn ohne Konturlinie; Schattenecke-Kamera 3 cm vorm Gesicht → Axolotl liegt quer in der Höhle; Schwimmpflanzen-Einstellung durch die Lüfter → von oben zwischen den Lüftern; Bläschen größer + neben dem Steigrohr",
+    "Durchgang 2 (final 1080×1920): Kontaktblatt ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Beine, Abfrage-Zeichnungen). Ehrlich: Axolotl-Modell ist einfach (Kiemen als Kugel-Büschel), die Schwammfilter-Einstellungen sind etwas eintönig (schwarzer Zylinder), die Pinzette ist nur kurz zu erkennen, Hook-Bild in den ersten 1,3 s ist eine ruhige Box-Totale",
+    "Ton: −14,4 LUFS, Musik 13,2 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 41 MB"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-12-tier-doku-axolotl.mp4",
+   "upload": {
+    "text": "Dein Axolotl braucht KEINEN Kies 🦎 Er saugt beim Fressen alles ein – wir bauen Becken, Sandboden, Kühlung, Schattenecke, Schwammfilter & Futterstelle. Welches Tier als nächstes: Leopardgecko oder Ratte? #tierarchitekt #axolotl #aquarium #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
+    "tiktok_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-12-tier-doku-axolotl.mp4"
+   },
+   "version": "v1",
+   "abfrage": "Leopardgecko vs. Ratte"
+  },
   {
    "id": "2026-12-11-14tage-daniel-folge4",
    "format": "14 Tage bis sie kommt",
