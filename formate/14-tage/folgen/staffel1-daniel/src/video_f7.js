@@ -30,19 +30,20 @@ const STREET = { skyTop: 0x3f8ae8, skyHor: 0xcfe8ff, fog: 0xd8ecff, fogD: 0.004,
 
 // ---------- Zustände ----------
 const HEUTE = { ...TAG1, stink: 0, fliegen: 0, haarFett: 0, fettHaut: 0, pickel: 0, flecken: 0.5, naegel: 0, frisur: 'mittelscheitel', monobraue: 0, headset: false, zaehne: 0 };   // Stand nach Folge 6 (GLATT)
-const OHNE = { ...HEUTE, brille: 'keine' };   // beim Gestell-Anprobieren
-const NEU = { ...HEUTE, brille: 'neu' };       // Stand nach Tag 7
+const OHNE = { ...HEUTE, brille: 'keine', augen: 'schoen' };   // beim Gestell-Anprobieren (neue Augen, Nils 13.12.)
+const NEU = { ...HEUTE, brille: 'boston', augen: 'schoen' };   // Stand nach Tag 7: Boston-Brille + schönere Augen (Nils 13.12.)
+const HEUTE_S = { ...HEUTE, augen: 'schoen' };                 // alte Brille, dünne Gläser, neue Augen
 const OPT = { ...TAG1, pickel: 0, fettHaut: 0, augenringe: 0, blass: 0.1, muede: 0, haarFett: 0, frisur: 'buzz', bart: 0, monobraue: 0, bauchhaare: 0, rueckenhaare: 0, bauch: 0.15, doppelkinn: 0, buckel: 0, fliegen: 0, stink: 0, zaehne: 0, naegel: 0, flecken: 0, oberteil: 'hemd', hose: 'jeans', schuhe: 'sneaker', headset: false, brille: 'neu', hautfarbe: 0.35 };
 
 // ---------- Welt ----------
 const Z = buildZimmer(E); const P = buildOptiker(E); const PA = P.A;
-const d1 = createDaniel(TAG1), dH = createDaniel(HEUTE), dK = createDaniel(OHNE), dN = createDaniel(NEU), opt = createDaniel(OPT);
-const persons = [d1, dH, dK, dN, opt]; persons.forEach(d => E.scene.add(d));
+const d1 = createDaniel(TAG1), dH = createDaniel(HEUTE), dHs = createDaniel(HEUTE_S), dK = createDaniel(OHNE), dN = createDaniel(NEU), opt = createDaniel(OPT);
+const persons = [d1, dH, dHs, dK, dN, opt]; persons.forEach(d => E.scene.add(d));
 // Optikerin: Kittel, blonder Zopf, Ohrringe
 labCoat(opt); { const hm = new THREE.MeshStandardMaterial({ color: 0xd8b060, roughness: 0.7 }); opt.userData.head.add(sphere(0.07, hm, 0, 0.3, -0.13, 18)); const tail = cyl(0.035, 0.02, 0.22, hm, 0, 0.18, -0.2, 12); tail.rotation.x = 0.35; opt.userData.head.add(tail);
   for (const sx of [-1, 1]) { const fr = sphere(0.03, hm, sx * 0.1, 0.3, 0.09, 10); fr.scale.set(1.4, 0.7, 1); opt.userData.head.add(fr); opt.userData.head.add(sphere(0.012, M({ color: 0x9ad0ff, metalness: 0.6, roughness: 0.2 }), sx * 0.162, 0.105, 0.0, 8)); } }
 // alte Brille: Klebeband am rechten Bügel (bei d1 und dH)
-const tapeH = tapeOnArm(1); dH.userData.head.add(tapeH); d1.userData.head.add(tapeOnArm(1));
+const tapeH = tapeOnArm(1); dH.userData.head.add(tapeH); d1.userData.head.add(tapeOnArm(1)); dHs.userData.head.add(tapeOnArm(1));
 const bigEyes = (d, g) => d.userData.eyes.forEach(e => e.scale.setScalar(g));
 // Brillen zum Anprobieren (an dK) + Requisiten
 const gStern = glasses('stern'), gSki = glasses('ski'), gMono = glasses('monokel'), gRund = glasses('rund', 0xc8302a);
@@ -164,7 +165,7 @@ SH[17] = [(k, t) => { hideAll(); const o = place(opt, OPTT, 0, {}, 'grin', t); l
 SH[18] = [(k, t) => { hideAll(); const o = place(opt, OPTT, 0, {}, 'grin', t); const lp = lensAt(o);
   return { c: { pos: lp.clone().add(V(-0.08 + 0.04 * ease(k), 0.12, 0.8 - 0.1 * ease(k))), target: lp.clone().add(V(-0.06, 0.1, -0.15)), fov: 42, shadow: 2 }, mode: SHOP, draw: x => { glint(x, proj(lp.clone().add(V(-0.03, 0.04, 0.02))), 0.5 + t * 0.4, 50); HUD.arrowLabel(x, s, '0,9 MM', proj(lp), [760, 480], since(t, Wt('gläser', 1) - 0.05, 0.25)); } }; }];
 // 19 Hauchdünn – Augen schrumpfen auf normal
-SH[19] = [(k, t) => { hideAll(); const d = place(dH, [ZX + 0.9, 0, -0.75], 0.45, {}, 'neutral', t); const g = 1.3 - 0.3 * ease(since(t, Wt('normale') - 0.2, 0.4)); bigEyes(d, g); if (g < 1.05) d.userData.setFace('grin');
+SH[19] = [(k, t) => { hideAll(); const g0 = 1.3 - 0.3 * ease(since(t, Wt('normale') - 0.2, 0.4)); const d = place(g0 < 1.05 ? dHs : dH, [ZX + 0.9, 0, -0.75], 0.45, {}, 'neutral', t); const g = g0 < 1.05 ? 1 : g0; bigEyes(d, g); if (g0 < 1.05) d.userData.setFace('grin');
   return { c: faceCam(d, k, 0.95, 0.85, 0.05, 0.02, 40, 0.17), mode: SHOP, draw: x => { HUD.arrowLabel(x, s, 'HAUCHDÜNN', proj(wpos(d.userData.head, [0.07, 0.2, 0.18])), [760, 480], since(t, Wt('hauchdünn'), 0.25)); if (g < 1.05) glint(x, proj(wpos(d.userData.head, [-0.06, 0.2, 0.19])), 0.5 + t * 0.4, 40); HUD.arrowLabel(x, s, 'AUGEN NORMAL ✓', proj(wpos(d.userData.head, [-0.06, 0.16, 0.18])), [300, 1480], since(t, Wt('normale') + 0.1, 0.25)); HUD.fixStamp(x, s, W, H, 'GLÄSER', clamp((t - Wt('größe') - 0.2) / 1.0)); } }; }];
 // 20 Verbesserung Nummer drei: – vor der Gestell-Wand
 SH[20] = [(k, t) => { hideAll(); place(dK, [ZX - 1.75, 0, -0.1], -Math.PI / 2 + 0.35, {}, 'neutral', t); return { c: camP([0.3, 1.6, 1.6], [0.15, 1.58, 1.45], [-2.1, 1.25, -0.4], [-2.1, 1.25, -0.4], k, 52, 6), mode: SHOP }; }];

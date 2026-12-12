@@ -18,7 +18,7 @@ export const GEPFLEGT = {
   haarFett: 0, frisur: 'mittelscheitel', bart: 0, monobraue: 0, bauchhaare: 0, rueckenhaare: 0,
   bauch: 0.15, doppelkinn: 0, buckel: 0,
   fliegen: 0, stink: 0, zaehne: 0, naegel: 0, flecken: 0,
-  oberteil: 'hemd', hose: 'jeans', schuhe: 'sneaker', headset: false, brille: 'neu', hautfarbe: 0,
+  oberteil: 'hemd', hose: 'jeans', schuhe: 'sneaker', headset: false, brille: 'boston', augen: 'schoen', hautfarbe: 0,   // Brille + Augen seit F7 (Nils 13.12.)
 };
 
 const bump = (y, a, b) => (y <= a || y >= b) ? 0 : Math.sin((y - a) / (b - a) * Math.PI);
@@ -122,6 +122,39 @@ function torsoGeo(st, y0, y1, off, opt = {}) {
 }
 
 function rr(w, h, rad) { const s = new THREE.Shape(); const x = -w / 2, y = -h / 2; s.moveTo(x + rad, y); s.lineTo(x + w - rad, y); s.quadraticCurveTo(x + w, y, x + w, y + rad); s.lineTo(x + w, y + h - rad); s.quadraticCurveTo(x + w, y + h, x + w - rad, y + h); s.lineTo(x + rad, y + h); s.quadraticCurveTo(x, y + h, x, y + h - rad); s.lineTo(x, y + rad); s.quadraticCurveTo(x, y, x + rad, y); return s; }
+function trap(wt, wb, h, rad) { const s = new THREE.Shape(); const pts = [[-wb / 2, -h / 2], [wb / 2, -h / 2], [wt / 2, h / 2], [-wt / 2, h / 2]]; const n = pts.length; const P = (i) => pts[(i + n) % n];
+  for (let i = 0; i < n; i++) { const a = P(i - 1), b = P(i), c = P(i + 1); const d1 = Math.hypot(a[0] - b[0], a[1] - b[1]), d2 = Math.hypot(c[0] - b[0], c[1] - b[1]); const p1 = [b[0] + (a[0] - b[0]) / d1 * rad, b[1] + (a[1] - b[1]) / d1 * rad], p2 = [b[0] + (c[0] - b[0]) / d2 * rad, b[1] + (c[1] - b[1]) / d2 * rad]; i ? s.lineTo(...p1) : s.moveTo(...p1); s.quadraticCurveTo(b[0], b[1], ...p2); } s.closePath(); return s; }
+function wayGeo(t) { const sh = trap(0.1, 0.084, 0.064, 0.02); sh.holes.push(trap(0.1 - t * 2.2, 0.084 - t * 2, 0.064 - t * 2, 0.014)); const g = new THREE.ExtrudeGeometry(sh, { depth: 0.012, bevelEnabled: true, bevelThickness: 0.003, bevelSize: 0.0025, bevelSegments: 3 }); g.translate(0, 0, -0.006); return g; }
+// Boston-Gestell (Nils 13.12.): oben gerade und etwas kräftiger, unten runde Gläser, Endstück mit kleinem Schwung, zwei Silber-Nieten
+function bostonShape(w, h, dy = 0) { const s = new THREE.Shape(); const hw = w / 2, top = h / 2 + dy, bot = -h / 2 + dy, rt = h * 0.2;
+  s.moveTo(-hw + rt, top); s.lineTo(hw - rt * 0.8, top); s.quadraticCurveTo(hw + w * 0.02, top, hw, top - rt);
+  s.bezierCurveTo(hw - w * 0.0, bot + h * 0.32, hw - w * 0.18, bot, 0, bot); s.bezierCurveTo(-hw + w * 0.18, bot, -hw + w * 0.0, bot + h * 0.32, -hw, top - rt);
+  s.quadraticCurveTo(-hw - w * 0.01, top, -hw + rt, top); return s; }
+function bostonGeo(w, h, t, tTop) { const sh = bostonShape(w, h); sh.holes.push(bostonShape(w - t * 2, h - t - tTop, (t - tTop) / 2)); const g = new THREE.ExtrudeGeometry(sh, { depth: 0.008, bevelEnabled: true, bevelThickness: 0.0028, bevelSize: 0.0022, bevelSegments: 4, curveSegments: 28 }); g.translate(0, 0, -0.004); return g; }
+function bostonGlasses(H, col = 0x121214) { const G = new THREE.Group(); H.add(G);
+  const ace = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.24, metalness: 0.0, clearcoat: 0.6, clearcoatRoughness: 0.2, envMapIntensity: 0.7 });
+  const silver = new THREE.MeshStandardMaterial({ color: 0xb4b8be, metalness: 1, roughness: 0.42, envMapIntensity: 0.6 });
+  const glass = new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.07, roughness: 0.02, clearcoat: 1, depthWrite: false, envMapIntensity: 0.6 });
+  const W = 0.083, Hh = 0.064, CX = 0.059, CY = 0.186, CZ = 0.181;
+  for (const s of [-1, 1]) { const rim = new THREE.Mesh(bostonGeo(W, Hh, 0.0062, 0.0105), ace); rim.position.set(s * CX, CY, CZ); rim.rotation.y = s * -0.07; rim.castShadow = true; G.add(rim);
+    const ln = new THREE.Mesh(new THREE.ShapeGeometry(bostonShape(W - 0.011, Hh - 0.014, -0.002), 24), glass); ln.position.set(s * CX, CY, CZ + 0.002); ln.rotation.y = s * -0.07; G.add(ln);
+    // Endstück: kleiner Schwung nach außen-oben, dann nach hinten zum Bügel
+    const ep = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(s * (CX + W / 2 - 0.004), CY + Hh / 2 - 0.006, CZ), new THREE.Vector3(s * (CX + W / 2 + 0.006), CY + Hh / 2 - 0.002, CZ - 0.006), new THREE.Vector3(s * (CX + W / 2 + 0.009), CY + Hh / 2 - 0.009, CZ - 0.02)]), 12, 0.0042, 8), ace); G.add(ep);
+    // Bügel: schwarz mit Silberkern-Akzent
+    const tp = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(s * (CX + W / 2 + 0.009), CY + Hh / 2 - 0.009, CZ - 0.02), new THREE.Vector3(s * 0.122, 0.2, 0.08), new THREE.Vector3(s * 0.135, 0.19, -0.02), new THREE.Vector3(s * 0.13, 0.16, -0.06)]), 24, 0.0036, 8), ace); G.add(tp);
+    const core = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(s * (CX + W / 2 + 0.0105), CY + Hh / 2 - 0.0095, CZ - 0.024), new THREE.Vector3(s * 0.1245, 0.1995, 0.07)]), 8, 0.0012, 6), silver); G.add(core);
+    // zwei Silber-Nieten oben außen
+    for (const k of [0, 1]) { const rv = new THREE.Mesh(new THREE.CylinderGeometry(0.0026, 0.0026, 0.003, 14), silver); rv.rotation.x = Math.PI / 2; rv.position.set(s * (CX + W / 2 - 0.0095 - k * 0.0075), CY + Hh / 2 - 0.0052, CZ + 0.0082); rv.rotation.y = s * -0.07; G.add(rv); }
+    // Nasenpads
+    const pad = new THREE.Mesh(new THREE.SphereGeometry(0.006, 10, 8), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, roughness: 0.1 })); pad.scale.set(0.6, 1.2, 0.5); pad.position.set(s * 0.019, CY - 0.012, CZ - 0.008); G.add(pad); }
+  // Schlüsselloch-Steg + gerader Oberbalken
+  // Schlüsselloch-Steg: ein Stück mit den Rändern, gleiche Stärke und Tiefe, Enden stecken in den Fassungen
+  { const x0 = CX - W / 2 + 0.004, yT = CY + Hh / 2, sh = new THREE.Shape(); sh.moveTo(-x0, yT); sh.lineTo(-x0, yT - 0.0105); sh.quadraticCurveTo(-0.012, yT - 0.012, -0.0105, yT - 0.017); sh.absarc(0, yT - 0.017, 0.0105, Math.PI, 0, true);
+    sh.quadraticCurveTo(0.012, yT - 0.012, x0, yT - 0.0105); sh.lineTo(x0, yT); sh.closePath(); const hole = new THREE.Path(); hole.moveTo(-0.0062, yT - 0.0175); hole.absarc(0, yT - 0.0175, 0.0062, Math.PI, 0, true); hole.lineTo(0.0062, yT - 0.0175); sh.holes.push(hole);
+    const g = new THREE.ExtrudeGeometry(sh, { depth: 0.008, bevelEnabled: true, bevelThickness: 0.0028, bevelSize: 0.0016, bevelSegments: 4, curveSegments: 24 }); g.translate(0, 0, -0.004);
+    const br = new THREE.Mesh(g, ace); br.position.set(0, 0, CZ - 0.0028); br.castShadow = true; G.add(br); }
+  return G; }
+function frameGeo2(w, h, t, rad) { const sh = rr(w, h, rad); sh.holes.push(rr(w - t * 2, h - t * 2, Math.max(0.004, rad - t * 0.7))); const g = new THREE.ExtrudeGeometry(sh, { depth: 0.012, bevelEnabled: true, bevelThickness: 0.003, bevelSize: 0.0025, bevelSegments: 3 }); g.translate(0, 0, -0.006); return g; }
 function frameGeo(w, h, t) { const s = rr(w, h, 0.018); s.holes.push(rr(w - t * 2, h - t * 2, 0.012)); const g = new THREE.ExtrudeGeometry(s, { depth: 0.01, bevelEnabled: true, bevelThickness: 0.002, bevelSize: 0.002, bevelSegments: 2 }); g.translate(0, 0, -0.005); return g; }
 // Strähne als Röhre entlang einer Kurve
 function strand(pts, r, m) { const cur = new THREE.CatmullRomCurve3(pts); const g = new THREE.TubeGeometry(cur, 14, r, 6, false); const p = g.attributes.position; // zur Spitze dünner
@@ -258,12 +291,18 @@ function buildHead(root, st, skin) {
   U.eyes = []; U.lids = []; U.brows = [];
   for (const s of [-1, 1]) {
     const ex = s * 0.056, ey = 0.185, ez = 0.128; const g = new THREE.Group(); g.position.set(ex, ey, ez); H.add(g);
-    g.add(ball(0.036, white, 0, 0, 0, 1, 1.08, 0.9, 20));
-    g.add(ball(0.018, iris, 0, -0.002, 0.03, 1, 1.05, 0.35, 16)); g.add(ball(0.009, pup, 0, -0.002, 0.0365, 1, 1, 0.3, 12)); g.add(ball(0.0045, hl, -0.007, 0.006, 0.039, 1, 1, 0.3, 8));
+    const SCH = st.augen === 'schoen';   // F7 (Nils 13.12.): Kontaktlinsen + schönere, mandelförmige Augen
+    if (!SCH) { g.add(ball(0.036, white, 0, 0, 0, 1, 1.08, 0.9, 20));
+    g.add(ball(0.018, iris, 0, -0.002, 0.03, 1, 1.05, 0.35, 16)); g.add(ball(0.009, pup, 0, -0.002, 0.0365, 1, 1, 0.3, 12)); g.add(ball(0.0045, hl, -0.007, 0.006, 0.039, 1, 1, 0.3, 8)); }
+    else { // Hunter Eyes: schmal, oberes Lid tiefer und gerade, unteres Lid leicht angehoben, äußere Winkel etwas höher
+      const irisS = std({ color: 0x6a4424, roughness: 0.22 }), ring = std({ color: 0x24140a, roughness: 0.3 }); g.rotation.z = s * 0.13;
+      g.add(ball(0.036, white, 0, 0, 0, 1.14, 0.92, 0.9, 24)); g.add(ball(0.0185, ring, 0, -0.001, 0.0295, 1, 1, 0.33, 20)); g.add(ball(0.0165, irisS, 0, -0.001, 0.031, 1, 1, 0.33, 20)); g.add(ball(0.0078, pup, 0, -0.001, 0.0366, 1, 1, 0.3, 12));
+      g.add(ball(0.0042, hl, -0.006, 0.004, 0.0396, 1, 1, 0.3, 8));
+      const low = new THREE.Group(); g.add(low); const ll = new THREE.Mesh(new THREE.SphereGeometry(0.039, 22, 10, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5), skin); ll.scale.set(1.15, 1.0, 0.95); low.add(ll); low.rotation.x = 0.66; U.lowLids = U.lowLids || []; U.lowLids.push(low); }
     // Augenlid (Haut-Kappe, rotiert nach Müdigkeit)
-    const lidG = new THREE.Group(); g.add(lidG); const lid = new THREE.Mesh(new THREE.SphereGeometry(0.039, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), skin); lid.scale.set(1.04, 1.1, 0.96); lid.castShadow = false; lidG.add(lid); U.lids.push(lidG);
+    const lidG = new THREE.Group(); g.add(lidG); const lid = new THREE.Mesh(new THREE.SphereGeometry(0.039, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), skin); lid.scale.set(1.04, 1.1, 0.96); if (SCH) { lid.scale.set(1.16, 1.0, 0.97); const lash = new THREE.Mesh(new THREE.TorusGeometry(0.039, 0.0018, 6, 28, Math.PI), std({ color: 0x2a1a10, roughness: 0.7 })); lash.rotation.x = Math.PI / 2; lash.scale.set(1.06, 0.97, 1); lidG.add(lash); } lid.castShadow = false; lidG.add(lid); U.lids.push(lidG);
     // Braue
-    const bm = std({ color: 0x3a2416, roughness: 0.8 }); const b = capsule(0.009, 0.06, bm, 8); b.rotation.z = Math.PI / 2; const bg = new THREE.Group(); bg.position.set(ex + s * 0.03 - s * 0.03, 0.235, 0.14); b.position.set(-0.03, 0, 0); bg.add(b); bg.userData.s = s; H.add(bg); U.brows.push(bg);
+    const bm = std({ color: 0x3a2416, roughness: 0.8 }); const b = capsule(0.009, 0.06, bm, 8); b.rotation.z = Math.PI / 2; const bg = new THREE.Group(); bg.position.set(ex + s * 0.03 - s * 0.03, 0.235, 0.14); if (st.augen === 'schoen') { b.scale.set(1.3, 1.1, 1.3); bg.userData.tilt = s * 0.1; bg.userData.dy = -0.008; } b.position.set(-0.03, 0, 0); bg.add(b); bg.userData.s = s; H.add(bg); U.brows.push(bg);
     U.eyes.push(g);
   }
   if (st.monobraue > 0.05) { const bm = std({ color: 0x3a2416, roughness: 0.8 }); const mb = ball(0.012, bm, 0, 0.232, 0.152, 1.6 * st.monobraue, 0.7, 0.6, 10); H.add(mb); }
@@ -285,8 +324,26 @@ function buildHead(root, st, skin) {
     const sz = 0.006 + r() * 0.007; const m = ball(sz, pr, p.x, p.y, p.z, 1, 1, 0.6, 10); m.lookAt(p.clone().add(d)); H.add(m); if (r() < 0.6) { const w = ball(sz * 0.45, pw, 0, 0, 0, 1, 1, 1, 8); w.position.copy(p).addScaledVector(d, sz * 0.45); H.add(w); } }
   // Haare
   buildHair(H, st);
+  if (st.brille === 'boston') bostonGlasses(H);
+  // Neue Gestelle (Nils 13.12.): 'browline' = Clubmaster (schwarzer Oberbalken + Gold), 'panto' = runde Schildpatt-Brille
+  if (st.brille === 'browline' || st.brille === 'panto' || st.brille === 'wayfarer') { const BL = st.brille === 'browline', WF = st.brille === 'wayfarer';
+    const glass = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.06, roughness: 0.05, depthWrite: false, envMapIntensity: 0.3 });
+    const gold = std({ color: 0x8a8478, metalness: 0.9, roughness: 0.28 }), blk = std({ color: 0x141416, roughness: 0.28, metalness: 0.05 });
+    const tort = (() => { const [c, x] = cv(256, 256); x.fillStyle = '#2a160c'; x.fillRect(0, 0, 256, 256); const r = rng(31); for (let i = 0; i < 90; i++) { x.fillStyle = `rgba(${130 + r() * 40},${70 + r() * 30},${25 + r() * 20},${0.25 + r() * 0.35})`; x.beginPath(); x.ellipse(r() * 256, r() * 256, 6 + r() * 22, 3 + r() * 10, r() * 3, 0, 7); x.fill(); } return std({ map: tex(c), roughness: 0.22, metalness: 0.05 }); })();
+    const fmain = BL || WF ? blk : tort;
+    for (const s of [-1, 1]) { const cx = s * 0.062, cy = 0.183, cz = 0.18;
+      if (BL) { const rim = new THREE.Mesh(frameGeo2(0.09, 0.064, 0.004, 0.026), gold); rim.position.set(cx, cy, cz); H.add(rim);
+        const top = rbox(0.094, 0.019, 0.016, 0.007, blk, cx, cy + 0.024, cz + 0.004); top.rotation.z = s * -0.06; H.add(top); }
+      else if (WF) { const rim = new THREE.Mesh(wayGeo(0.011), blk); rim.position.set(cx, cy, cz); rim.rotation.z = s * -0.04; H.add(rim); for (const k of [0, 1]) H.add(ball(0.0022, std({ color: 0xc8ccd2, metalness: 0.9, roughness: 0.2 }), s * (0.095 + k * 0.006), 0.205, 0.188, 1, 1, 1, 6)); }
+      else { const rim = new THREE.Mesh(frameGeo2(0.086, 0.074, 0.01, 0.034), tort); rim.position.set(cx, cy, cz); H.add(rim); }
+      const gl = new THREE.Mesh(new THREE.PlaneGeometry(0.084, BL || WF ? 0.058 : 0.066), glass); gl.position.set(cx, cy, cz + 0.001); H.add(gl);
+      const arm = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.01, 0.17), fmain); arm.position.set(s * 0.118, 0.195, 0.097); arm.rotation.y = s * -0.12; H.add(arm);
+      if (BL) for (const k of [0, 1]) H.add(ball(0.0035, gold, s * (0.105 - k * 0.0), 0.2 - k * 0.0, 0.186 - k * 0.0, 1, 1, 1, 6)); }
+    const br = new THREE.Mesh(new THREE.TorusGeometry(0.013, BL ? 0.003 : 0.006, 8, 14, Math.PI), BL ? gold : fmain); br.position.set(0, 0.19, 0.184); H.add(br);
+    if (BL) { const bar = rbox(0.03, 0.006, 0.006, 0.002, gold, 0, 0.205, 0.186); H.add(bar); }
+  }
   // Brille ('keine' = ohne Brille, z. B. beim Gestell-Anprobieren F7)
-  if (st.brille !== 'keine') {
+  if (!['keine', 'browline', 'panto', 'wayfarer', 'boston'].includes(st.brille)) {
   const fm = std({ color: st.brille === 'neu' ? 0x2b2b2b : 0x1a1a1a, roughness: 0.35, metalness: st.brille === 'neu' ? 0.2 : 0 });
   const glass = new THREE.MeshStandardMaterial({ color: st.brille === 'neu' ? 0xffffff : 0xdde6c8, transparent: true, opacity: st.brille === 'neu' ? 0.05 : 0.08, roughness: 0.1, depthWrite: false, envMapIntensity: 0.1 });
   const gr = st.brille === 'neu' ? 0.044 : 0.05;
@@ -339,9 +396,9 @@ const FACES = {
 };
 function setFace(root, name) {
   const U = root.userData; U.face = name; const f = FACES[name] || FACES.neutral; const st = U.state;
-  const lidA = THREE.MathUtils.clamp(-0.95 + (st.muede ?? 0) * 0.6 + f.lid, -1.3, 0.1);
+  const lidA = THREE.MathUtils.clamp(-0.95 + (st.muede ?? 0) * 0.6 + f.lid + (st.augen === 'schoen' ? 0.28 - Math.max(0, f.lid + 0.2) * 0.6 : 0), -1.3, 0.1);
   U.lids?.forEach(l => l.rotation.set(lidA, 0, 0));
-  U.brows?.forEach(b => { b.position.y = 0.235 + f.brow; b.rotation.z = b.userData.s * f.browIn * 0.6; });
+  U.brows?.forEach(b => { b.position.y = 0.235 + f.brow + (b.userData.dy || 0); b.rotation.z = b.userData.s * f.browIn * 0.6 + (b.userData.tilt || 0); });
   U.faceMouth = f.mouth; U.smile = f.smile; mouth(root);
 }
 function mouth(root) {
