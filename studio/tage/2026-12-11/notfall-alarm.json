@@ -1,74 +1,76 @@
 {
-  "videos": [
-    {
-      "id": "2026-12-11-notfall-alarm-kaufhaus-teil1",
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Das Kaufhaus – Teil 1: Der Weihnachtsmann",
-      "dauer": "71 s",
-      "was_neu": [
-        "v2 nach Nils' Feedback im Chat (11.12.): im Lager hält Ben die Tüte mit der linken Hand hoch ins Bild, die rechte greift hinein, schiebt das Seidenpapier weg und zieht das Etui heraus – keine Tüte mehr, die plötzlich auf einem Karton steht",
-        "Ende auf einen Satz gekürzt: „Vertraust du Frau Roth oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“ (vorher Vorlesen der Karte + extra Appell)",
-        "Neue Miniserie nach Nils' freigegebenem Skript (10.12.): Kaufhaus kurz vor Ladenschluss, 3 Orte (Schmuckabteilung 2. OG → Spielzeugabteilung → Personaltreppe/Lager)",
-        "Komplett neue Welt: Kaufhaus mit Atrium über 3 Etagen, Glasgalerien, Rolltreppen, 13-m-Weihnachtsbaum mit 420 Lichtern, Läden auf allen Etagen, Glasdach mit Nachthimmel",
-        "Licht erzählt mit: erst warmes Kaufhauslicht, beim Wegrennen Stromausfall mit grüner Notbeleuchtung, Rollgitter rasseln runter",
-        "Spuren für Teil 3 gelegt: Putzfrau an der Vitrine, Kundenbon, aufgerissenes Polizei-Set, Putzwagen",
-        "Ben versteckt sich hinter dem Regal, man sieht nur die Stiefel des Weihnachtsmanns unter dem Regal vorbeilaufen",
-        "Eigene Geräusche ohne ElevenLabs: Glöckchen, Rollgitter, Stromausfall mit numpy gebaut; Durchsage-Gong, Menge aus der Bibliothek"
-      ],
-      "pruefung": [
-        "v2 Durchgang 1 (Testbilder): Tüte/Etui zuerst viel zu nah (Kamera-Zoom auf 30° ließ Hand-Objekte riesig wirken) → Zoom im Lager raus, Tüte weiter weg; Hand winkte statt hineinzugreifen → Griff über den Tütenrand, Etui kommt oben aus der Tüte",
-        "v2 Durchgang 2 (finales Video, 1 Bild/s): Lager-Szene sauber, Nahaufnahme Kette + 48.000 €, Hände sinken beim Umdrehen zu Roth; Nahtstelle bei 43,3 s ohne Sprung (Bilddifferenz 3,4 < normale Bewegung 5,2); Helligkeitssprünge nur an Kartenauftritt/Umdrehen",
-        "Ton v2: Stimme −16,6 / Musik −28,8 LUFS = 12,2 dB Abstand, Ende 0,22 s nach dem letzten Wort; 1080×1920, 2-Pass ~9 Mbit/s, 81 MB",
-        "Durchgang 1 (Vorschau 540×960): Kamera lief beim Ducken in die Regalreihe durch ein Regal → Weg um das Regalende gelegt; Stiefel unter dem Regal waren kaum zu sehen → Regal angehoben, Kamera tiefer; Etui-Deckel klappte zur Kamera und verdeckte die Kette → Scharnier nach hinten; Länge auf 75 s gebracht",
-        "Durchgang 2 (finales Video): an der Personaltür ging die Kamera 0,2 s durch die Außenwand (grünes Bild) und streifte ein Regalende → Türöffnung in die Wand, Weg korrigiert, 2,5 s neu gerendert; danach keine Einzelbild-Sprünge mehr (Flacker-Skript), kein Schwarzbild",
-        "Ton: Musik 12 dB unter der Stimme (Stimme −16,8 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −17,3 LUFS; Ende 0,22 s nach dem letzten Wort",
-        "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 86 MB"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
-      "upload": {
-        "text": "Mir hat jemand eine Diamantkette in die Tüte gesteckt… 😳 Vertraust du Frau Roth oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
-        "youtube_titel": "Jemand hat mir 48.000 € in die Tüte gesteckt (Teil 1) #shorts",
-        "tiktok_titel": "Das Kaufhaus – Teil 1"
-      },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
-      "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
-      "metricool_id": 464233975
-    },
-    {
-      "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Das Kaufhaus – Teil 2: Das Schaufenster",
-      "dauer": "76 s",
-      "was_neu": [
-        "v2 nach Nils' Feedback im Chat (11.12.): keine Spiegelung mehr – Ben schaut im Schaufenster nach links durch den Vorhangspalt und sieht Weihnachtsmann und Frau Roth direkt (auch als der Weihnachtsmann sich umdreht)",
-        "Ende auf einen Satz gekürzt: „Vertraust du dem Weihnachtsmann oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“",
-        "Voting aus Teil 1 aufgegriffen (Der Nachricht vertraut): Frau Roth erwischt Ben im Lager, Weihnachtsmann klingelt an der Tür – Ben flieht im Lastenaufzug",
-        "4 Orte am Stück: Lager → Lastenaufzug (Handschuh greift in die Tür, Anzeige L → 1 → E) → dunkles Erdgeschoss mit Parfümtheken → Schaufenster „Winterzauber“",
-        "Ben steht als Puppe im Schaufenster, dahinter die verschneite Straße mit Tram, Glühweinstand, Passanten; ein Kind entdeckt ihn",
-        "Wendung: Weihnachtsmann zeigt einen Polizeiausweis, Regel 7 sagt „Glaub ihm NICHT“ – Ende A/B"
-      ],
-      "pruefung": [
-        "v2 Durchgang 1 (Testbilder): Roth stand hinter dem linken Vorhang, Weihnachtsmann hinter dem rechten → beide in den Sichtkegel des Spalts gestellt; Kamera-Key kollidierte (Drehung zu früh) → entfernt",
-        "v2 Durchgang 2 (finales Video, 1 Bild/s): beide klar zwischen den Vorhängen sichtbar, Blick zurück zur Straße zur Tram, Weihnachtsmann tritt durch den Spalt; Nahtstelle bei 40,5 s ohne Sprung; schnelle Kopfdrehung 0,5 s",
-        "Ton v2: Stimme −16,2 / Musik −28,8 LUFS = 12,6 dB Abstand, Ende 0,3 s nach dem letzten Wort; 1080×1920, 2-Pass ~9 Mbit/s, 87 MB",
-        "Durchgang 1 (Vorschau): 14 s starre Lager-Totale → Blick runter auf die Tüte; Fahrt im Aufzug zeigte leere Wand → zur Anzeige gedreht; Ben drehte sich falsch herum zum Weihnachtsmann → korrigiert; Ausweis größer gezeigt; Spiegelung im Schaufenster war zu schwach → Licht hinter dem Vorhang, Spiegelung blendet bei den wichtigen Momenten auf",
-        "Durchgang 2 (finales Video): im Aufzug immer noch 2,5 s leere Tür, Anzeige zeigte zur Wand und der Handschuh steckte hinter der Tür → Anzeige gedreht und lesbar, Handschuh in den Spalt, Kamera fährt zur Anzeige; beim Wechsel der Kabinen sprang das Licht → Taschenlampe blendet während der Fahrt aus; 5,7 s neu gerendert; danach keine Einzelbild-Sprünge, kein Schwarzbild",
-        "Ton: Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −16,5 LUFS; Ende 0,2 s nach dem letzten Wort",
-        "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 93 MB"
-      ],
-      "slot": "18:00",
-      "status": "eingeplant",
-      "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
-      "upload": {
-        "text": "Ich hab mich als Schaufensterpuppe versteckt… und dann zeigt der Weihnachtsmann einen Polizeiausweis 😳 Vertraust du dem Weihnachtsmann oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
-        "youtube_titel": "Der Weihnachtsmann ist Polizist?! (Teil 2) #shorts",
-        "tiktok_titel": "Das Kaufhaus – Teil 2"
-      },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
-      "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
-      "metricool_id": 464234095
-    }
-  ]
+ "videos": [
+  {
+   "id": "2026-12-11-notfall-alarm-kaufhaus-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Kaufhaus – Teil 1: Der Weihnachtsmann",
+   "dauer": "71 s",
+   "was_neu": [
+    "v2 nach Nils' Feedback im Chat (11.12.): im Lager hält Ben die Tüte mit der linken Hand hoch ins Bild, die rechte greift hinein, schiebt das Seidenpapier weg und zieht das Etui heraus – keine Tüte mehr, die plötzlich auf einem Karton steht",
+    "Ende auf einen Satz gekürzt: „Vertraust du Frau Roth oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“ (vorher Vorlesen der Karte + extra Appell)",
+    "Neue Miniserie nach Nils' freigegebenem Skript (10.12.): Kaufhaus kurz vor Ladenschluss, 3 Orte (Schmuckabteilung 2. OG → Spielzeugabteilung → Personaltreppe/Lager)",
+    "Komplett neue Welt: Kaufhaus mit Atrium über 3 Etagen, Glasgalerien, Rolltreppen, 13-m-Weihnachtsbaum mit 420 Lichtern, Läden auf allen Etagen, Glasdach mit Nachthimmel",
+    "Licht erzählt mit: erst warmes Kaufhauslicht, beim Wegrennen Stromausfall mit grüner Notbeleuchtung, Rollgitter rasseln runter",
+    "Spuren für Teil 3 gelegt: Putzfrau an der Vitrine, Kundenbon, aufgerissenes Polizei-Set, Putzwagen",
+    "Ben versteckt sich hinter dem Regal, man sieht nur die Stiefel des Weihnachtsmanns unter dem Regal vorbeilaufen",
+    "Eigene Geräusche ohne ElevenLabs: Glöckchen, Rollgitter, Stromausfall mit numpy gebaut; Durchsage-Gong, Menge aus der Bibliothek"
+   ],
+   "pruefung": [
+    "v2 Durchgang 1 (Testbilder): Tüte/Etui zuerst viel zu nah (Kamera-Zoom auf 30° ließ Hand-Objekte riesig wirken) → Zoom im Lager raus, Tüte weiter weg; Hand winkte statt hineinzugreifen → Griff über den Tütenrand, Etui kommt oben aus der Tüte",
+    "v2 Durchgang 2 (finales Video, 1 Bild/s): Lager-Szene sauber, Nahaufnahme Kette + 48.000 €, Hände sinken beim Umdrehen zu Roth; Nahtstelle bei 43,3 s ohne Sprung (Bilddifferenz 3,4 < normale Bewegung 5,2); Helligkeitssprünge nur an Kartenauftritt/Umdrehen",
+    "Ton v2: Stimme −16,6 / Musik −28,8 LUFS = 12,2 dB Abstand, Ende 0,22 s nach dem letzten Wort; 1080×1920, 2-Pass ~9 Mbit/s, 81 MB",
+    "Durchgang 1 (Vorschau 540×960): Kamera lief beim Ducken in die Regalreihe durch ein Regal → Weg um das Regalende gelegt; Stiefel unter dem Regal waren kaum zu sehen → Regal angehoben, Kamera tiefer; Etui-Deckel klappte zur Kamera und verdeckte die Kette → Scharnier nach hinten; Länge auf 75 s gebracht",
+    "Durchgang 2 (finales Video): an der Personaltür ging die Kamera 0,2 s durch die Außenwand (grünes Bild) und streifte ein Regalende → Türöffnung in die Wand, Weg korrigiert, 2,5 s neu gerendert; danach keine Einzelbild-Sprünge mehr (Flacker-Skript), kein Schwarzbild",
+    "Ton: Musik 12 dB unter der Stimme (Stimme −16,8 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −17,3 LUFS; Ende 0,22 s nach dem letzten Wort",
+    "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 86 MB"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
+   "upload": {
+    "text": "Mir hat jemand eine Diamantkette in die Tüte gesteckt… 😳 Vertraust du Frau Roth oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+    "youtube_titel": "Jemand hat mir 48.000 € in die Tüte gesteckt (Teil 1) #shorts",
+    "tiktok_titel": "Das Kaufhaus – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
+   "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
+   "metricool_id": 464233975,
+   "skript": "skripte/2026-12-11-kaufhaus.md"
+  },
+  {
+   "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Kaufhaus – Teil 2: Das Schaufenster",
+   "dauer": "76 s",
+   "was_neu": [
+    "v2 nach Nils' Feedback im Chat (11.12.): keine Spiegelung mehr – Ben schaut im Schaufenster nach links durch den Vorhangspalt und sieht Weihnachtsmann und Frau Roth direkt (auch als der Weihnachtsmann sich umdreht)",
+    "Ende auf einen Satz gekürzt: „Vertraust du dem Weihnachtsmann oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“",
+    "Voting aus Teil 1 aufgegriffen (Der Nachricht vertraut): Frau Roth erwischt Ben im Lager, Weihnachtsmann klingelt an der Tür – Ben flieht im Lastenaufzug",
+    "4 Orte am Stück: Lager → Lastenaufzug (Handschuh greift in die Tür, Anzeige L → 1 → E) → dunkles Erdgeschoss mit Parfümtheken → Schaufenster „Winterzauber“",
+    "Ben steht als Puppe im Schaufenster, dahinter die verschneite Straße mit Tram, Glühweinstand, Passanten; ein Kind entdeckt ihn",
+    "Wendung: Weihnachtsmann zeigt einen Polizeiausweis, Regel 7 sagt „Glaub ihm NICHT“ – Ende A/B"
+   ],
+   "pruefung": [
+    "v2 Durchgang 1 (Testbilder): Roth stand hinter dem linken Vorhang, Weihnachtsmann hinter dem rechten → beide in den Sichtkegel des Spalts gestellt; Kamera-Key kollidierte (Drehung zu früh) → entfernt",
+    "v2 Durchgang 2 (finales Video, 1 Bild/s): beide klar zwischen den Vorhängen sichtbar, Blick zurück zur Straße zur Tram, Weihnachtsmann tritt durch den Spalt; Nahtstelle bei 40,5 s ohne Sprung; schnelle Kopfdrehung 0,5 s",
+    "Ton v2: Stimme −16,2 / Musik −28,8 LUFS = 12,6 dB Abstand, Ende 0,3 s nach dem letzten Wort; 1080×1920, 2-Pass ~9 Mbit/s, 87 MB",
+    "Durchgang 1 (Vorschau): 14 s starre Lager-Totale → Blick runter auf die Tüte; Fahrt im Aufzug zeigte leere Wand → zur Anzeige gedreht; Ben drehte sich falsch herum zum Weihnachtsmann → korrigiert; Ausweis größer gezeigt; Spiegelung im Schaufenster war zu schwach → Licht hinter dem Vorhang, Spiegelung blendet bei den wichtigen Momenten auf",
+    "Durchgang 2 (finales Video): im Aufzug immer noch 2,5 s leere Tür, Anzeige zeigte zur Wand und der Handschuh steckte hinter der Tür → Anzeige gedreht und lesbar, Handschuh in den Spalt, Kamera fährt zur Anzeige; beim Wechsel der Kabinen sprang das Licht → Taschenlampe blendet während der Fahrt aus; 5,7 s neu gerendert; danach keine Einzelbild-Sprünge, kein Schwarzbild",
+    "Ton: Musik 12,5 dB unter der Stimme (Stimme −16,3 / Musik −28,8 LUFS, getrennt gemessen), Stimme ungefiltert, gesamt −16,5 LUFS; Ende 0,2 s nach dem letzten Wort",
+    "1080×1920, 2× Supersampling, 2-Pass x264 slow ~9 Mbit/s, 93 MB"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
+   "upload": {
+    "text": "Ich hab mich als Schaufensterpuppe versteckt… und dann zeigt der Weihnachtsmann einen Polizeiausweis 😳 Vertraust du dem Weihnachtsmann oder der Nachricht? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+    "youtube_titel": "Der Weihnachtsmann ist Polizist?! (Teil 2) #shorts",
+    "tiktok_titel": "Das Kaufhaus – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
+   "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
+   "metricool_id": 464234095,
+   "skript": "skripte/2026-12-11-kaufhaus.md"
+  }
+ ]
 }

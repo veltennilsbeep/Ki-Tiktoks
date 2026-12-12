@@ -1,34 +1,35 @@
 {
-  "videos": [
-    {
-      "id": "2026-12-09-notfall-alarm-schulbus-teil1",
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Der Schulbus – Teil 1",
-      "dauer": "75 s",
-      "was_neu": [
-        "Neue Geschichte statt Arztpraxis Teil 4 (höchstens 3 Teile pro Story): Ben im Schulbus, ein fremder Fahrer will ihn an der Haltestelle rauslassen",
-        "Hook nach Nils’ Regeln: Bus bremst (Bewegung draußen), Mia: „Ben! Das ist nicht unser Busfahrer!“, dann die Aufforderung des Fahrers, erst danach Regel 1",
-        "3 Orte statt Gerede: Bus innen → Notausstieg (roter Hebel, Alarm, Hecktür) → Dorfstraße bis zur Bäckerei, Bus fährt ab und wendet am Ende",
-        "Ben wird gezwungen („Entweder du kommst freiwillig, oder ich hol dich“), neue Figuren Mia und der echte Fahrer Kowalski mit Schnurrbart",
-        "Welt komplett gebaut: Häuserreihen auf beiden Seiten bis zum Horizont, Querstraßen, Kirchturm, Haltestelle „Lindenweg“, Bäckerei Krause",
-        "Neue Frage: A Herr Kowalski (ins Auto steigen) / B Der Nachricht (zu Fuß weglaufen)"
-      ],
-      "pruefung": [
-        "Durchgang 1 (Vorschau ss1, 1 Bild/s + Flacker-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → leere Bank im Bild; zwei 180°-Kameraschwenks in 0,2–0,4 s → langsamer; flimmernder Türrahmen behoben",
-        "Durchgang 2 (final 1080×1920, ss2, 80 MB): keine Schwarzbilder, größte Helligkeitssprünge nur bei schnellen Kopfdrehungen draußen; Musik 12,6 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,2 / Musik −28,8 LUFS), Gesamt −14,4 LUFS; Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
-        "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
-      "upload": {
-        "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
-        "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
-        "tiktok_titel": "Der Schulbus – Teil 1"
-      },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
-      "geplant_fuer": "2026-12-10 10:00",
-      "metricool_post": 461186263
-    }
-  ]
+ "videos": [
+  {
+   "id": "2026-12-09-notfall-alarm-schulbus-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Der Schulbus – Teil 1",
+   "dauer": "75 s",
+   "was_neu": [
+    "Neue Geschichte statt Arztpraxis Teil 4 (höchstens 3 Teile pro Story): Ben im Schulbus, ein fremder Fahrer will ihn an der Haltestelle rauslassen",
+    "Hook nach Nils’ Regeln: Bus bremst (Bewegung draußen), Mia: „Ben! Das ist nicht unser Busfahrer!“, dann die Aufforderung des Fahrers, erst danach Regel 1",
+    "3 Orte statt Gerede: Bus innen → Notausstieg (roter Hebel, Alarm, Hecktür) → Dorfstraße bis zur Bäckerei, Bus fährt ab und wendet am Ende",
+    "Ben wird gezwungen („Entweder du kommst freiwillig, oder ich hol dich“), neue Figuren Mia und der echte Fahrer Kowalski mit Schnurrbart",
+    "Welt komplett gebaut: Häuserreihen auf beiden Seiten bis zum Horizont, Querstraßen, Kirchturm, Haltestelle „Lindenweg“, Bäckerei Krause",
+    "Neue Frage: A Herr Kowalski (ins Auto steigen) / B Der Nachricht (zu Fuß weglaufen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Vorschau ss1, 1 Bild/s + Flacker-Skript): Mia zu nah → Kamera weiter weg; Fensterblick zeigte Rückwand der Haltestelle → leere Bank im Bild; zwei 180°-Kameraschwenks in 0,2–0,4 s → langsamer; flimmernder Türrahmen behoben",
+    "Durchgang 2 (final 1080×1920, ss2, 80 MB): keine Schwarzbilder, größte Helligkeitssprünge nur bei schnellen Kopfdrehungen draußen; Musik 12,6 dB unter der Stimme (ebur128 auf den Spuren: Stimme −16,2 / Musik −28,8 LUFS), Gesamt −14,4 LUFS; Stimme ungefiltert; Ende 0,3 s nach dem letzten Wort",
+    "Ehrlich: Bei den zwei Umdrehern draußen (0:42, 1:07) sieht man ganz kurz eine Hauswand; die Mia-Einstellung (0:17–0:21) ist recht statisch"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+   "upload": {
+    "text": "Ein fremder Mann fährt deinen Schulbus… und die Nachricht sagt: Steig NICHT aus. Wem vertraust du – A oder B? 👇 Teil 1 #notfallalarm #story #gruselig #schulbus #werdirschreibt",
+    "youtube_titel": "Das ist nicht unser Busfahrer… (Teil 1) #shorts",
+    "tiktok_titel": "Der Schulbus – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
+   "geplant_fuer": "2026-12-10 10:00",
+   "metricool_post": 461186263,
+   "skript": "skripte/2026-12-09-schulbus-teil1.md"
+  }
+ ]
 }
