@@ -1,0 +1,32 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale)",
+   "dauer": "~78 s",
+   "was_neu": [],
+   "pruefung": [],
+   "slot": "10:00",
+   "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
+   "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
+   "upload": {},
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
+  },
+  {
+   "id": "2026-12-13-notfall-alarm-gondel-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 1: Die letzte Talfahrt",
+   "dauer": "~78 s",
+   "was_neu": [],
+   "pruefung": [],
+   "slot": "18:00",
+   "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
+   "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
+   "upload": {},
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1.mp4",
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
+  }
+ ]
+}

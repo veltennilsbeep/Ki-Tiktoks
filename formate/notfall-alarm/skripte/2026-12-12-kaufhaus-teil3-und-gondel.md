@@ -1,6 +1,6 @@
 # Notfall-Alarm 12.12.: Das Kaufhaus Teil 3 (Finale, Slot 10:00) + Die Gondel Teil 1 (neue Miniserie, Slot 18:00)
 
-Status: wartet auf Nils
+Status: freigegeben (Nils im Dashboard 12.12. 17:17; Produktion 13.12. im Chat)
 
 Kaufhaus Teil 3 schließt die Serie mit der Auflösung (Frau Yilmaz, die Putzfrau). Weil danach kein Kaufhaus-Teil mehr übrig ist, startet am Abend eine neue Miniserie, damit beide Slots belegt sind. Wenn Nils lieber nur Teil 3 will, fällt der 18:00-Slot weg.
 
@@ -23,7 +23,7 @@ Uhrzeit im Bild: 20:09. Neueinsteiger verstehen alles über t08 (Ben fasst die L
 | – | | | Straße: Polizeiauto, zwei Beamte; der Weihnachtsmann stürmt hinterher, direkt in die Polizei |
 | w05 | Weihnachtsmann | Lasst mich! Ich bin selbst Polizist! | Er hält den Ausweis hoch, ein Beamter nimmt ihn, dreht ihn um: hinten „POLIZEI-SET · ab 6 Jahren“. Ausweis fällt in den Schnee. Durchs Schaufenster: Roth wird drinnen von einem Beamten festgehalten |
 | t10 | Ben (Gedanke) | Die Nachrichten kamen von Frau Yilmaz, der Putzfrau. Sie hat gesehen, wie Frau Roth mir die Kette in die Tüte steckt, und meine Nummer stand auf dem Bon. Niemand achtet auf die Putzfrau. Aber sie sieht alles. | **Auflösung.** Kurze Rückblende-Bilder (2 Schnitte, je ~1,5 s): Yilmaz putzt in Teil 1 die Vitrine und schaut hoch; der Kundenbon „Ben + Nummer“ auf dem Tresen. Dann Yilmaz zeigt Ben ihr Handy: der Chat mit Regel 1–8 |
-| cta3 | Ben | Hättest du der Nachricht vertraut? Schreib's in die Kommentare und folg mir für die nächste Geschichte. | Karte „DAS KAUFHAUS · ENDE“, Ende 0,3 s nach dem letzten Wort |
+| fin3 | Ben | Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte! | Karte „DAS KAUFHAUS · ENDE“, Ende 0,3 s nach dem letzten Wort |
 
 Nach t10 sofort Schluss (FORMAT.md Regel 10): kein Nachklapp, kein Gag.
 
