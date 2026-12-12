@@ -1,0 +1,1270 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.055,
+"end": 0.907,
+"words": [
+{
+"w": "Das",
+"start": 0.055,
+"end": 0.278
+},
+{
+"w": "ist",
+"start": 0.278,
+"end": 0.481
+},
+{
+"w": "Daniel.",
+"start": 0.481,
+"end": 0.907
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 1.107,
+"end": 3.783,
+"words": [
+{
+"w": "Er",
+"start": 1.107,
+"end": 1.302
+},
+{
+"w": "stinkt,",
+"start": 1.302,
+"end": 1.695
+},
+{
+"w": "er",
+"start": 1.695,
+"end": 1.852
+},
+{
+"w": "hat",
+"start": 1.852,
+"end": 2.066
+},
+{
+"w": "Fliegen,",
+"start": 2.066,
+"end": 2.558
+},
+{
+"w": "und",
+"start": 2.558,
+"end": 2.836
+},
+{
+"w": "er",
+"start": 2.836,
+"end": 2.994
+},
+{
+"w": "hat",
+"start": 2.994,
+"end": 3.161
+},
+{
+"w": "ein",
+"start": 3.161,
+"end": 3.347
+},
+{
+"w": "Problem:",
+"start": 3.347,
+"end": 3.783
+}
+]
+},
+{
+"text": "In acht Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.895,
+"end": 6.201,
+"words": [
+{
+"w": "In",
+"start": 3.895,
+"end": 4.098
+},
+{
+"w": "acht",
+"start": 4.098,
+"end": 4.305
+},
+{
+"w": "Tagen",
+"start": 4.305,
+"end": 4.692
+},
+{
+"w": "kommt",
+"start": 4.692,
+"end": 4.89
+},
+{
+"w": "seine",
+"start": 4.89,
+"end": 5.193
+},
+{
+"w": "Discord-Freundin",
+"start": 5.193,
+"end": 5.976
+},
+{
+"w": "Lea.",
+"start": 5.976,
+"end": 6.201
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.358,
+"end": 8.042,
+"words": [
+{
+"w": "Sie",
+"start": 6.358,
+"end": 6.534
+},
+{
+"w": "weiß",
+"start": 6.534,
+"end": 6.758
+},
+{
+"w": "nicht,",
+"start": 6.758,
+"end": 6.962
+},
+{
+"w": "wie",
+"start": 6.962,
+"end": 7.111
+},
+{
+"w": "er",
+"start": 7.111,
+"end": 7.288
+},
+{
+"w": "wirklich",
+"start": 7.288,
+"end": 7.661
+},
+{
+"w": "aussieht.",
+"start": 7.661,
+"end": 8.042
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.194,
+"end": 9.397,
+"words": [
+{
+"w": "Und",
+"start": 8.194,
+"end": 8.414
+},
+{
+"w": "ihr",
+"start": 8.414,
+"end": 8.663
+},
+{
+"w": "müsst",
+"start": 8.663,
+"end": 8.855
+},
+{
+"w": "ihm",
+"start": 8.855,
+"end": 9.03
+},
+{
+"w": "helfen.",
+"start": 9.03,
+"end": 9.397
+}
+]
+},
+{
+"text": "Inzwischen sitzen die Haare, die Zähne strahlen, und die Haut ist glatt.",
+"start": 9.579,
+"end": 13.304,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.579,
+"end": 10.143
+},
+{
+"w": "sitzen",
+"start": 10.143,
+"end": 10.507
+},
+{
+"w": "die",
+"start": 10.507,
+"end": 10.676
+},
+{
+"w": "Haare,",
+"start": 10.676,
+"end": 11.128
+},
+{
+"w": "die",
+"start": 11.128,
+"end": 11.324
+},
+{
+"w": "Zähne",
+"start": 11.324,
+"end": 11.688
+},
+{
+"w": "strahlen,",
+"start": 11.688,
+"end": 12.195
+},
+{
+"w": "und",
+"start": 12.195,
+"end": 12.437
+},
+{
+"w": "die",
+"start": 12.437,
+"end": 12.615
+},
+{
+"w": "Haut",
+"start": 12.615,
+"end": 12.857
+},
+{
+"w": "ist",
+"start": 12.857,
+"end": 13.053
+},
+{
+"w": "glatt.",
+"start": 13.053,
+"end": 13.304
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 13.466,
+"end": 15.323,
+"words": [
+{
+"w": "Und",
+"start": 13.466,
+"end": 13.646
+},
+{
+"w": "jetzt",
+"start": 13.646,
+"end": 13.879
+},
+{
+"w": "das,",
+"start": 13.879,
+"end": 14.186
+},
+{
+"w": "was",
+"start": 14.186,
+"end": 14.391
+},
+{
+"w": "knapp",
+"start": 14.391,
+"end": 14.624
+},
+{
+"w": "verloren",
+"start": 14.624,
+"end": 15.128
+},
+{
+"w": "hat:",
+"start": 15.128,
+"end": 15.323
+}
+]
+},
+{
+"text": "Brille.",
+"start": 15.494,
+"end": 15.791,
+"words": [
+{
+"w": "Brille.",
+"start": 15.494,
+"end": 15.791
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 15.98,
+"end": 16.491,
+"words": [
+{
+"w": "Also",
+"start": 15.98,
+"end": 16.307
+},
+{
+"w": "gut.",
+"start": 16.307,
+"end": 16.491
+}
+]
+},
+{
+"text": "Seine Brille hat folgende Probleme:",
+"start": 16.806,
+"end": 18.368,
+"words": [
+{
+"w": "Seine",
+"start": 16.806,
+"end": 17.071
+},
+{
+"w": "Brille",
+"start": 17.071,
+"end": 17.361
+},
+{
+"w": "hat",
+"start": 17.361,
+"end": 17.544
+},
+{
+"w": "folgende",
+"start": 17.544,
+"end": 17.951
+},
+{
+"w": "Probleme:",
+"start": 17.951,
+"end": 18.368
+}
+]
+},
+{
+"text": "Die Gläser sind so dick, dass seine Augen doppelt so groß aussehen.",
+"start": 18.513,
+"end": 21.672,
+"words": [
+{
+"w": "Die",
+"start": 18.513,
+"end": 18.662
+},
+{
+"w": "Gläser",
+"start": 18.662,
+"end": 19.032
+},
+{
+"w": "sind",
+"start": 19.032,
+"end": 19.249
+},
+{
+"w": "so",
+"start": 19.249,
+"end": 19.439
+},
+{
+"w": "dick,",
+"start": 19.439,
+"end": 19.702
+},
+{
+"w": "dass",
+"start": 19.702,
+"end": 19.855
+},
+{
+"w": "seine",
+"start": 19.855,
+"end": 20.169
+},
+{
+"w": "Augen",
+"start": 20.169,
+"end": 20.493
+},
+{
+"w": "doppelt",
+"start": 20.493,
+"end": 20.826
+},
+{
+"w": "so",
+"start": 20.826,
+"end": 20.969
+},
+{
+"w": "groß",
+"start": 20.969,
+"end": 21.205
+},
+{
+"w": "aussehen.",
+"start": 21.205,
+"end": 21.672
+}
+]
+},
+{
+"text": "Ein Bügel hält nur noch mit Klebeband.",
+"start": 21.78,
+"end": 23.648,
+"words": [
+{
+"w": "Ein",
+"start": 21.78,
+"end": 21.983
+},
+{
+"w": "Bügel",
+"start": 21.983,
+"end": 22.365
+},
+{
+"w": "hält",
+"start": 22.365,
+"end": 22.578
+},
+{
+"w": "nur",
+"start": 22.578,
+"end": 22.736
+},
+{
+"w": "noch",
+"start": 22.736,
+"end": 22.904
+},
+{
+"w": "mit",
+"start": 22.904,
+"end": 23.081
+},
+{
+"w": "Klebeband.",
+"start": 23.081,
+"end": 23.648
+}
+]
+},
+{
+"text": "Und er trägt sie seit der fünften Klasse.",
+"start": 23.789,
+"end": 25.833,
+"words": [
+{
+"w": "Und",
+"start": 23.789,
+"end": 24.108
+},
+{
+"w": "er",
+"start": 24.108,
+"end": 24.275
+},
+{
+"w": "trägt",
+"start": 24.275,
+"end": 24.506
+},
+{
+"w": "sie",
+"start": 24.506,
+"end": 24.683
+},
+{
+"w": "seit",
+"start": 24.683,
+"end": 24.868
+},
+{
+"w": "der",
+"start": 24.868,
+"end": 25.054
+},
+{
+"w": "fünften",
+"start": 25.054,
+"end": 25.462
+},
+{
+"w": "Klasse.",
+"start": 25.462,
+"end": 25.833
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 26.063,
+"end": 27.191,
+"words": [
+{
+"w": "Verbesserung",
+"start": 26.063,
+"end": 26.661
+},
+{
+"w": "Nummer",
+"start": 26.661,
+"end": 26.962
+},
+{
+"w": "eins:",
+"start": 26.962,
+"end": 27.191
+}
+]
+},
+{
+"text": "Ab zum Optiker.",
+"start": 27.392,
+"end": 28.232,
+"words": [
+{
+"w": "Ab",
+"start": 27.392,
+"end": 27.59
+},
+{
+"w": "zum",
+"start": 27.59,
+"end": 27.785
+},
+{
+"w": "Optiker.",
+"start": 27.785,
+"end": 28.232
+}
+]
+},
+{
+"text": "Beim Sehtest begrüßt er erst mal den Garderobenständer.",
+"start": 28.388,
+"end": 30.778,
+"words": [
+{
+"w": "Beim",
+"start": 28.388,
+"end": 28.564
+},
+{
+"w": "Sehtest",
+"start": 28.564,
+"end": 28.942
+},
+{
+"w": "begrüßt",
+"start": 28.942,
+"end": 29.269
+},
+{
+"w": "er",
+"start": 29.269,
+"end": 29.413
+},
+{
+"w": "erst",
+"start": 29.413,
+"end": 29.613
+},
+{
+"w": "mal",
+"start": 29.613,
+"end": 29.758
+},
+{
+"w": "den",
+"start": 29.758,
+"end": 29.902
+},
+{
+"w": "Garderobenständer.",
+"start": 29.902,
+"end": 30.778
+}
+]
+},
+{
+"text": "Und von der Sehtafel schafft er nur die erste Zeile.",
+"start": 31.012,
+"end": 33.46,
+"words": [
+{
+"w": "Und",
+"start": 31.012,
+"end": 31.166
+},
+{
+"w": "von",
+"start": 31.166,
+"end": 31.309
+},
+{
+"w": "der",
+"start": 31.309,
+"end": 31.48
+},
+{
+"w": "Sehtafel",
+"start": 31.48,
+"end": 32.047
+},
+{
+"w": "schafft",
+"start": 32.047,
+"end": 32.265
+},
+{
+"w": "er",
+"start": 32.265,
+"end": 32.426
+},
+{
+"w": "nur",
+"start": 32.426,
+"end": 32.606
+},
+{
+"w": "die",
+"start": 32.606,
+"end": 32.768
+},
+{
+"w": "erste",
+"start": 32.768,
+"end": 33.118
+},
+{
+"w": "Zeile.",
+"start": 33.118,
+"end": 33.46
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 33.661,
+"end": 34.785,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.661,
+"end": 34.258
+},
+{
+"w": "Nummer",
+"start": 34.258,
+"end": 34.576
+},
+{
+"w": "zwei:",
+"start": 34.576,
+"end": 34.785
+}
+]
+},
+{
+"text": "Neue Gläser.",
+"start": 34.93,
+"end": 35.698,
+"words": [
+{
+"w": "Neue",
+"start": 34.93,
+"end": 35.248
+},
+{
+"w": "Gläser.",
+"start": 35.248,
+"end": 35.698
+}
+]
+},
+{
+"text": "Hauchdünn, und seine Augen haben wieder normale Größe.",
+"start": 35.855,
+"end": 38.692,
+"words": [
+{
+"w": "Hauchdünn,",
+"start": 35.855,
+"end": 36.395
+},
+{
+"w": "und",
+"start": 36.395,
+"end": 36.641
+},
+{
+"w": "seine",
+"start": 36.641,
+"end": 36.966
+},
+{
+"w": "Augen",
+"start": 36.966,
+"end": 37.283
+},
+{
+"w": "haben",
+"start": 37.283,
+"end": 37.571
+},
+{
+"w": "wieder",
+"start": 37.571,
+"end": 37.859
+},
+{
+"w": "normale",
+"start": 37.859,
+"end": 38.338
+},
+{
+"w": "Größe.",
+"start": 38.338,
+"end": 38.692
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 38.93,
+"end": 39.979,
+"words": [
+{
+"w": "Verbesserung",
+"start": 38.93,
+"end": 39.495
+},
+{
+"w": "Nummer",
+"start": 39.495,
+"end": 39.775
+},
+{
+"w": "drei:",
+"start": 39.775,
+"end": 39.979
+}
+]
+},
+{
+"text": "Ein neues Gestell.",
+"start": 40.105,
+"end": 41.087,
+"words": [
+{
+"w": "Ein",
+"start": 40.105,
+"end": 40.334
+},
+{
+"w": "neues",
+"start": 40.334,
+"end": 40.63
+},
+{
+"w": "Gestell.",
+"start": 40.63,
+"end": 41.087
+}
+]
+},
+{
+"text": "Er probiert alles:",
+"start": 41.226,
+"end": 42.066,
+"words": [
+{
+"w": "Er",
+"start": 41.226,
+"end": 41.372
+},
+{
+"w": "probiert",
+"start": 41.372,
+"end": 41.75
+},
+{
+"w": "alles:",
+"start": 41.75,
+"end": 42.066
+}
+]
+},
+{
+"text": "Sternchenbrille, Skibrille, Monokel.",
+"start": 42.24,
+"end": 44.482,
+"words": [
+{
+"w": "Sternchenbrille,",
+"start": 42.24,
+"end": 43.198
+},
+{
+"w": "Skibrille,",
+"start": 43.198,
+"end": 43.905
+},
+{
+"w": "Monokel.",
+"start": 43.905,
+"end": 44.482
+}
+]
+},
+{
+"text": "Die Optikerin sagt jedes Mal: Nein.",
+"start": 44.63,
+"end": 46.709,
+"words": [
+{
+"w": "Die",
+"start": 44.63,
+"end": 44.793
+},
+{
+"w": "Optikerin",
+"start": 44.793,
+"end": 45.472
+},
+{
+"w": "sagt",
+"start": 45.472,
+"end": 45.699
+},
+{
+"w": "jedes",
+"start": 45.699,
+"end": 46.076
+},
+{
+"w": "Mal:",
+"start": 46.076,
+"end": 46.417
+},
+{
+"w": "Nein.",
+"start": 46.417,
+"end": 46.709
+}
+]
+},
+{
+"text": "Am Ende: schlicht und schwarz.",
+"start": 46.939,
+"end": 48.644,
+"words": [
+{
+"w": "Am",
+"start": 46.939,
+"end": 47.168
+},
+{
+"w": "Ende:",
+"start": 47.168,
+"end": 47.708
+},
+{
+"w": "schlicht",
+"start": 47.708,
+"end": 48.091
+},
+{
+"w": "und",
+"start": 48.091,
+"end": 48.298
+},
+{
+"w": "schwarz.",
+"start": 48.298,
+"end": 48.644
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 48.904,
+"end": 49.523,
+"words": [
+{
+"w": "Das",
+"start": 48.904,
+"end": 49.059
+},
+{
+"w": "Ergebnis:",
+"start": 49.059,
+"end": 49.523
+}
+]
+},
+{
+"text": "Er sieht scharf.",
+"start": 49.7,
+"end": 50.445,
+"words": [
+{
+"w": "Er",
+"start": 49.7,
+"end": 49.898
+},
+{
+"w": "sieht",
+"start": 49.898,
+"end": 50.128
+},
+{
+"w": "scharf.",
+"start": 50.128,
+"end": 50.445
+}
+]
+},
+{
+"text": "Und er sieht scharf aus.",
+"start": 50.623,
+"end": 52.023,
+"words": [
+{
+"w": "Und",
+"start": 50.623,
+"end": 50.981
+},
+{
+"w": "er",
+"start": 50.981,
+"end": 51.177
+},
+{
+"w": "sieht",
+"start": 51.177,
+"end": 51.409
+},
+{
+"w": "scharf",
+"start": 51.409,
+"end": 51.762
+},
+{
+"w": "aus.",
+"start": 51.762,
+"end": 52.023
+}
+]
+},
+{
+"text": "Die alte Brille bekommt einen Ehrenplatz im Regal.",
+"start": 52.245,
+"end": 54.581,
+"words": [
+{
+"w": "Die",
+"start": 52.245,
+"end": 52.399
+},
+{
+"w": "alte",
+"start": 52.399,
+"end": 52.668
+},
+{
+"w": "Brille",
+"start": 52.668,
+"end": 52.974
+},
+{
+"w": "bekommt",
+"start": 52.974,
+"end": 53.299
+},
+{
+"w": "einen",
+"start": 53.299,
+"end": 53.606
+},
+{
+"w": "Ehrenplatz",
+"start": 53.606,
+"end": 54.093
+},
+{
+"w": "im",
+"start": 54.093,
+"end": 54.227
+},
+{
+"w": "Regal.",
+"start": 54.227,
+"end": 54.581
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 54.76,
+"end": 55.209,
+"words": [
+{
+"w": "Aber",
+"start": 54.76,
+"end": 55.035
+},
+{
+"w": "dann:",
+"start": 55.035,
+"end": 55.209
+}
+]
+},
+{
+"text": "Zum ersten Mal sieht er scharf, was er anhat.",
+"start": 55.368,
+"end": 57.686,
+"words": [
+{
+"w": "Zum",
+"start": 55.368,
+"end": 55.596
+},
+{
+"w": "ersten",
+"start": 55.596,
+"end": 56.01
+},
+{
+"w": "Mal",
+"start": 56.01,
+"end": 56.245
+},
+{
+"w": "sieht",
+"start": 56.245,
+"end": 56.434
+},
+{
+"w": "er",
+"start": 56.434,
+"end": 56.622
+},
+{
+"w": "scharf,",
+"start": 56.622,
+"end": 56.913
+},
+{
+"w": "was",
+"start": 56.913,
+"end": 57.092
+},
+{
+"w": "er",
+"start": 57.092,
+"end": 57.29
+},
+{
+"w": "anhat.",
+"start": 57.29,
+"end": 57.686
+}
+]
+},
+{
+"text": "Und seinen Bart.",
+"start": 57.851,
+"end": 58.863,
+"words": [
+{
+"w": "Und",
+"start": 57.851,
+"end": 58.187
+},
+{
+"w": "seinen",
+"start": 58.187,
+"end": 58.579
+},
+{
+"w": "Bart.",
+"start": 58.579,
+"end": 58.863
+}
+]
+},
+{
+"text": "Stand nach Tag sieben:",
+"start": 59.092,
+"end": 60.161,
+"words": [
+{
+"w": "Stand",
+"start": 59.092,
+"end": 59.382
+},
+{
+"w": "nach",
+"start": 59.382,
+"end": 59.59
+},
+{
+"w": "Tag",
+"start": 59.59,
+"end": 59.808
+},
+{
+"w": "sieben:",
+"start": 59.808,
+"end": 60.161
+}
+]
+},
+{
+"text": "Die Brille sitzt.",
+"start": 60.303,
+"end": 61.081,
+"words": [
+{
+"w": "Die",
+"start": 60.303,
+"end": 60.475
+},
+{
+"w": "Brille",
+"start": 60.475,
+"end": 60.826
+},
+{
+"w": "sitzt.",
+"start": 60.826,
+"end": 61.081
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 61.261,
+"end": 62.306,
+"words": [
+{
+"w": "Der",
+"start": 61.261,
+"end": 61.469
+},
+{
+"w": "Rest",
+"start": 61.469,
+"end": 61.822
+},
+{
+"w": "noch",
+"start": 61.822,
+"end": 62.045
+},
+{
+"w": "nicht.",
+"start": 62.045,
+"end": 62.306
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 62.452,
+"end": 63.037,
+"words": [
+{
+"w": "Und",
+"start": 62.452,
+"end": 62.62
+},
+{
+"w": "jetzt",
+"start": 62.62,
+"end": 62.865
+},
+{
+"w": "ihr:",
+"start": 62.865,
+"end": 63.037
+}
+]
+},
+{
+"text": "Outfit oder Bart?",
+"start": 63.165,
+"end": 64.272,
+"words": [
+{
+"w": "Outfit",
+"start": 63.165,
+"end": 63.692
+},
+{
+"w": "oder",
+"start": 63.692,
+"end": 64.018
+},
+{
+"w": "Bart?",
+"start": 64.018,
+"end": 64.272
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 64.432,
+"end": 65.493,
+"words": [
+{
+"w": "Kommentiert",
+"start": 64.432,
+"end": 65.049
+},
+{
+"w": "ein",
+"start": 65.049,
+"end": 65.257
+},
+{
+"w": "Wort.",
+"start": 65.257,
+"end": 65.493
+}
+]
+}
+],
+"duration": 65.74
+}

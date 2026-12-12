@@ -10,6 +10,6 @@ export async function open(w, h, extra = '', page = 'index.html') {
   p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text().slice(0, 300)); });
   p.on('pageerror', e => console.log('[err]', e.message));
   await p.goto(`http://localhost:${port}/${page}?w=${w}&h=${h}${extra}`);
-  await p.waitForFunction(() => window.ready, null, { timeout: 150000 });
+  await p.waitForFunction(() => window.ready, null, { timeout: +(process.env.TO || 150000) });
   return { p, close: async () => { await b.close(); srv.close(); } };
 }

@@ -285,13 +285,15 @@ function buildHead(root, st, skin) {
     const sz = 0.006 + r() * 0.007; const m = ball(sz, pr, p.x, p.y, p.z, 1, 1, 0.6, 10); m.lookAt(p.clone().add(d)); H.add(m); if (r() < 0.6) { const w = ball(sz * 0.45, pw, 0, 0, 0, 1, 1, 1, 8); w.position.copy(p).addScaledVector(d, sz * 0.45); H.add(w); } }
   // Haare
   buildHair(H, st);
-  // Brille
+  // Brille ('keine' = ohne Brille, z. B. beim Gestell-Anprobieren F7)
+  if (st.brille !== 'keine') {
   const fm = std({ color: st.brille === 'neu' ? 0x2b2b2b : 0x1a1a1a, roughness: 0.35, metalness: st.brille === 'neu' ? 0.2 : 0 });
   const glass = new THREE.MeshStandardMaterial({ color: st.brille === 'neu' ? 0xffffff : 0xdde6c8, transparent: true, opacity: st.brille === 'neu' ? 0.05 : 0.08, roughness: 0.1, depthWrite: false, envMapIntensity: 0.1 });
   const gr = st.brille === 'neu' ? 0.044 : 0.05;
   for (const s of [-1, 1]) { const ring = new THREE.Mesh(st.brille === 'neu' ? frameGeo(0.092, 0.066, 0.008) : new THREE.TorusGeometry(gr, 0.0075, 10, 28), fm); ring.position.set(s * 0.06, 0.185, 0.178); if (st.brille === 'neu') { const hole = new THREE.Mesh(new THREE.PlaneGeometry(0.08, 0.055), glass); hole.position.set(s * 0.06, 0.185, 0.18); H.add(hole); } else { const gl = new THREE.Mesh(new THREE.CircleGeometry(gr, 24), glass); gl.position.set(s * 0.06, 0.185, 0.179); H.add(gl); } H.add(ring);
     const arm = new THREE.Mesh(new THREE.BoxGeometry(0.006, 0.008, 0.17), fm); arm.position.set(s * 0.115, 0.19, 0.095); arm.rotation.y = s * -0.12; H.add(arm); }
   const bridge = new THREE.Mesh(new THREE.TorusGeometry(0.014, 0.005, 6, 12, Math.PI), fm); bridge.position.set(0, 0.19, 0.182); H.add(bridge);
+  }
   // Headset
   if (st.headset) { const HS = new THREE.Group(); H.add(HS); root.userData.headsetG = HS; const hm = std({ color: 0x1c1c22, roughness: 0.4 }), acc = new THREE.MeshStandardMaterial({ color: 0x40ff60, emissive: 0x40ff60, emissiveIntensity: 1.2 });
     const bandG = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.014, 10, 40, Math.PI), hm); bandG.position.set(0, 0.17, -0.01); bandG.scale.set(1, 1.08, 1); HS.add(bandG);
