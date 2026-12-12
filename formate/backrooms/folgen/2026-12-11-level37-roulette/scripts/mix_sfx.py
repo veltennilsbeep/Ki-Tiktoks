@@ -75,7 +75,7 @@ tick = norm(hp(S('mixkit_1117'), 250))  # ein einzelner, sauberer Klick (ganze A
 for i, t in enumerate(E['ticks']):
     put(tick, t, -6 + (2 if i > len(E['ticks']) - 5 else 0), pan=((i % 2) * 2 - 1) * 0.1)
 bed('mixkit_3081', 0, RL['push1'], -24, 0.3, 0.3)
-bed('mixkit_999', 0, RL['push1'] + 0.3, -13, 0.05, 0.2)   # Alarm läuft von Anfang an
+bed('mixkit_999', 0, RL['push1'] + 0.3, -16, 0.05, 0.2, f=lambda y: lp(y, 1800))   # Alarm läuft von Anfang an
 put(norm(S('riser')), RL['sel'] - 2.5, -12)
 put(norm(S('mixkit_2585')), RL['sel'], -6)
 put(norm(S('mixkit_2917')), RL['sel'], -6)
@@ -90,6 +90,8 @@ put(norm(S('whoosh_impact')), RL['push0'] - 0.1, -9)
 # Intro-Bus: alles Unheimliche endet sauber beim Schnitt ins normale Bad
 cutT = RL['push1'] + 0.05; ci = int(cutT * SR); fo = int(0.2 * SR)
 mix[ci:ci + fo] *= np.linspace(1, 0, fo)[:, None]; mix[ci + fo:] = 0
+# Intro-SFX weicher machen: Höhen deutlich absenken, etwas leiser (Nils: nicht unangenehm in den Ohren)
+mix[:ci + fo] = lp(lp(mix[:ci + fo], 2800), 6000) * db(-3)
 # ---------- Normales Hallenbad ----------
 nb0, nb1 = RL['push1'] - 0.1, EV['aber']
 bed('mixkit_2981', nb0, nb1 + 0.8, -18, 0.15, 0.9, off=8)
@@ -172,6 +174,8 @@ for i, (t, area, w, vis) in enumerate(E['steps']):
     elif area == 'corr': src = verb(src, 0.5, 0.15)
     put(src, t, g, pan=rng.uniform(-0.1, 0.1))
 
+# Ganzer SFX-Bus: schrille Höhen sanft weg (Stimme bleibt unberührt)
+mix = lp(mix, 6500)
 # ---------- Voice-over + Musik ----------
 import os
 VO = 'audio/voiceover_level37.mp3'
