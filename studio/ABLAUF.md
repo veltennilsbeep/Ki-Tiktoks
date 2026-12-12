@@ -85,7 +85,7 @@ Hinweis: **Notfall-Alarm** läuft seit 07.12. auf **Frutiger Professor (8578997,
 3b. **Welt und Licht (Nils, 08.12., alle Formate):** jede Folge neu entwerfen statt den Bau der letzten Folge umzuschildern, Look-Konzept + Look-Check mit 3–4 Testbildern vor dem Shot-Plan, Licht pro Ort passend zur Stimmung, mindestens 60–90 min nur für Welt/Licht. Details für Meine Schule: `formate/meine-schule/BAUKASTEN.md` Abschnitt 5b.
 4. Vorschau 540×960 rendern. **Prüfdurchgang 1:** Kontaktblatt (alle ~1 s ein Bild) ansehen, Hook in den ersten 1–2 s, Kamera/Bildausschnitt, Licht, Untertitel lesbar und synchron, Flacker- und Schwarzbild-Check per Skript, Tonpegel (Stimme klar, Musik darunter). Alles Gefundene beheben.
 4b. Videoende prüfen: Das Video endet ≤ 0,3 s nach dem letzten gesprochenen Wort (kein Musik-Ausklang).
-5. **Prüfdurchgang 2** auf dem korrigierten Stand. Dann final 1080×1920 laut Skill rendern. Datei muss < 95 MB sein (sonst neu kodieren).
+5. **Prüfdurchgang 2** auf dem korrigierten Stand. Dann final 1080×1920 in Hochqualität rendern (1,5× Supersampling + SMAA, `studio/werkzeuge/render_hq.sh`, Schwarzbild-Check – siehe CLAUDE.md „Render-Qualität“; geht den Skill-Angaben vor). Datei muss < 95 MB sein (sonst neu kodieren).
 6. Final-MP4 ins Uploads-Repo `videos/<id>.mp4` pushen (`<id>` = `<datum>-<format>-<thema>`, nur a–z0–9-). Prüfen, dass `https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/<id>.mp4` erreichbar ist.
 7. Vorschau-MP4 für das Dashboard: 540×960, < 20 MB (`-crf 28`), nach `vorschau/<id>.mp4`.
 8. Code/Audio (kein MP4/WAV) ins Arbeits-Repo pushen. `studio/tage/<datum>/<format>.json` schreiben:
