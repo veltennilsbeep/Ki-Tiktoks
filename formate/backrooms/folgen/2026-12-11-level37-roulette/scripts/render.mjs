@@ -1,10 +1,10 @@
 // node scripts/render.mjs out.mp4 w h  – Frames direkt an ffmpeg (ein Encode)
 import { chromium } from 'playwright-core'; import { spawn } from 'child_process'; import fs from 'fs';
-const [outp, w = 720, h = 1280] = process.argv.slice(2);
+const [outp, w = 720, h = 1280, nmax] = process.argv.slice(2);
 const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const p = await b.newPage({ viewport: { width: +w, height: +h } }); p.on('pageerror', e => { console.log('ERR', e.message); process.exit(1); });
 await p.goto(`http://localhost:8765/index.html?w=${w}&h=${h}&q=0.94`); await p.waitForFunction(() => window.READY, null, { timeout: 600000 });
-const N = Math.round(await p.evaluate(() => window.DUR * window.FPS));
+const N = nmax ? +nmax : Math.round(await p.evaluate(() => window.DUR * window.FPS));
 const tmp = outp.replace(/\.mp4$/, '.part.mp4');
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
 const t0 = Date.now();

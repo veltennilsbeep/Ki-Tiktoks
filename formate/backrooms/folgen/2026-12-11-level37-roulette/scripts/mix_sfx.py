@@ -202,8 +202,8 @@ if MUS:
     spec = json.load(open('audio/music/plan.json')) if os.path.exists('audio/music/plan.json') else [{'file': MUS[0], 't0': RL['push1'], 't1': DUR, 'off': 0, 'db': -20}]
     for m in spec:
         y = norm(load('audio/music/' + m['file'])); L = int((m['t1'] - m['t0']) * SR); o = int(m['off'] * SR)
-        y = fade(y[o:o + L], m.get('fi', 0.4), m.get('fo', 1.5)); before = mix.copy(); put(y, m['t0'], m['db']); mus = mix - before
-    mus.astype(np.float32).tofile('/tmp/mus.f32')
+        y = fade(y[o:o + L], m.get('fi', 0.4), m.get('fo', 1.5)); before = mix.copy(); put(y, m['t0'], m['db']); st = (mix - before)
+        st[int(m['t0'] * SR):int(m['t1'] * SR)].astype(np.float32).tofile('/tmp/mus_' + m['file'] + '.f32')
 vo.astype(np.float32).tofile('/tmp/vo.f32')
 mix = mix + vo
 # ---------- Master ----------

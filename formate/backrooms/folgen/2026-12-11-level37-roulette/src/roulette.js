@@ -5,7 +5,7 @@ import { box } from './geo.js';
 import { makeSprite, drawBM } from './chars.js';
 import { LEVELS, renderThumbs } from './levels.js';
 
-export const RL = { spin0: 0.15, spin1: 3.55, back1: 4.15, sel: 4.15, zoom0: 4.55, zoom1: 5.3, rise0: 5.25, rise1: 6.25, push0: 7.05, push1: 7.75, sp: 1.95, over: 0.45 };
+export const RL = { spin0: -0.35, spin1: 3.55, back1: 4.15, sel: 4.15, zoom0: 4.55, zoom1: 5.3, rise0: 5.25, rise1: 6.25, push0: 7.05, push1: 7.75, sp: 1.95, over: 0.45 };
 const ORDER = [...LEVELS, ...LEVELS, ...LEVELS, ...LEVELS.slice(0, 6)];
 export const TARGET = 2 * LEVELS.length + LEVELS.findIndex(l => l.id === 'L37');
 const START = 1;

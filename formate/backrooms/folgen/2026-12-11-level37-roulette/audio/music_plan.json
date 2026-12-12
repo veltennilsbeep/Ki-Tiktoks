@@ -1,1 +1,20 @@
-[{"file": "burning_memory.mp3", "t0": 18.77, "t1": 68.898, "off": 0, "db": -12, "fi": 0.05, "fo": 0.3}]
+[
+ {
+  "file": "normalwelt_7weeks_slowed.mp3",
+  "t0": 7.78,
+  "t1": 15.162,
+  "off": 0,
+  "db": -8.1,
+  "fi": 0.08,
+  "fo": 0.45
+ },
+ {
+  "file": "burning_memory.mp3",
+  "t0": 18.77,
+  "t1": 68.898,
+  "off": 0,
+  "db": -9.0,
+  "fi": 0.05,
+  "fo": 0.3
+ }
+]
