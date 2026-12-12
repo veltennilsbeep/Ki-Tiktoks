@@ -89,15 +89,15 @@
  },
  {
   "n": 7,
-  "titel": "Brille (Verlierer Abstimmung 3)",
+  "titel": "Brille (Optiker „Scharfblick“, dünne Gläser, Gestell-Probe)",
   "option": "Verlierer Abstimmung 3 – BRILLE",
   "abstimmung_ende": [
    "OUTFIT",
    "BART & KÖRPERHAARE"
   ],
   "slot": "2026-12-13 10:00",
-  "metricool_id": null,
-  "status": "offen"
+  "metricool_id": 465099047,
+  "status": "eingeplant"
  },
  {
   "n": 8,

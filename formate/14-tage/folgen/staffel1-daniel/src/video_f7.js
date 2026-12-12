@@ -165,7 +165,7 @@ SH[18] = [(k, t) => { hideAll(); const o = place(opt, OPTT, 0, {}, 'grin', t); c
   return { c: { pos: lp.clone().add(V(-0.08 + 0.04 * ease(k), 0.12, 0.8 - 0.1 * ease(k))), target: lp.clone().add(V(-0.06, 0.1, -0.15)), fov: 42, shadow: 2 }, mode: SHOP, draw: x => { glint(x, proj(lp.clone().add(V(-0.03, 0.04, 0.02))), 0.5 + t * 0.4, 50); HUD.arrowLabel(x, s, '0,9 MM', proj(lp), [760, 480], since(t, Wt('gläser', 1) - 0.05, 0.25)); } }; }];
 // 19 Hauchdünn – Augen schrumpfen auf normal
 SH[19] = [(k, t) => { hideAll(); const d = place(dH, [ZX + 0.9, 0, -0.75], 0.45, {}, 'neutral', t); const g = 1.3 - 0.3 * ease(since(t, Wt('normale') - 0.2, 0.4)); bigEyes(d, g); if (g < 1.05) d.userData.setFace('grin');
-  return { c: faceCam(d, k, 0.95, 0.85, 0.05, 0.02, 40, 0.17), mode: SHOP, draw: x => { HUD.arrowLabel(x, s, 'HAUCHDÜNN', proj(wpos(d.userData.head, [0.07, 0.2, 0.18])), [760, 480], since(t, Wt('hauchdünn'), 0.25)); if (g < 1.05) glint(x, proj(wpos(d.userData.head, [-0.06, 0.2, 0.19])), 0.5 + t * 0.4, 40); HUD.fixStamp(x, s, W, H, 'GLÄSER', clamp((t - Wt('größe') - 0.2) / 1.0)); } }; }];
+  return { c: faceCam(d, k, 0.95, 0.85, 0.05, 0.02, 40, 0.17), mode: SHOP, draw: x => { HUD.arrowLabel(x, s, 'HAUCHDÜNN', proj(wpos(d.userData.head, [0.07, 0.2, 0.18])), [760, 480], since(t, Wt('hauchdünn'), 0.25)); if (g < 1.05) glint(x, proj(wpos(d.userData.head, [-0.06, 0.2, 0.19])), 0.5 + t * 0.4, 40); HUD.arrowLabel(x, s, 'AUGEN NORMAL ✓', proj(wpos(d.userData.head, [-0.06, 0.16, 0.18])), [300, 1480], since(t, Wt('normale') + 0.1, 0.25)); HUD.fixStamp(x, s, W, H, 'GLÄSER', clamp((t - Wt('größe') - 0.2) / 1.0)); } }; }];
 // 20 Verbesserung Nummer drei: – vor der Gestell-Wand
 SH[20] = [(k, t) => { hideAll(); place(dK, [ZX - 1.75, 0, -0.1], -Math.PI / 2 + 0.35, {}, 'neutral', t); return { c: camP([0.3, 1.6, 1.6], [0.15, 1.58, 1.45], [-2.1, 1.25, -0.4], [-2.1, 1.25, -0.4], k, 52, 6), mode: SHOP }; }];
 // 21 Ein neues Gestell. – Gestell-Wand nah
@@ -177,7 +177,9 @@ SH[22] = [(k, t) => { hideAll(); const d = place(dK, TRY, 0.55, {}, 'smug', t); 
 // 23 Sternchenbrille, Skibrille, Monokel
 const tryShot = (g, lab, word, face) => (k, t) => { hideAll(); const d = place(dK, TRY, 0.55, {}, face, t); onFace(d, g); if (g === gMono) d.userData.setFace('smug'); const c = faceCam(d, k, 0.95, 0.88, 0.08, 0.02, 40, 0.16);
   return { c, mode: SHOP, draw: x => HUD.arrowLabel(x, s, lab, proj(wpos(d.userData.head, [0.06, 0.24, 0.18])), [760, 480], since(t, Wt(word) - 0.05, 0.2)) }; };
-SH[23] = [tryShot(gStern, 'STERNCHEN ⭐', 'sternchenbrille', 'grin'), tryShot(gSki, 'SKI 🎿', 'skibrille', 'grin'), tryShot(gMono, 'MONOKEL 🧐', 'monokel', 'smug')];
+const T23 = [tryShot(gStern, 'STERNCHEN ⭐', 'sternchenbrille', 'grin'), tryShot(gSki, 'SKI 🎿', 'skibrille', 'grin'), tryShot(gMono, 'MONOKEL 🧐', 'monokel', 'smug')];
+// Wechsel genau auf den Wörtern (nicht in gleichen Dritteln)
+SH[23] = [(k, t) => { const b1 = Wt('skibrille') - 0.06, b2 = Wt('monokel') - 0.06, a = S(23) - 0.04, e = S(24) - 0.04; const j = t < b1 ? 0 : t < b2 ? 1 : 2; const [sa, sb] = [[a, b1], [b1, b2], [b2, e]][j]; return T23[j](clamp((t - sa) / (sb - sa)), t); }];
 // 24 Die Optikerin sagt jedes Mal: Nein.
 SH[24] = [(k, t) => { hideAll(); const o = place(opt, [ZX + 1.55, 0, -0.95], -1.15, {}, 'neutral', t); const nk = since(t, Wt('nein') - 0.05, 0.1); if (nk > 0) { o.userData.setFace('angst'); o.userData.head.rotation.y = Math.sin((t - Wt('nein')) * 22) * 0.18 * Math.max(0, 1 - (t - Wt('nein')) * 1.2); }
     return { c: faceCam(o, k, 1.05, 0.95, 0.1, 0.03, 42, 0.14), mode: SHOP, draw: x => HUD.arrowLabel(x, s, 'NEIN.', proj(head(o, 0.36)), [300, 480], since(t, Wt('nein'), 0.2)) }; },
