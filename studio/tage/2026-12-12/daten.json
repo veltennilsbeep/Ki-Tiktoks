@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-12",
- "stand": "08:58 – 14 Tage Lauf A (F6 Haut)",
+ "stand": "12:55 – 14 Tage Lauf B (F7 Brille)",
  "zusammenfassung": "14 Tage F1 steht bei 942k TikTok-Views (9,7k Shares), F4 Haare holt 110k in 13 h – die Serie trägt, YouTube-Abos ron.films +164. Tier Architekt: Chinchilla 34k auf TikTok (bestes Video dort) und Hamster auf YouTube von 3k auf 26k nachgezogen – kleine Gehege-Tiere laufen. ⚠ Salamander ist für heute 10:00 NICHT in Metricool eingeplant (wartet auf dein Okay). Notfall-Alarm: Enden fallen ab (Schulbus T2 1,6k), YouTube-Abos aber 391 → 903; Skript für morgen wartet auf Freigabe.",
  "kanaele": [
   {
@@ -89,6 +89,34 @@
   }
  ],
  "videos": [
+  {
+   "id": "2026-12-12-14tage-daniel-folge7",
+   "format": "14 Tage bis sie kommt",
+   "ordner": "formate/14-tage/folgen/staffel1-daniel (f7/, src/video_f7.js, src/optiker.js)",
+   "titel": "Daniel – Tag 7 (Brille)",
+   "dauer": "66 s",
+   "was_neu": [
+    "Verlierer-Folge Abstimmung 3: „Und jetzt das, was knapp verloren hat: Brille“",
+    "Neuer Ort: Optik „Scharfblick“ mit Gestell-Wand (45 Brillen), Sehtafel, Phoropter, Garderobenständer, Theke mit Spiegel, Straße mit Nachbarläden",
+    "Gags: Augen doppelt so groß (Flaschenböden), Bügel mit Klebeband, Polaroid „klasse 5b · 2008“ mit derselben Brille, Daniel begrüßt den Garderobenständer, Sehtafel nur Zeile 1, Sternchen-/Ski-/Monokel-Probe – Optikerin: „Nein.“, alte Brille kriegt Ehrenplatz (2008–2026)",
+    "Wortspiel „Er sieht scharf. Und er sieht scharf aus.“ mit Unschärfe → scharf aus seiner Sicht",
+    "Kettenreaktion: zum ersten Mal scharf → Gameshirt + Bart fallen auf → passt zur Abstimmung Outfit/Bart",
+    "Regler 40 → 46, Abstimmung am Ende: Outfit oder Bart (wie F6)"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder aller 47 Einstellungen in 3 Runden, ~10 Einstellungen korrigiert; am laufenden Render Brillen-Montage auf Wortzeiten gelegt + 106 Bilder neu",
+    "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 15,1 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
+   "metricool_id": 465099047,
+   "upload": {
+    "text": "Und jetzt das, was knapp verloren hat: Brille 👓 Beim Sehtest hat Daniel erst mal den Garderobenständer begrüßt. Outfit oder Bart? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 7 #shorts"
+   },
+   "vorschau": "vorschau/2026-12-12-14tage-daniel-folge7.mp4"
+  },
   {
    "id": "2026-12-12-14tage-daniel-folge6",
    "format": "14 Tage bis sie kommt",
@@ -240,7 +268,8 @@
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil1.mp4",
    "geplant_fuer": "2026-12-12T10:00 Europe/Berlin",
-   "metricool_id": 464233975
+   "metricool_id": 464233975,
+   "skript": "skripte/2026-12-11-kaufhaus.md"
   },
   {
    "id": "2026-12-11-notfall-alarm-kaufhaus-teil2",
@@ -274,7 +303,8 @@
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-11-notfall-alarm-kaufhaus-teil2.mp4",
    "geplant_fuer": "2026-12-12T18:00 Europe/Berlin",
-   "metricool_id": 464234095
+   "metricool_id": 464234095,
+   "skript": "skripte/2026-12-11-kaufhaus.md"
   },
   {
    "id": "2026-12-11-tier-doku-pferd",
@@ -401,7 +431,8 @@
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-10-notfall-alarm-schulbus-teil2.mp4",
    "geplant_fuer": "2026-12-11 10:00",
-   "metricool_post": 462994737
+   "metricool_post": 462994737,
+   "skript": "skripte/2026-12-10-schulbus-teil2.md"
   },
   {
    "id": "2026-12-10-tier-doku-chinchilla",
@@ -657,7 +688,8 @@
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-09-notfall-alarm-schulbus-teil1.mp4",
    "geplant_fuer": "2026-12-10 10:00",
-   "metricool_post": 461186263
+   "metricool_post": 461186263,
+   "skript": "skripte/2026-12-09-schulbus-teil1.md"
   },
   {
    "id": "2026-12-09-tier-doku-hund",
@@ -688,6 +720,15 @@
    },
    "geplant_fuer": "2026-12-10 10:00",
    "metricool_post": 461186434
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Skript 12.12.: Kaufhaus Teil 3 (Finale) + Die Gondel Teil 1",
+   "status": "wartet auf dich",
+   "hinweis": "Ohne dein Okay keine Stimmen, kein Render. Freigeben oder ändern einfach im Chat.",
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
   }
  ]
 }
