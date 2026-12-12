@@ -15,7 +15,13 @@
 | 10.12. | F2 Duschen (57 s, 18:00) | TikTok | 41.123 | – | – | 1.985 Likes, 174 Kommentare, 91 Shares nach ~13 h – zieht auf F1-Welle mit |
 | 09.12. | Erfindungen Mikrowelle / Wasserkocher (letzte) | TikTok | 5.341 / 2.066 | – | – | Nachzieher durch den F1-Effekt aufs Profil |
 | 10.12. | F1, F2 | YouTube | noch nicht da | – | – | YouTube-Abos ron.films 27 → 34 |
+| 10.12. | **F1 Daniel – Vorstellung** | TikTok | **941.785** | – | – | **24.605 Likes, 435 Komm., 9.740 Shares** (Stand 12.12., ~44 h) |
+| 10.12. | F2 Duschen | TikTok | 145.622 | – | – | 4.497 Likes, 269 Komm., 292 Shares (Stand 12.12.) |
+| 11.12. | F3 Zimmer aufräumen (53 s, 10:00) | TikTok | 56.467 | – | – | 2.030 Likes, 130 Komm., 82 Shares nach ~20 h |
+| 11.12. | **F4 Haare (53 s, 18:00)** | TikTok | **109.998** | – | – | **3.930 Likes, 484 Komm., 984 Shares nach ~13 h** – stärkste Folge nach F1 |
+| 10.–11.12. | F1–F4 | YouTube | noch nicht da | – | – | **Abos ron.films 34 → 198 (+164)** |
 
+- 12.12. (Analyse): **F1 nähert sich 1 Mio. (942k, 9,7k Shares), und die Serie trägt:** F2 146k, F3 56k (in 20 h), **F4 Haare 110k in 13 h mit 484 Kommentaren** – die Abstimmung zieht (F4 = „Ihr habt kommentiert“ + nächste Wahl). F3 (Aufräumen, „Verlierer“-Folge um 10:00) ist die schwächste – die 18:00-Gewinner-Folgen laufen 2× besser. YouTube-Abos +164 an einem Tag. Kein Umbau, Takt halten. Kommentare HAUT/BRILLE weiterhin nicht zählbar aus der Cloud → Nils bitte Ergebnis im Chat sagen, sonst entscheidet der Lauf nach Gefühl.
 - 11.12. (Analyse): **F1 ist viral: 455.505 TikTok-Views, 11.349 Likes, 5.287 Shares, 252 Kommentare in ~20 h.** Messlatte (> 1.000) um das 450-Fache geschlagen. F2 (Duschen) 41k in 13 h. Das Format trifft. Wichtig jetzt: (1) Takt halten – jede Folge muss raus, solange F1 Leute aufs Profil spült; (2) Folge 1 ist der Einstieg für alle Neuen → in jeder Folge Daniel Tag 1 + „Lea kommt in X Tagen“ klar im Hook (steht schon im README); (3) die Abstimmung HAARE/ZÄHNE hat jetzt echte Kommentare – Lauf A soll sie wirklich zählen (F2-Kommentare), nicht würfeln. Kein Themen-Plan (Staffelplan gilt).
 - 10.12. (Analyse): Start heute. Messlatte: > 250 TikTok-Views wäre besser als die letzten Erfindungen, > 1.000 wäre ein echtes Signal. Kommentare zählen hier doppelt – die Abstimmung braucht sie.
 

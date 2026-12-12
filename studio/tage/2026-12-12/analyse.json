@@ -1,0 +1,89 @@
+{
+ "zusammenfassung": "14 Tage F1 steht bei 942k TikTok-Views (9,7k Shares), F4 Haare holt 110k in 13 h – die Serie trägt, YouTube-Abos ron.films +164. Tier Architekt: Chinchilla 34k auf TikTok (bestes Video dort) und Hamster auf YouTube von 3k auf 26k nachgezogen – kleine Gehege-Tiere laufen. ⚠ Salamander ist für heute 10:00 NICHT in Metricool eingeplant (wartet auf dein Okay). Notfall-Alarm: Enden fallen ab (Schulbus T2 1,6k), YouTube-Abos aber 391 → 903; Skript für morgen wartet auf Freigabe.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F1 941.785 · F2 145.622 · F3 56.467 (20 h) · F4 Haare 109.998 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F1 9.740 Shares · F4 484 Komm., 984 Shares"
+    },
+    {
+     "p": "YouTube",
+     "views": "Videos noch nicht da · Abos 34 → 198 (+164)",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Viral und es hält: jede Folge 50k+, die 18:00-Gewinner-Folgen (F2, F4) laufen 2× besser als die 10:00-„Verlierer“-Folge (F3). Heute F5 Zähne 10:00.",
+   "aenderung": "Kein Umbau, Takt halten (Staffelplan). Abstimmung HAUT/BRILLE ist aus der Cloud nicht zählbar – sag im Chat, was vorne liegt."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Chinchilla 34.056 (20 h) · Hund 3.998 · Welli 242",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Chinchilla 2.114 Likes, 221 Shares"
+    },
+    {
+     "p": "YouTube",
+     "views": "Hamster 25.572 (war 3,3k) · Katze 28.665 · Welli 5.199 · Abos 815 (+41)",
+     "wiedergabe": "Ø 37–43 s (45–53 %)",
+     "quote": "Hund/Chinchilla noch nicht da"
+    }
+   ],
+   "urteil": "Kleine Gehege-Tiere mit Halter-Irrtum laufen (Chinchilla, Hamster) – meine gestrige Lehre „nur Massen-Haustiere“ war falsch. ⚠ Salamander ist für heute 10:00 nicht eingeplant, nur das gestoppte Pferd liegt als Entwurf.",
+   "aenderung": "Salamander: kurz Okay im Chat, dann wird er eingeplant. Morgen 10:00 Axolotl („braucht KEINEN Kies“), Abfrage Leopardgecko vs. Ratte – bitte absegnen oder tauschen. 18:00 Leopardgecko (Abfrage Bartagame vs. Degu), nur falls Lauf 2 existiert."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Schulbus T2 (Ende) 1.628 · T1 3.875 · Arztpraxis T2 3.817",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Kommentare 2 / 7 / 39"
+    },
+    {
+     "p": "YouTube",
+     "views": "Videowerte kaputt (1–2) · Abos 391 → 903",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Starts ~3,8k, Enden nur die Hälfte. TikTok stagniert bei 1–4k. Auf YouTube zieht offenbar ein Short (+512 Abos) – welcher, zeigt nur YouTube Studio.",
+   "aenderung": "Heute Kaufhaus T1 10:00 + T2 18:00. Skript Kaufhaus T3 + Gondel T1 wartet auf deine Freigabe – ohne die morgen kein Notfall-Video."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Drachenrennen 221 · Krimi 288 · Zauberschule 240",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "11 / 12 / 9 Likes"
+    },
+    {
+     "p": "YouTube",
+     "views": "Abos 72 (+10)",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert. Die letzten drei (Fantasy, Krimi, Wettkampf) alle ~250 – nur Wunsch-Systeme (Noten-Geld 2,9k, Superkraft 3,2k) kamen weit drüber.",
+   "aenderung": "Keine Produktion, nichts mehr eingeplant."
+  }
+ ]
+}

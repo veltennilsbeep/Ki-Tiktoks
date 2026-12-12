@@ -42,8 +42,17 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-03/04/05 | Kaninchen / Schildkröte / Elefant | YouTube | 155.066 / 51.489 / 13.854 | Ø 52 / 50 / 47 s | – | 3.150 / 1.162 / 388 Likes – wachsen weiter |
 | 09.–10.12. | Wellensittich, Hund | YouTube | noch nicht da | – | – | Metricool-Videoliste endet beim 08.12. |
 | 2026-12-11 | (Kanal gesamt) | YouTube | – | – | – | Abos 753 → **774** (+21, Zuwachs flacht ab) |
+| 2026-12-11 | **Chinchilla (78 s, 10:00)** | TikTok | **34.056** | – | – | **2.114 Likes, 19 Komm., 221 Shares nach ~20 h – bestes TikTok des Kanals, 9× Hund** (Stand 12.12.) |
+| 2026-12-10 | Hund | TikTok | 3.998 | – | – | 287 Likes (Stand 12.12.) |
+| 2026-12-08 | **Hamster (73 s)** | YouTube | **25.572** | Ø 39 s (53 %) | – | **1.072 Likes – von 3.282 auf 25,6k nachgezogen** (Stand 12.12.) |
+| 2026-12-09 | Wellensittich (83 s) | YouTube | 5.199 | Ø 37 s (45 %) | – | 199 Likes |
+| 2026-12-07 | Katze | YouTube | 28.665 | Ø 43 s | – | 1.538 Likes |
+| 2026-12-03/04/05 | Kaninchen / Schildkröte / Elefant | YouTube | 157.678 / 51.982 / 14.251 | Ø 52 / 50 / 47 s | – | wachsen langsam weiter |
+| 10.–11.12. | Hund, Chinchilla | YouTube | noch nicht da | – | – | Metricool-Videoliste endet beim 09.12. |
+| 2026-12-12 | (Kanal gesamt) | YouTube | – | – | – | Abos 774 → **815** (+41) |
 
 ## Erkenntnisse
+- 12.12. (Analyse): **Kleine Gehege-Tiere tragen doch.** Chinchilla (Nischentier, „braucht KEIN Wasser“) holt auf TikTok **34k Views / 2,1k Likes / 221 Shares in ~20 h** – 9× der Hund, 300× Welli/Hamster dort. Und der Hamster ist auf YouTube von 3,3k auf **25,6k** nachgezogen. Meine Lehre von gestern („Massen-Haustiere zuerst, Nischentiere seltener“) war zu früh – sie ist widerlegt. Was die Hits verbindet: **Hook mit klarem Halter-Irrtum + sichtbare Bauten in einem Gehege** (Kaninchen, Hamster, Chinchilla, Schildkröte), genau Nils' Vorliebe (kleine Tiere mit Gehege/Terrarium). Ø-Wiedergabe stabil 45–53 %. **Problem heute:** Salamander (Ersatz Pferd) ist **nicht in Metricool eingeplant** – Dashboard-Status „passt“, aber laut Vermerk nur nach Nils' Okay im Chat; Nils per Push gefragt. Pferd liegt als Entwurf (geht nicht raus).
 - 11.12. (Analyse): **Zwei neue Treffer.** (1) **Katze auf YouTube 26.873 Aufrufe, 1.526 Likes** – nach Kaninchen (155k) und Schildkröte (51k) der dritte Hit; Hook war „Eine Katze zieht bei dir ein“ (kein „KEIN“-Hook!) → das Einzug-Muster + sehr verbreitetes Tier trägt auch ohne Verbot. (2) **Hund auf TikTok 3.802 Views, 278 Likes nach ~20 h** – das erste Tier-Doku-Video, das auf TikTok überhaupt läuft (sonst 80–180). Gemeinsam: die zwei beliebtesten Haustiere Deutschlands. Hamster (73 s, kürzestes Video) ist auf YouTube mit 3.282 normal, Welli/Hund dort noch nicht messbar. Abos nur +21 (774) – der Kaninchen-Nachlauf ebbt ab, neue Treffer müssen nachkommen. **Lehre:** Massen-Haustiere (Hund, Katze, Kaninchen) zuerst, Nischentiere (Hamster, Welli, Chinchilla) seltener. Es gibt weiterhin nur **einen** Produktionslauf (Studio 2b) → 18:00 bleibt leer.
 
 - 10.12. (Analyse): Abos 753 (+91 an einem Tag) – Kanal wächst weiter. YouTube-Zahlen für Katze/Hamster/Welli fehlen in Metricool noch (hängt 4–5 Tage), daher keine Bewertung der neuen Folgen. Heute 10:00 Hund (meistgehaltenes Haustier, Kaninchen-Hook) = wichtiger Test. Weiterhin **kein zweiter Produktionslauf** – 18:00 leer, bitte Lauf 2 anlegen, wenn 2 Videos/Tag gewollt sind.
