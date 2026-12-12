@@ -6,7 +6,7 @@ export const CAST = {
     top: { type: 'suit', color: 0x1d6f8f, shirt: 0xffffff, tie: 0x1a2238 }, bottom: { type: 'slacks', color: 0x1d6f8f }, shoes: { color: 0x3a2416, dress: true } },
   // Jonas im Büro: Hoodie in seiner Farbe
   ichBuero: { skin: 0xf2c9a0, face: 'smile', hair: { style: 'messy', color: 0x5a3620 },
-    top: { type: 'hoodie', color: 0x1d7fa3 }, bottom: { type: 'jeans', color: 0x2f4a7a }, shoes: { color: 0xf2f2f2, sole: 0xb0b0b0 } },
+    top: { type: 'sweater', color: 0xb98d5e, shirt: 0xf6f6f2 }, bottom: { type: 'slacks', color: 0x3a3c44 }, shoes: { color: 0x5a3820, dress: true } },
   // Chef Markus Krämer: weinroter Anzug, schwarzes Hemd ohne Krawatte, goldenes Einstecktuch, zurückgegelt mit Geheimratsecken
   chef: { skin: 0xf0d2b4, face: 'smirk', hair: { style: 'slick', color: 0xb4b4ba }, glasses: true,
     top: { type: 'suit', color: 0x6e1a28, shirt: 0x1c1c22, pocket: 0xe8c060 }, bottom: { type: 'slacks', color: 0x6e1a28 }, shoes: { color: 0x141414, dress: true } },

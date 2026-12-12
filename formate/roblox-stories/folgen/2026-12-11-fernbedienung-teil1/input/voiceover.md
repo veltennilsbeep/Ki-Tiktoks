@@ -8,4 +8,4 @@ Dann kam die Jahresfeier. Kunden, Presse, der Bürgermeister. Kurz vorher drück
 
 Was er nicht wusste: In meiner Tasche steckte ein USB-Stick. Mit jeder einzelnen Mail. Und der Laptop am Beamer stand direkt neben mir. Ein Klick, und jeder im Saal hätte es gesehen.
 
-Hättest du ihn auffliegen lassen? Teil zwei kommt morgen.
+Sollte ich ihn auffliegen lassen? Folgt für Teil zwei.

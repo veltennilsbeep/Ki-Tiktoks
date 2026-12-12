@@ -15,6 +15,18 @@ function plane(parent, w, h, tex, x, y, z) { const m = new THREE.Mesh(new THREE.
 
 // --- Oberteile: bauen Rumpf + Ärmel-Material; Details am Rumpf (Front z=+0.5) ---
 const TOPS = {
+  // Strickpulli über Hemd (ordentlich): Rippbündchen, Hemdkragen + Hemdsaum sichtbar, weiße Manschetten
+  sweater(t, o) { const m = mat(0, clothTex(o.color, 'knit', 51, { folds: 4 }), { roughness: 0.85 }); const rib = mat(0, ribTex(o.color));
+    const shirt = mat(0, clothTex(o.shirt ?? 0xffffff, 'cotton', 52, { folds: 1 }));
+    t.torsoM = m; t.sleeveM = m; t.cuffM = rib;
+    t.add = (T) => {
+      put(T, 2.03, 0.24, 1.03, rib, 0, 2.12, 0);                                                  // Bund
+      put(T, 0.62, 0.3, 0.06, shirt, 0, 3.86, 0.5, null, 0.02);                                   // Hemd im Ausschnitt
+      put(T, 0.8, 0.14, 0.08, rib, 0, 3.98, 0.5, null, 0.03);                                      // Rundhals-Rippe
+      [-1, 1].forEach(sd => put(T, 0.36, 0.2, 0.08, shirt, sd * 0.17, 3.92, 0.55, [0, 0, sd * 0.6], 0.02)); // Kragenspitzen
+      put(T, 1.2, 0.14, 0.3, rib, 0, 3.98, -0.35, null, 0.05);                                    // Rippe hinten
+      [-1, 1].forEach(sd => put(T, 0.04, 1.6, 0.04, mat(new THREE.Color(o.color).multiplyScalar(0.8).getHex()), sd * 0.97, 3.0, 0.5, null, 0.01));
+    } },
   // Anzug: Sakko mit fallendem Revers, Hemd, Krawatte (optional), Einstecktuch, Pattentaschen, Knöpfe, weiße Hemdmanschetten
   suit(t, o) { const m = mat(0, clothTex(o.color, 'cotton', 41, { folds: 3 }), { roughness: 0.7 }); const dark = mat(new THREE.Color(o.color).multiplyScalar(0.72).getHex(), null, { roughness: 0.7 });
     const shirt = mat(0, clothTex(o.shirt ?? 0xffffff, 'cotton', 42, { folds: 2 })); const btn = mat(0x1a1a1a, null, { roughness: 0.35 });

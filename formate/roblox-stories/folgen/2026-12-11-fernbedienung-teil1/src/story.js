@@ -40,7 +40,9 @@ function buildPlan() {
   BOSS_LINES = [[0.0, S(2) - 0.05], [S(15), DUR() + 1]];
   const P = [];
   // ===== HOOK: eine durchgehende, energische Kamerafahrt (S0–S2) =====
-  P.push([0, 'hall', t => hall(t), (c, k, t) => hookCam(c, t)]);
+  P.push([0, 'hall', t => hall(t), (c, k, t) => pathCam(hookA(c), t)]);
+  P.push([Wd(0, 'Idee') - 0.02, 'hall', t => hall(t, { clap: true }), (c, k) => ({ pos: lerpV(V(3.3, 3.1, -9.0), V(2.5, 2.8, -8.1), k), target: lerpV(V(-0.6, 0.9, 2.5), V(-1.2, 0.9, 2.5), k), fov: 54 })]);
+  P.push([Wd(0, 'Partner') - 0.1, 'hall', t => hall(t), (c, k, t) => pathCam(hookB(c), t)]);
   // ===== Rückblende (S3–S14) =====
   const officeWide = (t) => { office(t); deskSit(WD.ichB, t, 'grim'); setScreen(planTex(0)); return { me: WD.ichB }; };
   P.push([S(3) - 0.04, 'day', officeWide, (c, k) => ({ pos: lerpV(O(-7.6, 2.7, 0.2), O(-7.2, 2.5, -0.4), k), target: O(-2.6, 0.9, -4.4), fov: 54 })]);
@@ -60,7 +62,7 @@ function buildPlan() {
   // Chef findet den Entwurf gut
   const chefLooks = (t) => { office(t); const me = deskSit(WD.ichB, t, 'smile'); setScreen(planTex(0)); const c = place(WD.chefB, MY_DESK.clone().add(V(0.75, 0, -0.55)), 0.15, 'smirk');
     c.userData.torso.rotation.x = 0.28; const [cl, cr] = c.userData.arms; cr.rotation.set(-2.3, 0, -0.35); c.userData.head.rotation.x = 0.15 + Math.max(0, Math.sin(t * 5)) * 0.08; return { me, c }; };
-  P.push([S(7) - 0.04, 'day', chefLooks, (c, k) => { const m = MY_DESK.clone().add(V(0.4, 1.4, 0.1)); return { pos: ang(Math.PI * 0.18 + 0.25 * k, 2.4, 0.3, m), target: m, fov: 46 }; }]);
+  P.push([S(7) - 0.04, 'day', chefLooks, (c, k) => { const m = MY_DESK.clone().add(V(0.4, 1.4, 0.1)); return { pos: ang(Math.PI * 0.12 + 0.2 * k, 2.5, 0.2, m), target: m, fov: 46 }; }]);
   // Name gelöscht
   const del = (t) => { office(t); const c = sit(WD.chefB, MY_DESK, 0.15, 'smirk'); const [, r] = c.userData.arms; r.rotation.set(-1.0, 0, -0.05); c.userData.torso.rotation.x = 0.12;
     const me = place(WD.ichB, MY_DESK.clone().add(V(0.95, 0, -0.5)), -0.2, t > Wd(8, 'Namen') ? 'shocked' : 'grim'); setScreen(planTex(t < Wd(8, 'gelöscht') ? 1 : 2)); return { me, c }; };
@@ -73,7 +75,7 @@ function buildPlan() {
     const c = place(WD.chefB, tb.clone().add(V(0.75, 0, -1.0)), -0.35, 'grin'); c.userData.setMouthOpen(isMouthOpen(t, [[S(9), E(9)]], 5)); const [cl, cr] = c.userData.arms;
     if (self) { cr.rotation.set(-1.2, 0, 0.9); cl.rotation.set(-0.3, 0, -0.1); } else cl.rotation.set(-1.25, 0, -0.45);
     return { c, tb }; };
-  P.push([S(9) - 0.04, 'day', t => meet(t, false), (c, k) => ({ pos: lerpV(c.tb.clone().add(V(-2.6, 2.0, -0.2)), c.tb.clone().add(V(-2.3, 1.9, 0.1)), k), target: c.tb.clone().add(V(0.4, 1.05, -0.1)), fov: 52 })]);
+  P.push([S(9) - 0.04, 'day', t => meet(t, false), (c, k) => ({ pos: lerpV(c.tb.clone().add(V(-0.45, 2.25, 3.1)), c.tb.clone().add(V(-0.3, 2.15, 2.6)), k), target: c.tb.clone().add(V(0.55, 1.3, -0.9)), fov: 50 })]);
   P.push([Wd(9, 'ihn') - 0.1, 'day', t => meet(t, true), (c, k) => { const h = head(c.c, 0.3); return { pos: h.clone().add(lerpV(V(-1.0, -0.1, 1.5), V(-0.75, -0.05, 1.2), k)), target: h.clone().add(V(0, -0.15, 0)), fov: 42 }; }]);
   // Kaffee bringen
   P.push([S(10) - 0.04, 'day', (t) => { office(t); const k = clamp01((t - S(10)) / 1.4); const p = O(1.6 + 1.6 * k, 0, 0.2); const me = place(WD.ichB, p, Math.PI / 2 + 0.1, 'angry');
@@ -135,29 +137,36 @@ function buildPlan() {
   SH = P.map((s, i) => ({ t0: s[0], t1: i + 1 < P.length ? P[i + 1][0] : DUR(), mode: s[1], stage: s[2], cam: s[3], idx: i }));
 }
 
-// ---------- Hook-Kamerafahrt: Catmull-Rom durch Schlüsselpunkte, energisch beschleunigt ----------
-function hookCam(c, t) {
-  const me = c.me, boss = c.boss; const hp = handPos(me, 1), hm = head(me, 0.3), hb = head(boss, 0.3);
-  const f = fwd(me), r = rgt(me); const name = V(-2.25, 2.16, -13.84);
-  const K = [
-    [0, hp.clone().addScaledVector(f, 0.42).addScaledVector(r, -0.12).add(V(0, 0.12, 0)), hp.clone(), 40],
-    [Wd(0, 'stand'), hm.clone().addScaledVector(f, 0.95).addScaledVector(r, -0.3).add(V(0, 0.02, 0)), hm.clone().add(V(0, -0.1, 0)), 42],
-    [Wd(0, 'bedankte'), hm.clone().addScaledVector(f, -0.55).addScaledVector(r, -0.45).add(V(0, 0.3, 0)), hb.clone(), 46],
-    [Wd(0, 'gerade'), hb.clone().add(V(1.3, 0.1, 2.9)), hb.clone().add(V(0, -0.05, 0)), 44],
-    [Wd(0, 'gemacht'), hb.clone().add(V(-1.4, 0.25, 1.7)), hb.clone().add(V(0.6, 0.5, -1.2)), 46],
-    [S(1) + 0.25, V(-2.0, 2.35, -11.7), name.clone(), 40],
-    [E(1), V(-2.05, 2.28, -12.0), name.clone(), 40],
-    [S(2) + 0.45, hm.clone().addScaledVector(f, 2.6).add(V(0, 0.9, 0)), hm.clone(), 50],
-    [Wd(2, 'Fernbedienung'), hm.clone().addScaledVector(f, 1.25).addScaledVector(r, 0.25).add(V(0, -0.05, 0)), hm.clone().add(V(0, -0.12, 0)), 44],
-    [Wd(2, 'Beamer'), hp.clone().addScaledVector(f, 0.42).addScaledVector(r, 0.1).add(V(0, 0.12, 0)), hp.clone(), 40],
-    [E(2) + 0.05, hp.clone().addScaledVector(f, 0.3).addScaledVector(r, 0.06).add(V(0, 0.08, 0)), hp.clone(), 38],
-  ];
-  let i = 0; while (i < K.length - 2 && t >= K[i + 1][0]) i++;
-  const k = ease(clamp01((t - K[i][0]) / (K[i + 1][0] - K[i][0])));
-  const u = (i + k) / (K.length - 1);
-  const pc = new THREE.CatmullRomCurve3(K.map(x => x[1]), false, 'centripetal'), tc = new THREE.CatmullRomCurve3(K.map(x => x[2]), false, 'centripetal');
-  return { pos: pc.getPoint(u), target: tc.getPoint(u), fov: K[i][3] + (K[i + 1][3] - K[i][3]) * k };
+// ---------- Hook-Kamerafahrten: zeitbasierte Hermite-Kurve (stetige Geschwindigkeit, kein Anhalten an den Punkten) ----------
+function herm(K, t, get, ts = 1) {
+  const n = K.length; let i = 0; while (i < n - 2 && t >= K[i + 1][0]) i++;
+  const t0 = K[i][0], t1 = K[i + 1][0], h = t1 - t0, u = clamp01((t - t0) / h);
+  const P = j => get(K[Math.max(0, Math.min(n - 1, j))]);
+  const tan = j => { if (j <= 0) return P(1).clone().sub(P(0)).multiplyScalar(0.6 / (K[1][0] - K[0][0]));
+    if (j >= n - 1) return P(n - 1).clone().sub(P(n - 2)).multiplyScalar(0.6 / (K[n - 1][0] - K[n - 2][0]));
+    return P(j + 1).clone().sub(P(j - 1)).multiplyScalar(ts / (K[j + 1][0] - K[j - 1][0])); };
+  const u2 = u * u, u3 = u2 * u;
+  return P(i).clone().multiplyScalar(2 * u3 - 3 * u2 + 1).add(tan(i).multiplyScalar((u3 - 2 * u2 + u) * h)).add(P(i + 1).clone().multiplyScalar(-2 * u3 + 3 * u2)).add(tan(i + 1).multiplyScalar((u3 - u2) * h));
 }
+function pathCam(K, t) { const p = herm(K, t, k => k[1]), q = herm(K, t, k => k[2], 0.5), f = herm(K, t, k => V(k[3], 0, 0)); return { pos: p, target: q, fov: f.x }; }
+const NAME = V(-2.3, 2.15, -13.84);
+// Teil A: aus dem Saal heran an den Chef, dann zurück und hoch: Chef + Entwurf auf der Leinwand im Bild
+function hookA(c) { const hb = head(c.boss, 0.3);
+  return [[0, V(-0.2, 1.95, -3.4), hb.clone().add(V(0, -0.15, 0)), 46], [Wd(0, 'Bühne'), hb.clone().add(V(0.55, -0.1, 2.4)), hb.clone().add(V(0, -0.05, 0)), 42],
+    [Wd(0, 'bedankte'), hb.clone().add(V(0.6, 0.0, 1.75)), hb.clone(), 40], [Wd(0, 'Idee'), V(1.0, 3.1, -5.4), V(-0.7, 3.0, -12.2), 50]]; }
+// Teil B: nah an den Namen, zurück zum Chef, nach links zu Jonas (kurz halten), weiter zur Fernbedienung
+function hookB(c) { const hb = head(c.boss, 0.3), hm = head(c.me, 0.3), hp = handPos(c.me, 1), f = fwd(c.me), r = rgt(c.me);
+  return [[Wd(0, 'Partner') - 0.1, V(-0.9, 3.3, -9.9), NAME.clone().add(V(0, 0.25, 0)), 54],
+    [S(1) + 0.1, V(-1.3, 3.15, -10.55), NAME.clone(), 54],
+    [S(2) - 0.05, V(-1.45, 3.12, -10.8), NAME.clone(), 52],
+    [S(2) + 0.32, V(-4.1, 3.3, -10.1), hb.clone(), 48],
+    [Wd(2, 'hatte') + 0.15, hb.clone().add(V(-1.3, 0.1, 1.7)), hb.clone(), 44],
+    [Wd(2, 'Fernbedienung') + 0.15, lerpV(hb.clone().add(V(-1.3, 0.1, 1.7)), hm.clone().addScaledVector(f, 1.4), 0.55).add(V(0, 0.3, 0)), hm.clone().add(V(0, -0.1, 0)), 48],
+    [Wd(2, 'für') + 0.05, hm.clone().addScaledVector(f, 1.4).addScaledVector(r, 0.25), hm.clone(), 42],
+    [Wd(2, 'Beamer'), hm.clone().addScaledVector(f, 1.3).addScaledVector(r, 0.22).add(V(0, -0.05, 0)), hm.clone().add(V(0, -0.1, 0)), 42],
+    [Wd(2, 'Beamer') + 0.35, hm.clone().addScaledVector(f, 1.5).addScaledVector(r, 0.4).add(V(0, -0.55, 0)), lerpV(hm, hp, 0.75), 42],
+    [Wd(2, 'Hand'), hp.clone().addScaledVector(f, 0.4).addScaledVector(r, 0.55).add(V(0, 0.08, 0)), hp.clone(), 40],
+    [S(3) + 0.05, hp.clone().addScaledVector(f, 0.32).addScaledVector(r, 0.45).add(V(0, 0.07, 0)), hp.clone(), 38]]; }
 
 export const SHOTS = () => SH;
 export function computeStory() { buildPlan(); return SH; }
@@ -171,6 +180,6 @@ export function frameAt(t) {
   const s = SH.find(x => t >= x.t0 && t < x.t1) || SH[SH.length - 1];
   const tr = pooled('tray', coffeeTray); if (tr.parent) tr.parent.remove(tr); const pc = pooled('pcam', pressCam); if (pc.parent) pc.parent.remove(pc);
   reset(); const ctx = s.stage(t, clamp01((t - s.t0) / (s.t1 - s.t0)));
-  const k = s.idx === 0 ? 0 : ease(clamp01((t - s.t0) / (s.t1 - s.t0)));
+  const k = ease(clamp01((t - s.t0) / (s.t1 - s.t0)));
   const cam = s.cam(ctx, k, t); return { ...cam, mode: s.mode, shot: s, fx: fxAt(t) };
 }

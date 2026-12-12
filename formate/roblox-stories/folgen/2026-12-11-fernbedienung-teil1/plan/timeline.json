@@ -1,8 +1,8 @@
 {
  "provisional": false,
  "tempo": 1.1,
- "duration": 52.85,
- "audio": 52.708,
+ "duration": 52.86,
+ "audio": 52.734,
  "fps": 30,
  "sentences": [
   {
@@ -1072,65 +1072,65 @@
    ]
   },
   {
-   "text": "Hättest du ihn auffliegen lassen?",
-   "start": 50.05,
-   "end": 51.266,
-   "f0": 1502,
-   "f1": 1538,
+   "text": "Sollte ich ihn auffliegen lassen?",
+   "start": 50.128,
+   "end": 51.483,
+   "f0": 1504,
+   "f1": 1544,
    "words": [
     {
-     "w": "Hättest",
-     "start": 50.05,
-     "end": 50.288
+     "w": "Sollte",
+     "start": 50.128,
+     "end": 50.346
     },
     {
-     "w": "du",
-     "start": 50.308,
-     "end": 50.399
+     "w": "ich",
+     "start": 50.419,
+     "end": 50.492
     },
     {
      "w": "ihn",
-     "start": 50.419,
-     "end": 50.546
+     "start": 50.565,
+     "end": 50.637
     },
     {
      "w": "auffliegen",
-     "start": 50.566,
-     "end": 51.247
+     "start": 50.71,
+     "end": 51.074
     },
     {
      "w": "lassen?",
-     "start": 51.267,
-     "end": 51.266
+     "start": 51.146,
+     "end": 51.483
     }
    ]
   },
   {
-   "text": "Teil zwei kommt morgen.",
-   "start": 51.286,
-   "end": 52.599,
-   "f0": 1539,
+   "text": "Folgt für Teil zwei.",
+   "start": 51.528,
+   "end": 52.61,
+   "f0": 1546,
    "f1": 1578,
    "words": [
     {
+     "w": "Folgt",
+     "start": 51.528,
+     "end": 51.856
+    },
+    {
+     "w": "für",
+     "start": 51.928,
+     "end": 52.001
+    },
+    {
      "w": "Teil",
-     "start": 51.286,
-     "end": 51.554
+     "start": 52.037,
+     "end": 52.219
     },
     {
-     "w": "zwei",
-     "start": 51.574,
-     "end": 51.841
-    },
-    {
-     "w": "kommt",
-     "start": 51.861,
-     "end": 52.128
-    },
-    {
-     "w": "morgen.",
-     "start": 52.148,
-     "end": 52.599
+     "w": "zwei.",
+     "start": 52.292,
+     "end": 52.61
     }
    ]
   }
