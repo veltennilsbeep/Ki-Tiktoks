@@ -50,10 +50,11 @@
    "pruefung": [
     "Durchgang 1 (5 Kontaktblätter Standbilder, 1 Bild/s): Kameras in Wurzelhöhle/zu nah an Stein, Schüssel, Futterkiste → Übersichts-Kameras im Terrarium; Rinde war falsch herum (Wand statt Dach); Stein lag mitten im Bild → nach hinten; Salamander saß beim Wurm unter der Rinde → umgesetzt; Winterbox stand neben dem Tisch in der Luft → auf den Kühlschrank; Box-Deckel verdeckte den Salamander → offen; Kellerwände zeichneten Konturen durch den Rasen → Boden wieder im Kontur-Pass; Haus hatte 4 Fensterreihen → 2",
     "Durchgang 2 (final 1080×1920 ss2): Kontaktblatt ok, 0 Schwarzbilder, 0 Einzelbild-Ausreißer, 0 Kamerasprünge; Lattenzaun flimmerte durchs Wohnzimmerfenster (Flacker-Check 3346 Treffer in Sek. 2) → Sichtschutz-Felder, nachgerendert (134); Salamander krabbelte durch die Wand der Transportbox → niedrigere Box, nachgerendert. Ehrlich: Salamander-Modell ist einfach (Kette aus Kugeln), Einzug-Box wirkt etwas leer",
-    "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme, nur Plopp-SFX, Video endet 0,27 s nach „Bewohner!“; 41 MB"
+    "Ton: −14,0 LUFS, Musik 14,3 dB unter der Stimme, nur Plopp-SFX, Video endet 0,27 s nach „Bewohner!“; 41 MB",
+    "Nils im Chat 12.12. abends: Salamander war nie eingeplant (wartete auf Okay) → auf seinen Wunsch für heute 21:00 eingeplant (TikTok + YouTube)."
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-11-tier-doku-salamander.mp4",
    "upload": {
     "text": "Dein Salamander braucht KEINE Wärmelampe 🦎 Er ist ein Lurch – wir bauen ihm ein kühles Kellerterrarium mit Waldboden, Versteck, Badestelle & Winterquartier. Welches Tier als nächstes: Axolotl oder Leopardgecko? 👇 #tierarchitekt #salamander #feuersalamander #terrarium #haustiere #animation #shorts",
@@ -63,7 +64,9 @@
     "hinweis": "Ersatz für das gestoppte Pferd (Slot 12.12. 10:00). Einplanen nur nach Nils' Okay im Chat (nach 18 Uhr fertig geworden)."
    },
    "version": "v1",
-   "abfrage": "Axolotl vs. Leopardgecko"
+   "abfrage": "Axolotl vs. Leopardgecko",
+   "geplant_fuer": "2026-12-12T21:00 Europe/Warsaw",
+   "metricool_id": 465526119
   }
  ]
 }
