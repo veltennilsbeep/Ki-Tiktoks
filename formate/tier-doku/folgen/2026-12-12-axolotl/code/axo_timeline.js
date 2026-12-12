@@ -177,6 +177,7 @@ export function stateAt(t, s, words) {
   // Axolotl + Kamera
   s.a = axoAt(t);
   s.cam = camAt(t);
+  if (t >= POLL_T && t < END_T) s.cam = { pos: [0, -100 + 0.3, 1.45], target: [0, -100 + 0.13, 0], fov: 32, dist: 1.46 };   // Abfrage-Bühne (poll3d.js stageCam)
   s.outside = t >= OUTSIDE[0] && t < OUTSIDE[1] ? 1 : 0;
   // Labels
   const Lb = [];
@@ -219,7 +220,7 @@ export function stateAt(t, s, words) {
   s.pollA = UD(t, 79.7, 79.85, 80.35, 80.5); s.pollB = UD(t, 80.6, 80.75, 81.2, 81.4); s.pollC = R(t, 82.3, 82.6);
   s.pollT = toNew(t) - toNew(POLL_T);
   s.endCard = t >= END_T ? R(t, END_T, END_T + 0.3) : 0;
-  const [w, wt] = words && !s.endCard ? wordAt(t, words) : ['', 0];
+  const [w, wt] = words && !s.endCard && !s.poll ? wordAt(t, words) : ['', 0];   // Abfrage: Text steht groß im Bild
   s.sub = w; s.subU = Math.max(0, toNew(t) - toNew(wt));
   return s;
 }

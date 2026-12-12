@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { createEngine, OUT_W, OUT_H, lerp, smooth, clamp01, easeOutBack } from './engine.js';
 import { buildWorld, poseAxo, TANK, CAB, FY, TB, WTOP, GYT, DESK, ROOM } from './axolotl.js';
+import { makeStage, makeCarton, makeGecko, poseGecko, makeRat, poseRat, stageCam, STAGE_Y } from './poll3d.js';
 import { stateAt, DURATION, SHOTS, focusPos, END_T, POLL_T, toNew, headPos, sandH } from './axo_timeline.js';
 
 const P = new URLSearchParams(location.search);
@@ -11,6 +12,11 @@ const E = createEngine({ ss: SS, linePx: 5 });
 const { scene, camera } = E;
 camera.far = 900; camera.near = 0.01;
 const O = buildWorld(scene);
+// Abfrage-Bühne (Nils 13.12.): links Leopardgecko schaut aus dem Karton, rechts Ratte bewegt den Kopf
+const PL = makeStage(scene, '#ff9f43', '#7f9be6');
+PL.carton = makeCarton(PL.root, [-0.13, 0.001, 0.12]); PL.carton.scale.setScalar(1.0);
+PL.gWrap = new THREE.Group(); PL.carton.add(PL.gWrap); PL.gecko = makeGecko(); PL.gWrap.add(PL.gecko);
+PL.rWrap = new THREE.Group(); PL.rWrap.position.set(0.125, 0.001, 0.1); PL.rWrap.rotation.y = -0.35; PL.root.add(PL.rWrap); PL.rat = makeRat(); PL.rWrap.add(PL.rat);
 const pop = x => Math.max(0.001, easeOutBack(clamp01(x)));
 const LDIR = new THREE.Vector3(30, 52, -18).normalize(), LU = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), LDIR).normalize(), LV = new THREE.Vector3().crossVectors(LDIR, LU).normalize();
 const SKY = new THREE.Color('#bfe0f0'), SKYHOT = new THREE.Color('#cfe6f2');
@@ -71,6 +77,16 @@ export function apply(s) {
   O.tweezer.visible = s.tweezer > 0.01; if (O.tweezer.visible) { const fx = Math.sin(a.rot), fz = Math.cos(a.rot); O.tweezer.position.set(a.x + fx * 0.05, a.y + 0.02 + (1 - smooth(s.tweezer)) * 0.45, a.z + fz * 0.05); O.tWorm.visible = !!s.tWorm; O.tWorm.children.forEach((c, k) => { c.position.x = Math.sin(tf * 8 + k) * 0.003 * k / 6; }); }
   // Axolotl
   poseAxo(O.axo, a);
+  // Abfrage-Bühne
+  PL.root.visible = !!s.poll;
+  if (s.poll) { const T0 = s.pollT, rise = easeOutBack(clamp01((T0 - 0.15) / 0.5)), pa = s.pollA || 0, pb = s.pollB || 0;
+    PL.tex.forEach((x, i) => { x.offset.set(tf * 0.04, tf * 0.03); });
+    PL.carton.userData.flaps.forEach((f, k) => { f.rotation.x = -(1.9 + 0.08 * Math.sin(tf * 2 + k)) * clamp01(T0 / 0.25); });
+    PL.gWrap.position.set(0, 0.02 + 0.165 * rise, 0.02); PL.gWrap.rotation.set(-1.38, 0, 0); PL.gWrap.scale.setScalar(1.6 * (1 + 0.1 * pa));
+    poseGecko(PL.gecko, { tf, headX: 1.25, headY: Math.sin(tf * 1.3) * 0.28 * clamp01(T0 - 0.8), headZ: Math.sin(tf * 0.9) * 0.08, blink: Math.max(0, Math.sin(tf * 1.7 + 1)) > 0.985 ? 1 : 0, armUp: 0.9 * rise });
+    PL.rWrap.scale.setScalar(1.5 * (1 + 0.1 * pb));
+    poseRat(PL.rat, { tf, headY: Math.sin(tf * 1.6) * 0.55, headX: Math.sin(tf * 2.3) * 0.08, headZ: Math.sin(tf * 1.1) * 0.1, rear: pb > 0.05 ? smooth(pb) : 0.25 * Math.max(0, Math.sin(tf * 0.8)) });
+  }
   // Thermometer
   O.thermBar.scale.y = 0.06 + (s.temp - 10) / 20 * 0.3;
   // Licht: Sonne folgt dem Ziel (Schattenkarte)
@@ -145,22 +161,18 @@ function drawRat(g, x, y, s, tf) {
   g.restore();
 }
 function drawPoll(g, s) {
-  const k = easeOutBack(clamp01(s.pollIn)), tf = s.tf, Tq = s.pollT;
-  const H = OUT_H, W2 = OUT_W / 2;
-  g.save(); g.fillStyle = '#ff9f43'; g.fillRect(-W2 * (1 - k), 0, W2, H); g.fillStyle = '#8fa8e8'; g.fillRect(W2 + W2 * (1 - k), 0, W2, H);
-  g.fillStyle = INK; g.fillRect(W2 - 6, 0, 12, H); g.restore();
-  const pa = s.pollA, pb = s.pollB;
-  drawGecko(g, W2 * 0.5 - W2 * (1 - k) + 10, 940, 1.0 * (1 + 0.08 * pa), tf);
-  drawRat(g, W2 * 1.5 + W2 * (1 - k) + 20, 930, 1.05 * (1 + 0.08 * pb), tf);
-  outlined(g, 'LEOPARD-', W2 * 0.5 - W2 * (1 - k), 1150, 66 * (1 + 0.1 * pa), '#ffffff', INK); outlined(g, 'GECKO', W2 * 0.5 - W2 * (1 - k), 1225, 66 * (1 + 0.1 * pa), '#ffffff', INK);
-  outlined(g, 'RATTE', W2 * 1.5 + W2 * (1 - k), 1170, 76 * (1 + 0.1 * pb), '#ffffff', INK);
-  const q = clamp01((Tq - 0.1) / 0.35), qs = 0.84 + 0.16 * easeOutBack(q);
-  g.save(); g.globalAlpha = q; outlined(g, 'Welches Tier', OUT_W / 2, 260, 96 * qs, '#ffffff', INK); outlined(g, 'als nächstes?', OUT_W / 2, 375, 96 * qs, '#ffc531', INK); g.restore();
-  const o = clamp01((Tq - 0.5) / 0.3); if (o > 0) { g.save(); g.globalAlpha = o; g.fillStyle = '#ffffff'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.arc(W2, 700, 78 * easeOutBack(o), 0, 7); g.fill(); g.stroke(); outlined(g, 'oder', W2, 700, 52, INK, '#ffffff'); g.restore(); }
-  if (s.pollC > 0) { const c = easeOutBack(s.pollC), x = OUT_W / 2, y = 1560; g.save(); g.translate(x, y); g.scale(c, c);
-    g.fillStyle = '#ffffff'; g.strokeStyle = INK; g.lineWidth = 12; g.beginPath(); g.roundRect(-380, -80, 760, 160, 50); g.fill(); g.stroke();
+  const tf = s.tf, Tq = s.pollT, pa = s.pollA, pb = s.pollB, W2 = OUT_W / 2, INK2 = INK;
+  const q = clamp01((Tq - 0.05) / 0.3), qs = 0.84 + 0.16 * easeOutBack(q);
+  g.save(); g.globalAlpha = q; outlined(g, 'Welches Tier', W2, 215, 100 * qs, '#ffffff', INK2); outlined(g, 'als nächstes?', W2, 335, 100 * qs, '#ffc531', INK2); g.restore();
+  const n = clamp01((Tq - 0.3) / 0.3), ns = 0.84 + 0.16 * easeOutBack(n);
+  g.save(); g.globalAlpha = n;
+  outlined(g, 'LEOPARD-', W2 * 0.5, 560, 70 * ns * (1 + 0.1 * pa), '#ffffff', INK2); outlined(g, 'GECKO', W2 * 0.5, 640, 70 * ns * (1 + 0.1 * pa), '#ffffff', INK2);
+  outlined(g, 'RATTE', W2 * 1.5, 600, 84 * ns * (1 + 0.1 * pb), '#ffffff', INK2); g.restore();
+  const o = clamp01((Tq - 0.6) / 0.3); if (o > 0) { g.save(); g.globalAlpha = o; g.fillStyle = '#ffffff'; g.strokeStyle = INK2; g.lineWidth = 12; g.beginPath(); g.arc(W2, 600, 66 * easeOutBack(o), 0, 7); g.fill(); g.stroke(); outlined(g, 'oder', W2, 600, 48, INK2, '#ffffff'); g.restore(); }
+  if (s.pollC > 0) { const c = easeOutBack(s.pollC), x = W2, y = 1620; g.save(); g.translate(x, y); g.scale(c, c);
+    g.fillStyle = '#ffffff'; g.strokeStyle = INK2; g.lineWidth = 12; g.beginPath(); g.roundRect(-380, -80, 760, 160, 50); g.fill(); g.stroke();
     g.beginPath(); g.moveTo(-60, 78); g.lineTo(-110, 150); g.lineTo(10, 78); g.closePath(); g.fill(); g.stroke(); g.fillStyle = '#ffffff'; g.fillRect(-58, 66, 66, 14);
-    g.font = '800 64px Poppins'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = INK; g.fillText('Schreib es mir!', 0, 2); g.restore(); }
+    g.font = '800 64px Poppins'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = INK2; g.fillText('Schreib es mir!', 0, 2); g.restore(); }
 }
 function redX(g, p, k, r0 = 140) { if (p[2] >= 1) return; const r = r0 * easeOutBack(k);
   g.save(); g.lineCap = 'round'; for (const [w, c] of [[44, INK], [26, '#ff4b4b']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(p[0] - r, p[1] - r); g.lineTo(p[0] + r, p[1] + r); g.moveTo(p[0] + r, p[1] - r); g.lineTo(p[0] - r, p[1] + r); g.stroke(); } g.restore(); }
