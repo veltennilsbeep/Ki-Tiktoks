@@ -32,7 +32,7 @@ def pfeil3(im,x0,y0,x1,y1,bend=80,w0=14,w1=30,head_w=88,head_l=78,col=(255,255,2
     for k in range(13):
         a=math.pi/2+math.pi*k/12; r=w0/2; ca,sa=math.cos(a),math.sin(a); cap.append(((x+(dx0*ca - dy0*sa)*r)*K,(y+(dy0*ca + dx0*sa)*r)*K))
     poly=left+[left[-1],hl2,(tx*K,ty*K),hr2,right[-1]]+right[::-1]+cap
-    o=11*K; d.line(poly+[poly[0]],fill=(18,16,24,255),width=int(2*o),joint='curve'); d.polygon(poly,fill=(18,16,24,255))
+    o=5.5*K; d.line(poly+[poly[0]],fill=(18,16,24,255),width=int(2*o),joint='curve'); d.polygon(poly,fill=(18,16,24,255))
     # Füllung mit leichtem Verlauf (oben hell, unten etwas grauer)
     mask=Image.new('L',big.size,0); ImageDraw.Draw(mask).polygon(poly,fill=255)
     ys=[p[1] for p in poly]; gy0,gy1=int(min(ys)),int(max(ys)); g=Image.new('RGBA',big.size,col+(255,)); dg=ImageDraw.Draw(g)
@@ -45,7 +45,7 @@ def pfeil3(im,x0,y0,x1,y1,bend=80,w0=14,w1=30,head_w=88,head_l=78,col=(255,255,2
 im=B.copy(); badge3(im,'TAG 1',205,655,R1,R2,rot=4); badge3(im,'TAG 14',1170,655,G1,G2,rot=-4)
 pfeil3(im,515,565,860,525,bend=70)
 
-im2=B.copy(); badge3(im2,'TAG 1',205,655,R1,R2,rot=4); badge3(im2,'TAG 14',1170,655,G1,G2,rot=-4)
+im2=B.copy(); badge3(im2,'TAG 1',185,672,R1,R2,rot=4,size=100); badge3(im2,'TAG 14',1190,672,G1,G2,rot=-4,size=100)
 pfeil3(im2,500,585,880,565,bend=95,w0=16,w1=34,head_w=96,head_l=84)
 save2(im2,'4d_final'); im2.convert('RGB').resize((1280,720),Image.LANCZOS).save('/tmp/claude-0/-home-claude/7bf0aaff-4c90-5437-9f90-675997689d5f/scratchpad/Thumbnail_final.png')
 print('ok')
