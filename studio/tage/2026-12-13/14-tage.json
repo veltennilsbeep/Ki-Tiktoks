@@ -109,5 +109,12 @@
     "folge": 8,
     "metricool_id": 465789531,
     "hinweis": "18:00 schon eingeplant (TikTok + YouTube, PENDING) – nichts zu tun"
+  },
+  "lauf_b": {
+    "zeit": "2026-12-13T09:37 Europe/Berlin",
+    "ergebnis": "Slot belegt",
+    "slot": "2026-12-14 10:00",
+    "metricool_id": 465811745,
+    "folge": "Tag 9 (Bart)"
   }
 }
