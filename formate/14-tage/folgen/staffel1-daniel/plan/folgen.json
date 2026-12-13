@@ -153,9 +153,11 @@
    "SCHLAF"
   ],
   "slot": "2026-12-15 10:00",
-  "metricool_id": null,
-  "status": "offen",
-  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+  "metricool_id": 465843005,
+  "status": "eingeplant",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "video": "videos/2026-12-15-14tage-daniel-folge11.mp4",
+  "musikabstand_db": 14.8
  },
  {
   "n": 12,
