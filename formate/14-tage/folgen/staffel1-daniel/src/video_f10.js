@@ -1,0 +1,103 @@
+// Folge 10 „Tag 10“ – Training (Gewinner Abstimmung 5): eine Liegestütze + Pause, Treppe mit Zwischenstopp, Arme dünner als Ladekabel,
+// Laufband vor dem PC (moderiert Discord weiter), Hanteln mit Level-up, Liegestütze 1/10/50, über Nacht Muskeln, Gurkenglas, Mama beeindruckt. Timing f10/plan/timeline.json
+import { initSerie, L, NACH9, MAMA, addMama } from './serie.js';
+import { buildKueche, KX, jar } from './kueche.js';
+const K = await initSerie(10);
+const { THREE, E, V, ease, clamp, person, prop, onHide, hideAll, place, proj, wpos, cam, CLEAN, S, Wt, since, head, PIL, roachAt, ROOMSTAND, shake, glitter, glint, counter, HUD, s, W, H, M, box, sphere, cyl, KOMM, Z } = K;
+const camK = K.camAt(KX);
+const KITCHEN = { skyTop: 0x4f96ee, skyHor: 0xd2eaff, fog: 0xdcecff, fogD: 0.0025, key: [0xfff0d8, 1.8, [0.3, 0.75, 0.8]], hemi: [0xfff6e8, 0xa89070, 1.1], fill: 0.35, rim: [0xffe6c0, 0.45], env: 0.7, clouds: true, stars: false, vig: 0.16, bloom: 0.1, exp: 0.92, sat: 1.12, con: 1.06 };
+const STAIRS = { ...KITCHEN, key: [0xfff0d8, 1.2, [-0.3, 0.8, 0.5]], hemi: [0xf4ecdc, 0x8a7a68, 1.0], exp: 0.95 };
+
+// ---------- Zustände ----------
+const HEUTE = { ...NACH9 };                  // Stand nach Folge 9
+const MUS = { ...HEUTE, muskel: 1 };         // Stand nach Tag 10 (Muskeln, Bauch noch da)
+// ---------- Welt ----------
+const KU = buildKueche(E);
+const dH = person(HEUTE), dM = person(MUS), mama = addMama(person(MAMA));
+// Treppenhaus (x = 700): Stufen nach −z, Wände, Geländer, Fenster, Lampe, Bild
+const TX = 700; const stair = new THREE.Group(); stair.position.set(TX, 0, 0); E.scene.add(stair);
+{ const wm = M({ color: 0xece4d4, roughness: 0.9 }), sm = M({ color: 0x9a6a4a, roughness: 0.6 }); stair.add(box(0.06, 5, 7, wm, -0.65, 2.5, -1.5), box(0.06, 5, 7, wm, 0.65, 2.5, -1.5)); stair.add(box(1.3, 0.06, 7, M({ color: 0xc8b8a0 }), 0, 4.2, -1.5));
+  for (let i = 0; i < 14; i++) stair.add(box(1.24, 0.18, 0.3, sm, 0, 0.09 + i * 0.18, 1.0 - i * 0.28, 0.01)); stair.add(box(1.24, 0.06, 2.5, M({ color: 0xc8b8a0 }), 0, 0.03, 2.2)); stair.add(box(1.24, 0.06, 2.0, M({ color: 0xc8b8a0 }), 0, 2.55, -3.8));
+  const rail = cyl(0.025, 0.025, 4.3, M({ color: 0x5a3a2a, roughness: 0.4 }), 0.5, 2.1, -0.95, 8); rail.rotation.x = Math.atan2(2.52, 3.92) + Math.PI / 2; stair.add(rail);
+  for (let i = 0; i < 8; i++) stair.add(cyl(0.012, 0.012, 0.9, M({ color: 0x5a3a2a }), 0.5, 0.6 + i * 0.32, 0.9 - i * 0.5, 6));
+  const pic = box(0.04, 0.5, 0.7, M({ color: 0x3a2a1a }), -0.6, 1.9, -0.2); stair.add(pic); stair.add(box(0.02, 0.42, 0.62, M({ color: 0x6aa0d8 }), -0.58, 1.9, -0.2));
+  stair.add(box(0.02, 0.9, 0.7, new THREE.MeshStandardMaterial({ color: 0xcfe9ff, emissive: 0xcfe9ff, emissiveIntensity: 0.8 }), -0.62, 3.2, -2.4)); const lp = new THREE.PointLight(0xfff0d8, 2.0, 6, 1.4); lp.position.set(0, 3.6, -0.6); stair.add(lp); }
+// Requisiten
+const mill = new THREE.Group(); Z.root.add(mill); { const bm = M({ color: 0x1a1a1e, roughness: 0.4 }); mill.add(box(0.7, 0.16, 1.6, bm, 0, 0.08, 0, 0.03)); const belt = box(0.55, 0.01, 1.4, M({ color: 0x2a2a2e, roughness: 0.9 }), 0, 0.165, 0); mill.add(belt); mill.userData.belt = belt; for (const sx of [-1, 1]) mill.add(cyl(0.02, 0.02, 1.0, M({ color: 0xc8ccd2, metalness: 0.8, roughness: 0.3 }), sx * 0.3, 0.6, -0.65, 8)); mill.add(box(0.65, 0.2, 0.08, bm, 0, 1.1, -0.68, 0.02)); mill.add(box(0.3, 0.1, 0.01, new THREE.MeshStandardMaterial({ color: 0x3ad06a, emissive: 0x3ad06a, emissiveIntensity: 0.8 }), 0, 1.12, -0.638)); }
+mill.position.set(1.2, 0, -0.75); mill.visible = false;
+const dumbbell = () => { const g = new THREE.Group(); const im = M({ color: 0x2a2a30, roughness: 0.4, metalness: 0.5 }); const bar = cyl(0.012, 0.012, 0.24, M({ color: 0xc8ccd2, metalness: 0.9, roughness: 0.25 }), 0, 0, 0, 8); bar.rotation.z = Math.PI / 2; g.add(bar); for (const sx of [-1, 1]) { const w = cyl(0.055, 0.055, 0.05, im, sx * 0.1, 0, 0, 16); w.rotation.z = Math.PI / 2; g.add(w); } return g; };
+const db1 = prop(dumbbell()), db2 = prop(dumbbell());
+const cable = prop(new THREE.Group()); { const c = cyl(0.006, 0.006, 0.55, M({ color: 0x111111, roughness: 0.5 }), 0, 0, 0, 6); cable.add(c); cable.add(box(0.03, 0.05, 0.015, M({ color: 0xf4f4f0 }), 0, -0.29, 0)); }
+const gj = prop(jar()); const lidP = gj.userData.lid;
+onHide.push(() => { mill.visible = false; Z.A.chair.visible = true; lidP.position.set(0, 0.175, 0); lidP.rotation.set(0, 0, 0); });
+// Pose-Helfer
+function pushup(d, phase) { d.rotation.x = 1.32 + 0.08 * Math.sin(phase); d.position.y += 0.05 + 0.05 * Math.sin(phase); d.userData.arms.forEach((a, i) => { a.rotation.set(-1.32 - 0.25 * Math.sin(phase), 0, (i ? -1 : 1) * 0.25); d.userData.elbows[i].rotation.set(0.3 + 0.3 * Math.sin(phase), 0, 0); }); d.updateMatrixWorld(true); }
+function flex(d) { d.userData.arms.forEach((a, i) => { a.rotation.set(-1.45, 0, (i ? -1 : 1) * 0.75); d.userData.elbows[i].rotation.set(-1.7, 0, 0); }); d.updateMatrixWorld(true); }
+function curl(d, ph) { d.userData.arms.forEach((a, i) => { a.rotation.set(-0.15, 0, (i ? -1 : 1) * 0.25); d.userData.elbows[i].rotation.set(-0.4 - 1.5 * (0.5 + 0.5 * Math.sin(ph + i * Math.PI)), 0, 0); }); d.updateMatrixWorld(true); }
+function lvlUp(x, t, t0, n) { const k = since(t, t0, 0.15); if (k <= 0) return; x.save(); x.scale(s, s); x.globalAlpha = Math.min(1, k * 3); x.translate(540, 470 - 30 * ((t - t0) % 0.5)); x.font = 'bold 72px Poppins'; x.textAlign = 'center'; x.lineWidth = 14; x.strokeStyle = '#111'; x.strokeText(`LEVEL ${n} ⬆`, 0, 0); x.fillStyle = HUD.COL.gelb; x.fillText(`LEVEL ${n} ⬆`, 0, 0); x.font = 'bold 40px Poppins'; x.strokeText('+1 STÄRKE', 0, 56); x.fillStyle = HUD.COL.gruen; x.fillText('+1 STÄRKE', 0, 56); x.restore(); }
+// Abstimmung: FÜHRERSCHEIN (Schlüssel) vs SCHLAF (Kissen)
+const key = new THREE.Group(); key.add(box(0.05, 0.07, 0.015, M({ color: 0x1a1a1e, roughness: 0.4 }), 0, 0, 0, 0.01)); key.add(box(0.012, 0.07, 0.006, M({ color: 0xc8ccd2, metalness: 0.9, roughness: 0.25 }), 0, 0.065, 0)); key.position.set(0, -0.06, 0.04);
+const pillow = new THREE.Group(); pillow.add(box(0.22, 0.06, 0.15, M({ color: 0xf4f4f0, roughness: 0.9 }), 0, 0, 0, 0.03)); pillow.position.set(0, -0.08, 0.06);
+const VS = K.voteSet(MUS, key, pillow, ['#2a6ad0', '#6a3ad0']);
+
+// ---------- Shots ----------
+const SH = K.hook(5);
+const tag10 = K.tagN('TAG 10', S(5));
+SH[5] = [(k, t) => { hideAll(); CLEAN(); roachAt(PIL, Math.PI * 0.9); const d = place(dH, ROOMSTAND, -0.1, { present: true }, 'smug', t); return { c: cam([0.3, 1.25, 2.9], [0.2, 1.2, 2.6], [0.12, 1.0, 0.3], [0.12, 1.0, 0.3], k, 50, 5), mode: L.DAYROOM, draw: x => { tag10(t)(x); HUD.arrowLabel(x, s, 'OUTFIT ✓', proj(wpos(d.userData.torso, [0, 0.25, 0.2])), [760, 520], since(t, Wt('outfit'), 0.25)); } }; },
+  (k, t) => { hideAll(); CLEAN(); roachAt(PIL, Math.PI * 0.9); const d = place(dH, ROOMSTAND, 0.05, {}, 'grin', t); glitter(d, t, 0.06); const h = head(d, 0.1); return { c: cam([h.x + 0.1, h.y + 0.02, h.z + 1.0], [h.x + 0.08, h.y + 0.02, h.z + 0.88], [h.x, h.y, h.z], [h.x, h.y, h.z], k, 42, 2), mode: L.DAYROOM, draw: x => { tag10(t)(x); HUD.arrowLabel(x, s, 'BART ✓', proj(wpos(d.userData.head, [0.09, 0.05, 0.12])), [760, 1480], since(t, Wt('bart'), 0.25)); } }; }];
+const KO = t => KOMM(t, S(6) + 0.2, 'gym.lena', 'TRAINING!!! der schnauft schon beim scrollen 😭', '2.411', '· Folge 9');
+SH[6] = [(k, t) => { hideAll(); CLEAN(); roachAt(PIL, Math.PI * 0.9); place(dH, [-0.3, 0, -0.2], 0.5, {}, 'neutral', t); return { c: cam([0.55, 1.75, 1.9], [0.5, 1.78, 1.82], [-0.55, 0.8, -1.0], [-0.55, 0.8, -1.0], k, 64, 6), mode: L.DAYROOM, draw: KO(t) }; }];
+SH[7] = [(k, t) => { hideAll(); CLEAN(); roachAt(PIL, Math.PI * 0.9); place(dH, [-0.3, 0, -0.2], 0.5, {}, 'shock', t); return { c: cam([0.5, 1.78, 1.82], [0.45, 1.8, 1.75], [-0.55, 0.8, -1.0], [-0.55, 0.8, -1.0], k, 64, 6), mode: L.DAYROOM, draw: KO(t) }; }];
+SH[8] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, ROOMSTAND, -0.15, { present: true }, 'smug', t); const h = head(d); return { c: cam([h.x + 0.2, h.y - 0.1, h.z + 1.6], [h.x + 0.15, h.y - 0.1, h.z + 1.45], [h.x, h.y - 0.25, h.z], [h.x, h.y - 0.25, h.z], k, 46, 3), mode: L.DAYROOM }; }];
+SH[9] = [(k, t) => { hideAll(); CLEAN(); place(dH, ROOMSTAND, 0.0, {}, 'neutral', t); return { c: cam([0.25, 1.0, 3.0], [0.2, 1.0, 2.7], [0.15, 0.85, 0.35], [0.15, 0.85, 0.35], k, 50, 5), mode: L.DAYROOM }; }];
+// 10 Nach einer Liegestütze braucht er eine Pause.
+SH[10] = [(k, t) => { hideAll(); CLEAN(); const down = since(t, Wt('pause') - 0.2, 0.3) > 0; const d = place(dH, [0.1, 0, -0.3], Math.PI / 2, {}, down ? 'angst' : 'shock', t); if (down) { d.rotation.x = Math.PI / 2 - 0.02; d.position.y = 0.2; d.userData.arms.forEach(a => a.rotation.set(-2.8, 0, 0)); d.updateMatrixWorld(true); } else pushup(d, t * 6);
+  return { c: cam([0.9, 0.7, 1.4], [0.85, 0.68, 1.25], [0.6, 0.3, -0.3], [0.6, 0.3, -0.3], k, 52, 4), mode: L.DAYROOM, draw: x => { counter(x, 'LIEGESTÜTZE', '1', since(t, S(10) + 0.2, 0.2), 470); if (down) HUD.arrowLabel(x, s, 'PAUSE', proj(head(d, 0.1)), [760, 1450], 1); } }; }];
+// 11 Treppe mit Zwischenstopp
+SH[11] = [(k, t) => { hideAll(); const i = 5; const d = place(dH, [TX, 0.18 * i, 1.0 - i * 0.28], Math.PI, { lean: 0.6 }, 'angst', t); d.userData.arms[0].rotation.set(-0.3, 0, 0.9); d.updateMatrixWorld(true); const h = head(d, 0.1);
+  return { c: cam([TX + 0.25, 0.7, 2.6], [TX + 0.22, 0.75, 2.4], [TX, h.y - 0.2, h.z], [TX, h.y - 0.2, h.z], k, 52, 4), mode: STAIRS, draw: x => HUD.arrowLabel(x, s, 'ZWISCHENSTOPP', proj(head(d, 0.4)), [540, 480], since(t, Wt('zwischenstopp'), 0.25)) }; }];
+// 12 Arme dünner als sein Ladekabel
+SH[12] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, ROOMSTAND, 0.0, {}, 'neutral', t); d.userData.arms[0].rotation.set(-0.2, 0, 1.2); d.userData.elbows[0].rotation.set(0, 0, 0); d.updateMatrixWorld(true); const ap = wpos(d.userData.elbows[0], [0, 0.05, 0]); E.scene.add(cable); cable.position.copy(ap).add(V(0, -0.02, 0.12)); cable.rotation.set(0, 0, 1.2 + Math.PI / 2 - 0.37);
+  return { c: cam([ap.x + 0.1, ap.y + 0.1, ap.z + 0.85], [ap.x + 0.08, ap.y + 0.08, ap.z + 0.7], [ap.x, ap.y, ap.z], [ap.x, ap.y, ap.z], k, 44, 2), mode: L.DAYROOM, draw: x => { HUD.arrowLabel(x, s, 'ARM', proj(ap), [300, 520], since(t, Wt('arme'), 0.25)); HUD.arrowLabel(x, s, 'LADEKABEL', proj(cable.position.clone().add(V(0.1, -0.05, 0))), [760, 1480], since(t, Wt('ladekabel'), 0.25)); } }; }];
+// 13 Verbesserung Nummer eins: / 14 Ein Laufband. / 15 direkt vor den PC / 16 läuft und moderiert Discord
+const MILLP = [1.2, 0.17, -0.75];
+const onMill = (d, t, run = true) => { Z.A.chair.visible = false; mill.visible = true; place(d, MILLP, Math.PI, run ? { walk: t * 9, amp: 0.5 } : {}, 'smug', t); mill.userData.belt.material.map; return d; };
+SH[13] = [(k, t) => { hideAll(); CLEAN(); place(dH, [0.2, 0, 0.3], -0.6, {}, 'smug', t); Z.A.chair.visible = false; mill.visible = true; return { c: cam([-0.6, 1.5, 1.8], [-0.5, 1.48, 1.65], [1.0, 0.8, -0.8], [1.0, 0.8, -0.8], k, 54, 5), mode: L.DAYROOM }; }];
+SH[14] = [(k, t) => { hideAll(); CLEAN(); Z.A.chair.visible = false; mill.visible = true; const mp = wpos(mill, [0, 0.4, 0]); return { c: cam([mp.x - 0.9, 1.3, mp.z + 1.4], [mp.x - 0.75, 1.25, mp.z + 1.2], [mp.x, 0.5, mp.z], [mp.x, 0.5, mp.z], k, 50, 4), mode: L.DAYROOM, draw: x => HUD.arrowLabel(x, s, 'LAUFBAND', proj(mp), [300, 520], since(t, S(14) + 0.1, 0.25)) }; }];
+SH[15] = [(k, t) => { hideAll(); CLEAN(); const d = onMill(dH, t, false); return { c: cam([2.0, 1.6, 0.2], [1.95, 1.58, 0.05], [1.2, 1.1, -1.3], [1.2, 1.1, -1.3], k, 54, 4), mode: L.DAYROOM, draw: x => HUD.arrowLabel(x, s, 'VOR DEM PC', proj(V(1.2, 1.12, -1.82)), [760, 520], since(t, Wt('pc'), 0.25)) }; }];
+SH[16] = [(k, t) => { hideAll(); CLEAN(); const d = onMill(dH, t, true); d.userData.setMouthOpen(0.4 + 0.3 * Math.sin(t * 14)); return { c: cam([2.0, 1.55, -0.1], [1.95, 1.53, -0.25], [1.2, 1.2, -1.2], [1.2, 1.2, -1.2], k, 50, 4), mode: L.DAYROOM, draw: x => HUD.chatCard ? HUD.arrowLabel(x, s, 'MODERIERT 🎧', proj(head(d, 0.3)), [300, 480], since(t, Wt('moderiert'), 0.25)) : null }; }];
+// 17 Verbesserung Nummer zwei: / 18 Hanteln. / 19 Level-up bei jeder Wiederholung
+SH[17] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, ROOMSTAND, 0.1, { hold: true }, 'smug', t); d.userData.hands[0].add(db1); db1.position.set(0, -0.06, 0.04); db1.rotation.set(0, Math.PI / 2, 0); return { c: cam([0.4, 1.3, 2.6], [0.35, 1.28, 2.4], [0.15, 1.0, 0.35], [0.15, 1.0, 0.35], k, 50, 4), mode: L.DAYROOM }; }];
+SH[18] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, ROOMSTAND, 0.0, {}, 'smug', t); curl(d, t * 5); [db1, db2].forEach((b, i) => { d.userData.hands[i].add(b); b.position.set(0, -0.06, 0.03); b.rotation.set(0, Math.PI / 2, 0); }); const h = head(d, -0.15); return { c: cam([h.x + 0.2, h.y, h.z + 1.6], [h.x + 0.15, h.y, h.z + 1.4], [h.x, h.y - 0.15, h.z], [h.x, h.y - 0.15, h.z], k, 48, 3), mode: L.DAYROOM, draw: x => HUD.arrowLabel(x, s, 'HANTELN', proj(wpos(db1)), [300, 520], since(t, S(18) + 0.05, 0.25)) }; }];
+SH[19] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, ROOMSTAND, 0.0, {}, 'grin', t); curl(d, t * 7); [db1, db2].forEach((b, i) => { d.userData.hands[i].add(b); b.position.set(0, -0.06, 0.03); b.rotation.set(0, Math.PI / 2, 0); }); const h = head(d, 0.0); const n = 2 + Math.floor((t - S(19)) * 2.2);
+  return { c: cam([h.x - 0.15, h.y - 0.05, h.z + 1.3], [h.x - 0.12, h.y - 0.05, h.z + 1.15], [h.x, h.y - 0.2, h.z], [h.x, h.y - 0.2, h.z], k, 48, 3), mode: L.DAYROOM, draw: x => lvlUp(x, t, S(19) + 0.2, n) }; }];
+// 20 Verbesserung Nummer drei: / 21 Liegestütze. / 22–24 eine, zehn, fünfzig
+const pushShot = (n, t0id) => (k, t) => { hideAll(); CLEAN(); const d = place(dH, [0.1, 0, -0.3], Math.PI / 2, {}, n > 10 ? 'angst' : 'shock', t); pushup(d, t * (6 + n / 6)); const sk = n >= 50 ? shake(t, t - 0.05, 0.015) : V(0, 0, 0); const c = cam([0.9, 0.7, 1.4], [0.85, 0.68, 1.25], [0.6, 0.3, -0.3], [0.6, 0.3, -0.3], k, 52, 4); c.pos.add(sk);
+  return { c, mode: L.DAYROOM, draw: x => counter(x, 'LIEGESTÜTZE', String(Math.min(n, Math.max(1, Math.floor(n * clamp((t - S(t0id)) / 0.6))))), 1, 470) }; };
+SH[20] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, [0.1, 0, -0.3], Math.PI / 2, {}, 'smug', t); return { c: cam([0.4, 1.4, 2.4], [0.35, 1.38, 2.2], [0.3, 0.7, -0.3], [0.3, 0.7, -0.3], k, 50, 4), mode: L.DAYROOM }; }];
+SH[21] = [(k, t) => { hideAll(); CLEAN(); const d = place(dH, [0.1, 0, -0.3], Math.PI / 2, {}, 'neutral', t); pushup(d, 0); return { c: cam([0.9, 0.7, 1.4], [0.85, 0.68, 1.25], [0.6, 0.3, -0.3], [0.6, 0.3, -0.3], k, 52, 4), mode: L.DAYROOM }; }];
+SH[22] = [pushShot(1, 22)]; SH[23] = [pushShot(10, 23)]; SH[24] = [pushShot(50, 24)];
+// 25 Über Nacht passiert es: / 26 Daniel hat Muskeln.
+SH[25] = [(k, t) => { hideAll(); CLEAN('nacht'); place(dH, [-1.25, 0.5, -0.3], 0, {}, 'neutral', t); dH.rotation.set(-Math.PI / 2, 0, 0); dH.position.set(-1.35, 0.62, -0.9); dH.updateMatrixWorld(true); return { c: cam([0.4, 1.6, 1.4], [0.3, 1.55, 1.2], [-1.3, 0.6, -0.6], [-1.3, 0.6, -0.6], k, 52, 4), mode: L.EVENING, draw: x => { x.save(); x.scale(s, s); x.font = 'bold 60px Poppins'; x.textAlign = 'center'; x.fillStyle = 'rgba(255,255,255,0.8)'; x.fillText('z Z z', 540 + 30 * Math.sin(t * 3), 560 - 20 * ((t * 1.5) % 1)); x.restore(); } }; }];
+SH[26] = [(k, t) => { hideAll(); CLEAN(); const d = place(dM, ROOMSTAND, 0.0, {}, 'grin', t); flex(d); glitter(d, t, -0.25); const h = head(d, -0.2); return { c: cam([h.x + 0.1, h.y + 0.05, h.z + 1.55], [h.x + 0.08, h.y + 0.05, h.z + 1.35], [h.x, h.y, h.z], [h.x, h.y, h.z], k, 50, 3), mode: L.DAYROOM, draw: x => HUD.arrowLabel(x, s, 'MUSKELN ✓', proj(wpos(d.userData.arms[0], [0, -0.12, 0])), [760, 480], since(t, Wt('muskeln'), 0.25)) }; }];
+// 27 Das Ergebnis: / 28 Gurkenglas mit einer Hand / 29 Mama ist beeindruckt.
+const KP = [KX + 0.4, 0, -1.0];
+SH[27] = [(k, t) => { hideAll(); const d = place(dM, KP, Math.PI * (1 - ease(k * 1.4)), {}, 'smug', t); const h = head(d, 0.0); return { c: cam([h.x + 0.2, h.y - 0.1, h.z + 1.9], [h.x + 0.15, h.y - 0.08, h.z + 1.6], [h.x, h.y - 0.3, h.z], [h.x, h.y - 0.25, h.z], k, 48, 4), mode: KITCHEN }; }];
+SH[28] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.0, { hold: true }, 'smug', t); d.userData.hands[0].add(gj); gj.position.set(0, -0.12, 0.05); gj.scale.setScalar(1.3); const op = clamp((t - Wt('hand') + 0.1) / 0.35); lidP.position.set(0.1 * op, 0.175 + 0.25 * Math.sin(op * Math.PI) * 0.6 + 0.05 * op, 0); lidP.rotation.set(op * 6, 0, op * 3);
+  const jp = wpos(gj, [0, 0.1, 0]); return { c: cam([jp.x - 0.1, jp.y + 0.15, jp.z + 0.95], [jp.x - 0.08, jp.y + 0.12, jp.z + 0.8], [jp.x, jp.y + 0.05, jp.z], [jp.x, jp.y + 0.05, jp.z], k, 46, 3), mode: KITCHEN, draw: x => HUD.arrowLabel(x, s, 'EINE HAND', proj(jp), [760, 520], since(t, Wt('gurkenglas'), 0.25)) }; }];
+SH[29] = [(k, t) => { hideAll(); place(dM, KP, 0.5, { hold: true }, 'grin', t); const m = place(mama, [KX + 1.2, 0, -0.6], -1.0, {}, since(t, S(29) + 0.1, 0.1) > 0 ? 'shock' : 'neutral', t); const h = head(m, 0.1);
+  return { c: camK([0.1, 1.5, 1.4], [0.15, 1.48, 1.25], [0.9, 1.3, -0.8], [0.9, 1.3, -0.8], k, 52, 4), mode: KITCHEN, draw: x => HUD.arrowLabel(x, s, 'MAMA 😮', proj(head(m, 0.4)), [760, 480], since(t, Wt('mama'), 0.25)) }; }];
+// 30 Aber dann: / 31 Die Muskeln sind da. / 32 Der Bauch leider auch noch.
+SH[30] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.0, {}, 'neutral', t); const h = head(d, 0.15); return { c: cam([h.x, h.y, h.z + 1.25], [h.x, h.y, h.z + 1.05], [h.x, h.y - 0.05, h.z], [h.x, h.y - 0.05, h.z], k, 42, 3), mode: KITCHEN }; }];
+SH[31] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.0, {}, 'smug', t); flex(d); const h = head(d, -0.2); return { c: cam([h.x + 0.1, h.y, h.z + 1.4], [h.x + 0.08, h.y, h.z + 1.25], [h.x, h.y, h.z], [h.x, h.y, h.z], k, 50, 3), mode: KITCHEN, draw: x => HUD.arrowLabel(x, s, 'MUSKELN ✓', proj(wpos(d.userData.arms[1], [0, -0.12, 0])), [300, 480], since(t, S(31), 0.25)) }; }];
+SH[32] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.0, {}, 'angst', t); flex(d); const bp = wpos(d.userData.torso, [0, 0.08, 0.32]); return { c: cam([bp.x + 0.15, bp.y + 0.15, bp.z + 1.0], [bp.x + 0.12, bp.y + 0.12, bp.z + 0.85], [bp.x, bp.y + 0.05, bp.z], [bp.x, bp.y + 0.05, bp.z], k, 46, 3), mode: KITCHEN, draw: x => HUD.arrowLabel(x, s, 'BAUCH 😬', proj(bp), [760, 1480], since(t, Wt('bauch'), 0.25)) }; }];
+// 33–35 Stand nach Tag 10 – Regler 58 → 66
+const meter = t => x => HUD.chadMeter(x, s, 58, 66, clamp((t - S(33)) / 2.6), { y: 300, titel: 'STAND NACH TAG 10' });
+SH[33] = [(k, t) => { hideAll(); place(dM, KP, 0.05, { present: true }, 'grin', t); return { c: camK([0.45, 1.3, 1.9], [0.45, 1.28, 1.75], [0.4, 1.05, -1.0], [0.4, 1.05, -1.0], k, 54, 5), mode: KITCHEN, draw: meter(t) }; }];
+SH[34] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.05, {}, 'grin', t); flex(d); glitter(d, t, -0.25); const h = head(d, 0.0); return { c: cam([h.x + 0.15, h.y - 0.1, h.z + 1.9], [h.x + 0.12, h.y - 0.1, h.z + 1.7], [h.x, h.y - 0.15, h.z], [h.x, h.y - 0.15, h.z], k, 48, 3), mode: KITCHEN, draw: meter(t) }; }];
+SH[35] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.05, {}, 'smug', t); const h = head(d, 0.0); return { c: cam([h.x + 0.05, h.y - 0.25, h.z + 1.3], [h.x + 0.04, h.y - 0.25, h.z + 1.15], [h.x, h.y - 0.35, h.z], [h.x, h.y - 0.35, h.z], k, 44, 3), mode: KITCHEN, draw: x => { meter(t)(x); HUD.arrowLabel(x, s, 'NOCH NICHT', proj(wpos(d.userData.torso, [0, 0.05, 0.35])), [760, 1480], since(t, Wt('rest'), 0.25)); } }; }];
+SH[36] = [(k, t) => { hideAll(); const d = place(dM, KP, 0.0, {}, 'grin', t); const h = head(d); return { c: cam([h.x, h.y - 0.05, h.z + 1.9], [h.x, h.y - 0.02, h.z + 1.15], [h.x, h.y - 0.12, h.z], [h.x, h.y - 0.05, h.z], k, 42, 3), mode: KITCHEN }; }];
+Object.assign(SH, K.voteShots(VS, [{ wort: 'FÜHRERSCHEIN', zeile: 'Lea kommt mit dem Zug.' }, { wort: 'SCHLAF', zeile: 'Augenringe wie eine Sonnenbrille.' }], 37, 38));
+
+K.finish(SH, { KEY: { outfit: 'gruen', sitzt: 'gruen', bart: 'gruen', rückenhaare: 'gruen', weg: 'gruen', training: 'gelb', fitness: 'rot', liegestütze: 'blau', pause: 'rot', treppe: 'rot', zwischenstopp: 'rot', arme: 'rot', ladekabel: 'rot', laufband: 'blau', pc: 'blau', moderiert: 'lila', discord: 'lila', hanteln: 'blau', levelt: 'gelb', eine: 'gelb', '10': 'gelb', '50': 'gelb', nacht: 'lila', muskeln: 'gruen', gurkenglas: 'gruen', hand: 'gruen', mama: 'pink', beeindruckt: 'gruen', bauch: 'rot', stark: 'gruen', führerschein: 'gelb', schlaf: 'gelb', '5': 'gelb' },
+  CAPY: { 6: 0.8, 7: 0.8, 10: 0.7, 22: 0.7, 23: 0.7, 24: 0.7, 33: 0.68, 34: 0.68, 35: 0.68, 37: 0.62, 38: 0.62 } });

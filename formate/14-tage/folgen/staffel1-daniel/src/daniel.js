@@ -213,16 +213,16 @@ function build(root, st) {
   head.position.set(0, 0.67, 0.03 + st.buckel * 0.06); head.scale.setScalar(1.14);
   buildHead(root, st, skin);
   // --- Arme ---
-  const sleeveM = U.shirtMat; const chub = 1 + st.bauch * 0.18;
+  const sleeveM = U.shirtMat; const mus = st.muskel ?? 0; const chub = 1 + st.bauch * 0.18 + mus * 0.5; const chubF = 1 + st.bauch * 0.18 + mus * 0.35; // muskel (ab F10): dickere Oberarme/Schultern
   for (const [i, s] of [[0, 1], [1, -1]]) {
-    const a = arms[i]; a.position.set(s * 0.215, 0.5, -0.005 + st.buckel * 0.02); a.userData.side = s;
+    const a = arms[i]; a.position.set(s * (0.215 + mus * 0.025), 0.5, -0.005 + st.buckel * 0.02); a.userData.side = s;
     const ua = capsule(0.052 * chub, 0.25, skin); a.add(ua);
     if (!naked) { const sl = new THREE.Mesh(new THREE.CylinderGeometry(0.061 * chub, 0.058 * chub, 0.14, 20, 1, true), st.oberteil === 'hemd' ? sleeveM : sleeveM); sl.material.side = THREE.DoubleSide; sl.position.y = -0.04; sl.castShadow = true; a.add(sl);
       if (st.oberteil === 'hemd') { const lg = capsule(0.054 * chub, 0.25, sleeveM); a.add(lg); } }
     const sh = ball(0.06 * chub, naked ? skin : sleeveM, 0, -0.005, 0, 1, 0.85, 1); a.add(sh);
     elbows[i].position.y = -0.27;
-    const fa = capsule(0.044 * chub, 0.22, st.oberteil === 'hemd' ? sleeveM : skin); elbows[i].add(fa);
-    if (st.oberteil === 'hemd') { const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.05 * chub, 0.05 * chub, 0.04, 16), std({ color: 0xf4f7fb })); cuff.position.y = -0.22; elbows[i].add(cuff); }
+    const fa = capsule(0.044 * chubF, 0.22, st.oberteil === 'hemd' ? sleeveM : skin); elbows[i].add(fa);
+    if (st.oberteil === 'hemd') { const cuff = new THREE.Mesh(new THREE.CylinderGeometry(0.05 * chubF, 0.05 * chubF, 0.04, 16), std({ color: 0xf4f7fb })); cuff.position.y = -0.22; elbows[i].add(cuff); }
     hands[i].position.y = -0.25; buildHand(hands[i], s, skin, st);
   }
   // --- Beine ---

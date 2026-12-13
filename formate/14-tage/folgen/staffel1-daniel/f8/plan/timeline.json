@@ -1,0 +1,1237 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.966,
+"end": 3.914,
+"words": [
+{
+"w": "Er",
+"start": 0.966,
+"end": 1.152
+},
+{
+"w": "stinkt,",
+"start": 1.152,
+"end": 1.627
+},
+{
+"w": "er",
+"start": 1.627,
+"end": 1.805
+},
+{
+"w": "hat",
+"start": 1.805,
+"end": 2.002
+},
+{
+"w": "Fliegen,",
+"start": 2.002,
+"end": 2.618
+},
+{
+"w": "und",
+"start": 2.618,
+"end": 2.871
+},
+{
+"w": "er",
+"start": 2.871,
+"end": 3.068
+},
+{
+"w": "hat",
+"start": 3.068,
+"end": 3.246
+},
+{
+"w": "ein",
+"start": 3.246,
+"end": 3.425
+},
+{
+"w": "Problem:",
+"start": 3.425,
+"end": 3.914
+}
+]
+},
+{
+"text": "In sieben Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.985,
+"end": 6.318,
+"words": [
+{
+"w": "In",
+"start": 3.985,
+"end": 4.184
+},
+{
+"w": "sieben",
+"start": 4.184,
+"end": 4.472
+},
+{
+"w": "Tagen",
+"start": 4.472,
+"end": 4.834
+},
+{
+"w": "kommt",
+"start": 4.834,
+"end": 5.015
+},
+{
+"w": "seine",
+"start": 5.015,
+"end": 5.339
+},
+{
+"w": "Discord-Freundin",
+"start": 5.339,
+"end": 6.044
+},
+{
+"w": "Lea.",
+"start": 6.044,
+"end": 6.318
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.415,
+"end": 8.081,
+"words": [
+{
+"w": "Sie",
+"start": 6.415,
+"end": 6.573
+},
+{
+"w": "weiß",
+"start": 6.573,
+"end": 6.792
+},
+{
+"w": "nicht,",
+"start": 6.792,
+"end": 6.998
+},
+{
+"w": "wie",
+"start": 6.998,
+"end": 7.139
+},
+{
+"w": "er",
+"start": 7.139,
+"end": 7.286
+},
+{
+"w": "wirklich",
+"start": 7.286,
+"end": 7.633
+},
+{
+"w": "aussieht.",
+"start": 7.633,
+"end": 8.081
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.136,
+"end": 9.396,
+"words": [
+{
+"w": "Und",
+"start": 8.136,
+"end": 8.333
+},
+{
+"w": "ihr",
+"start": 8.333,
+"end": 8.6
+},
+{
+"w": "müsst",
+"start": 8.6,
+"end": 8.797
+},
+{
+"w": "ihm",
+"start": 8.797,
+"end": 8.976
+},
+{
+"w": "helfen.",
+"start": 8.976,
+"end": 9.396
+}
+]
+},
+{
+"text": "Inzwischen sitzen die Haare, die Haut ist glatt, und die Brille ist neu.",
+"start": 9.498,
+"end": 13.099,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.498,
+"end": 10.016
+},
+{
+"w": "sitzen",
+"start": 10.016,
+"end": 10.345
+},
+{
+"w": "die",
+"start": 10.345,
+"end": 10.501
+},
+{
+"w": "Haare,",
+"start": 10.501,
+"end": 10.979
+},
+{
+"w": "die",
+"start": 10.979,
+"end": 11.134
+},
+{
+"w": "Haut",
+"start": 11.134,
+"end": 11.382
+},
+{
+"w": "ist",
+"start": 11.382,
+"end": 11.556
+},
+{
+"w": "glatt,",
+"start": 11.556,
+"end": 11.934
+},
+{
+"w": "und",
+"start": 11.934,
+"end": 12.127
+},
+{
+"w": "die",
+"start": 12.127,
+"end": 12.301
+},
+{
+"w": "Brille",
+"start": 12.301,
+"end": 12.649
+},
+{
+"w": "ist",
+"start": 12.649,
+"end": 12.823
+},
+{
+"w": "neu.",
+"start": 12.823,
+"end": 13.099
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 13.154,
+"end": 14.038,
+"words": [
+{
+"w": "Ihr",
+"start": 13.154,
+"end": 13.314
+},
+{
+"w": "habt",
+"start": 13.314,
+"end": 13.477
+},
+{
+"w": "kommentiert:",
+"start": 13.477,
+"end": 14.038
+}
+]
+},
+{
+"text": "Outfit.",
+"start": 14.167,
+"end": 14.628,
+"words": [
+{
+"w": "Outfit.",
+"start": 14.167,
+"end": 14.628
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 14.74,
+"end": 15.349,
+"words": [
+{
+"w": "Also",
+"start": 14.74,
+"end": 15.075
+},
+{
+"w": "gut.",
+"start": 15.075,
+"end": 15.349
+}
+]
+},
+{
+"text": "Sein Outfit hat folgende Probleme:",
+"start": 15.451,
+"end": 17.065,
+"words": [
+{
+"w": "Sein",
+"start": 15.451,
+"end": 15.635
+},
+{
+"w": "Outfit",
+"start": 15.635,
+"end": 15.981
+},
+{
+"w": "hat",
+"start": 15.981,
+"end": 16.136
+},
+{
+"w": "folgende",
+"start": 16.136,
+"end": 16.563
+},
+{
+"w": "Probleme:",
+"start": 16.563,
+"end": 17.065
+}
+]
+},
+{
+"text": "Das Gameshirt trägt er seit zweitausendneunzehn.",
+"start": 17.142,
+"end": 19.447,
+"words": [
+{
+"w": "Das",
+"start": 17.142,
+"end": 17.312
+},
+{
+"w": "Gameshirt",
+"start": 17.312,
+"end": 17.897
+},
+{
+"w": "trägt",
+"start": 17.897,
+"end": 18.123
+},
+{
+"w": "er",
+"start": 18.123,
+"end": 18.256
+},
+{
+"w": "seit",
+"start": 18.256,
+"end": 18.444
+},
+{
+"w": "zweitausendneunzehn.",
+"start": 18.444,
+"end": 19.447
+}
+]
+},
+{
+"text": "Die Jogginghose hat ein Loch, genau da, wo man es nicht will.",
+"start": 19.49,
+"end": 22.393,
+"words": [
+{
+"w": "Die",
+"start": 19.49,
+"end": 19.633
+},
+{
+"w": "Jogginghose",
+"start": 19.633,
+"end": 20.292
+},
+{
+"w": "hat",
+"start": 20.292,
+"end": 20.457
+},
+{
+"w": "ein",
+"start": 20.457,
+"end": 20.622
+},
+{
+"w": "Loch,",
+"start": 20.622,
+"end": 20.893
+},
+{
+"w": "genau",
+"start": 20.893,
+"end": 21.223
+},
+{
+"w": "da,",
+"start": 21.223,
+"end": 21.49
+},
+{
+"w": "wo",
+"start": 21.49,
+"end": 21.636
+},
+{
+"w": "man",
+"start": 21.636,
+"end": 21.801
+},
+{
+"w": "es",
+"start": 21.801,
+"end": 21.947
+},
+{
+"w": "nicht",
+"start": 21.947,
+"end": 22.167
+},
+{
+"w": "will.",
+"start": 22.167,
+"end": 22.393
+}
+]
+},
+{
+"text": "Und seine Latschen riecht man, bevor man sie sieht.",
+"start": 22.448,
+"end": 24.834,
+"words": [
+{
+"w": "Und",
+"start": 22.448,
+"end": 22.598
+},
+{
+"w": "seine",
+"start": 22.598,
+"end": 22.889
+},
+{
+"w": "Latschen",
+"start": 22.889,
+"end": 23.347
+},
+{
+"w": "riecht",
+"start": 23.347,
+"end": 23.65
+},
+{
+"w": "man,",
+"start": 23.65,
+"end": 23.879
+},
+{
+"w": "bevor",
+"start": 23.879,
+"end": 24.226
+},
+{
+"w": "man",
+"start": 24.226,
+"end": 24.4
+},
+{
+"w": "sie",
+"start": 24.4,
+"end": 24.573
+},
+{
+"w": "sieht.",
+"start": 24.573,
+"end": 24.834
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 24.89,
+"end": 26.036,
+"words": [
+{
+"w": "Verbesserung",
+"start": 24.89,
+"end": 25.457
+},
+{
+"w": "Nummer",
+"start": 25.457,
+"end": 25.769
+},
+{
+"w": "eins:",
+"start": 25.769,
+"end": 26.036
+}
+]
+},
+{
+"text": "Ab ins Modegeschäft.",
+"start": 26.149,
+"end": 27.396,
+"words": [
+{
+"w": "Ab",
+"start": 26.149,
+"end": 26.374
+},
+{
+"w": "ins",
+"start": 26.374,
+"end": 26.626
+},
+{
+"w": "Modegeschäft.",
+"start": 26.626,
+"end": 27.396
+}
+]
+},
+{
+"text": "Die Verkäuferin hält sich die Nase zu und schiebt ihn sofort in die Umkleide.",
+"start": 27.47,
+"end": 30.981,
+"words": [
+{
+"w": "Die",
+"start": 27.47,
+"end": 27.626
+},
+{
+"w": "Verkäuferin",
+"start": 27.626,
+"end": 28.217
+},
+{
+"w": "hält",
+"start": 28.217,
+"end": 28.398
+},
+{
+"w": "sich",
+"start": 28.398,
+"end": 28.548
+},
+{
+"w": "die",
+"start": 28.548,
+"end": 28.687
+},
+{
+"w": "Nase",
+"start": 28.687,
+"end": 29.037
+},
+{
+"w": "zu",
+"start": 29.037,
+"end": 29.304
+},
+{
+"w": "und",
+"start": 29.304,
+"end": 29.473
+},
+{
+"w": "schiebt",
+"start": 29.473,
+"end": 29.69
+},
+{
+"w": "ihn",
+"start": 29.69,
+"end": 29.866
+},
+{
+"w": "sofort",
+"start": 29.866,
+"end": 30.216
+},
+{
+"w": "in",
+"start": 30.216,
+"end": 30.354
+},
+{
+"w": "die",
+"start": 30.354,
+"end": 30.474
+},
+{
+"w": "Umkleide.",
+"start": 30.474,
+"end": 30.981
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 31.074,
+"end": 32.247,
+"words": [
+{
+"w": "Verbesserung",
+"start": 31.074,
+"end": 31.649
+},
+{
+"w": "Nummer",
+"start": 31.649,
+"end": 31.965
+},
+{
+"w": "zwei:",
+"start": 31.965,
+"end": 32.247
+}
+]
+},
+{
+"text": "Ein Hemd und eine Jeans.",
+"start": 32.296,
+"end": 33.603,
+"words": [
+{
+"w": "Ein",
+"start": 32.296,
+"end": 32.491
+},
+{
+"w": "Hemd",
+"start": 32.491,
+"end": 32.797
+},
+{
+"w": "und",
+"start": 32.797,
+"end": 32.961
+},
+{
+"w": "eine",
+"start": 32.961,
+"end": 33.272
+},
+{
+"w": "Jeans.",
+"start": 33.272,
+"end": 33.603
+}
+]
+},
+{
+"text": "Beim ersten Hemd fliegt ein Knopf quer durch den Laden.",
+"start": 33.702,
+"end": 36.241,
+"words": [
+{
+"w": "Beim",
+"start": 33.702,
+"end": 33.902
+},
+{
+"w": "ersten",
+"start": 33.902,
+"end": 34.262
+},
+{
+"w": "Hemd",
+"start": 34.262,
+"end": 34.516
+},
+{
+"w": "fliegt",
+"start": 34.516,
+"end": 34.751
+},
+{
+"w": "ein",
+"start": 34.751,
+"end": 34.95
+},
+{
+"w": "Knopf",
+"start": 34.95,
+"end": 35.241
+},
+{
+"w": "quer",
+"start": 35.241,
+"end": 35.482
+},
+{
+"w": "durch",
+"start": 35.482,
+"end": 35.675
+},
+{
+"w": "den",
+"start": 35.675,
+"end": 35.836
+},
+{
+"w": "Laden.",
+"start": 35.836,
+"end": 36.241
+}
+]
+},
+{
+"text": "Eine Nummer größer, und es sitzt.",
+"start": 36.296,
+"end": 37.797,
+"words": [
+{
+"w": "Eine",
+"start": 36.296,
+"end": 36.558
+},
+{
+"w": "Nummer",
+"start": 36.558,
+"end": 36.836
+},
+{
+"w": "größer,",
+"start": 36.836,
+"end": 37.234
+},
+{
+"w": "und",
+"start": 37.234,
+"end": 37.373
+},
+{
+"w": "es",
+"start": 37.373,
+"end": 37.512
+},
+{
+"w": "sitzt.",
+"start": 37.512,
+"end": 37.797
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 37.852,
+"end": 38.934,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.852,
+"end": 38.406
+},
+{
+"w": "Nummer",
+"start": 38.406,
+"end": 38.708
+},
+{
+"w": "drei:",
+"start": 38.708,
+"end": 38.934
+}
+]
+},
+{
+"text": "Neue Sneaker.",
+"start": 39.057,
+"end": 39.92,
+"words": [
+{
+"w": "Neue",
+"start": 39.057,
+"end": 39.378
+},
+{
+"w": "Sneaker.",
+"start": 39.378,
+"end": 39.92
+}
+]
+},
+{
+"text": "Die alten Latschen kommen in einen Mülleimer mit Deckel.",
+"start": 39.976,
+"end": 42.321,
+"words": [
+{
+"w": "Die",
+"start": 39.976,
+"end": 40.122
+},
+{
+"w": "alten",
+"start": 40.122,
+"end": 40.398
+},
+{
+"w": "Latschen",
+"start": 40.398,
+"end": 40.748
+},
+{
+"w": "kommen",
+"start": 40.748,
+"end": 41.024
+},
+{
+"w": "in",
+"start": 41.024,
+"end": 41.135
+},
+{
+"w": "einen",
+"start": 41.135,
+"end": 41.392
+},
+{
+"w": "Mülleimer",
+"start": 41.392,
+"end": 41.853
+},
+{
+"w": "mit",
+"start": 41.853,
+"end": 42.0
+},
+{
+"w": "Deckel.",
+"start": 42.0,
+"end": 42.321
+}
+]
+},
+{
+"text": "Und Warnschild.",
+"start": 42.377,
+"end": 43.319,
+"words": [
+{
+"w": "Und",
+"start": 42.377,
+"end": 42.704
+},
+{
+"w": "Warnschild.",
+"start": 42.704,
+"end": 43.319
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 43.374,
+"end": 44.185,
+"words": [
+{
+"w": "Das",
+"start": 43.374,
+"end": 43.569
+},
+{
+"w": "Ergebnis:",
+"start": 43.569,
+"end": 44.185
+}
+]
+},
+{
+"text": "Daniel sieht zum ersten Mal aus, als hätte er ein Leben.",
+"start": 44.241,
+"end": 47.028,
+"words": [
+{
+"w": "Daniel",
+"start": 44.241,
+"end": 44.608
+},
+{
+"w": "sieht",
+"start": 44.608,
+"end": 44.793
+},
+{
+"w": "zum",
+"start": 44.793,
+"end": 45.016
+},
+{
+"w": "ersten",
+"start": 45.016,
+"end": 45.387
+},
+{
+"w": "Mal",
+"start": 45.387,
+"end": 45.554
+},
+{
+"w": "aus,",
+"start": 45.554,
+"end": 45.869
+},
+{
+"w": "als",
+"start": 45.869,
+"end": 46.036
+},
+{
+"w": "hätte",
+"start": 46.036,
+"end": 46.333
+},
+{
+"w": "er",
+"start": 46.333,
+"end": 46.5
+},
+{
+"w": "ein",
+"start": 46.5,
+"end": 46.667
+},
+{
+"w": "Leben.",
+"start": 46.667,
+"end": 47.028
+}
+]
+},
+{
+"text": "Für das Spiegel-Selfie braucht er achtzehn Versuche.",
+"start": 47.084,
+"end": 49.495,
+"words": [
+{
+"w": "Für",
+"start": 47.084,
+"end": 47.231
+},
+{
+"w": "das",
+"start": 47.231,
+"end": 47.398
+},
+{
+"w": "Spiegel-Selfie",
+"start": 47.398,
+"end": 48.139
+},
+{
+"w": "braucht",
+"start": 48.139,
+"end": 48.38
+},
+{
+"w": "er",
+"start": 48.38,
+"end": 48.583
+},
+{
+"w": "achtzehn",
+"start": 48.583,
+"end": 48.935
+},
+{
+"w": "Versuche.",
+"start": 48.935,
+"end": 49.495
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 49.55,
+"end": 50.095,
+"words": [
+{
+"w": "Aber",
+"start": 49.55,
+"end": 49.862
+},
+{
+"w": "dann:",
+"start": 49.862,
+"end": 50.095
+}
+]
+},
+{
+"text": "Im schicken Hemd sieht man erst richtig, wie wild sein Bart ist.",
+"start": 50.15,
+"end": 53.117,
+"words": [
+{
+"w": "Im",
+"start": 50.15,
+"end": 50.332
+},
+{
+"w": "schicken",
+"start": 50.332,
+"end": 50.692
+},
+{
+"w": "Hemd",
+"start": 50.692,
+"end": 50.928
+},
+{
+"w": "sieht",
+"start": 50.928,
+"end": 51.126
+},
+{
+"w": "man",
+"start": 51.126,
+"end": 51.306
+},
+{
+"w": "erst",
+"start": 51.306,
+"end": 51.523
+},
+{
+"w": "richtig,",
+"start": 51.523,
+"end": 51.958
+},
+{
+"w": "wie",
+"start": 51.958,
+"end": 52.175
+},
+{
+"w": "wild",
+"start": 52.175,
+"end": 52.429
+},
+{
+"w": "sein",
+"start": 52.429,
+"end": 52.609
+},
+{
+"w": "Bart",
+"start": 52.609,
+"end": 52.863
+},
+{
+"w": "ist.",
+"start": 52.863,
+"end": 53.117
+}
+]
+},
+{
+"text": "Stand nach Tag acht:",
+"start": 53.209,
+"end": 54.362,
+"words": [
+{
+"w": "Stand",
+"start": 53.209,
+"end": 53.507
+},
+{
+"w": "nach",
+"start": 53.507,
+"end": 53.762
+},
+{
+"w": "Tag",
+"start": 53.762,
+"end": 54.018
+},
+{
+"w": "acht:",
+"start": 54.018,
+"end": 54.362
+}
+]
+},
+{
+"text": "Das Outfit sitzt.",
+"start": 54.418,
+"end": 55.431,
+"words": [
+{
+"w": "Das",
+"start": 54.418,
+"end": 54.642
+},
+{
+"w": "Outfit",
+"start": 54.642,
+"end": 55.081
+},
+{
+"w": "sitzt.",
+"start": 55.081,
+"end": 55.431
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 55.486,
+"end": 56.535,
+"words": [
+{
+"w": "Der",
+"start": 55.486,
+"end": 55.745
+},
+{
+"w": "Rest",
+"start": 55.745,
+"end": 56.021
+},
+{
+"w": "noch",
+"start": 56.021,
+"end": 56.245
+},
+{
+"w": "nicht.",
+"start": 56.245,
+"end": 56.535
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 56.59,
+"end": 57.316,
+"words": [
+{
+"w": "Und",
+"start": 56.59,
+"end": 56.778
+},
+{
+"w": "jetzt",
+"start": 56.778,
+"end": 57.047
+},
+{
+"w": "ihr:",
+"start": 57.047,
+"end": 57.316
+}
+]
+},
+{
+"text": "Ernährung oder Training?",
+"start": 57.409,
+"end": 58.714,
+"words": [
+{
+"w": "Ernährung",
+"start": 57.409,
+"end": 58.011
+},
+{
+"w": "oder",
+"start": 58.011,
+"end": 58.309
+},
+{
+"w": "Training?",
+"start": 58.309,
+"end": 58.714
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 58.77,
+"end": 59.885,
+"words": [
+{
+"w": "Kommentiert",
+"start": 58.77,
+"end": 59.348
+},
+{
+"w": "ein",
+"start": 59.348,
+"end": 59.571
+},
+{
+"w": "Wort.",
+"start": 59.571,
+"end": 59.885
+}
+]
+}
+],
+"duration": 60.13
+}
