@@ -825,9 +825,10 @@ def lade_emojis(groesse):
         return []
 
 
-TITEL_MAX_BREITE = 780   # Nils 13.12.: Titel schmal halten (Pixel von 1080)
-TITEL_MAX_ZEILEN = 3     # höchstens 3 Zeilen, Emojis hinten an der letzten Zeile
-TITEL_UEBERLAPP = 45     # so viele Pixel ragt der Titel über die Naht in die Facecam
+TITEL_MAX_BREITE = 860   # Titel schmal halten (Pixel von 1080)
+TITEL_MAX_ZEILEN = 2     # Nils 13.12. abends: höchstens 2 Textzeilen, Emojis als eigene 3. Zeile
+TITEL_UEBERLAPP = 0      # Titel beginnt genau unter der Facecam-Linie (Nils 13.12. abends)
+TITEL_GROESSEN = (72, 66, 60, 56, 52, 48, 44)   # kleiner als früher (84)
 
 
 def _titel_umbruch(woerter, n, breite):
@@ -846,7 +847,8 @@ def _titel_umbruch(woerter, n, breite):
 
 
 def hook_bild(text, pfad, skala=1.0):
-    """Weiße Box mit schwarzer Schrift, Emojis hinten an der letzten Zeile. Höchstens 3 Zeilen, schmal."""
+    """Weiße Boxen mit schwarzer Schrift, insgesamt höchstens 3 Zeilen, schmal.
+    2 Textzeilen -> ⁉️💀😂 als eigene 3. Zeile; braucht der Text 3 Zeilen -> Emojis hinten an der 3. Zeile."""
     try:
         from PIL import Image, ImageDraw
     except ImportError:
@@ -854,46 +856,58 @@ def hook_bild(text, pfad, skala=1.0):
     woerter = saeubern(text).upper().split()
     if not woerter:
         return None
-    for gr in [int(g * skala) for g in (84, 78, 72, 66, 60, 56, 52)]:
-        schrift = _schrift(["ariblk.ttf", "arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"], gr)
-        if not schrift:
-            return None
-        emojis = lade_emojis(int(gr * 0.95))
-        emoji_breite = sum(e.width for e in emojis) + 6 * max(len(emojis) - 1, 0)
-        textb = lambda t: schrift.getbbox(t)[2] - schrift.getbbox(t)[0]
-        breite = lambda t, letzte: textb(t) + ((20 + emoji_breite) if (letzte and emojis) else 0)
-        zeilen = None
-        for n in range(1, min(TITEL_MAX_ZEILEN, len(woerter)) + 1):
-            z = _titel_umbruch(woerter, n, breite)
-            waise = n > 1 and any(len(t) < 5 for t in z)     # einzelnes Mini-Wort allein -> lieber kleiner
-            if not waise and max(breite(t, i == len(z) - 1) for i, t in enumerate(z)) <= TITEL_MAX_BREITE:
-                zeilen = z
+    fonts = ["ariblk.ttf", "arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+    wahl = None
+    for eigene_zeile, n_max, groessen in ((True, 2, (72, 66, 60, 56, 52, 48, 44)), (False, 3, (60, 56, 52, 48, 44))):
+        for gr in [int(g * skala) for g in groessen]:
+            schrift = _schrift(fonts, gr)
+            if not schrift:
+                return None
+            emojis = lade_emojis(gr)
+            ew = sum(e.width for e in emojis) + 8 * max(len(emojis) - 1, 0)
+            textb = lambda t, s_=schrift: s_.getbbox(t)[2] - s_.getbbox(t)[0]
+            breite = lambda t, letzte, tb=textb, ew_=ew, eig=eigene_zeile: tb(t) + ((16 + ew_) if (letzte and not eig and ew_) else 0)
+            for n in range(1, min(n_max, len(woerter)) + 1):
+                if not eigene_zeile and n < 3:
+                    continue
+                z = _titel_umbruch(woerter, n, breite)
+                waise = n > 1 and any(len(t) < 5 for t in z)
+                if not waise and max(breite(t, i == len(z) - 1) for i, t in enumerate(z)) <= TITEL_MAX_BREITE:
+                    wahl = (z, gr, schrift, emojis, eigene_zeile, textb, breite)
+                    break
+            if wahl:
                 break
-        if zeilen:
+        if wahl:
             break
-    if not zeilen:   # sehr langer Titel: kleinste Schrift, 3 Zeilen, notfalls breiter
-        zeilen = _titel_umbruch(woerter, min(TITEL_MAX_ZEILEN, len(woerter)), breite)
-    pad_x, pad_y, zh = int(22 * gr / 84), int(12 * gr / 84), int(gr * 1.22)
-    hoehe = len(zeilen) * zh + 2 * pad_y + 10
+    if not wahl:   # sehr langer Titel: kleinste Schrift, 3 Zeilen, notfalls breiter
+        z = _titel_umbruch(woerter, min(3, len(woerter)), breite)
+        wahl = (z, gr, schrift, emojis, False, textb, breite)
+    zeilen, gr, schrift, emojis, eigene_zeile, textb, breite = wahl
+    pad_x, pad_y, zh = int(20 * gr / 72), int(10 * gr / 72), int(gr * 1.22)
+    emoji_h = (max(e.height for e in emojis) + 10) if (emojis and eigene_zeile) else 0
+    hoehe = len(zeilen) * zh + 2 * pad_y + emoji_h + 6
     bild = Image.new("RGBA", (BREITE, hoehe), (0, 0, 0, 0))
     zeichnen = ImageDraw.Draw(bild)
     posen = []
     for i, z in enumerate(zeilen):
-        bz = textb(z)
-        gesamt = breite(z, i == len(zeilen) - 1)
-        x0 = (BREITE - gesamt) // 2
-        y0 = pad_y + i * zh
-        zeichnen.rounded_rectangle([x0 - pad_x, y0 - 4, x0 + gesamt + pad_x, y0 + zh + 4], radius=16, fill="white")
-        posen.append((x0, y0, z, bz))
-    for x0, y0, z, bz in posen:
+        letzte = i == len(zeilen) - 1
+        gesamt = breite(z, letzte)
+        x0, y0 = (BREITE - gesamt) // 2, pad_y + i * zh
+        zeichnen.rounded_rectangle([x0 - pad_x, y0 - 4, x0 + gesamt + pad_x, y0 + zh + 4], radius=14, fill="white")
+        posen.append((x0, y0, z))
+    for x0, y0, z in posen:
         oben = schrift.getbbox(z)[1]
         zeichnen.text((x0, y0 + (zh - gr) // 2 - oben // 2), z, font=schrift, fill="black")
     if emojis:
-        x0, y0, z, bz = posen[-1]
-        x = x0 + bz + 20
+        if eigene_zeile:
+            gesamt = sum(e.width for e in emojis) + 8 * (len(emojis) - 1)
+            x, y = (BREITE - gesamt) // 2, pad_y + len(zeilen) * zh + 10
+        else:
+            x0, y0, z = posen[-1]
+            x, y = x0 + textb(z) + 16, y0 + (zh - emojis[0].height) // 2
         for e in emojis:
-            bild.alpha_composite(e, (int(x), int(y0 + (zh - e.height) // 2)))
-            x += e.width + 6
+            bild.alpha_composite(e, (int(x), int(y)))
+            x += e.width + 8
     bild.save(pfad)
     return hoehe
 
@@ -1152,7 +1166,10 @@ def rendere(ordner, hooks, zuletzt_musik=None):
         VORSCHAU_ORDNER.mkdir(parents=True, exist_ok=True)
         ziel = VORSCHAU_ORDNER / f"{login}_{re.sub(r'[^A-Za-z0-9_-]', '_', clip['id'])}.mp4"
 
-    args = ["-i", str(ordner / "schnitt.mp4")]
+    von = float(eintrag.get("von") or 0)          # z. B. "von": 15 -> erste 15 s wegschneiden
+    laenge = max(d["dauer"] - von, 1.0)
+    ss = ["-ss", f"{von:.3f}"] if von else []
+    args = ss + ["-i", str(ordner / "schnitt.mp4")]
     fc = filter_fuer(d["layout"], W, H, "untertitel.ass")
     naechster = 1
     fps_args = []
@@ -1161,7 +1178,7 @@ def rendere(ordner, hooks, zuletzt_musik=None):
     if cam_hq:
         h1 = d["layout"].get("oben_h", OBEN_H)
         e, f, g, h = d["layout"]["unten"]
-        args += ["-i", str(cam_hq)]
+        args += ss + ["-i", str(cam_hq)]
         fc = (f"[1:v]scale={BREITE}:{h1}:flags=lanczos,setsar=1[top];"
               f"[0:v]fps={KI_FPS},crop={e}:{f}:{g}:{h},scale={BREITE}:{HOEHE - h1}:flags=lanczos,setsar=1[bot];"
               f"[top][bot]vstack=inputs=2,ass=untertitel.ass[v]")
@@ -1174,14 +1191,14 @@ def rendere(ordner, hooks, zuletzt_musik=None):
                f"[v0][t]overlay=0:{int(y_hook - hook_hoehe / 2)}:shortest=1[v]")
         naechster += 1
     if song:
-        ende = max(d["dauer"] - 1.5, 0)
+        ende = max(laenge - 1.5, 0)
         args += ["-stream_loop", "-1", "-i", str(song)]
         fc += (f";[{naechster}:a]volume={MUSIK_LAUTSTAERKE},afade=t=in:d=0.3,afade=t=out:st={ende:.2f}:d=1.5[m];"
                f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]")
         audio = "[a]"
     else:
         audio = "0:a"
-    ffmpeg(args + ["-filter_complex", fc, "-map", "[v]", "-map", audio, "-t", f"{d['dauer']:.3f}"] + fps_args + [
+    ffmpeg(args + ["-filter_complex", fc, "-map", "[v]", "-map", audio, "-t", f"{laenge:.3f}"] + fps_args + [
                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(ziel)], cwd=str(ordner))
     if ohne_titel:                            # Arbeitsdateien behalten: später mit Titel neu rendern

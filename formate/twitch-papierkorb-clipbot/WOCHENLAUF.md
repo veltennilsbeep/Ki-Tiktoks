@@ -18,3 +18,10 @@ Fokus: **Timgioh** (twitch.tv/timgioh). Läuft lokal auf Nils' PC (`D:\Projekte\
 - Titel sitzt als **Trennlinie** auf der Naht zwischen Facecam und Gameplay: ragt nur leicht (45 px, `TITEL_UEBERLAPP`) in die Facecam, Rest im Gameplay.
 - Arbeitsdateien bleiben nach dem fertigen Rendern erhalten (`fertig` in hooks.json); neue Fassung = `fertig` löschen + `rendern` (KI-Facecam wird wiederverwendet).
 - `inhalt` so wählen, dass der Rand der Facecam unten nicht ins Bild ragt (Ausschnitt ist bei 860er Facecam ca. 1100 px breit).
+
+## Titel & Upload (Nils, 13.12. abends)
+- Titel: insgesamt höchstens 3 Zeilen. Passt der Text in 2 Zeilen → ⁉️💀😂 als eigene 3. Zeile darunter; braucht er 3 Zeilen → Emojis hinten an der 3. Zeile. Kleiner als früher (72→44 px), max. 860 px breit. Titel beginnt **genau unter der Facecam-Linie** (`TITEL_UEBERLAPP = 0`).
+- Schneiden: `"von": 15` in hooks.json schneidet die ersten 15 s weg.
+- **Losschicken:** Knopf „Zur Produktion losschicken“ unten im Twitch-Bereich von Nils Studio → DB `twitch_auftrag/aktuell` (`status` losgeschickt → produktion → eingeplant, `woche`, `info`, `zeit`). Claude setzt den Status beim Produzieren/Einplanen weiter.
+- **Upload-Takt:** jeden Tag **18:00** ein Video (YouTube, Öffentlich geplant). Zu wenige Clips → auf alle 2 Tage verteilen; zu viele → Warteschlange, neue Woche hängt sich hinten an. Plan steht in `upload_plan.json` (Clipbot-Ordner).
+- Woche 30.11.–06.12. (7 Clips): Mo 14.12. Spielstand, Di 15.12. Flugzeug, Mi 16.12. Julia verschluckt sich, Do 17.12. Marli, Fr 18.12. Mario Kart gemobbt, Sa 19.12. Discord gemutet, So 20.12. eifersüchtig auf Lucia. Nächste Woche ab Mo 21.12. 18:00.
