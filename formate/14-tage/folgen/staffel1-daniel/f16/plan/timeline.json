@@ -1,0 +1,1008 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Vor fünfzehn Tagen stank er, hatte Fliegen und eine Kakerlake im Bett.",
+"start": 1.01,
+"end": 4.539,
+"words": [
+{
+"w": "Vor",
+"start": 1.01,
+"end": 1.187
+},
+{
+"w": "fünfzehn",
+"start": 1.187,
+"end": 1.546
+},
+{
+"w": "Tagen",
+"start": 1.546,
+"end": 1.868
+},
+{
+"w": "stank",
+"start": 1.868,
+"end": 2.139
+},
+{
+"w": "er,",
+"start": 2.139,
+"end": 2.386
+},
+{
+"w": "hatte",
+"start": 2.386,
+"end": 2.673
+},
+{
+"w": "Fliegen",
+"start": 2.673,
+"end": 3.068
+},
+{
+"w": "und",
+"start": 3.068,
+"end": 3.247
+},
+{
+"w": "eine",
+"start": 3.247,
+"end": 3.515
+},
+{
+"w": "Kakerlake",
+"start": 3.515,
+"end": 4.159
+},
+{
+"w": "im",
+"start": 4.159,
+"end": 4.302
+},
+{
+"w": "Bett.",
+"start": 4.302,
+"end": 4.539
+}
+]
+},
+{
+"text": "Heute trifft er seine Discord-Freundin Lea.",
+"start": 4.594,
+"end": 6.707,
+"words": [
+{
+"w": "Heute",
+"start": 4.594,
+"end": 4.967
+},
+{
+"w": "trifft",
+"start": 4.967,
+"end": 5.193
+},
+{
+"w": "er",
+"start": 5.193,
+"end": 5.326
+},
+{
+"w": "seine",
+"start": 5.326,
+"end": 5.666
+},
+{
+"w": "Discord-Freundin",
+"start": 5.666,
+"end": 6.402
+},
+{
+"w": "Lea.",
+"start": 6.402,
+"end": 6.707
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.78,
+"end": 8.462,
+"words": [
+{
+"w": "Sie",
+"start": 6.78,
+"end": 6.965
+},
+{
+"w": "weiß",
+"start": 6.965,
+"end": 7.167
+},
+{
+"w": "nicht,",
+"start": 7.167,
+"end": 7.37
+},
+{
+"w": "wie",
+"start": 7.37,
+"end": 7.535
+},
+{
+"w": "er",
+"start": 7.535,
+"end": 7.688
+},
+{
+"w": "wirklich",
+"start": 7.688,
+"end": 8.033
+},
+{
+"w": "aussieht.",
+"start": 8.033,
+"end": 8.462
+}
+]
+},
+{
+"text": "Und ihr habt ihm geholfen.",
+"start": 8.517,
+"end": 9.886,
+"words": [
+{
+"w": "Und",
+"start": 8.517,
+"end": 8.728
+},
+{
+"w": "ihr",
+"start": 8.728,
+"end": 8.974
+},
+{
+"w": "habt",
+"start": 8.974,
+"end": 9.164
+},
+{
+"w": "ihm",
+"start": 9.164,
+"end": 9.354
+},
+{
+"w": "geholfen.",
+"start": 9.354,
+"end": 9.886
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 9.895,
+"end": 10.898,
+"words": [
+{
+"w": "Ihr",
+"start": 9.895,
+"end": 10.09
+},
+{
+"w": "habt",
+"start": 10.09,
+"end": 10.285
+},
+{
+"w": "kommentiert:",
+"start": 10.285,
+"end": 10.898
+}
+]
+},
+{
+"text": "Blumen.",
+"start": 10.954,
+"end": 11.396,
+"words": [
+{
+"w": "Blumen.",
+"start": 10.954,
+"end": 11.396
+}
+]
+},
+{
+"text": "Mit Mamas Auto fährt er zum Bahnhof.",
+"start": 11.452,
+"end": 13.392,
+"words": [
+{
+"w": "Mit",
+"start": 11.452,
+"end": 11.629
+},
+{
+"w": "Mamas",
+"start": 11.629,
+"end": 12.008
+},
+{
+"w": "Auto",
+"start": 12.008,
+"end": 12.387
+},
+{
+"w": "fährt",
+"start": 12.387,
+"end": 12.577
+},
+{
+"w": "er",
+"start": 12.577,
+"end": 12.729
+},
+{
+"w": "zum",
+"start": 12.729,
+"end": 12.937
+},
+{
+"w": "Bahnhof.",
+"start": 12.937,
+"end": 13.392
+}
+]
+},
+{
+"text": "Der Zug fährt ein.",
+"start": 13.415,
+"end": 14.298,
+"words": [
+{
+"w": "Der",
+"start": 13.415,
+"end": 13.596
+},
+{
+"w": "Zug",
+"start": 13.596,
+"end": 13.821
+},
+{
+"w": "fährt",
+"start": 13.821,
+"end": 14.104
+},
+{
+"w": "ein.",
+"start": 14.104,
+"end": 14.298
+}
+]
+},
+{
+"text": "Und da ist sie:",
+"start": 14.354,
+"end": 15.062,
+"words": [
+{
+"w": "Und",
+"start": 14.354,
+"end": 14.515
+},
+{
+"w": "da",
+"start": 14.515,
+"end": 14.697
+},
+{
+"w": "ist",
+"start": 14.697,
+"end": 14.878
+},
+{
+"w": "sie:",
+"start": 14.878,
+"end": 15.062
+}
+]
+},
+{
+"text": "Lea.",
+"start": 15.096,
+"end": 15.544,
+"words": [
+{
+"w": "Lea.",
+"start": 15.096,
+"end": 15.544
+}
+]
+},
+{
+"text": "Sie schaut ihn lange an und sagt:",
+"start": 15.599,
+"end": 17.134,
+"words": [
+{
+"w": "Sie",
+"start": 15.599,
+"end": 15.773
+},
+{
+"w": "schaut",
+"start": 15.773,
+"end": 15.98
+},
+{
+"w": "ihn",
+"start": 15.98,
+"end": 16.199
+},
+{
+"w": "lange",
+"start": 16.199,
+"end": 16.527
+},
+{
+"w": "an",
+"start": 16.527,
+"end": 16.696
+},
+{
+"w": "und",
+"start": 16.696,
+"end": 16.848
+},
+{
+"w": "sagt:",
+"start": 16.848,
+"end": 17.134
+}
+]
+},
+{
+"text": "Du siehst ja ganz anders aus als auf deinem Profilbild.",
+"start": 17.189,
+"end": 19.819,
+"words": [
+{
+"w": "Du",
+"start": 17.189,
+"end": 17.343
+},
+{
+"w": "siehst",
+"start": 17.343,
+"end": 17.585
+},
+{
+"w": "ja",
+"start": 17.585,
+"end": 17.748
+},
+{
+"w": "ganz",
+"start": 17.748,
+"end": 17.977
+},
+{
+"w": "anders",
+"start": 17.977,
+"end": 18.35
+},
+{
+"w": "aus",
+"start": 18.35,
+"end": 18.555
+},
+{
+"w": "als",
+"start": 18.555,
+"end": 18.705
+},
+{
+"w": "auf",
+"start": 18.705,
+"end": 18.854
+},
+{
+"w": "deinem",
+"start": 18.854,
+"end": 19.153
+},
+{
+"w": "Profilbild.",
+"start": 19.153,
+"end": 19.819
+}
+]
+},
+{
+"text": "Daniel wird rot.",
+"start": 19.858,
+"end": 20.825,
+"words": [
+{
+"w": "Daniel",
+"start": 19.858,
+"end": 20.284
+},
+{
+"w": "wird",
+"start": 20.284,
+"end": 20.572
+},
+{
+"w": "rot.",
+"start": 20.572,
+"end": 20.825
+}
+]
+},
+{
+"text": "Erste Station:",
+"start": 20.88,
+"end": 21.785,
+"words": [
+{
+"w": "Erste",
+"start": 20.88,
+"end": 21.353
+},
+{
+"w": "Station:",
+"start": 21.353,
+"end": 21.785
+}
+]
+},
+{
+"text": "Eis essen.",
+"start": 21.815,
+"end": 22.39,
+"words": [
+{
+"w": "Eis",
+"start": 21.815,
+"end": 22.085
+},
+{
+"w": "essen.",
+"start": 22.085,
+"end": 22.39
+}
+]
+},
+{
+"text": "Lea lacht über jeden seiner Witze.",
+"start": 22.446,
+"end": 24.262,
+"words": [
+{
+"w": "Lea",
+"start": 22.446,
+"end": 22.723
+},
+{
+"w": "lacht",
+"start": 22.723,
+"end": 22.962
+},
+{
+"w": "über",
+"start": 22.962,
+"end": 23.255
+},
+{
+"w": "jeden",
+"start": 23.255,
+"end": 23.566
+},
+{
+"w": "seiner",
+"start": 23.566,
+"end": 23.877
+},
+{
+"w": "Witze.",
+"start": 23.877,
+"end": 24.262
+}
+]
+},
+{
+"text": "Zweite Station:",
+"start": 24.315,
+"end": 25.2,
+"words": [
+{
+"w": "Zweite",
+"start": 24.315,
+"end": 24.695
+},
+{
+"w": "Station:",
+"start": 24.695,
+"end": 25.2
+}
+]
+},
+{
+"text": "der Park.",
+"start": 25.256,
+"end": 25.82,
+"words": [
+{
+"w": "der",
+"start": 25.256,
+"end": 25.47
+},
+{
+"w": "Park.",
+"start": 25.47,
+"end": 25.82
+}
+]
+},
+{
+"text": "Sie reden drei Stunden, ohne ein einziges Gaming-Wort.",
+"start": 25.85,
+"end": 28.805,
+"words": [
+{
+"w": "Sie",
+"start": 25.85,
+"end": 26.052
+},
+{
+"w": "reden",
+"start": 26.052,
+"end": 26.379
+},
+{
+"w": "drei",
+"start": 26.379,
+"end": 26.681
+},
+{
+"w": "Stunden,",
+"start": 26.681,
+"end": 27.126
+},
+{
+"w": "ohne",
+"start": 27.126,
+"end": 27.489
+},
+{
+"w": "ein",
+"start": 27.489,
+"end": 27.678
+},
+{
+"w": "einziges",
+"start": 27.678,
+"end": 28.177
+},
+{
+"w": "Gaming-Wort.",
+"start": 28.177,
+"end": 28.805
+}
+]
+},
+{
+"text": "Dritte Station:",
+"start": 28.856,
+"end": 29.703,
+"words": [
+{
+"w": "Dritte",
+"start": 28.856,
+"end": 29.19
+},
+{
+"w": "Station:",
+"start": 29.19,
+"end": 29.703
+}
+]
+},
+{
+"text": "das Restaurant.",
+"start": 29.758,
+"end": 30.479,
+"words": [
+{
+"w": "das",
+"start": 29.758,
+"end": 29.929
+},
+{
+"w": "Restaurant.",
+"start": 29.929,
+"end": 30.479
+}
+]
+},
+{
+"text": "Kerzenlicht.",
+"start": 30.505,
+"end": 31.243,
+"words": [
+{
+"w": "Kerzenlicht.",
+"start": 30.505,
+"end": 31.243
+}
+]
+},
+{
+"text": "Er hält ihr die Tür auf und sitzt kerzengerade.",
+"start": 31.299,
+"end": 33.679,
+"words": [
+{
+"w": "Er",
+"start": 31.299,
+"end": 31.466
+},
+{
+"w": "hält",
+"start": 31.466,
+"end": 31.613
+},
+{
+"w": "ihr",
+"start": 31.613,
+"end": 31.76
+},
+{
+"w": "die",
+"start": 31.76,
+"end": 31.926
+},
+{
+"w": "Tür",
+"start": 31.926,
+"end": 32.202
+},
+{
+"w": "auf",
+"start": 32.202,
+"end": 32.405
+},
+{
+"w": "und",
+"start": 32.405,
+"end": 32.552
+},
+{
+"w": "sitzt",
+"start": 32.552,
+"end": 32.829
+},
+{
+"w": "kerzengerade.",
+"start": 32.829,
+"end": 33.679
+}
+]
+},
+{
+"text": "Lea sagt:",
+"start": 33.735,
+"end": 34.393,
+"words": [
+{
+"w": "Lea",
+"start": 33.735,
+"end": 34.029
+},
+{
+"w": "sagt:",
+"start": 34.029,
+"end": 34.393
+}
+]
+},
+{
+"text": "Das war der schönste Tag seit langem.",
+"start": 34.449,
+"end": 36.299,
+"words": [
+{
+"w": "Das",
+"start": 34.449,
+"end": 34.642
+},
+{
+"w": "war",
+"start": 34.642,
+"end": 34.801
+},
+{
+"w": "der",
+"start": 34.801,
+"end": 35.033
+},
+{
+"w": "schönste",
+"start": 35.033,
+"end": 35.443
+},
+{
+"w": "Tag",
+"start": 35.443,
+"end": 35.694
+},
+{
+"w": "seit",
+"start": 35.694,
+"end": 35.907
+},
+{
+"w": "langem.",
+"start": 35.907,
+"end": 36.299
+}
+]
+},
+{
+"text": "Dann schaut sie ihn an.",
+"start": 36.329,
+"end": 37.246,
+"words": [
+{
+"w": "Dann",
+"start": 36.329,
+"end": 36.517
+},
+{
+"w": "schaut",
+"start": 36.517,
+"end": 36.72
+},
+{
+"w": "sie",
+"start": 36.72,
+"end": 36.886
+},
+{
+"w": "ihn",
+"start": 36.886,
+"end": 37.052
+},
+{
+"w": "an.",
+"start": 37.052,
+"end": 37.246
+}
+]
+},
+{
+"text": "Ganz lange.",
+"start": 37.302,
+"end": 37.975,
+"words": [
+{
+"w": "Ganz",
+"start": 37.302,
+"end": 37.602
+},
+{
+"w": "lange.",
+"start": 37.602,
+"end": 37.975
+}
+]
+},
+{
+"text": "Daniel hat ein Kribbeln im Bauch.",
+"start": 38.035,
+"end": 39.609,
+"words": [
+{
+"w": "Daniel",
+"start": 38.035,
+"end": 38.418
+},
+{
+"w": "hat",
+"start": 38.418,
+"end": 38.63
+},
+{
+"w": "ein",
+"start": 38.63,
+"end": 38.784
+},
+{
+"w": "Kribbeln",
+"start": 38.784,
+"end": 39.17
+},
+{
+"w": "im",
+"start": 39.17,
+"end": 39.325
+},
+{
+"w": "Bauch.",
+"start": 39.325,
+"end": 39.609
+}
+]
+},
+{
+"text": "Jetzt muss er eine Frage stellen.",
+"start": 39.665,
+"end": 41.427,
+"words": [
+{
+"w": "Jetzt",
+"start": 39.665,
+"end": 39.989
+},
+{
+"w": "muss",
+"start": 39.989,
+"end": 40.198
+},
+{
+"w": "er",
+"start": 40.198,
+"end": 40.388
+},
+{
+"w": "eine",
+"start": 40.388,
+"end": 40.677
+},
+{
+"w": "Frage",
+"start": 40.677,
+"end": 41.021
+},
+{
+"w": "stellen.",
+"start": 41.021,
+"end": 41.427
+}
+]
+},
+{
+"text": "Soll Daniel Lea fragen, ob sie mit ihm zusammen sein will?",
+"start": 41.483,
+"end": 44.228,
+"words": [
+{
+"w": "Soll",
+"start": 41.483,
+"end": 41.773
+},
+{
+"w": "Daniel",
+"start": 41.773,
+"end": 42.085
+},
+{
+"w": "Lea",
+"start": 42.085,
+"end": 42.325
+},
+{
+"w": "fragen,",
+"start": 42.325,
+"end": 42.73
+},
+{
+"w": "ob",
+"start": 42.73,
+"end": 42.877
+},
+{
+"w": "sie",
+"start": 42.877,
+"end": 43.025
+},
+{
+"w": "mit",
+"start": 43.025,
+"end": 43.172
+},
+{
+"w": "ihm",
+"start": 43.172,
+"end": 43.337
+},
+{
+"w": "zusammen",
+"start": 43.337,
+"end": 43.834
+},
+{
+"w": "sein",
+"start": 43.834,
+"end": 44.018
+},
+{
+"w": "will?",
+"start": 44.018,
+"end": 44.228
+}
+]
+},
+{
+"text": "Ja oder Nein?",
+"start": 44.278,
+"end": 45.137,
+"words": [
+{
+"w": "Ja",
+"start": 44.278,
+"end": 44.563
+},
+{
+"w": "oder",
+"start": 44.563,
+"end": 44.888
+},
+{
+"w": "Nein?",
+"start": 44.888,
+"end": 45.137
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 45.16,
+"end": 46.312,
+"words": [
+{
+"w": "Kommentiert",
+"start": 45.16,
+"end": 45.777
+},
+{
+"w": "ein",
+"start": 45.777,
+"end": 46.007
+},
+{
+"w": "Wort.",
+"start": 46.007,
+"end": 46.312
+}
+]
+}
+],
+"duration": 46.56
+}

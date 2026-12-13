@@ -1,0 +1,849 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Vor fünfzehn Tagen stank er, hatte Fliegen und eine Kakerlake im Bett.",
+"start": 0.96,
+"end": 4.593,
+"words": [
+{
+"w": "Vor",
+"start": 0.96,
+"end": 1.141
+},
+{
+"w": "fünfzehn",
+"start": 1.141,
+"end": 1.523
+},
+{
+"w": "Tagen",
+"start": 1.523,
+"end": 1.85
+},
+{
+"w": "stank",
+"start": 1.85,
+"end": 2.177
+},
+{
+"w": "er,",
+"start": 2.177,
+"end": 2.413
+},
+{
+"w": "hatte",
+"start": 2.413,
+"end": 2.722
+},
+{
+"w": "Fliegen",
+"start": 2.722,
+"end": 3.122
+},
+{
+"w": "und",
+"start": 3.122,
+"end": 3.321
+},
+{
+"w": "eine",
+"start": 3.321,
+"end": 3.594
+},
+{
+"w": "Kakerlake",
+"start": 3.594,
+"end": 4.229
+},
+{
+"w": "im",
+"start": 4.229,
+"end": 4.375
+},
+{
+"w": "Bett.",
+"start": 4.375,
+"end": 4.593
+}
+]
+},
+{
+"text": "Heute sitzt er mit Lea im Restaurant.",
+"start": 4.7,
+"end": 6.404,
+"words": [
+{
+"w": "Heute",
+"start": 4.7,
+"end": 5.057
+},
+{
+"w": "sitzt",
+"start": 5.057,
+"end": 5.254
+},
+{
+"w": "er",
+"start": 5.254,
+"end": 5.395
+},
+{
+"w": "mit",
+"start": 5.395,
+"end": 5.535
+},
+{
+"w": "Lea",
+"start": 5.535,
+"end": 5.75
+},
+{
+"w": "im",
+"start": 5.75,
+"end": 5.891
+},
+{
+"w": "Restaurant.",
+"start": 5.891,
+"end": 6.404
+}
+]
+},
+{
+"text": "Ihr habt entschieden:",
+"start": 6.46,
+"end": 7.247,
+"words": [
+{
+"w": "Ihr",
+"start": 6.46,
+"end": 6.617
+},
+{
+"w": "habt",
+"start": 6.617,
+"end": 6.788
+},
+{
+"w": "entschieden:",
+"start": 6.788,
+"end": 7.247
+}
+]
+},
+{
+"text": "Er fragt sie.",
+"start": 7.328,
+"end": 8.094,
+"words": [
+{
+"w": "Er",
+"start": 7.328,
+"end": 7.555
+},
+{
+"w": "fragt",
+"start": 7.555,
+"end": 7.886
+},
+{
+"w": "sie.",
+"start": 7.886,
+"end": 8.094
+}
+]
+},
+{
+"text": "Daniel atmet tief durch.",
+"start": 8.149,
+"end": 9.597,
+"words": [
+{
+"w": "Daniel",
+"start": 8.149,
+"end": 8.596
+},
+{
+"w": "atmet",
+"start": 8.596,
+"end": 9.004
+},
+{
+"w": "tief",
+"start": 9.004,
+"end": 9.272
+},
+{
+"w": "durch.",
+"start": 9.272,
+"end": 9.597
+}
+]
+},
+{
+"text": "Lea, willst du mit mir zusammen sein?",
+"start": 9.79,
+"end": 11.523,
+"words": [
+{
+"w": "Lea,",
+"start": 9.79,
+"end": 10.123
+},
+{
+"w": "willst",
+"start": 10.123,
+"end": 10.349
+},
+{
+"w": "du",
+"start": 10.349,
+"end": 10.501
+},
+{
+"w": "mit",
+"start": 10.501,
+"end": 10.653
+},
+{
+"w": "mir",
+"start": 10.653,
+"end": 10.805
+},
+{
+"w": "zusammen",
+"start": 10.805,
+"end": 11.279
+},
+{
+"w": "sein?",
+"start": 11.279,
+"end": 11.523
+}
+]
+},
+{
+"text": "Stille.",
+"start": 11.579,
+"end": 12.051,
+"words": [
+{
+"w": "Stille.",
+"start": 11.579,
+"end": 12.051
+}
+]
+},
+{
+"text": "Sogar der Kellner hält die Luft an.",
+"start": 12.107,
+"end": 13.503,
+"words": [
+{
+"w": "Sogar",
+"start": 12.107,
+"end": 12.38
+},
+{
+"w": "der",
+"start": 12.38,
+"end": 12.532
+},
+{
+"w": "Kellner",
+"start": 12.532,
+"end": 12.872
+},
+{
+"w": "hält",
+"start": 12.872,
+"end": 13.005
+},
+{
+"w": "die",
+"start": 13.005,
+"end": 13.138
+},
+{
+"w": "Luft",
+"start": 13.138,
+"end": 13.327
+},
+{
+"w": "an.",
+"start": 13.327,
+"end": 13.503
+}
+]
+},
+{
+"text": "Dann sagt Lea:",
+"start": 13.558,
+"end": 14.338,
+"words": [
+{
+"w": "Dann",
+"start": 13.558,
+"end": 13.8
+},
+{
+"w": "sagt",
+"start": 13.8,
+"end": 14.041
+},
+{
+"w": "Lea:",
+"start": 14.041,
+"end": 14.338
+}
+]
+},
+{
+"text": "Ja.",
+"start": 14.394,
+"end": 14.73,
+"words": [
+{
+"w": "Ja.",
+"start": 14.394,
+"end": 14.73
+}
+]
+},
+{
+"text": "Daniel springt so schnell auf, dass fast der Tisch umfällt.",
+"start": 14.804,
+"end": 17.424,
+"words": [
+{
+"w": "Daniel",
+"start": 14.804,
+"end": 15.221
+},
+{
+"w": "springt",
+"start": 15.221,
+"end": 15.46
+},
+{
+"w": "so",
+"start": 15.46,
+"end": 15.643
+},
+{
+"w": "schnell",
+"start": 15.643,
+"end": 15.919
+},
+{
+"w": "auf,",
+"start": 15.919,
+"end": 16.12
+},
+{
+"w": "dass",
+"start": 16.12,
+"end": 16.341
+},
+{
+"w": "fast",
+"start": 16.341,
+"end": 16.58
+},
+{
+"w": "der",
+"start": 16.58,
+"end": 16.744
+},
+{
+"w": "Tisch",
+"start": 16.744,
+"end": 16.965
+},
+{
+"w": "umfällt.",
+"start": 16.965,
+"end": 17.424
+}
+]
+},
+{
+"text": "Aber dann holt Lea ihr Handy raus.",
+"start": 17.476,
+"end": 19.191,
+"words": [
+{
+"w": "Aber",
+"start": 17.476,
+"end": 17.77
+},
+{
+"w": "dann",
+"start": 17.77,
+"end": 17.995
+},
+{
+"w": "holt",
+"start": 17.995,
+"end": 18.201
+},
+{
+"w": "Lea",
+"start": 18.201,
+"end": 18.408
+},
+{
+"w": "ihr",
+"start": 18.408,
+"end": 18.577
+},
+{
+"w": "Handy",
+"start": 18.577,
+"end": 18.916
+},
+{
+"w": "raus.",
+"start": 18.916,
+"end": 19.191
+}
+]
+},
+{
+"text": "Ich muss dir was zeigen.",
+"start": 19.247,
+"end": 20.17,
+"words": [
+{
+"w": "Ich",
+"start": 19.247,
+"end": 19.387
+},
+{
+"w": "muss",
+"start": 19.387,
+"end": 19.538
+},
+{
+"w": "dir",
+"start": 19.538,
+"end": 19.689
+},
+{
+"w": "was",
+"start": 19.689,
+"end": 19.896
+},
+{
+"w": "zeigen.",
+"start": 19.896,
+"end": 20.17
+}
+]
+},
+{
+"text": "Es ist ein Foto.",
+"start": 20.218,
+"end": 21.086,
+"words": [
+{
+"w": "Es",
+"start": 20.218,
+"end": 20.392
+},
+{
+"w": "ist",
+"start": 20.392,
+"end": 20.534
+},
+{
+"w": "ein",
+"start": 20.534,
+"end": 20.714
+},
+{
+"w": "Foto.",
+"start": 20.714,
+"end": 21.086
+}
+]
+},
+{
+"text": "Von Lea.",
+"start": 21.2,
+"end": 21.724,
+"words": [
+{
+"w": "Von",
+"start": 21.2,
+"end": 21.442
+},
+{
+"w": "Lea.",
+"start": 21.442,
+"end": 21.724
+}
+]
+},
+{
+"text": "Vor fünfzehn Tagen.",
+"start": 21.815,
+"end": 22.761,
+"words": [
+{
+"w": "Vor",
+"start": 21.815,
+"end": 22.008
+},
+{
+"w": "fünfzehn",
+"start": 22.008,
+"end": 22.393
+},
+{
+"w": "Tagen.",
+"start": 22.393,
+"end": 22.761
+}
+]
+},
+{
+"text": "Fettige Haare, Pickel, ein Pulli mit Ketchup-Fleck.",
+"start": 22.9,
+"end": 25.525,
+"words": [
+{
+"w": "Fettige",
+"start": 22.9,
+"end": 23.411
+},
+{
+"w": "Haare,",
+"start": 23.411,
+"end": 23.832
+},
+{
+"w": "Pickel,",
+"start": 23.832,
+"end": 24.271
+},
+{
+"w": "ein",
+"start": 24.271,
+"end": 24.438
+},
+{
+"w": "Pulli",
+"start": 24.438,
+"end": 24.77
+},
+{
+"w": "mit",
+"start": 24.77,
+"end": 24.918
+},
+{
+"w": "Ketchup-Fleck.",
+"start": 24.918,
+"end": 25.525
+}
+]
+},
+{
+"text": "Lea hatte auch nur fünfzehn Tage.",
+"start": 25.566,
+"end": 27.294,
+"words": [
+{
+"w": "Lea",
+"start": 25.566,
+"end": 25.864
+},
+{
+"w": "hatte",
+"start": 25.864,
+"end": 26.167
+},
+{
+"w": "auch",
+"start": 26.167,
+"end": 26.356
+},
+{
+"w": "nur",
+"start": 26.356,
+"end": 26.526
+},
+{
+"w": "fünfzehn",
+"start": 26.526,
+"end": 26.922
+},
+{
+"w": "Tage.",
+"start": 26.922,
+"end": 27.294
+}
+]
+},
+{
+"text": "Und ihre Community hat auch abgestimmt.",
+"start": 27.35,
+"end": 29.189,
+"words": [
+{
+"w": "Und",
+"start": 27.35,
+"end": 27.497
+},
+{
+"w": "ihre",
+"start": 27.497,
+"end": 27.761
+},
+{
+"w": "Community",
+"start": 27.761,
+"end": 28.327
+},
+{
+"w": "hat",
+"start": 28.327,
+"end": 28.496
+},
+{
+"w": "auch",
+"start": 28.496,
+"end": 28.665
+},
+{
+"w": "abgestimmt.",
+"start": 28.665,
+"end": 29.189
+}
+]
+},
+{
+"text": "Daniel lacht so laut, dass das ganze Restaurant klatscht.",
+"start": 29.241,
+"end": 31.954,
+"words": [
+{
+"w": "Daniel",
+"start": 29.241,
+"end": 29.628
+},
+{
+"w": "lacht",
+"start": 29.628,
+"end": 29.899
+},
+{
+"w": "so",
+"start": 29.899,
+"end": 30.077
+},
+{
+"w": "laut,",
+"start": 30.077,
+"end": 30.317
+},
+{
+"w": "dass",
+"start": 30.317,
+"end": 30.508
+},
+{
+"w": "das",
+"start": 30.508,
+"end": 30.723
+},
+{
+"w": "ganze",
+"start": 30.723,
+"end": 31.08
+},
+{
+"w": "Restaurant",
+"start": 31.08,
+"end": 31.634
+},
+{
+"w": "klatscht.",
+"start": 31.634,
+"end": 31.954
+}
+]
+},
+{
+"text": "Fünfzehn Tage.",
+"start": 32.055,
+"end": 33.007,
+"words": [
+{
+"w": "Fünfzehn",
+"start": 32.055,
+"end": 32.572
+},
+{
+"w": "Tage.",
+"start": 32.572,
+"end": 33.007
+}
+]
+},
+{
+"text": "Zwei Glow-ups.",
+"start": 33.063,
+"end": 34.053,
+"words": [
+{
+"w": "Zwei",
+"start": 33.063,
+"end": 33.405
+},
+{
+"w": "Glow-ups.",
+"start": 33.405,
+"end": 34.053
+}
+]
+},
+{
+"text": "Ein Paar.",
+"start": 34.083,
+"end": 34.697,
+"words": [
+{
+"w": "Ein",
+"start": 34.083,
+"end": 34.374
+},
+{
+"w": "Paar.",
+"start": 34.374,
+"end": 34.697
+}
+]
+},
+{
+"text": "Und in Daniels altem Zimmer?",
+"start": 34.727,
+"end": 35.978,
+"words": [
+{
+"w": "Und",
+"start": 34.727,
+"end": 34.884
+},
+{
+"w": "in",
+"start": 34.884,
+"end": 35.018
+},
+{
+"w": "Daniels",
+"start": 35.018,
+"end": 35.359
+},
+{
+"w": "altem",
+"start": 35.359,
+"end": 35.664
+},
+{
+"w": "Zimmer?",
+"start": 35.664,
+"end": 35.978
+}
+]
+},
+{
+"text": "Da sitzt die Kakerlake am PC und gründet ihren eigenen Discord.",
+"start": 36.033,
+"end": 39.335,
+"words": [
+{
+"w": "Da",
+"start": 36.033,
+"end": 36.212
+},
+{
+"w": "sitzt",
+"start": 36.212,
+"end": 36.422
+},
+{
+"w": "die",
+"start": 36.422,
+"end": 36.583
+},
+{
+"w": "Kakerlake",
+"start": 36.583,
+"end": 37.178
+},
+{
+"w": "am",
+"start": 37.178,
+"end": 37.339
+},
+{
+"w": "PC",
+"start": 37.339,
+"end": 37.648
+},
+{
+"w": "und",
+"start": 37.648,
+"end": 37.827
+},
+{
+"w": "gründet",
+"start": 37.827,
+"end": 38.149
+},
+{
+"w": "ihren",
+"start": 38.149,
+"end": 38.452
+},
+{
+"w": "eigenen",
+"start": 38.452,
+"end": 38.861
+},
+{
+"w": "Discord.",
+"start": 38.861,
+"end": 39.335
+}
+]
+}
+],
+"duration": 39.59
+}

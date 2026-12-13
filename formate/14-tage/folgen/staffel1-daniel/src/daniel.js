@@ -69,7 +69,7 @@ function torsoSkinTexture(st) {
 }
 function shirtTexture(st, kind) {
   const W = 1024, H = 512; const [c, x] = cv(W, H); const r = rng(31);
-  const col = kind === 'gameshirt' ? '#8f918c' : kind === 'hemd' ? '#cfe0f2' : '#3d6fb0';
+  const col = st.shirtFarbe ? st.shirtFarbe : kind === 'gameshirt' ? '#8f918c' : kind === 'hemd' ? '#cfe0f2' : '#3d6fb0';
   x.fillStyle = col; x.fillRect(0, 0, W, H);
   for (let i = 0; i < 9000; i++) { x.fillStyle = `rgba(0,0,0,${r() * 0.04})`; x.fillRect(r() * W, r() * H, 2, 2); }
   if (kind === 'gameshirt') {

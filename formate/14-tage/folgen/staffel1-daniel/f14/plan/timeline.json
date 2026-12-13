@@ -1,0 +1,1188 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.035,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.035,
+"end": 0.203
+},
+{
+"w": "ist",
+"start": 0.203,
+"end": 0.372
+},
+{
+"w": "Daniel.",
+"start": 0.372,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.959,
+"end": 3.751,
+"words": [
+{
+"w": "Er",
+"start": 0.959,
+"end": 1.168
+},
+{
+"w": "stinkt,",
+"start": 1.168,
+"end": 1.567
+},
+{
+"w": "er",
+"start": 1.567,
+"end": 1.739
+},
+{
+"w": "hat",
+"start": 1.739,
+"end": 1.929
+},
+{
+"w": "Fliegen,",
+"start": 1.929,
+"end": 2.474
+},
+{
+"w": "und",
+"start": 2.474,
+"end": 2.72
+},
+{
+"w": "er",
+"start": 2.72,
+"end": 2.91
+},
+{
+"w": "hat",
+"start": 2.91,
+"end": 3.082
+},
+{
+"w": "ein",
+"start": 3.082,
+"end": 3.254
+},
+{
+"w": "Problem:",
+"start": 3.254,
+"end": 3.751
+}
+]
+},
+{
+"text": "Morgen kommt seine Discord-Freundin Lea.",
+"start": 3.807,
+"end": 5.692,
+"words": [
+{
+"w": "Morgen",
+"start": 3.807,
+"end": 4.197
+},
+{
+"w": "kommt",
+"start": 4.197,
+"end": 4.384
+},
+{
+"w": "seine",
+"start": 4.384,
+"end": 4.665
+},
+{
+"w": "Discord-Freundin",
+"start": 4.665,
+"end": 5.413
+},
+{
+"w": "Lea.",
+"start": 5.413,
+"end": 5.692
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 5.784,
+"end": 7.531,
+"words": [
+{
+"w": "Sie",
+"start": 5.784,
+"end": 5.977
+},
+{
+"w": "weiß",
+"start": 5.977,
+"end": 6.185
+},
+{
+"w": "nicht,",
+"start": 6.185,
+"end": 6.393
+},
+{
+"w": "wie",
+"start": 6.393,
+"end": 6.565
+},
+{
+"w": "er",
+"start": 6.565,
+"end": 6.723
+},
+{
+"w": "wirklich",
+"start": 6.723,
+"end": 7.078
+},
+{
+"w": "aussieht.",
+"start": 7.078,
+"end": 7.531
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 7.586,
+"end": 8.851,
+"words": [
+{
+"w": "Und",
+"start": 7.586,
+"end": 7.79
+},
+{
+"w": "ihr",
+"start": 7.79,
+"end": 8.044
+},
+{
+"w": "müsst",
+"start": 8.044,
+"end": 8.242
+},
+{
+"w": "ihm",
+"start": 8.242,
+"end": 8.421
+},
+{
+"w": "helfen.",
+"start": 8.421,
+"end": 8.851
+}
+]
+},
+{
+"text": "Inzwischen ist Daniel schlank, stark, ausgeschlafen, und er darf Auto fahren.",
+"start": 8.953,
+"end": 13.117,
+"words": [
+{
+"w": "Inzwischen",
+"start": 8.953,
+"end": 9.496
+},
+{
+"w": "ist",
+"start": 9.496,
+"end": 9.68
+},
+{
+"w": "Daniel",
+"start": 9.68,
+"end": 10.084
+},
+{
+"w": "schlank,",
+"start": 10.084,
+"end": 10.492
+},
+{
+"w": "stark,",
+"start": 10.492,
+"end": 10.886
+},
+{
+"w": "ausgeschlafen,",
+"start": 10.886,
+"end": 11.754
+},
+{
+"w": "und",
+"start": 11.754,
+"end": 11.993
+},
+{
+"w": "er",
+"start": 11.993,
+"end": 12.176
+},
+{
+"w": "darf",
+"start": 12.176,
+"end": 12.416
+},
+{
+"w": "Auto",
+"start": 12.416,
+"end": 12.727
+},
+{
+"w": "fahren.",
+"start": 12.727,
+"end": 13.117
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 13.173,
+"end": 14.06,
+"words": [
+{
+"w": "Ihr",
+"start": 13.173,
+"end": 13.335
+},
+{
+"w": "habt",
+"start": 13.335,
+"end": 13.498
+},
+{
+"w": "kommentiert:",
+"start": 13.498,
+"end": 14.06
+}
+]
+},
+{
+"text": "Haltung.",
+"start": 14.177,
+"end": 14.675,
+"words": [
+{
+"w": "Haltung.",
+"start": 14.177,
+"end": 14.675
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 14.731,
+"end": 15.359,
+"words": [
+{
+"w": "Also",
+"start": 14.731,
+"end": 15.055
+},
+{
+"w": "gut.",
+"start": 15.055,
+"end": 15.359
+}
+]
+},
+{
+"text": "Seine Haltung hat folgende Probleme:",
+"start": 15.46,
+"end": 17.186,
+"words": [
+{
+"w": "Seine",
+"start": 15.46,
+"end": 15.799
+},
+{
+"w": "Haltung",
+"start": 15.799,
+"end": 16.117
+},
+{
+"w": "hat",
+"start": 16.117,
+"end": 16.269
+},
+{
+"w": "folgende",
+"start": 16.269,
+"end": 16.69
+},
+{
+"w": "Probleme:",
+"start": 16.69,
+"end": 17.186
+}
+]
+},
+{
+"text": "Vom Zocken hat er einen Buckel wie ein Fragezeichen.",
+"start": 17.242,
+"end": 19.666,
+"words": [
+{
+"w": "Vom",
+"start": 17.242,
+"end": 17.413
+},
+{
+"w": "Zocken",
+"start": 17.413,
+"end": 17.797
+},
+{
+"w": "hat",
+"start": 17.797,
+"end": 17.934
+},
+{
+"w": "er",
+"start": 17.934,
+"end": 18.07
+},
+{
+"w": "einen",
+"start": 18.07,
+"end": 18.343
+},
+{
+"w": "Buckel",
+"start": 18.343,
+"end": 18.653
+},
+{
+"w": "wie",
+"start": 18.653,
+"end": 18.807
+},
+{
+"w": "ein",
+"start": 18.807,
+"end": 18.962
+},
+{
+"w": "Fragezeichen.",
+"start": 18.962,
+"end": 19.666
+}
+]
+},
+{
+"text": "Wenn er nervös ist, redet er nur in Gaming-Wörtern.",
+"start": 19.696,
+"end": 22.248,
+"words": [
+{
+"w": "Wenn",
+"start": 19.696,
+"end": 19.868
+},
+{
+"w": "er",
+"start": 19.868,
+"end": 19.996
+},
+{
+"w": "nervös",
+"start": 19.996,
+"end": 20.382
+},
+{
+"w": "ist,",
+"start": 20.382,
+"end": 20.658
+},
+{
+"w": "redet",
+"start": 20.658,
+"end": 20.952
+},
+{
+"w": "er",
+"start": 20.952,
+"end": 21.117
+},
+{
+"w": "nur",
+"start": 21.117,
+"end": 21.319
+},
+{
+"w": "in",
+"start": 21.319,
+"end": 21.484
+},
+{
+"w": "Gaming-Wörtern.",
+"start": 21.484,
+"end": 22.248
+}
+]
+},
+{
+"text": "Und Augenkontakt hält er genau null Sekunden.",
+"start": 22.27,
+"end": 24.898,
+"words": [
+{
+"w": "Und",
+"start": 22.27,
+"end": 22.553
+},
+{
+"w": "Augenkontakt",
+"start": 22.553,
+"end": 23.332
+},
+{
+"w": "hält",
+"start": 23.332,
+"end": 23.509
+},
+{
+"w": "er",
+"start": 23.509,
+"end": 23.685
+},
+{
+"w": "genau",
+"start": 23.685,
+"end": 24.119
+},
+{
+"w": "null",
+"start": 24.119,
+"end": 24.333
+},
+{
+"w": "Sekunden.",
+"start": 24.333,
+"end": 24.898
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 24.986,
+"end": 26.148,
+"words": [
+{
+"w": "Verbesserung",
+"start": 24.986,
+"end": 25.566
+},
+{
+"w": "Nummer",
+"start": 25.566,
+"end": 25.843
+},
+{
+"w": "eins:",
+"start": 25.843,
+"end": 26.148
+}
+]
+},
+{
+"text": "Gerade stehen.",
+"start": 26.249,
+"end": 27.047,
+"words": [
+{
+"w": "Gerade",
+"start": 26.249,
+"end": 26.707
+},
+{
+"w": "stehen.",
+"start": 26.707,
+"end": 27.047
+}
+]
+},
+{
+"text": "Mama legt ihm ein Buch auf den Kopf.",
+"start": 27.102,
+"end": 28.65,
+"words": [
+{
+"w": "Mama",
+"start": 27.102,
+"end": 27.437
+},
+{
+"w": "legt",
+"start": 27.437,
+"end": 27.597
+},
+{
+"w": "ihm",
+"start": 27.597,
+"end": 27.738
+},
+{
+"w": "ein",
+"start": 27.738,
+"end": 27.898
+},
+{
+"w": "Buch",
+"start": 27.898,
+"end": 28.096
+},
+{
+"w": "auf",
+"start": 28.096,
+"end": 28.256
+},
+{
+"w": "den",
+"start": 28.256,
+"end": 28.416
+},
+{
+"w": "Kopf.",
+"start": 28.416,
+"end": 28.65
+}
+]
+},
+{
+"text": "Es bleibt liegen.",
+"start": 28.763,
+"end": 29.441,
+"words": [
+{
+"w": "Es",
+"start": 28.763,
+"end": 28.909
+},
+{
+"w": "bleibt",
+"start": 28.909,
+"end": 29.142
+},
+{
+"w": "liegen.",
+"start": 29.142,
+"end": 29.441
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 29.497,
+"end": 30.599,
+"words": [
+{
+"w": "Verbesserung",
+"start": 29.497,
+"end": 30.067
+},
+{
+"w": "Nummer",
+"start": 30.067,
+"end": 30.373
+},
+{
+"w": "zwei:",
+"start": 30.373,
+"end": 30.599
+}
+]
+},
+{
+"text": "Reden üben.",
+"start": 30.722,
+"end": 31.448,
+"words": [
+{
+"w": "Reden",
+"start": 30.722,
+"end": 31.096
+},
+{
+"w": "üben.",
+"start": 31.096,
+"end": 31.448
+}
+]
+},
+{
+"text": "Er übt mit einem Pappaufsteller vor dem Spiegel.",
+"start": 31.503,
+"end": 33.635,
+"words": [
+{
+"w": "Er",
+"start": 31.503,
+"end": 31.657
+},
+{
+"w": "übt",
+"start": 31.657,
+"end": 31.85
+},
+{
+"w": "mit",
+"start": 31.85,
+"end": 31.987
+},
+{
+"w": "einem",
+"start": 31.987,
+"end": 32.281
+},
+{
+"w": "Pappaufsteller",
+"start": 32.281,
+"end": 32.942
+},
+{
+"w": "vor",
+"start": 32.942,
+"end": 33.099
+},
+{
+"w": "dem",
+"start": 33.099,
+"end": 33.255
+},
+{
+"w": "Spiegel.",
+"start": 33.255,
+"end": 33.635
+}
+]
+},
+{
+"text": "Statt GG sagt er jetzt:",
+"start": 33.691,
+"end": 35.635,
+"words": [
+{
+"w": "Statt",
+"start": 33.691,
+"end": 34.146
+},
+{
+"w": "GG",
+"start": 34.146,
+"end": 34.719
+},
+{
+"w": "sagt",
+"start": 34.719,
+"end": 35.043
+},
+{
+"w": "er",
+"start": 35.043,
+"end": 35.293
+},
+{
+"w": "jetzt:",
+"start": 35.293,
+"end": 35.635
+}
+]
+},
+{
+"text": "Schön, dich zu sehen.",
+"start": 35.728,
+"end": 36.594,
+"words": [
+{
+"w": "Schön,",
+"start": 35.728,
+"end": 35.955
+},
+{
+"w": "dich",
+"start": 35.955,
+"end": 36.115
+},
+{
+"w": "zu",
+"start": 36.115,
+"end": 36.276
+},
+{
+"w": "sehen.",
+"start": 36.276,
+"end": 36.594
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 36.7,
+"end": 37.735,
+"words": [
+{
+"w": "Verbesserung",
+"start": 36.7,
+"end": 37.272
+},
+{
+"w": "Nummer",
+"start": 37.272,
+"end": 37.523
+},
+{
+"w": "drei:",
+"start": 37.523,
+"end": 37.735
+}
+]
+},
+{
+"text": "Augenkontakt.",
+"start": 37.868,
+"end": 38.619,
+"words": [
+{
+"w": "Augenkontakt.",
+"start": 37.868,
+"end": 38.619
+}
+]
+},
+{
+"text": "Erst zwei Sekunden.",
+"start": 38.714,
+"end": 39.833,
+"words": [
+{
+"w": "Erst",
+"start": 38.714,
+"end": 38.993
+},
+{
+"w": "zwei",
+"start": 38.993,
+"end": 39.216
+},
+{
+"w": "Sekunden.",
+"start": 39.216,
+"end": 39.833
+}
+]
+},
+{
+"text": "Dann fünf.",
+"start": 39.888,
+"end": 40.684,
+"words": [
+{
+"w": "Dann",
+"start": 39.888,
+"end": 40.264
+},
+{
+"w": "fünf.",
+"start": 40.264,
+"end": 40.684
+}
+]
+},
+{
+"text": "Dann vergisst er zu blinzeln.",
+"start": 40.739,
+"end": 42.108,
+"words": [
+{
+"w": "Dann",
+"start": 40.739,
+"end": 40.978
+},
+{
+"w": "vergisst",
+"start": 40.978,
+"end": 41.359
+},
+{
+"w": "er",
+"start": 41.359,
+"end": 41.512
+},
+{
+"w": "zu",
+"start": 41.512,
+"end": 41.666
+},
+{
+"w": "blinzeln.",
+"start": 41.666,
+"end": 42.108
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 42.163,
+"end": 42.896,
+"words": [
+{
+"w": "Das",
+"start": 42.163,
+"end": 42.325
+},
+{
+"w": "Ergebnis:",
+"start": 42.325,
+"end": 42.896
+}
+]
+},
+{
+"text": "Daniel steht gerade, lächelt, und schaut dir in die Augen.",
+"start": 42.96,
+"end": 45.807,
+"words": [
+{
+"w": "Daniel",
+"start": 42.96,
+"end": 43.333
+},
+{
+"w": "steht",
+"start": 43.333,
+"end": 43.597
+},
+{
+"w": "gerade,",
+"start": 43.597,
+"end": 44.145
+},
+{
+"w": "lächelt,",
+"start": 44.145,
+"end": 44.606
+},
+{
+"w": "und",
+"start": 44.606,
+"end": 44.776
+},
+{
+"w": "schaut",
+"start": 44.776,
+"end": 45.002
+},
+{
+"w": "dir",
+"start": 45.002,
+"end": 45.153
+},
+{
+"w": "in",
+"start": 45.153,
+"end": 45.285
+},
+{
+"w": "die",
+"start": 45.285,
+"end": 45.455
+},
+{
+"w": "Augen.",
+"start": 45.455,
+"end": 45.807
+}
+]
+},
+{
+"text": "Er sieht aus wie jemand, der weiß, was er tut.",
+"start": 45.837,
+"end": 47.984,
+"words": [
+{
+"w": "Er",
+"start": 45.837,
+"end": 46.009
+},
+{
+"w": "sieht",
+"start": 46.009,
+"end": 46.236
+},
+{
+"w": "aus",
+"start": 46.236,
+"end": 46.408
+},
+{
+"w": "wie",
+"start": 46.408,
+"end": 46.561
+},
+{
+"w": "jemand,",
+"start": 46.561,
+"end": 46.978
+},
+{
+"w": "der",
+"start": 46.978,
+"end": 47.15
+},
+{
+"w": "weiß,",
+"start": 47.15,
+"end": 47.408
+},
+{
+"w": "was",
+"start": 47.408,
+"end": 47.567
+},
+{
+"w": "er",
+"start": 47.567,
+"end": 47.72
+},
+{
+"w": "tut.",
+"start": 47.72,
+"end": 47.984
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 48.04,
+"end": 48.586,
+"words": [
+{
+"w": "Aber",
+"start": 48.04,
+"end": 48.335
+},
+{
+"w": "dann:",
+"start": 48.335,
+"end": 48.586
+}
+]
+},
+{
+"text": "Morgen ist das Date, und er hat noch nichts geplant.",
+"start": 48.61,
+"end": 51.018,
+"words": [
+{
+"w": "Morgen",
+"start": 48.61,
+"end": 48.964
+},
+{
+"w": "ist",
+"start": 48.964,
+"end": 49.113
+},
+{
+"w": "das",
+"start": 49.113,
+"end": 49.317
+},
+{
+"w": "Date,",
+"start": 49.317,
+"end": 49.706
+},
+{
+"w": "und",
+"start": 49.706,
+"end": 49.855
+},
+{
+"w": "er",
+"start": 49.855,
+"end": 49.984
+},
+{
+"w": "hat",
+"start": 49.984,
+"end": 50.152
+},
+{
+"w": "noch",
+"start": 50.152,
+"end": 50.32
+},
+{
+"w": "nichts",
+"start": 50.32,
+"end": 50.563
+},
+{
+"w": "geplant.",
+"start": 50.563,
+"end": 51.018
+}
+]
+},
+{
+"text": "Stand nach Tag vierzehn:",
+"start": 51.074,
+"end": 52.278,
+"words": [
+{
+"w": "Stand",
+"start": 51.074,
+"end": 51.376
+},
+{
+"w": "nach",
+"start": 51.376,
+"end": 51.583
+},
+{
+"w": "Tag",
+"start": 51.583,
+"end": 51.815
+},
+{
+"w": "vierzehn:",
+"start": 51.815,
+"end": 52.278
+}
+]
+},
+{
+"text": "Fast fertig.",
+"start": 52.445,
+"end": 53.255,
+"words": [
+{
+"w": "Fast",
+"start": 52.445,
+"end": 52.779
+},
+{
+"w": "fertig.",
+"start": 52.779,
+"end": 53.255
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 53.351,
+"end": 54.09,
+"words": [
+{
+"w": "Und",
+"start": 53.351,
+"end": 53.539
+},
+{
+"w": "jetzt",
+"start": 53.539,
+"end": 53.81
+},
+{
+"w": "ihr:",
+"start": 53.81,
+"end": 54.09
+}
+]
+},
+{
+"text": "Was bringt er Lea mit?",
+"start": 54.145,
+"end": 55.196,
+"words": [
+{
+"w": "Was",
+"start": 54.145,
+"end": 54.357
+},
+{
+"w": "bringt",
+"start": 54.357,
+"end": 54.554
+},
+{
+"w": "er",
+"start": 54.554,
+"end": 54.715
+},
+{
+"w": "Lea",
+"start": 54.715,
+"end": 54.931
+},
+{
+"w": "mit?",
+"start": 54.931,
+"end": 55.196
+}
+]
+},
+{
+"text": "Blumen oder Pralinen?",
+"start": 55.248,
+"end": 56.487,
+"words": [
+{
+"w": "Blumen",
+"start": 55.248,
+"end": 55.658
+},
+{
+"w": "oder",
+"start": 55.658,
+"end": 55.946
+},
+{
+"w": "Pralinen?",
+"start": 55.946,
+"end": 56.487
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 56.531,
+"end": 57.648,
+"words": [
+{
+"w": "Kommentiert",
+"start": 56.531,
+"end": 57.14
+},
+{
+"w": "ein",
+"start": 57.14,
+"end": 57.326
+},
+{
+"w": "Wort.",
+"start": 57.326,
+"end": 57.648
+}
+]
+}
+],
+"duration": 57.9
+}
