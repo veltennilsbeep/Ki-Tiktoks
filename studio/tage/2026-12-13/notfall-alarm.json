@@ -14,9 +14,15 @@
     "Auflösung mit Rückblende in Sepia („3 STUNDEN VORHER“): Roth steckt das Etui in die Tüte, Yilmaz sieht es, Kundenbon mit Bens Nummer; am Ende zeigt Yilmaz den Chat mit Regel 1–8",
     "Ende nur ein Satz: „Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!“"
    ],
-   "pruefung": [],
+   "pruefung": [
+    "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k (crf 15 wäre 160 MB > 95 MB)",
+    "85,7 MB, 59,1 s, Ende 0,3 s nach letztem Wort",
+    "Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand",
+    "Blackdetect: 0 Schwarzbilder; Kontaktblätter 2× durchgesehen (Hook, Rückblenden, Gasse, Karte); Naht der Teil-Neuberechnung bei Bild 1499 sauber",
+    "Kamerasprung bei ~52 s behoben"
+   ],
    "slot": "10:00",
-   "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
+   "status": "fertig",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
    "upload": {
     "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
