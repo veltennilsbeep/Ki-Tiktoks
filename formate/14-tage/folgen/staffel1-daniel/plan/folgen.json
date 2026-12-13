@@ -101,19 +101,22 @@
  },
  {
   "n": 8,
-  "titel": "Gewinner aus OUTFIT / BART & KÖRPERHAARE",
+  "titel": "Outfit",
   "option": "Gewinner",
   "abstimmung_ende": [
    "ERNÄHRUNG",
    "TRAINING"
   ],
   "slot": "2026-12-13 18:00",
-  "metricool_id": null,
-  "status": "offen"
+  "metricool_id": 465789531,
+  "status": "eingeplant",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "video": "videos/2026-12-13-14tage-daniel-folge8.mp4",
+  "musikabstand_db": 15.0
  },
  {
   "n": 9,
-  "titel": "Verlierer aus OUTFIT / BART & KÖRPERHAARE",
+  "titel": "Bart (Verlierer)",
   "option": "Verlierer",
   "abstimmung_ende": [
    "ERNÄHRUNG",
@@ -121,11 +124,12 @@
   ],
   "slot": "2026-12-14 10:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
  },
  {
   "n": 10,
-  "titel": "Gewinner aus ERNÄHRUNG / TRAINING",
+  "titel": "Training",
   "option": "Gewinner",
   "abstimmung_ende": [
    "FÜHRERSCHEIN",
@@ -133,11 +137,12 @@
   ],
   "slot": "2026-12-14 18:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
  },
  {
   "n": 11,
-  "titel": "Verlierer aus ERNÄHRUNG / TRAINING",
+  "titel": "Ernährung (Verlierer)",
   "option": "Verlierer",
   "abstimmung_ende": [
    "FÜHRERSCHEIN",
@@ -145,11 +150,12 @@
   ],
   "slot": "2026-12-15 10:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
  },
  {
   "n": 12,
-  "titel": "Gewinner aus FÜHRERSCHEIN / SCHLAF",
+  "titel": "Schlaf",
   "option": "Gewinner",
   "abstimmung_ende": [
    "HALTUNG",
@@ -157,11 +163,12 @@
   ],
   "slot": "2026-12-15 18:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
  },
  {
   "n": 13,
-  "titel": "Verlierer aus FÜHRERSCHEIN / SCHLAF",
+  "titel": "Führerschein (Verlierer)",
   "option": "Verlierer",
   "abstimmung_ende": [
    "HALTUNG",
@@ -169,23 +176,53 @@
   ],
   "slot": "2026-12-16 10:00",
   "metricool_id": null,
-  "status": "offen"
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
  },
  {
   "n": 14,
-  "titel": "Gewinner aus HALTUNG / DATE-VORBEREITUNG",
+  "titel": "Haltung",
   "option": "Gewinner",
-  "abstimmung_ende": null,
+  "abstimmung_ende": [
+   "BLUMEN",
+   "PRALINEN"
+  ],
   "slot": "2026-12-16 18:00",
+  "metricool_id": null,
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+ },
+ {
+  "n": 15,
+  "titel": "Date-Vorbereitung (Verlierer)",
+  "option": "Verlierer",
+  "abstimmung_ende": [
+   "BLUMEN",
+   "PRALINEN"
+  ],
+  "slot": "2026-12-17 10:00",
+  "metricool_id": null,
+  "status": "offen",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+ },
+ {
+  "n": 16,
+  "titel": "Das Date (Blumen)",
+  "abstimmung_ende": [
+   "JA",
+   "NEIN"
+  ],
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "slot": "2026-12-17 18:00",
   "metricool_id": null,
   "status": "offen"
  },
  {
-  "n": 15,
-  "titel": "Verlierer aus HALTUNG / DATE-VORBEREITUNG + Lea kommt (Finale)",
-  "option": "Verlierer",
+  "n": 17,
+  "titel": "Finale – nur im langen Video",
   "abstimmung_ende": null,
-  "slot": "2026-12-17 10:00",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "slot": null,
   "metricool_id": null,
   "status": "offen"
  }
