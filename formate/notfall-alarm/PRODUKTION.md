@@ -13,7 +13,7 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 3. **Atmo-Schicht** leise unter allem: Raumton (−28 dB) + Uhr-Ticken (−32 dB), geloopt, bis der Ort wechselt.
 4. **Handlungs-SFX** nur, wo etwas passiert (Mixkit): Schritte, Schlüssel, Tür, Telefon, Atmen beim Rennen, Herzschlag + Spannungs-Hit beim Twist (−14 / −18 dB). Nie mit ElevenLabs.
 5. **Stimmen** (ElevenLabs, eleven_v4, je Zeile 1 Generierung, Wort-Zeitstempel aus der Antwort mitschreiben):
-   - Hauptfigur Ben = Daniel (Conversational & Podcast), relativ hoch. **Nils 11.12.: Ben klang im Kaufhaus (T1+T2) monoton, in den Videos davor energischer und mit mehr Ausdruck.** Gleiche Stimme (FAwEESG8rjGW6mPw37Ds) und gleiches Modell (eleven_v4) wie vorher – gemessen war die Tonhöhen-Schwankung nicht kleiner, es liegt also an den Takes/den Texten. Ab jetzt: Ben-Zeilen mit Regie-Tags generieren (eleven_v4 versteht sie): Gedanken `[aufgeregt]`/`[gehetzt]`/`[flüsternd, angespannt]`, beim Rennen `[außer Atem]`, Entdeckungen `[schockiert]`; Nachrichten nicht neutral vorlesen, sondern `[hastig]`. Satzzeichen mit Energie (! statt .), kurze Sätze. Pro Video eine Ben-Zeile vorab mit dem Rest vergleichen (Lautstärke-/Tonhöhen-Spanne), bevor alle Zeilen generiert werden.
+   - Hauptfigur Ben = Daniel (Conversational & Podcast), relativ hoch. **Nils 11.12.: Ben klang im Kaufhaus (T1+T2) monoton, in den Videos davor energischer und mit mehr Ausdruck.** Gleiche Stimme (FAwEESG8rjGW6mPw37Ds) und gleiches Modell (eleven_v4) wie vorher – gemessen war die Tonhöhen-Schwankung nicht kleiner, es liegt also an den Takes/den Texten. **Bestätigt 13.12. (Messung):** ohne Tags fiel Ben in eine tiefe, flache Lage (~120 Hz), mit Tags klingt er wie in Arztpraxis/Schulbus (~180–260 Hz). Ab jetzt IMMER: Ben-Zeilen mit englischen Regie-Tags generieren (`[panicked, shouting]`, `[breathless, panicked whisper]`, `[reading fast, tense]`, `[excited, energetic]` fürs Ende), Tags aus den Wortzeiten entfernen. Ab jetzt: Ben-Zeilen mit Regie-Tags generieren (eleven_v4 versteht sie): Gedanken `[aufgeregt]`/`[gehetzt]`/`[flüsternd, angespannt]`, beim Rennen `[außer Atem]`, Entdeckungen `[schockiert]`; Nachrichten nicht neutral vorlesen, sondern `[hastig]`. Satzzeichen mit Energie (! statt .), kurze Sätze. Pro Video eine Ben-Zeile vorab mit dem Rest vergleichen (Lautstärke-/Tonhöhen-Spanne), bevor alle Zeilen generiert werden.
    - Gegenspielerin = Lola Young (tiefer, unheimlich ruhig); Mädchen = Lotte; „gute“ Ärztin = Marlena Lark (atempo 1.1).
    - **Innerer Monolog UND jede eingehende Nachricht** liest Ben mit derselben Monolog-Stimme vor, komplett (nur kürzen, wenn sehr lang). Nur −3 dB leiser, **kein Filter, kein Hall** (CLAUDE.md: Stimme nie dumpf filtern).
    - Jede Stimmzeile `loudnorm I=-16:TP=-2`, Ende `loudnorm I=-14:TP=-1.5`.
@@ -39,3 +39,10 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - Assets aus ElevenLabs/Mixkit per Downloader (`downloads/auftraege/*.json`, siehe CLAUDE.md), ElevenLabs-Links sofort beauftragen.
 - Render: `PAGE=<folge>.html node seq2.mjs x <f0> <f1> frames` in 4 Prozessen, Mix: `python3 mix.py <audio-ordner> mix.wav`, Mux mit libx264 crf 18 + AAC 192k.
 - Vor Abgabe: Standbilder (Hook in 1 s, Plakate/Karten lesbar), Ton-Pegel, Musikabstand, Stimmeinsätze prüfen.
+
+
+## Animation + Kamera (Nils 13.12.)
+- Figuren mit `walker2` aus `anim.js` bewegen (Vorlage: `folgen/2026-12-13-gondel-teil1/code/anim.js`), nicht mehr `walkerY`.
+- Figuren ≥ 1,5 m vor der Kamera, Gesichter im oberen Drittel (Untertitel liegen bei 62 % Höhe).
+- Drehungen ≤ 0,7 s, Kamera-Keys mit Yaw immer nachrechnen: Blickrichtung = (−sin yaw, −cos yaw).
+- Pro Video mindestens 3 Kontaktblatt-Durchgänge (Testbilder bei ss=1) vor dem Finale.
