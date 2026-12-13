@@ -2,6 +2,7 @@
 // Liegt bei x = 150. Salon lokal: x −2,6 … 2,6, z −2,2 … 2,2 (Schaufenster vorne bei z = +2,2, Blick nach +z auf die Straße), Höhe 2,9.
 // Stationen: Spiegel + Stühle an der Rückwand (Stuhl A bei x = −0,9, Stuhl B bei x = +1,1), Waschbecken rechts (x = +2,0), Wartebank links vorn.
 import * as THREE from 'three';
+import { auto } from './autos.js';
 import { T, M, box, cyl, sphere, rng, label, gable } from './tex.js';
 
 export const SX = 150;
@@ -50,24 +51,50 @@ function chair(col = 0xb0242a) { const g = new THREE.Group(); const chrome = M({
   g.add(box(0.56, 0.12, 0.52, leather, 0, 0.46, 0, 0.04)); g.add(box(0.52, 0.66, 0.12, leather, 0, 0.84, -0.24, 0.05)); g.add(box(0.3, 0.14, 0.08, leather, 0, 1.25, -0.27, 0.035));
   for (const s of [-1, 1]) { g.add(box(0.07, 0.06, 0.44, leather, s * 0.31, 0.68, 0.0, 0.025)); g.add(box(0.03, 0.18, 0.03, chrome, s * 0.31, 0.58, 0.18)); g.add(box(0.03, 0.18, 0.03, chrome, s * 0.31, 0.58, -0.16)); }
   g.add(box(0.36, 0.03, 0.16, chrome, 0, 0.16, 0.4)); g.add(box(0.03, 0.3, 0.03, chrome, 0, 0.28, 0.32)); g.add(box(0.08, 0.04, 0.08, blk, 0.18, 0.12, 0.12));
-  g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }
+  g.userData.w = w; g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }
 export function bottle(col, h = 0.16, r = 0.03) { const g = new THREE.Group(); const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.15, clearcoat: 1, transparent: true, opacity: 0.85 }); g.add(cyl(r, r, h, m, 0, h / 2, 0, 14), cyl(r * 0.5, r * 0.5, 0.03, M({ color: 0x222222 }), 0, h + 0.015, 0, 10)); return g; }
 export function plant(s = 1) { const g = new THREE.Group(); g.add(cyl(0.14 * s, 0.11 * s, 0.26 * s, M({ color: 0xc86a3a, roughness: 0.8 }), 0, 0.13 * s, 0, 18)); const lm = M({ map: T.leaves(0x3f8a3a), roughness: 0.7 }); const r = rng(7);
   for (let i = 0; i < 9; i++) { const l = sphere(0.12 * s, lm, (r() - 0.5) * 0.22 * s, 0.42 * s + r() * 0.35 * s, (r() - 0.5) * 0.22 * s, 10); l.scale.set(0.8, 1.3, 0.8); g.add(l); } return g; }
 export function tree(r, h = 5) { const g = new THREE.Group(); g.add(cyl(0.14, 0.2, h * 0.55, M({ map: T.bark(0x6a4a30, 1, 2) }), 0, h * 0.27, 0, 10)); const lm = M({ map: T.leaves(0x4c9a34), roughness: 0.8 });
   for (let i = 0; i < 6; i++) { const b = sphere(1.0 + r() * 0.5, lm, (r() - 0.5) * 1.6, h * 0.62 + r() * 1.2, (r() - 0.5) * 1.6, 12); g.add(b); } g.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g; }
-export function car(col) { const g = new THREE.Group(); const body = M({ color: col, roughness: 0.3, metalness: 0.4 }), glass = M({ color: 0x24323e, roughness: 0.1, metalness: 0.6 }), tyre = M({ color: 0x151515, roughness: 0.9 });
-  g.add(box(4.0, 0.7, 1.75, body, 0, 0.6, 0, 0.15)); g.add(box(2.2, 0.6, 1.6, glass, -0.2, 1.2, 0, 0.15)); g.add(box(2.1, 0.08, 1.62, body, -0.2, 1.52, 0, 0.04));
-  for (const sx of [-1.3, 1.3]) for (const sz of [-0.82, 0.82]) { const w = cyl(0.34, 0.34, 0.24, tyre, sx, 0.34, sz, 18); w.rotation.x = Math.PI / 2; g.add(w); }
-  for (const sz of [-0.6, 0.6]) g.add(box(0.05, 0.14, 0.3, new THREE.MeshStandardMaterial({ color: 0xfff6d0, emissive: 0xfff2c0, emissiveIntensity: 0.4 }), 2.0, 0.7, sz)); g.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g; }
+export function car(col) { return auto(col); }   // Nils 13.12.: überall das detaillierte Auto mit Scheiben (autos.js)
 export function lamp() { const g = new THREE.Group(); const m = M({ color: 0x2a3036, roughness: 0.4, metalness: 0.5 }); g.add(cyl(0.06, 0.08, 4.5, m, 0, 2.25, 0, 10), box(0.9, 0.06, 0.08, m, 0.4, 4.45, 0), box(0.4, 0.1, 0.22, M({ color: 0xf4f0e0, emissive: 0xfff0c0, emissiveIntensity: 0.2 }), 0.8, 4.38, 0)); return g; }
-export function facade(w, h, col, r, shop) { // Haus der Straßenzeile, Front nach +z (lokal), Breite w, Höhe h
-  const g = new THREE.Group(); g.add(box(w, h, 8, M({ color: col, roughness: 0.9 }), 0, h / 2, -4)); const glass = M({ color: 0x8ab0c8, roughness: 0.15, metalness: 0.4 }), white = M({ color: 0xf4f2ea });
+export function facade(w, h, col, r, shop) { // Haus der Straßenzeile, Front nach +z (lokal), Breite w, Höhe h. Läden: echter Verkaufsraum (3 m tief) hinter Glas (Nils 13.12.)
+  const g = new THREE.Group(); const wallM = M({ color: col, roughness: 0.9 }); const glass = M({ color: 0x8ab0c8, roughness: 0.15, metalness: 0.4 }), white = M({ color: 0xf4f2ea });
+  const SD = 3.0, GH = 3.1;   // Ladentiefe, Erdgeschoss-Höhe
+  if (shop) { g.add(box(w, h - GH, 8, wallM, 0, GH + (h - GH) / 2, -4)); g.add(box(w, GH, 8 - SD, wallM, 0, GH / 2, -SD - (8 - SD) / 2)); for (const sx of [-1, 1]) g.add(box(0.3, GH, SD, wallM, sx * (w / 2 - 0.15), GH / 2, -SD / 2)); }
+  else g.add(box(w, h, 8, wallM, 0, h / 2, -4));
   const roof = gable(w + 0.4, 2.2, 8.4, M({ map: T.roof(0xa8442e, 3, 2) })); roof.position.set(0, h, -4); g.add(roof);
-  for (let fy = 3.6; fy < h - 0.8; fy += 2.7) for (let fx = -w / 2 + 0.9; fx < w / 2 - 0.5; fx += 1.5) { g.add(box(0.9, 1.3, 0.06, glass, fx + 0.25, fy, 0.02)); g.add(box(1.04, 0.08, 0.14, white, fx + 0.25, fy - 0.7, 0.06)); g.add(box(1.04, 0.1, 0.08, white, fx + 0.25, fy + 0.7, 0.04)); if (r() < 0.35) g.add(box(0.95, 0.25, 0.25, M({ color: 0x3a8a3a }), fx + 0.25, fy - 0.55, 0.18)); }
-  g.add(box(w, 0.25, 0.3, M({ color: 0xe8e2d4 }), 0, 3.0, 0.1));
-  if (shop) { g.add(box(w - 0.6, 2.2, 0.06, glass, 0, 1.3, 0.03)); g.add(box(w - 0.4, 0.5, 0.12, M({ map: signTex(shop.name, shop.bg, shop.fg, 1024, 160, 100) }), 0, 2.65, 0.1));
-    if (shop.awning) { const aw = box(w - 0.4, 0.06, 1.2, M({ map: shop.awning }), 0, 2.35, 0.6); aw.rotation.x = 0.25; g.add(aw); } }
+  for (let fy = shop ? 4.4 : 3.6; fy < h - 0.8; fy += 2.7) for (let fx = -w / 2 + 0.9; fx < w / 2 - 0.5; fx += 1.5) { g.add(box(0.9, 1.3, 0.06, glass, fx + 0.25, fy, 0.02)); g.add(box(1.04, 0.08, 0.14, white, fx + 0.25, fy - 0.7, 0.06)); g.add(box(1.04, 0.1, 0.08, white, fx + 0.25, fy + 0.7, 0.04)); if (r() < 0.35) g.add(box(0.95, 0.25, 0.25, M({ color: 0x3a8a3a }), fx + 0.25, fy - 0.55, 0.18)); }
+  g.add(box(w, 0.25, 0.3, M({ color: 0xe8e2d4 }), 0, 3.25, 0.1));
+  if (shop) { const iw = w - 0.6; const n = shop.name;
+    // Innenraum: Boden, Decke mit Lichtband, Rückwand
+    g.add(box(iw, 0.04, SD, M({ map: T.planks(n === 'EISCAFÉ' ? 0xd8c8b0 : 0xb89a7a, 2, 1, 5), roughness: 0.6 }), 0, 0.02, -SD / 2)); g.add(box(iw, 0.05, SD, M({ color: 0xf4f2ee }), 0, GH - 0.03, -SD / 2));
+    for (const z of [-0.8, -2.2]) g.add(box(iw * 0.7, 0.04, 0.25, new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff4e0, emissiveIntensity: 0.9 }), 0, GH - 0.07, z));
+    const back = M({ color: n === 'FAHRSCHULE' ? 0xdfe8f4 : n === 'BLUMEN' ? 0xe8f0e0 : n === 'EISCAFÉ' ? 0xf8e8ee : 0xf2ece0, roughness: 0.9 }); g.add(box(iw, GH, 0.05, back, 0, GH / 2, -SD + 0.02));
+    const fill = (cols, rows, y0, dy, sx, sh) => { for (let j = 0; j < rows; j++) { g.add(box(iw - 0.4, 0.04, 0.35, M({ color: 0xb08a5a }), 0, y0 + j * dy, -SD + 0.22)); for (let i = 0; i < Math.floor((iw - 0.5) / sx); i++) { const c = cols[Math.floor(r() * cols.length)]; g.add(box(sx * 0.8, sh * (0.7 + r() * 0.3), 0.24, M({ color: c, roughness: 0.6 }), -iw / 2 + 0.35 + i * sx, y0 + j * dy + sh / 2 + 0.02, -SD + 0.22)); } } };
+    if (n === 'FAHRSCHULE') { // Theorieraum: Leinwand mit Schild, Tische, Stühle, Plakate
+      g.add(box(1.8, 1.0, 0.04, M({ color: 0xffffff }), 0, 1.75, -SD + 0.06)); g.add(box(0.5, 0.5, 0.02, M({ color: 0xd8242a }), 0, 1.75, -SD + 0.09)); g.add(box(0.3, 0.08, 0.02, white, 0, 1.75, -SD + 0.1));
+      for (const px of [-iw / 2 + 0.6, iw / 2 - 0.6]) g.add(box(0.6, 0.8, 0.02, M({ color: px < 0 ? 0x2a6ad0 : 0xf0c02a }), px, 1.7, -SD + 0.06));
+      for (let i = 0; i < 2; i++) for (let j = -1; j <= 1; j++) { const tx = j * (iw / 3.2), tz = -1.0 - i * 0.9; g.add(box(0.9, 0.05, 0.45, M({ color: 0xe8e4dc }), tx, 0.74, tz)); for (const sx of [-0.4, 0.4]) for (const sz of [-0.18, 0.18]) g.add(box(0.03, 0.72, 0.03, M({ color: 0x5a5a5e }), tx + sx, 0.36, tz + sz)); g.add(box(0.4, 0.05, 0.4, M({ color: 0x2a6ad0 }), tx, 0.46, tz + 0.45)); g.add(box(0.4, 0.45, 0.05, M({ color: 0x2a6ad0 }), tx, 0.7, tz + 0.66)); g.add(box(0.3, 0.02, 0.22, M({ color: 0xfaf6e8 }), tx + 0.1, 0.78, tz)); } }
+    else if (n === 'BLUMEN') { const fc = [0xe84a6a, 0xf0c02a, 0xf4f4f0, 0xa04ad8, 0xf07a2a, 0xd8242a, 0x8ad0f0];
+      for (let row = 0; row < 3; row++) for (let i = 0; i < Math.floor(iw / 0.45); i++) { const x = -iw / 2 + 0.3 + i * 0.45, z = -SD + 0.4 + row * 0.6, y = 0.3 + (2 - row) * 0.35; g.add(cyl(0.16, 0.13, 0.3, M({ color: 0x6a7a8a, metalness: 0.6, roughness: 0.3 }), x, y, z, 12)); g.add(box(0.5, 0.04, 0.3, M({ color: 0x8a6a4a }), x, y - 0.17, z)); for (let k = 0; k < 6; k++) { g.add(cyl(0.006, 0.006, 0.4, M({ color: 0x3a7a2a }), x + (r() - 0.5) * 0.15, y + 0.3, z + (r() - 0.5) * 0.15, 4)); g.add(sphere(0.05, M({ color: fc[(i + k + row) % fc.length], roughness: 0.7 }), x + (r() - 0.5) * 0.18, y + 0.5 + r() * 0.1, z + (r() - 0.5) * 0.16, 8)); } }
+      g.add(box(1.2, 0.95, 0.5, M({ color: 0x7a5a3a }), iw / 2 - 0.8, 0.48, -0.9)); }
+    else if (n === 'EISCAFÉ') { // Eistheke mit Sorten, Tischchen, Kaffeemaschine
+      const th = new THREE.Group(); th.position.set(-iw / 2 + 1.4, 0, -1.6); g.add(th); th.add(box(2.4, 0.95, 0.7, M({ color: 0xf4f4f0 }), 0, 0.48, 0, 0.02)); th.add(box(2.4, 0.35, 0.6, new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, roughness: 0.02, depthWrite: false }), 0, 1.12, 0.05));
+      const ic = [0xf4c8d8, 0x8a5a3a, 0xf8f0d8, 0x9ad87a, 0xf0e070, 0xd84a6a, 0x7ab0e8, 0xf4a060]; ic.forEach((c, i) => { th.add(box(0.26, 0.08, 0.26, M({ color: 0xd8dce2, metalness: 0.7 }), -1.0 + (i % 4) * 0.66 / 1.0, 0.97, -0.12 + Math.floor(i / 4) * 0.3)); th.add(sphere(0.12, M({ color: c, roughness: 0.6 }), -1.0 + (i % 4) * 0.66, 1.0, -0.12 + Math.floor(i / 4) * 0.3, 10)).scale.set(1, 0.45, 1); });
+      g.add(box(0.5, 0.6, 0.4, M({ color: 0x2a2a2e, metalness: 0.5 }), -iw / 2 + 0.6, 1.25, -SD + 0.3)); fill([0xf4f4f0, 0xd8e8f0, 0xf8d8e0], 1, 1.6, 0.4, 0.25, 0.2);
+      { const au = new THREE.Group(); au.position.set(-iw / 2 + 1.4, 0, 0.42); g.add(au); au.add(box(2.2, 1.0, 0.55, M({ color: 0x7ac8e8, roughness: 0.5 }), 0, 0.5, 0, 0.03)); au.add(box(2.3, 0.06, 0.65, M({ color: 0xf4f4f0 }), 0, 1.03, 0)); [0xf4c8d8, 0x8a5a3a, 0xf8f0d8, 0x9ad87a, 0xf0e070, 0xd84a6a].forEach((c, i) => { au.add(box(0.28, 0.06, 0.22, M({ color: 0xd8dce2, metalness: 0.7 }), -0.85 + i * 0.34, 1.09, 0)); au.add(sphere(0.11, M({ color: c, roughness: 0.6 }), -0.85 + i * 0.34, 1.12, 0, 10)).scale.set(1, 0.5, 1); });
+        au.add(box(2.2, 0.32, 0.5, new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.2, roughness: 0.02, depthWrite: false }), 0, 1.25, 0.02)); const ec = document.createElement('canvas'); ec.width = 512; ec.height = 96; { const x = ec.getContext('2d'); x.fillStyle = '#f4f4f0'; x.fillRect(0, 0, 512, 96); x.fillStyle = '#d84a7a'; x.font = 'bold 60px Poppins'; x.textAlign = 'center'; x.fillText('EIS ZUM MITNEHMEN', 256, 70); } const et = new THREE.CanvasTexture(ec); et.colorSpace = THREE.SRGBColorSpace; au.add(box(2.2, 0.3, 0.03, M({ map: et }), 0, 0.72, 0.29)); }
+      for (const tx of [iw / 2 - 1.0, iw / 2 - 2.2]) { g.add(cyl(0.32, 0.32, 0.03, M({ color: 0xf4f4f0 }), tx, 0.74, -1.3, 16)); g.add(cyl(0.03, 0.03, 0.74, M({ color: 0x5a5a5e }), tx, 0.37, -1.3, 6)); for (const sx of [-0.5, 0.5]) { g.add(cyl(0.18, 0.18, 0.04, M({ color: 0x7ac8e8 }), tx + sx, 0.46, -1.3, 12)); g.add(box(0.34, 0.36, 0.04, M({ color: 0x7ac8e8 }), tx + sx * 1.35, 0.66, -1.3)); } } }
+    else { const cols = n === 'APOTHEKE' ? [0xf4f4f4, 0x3a8a5a, 0xd8e8f0] : n === 'BÄCKEREI' ? [0xc8863a, 0xe0b070, 0x9a5a2a] : n === 'BUCHLADEN' ? [0x2a4a8a, 0x8a2a2a, 0x2a6a3a, 0xd8b040] : n === 'POST' ? [0xf0c02a, 0xc8a070, 0xe8d8b0] : [0xd8342a, 0x2a6ad0, 0xf0c02a, 0x3a8a3a, 0xf4f4f0];
+      fill(cols, 4, 0.35, 0.55, 0.32, 0.38); g.add(box(1.4, 1.0, 0.55, M({ color: 0xe8e4dc }), iw / 2 - 1.0, 0.5, -1.0)); g.add(box(0.35, 0.3, 0.3, M({ color: 0x2a2a2e }), iw / 2 - 1.0, 1.15, -1.0)); }
+    // Schaufenster: Rahmen, Scheibe, Tür, Schild, Markise
+    const fr = M({ color: 0x2a2c30, roughness: 0.4, metalness: 0.4 });
+    g.add(box(iw, 0.5, 0.1, wallM, 0, 0.25, 0.02)); g.add(box(iw, 0.12, 0.12, fr, 0, 0.52, 0.05)); g.add(box(iw, 0.12, 0.12, fr, 0, GH - 0.36, 0.05)); for (const fx of [-iw / 2, -iw / 6, iw / 6, iw / 2]) g.add(box(0.1, GH - 0.4, 0.12, fr, fx, (GH - 0.4) / 2 + 0.2, 0.05));
+    g.add(box(iw, GH - 0.9, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xd8ecf8, transparent: true, opacity: 0.14, roughness: 0.03, metalness: 0.1, depthWrite: false }), 0, 0.5 + (GH - 0.9) / 2, 0.04));
+    g.add(box(w - 0.4, 0.5, 0.12, M({ map: signTex(n, shop.bg, shop.fg, 1024, 160, 100) }), 0, 2.95, 0.12));
+    if (shop.awning) { const aw = box(w - 0.4, 0.06, 1.2, M({ map: shop.awning }), 0, 2.62, 0.62); aw.rotation.x = 0.25; g.add(aw); } }
   else { g.add(box(1.1, 2.1, 0.08, M({ color: 0x6a3a20, roughness: 0.6 }), -w / 4, 1.05, 0.04)); for (let fx = 0.2; fx < w / 2 - 0.6; fx += 1.4) g.add(box(0.9, 1.2, 0.06, glass, fx, 1.5, 0.03)); }
   g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }
 export function stripes(a, b) { const [c, x] = cv(256, 64); for (let i = 0; i < 8; i++) { x.fillStyle = i % 2 ? a : b; x.fillRect(i * 32, 0, 32, 64); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; t.repeat.set(3, 1); return t; }

@@ -1,6 +1,6 @@
 // Folge 16 „Das Date“ – Blumen (Abstimmung 8): Mamas Auto zum Bahnhof, Zug fährt ein, Lea, „ganz anders als auf dem Profilbild“,
 // Eiscafé, Park (3 Stunden ohne Gaming-Wort), Restaurant Kerzenlicht, Tür aufhalten, kerzengerade, Kribbeln – Frage: Ja oder Nein? Timing f16/plan/timeline.json
-import { initSerie, L, NACH9 } from './serie.js';
+import { initSerie, L, NACH9, NEBEN } from './serie.js';
 import { buildLaden, RX } from './laden2.js';
 import { buildBahnhof, buildPark, BX, PKX } from './bahnhof.js';
 import { LEA, addLea } from './lea.js';
@@ -24,7 +24,9 @@ const cone = (c) => { const g = new THREE.Group(); const w = new THREE.Mesh(new 
 const eisD = prop(cone(0xf4c8d8)), eisL = prop(cone(0x8a5a3a));
 const mamaCar = car(0xd8342a); E.scene.add(mamaCar); mamaCar.visible = false; onHide.push(() => { mamaCar.visible = false; });
 // Eiscafé-Tisch auf dem Gehweg
-const EX = RX + RS.A.shops['EISCAFÉ'].position.x;
+const EX = RX + RS.A.shops['EISCAFÉ'].position.x; const EIW = RS.A.shops['EISCAFÉ'].userData.w - 0.6;
+const gaeste = [0, 1, 2].map(i => person({ ...NEBEN, hautfarbe: [0.1, 0.4, 0.0][i], frisur: ['buzz', 'mittelscheitel', 'vokuhila'][i], oberteil: 'tshirt', shirtFarbe: ['#3a8a5a', '#c87a2a', '#6a4ad0'][i] }));
+function eisGaeste(t) { const RDZ = 2.4; [[EX + EIW / 2 - 1.0 - 0.5, 1], [EX + EIW / 2 - 1.0 + 0.5, -1], [EX + EIW / 2 - 2.2 - 0.5, 1]].forEach(([x, f], i) => { const g = place(gaeste[i], [x, 0.0, RDZ - 1.3], f * Math.PI / 2, { sit: true, seatH: 0.46 }, i % 2 ? 'grin' : 'smug', t); g.userData.setMouthOpen(0.3 * Math.abs(Math.sin(t * 7 + i))); }); }
 const bistro = new THREE.Group(); E.scene.add(bistro); bistro.position.set(EX, 0.12, 3.6);
 { const wm = M({ color: 0xf4f4f0, roughness: 0.4 }), st = M({ color: 0x2a2e34, metalness: 0.6, roughness: 0.4 }); bistro.add(cyl(0.38, 0.38, 0.03, wm, 0, 0.74, 0, 20)); bistro.add(cyl(0.03, 0.03, 0.74, st, 0, 0.37, 0, 8)); bistro.add(cyl(0.22, 0.22, 0.02, st, 0, 0.01, 0, 16));
   for (const sx of [-1, 1]) { const ch = new THREE.Group(); ch.position.set(sx * 0.62, 0, 0); ch.rotation.y = -sx * Math.PI / 2; bistro.add(ch); ch.add(cyl(0.2, 0.2, 0.03, M({ color: 0x7ac8e8 }), 0, 0.46, 0, 16)); ch.add(box(0.38, 0.4, 0.03, M({ color: 0x7ac8e8 }), 0, 0.7, -0.18, 0.02)); for (const [a, b] of [[-0.14, -0.14], [0.14, -0.14], [-0.14, 0.14], [0.14, 0.14]]) ch.add(cyl(0.012, 0.012, 0.46, st, a, 0.23, b, 6)); }
@@ -52,7 +54,8 @@ const KO = t => KOMM(t, S(5) + 0.2, 'rosenrot.mia', 'BLUMEN!! pralinen sind was 
 SH[5] = [(k, t) => { hideAll(); const d = place(dD, [EX - 1.5, 0.12, 3.7], 0.2, { hold: true }, 'smug', t); d.userData.hands[0].add(strauss); return { c: cam([EX - 1.3, 1.5, 6.0], [EX - 1.3, 1.5, 5.8], [EX - 1.5, 1.2, 3.7], [EX - 1.5, 1.2, 3.7], k, 54, 4), mode: L.STREET, draw: KO(t) }; }];
 SH[6] = [(k, t) => { hideAll(); const d = place(dD, [EX - 1.5, 0.12, 3.7], 0.2, { hold: true }, 'grin', t); d.userData.hands[0].add(strauss); glitter(d, t, -0.2); const h = head(d, 0.0); return { c: cam([h.x + 0.25, h.y, h.z + 1.9], [h.x + 0.22, h.y, h.z + 1.7], [h.x, h.y - 0.25, h.z], [h.x, h.y - 0.25, h.z], k, 46, 3), mode: L.STREET, draw: x => HUD.arrowLabel(x, s, 'BLUMEN 💐', proj(wpos(strauss, [0, 0.1, 0])), [760, 1480], since(t, S(6), 0.25)) }; }];
 // 7 Mit Mamas Auto zum Bahnhof
-SH[7] = [(k, t) => { hideAll(); const x0 = RX - 8 + (t - S(7)) * 6; mamaCar.visible = true; mamaCar.position.set(x0, 0, 7.4); mamaCar.rotation.set(0, 0, 0); return { c: cam([x0 - 2.5, 1.6, 11.0], [x0 + 0.5, 1.6, 11.0], [x0 + 0.5, 0.9, 7.4], [x0 + 1.5, 0.9, 7.4], k, 54, 6), mode: L.STREET, draw: x => HUD.arrowLabel(x, s, 'MAMAS AUTO 🚗', proj(V(x0, 1.8, 7.4)), [540, 480], since(t, Wt('auto'), 0.25)) }; }];
+SH[7] = [(k, t) => { hideAll(); const x0 = RX - 8 + (t - S(7)) * 6; mamaCar.visible = true; mamaCar.position.set(x0, 0, 7.4); mamaCar.rotation.set(0, 0, 0); mamaCar.updateMatrixWorld(true); const sp = mamaCar.localToWorld(mamaCar.userData.seat(-1)); const d = place(dD, [sp.x, sp.y, sp.z], Math.PI / 2, { sit: true, seatH: 0.44, typing: true }, 'grin', t); d.userData.hands[1].add(strauss2); const nb = (RS.A.near || []).filter(o => o.visible); nb.forEach(o => o.visible = false); onHide.push(() => nb.forEach(o => o.visible = true));
+  return { c: cam([x0 + 0.4, 1.5, 3.2], [x0 + 1.4, 1.5, 3.2], [x0 + 0.1, 1.05, 7.4], [x0 + 1.1, 1.05, 7.4], k, 48, 6), mode: L.STREET, draw: x => HUD.arrowLabel(x, s, 'MAMAS AUTO 🚗', proj(V(x0 + 1.2, 1.9, 7.4)), [540, 480], since(t, Wt('auto'), 0.25)) }; }];
 // 8 Der Zug fährt ein. / 9 Und da ist sie: / 10 Lea.
 const DOOR = BH.A.doorX, PZ = 0.4;
 const DS = [BX + DOOR + 0.2, PZ, -0.2];
@@ -69,7 +72,7 @@ SH[12] = [(k, t) => { hideAll(); const [d, l] = meet(t, 'shock'); return { c: fa
 SH[13] = [(k, t) => { hideAll(); const [d, l] = meet(t, 'neutral', 'grin'); const c = faceCam(d, 0.9, -0.35, 0.0, k, 0.1, 44, 3); return { c, mode: L.STREET, draw: x => { const kk = since(t, Wt('rot') - 0.1, 0.4); if (kk > 0) { x.save(); x.fillStyle = `rgba(255,60,90,${0.18 * Math.min(1, kk)})`; x.fillRect(0, 0, W, H); x.restore(); } HUD.arrowLabel(x, s, 'ROT 😳', proj(wpos(d.userData.head, [0.08, 0.05, 0.14])), [760, 480], since(t, Wt('rot'), 0.25)); } }; }];
 // 14 Erste Station: / 15 Eis essen. / 16 Lea lacht
 SH[14] = [(k, t) => { hideAll(); const wx = EX - 3.2 + 1.2 * k; place(dD, [wx, 0.12, 4.4], Math.PI / 2, { walk: t * 6.5, amp: 0.4 }, 'grin', t); place(lea, [wx - 0.1, 0.12, 5.0], Math.PI / 2, { walk: t * 6.5 + 1.5, amp: 0.4 }, 'grin', t); return { c: cam([EX - 0.5, 2.0, 10.0], [EX - 0.3, 1.95, 9.7], [EX - 0.8, 1.6, 3.0], [EX - 0.6, 1.6, 3.0], k, 52, 6), mode: L.STREET, draw: x => HUD.arrowLabel(x, s, 'STATION 1: EISCAFÉ 🍦', proj(V(EX, 3.0, 2.4)), [540, 420], since(t, S(14), 0.25)) }; }];
-function eisSit(t, fD, fL) { const d = place(dD, [EX - 0.62, 0.12, 3.6], Math.PI / 2, { sit: true, seatH: 0.47, hold: true }, fD, t); d.userData.hands[0].add(eisD); const l = place(lea, [EX + 0.62, 0.12, 3.6], -Math.PI / 2, { sit: true, seatH: 0.47, hold: true }, fL, t); l.userData.hands[0].add(eisL); return [d, l]; }
+function eisSit(t, fD, fL) { eisGaeste(t); const d = place(dD, [EX - 0.62, 0.12, 3.6], Math.PI / 2, { sit: true, seatH: 0.47, hold: true }, fD, t); d.userData.hands[0].add(eisD); const l = place(lea, [EX + 0.62, 0.12, 3.6], -Math.PI / 2, { sit: true, seatH: 0.47, hold: true }, fL, t); l.userData.hands[0].add(eisL); return [d, l]; }
 SH[15] = [(k, t) => { hideAll(); const [d, l] = eisSit(t, 'grin', 'grin'); return { c: cam([EX + 0.1, 1.5, 6.0], [EX + 0.1, 1.48, 5.7], [EX, 0.95, 3.6], [EX, 0.95, 3.6], k, 50, 5), mode: L.STREET }; }];
 SH[16] = [(k, t) => { hideAll(); const [d, l] = eisSit(t, 'smug', 'grin'); l.userData.head.rotation.set(-0.25 + 0.08 * Math.sin(t * 14), 0, 0.1); l.updateMatrixWorld(true); l.userData.setMouthOpen(0.7 + 0.3 * Math.abs(Math.sin(t * 12)));
   return { c: faceCam(l, 1.05, -0.45, 0.0, k, 0.1, 46, 3), mode: L.STREET, draw: x => blase(x, 'HAHAHA 😂', [700, 440], since(t, Wt('lacht'), 0.2)) }; }];
@@ -84,8 +87,10 @@ SH[20] = [(k, t) => { hideAll(); return { c: camR([-1.5, 2.2, 10.5], [-1.3, 2.1,
 SH[21] = [(k, t) => { hideAll(); sitDate(t); return { c: camR([-1.6, 1.7, 2.1], [-1.4, 1.65, 1.95], [0.6, 0.9, 0.9], [0.6, 0.9, 0.9], k, 50, 5), mode: ABEND }; }];
 SH[22] = [(k, t) => { hideAll(); sitDate(t); const cp = wpos(tbl.userData.candle, [0, 0.12, 0]); return { c: cam([cp.x + 0.6, cp.y + 0.2, cp.z + 0.55], [cp.x + 0.52, cp.y + 0.18, cp.z + 0.48], [cp.x, cp.y, cp.z], [cp.x, cp.y, cp.z], k, 40, 2), mode: ABEND, draw: x => HUD.arrowLabel(x, s, 'KERZENLICHT 🕯️', proj(cp), [540, 480], since(t, S(22), 0.25)) }; }];
 const DOORP = [RX + 4.7, 0.12, 3.1];
-SH[23] = [(k, t) => { hideAll(); const d = place(dD, [RX + 4.0, 0.12, 3.0], Math.PI / 2, { present: true }, 'smug', t); place(lea, [RX + 4.8 + 0.6 * (1 - k), 0.12, 3.2 - 0.6 * k], Math.PI + 0.3, { walk: t * 6, amp: 0.35 }, 'grin', t);
-    return { c: camR([2.6, 1.6, 6.8], [2.7, 1.58, 6.5], [4.4, 1.2, 2.9], [4.4, 1.2, 2.9], k, 50, 5), mode: ABEND, draw: x => HUD.arrowLabel(x, s, 'TÜR AUF ✓', proj(V(RX + 4.7, 2.0, 2.5)), [760, 480], since(t, Wt('tür'), 0.25)) }; },
+const TUER = RS.A.tuer; onHide.push(() => { TUER.rotation.y = 0; });
+SH[23] = [(k, t) => { hideAll(); TUER.rotation.y = -1.35 * ease(clamp((t - S(23) + 0.1) / 0.5)); TUER.updateMatrixWorld(true); const hp = TUER.localToWorld(V(1.1, 0, 0)); const d = place(dD, [hp.x + 0.35, 0.12, hp.z + 0.2], -Math.PI / 2 - 0.4, { present: true }, 'smug', t); const f = ease(k);
+    place(lea, [RX + 5.9 - 1.3 * f, 0.12, 4.4 - 1.5 * f], Math.atan2(-1.3, -1.5), { walk: t * 6, amp: 0.35 }, 'grin', t);
+    return { c: camR([2.2, 1.7, 7.6], [2.35, 1.68, 7.3], [4.6, 1.3, 2.8], [4.6, 1.3, 2.8], k, 50, 5), mode: ABEND, draw: x => HUD.arrowLabel(x, s, 'TÜR AUF ✓', proj(TUER.localToWorld(V(0.55, 2.2, 0))), [760, 480], since(t, Wt('tür'), 0.25)) }; },
   (k, t) => { hideAll(); const [d] = sitDate(t, 'smug', 'grin'); const sp = V(SD.x, 0, SD.z); const ry = d.rotation.y, pp = V(Math.cos(ry), 0, -Math.sin(ry));
     return { c: cam([sp.x + pp.x * 1.8, 1.15, sp.z + pp.z * 1.8], [sp.x + pp.x * 1.65, 1.15, sp.z + pp.z * 1.65], [sp.x, 0.95, sp.z], [sp.x, 0.95, sp.z], k, 50, 4), mode: ABEND, draw: x => HUD.arrowLabel(x, s, 'KERZENGERADE ✓', proj(wpos(d.userData.torso, [0, 0.4, -0.15])), [760, 480], since(t, Wt('kerzengerade'), 0.25)) }; }];
 // 24 Lea sagt: / 25 schönster Tag / 26 schaut ihn an / 27 Ganz lange. / 28 Kribbeln / 29 Frage

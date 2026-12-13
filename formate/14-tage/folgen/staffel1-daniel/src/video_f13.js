@@ -4,6 +4,7 @@
 import { initSerie, L, NACH9, NEBEN, MAMA, addMama } from './serie.js';
 import { buildKueche, KX } from './kueche.js';
 import { car } from './friseur.js';
+import { auto } from './autos.js';
 const K = await initSerie(13);
 const { THREE, E, V, ease, clamp, person, prop, onHide, hideAll, place, proj, wpos, cam, CLEAN, S, Wt, since, head, PIL, roachAt, ROOMSTAND, shake, glitter, counter, HUD, s, W, H, M, box, sphere, cyl, KOMM, Z } = K;
 const camK = K.camAt(KX);
@@ -24,24 +25,7 @@ const beet = new THREE.Group(); E.scene.add(beet); beet.position.set(KX + 3.8, 0
 { beet.add(box(3.0, 0.22, 0.95, M({ color: 0xb8b2a6, roughness: 0.9 }), 0, 0.11, 0)); beet.add(box(2.85, 0.05, 0.8, M({ color: 0x4a3222, roughness: 1 }), 0, 0.22, 0));
   const fc = [0xe84a6a, 0xf0c02a, 0xf4f4f0, 0xa04ad8, 0xf07a2a]; const r = K.rng(9); for (let i = 0; i < 46; i++) { const fx = -1.35 + r() * 2.7, fz = -0.35 + r() * 0.7; beet.add(cyl(0.008, 0.008, 0.16, M({ color: 0x3a7a2a }), fx, 0.3, fz, 5)); beet.add(sphere(0.035, M({ color: fc[i % 5], roughness: 0.7 }), fx, 0.39, fz, 8)); } }
 // Fahrschulauto (offenes Innenleben für die Kamera), vorne = +x, Fahrer links (−z)
-const fcar = new THREE.Group(); E.scene.add(fcar);
-{ const body = M({ color: 0xf4f4f0, roughness: 0.3, metalness: 0.3 }), blue = M({ color: 0x2a6ad0, roughness: 0.35 }), dark = M({ color: 0x1a1c22, roughness: 0.6 }), seatM = M({ color: 0x2a2c34, roughness: 0.8 }), tyre = M({ color: 0x151515, roughness: 0.9 });
-  fcar.add(box(4.0, 0.36, 1.75, body, 0, 0.42, 0, 0.12));                                     // Unterboden
-  for (const sz of [-1, 1]) { fcar.add(box(2.1, 0.42, 0.07, body, -0.2, 0.8, sz * 0.84, 0.03)); fcar.add(box(2.1, 0.08, 0.08, blue, -0.2, 0.7, sz * 0.86)); } // Türen + Streifen
-  fcar.add(box(1.15, 0.36, 1.75, body, 1.42, 0.78, 0, 0.1)); fcar.add(box(0.95, 0.42, 1.75, body, -1.55, 0.8, 0, 0.1));   // Motorhaube, Heck
-  fcar.add(box(2.0, 0.06, 1.66, body, -0.25, 1.5, 0, 0.03));                                   // Dach
-  for (const [px, pz] of [[0.72, -0.8], [0.72, 0.8], [-1.2, -0.8], [-1.2, 0.8]]) { const p = box(0.07, 0.5, 0.07, body, px, 1.25, pz); if (px > 0) p.rotation.z = 0.45; fcar.add(p); }
-  fcar.add(box(0.32, 0.22, 1.6, dark, 0.62, 0.9, 0, 0.04));                                    // Armaturenbrett
-  const ws = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 1.6), new THREE.MeshPhysicalMaterial({ color: 0xd8ecff, transparent: true, opacity: 0.12, roughness: 0.03, depthWrite: false, side: THREE.DoubleSide })); ws.position.set(0.84, 1.24, 0); ws.rotation.set(0, Math.PI / 2, 0); ws.rotateX(-0.45); fcar.add(ws);
-  for (const [x, w, h] of [[0.75, 0.06, 0.04]]) fcar.add(box(w, h, 0.4, M({ color: 0x3a8ad0, emissive: 0x2a6ad0, emissiveIntensity: 0.6 }), x - 0.12, 1.02, -0.38));
-  const wheel = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.022, 8, 24), dark); wheel.position.set(0.38, 0.98, -0.38); wheel.rotation.y = Math.PI / 2; wheel.rotation.x = 0; wheel.rotation.z = 0; const wg = new THREE.Group(); wg.position.set(0.38, 0.98, -0.38); wg.rotation.z = -0.45; fcar.add(wg); wheel.position.set(0, 0, 0); wg.add(wheel); wg.add(cyl(0.03, 0.03, 0.2, dark, 0.1, 0, 0, 8)).rotation.z = Math.PI / 2;
-  for (const sz of [-0.38, 0.38]) { fcar.add(box(0.48, 0.12, 0.5, seatM, -0.15, 0.6, sz, 0.04)); const b = box(0.1, 0.7, 0.5, seatM, -0.42, 0.95, sz, 0.04); b.rotation.z = 0.15; fcar.add(b); fcar.add(box(0.1, 0.16, 0.3, seatM, -0.5, 1.37, sz, 0.03)); }
-  fcar.add(box(0.5, 0.5, 1.6, seatM, -1.0, 0.8, 0, 0.04));                                      // Rückbank
-  for (const sx of [-1.3, 1.3]) for (const sz of [-0.82, 0.82]) { const w = cyl(0.34, 0.34, 0.24, tyre, sx, 0.34, sz, 18); w.rotation.x = Math.PI / 2; fcar.add(w); }
-  for (const sz of [-0.6, 0.6]) fcar.add(box(0.05, 0.14, 0.3, new THREE.MeshStandardMaterial({ color: 0xfff6d0, emissive: 0xfff2c0, emissiveIntensity: 0.4 }), 2.0, 0.75, sz));
-  const sc = document.createElement('canvas'); sc.width = 512; sc.height = 128; { const x = sc.getContext('2d'); x.fillStyle = '#f0c02a'; x.fillRect(0, 0, 512, 128); x.fillStyle = '#1a1a1a'; x.font = 'bold 72px Poppins'; x.textAlign = 'center'; x.fillText('FAHRSCHULE', 256, 90); }
-  const st = new THREE.CanvasTexture(sc); st.colorSpace = THREE.SRGBColorSpace; const sm = M({ map: st, roughness: 0.4 }); const sign = box(0.9, 0.22, 0.12, sm, -0.25, 1.65, 0); fcar.add(sign);
-  fcar.traverse(o => { if (o.isMesh) o.castShadow = true; }); }
+const fcar = auto(0xf4f4f0, { schild: 'FAHRSCHULE', streifen: 0x2a6ad0, kennz: 'FS 3310' }); E.scene.add(fcar);   // Nils 13.12.: Dach höher, echte Scheiben
 fcar.visible = false;
 const CARSEAT = (c, side) => wpos(c, [-0.12, 0.14, side * 0.38]);   // Fußpunkt der Sitzenden
 // Schilder vor der Fahrschule

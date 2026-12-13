@@ -110,7 +110,18 @@ export function buildKueche(E) {
   bld.add(box(0.6, RH, 0.3, facM, -BW / 2 + 0.3, RH / 2, -0.12)); bld.add(box(0.3, RH, 0.3, facM, BW / 2 - 0.15, RH / 2, -0.12));
   for (let fy = 4.2; fy < 10; fy += 2.7) for (const fx of [-3.2, -1.6, 0, 1.6, 3.2]) { bld.add(box(0.9, 1.3, 0.06, M({ color: 0x8ab0c8, roughness: 0.15, metalness: 0.4 }), fx, fy, 0.06)); bld.add(box(1.04, 0.08, 0.14, M({ color: 0xf4f2ea }), fx, fy - 0.7, 0.1)); }
   const roofS = gable(BW + 0.6, 2.4, 8.4, M({ map: T.roof(0x5a6a7a, 3, 2) })); roofS.position.set(0, 10.5, -4.1); bld.add(roofS); bld.add(box(BW, 10.5 - RH, 8, facM, 0, RH + (10.5 - RH) / 2, -4.4));
-  bld.add(box(1.2, 2.3, 0.08, M({ color: 0x6a4a3a, roughness: 0.5 }), 3.3, 1.15, 0.1)); bld.add(box(1.6, 0.12, 1.0, M({ color: 0xb8b2a6 }), 3.3, 0.18, 0.5)); bld.add(box(0.5, 0.25, 0.02, M({ color: 0xc8a040 }), 2.4, 1.4, 0.14));
+  { // Eingang rechts neben dem Fensterband: Wand mit Türöffnung, Windfang dahinter, Tür mit Glas an Scharnier (A.tuer.rotation.y < 0 = offen)
+    const ew = M({ color: 0xf2f0ea, roughness: 0.9 }); const xL = RW + 0.05 - 1.4, xR = BW / 2 - 0.3; // in bld-Koordinaten (bld bei x = 1,4)
+    bld.add(box(2.7 - xL, RH, 0.3, ew, (xL + 2.7) / 2, RH / 2, -0.12)); bld.add(box(xR - 3.9, RH, 0.3, ew, (3.9 + xR) / 2, RH / 2, -0.12)); bld.add(box(1.2, RH - 2.3, 0.3, ew, 3.3, 2.3 + (RH - 2.3) / 2, -0.12));
+    bld.add(box(1.2, 2.3, 0.05, M({ color: 0x3a2a20, roughness: 0.8 }), 3.3, 1.15, -1.6)); bld.add(box(0.05, 2.3, 1.5, ew, 2.72, 1.15, -0.85)); bld.add(box(0.05, 2.3, 1.5, ew, 3.88, 1.15, -0.85)); bld.add(box(1.2, 0.05, 1.5, ew, 3.3, 2.3, -0.85)); bld.add(box(1.2, 0.03, 1.5, M({ color: 0x5a3a2a }), 3.3, 0.13, -0.85));
+    const lamp = new THREE.MeshStandardMaterial({ color: 0xfff0d0, emissive: 0xffc070, emissiveIntensity: 1.2 }); bld.add(box(0.5, 0.04, 0.3, lamp, 3.3, 2.26, -0.8));
+    const fr = M({ color: 0x2a2c30, roughness: 0.4, metalness: 0.4 }); for (const sx of [2.7, 3.9]) bld.add(box(0.08, 2.32, 0.34, fr, sx, 1.16, -0.1)); bld.add(box(1.28, 0.1, 0.34, fr, 3.3, 2.32, -0.1));
+    const tuer = new THREE.Group(); tuer.position.set(2.75, 0.12, 0.02); bld.add(tuer); A.tuer = tuer;
+    tuer.add(box(1.1, 2.15, 0.06, M({ color: false ? 0x5a2a1a : 0x2a2c30, roughness: 0.5 }), 0.55, 1.08, 0)); tuer.add(box(0.7, 1.3, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xd8ecf8, transparent: true, opacity: 0.3, roughness: 0.03, depthWrite: false }), 0.55, 1.25, 0.04));
+    tuer.add(box(0.05, 0.4, 0.06, M({ color: 0xd8b060, metalness: 0.9, roughness: 0.2 }), 0.98, 1.05, 0.08));
+    bld.add(box(1.6, 0.12, 1.0, M({ color: 0xb8b2a6 }), 3.3, 0.18, 0.5));
+    if (false) { const mk = document.createElement('canvas'); mk.width = 256; mk.height = 340; { const x = mk.getContext('2d'); x.fillStyle = '#1e2a24'; x.fillRect(0, 0, 256, 340); x.fillStyle = '#f4e2a8'; x.font = 'bold 34px Poppins'; x.textAlign = 'center'; x.fillText('SPEISEKARTE', 128, 50); x.font = '24px Poppins'; ['Pizza  9,50', 'Pasta  11,00', 'Tiramisu  6,00', 'Espresso  2,50'].forEach((t, i) => x.fillText(t, 128, 110 + i * 50)); } const mt = new THREE.CanvasTexture(mk); mt.colorSpace = THREE.SRGBColorSpace; const ms = new THREE.Mesh(new THREE.PlaneGeometry(0.45, 0.6), M({ map: mt })); ms.position.set(4.35, 1.4, 0.05); bld.add(ms); }
+  }
   const fcols = [0xf0d8a8, 0xd8b8a0, 0xc8d8e0, 0xe8c8c0, 0xd0e0c0, 0xf0e0c8, 0xc8c0d8];
   const shops = [null, { name: 'FAHRSCHULE', bg: '#2a6ad0', fg: '#ffffff' }, null, { name: 'SUPERMARKT', bg: '#3a8a3a', fg: '#ffffff', awning: stripes('#3a8a3a', '#f4f0e6') }, null, { name: 'POST', bg: '#f0c02a', fg: '#1a1a1a' }];
   let xr2 = 1.4 + BW / 2 + 0.05, xl = 1.4 - BW / 2 - 0.05; let si = 0;
@@ -128,7 +139,9 @@ export function buildKueche(E) {
   for (let i = -5; i <= 5; i++) { const c = car(carCols[(i + 20) % carCols.length]); c.rotation.y = Math.PI; c.position.set(i * 7.3 - 2, 0, RD + 9.2); add(c); }
   ground(220, 240, M({ map: T.grass(0x6aae4a, 40) }), 0, -0.02, 0);
   for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2; const R = 62 + r() * 12; const w = 8 + r() * 6, h = 10 + r() * 14; const b = box(w, h, 8, M({ color: fcols[i % fcols.length], roughness: 0.95 }), Math.cos(a) * R, h / 2, Math.sin(a) * R); b.rotation.y = -a; add(b); }
-  for (let i = 0; i < 26; i++) { const a = i / 26 * Math.PI * 2; const R = 100 + r() * 12; const h = sphere(30 + r() * 15, M({ color: 0x5e9a48, roughness: 1 }), Math.cos(a) * R, -10, Math.sin(a) * R, 16); h.scale.set(1.6, 0.9, 1); h.castShadow = false; add(h); }
+  for (let i = 0; i < 90; i++) { const a = i / 90 * Math.PI * 2; const R = 92 + r() * 14; const t = tree(r, 9 + r() * 5); t.scale.setScalar(1.7); t.position.set(Math.cos(a) * R, 0, Math.sin(a) * R); t.traverse(m => { if (m.isMesh) m.castShadow = false; }); add(t); }   // Wald statt grüner Hügel (Nils 13.12.)
+  for (const sx of [-1, 1]) { const q = facade(17, 12, fcols[(sx + 3) % fcols.length], r, null); q.rotation.y = -sx * Math.PI / 2; q.position.set(sx * 56, 0, RD + 6.6); add(q); }   // Straßenabschluss: Häuser quer am Ende
+
   root.updateMatrixWorld(true);
   const Z = { root, A, RW, RD, RH };
   return Z;
