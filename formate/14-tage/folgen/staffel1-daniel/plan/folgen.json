@@ -198,9 +198,11 @@
    "PRALINEN"
   ],
   "slot": "2026-12-16 18:00",
-  "metricool_id": null,
-  "status": "offen",
-  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+  "metricool_id": 465894774,
+  "status": "eingeplant",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "video": "videos/2026-12-16-14tage-daniel-folge14.mp4",
+  "musikabstand_db": 15.5
  },
  {
   "n": 15,
