@@ -1,6 +1,6 @@
-# Audio-Mix „Die Fernbedienung“ Teil 1: Stimme vorne, Musik (ab 15,38 s im Song) kräftig und leicht geduckt, SFX an Wortzeiten.
+# Audio-Mix „Die Fernbedienung“ Teil 1: Stimme vorne, Musik („Boys Don't Cry“, ab 5,90 s im Song) kräftig und leicht geduckt, SFX an Wortzeiten.
 import json, subprocess, re, numpy as np
-SR = 48000; MUSIC_START = 15.38
+SR = 48000; MUSIC_START = 5.90
 TL = json.load(open('plan/timeline.json')); DUR = TL['duration']; N = int(DUR * SR); SE = TL['sentences']
 norm = lambda s: re.sub(r'[^a-zäöüß-]', '', s.lower())
 S = lambda i: SE[i]['start']; E = lambda i: SE[i]['end']
@@ -15,7 +15,7 @@ def dec(path, ch=1, af=None):
 db = lambda x: 10 ** (x / 20)
 voice = dec('audio/voiceover.wav', 1, 'highpass=f=80,equalizer=f=3000:t=o:w=1.4:g=2,loudnorm=I=-16:TP=-3:LRA=11')
 v = np.zeros(N, np.float32); v[:min(N, len(voice))] = voice[:N]
-mus = dec('audio/music_src.mp3', 2, f'atrim={MUSIC_START}:{MUSIC_START + DUR},asetpts=PTS-STARTPTS,equalizer=f=2000:t=o:w=1.6:g=-3,loudnorm=I=-27:TP=-9:LRA=11,afade=t=in:d=0.2,afade=t=out:st={DUR - 0.3}:d=0.3')
+mus = dec('audio/music_src.mp3', 2, f'atrim={MUSIC_START}:{MUSIC_START + DUR},asetpts=PTS-STARTPTS,equalizer=f=2000:t=o:w=1.6:g=-3,loudnorm=I=-28:TP=-9:LRA=11,afade=t=in:d=0.02,afade=t=out:st={DUR - 0.3}:d=0.3')
 m = np.zeros((N, 2), np.float32); m[:min(N, len(mus))] = mus[:N]
 win = int(0.05 * SR); env = np.sqrt(np.convolve(v ** 2, np.ones(win) / win, 'same'))
 def smooth(e, att, rel):
