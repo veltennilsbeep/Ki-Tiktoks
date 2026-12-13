@@ -1,0 +1,32 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-13-backrooms-level37-poolrooms",
+      "format": "Backrooms (Roulette)",
+      "ordner": "formate/backrooms/folgen/2026-12-13-level37-teil2",
+      "titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
+      "dauer": "98 s",
+      "slot": "18:00",
+      "was_neu": [
+        "Teil 1 und Teil 2 auf Nils' Wunsch (13.12. 14:13) zu einem Video zusammengeschnitten: Roulette-Intro aus Teil 2 → Schwimmbad und Umkleide aus Teil 1 bis zum Pfiff → Teil 2 ab der zuknallenden Tür → Rutschen-Frage A/B",
+        "„TEIL 2“-Schild entfernt, Teil-2-Bilder dafür komplett neu in Hochqualität gerendert (1,5× Supersampling)",
+        "Musik: For The First Time in der normalen Welt bis zur Tür, danach „It's just a burning memory“ vom Songanfang durchgehend über beide Teile bis zum Ende"
+      ],
+      "pruefung": [
+        "Schnittstellen als Standbilder geprüft (Intro→Blitz, Pfiff→Tür, Frage am Ende); keine Schwarzbilder (schwarzbild.py, 1363 Bilder)",
+        "Ton −14,3 LUFS, Spitze −1,5 dBFS; Musik wie in den Einzelteilen ~17–19 dB unter der Stimme; 1080×1920, 77,6 MB"
+      ],
+      "status": "eingeplant",
+      "geplant_fuer": "13.12. 18:00 (TikTok + YouTube)",
+      "metricool_post": 466256010,
+      "vorschau": "vorschau/2026-12-13-backrooms-level37-poolrooms.mp4",
+      "skript": "skripte/roulette-level-37-teil2.md",
+      "upload": {
+        "text": "Level 37: Der Bademeister wartet. Welche Rutsche nimmst du – links oder rechts? 👇 #backrooms #poolrooms #liminalspaces #horror #fyp",
+        "youtube_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du? #backrooms #shorts",
+        "tiktok_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-backrooms-level37-poolrooms.mp4"
+      }
+    }
+  ]
+}

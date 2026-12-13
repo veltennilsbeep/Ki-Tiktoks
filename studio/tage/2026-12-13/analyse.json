@@ -1,89 +1,109 @@
 {
- "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
- "kanaele": [
-  {
-   "name": "ron.films",
-   "format": "14 Tage bis sie kommt",
-   "ampel": "gruen",
-   "plattformen": [
+  "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
+  "kanaele": [
     {
-     "p": "TikTok",
-     "views": "F1 1.290.803 · F4 Haare 399.622 · F2 220.551 · F3 108.454 · F5 103.164 (20 h) · F6 59.943 (13 h)",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "F4 1.277 Komm., 3.729 Shares · F1 13.032 Shares"
+      "name": "ron.films",
+      "format": "14 Tage bis sie kommt",
+      "ampel": "gruen",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "F1 1.290.803 · F4 Haare 399.622 · F2 220.551 · F3 108.454 · F5 103.164 (20 h) · F6 59.943 (13 h)",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "F4 1.277 Komm., 3.729 Shares · F1 13.032 Shares"
+        },
+        {
+          "p": "YouTube",
+          "views": "Videos noch nicht in Metricool · Abos 198 → 3.480 (+3.282)",
+          "wiedergabe": "–",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Die Serie trägt weiter, YouTube zieht jetzt massiv nach – dein Monetarisierungs-Plan mit dem langen Video wird realistisch. F6 Haut war nach 13 h nur halb so schnell wie F4: erste leichte Ermüdung, aber auf hohem Niveau.",
+      "aenderung": "Nichts umbauen. F7 heute 10:00, F8 18:00, bis F13 (16.12. 10:00) alles eingeplant und jetzt im Dashboard."
     },
     {
-     "p": "YouTube",
-     "views": "Videos noch nicht in Metricool · Abos 198 → 3.480 (+3.282)",
-     "wiedergabe": "–",
-     "quote": "–"
-    }
-   ],
-   "urteil": "Die Serie trägt weiter, YouTube zieht jetzt massiv nach – dein Monetarisierungs-Plan mit dem langen Video wird realistisch. F6 Haut war nach 13 h nur halb so schnell wie F4: erste leichte Ermüdung, aber auf hohem Niveau.",
-   "aenderung": "Nichts umbauen. F7 heute 10:00, F8 18:00, bis F13 (16.12. 10:00) alles eingeplant und jetzt im Dashboard."
-  },
-  {
-   "name": "Tier Architekt",
-   "format": "Tier-Doku",
-   "ampel": "gruen",
-   "plattformen": [
-    {
-     "p": "TikTok",
-     "views": "Chinchilla 68.272 (war 34k) · Hund 4.228 · Salamander 367 (10 h, erst ~20 Uhr raus)",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "Chinchilla 4.403 Likes, 467 Shares · Salamander 0 Komm."
+      "name": "Tier Architekt",
+      "format": "Tier-Doku",
+      "ampel": "gruen",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Chinchilla 68.272 (war 34k) · Hund 4.228 · Salamander 367 (10 h, erst ~20 Uhr raus)",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "Chinchilla 4.403 Likes, 467 Shares · Salamander 0 Komm."
+        },
+        {
+          "p": "YouTube",
+          "views": "Hund/Chinchilla/Salamander noch nicht da · Abos 815 → 925 (+110)",
+          "wiedergabe": "Ø 37–43 s (45–53 %, ältere)",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Kleine Gehege-Tiere mit Halter-Irrtum sind das Erfolgsrezept (Chinchilla, Hamster). Salamander startet schwach, aber spät gepostet – noch kein Urteil. Die Abfrage hat bisher keinen einzigen Kommentar gebracht.",
+      "aenderung": "Heute 10:00 Axolotl. Morgen 10:00 Leopardgecko („braucht KEINEN Sand“), erstmals mit 3D-Abfrage – Paar Bartagame vs. Degu, bitte absegnen oder tauschen. Reserve/Video 2: Ratte (Kornnatter vs. Rennmaus), nur falls es einen Lauf 2 gibt."
     },
     {
-     "p": "YouTube",
-     "views": "Hund/Chinchilla/Salamander noch nicht da · Abos 815 → 925 (+110)",
-     "wiedergabe": "Ø 37–43 s (45–53 %, ältere)",
-     "quote": "–"
-    }
-   ],
-   "urteil": "Kleine Gehege-Tiere mit Halter-Irrtum sind das Erfolgsrezept (Chinchilla, Hamster). Salamander startet schwach, aber spät gepostet – noch kein Urteil. Die Abfrage hat bisher keinen einzigen Kommentar gebracht.",
-   "aenderung": "Heute 10:00 Axolotl. Morgen 10:00 Leopardgecko („braucht KEINEN Sand“), erstmals mit 3D-Abfrage – Paar Bartagame vs. Degu, bitte absegnen oder tauschen. Reserve/Video 2: Ratte (Kornnatter vs. Rennmaus), nur falls es einen Lauf 2 gibt."
-  },
-  {
-   "name": "Frutiger Professor",
-   "format": "Notfall-Alarm",
-   "ampel": "gelb",
-   "plattformen": [
-    {
-     "p": "TikTok",
-     "views": "Kaufhaus T1 668 · T2 579 · Schulbus T1 3.943 · T2 1.719",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "Kaufhaus 5 / 1 Komm."
+      "name": "Frutiger Professor",
+      "format": "Notfall-Alarm",
+      "ampel": "gelb",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Kaufhaus T1 668 · T2 579 · Schulbus T1 3.943 · T2 1.719",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "Kaufhaus 5 / 1 Komm."
+        },
+        {
+          "p": "YouTube",
+          "views": "264.479 Kanal-Aufrufe am 10.12. (Schulbus T1) · Abos 903 → 1.400",
+          "wiedergabe": "Videowerte in Metricool kaputt",
+          "quote": "–"
+        }
+      ],
+      "urteil": "YouTube trägt den Kanal, TikTok ist mit dem Kaufhaus auf ein Sechstel gefallen. Ehrlich: Hook war schwächer (Ich-Form + Diamantkette statt du-Form + akute Gefahr wie beim Schulbus), dazu die flache Stimme.",
+      "aenderung": "⚠ Kaufhaus T3 (10:00) und Gondel T1 (18:00) sind NICHT in Metricool – bitte im Chat einplanen lassen. Hooks ab jetzt in du-Form mit Gefahr. Skript Gondel T2 + T3 für morgen wartet auf Freigabe. Tipp: in YouTube Studio schauen, welcher Short die 264k gebracht hat."
     },
     {
-     "p": "YouTube",
-     "views": "264.479 Kanal-Aufrufe am 10.12. (Schulbus T1) · Abos 903 → 1.400",
-     "wiedergabe": "Videowerte in Metricool kaputt",
-     "quote": "–"
-    }
-   ],
-   "urteil": "YouTube trägt den Kanal, TikTok ist mit dem Kaufhaus auf ein Sechstel gefallen. Ehrlich: Hook war schwächer (Ich-Form + Diamantkette statt du-Form + akute Gefahr wie beim Schulbus), dazu die flache Stimme.",
-   "aenderung": "⚠ Kaufhaus T3 (10:00) und Gondel T1 (18:00) sind NICHT in Metricool – bitte im Chat einplanen lassen. Hooks ab jetzt in du-Form mit Gefahr. Skript Gondel T2 + T3 für morgen wartet auf Freigabe. Tipp: in YouTube Studio schauen, welcher Short die 264k gebracht hat."
-  },
-  {
-   "name": "Ronblox",
-   "format": "Meine Schule",
-   "ampel": "gelb",
-   "plattformen": [
-    {
-     "p": "TikTok",
-     "views": "Drachenrennen 228 · Krimi 292 · Zauberschule 240",
-     "wiedergabe": "nicht verfügbar",
-     "quote": "12 / 12 / 9 Likes"
+      "name": "Ronblox",
+      "format": "Meine Schule",
+      "ampel": "gelb",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "Drachenrennen 228 · Krimi 292 · Zauberschule 240",
+          "wiedergabe": "nicht verfügbar",
+          "quote": "12 / 12 / 9 Likes"
+        },
+        {
+          "p": "YouTube",
+          "views": "Abos 74 (+2)",
+          "wiedergabe": "–",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Pausiert, nichts Neues.",
+      "aenderung": "Keine Produktion."
     },
     {
-     "p": "YouTube",
-     "views": "Abos 74 (+2)",
-     "wiedergabe": "–",
-     "quote": "–"
+      "name": "Backrooms Geschichten",
+      "format": "Backrooms (Roulette)",
+      "ampel": "gelb",
+      "plattformen": [
+        {
+          "p": "TikTok",
+          "views": "neues Roulette-Format, erstes Video heute 18:00",
+          "wiedergabe": "–",
+          "quote": "–"
+        },
+        {
+          "p": "YouTube",
+          "views": "erstes Roulette-Video heute 18:00",
+          "wiedergabe": "–",
+          "quote": "–"
+        }
+      ],
+      "urteil": "Neustart als „Backrooms Roulette“: Level 37 (Teil 1 + 2 zusammengeschnitten, 98 s) geht heute 18:00 raus."
     }
-   ],
-   "urteil": "Pausiert, nichts Neues.",
-   "aenderung": "Keine Produktion."
-  }
- ]
+  ]
 }
