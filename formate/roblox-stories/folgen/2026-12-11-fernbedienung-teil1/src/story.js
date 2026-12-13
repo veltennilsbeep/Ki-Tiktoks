@@ -39,10 +39,19 @@ let SH = [];
 function buildPlan() {
   BOSS_LINES = [[0.0, S(2) - 0.05], [S(15), DUR() + 1]];
   const P = [];
-  // ===== HOOK: eine durchgehende, energische Kamerafahrt (S0–S2) =====
-  P.push([0, 'hall', t => hall(t), (c, k, t) => pathCam(hookA(c), t)]);
-  P.push([Wd(0, 'Idee') - 0.02, 'hall', t => hall(t, { clap: true }), (c, k) => ({ pos: lerpV(V(3.3, 3.1, -9.0), V(2.5, 2.8, -8.1), k), target: lerpV(V(-0.6, 0.9, 2.5), V(-1.2, 0.9, 2.5), k), fov: 54 })]);
-  P.push([Wd(0, 'Partner') - 0.1, 'hall', t => hall(t), (c, k, t) => pathCam(hookB(c), t)]);
+  // ===== HOOK: eine Bewegung pro Einstellung, harte Schnitte auf die Wörter (S0–S2) =====
+  // 1) Anflug auf den Chef
+  P.push([0, 'hall', t => hall(t), (c, k) => { const hb = head(c.boss, 0.3); return { pos: lerpV(V(-0.2, 1.95, -3.4), hb.clone().add(V(0.55, -0.1, 2.3)), k), target: hb.clone().add(V(0, -0.12 + 0.07 * k, 0)), fov: 46 - 4 * k }; }]);
+  // 2) zurückziehen: Chef vor der Leinwand mit dem Entwurf
+  P.push([Wd(0, 'bedankte') - 0.05, 'hall', t => hall(t), (c, k) => { const hb = head(c.boss, 0.3); return { pos: lerpV(hb.clone().add(V(0.75, 0.05, 2.5)), hb.clone().add(V(1.1, 0.35, 4.6)), k), target: lerpV(hb.clone().add(V(-0.15, 0.1, 0)), hb.clone().add(V(-0.35, 0.55, -1.5)), k), fov: 44 + 4 * k }; }]);
+  // 3) Saal: Gäste klatschen
+  P.push([Wd(0, 'die', 1) - 0.03, 'hall', t => hall(t, { clap: true }), (c, k) => ({ pos: lerpV(V(3.3, 3.1, -9.0), V(2.5, 2.8, -8.1), k), target: lerpV(V(-0.6, 0.9, 2.5), V(-1.2, 0.9, 2.5), k), fov: 54 })]);
+  // 4) der Name auf dem Plan
+  P.push([S(1) - 0.03, 'hall', t => hall(t), (c, k) => ({ pos: lerpV(V(-1.0, 3.2, -9.55), V(-1.25, 3.1, -10.0), k), target: NAME.clone().add(V(0.15, 0.05 * (1 - k), 0)), fov: 54 - 2 * k })]);
+  // 5) Jonas
+  P.push([S(2) - 0.03, 'hall', t => hall(t), (c, k) => { const hm = head(c.me, 0.3), f = fwd(c.me), r = rgt(c.me); return { pos: hm.clone().addScaledVector(f, 1.7 - 0.4 * k).addScaledVector(r, 0.35 - 0.2 * k).add(V(0, 0.05, 0)), target: hm.clone().add(V(0, -0.08, 0)), fov: 42 }; }]);
+  // 6) die Fernbedienung in seiner Hand
+  P.push([Wd(2, 'Beamer') - 0.05, 'hall', t => hall(t), (c, k) => { const hm = head(c.me, 0.3), hp = handPos(c.me, 1), f = fwd(c.me), r = rgt(c.me); return { pos: HOOKREM(hm, hp, f, r, k), target: lerpV(hp, hm, 0.32), fov: 42 - 4 * k }; }]);
   // ===== Rückblende (S3–S14) =====
   const officeWide = (t) => { office(t); deskSit(WD.ichB, t, 'grim'); setScreen(planTex(0)); return { me: WD.ichB }; };
   P.push([S(3) - 0.04, 'day', officeWide, (c, k) => ({ pos: lerpV(O(-7.6, 2.7, 0.2), O(-7.2, 2.5, -0.4), k), target: O(-2.6, 0.9, -4.4), fov: 54 })]);
@@ -150,6 +159,8 @@ function herm(K, t, get, ts = 1) {
 }
 function pathCam(K, t) { const p = herm(K, t, k => k[1]), q = herm(K, t, k => k[2], 0.5), f = herm(K, t, k => V(k[3], 0, 0)); return { pos: p, target: q, fov: f.x }; }
 const NAME = V(-2.3, 2.15, -13.84);
+let HOOKREM = (hm, hp, f, r, k) => hp.clone().addScaledVector(f, 1.75 - 0.3 * k).addScaledVector(r, 0.75 - 0.15 * k).add(V(0, 0.45 - 0.05 * k, 0));
+if (typeof window !== 'undefined') window.setHookRem = fn => { HOOKREM = fn; };
 // Teil A: aus dem Saal heran an den Chef, dann zurück und hoch: Chef + Entwurf auf der Leinwand im Bild
 function hookA(c) { const hb = head(c.boss, 0.3);
   return [[0, V(-0.2, 1.95, -3.4), hb.clone().add(V(0, -0.15, 0)), 46], [Wd(0, 'Bühne'), hb.clone().add(V(0.55, -0.1, 2.4)), hb.clone().add(V(0, -0.05, 0)), 42],
