@@ -37,6 +37,8 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 2026-12-09 | Noten-Geld | TikTok | 2.850 | – | – | 68 Likes (Stand 11.12.) |
 | 2026-12-08 | Monsterschule | TikTok | 1.462 | – | – | 61 Likes |
 | (Kanal) | YouTube | – | – | – | – | Abos 53 → **62** (11.12.) |
+| 11.12. | Drachenrennen | TikTok | 228 | – | – | 12 Likes (Stand 13.12.) – pausiert, letzte Folge |
+| 13.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 74 (+2) |
 
 ## Erkenntnisse
 - 12.12. (Analyse, Format pausiert): Drachenrennen (letztes eingeplantes, 11.12. 10:00) nur **221 Views / 11 Likes** nach ~20 h – auf dem Niveau von Zauberschule (240) und Krimi (288). Die letzten drei Fantasy/Krimi/Wettkampf-Folgen liegen alle bei ~250, die Wunsch-Systeme (Noten-Geld 2.862, Superkraft 3.225) 10× drüber. YouTube-Abos 72 (+10). Keine Themen/Pläne (pausiert).

@@ -8,6 +8,7 @@
 | 3 (F4 + F5) | Haut / Brille | nicht zählbar (keine Kommentar-Quelle, Nils hat kein Ergebnis im Chat genannt) → **Zufall** | Haut (F6 12.12. 18:00), Brille → F7 |
 
 ## Zahlen
+
 | Datum | Folge | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|
 | 08./09.12. | Vergleichsbasis: letzte Erfindungen (Staubsauger, Wasserkocher, Mikrowelle) | TikTok | 207–234 | – | – | 7–10 Likes; bester Wert des Kanals: Föhn 1.645 |
@@ -21,7 +22,15 @@
 | 11.12. | F3 Zimmer aufräumen (53 s, 10:00) | TikTok | 56.467 | – | – | 2.030 Likes, 130 Komm., 82 Shares nach ~20 h |
 | 11.12. | **F4 Haare (53 s, 18:00)** | TikTok | **109.998** | – | – | **3.930 Likes, 484 Komm., 984 Shares nach ~13 h** – stärkste Folge nach F1 |
 | 10.–11.12. | F1–F4 | YouTube | noch nicht da | – | – | **Abos ron.films 34 → 198 (+164)** |
+| 10.12. | **F1 Daniel – Vorstellung** | TikTok | **1.290.803** | – | – | 35.076 Likes, 594 Komm., 13.032 Shares (Stand 13.12.) |
+| 10.12. | F2 Duschen | TikTok | 220.551 | – | – | 6.274 Likes, 302 Komm., 396 Shares |
+| 11.12. | F3 Zimmer aufräumen | TikTok | 108.454 | – | – | 3.410 Likes, 152 Komm. |
+| 11.12. | **F4 Haare** | TikTok | **399.622** | – | – | **11.842 Likes, 1.277 Komm., 3.729 Shares** – zweiter echter Hit |
+| 12.12. | F5 Zähne (58 s, 10:00) | TikTok | 103.164 | – | – | 5.283 Likes, 834 Komm., 298 Shares nach ~20 h |
+| 12.12. | F6 Haut (58 s, 18:00) | TikTok | 59.943 | – | – | 3.714 Likes, 292 Komm., 228 Shares nach ~13 h (F4 hatte nach 13 h 110k) |
+| 10.–12.12. | F1–F6 | YouTube | Videowerte noch nicht in Metricool | – | – | **Abos ron.films 198 → 3.480 (+3.282 an einem Tag)** |
 
+- 13.12. (Analyse): **F1 bei 1,29 Mio., F4 Haare bei 400k (1.277 Kommentare) – und YouTube explodiert: Abos 198 → 3.480 an einem Tag.** Damit ist Nils' Monetarisierungs-Plan (4.000 Std. über das lange Video) realistisch. F5 Zähne (10:00) 103k in 20 h – die „Verlierer“-Folge läuft diesmal fast so gut wie F3; F6 Haut (18:00) 60k nach 13 h = etwa halb so schnell wie F4 zur gleichen Zeit → erste leichte Ermüdung bei den 18:00-Folgen, aber weiter auf hohem Niveau. F7–F13 sind bis 16.12. 10:00 alle eingeplant (Nachtproduktion). Kein Umbau. Offen: welcher YouTube-Short den Abo-Sprung bringt (Metricool zeigt die Videos noch nicht).
 - 12.12. (Analyse): **F1 nähert sich 1 Mio. (942k, 9,7k Shares), und die Serie trägt:** F2 146k, F3 56k (in 20 h), **F4 Haare 110k in 13 h mit 484 Kommentaren** – die Abstimmung zieht (F4 = „Ihr habt kommentiert“ + nächste Wahl). F3 (Aufräumen, „Verlierer“-Folge um 10:00) ist die schwächste – die 18:00-Gewinner-Folgen laufen 2× besser. YouTube-Abos +164 an einem Tag. Kein Umbau, Takt halten. Kommentare HAUT/BRILLE weiterhin nicht zählbar aus der Cloud → Nils bitte Ergebnis im Chat sagen, sonst entscheidet der Lauf nach Gefühl.
 - 11.12. (Analyse): **F1 ist viral: 455.505 TikTok-Views, 11.349 Likes, 5.287 Shares, 252 Kommentare in ~20 h.** Messlatte (> 1.000) um das 450-Fache geschlagen. F2 (Duschen) 41k in 13 h. Das Format trifft. Wichtig jetzt: (1) Takt halten – jede Folge muss raus, solange F1 Leute aufs Profil spült; (2) Folge 1 ist der Einstieg für alle Neuen → in jeder Folge Daniel Tag 1 + „Lea kommt in X Tagen“ klar im Hook (steht schon im README); (3) die Abstimmung HAARE/ZÄHNE hat jetzt echte Kommentare – Lauf A soll sie wirklich zählen (F2-Kommentare), nicht würfeln. Kein Themen-Plan (Staffelplan gilt).
 - 10.12. (Analyse): Start heute. Messlatte: > 250 TikTok-Views wäre besser als die letzten Erfindungen, > 1.000 wäre ein echtes Signal. Kommentare zählen hier doppelt – die Abstimmung braucht sie.
