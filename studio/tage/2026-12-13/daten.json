@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-13",
-  "stand": "14:55 – Backrooms Level 37 komplett eingeplant (18:00)",
+  "stand": "18:10 – Backrooms Level Fun Teil 1 + 2 fertig (14.12./15.12. 18:00)",
   "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
   "kanaele": [
     {
@@ -398,6 +398,65 @@
         "youtube_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du? #backrooms #shorts",
         "tiktok_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-backrooms-level37-poolrooms.mp4"
+      }
+    },
+    {
+      "id": "2026-12-14-backrooms-levelfun-teil1",
+      "format": "Backrooms (Roulette)",
+      "ordner": "formate/backrooms/folgen/2026-12-14-levelfun-teil1",
+      "titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+      "dauer": "64 s",
+      "slot": "18:00",
+      "was_neu": [
+        "Neues Level im Roulette-Format: Level Fun =) mit den Partygoers (Roulette landet auf LEVEL FUN, Entität als dunkle Silhouette mit Lächeln)",
+        "Normale Welt: Kindergeburtstag im Indoorspielplatz (Bällebad, Klettergerüst, Rutsche, Partytisch mit Torte, Kinder) – Tür mit gelbem Smiley hinter dem Bällebad",
+        "Level Fun komplett neu gebaut: endlose Partyräume mit gelber Tapete, Konfetti-Teppich, Ballons, Wimpelketten, gedeckten Tischen, Geschenken",
+        "Regel als Einladung an der Wand („Willkommen zur Party! Iss niemals den Kuchen.“), Partygoer am Ende des Gangs, riesige Torte mit Stuhl und Namensschild „DU“, drei Lächeln im Dunkeln",
+        "Eine Stimme (Daniel, v4) für alles; Musik: For The First Time bis zum Türknall, dann It's just a burning memory vom Songanfang; Frage A Kuchen nehmen / B wegrennen"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Kontaktblätter aller Einstellungen in 540er-Vorschau, mehrere Runden): Kameras zu nah/in Figuren, Smiley-Aufkleber unsichtbar, Kind lief durchs Bild, Kuchenraum zu hell → behoben",
+        "Durchgang 2 (finale HQ-Bilder, 1,5× Supersampling, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,2 LUFS, Spitze −1,0 dBFS; Musik 19,0 dB (Normalwelt) bzw. 17,0 dB (Backrooms) unter der Stimme; endet 0,25 s nach dem letzten Wort; 1080×1920, 44 MB"
+      ],
+      "status": "eingeplant",
+      "geplant_fuer": "14.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+      "metricool_post": 466458382,
+      "vorschau": "vorschau/2026-12-14-backrooms-levelfun-teil1.mp4",
+      "skript": "skripte/roulette-level-fun.md",
+      "upload": {
+        "text": "Level Fun =) – die Partygoers wollen, dass du ein Stück Kuchen isst 🎂 Nimmst du den Kuchen oder rennst du weg? 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+        "youtube_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen? #backrooms #shorts",
+        "tiktok_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-backrooms-levelfun-teil1.mp4"
+      }
+    },
+    {
+      "id": "2026-12-15-backrooms-levelfun-teil2",
+      "format": "Backrooms (Roulette)",
+      "ordner": "formate/backrooms/folgen/2026-12-15-levelfun-teil2",
+      "titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+      "dauer": "60 s",
+      "slot": "18:00",
+      "was_neu": [
+        "Teil 2 knüpft direkt an: du schlägst den Kuchen weg und rennst (die spannendere Option)",
+        "Neue Räume: Geschenke-Gang (ein Geschenk wackelt), riesiges Bällebad (du tauchst unter, die Partygoers laufen vorbei, einer schnuppert), Raum voller Luftballons bis unter die Decke, zwei Türen",
+        "Hinweis in der Mitte: Zettel im Bällebad „Ihr Lächeln lügt IMMER.“ → Frage A Ausgang mit Smiley / B graue Tür ins Dunkle (keine Auflösung)",
+        "Musik: It's just a burning memory vom Songanfang direkt nach dem Intro; Länge ~1 min (Pausen etwas länger gelassen)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (Kontaktblätter aller Einstellungen, mehrere Runden): Kameras in Geschenkstapeln/hinter Wänden, Zettel stand auf dem Kopf, Türen zu weit auseinander, Dunkelheit hinter der grauen Tür fehlte → behoben",
+        "Durchgang 2 (finale HQ-Bilder, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,3 LUFS, Spitze −0,9 dBFS; Musik 17,0 dB unter der Stimme; 1080×1920, 47 MB"
+      ],
+      "status": "eingeplant",
+      "geplant_fuer": "15.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+      "metricool_post": 466458450,
+      "vorschau": "vorschau/2026-12-15-backrooms-levelfun-teil2.mp4",
+      "skript": "skripte/roulette-level-fun.md",
+      "upload": {
+        "text": "Level Fun =) Teil 2 – du bist weggerannt. Ausgang mit Smiley oder die graue Tür? Denk an den Zettel! 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+        "youtube_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du? #backrooms #shorts",
+        "tiktok_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-backrooms-levelfun-teil2.mp4"
       }
     }
   ],
