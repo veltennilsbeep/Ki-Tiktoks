@@ -76,7 +76,7 @@ skiers.forEach((p,k)=>{ const ci = 5; const keys=[[0, 3.8+k*0.7, 0, 3.5-k*0.4]];
   UPD.push(t=>{ const c=cabAt(ci,t); p.g.visible = c.x < ST.X1-0.3; }); });
 // ---------- doors ----------
 UPD.push(t=>{ hutDoor.rotation.y = -1.4*ease((t-T_HUTDOOR+1.0)/0.4) * (1-ease((t-T_HUTDOOR-2.5)/0.6));
-  skiDoor.rotation.y = -1.35*Math.max(ease((t-T_SKIDOOR+0.3)/0.3)*(1-ease((t-T_SKIDOOR-1.3)/0.5)), ease((t-T_TONI_IN+0.6)/0.4)*(1-ease((t-T_TONI_IN-1.4)/0.5)), ease((t-T_WIRT+1.2)/0.4)*(1-ease((t-T_WIRT)/0.5))); });
+  skiDoor.rotation.y = -1.35*Math.max(ease((t-T_SKIDOOR+0.75)/0.35)*(1-ease((t-T_SKIDOOR-1.3)/0.5)), ease((t-T_TONI_IN+0.6)/0.4)*(1-ease((t-T_TONI_IN-1.4)/0.5)), ease((t-T_WIRT+1.2)/0.4)*(1-ease((t-T_WIRT)/0.5))); });
 
 // ---------- Ben: phone hand (glove) ----------
 fp = fpArm({phone:true, sleeve:'#2f6fc6', skin:'#1d2a52'}); camera.add(fp);
@@ -86,7 +86,7 @@ UPD.push(t=>{ let up=0; for (const [a,b] of READ) up=Math.max(up, win(t,a,b,0.4)
   fp.position.set(-0.02, -0.52 + up*0.40, -0.34); fp.rotation.set(0.28, 0.08, 0.04 + RULES.reduce((s,r)=> s + ((t>r[0]&&t<r[0]+0.35)? Math.sin(t*90)*0.03:0),0));
   let kk=0; RULES.forEach((r,i)=>{ if (t>=r[0]) kk=i+1; }); fp.userData.screen.material.map = PHONE_TEX[kk]; fp.visible = up>0.01;
   // left hand: pulled by Toni, rips free; pushes the hut door
-  const pull = win(t, T_GRAB, T_RIP+0.15, 0.12), push = win(t, T_HUTDOOR-1.1, T_HUTDOOR-0.4, 0.15) + win(t, T_SKIDOOR-0.4, T_SKIDOOR+0.3, 0.15);
+  const pull = win(t, T_GRAB, T_RIP+0.15, 0.12), push = win(t, T_HUTDOOR-1.1, T_HUTDOOR-0.4, 0.15) + win(t, T_SKIDOOR-0.95, T_SKIDOOR-0.3, 0.15);
   lh.visible = (pull+push) > 0.01; lh.position.set(0.12 - 0.04*pull, -0.42 + 0.22*pull + 0.3*push, -0.38 - 0.18*pull); lh.rotation.set(0.7+0.4*push, -0.2, -0.1); });
 
 // ================= CAMERA =================
@@ -118,7 +118,7 @@ const KA = [
  k(EV.read_r3[1],[-1.6,EH,9.95],2.7,-0.25,62),
  k(EV.RUNS+0.4,[-0.6,EH,11.6],2.35,-0.02,70),                // dodges past her, along the bar
  k(T_SKIDOOR-0.2,[3.0,EH,14.9],4.71,0.0,68),                // ski room door
- k(T_SKIDOOR+0.6,[5.2,EH,14.9],4.5,-0.05,68),
+ k(T_SKIDOOR+0.6,[5.2,EH,14.9],5.0,-0.08,68),
  k(T_HIDE-0.4,[9.6,EH-0.1,13.6],3.3,-0.1,68),               // round the rack end
  k(T_HIDE,[10.0,EC,11.95],2.16,0.0,62),                         // crouches behind the rack, peeks to the door
  k(T_TONI_IN+1.0,[10.0,EC,11.95],2.15,0.06,54),

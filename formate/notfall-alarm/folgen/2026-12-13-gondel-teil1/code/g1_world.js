@@ -180,6 +180,21 @@ function rack(z, x0, x1, face){ const g=new THREE.Group(); world.add(g); B(x1-x0
 rack(11.3, 4.8, 9.6, 1); rack(12.9, 4.8, 7.6, -1); rack(13.1, 4.8, 7.6, 1);
 for (let i=0;i<6;i++){ const x=5.0+i*0.75; B(0.5,0.7,0.35,'#8a8f96',x,HT.F+0.35,17.6); for (const s of [-1,1]){ const bt=RBX(0.14,0.28,0.3,0.05,SKICOL[(i+s+7)%7],x+s*0.12,HT.F+0.84,17.6,{},world); } }
 for (let i=0;i<8;i++){ const h=mesh(new THREE.SphereGeometry(0.15,14,10,0,R*2,0,R/2),SKICOL[i%7]); h.position.set(5.0+i*0.55,HT.F+1.95,17.8); world.add(h); B(0.5,0.04,0.3,'#5a3a24',5.0+i*0.55,HT.F+1.93,17.8); }
+// east wall: rental skis leaning on the wall, a pole bin, Pistenplan + Skiverleih signs, glove shelf
+{ let k=0; for (let z=14.1; z<17.0; z+=0.15){ const c=SKICOL[(k*5+2)%SKICOL.length]; const s=B(0.03,1.62,0.075,c,SK.X1-0.3,HT.F+0.81,z); s.rotation.z=-0.12;
+    const tip=mesh(new THREE.CylinderGeometry(0.035,0.035,0.03,10),c); tip.rotation.z=R/2; tip.position.set(SK.X1-0.2,HT.F+1.62,z); world.add(tip); k++; }
+  B(0.08,0.06,3.0,'#6f747b',SK.X1-0.12,HT.F+1.45,15.55); B(0.08,0.06,3.0,'#6f747b',SK.X1-0.12,HT.F+0.2,15.55);
+  SG(1.3,0.62,label('PISTENPLAN',{w:768,h:368,bg:'#f4f1e8',fg:'#1f3d6b',font:'900 92px "Inter Display"'}),SK.X1-0.06,HT.F+2.35,15.9,-R/2,world,0.5);
+  SG(1.0,0.26,label('SKIVERLEIH',{w:768,h:200,bg:'#c8202a',fg:'#ffffff',font:'900 120px "Inter Display"'}),SK.X1-0.06,HT.F+2.35,14.4,-R/2,world,0.5);
+  B(0.3,0.04,1.6,'#5a3a24',SK.X1-0.17,HT.F+2.0,12.75);
+  for (let i=0;i<6;i++){ const g=RBX(0.18,0.08,0.13,0.03,SKICOL[(i*2+1)%7],SK.X1-0.2,HT.F+2.07,12.1+i*0.26,{},world); }
+  // pole bin in the middle of the room
+  const bin=mesh(new THREE.CylinderGeometry(0.28,0.25,0.6,16,1,true),'#6f747b',{side:THREE.DoubleSide}); bin.position.set(8.6,HT.F+0.3,14.9); world.add(bin);
+  for (let i=0;i<14;i++){ const a=i*2.4, r=0.05+0.15*((i*37)%10)/10; const pl=mesh(new THREE.CylinderGeometry(0.012,0.012,1.25,6),SKICOL[i%7]); pl.position.set(8.6+r*Math.cos(a),HT.F+0.65,14.9+r*Math.sin(a)); pl.rotation.set(0.12*Math.sin(a),0,0.12*Math.cos(a)); world.add(pl); }
+  // bench along the south wall rack side
+  B(2.2,0.08,0.4,'#7a5636',7.6,HT.F+0.45,16.95); for (const x of [6.7,8.5]) B(0.08,0.42,0.34,'#5a3a24',x,HT.F+0.21,16.95);
+  for (const [x,c] of [[7.0,'#2f6fc6'],[8.1,'#c8202a']]) RBX(0.42,0.3,0.26,0.06,c,x,HT.F+0.64,16.95,{},world);   // backpacks
+}
 const skPL=[]; for (const [x,z] of [[6.0,12.0],[8.4,15.5]]){ const tb=B(1.0,0.05,0.12,EM('#e8f4ff',1.5),x,HT.F+HT.H-0.05,z); const L=new THREE.PointLight('#dfeeff',2.4,6,1.7); L.position.set(x,HT.F+HT.H-0.3,z); world.add(L); skPL.push(L); }
 // outside: snowmobile behind the ski room (part 2), path from the station to the hut, piles, fence, ski stand
 { const sm=new THREE.Group(); sm.position.set(SK.X1+1.8,0,10.2); sm.rotation.y=R/2; world.add(sm); RBX(0.9,0.5,2.2,0.15,'#ffb43a',0,0.55,0,{},sm); RBX(0.6,0.25,0.9,0.1,'#1b1b22',0,0.9,0.3,{},sm); for (const s of [-1,1]) B(0.12,0.06,1.6,'#2a2d33',s*0.45,0.12,-0.3,{},sm); B(0.7,0.5,0.06,'#2a3550',0,1.05,-0.25,{},sm); }
