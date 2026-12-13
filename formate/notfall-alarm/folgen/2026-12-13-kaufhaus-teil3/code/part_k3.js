@@ -747,7 +747,7 @@ const tw = (key,i)=> { const l = LINES.find(l=>l[5]===key); return l[1] + l[4][i
 const FB1 = [tw('t10',8)-0.12, tw('t10',22)-0.12];      // "Sie hat gesehen, wie Frau Roth ..." -> "und meine Nummer"
 const FB2 = [FB1[1], tw('t10',28)-0.1];                 // "... stand auf dem Bon." -> "Niemand"
 const inFB = t=> t>=FB1[0] && t<FB2[1];
-const T_PHONE = tw('t10',28)+0.6;                        // Yilmaz shows her phone with the chat
+const T_PHONE = tw('t10',32)+0.1;                        // Yilmaz shows her phone with the chat
 
 // ---------- props ----------
 // mannequin that Santa knocks over (moved a bit to his left)
@@ -931,7 +931,7 @@ const KA = [
  k(FB1[0]-0.05,[-24.4,E0,0.3],8.8,-0.05,54),
  k(FB2[1],[-24.4,E0,0.3],10.3,-0.05,58),                                    // back in the alley: Roth is led out
  k(FB2[1]+1.6,[-24.4,E0,0.3],10.15,-0.04,52),
- k(T_PHONE+0.4,[-24.45,E0,0.45],8.82,-0.2,44),                              // the chat on her phone
+ k(T_PHONE+0.7,[-24.45,E0,0.45],8.82,-0.2,44),                              // the chat on her phone
  k(EV.CARD+0.5,[-24.45,E0,0.45],8.82,-0.12,50),
  k(DUR+0.5,[-24.45,E0,0.45],8.82,-0.1,46),
 ];
