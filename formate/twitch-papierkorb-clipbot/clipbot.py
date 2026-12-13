@@ -84,6 +84,8 @@ HOOKS_DATEI = ORDNER_WARTESCHLANGE / "hooks.json"
 UEBERSICHT_DATEI = ORDNER_WARTESCHLANGE / "fuer_claude.txt"
 VERLAUF_DATEI = BASIS / "verlauf.json"
 STREAMER_DATEI = BASIS / "streamer.txt"
+VORSCHAU_ORDNER = ORDNER_FERTIG / "vorschau"   # Vorschauen ohne Titel (Nutzer wählt aus)
+LAUF = {"streamer": None, "von": None, "bis": None, "alle": False, "min_dauer": None, "ohne_titel": False}
 
 
 LOG_DATEI = BASIS / "log.txt"
@@ -217,9 +219,18 @@ class Twitch:
                 ergebnis[u["login"].lower()] = u
         return ergebnis
 
-    def clips(self, broadcaster_id, start, ende):
-        return self.get("clips", {"broadcaster_id": broadcaster_id, "started_at": start,
-                                  "ended_at": ende, "first": 50}).get("data", [])
+    def clips(self, broadcaster_id, start, ende, maximal=1000):
+        alle, cursor = [], None
+        while len(alle) < maximal:
+            params = {"broadcaster_id": broadcaster_id, "started_at": start, "ended_at": ende, "first": 100}
+            if cursor:
+                params["after"] = cursor
+            antwort = self.get("clips", params)
+            alle += antwort.get("data", [])
+            cursor = (antwort.get("pagination") or {}).get("cursor")
+            if not cursor or not antwort.get("data"):
+                break
+        return alle
 
     def chat(self, video_id, von, bis):
         """Chat-Nachrichten aus dem VOD (inoffizielle Twitch-Schnittstelle, kann sich ändern)."""
@@ -269,6 +280,12 @@ def rfc3339(zeit):
 def sammle_kandidaten(tw, logins, verlauf):
     jetzt = dt.datetime.now(dt.timezone.utc)
     start, ende = rfc3339(jetzt - dt.timedelta(days=TAGE_ZURUECK)), rfc3339(jetzt)
+    if LAUF["von"]:   # fester Zeitraum (deutsche Zeit, "bis" ist der letzte Tag inklusive)
+        tz = dt.timezone(dt.timedelta(hours=1))
+        v = dt.datetime.fromisoformat(LAUF["von"]).replace(tzinfo=tz)
+        b = dt.datetime.fromisoformat(LAUF["bis"]).replace(tzinfo=tz) + dt.timedelta(days=1)
+        start, ende = rfc3339(v.astimezone(dt.timezone.utc)), rfc3339(b.astimezone(dt.timezone.utc))
+        info(f"Zeitraum: {start} bis {ende}")
     nutzer = tw.nutzer(logins)
     unbekannt = [l for l in logins if l not in nutzer]
     if unbekannt:
@@ -283,7 +300,7 @@ def sammle_kandidaten(tw, logins, verlauf):
         for c in clips:
             if c["id"] in verlauf:
                 continue
-            if float(c.get("duration") or 0) < MIN_DAUER:
+            if float(c.get("duration") or 0) < (LAUF["min_dauer"] or MIN_DAUER):
                 continue
             if NUR_SPRACHE and c.get("language") and c["language"] != NUR_SPRACHE:
                 continue
@@ -834,7 +851,7 @@ Style: Chat,Arial,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     hook_ass = r"\N".join(ass_text(z) for z in zeilen_hook)
-    zeilen = chat_ev + ([] if hook_hoehe else [f"Dialogue: 2,{ass_zeit(0)},{ass_zeit(dauer)},Hook,,0,0,0,,"
+    zeilen = chat_ev + ([] if (hook_hoehe or not hook) else [f"Dialogue: 2,{ass_zeit(0)},{ass_zeit(dauer)},Hook,,0,0,0,,"
                         f"{{\\pos(540,{y_hook})\\fscx70\\fscy70\\t(0,150,\\fscx100\\fscy100)}}{hook_ass}"])
     for st, en, text in captions:
         zeilen.append(f"Dialogue: 3,{ass_zeit(st)},{ass_zeit(en)},Caption,,0,0,0,,"
@@ -983,22 +1000,29 @@ def rendere(ordner, hooks, zuletzt_musik=None):
         shutil.rmtree(ordner, ignore_errors=True)
         hooks.pop(clip["id"], None)
         return None, zuletzt_musik
-    hook = (eintrag.get("hook") or "").strip() or hook_aus_titel(clip)
+    ohne_titel = bool(eintrag.get("ohne_titel"))
+    if ohne_titel and eintrag.get("vorschau"):
+        return None, zuletzt_musik            # Vorschau gibt es schon, wartet auf Titel vom Nutzer
+    hook = "" if ohne_titel else ((eintrag.get("hook") or "").strip() or hook_aus_titel(clip))
     song = waehle_musik(eintrag.get("musik"), zuletzt_musik)
     info(f"\nRendere {clip.get('broadcaster_name')}: Hook \"{hook}\", Musik: {song.name if song else 'keine'}")
 
     chat = [(zeit_neu(t, d["plan"]), n, f, x) for t, n, f, x in d.get("chat", [])]
-    try:
-        hook_hoehe = hook_bild(hook, ordner / "titel.png", float(eintrag.get("titel_skala") or 1.0))
-    except Exception as e:
-        info(f"  Titelbild nicht möglich ({e}), nehme Text-Titel.")
-        hook_hoehe = None
+    hook_hoehe = None
+    if hook:
+        try:
+            hook_hoehe = hook_bild(hook, ordner / "titel.png", float(eintrag.get("titel_skala") or 1.0))
+        except Exception as e:
+            info(f"  Titelbild nicht möglich ({e}), nehme Text-Titel.")
     y_hook = schreibe_ass(ordner / "untertitel.ass", hook, caption_bloecke(d["woerter"], d["plan"]),
                           d["layout"], W, H, d["dauer"], chat, hook_hoehe, eintrag.get("titel_y"))
     ORDNER_FERTIG.mkdir(exist_ok=True)
     heute = dt.date.today().isoformat()
     nr = len(list(ORDNER_FERTIG.glob(f"{heute}_*.mp4"))) + 1
     ziel = ORDNER_FERTIG / f"{heute}_{nr}_{login}.mp4"
+    if ohne_titel:
+        VORSCHAU_ORDNER.mkdir(parents=True, exist_ok=True)
+        ziel = VORSCHAU_ORDNER / f"{login}_{re.sub(r'[^A-Za-z0-9_-]', '_', clip['id'])}.mp4"
 
     args = ["-i", str(ordner / "schnitt.mp4")]
     fc = filter_fuer(d["layout"], W, H, "untertitel.ass")
@@ -1020,6 +1044,11 @@ def rendere(ordner, hooks, zuletzt_musik=None):
     ffmpeg(args + ["-filter_complex", fc, "-map", "[v]", "-map", audio, "-t", f"{d['dauer']:.3f}",
                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(ziel)], cwd=str(ordner))
+    if ohne_titel:                            # Arbeitsdateien behalten: später mit Titel neu rendern
+        eintrag["vorschau"] = ziel.name
+        eintrag["musik"] = eintrag.get("musik") or (next((k for k, v in musik_dateien().items() if v == song), "") if song else "keine")
+        info(f"  VORSCHAU: {ziel.name}")
+        return ziel, song
     schreibe_beschreibung(ziel.with_suffix(".txt"), clip, login, hook, song.name if song else "")
     if not ARBEITSDATEIEN_BEHALTEN:
         shutil.rmtree(ordner, ignore_errors=True)
@@ -1036,13 +1065,13 @@ def vorbereiten(tw, anzahl, clip_link=None):
             abbruch("Diesen Clip findet Twitch nicht.")
         kandidaten, anzahl = [clip], 1
     else:
-        kandidaten = sammle_kandidaten(tw, lade_streamer(), verlauf)
+        kandidaten = sammle_kandidaten(tw, [LAUF["streamer"]] if LAUF["streamer"] else lade_streamer(), verlauf)
     fertig, pro_streamer, letzte_fehler = 0, {}, []
     for clip in kandidaten:
         if fertig >= anzahl:
             break
         login = clip.get("_login", "")
-        if not clip_link and pro_streamer.get(login, 0) >= MAX_PRO_STREAMER:
+        if not clip_link and not LAUF["alle"] and pro_streamer.get(login, 0) >= MAX_PRO_STREAMER:
             continue
         try:
             bereite_vor(clip, fertig + 1, tw)
@@ -1059,6 +1088,11 @@ def vorbereiten(tw, anzahl, clip_link=None):
         verlauf[clip["id"]] = {"datum": dt.date.today().isoformat(), "streamer": login}
         speichere_verlauf(verlauf)
     schreibe_uebersicht()
+    if LAUF["ohne_titel"]:
+        hooks = lade_hooks()
+        for e in hooks.values():
+            e.setdefault("ohne_titel", True)
+        HOOKS_DATEI.write_text(json.dumps(hooks, ensure_ascii=False, indent=1), encoding="utf-8")
     info(f"\n{fertig} Clip(s) vorbereitet (Ordner 'warteschlange').")
     if fertig < anzahl:
         info("Es gab nicht genug passende neue Clips. Mehr Streamer in streamer.txt eintragen oder TAGE_ZURUECK erhöhen.")
@@ -1226,7 +1260,15 @@ def main():
     p.add_argument("--rendern", action="store_true", help="alle vorbereiteten Clips fertig rendern")
     p.add_argument("--nur-liste", action="store_true")
     p.add_argument("--clip", help="Link zu einem bestimmten Twitch-Clip")
+    p.add_argument("--streamer", help="nur diesen Streamer (statt streamer.txt)")
+    p.add_argument("--von", help="Zeitraum ab Tag JJJJ-MM-TT")
+    p.add_argument("--bis", help="Zeitraum bis Tag JJJJ-MM-TT (inklusive)")
+    p.add_argument("--alle", action="store_true", help="beliebig viele Clips pro Streamer")
+    p.add_argument("--min-dauer", type=float)
+    p.add_argument("--ohne-titel", action="store_true", help="Vorschauen ohne Titel (Titel kommt vom Nutzer)")
     args = p.parse_args()
+    LAUF.update(streamer=(args.streamer or "").lower() or None, von=args.von, bis=args.bis or args.von,
+                alle=args.alle, min_dauer=args.min_dauer, ohne_titel=args.ohne_titel)
 
     if args.waechter:
         waechter()
