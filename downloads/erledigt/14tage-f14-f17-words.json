@@ -1,0 +1,22 @@
+[
+ {
+  "ziel": "formate/14-tage/folgen/staffel1-daniel/f14/plan/scribe_el.json",
+  "bytes": 11864,
+  "ok": true
+ },
+ {
+  "ziel": "formate/14-tage/folgen/staffel1-daniel/f15/plan/scribe_el.json",
+  "bytes": 10897,
+  "ok": true
+ },
+ {
+  "ziel": "formate/14-tage/folgen/staffel1-daniel/f16/plan/scribe_el.json",
+  "bytes": 9926,
+  "ok": true
+ },
+ {
+  "ziel": "formate/14-tage/folgen/staffel1-daniel/f17/plan/scribe_el.json",
+  "bytes": 8503,
+  "ok": true
+ }
+]
