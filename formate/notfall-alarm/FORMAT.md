@@ -2,7 +2,13 @@
 
 **Idee:** Ego-Perspektive, eine durchgehende Einstellung ohne Schnitt. Eine „Unbekannte Nummer“ schickt dir Regeln aufs Handy. Wer die Gefahr ist, bleibt offen – am Ende musst du dich entscheiden: „Wem vertraust du? A oder B“ (für die Kommentare).
 
-## TAGESABLAUF AB 11.12. (Nils, 10.12.) – hat Vorrang vor „Serie in Teilen“ und vor allem darunter
+## TAGESABLAUF AB 13.12. (Nils, 13.12.) – hat Vorrang vor allem anderen, auch vor dem Text des geplanten Laufs
+- **Immer einen Tag Vorlauf.** Jeden Tag liegen im Nils Studio: **2 fertige Videos** aus dem Skript vom Vortag (Slot 10:00 + 18:00 am nächsten Tag) **und 1 Skript (2 Teile) für morgen** zur Freigabe.
+- Der Text des geplanten Laufs („Arztpraxis Teil 2 …“, „1 Video“) ist veraltet – es gilt dieser Abschnitt.
+- **Jedes fertige Video sofort ins Studio:** MP4 ins Uploads-Repo, Vorschau, Eintrag in `studio/tage/<datum>/notfall-alarm.json` mit `"status": "wartet"` (**nie „fertig“** – das blendet die Seite ein; Kaufhaus T3/Gondel T1 lagen am 13.12. deshalb unsichtbar im Studio) plus `"skript": "skripte/<datei>.md"`. Nils prüft, verbessert oder gibt frei; der 18-Uhr-Lauf plant ein.
+- **Sobald Nils ein Skript freigibt (Studio-Knopf oder Chat), sofort mit dem Bauen anfangen** – nicht bis zum nächsten Morgen warten, damit Puffer entsteht.
+
+## TAGESABLAUF AB 11.12. (Nils, 10.12.) – gilt weiter, soweit oben nichts anderes steht
 - **Der Schulbus ist mit Teil 2 (10.12., Slot 11.12. 10:00) abgeschlossen** – mit Auflösung (Polizei schrieb die Nachrichten, Kowalski + Fahrer festgenommen) statt A/B-Karte. Nils fand das Szenario zu nah an seinem Beispielvideo kopiert und nicht wirklich gut.
 - **Jeden Morgen zwei Dinge:**
   1. **2 Videos produzieren** (Slot 10:00 und 18:00) – aus dem Skript, das Nils **am Vortag freigegeben** hat (z. B. Teil 1 + Teil 2 einer neuen Miniserie). Freigegebene Skripte liegen in `formate/notfall-alarm/skripte/<datum>-<story>.md` mit Zeile `Status: freigegeben` (oder Nils hat im Thread/Chat zugestimmt). Nichts anderes produzieren.
