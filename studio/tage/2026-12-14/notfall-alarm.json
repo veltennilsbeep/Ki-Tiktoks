@@ -1,0 +1,65 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Das Schneemobil",
+   "dauer": "47 s",
+   "was_neu": [
+    "Teil 2 nach deinem freigegebenen Skript: Ben flieht mit dem Schneemobil über das Plateau, die Pistenraupe mit dem falschen Skilehrer kommt entgegen, Versteck in der Liftstation, der Fahrer (Funk-Stimme) findet ihn, Regel 7 am Sessellift, Karte „Wem vertraust du?“",
+    "Neue Welt: Plateau mit Pistenraupen-Spur, Bäumen, Schneezaun, Wegweiser „Talabfahrt → Mittelstation“, ferne Bergkette rundherum (kein Weltrand), runde Schneeflocken, Lichter im Tal",
+    "Schneemobil mit Scheinwerfer, Pistenraupe mit Schild und Lichtern, Fahrer joggt gleichmäßig, Türen gehen vor dem Durchgehen auf",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt auf dem Schneemobil, eigene Arme am Lenker)",
+    "89,2 MB, 47,3 s, 1080×1920 bt709, AAC 320k; Ende 0,2 s nach dem letzten Wort",
+    "Stimme −16,2 / Musik −29,1 LUFS → 12,9 dB Abstand; Gesamt −16,7 LUFS",
+    "Blackdetect 0 Schwarzbilder; Nähte zwischen den Render-Hälften sauber; Kontaktblatt aus dem fertigen Video geprüft (Hook, Fahrt, Raupe, Liftstation, Karte)"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "upload": {
+    "text": "Flucht auf dem Schneemobil… und unten wartet sein Kumpel 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
+    "youtube_titel": "Er flieht mit dem Schneemobil vor dem falschen Skilehrer (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+  },
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil3",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 3: Die Webcam (Finale)",
+   "dauer": "40,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript: Ben springt auf den anlaufenden Sessellift, der Fahrer packt seinen Stiefel, die Pistenraupe jagt hinterher; an der Mittelstation warten Polizei und Bergwacht, Videoanruf vom echten Toni, Rückblende über die Webcam (Ende der Serie)",
+    "Sessellift echt simuliert: Sessel werden in der Station langsam, laufen an, pendeln beim Bremsen; Bügel geht nach dem Einsteigen runter und wird von der Bergwacht hochgeklappt",
+    "Neue Mittelstation mit Flutlicht, Polizei (Taschenlampen, Aufschrift), Bergwacht mit Helmlampe; Raupenfahrer und falscher Toni heben die Hände",
+    "Videoanruf im Handy mit echtem Bild aus dem Hotelzimmer, Webcam-Rückblende „LIVE · BERGSTATION 15:58“ in warmem Ton",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt im Sessel, Beine am Sessel, Rückblenden-Kamera, Toni im Bett)",
+    "88,4 MB, 40,3 s, 1080×1920 bt709, AAC 320k; Ende 0,3 s nach dem letzten Wort",
+    "Stimme −16,5 / Musik −29,1 LUFS → 12,6 dB Abstand",
+    "Blackdetect 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft (Lift, Stiefel, Mittelstation, Anruf, Rückblende, Schluss)"
+   ],
+   "slot": "18:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #ski #sessellift #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Skilehrer (Teil 3) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 3 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+  }
+ ]
+}

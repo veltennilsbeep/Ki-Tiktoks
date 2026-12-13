@@ -1,475 +1,544 @@
 {
-  "datum": "2026-12-13",
-  "stand": "18:14 – Upload-Lauf: Leopardgecko für 14.12. 10:00 eingeplant",
-  "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
-  "kanaele": [
+ "datum": "2026-12-13",
+ "stand": "18:14 – Upload-Lauf: Leopardgecko für 14.12. 10:00 eingeplant",
+ "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gruen",
+   "plattformen": [
     {
-      "name": "ron.films",
-      "format": "14 Tage bis sie kommt",
-      "ampel": "gruen",
-      "plattformen": [
-        {
-          "p": "TikTok",
-          "views": "F1 1.290.803 · F4 Haare 399.622 · F2 220.551 · F3 108.454 · F5 103.164 (20 h) · F6 59.943 (13 h)",
-          "wiedergabe": "nicht verfügbar",
-          "quote": "F4 1.277 Komm., 3.729 Shares · F1 13.032 Shares"
-        },
-        {
-          "p": "YouTube",
-          "views": "Videos noch nicht in Metricool · Abos 198 → 3.480 (+3.282)",
-          "wiedergabe": "–",
-          "quote": "–"
-        }
-      ],
-      "urteil": "Die Serie trägt weiter, YouTube zieht jetzt massiv nach – dein Monetarisierungs-Plan mit dem langen Video wird realistisch. F6 Haut war nach 13 h nur halb so schnell wie F4: erste leichte Ermüdung, aber auf hohem Niveau.",
-      "aenderung": "Nichts umbauen. F7 heute 10:00, F8 18:00, bis F13 (16.12. 10:00) alles eingeplant und jetzt im Dashboard."
+     "p": "TikTok",
+     "views": "F1 1.290.803 · F4 Haare 399.622 · F2 220.551 · F3 108.454 · F5 103.164 (20 h) · F6 59.943 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F4 1.277 Komm., 3.729 Shares · F1 13.032 Shares"
     },
     {
-      "name": "Tier Architekt",
-      "format": "Tier-Doku",
-      "ampel": "gruen",
-      "plattformen": [
-        {
-          "p": "TikTok",
-          "views": "Chinchilla 68.272 (war 34k) · Hund 4.228 · Salamander 367 (10 h, erst ~20 Uhr raus)",
-          "wiedergabe": "nicht verfügbar",
-          "quote": "Chinchilla 4.403 Likes, 467 Shares · Salamander 0 Komm."
-        },
-        {
-          "p": "YouTube",
-          "views": "Hund/Chinchilla/Salamander noch nicht da · Abos 815 → 925 (+110)",
-          "wiedergabe": "Ø 37–43 s (45–53 %, ältere)",
-          "quote": "–"
-        }
-      ],
-      "urteil": "Kleine Gehege-Tiere mit Halter-Irrtum sind das Erfolgsrezept (Chinchilla, Hamster). Salamander startet schwach, aber spät gepostet – noch kein Urteil. Die Abfrage hat bisher keinen einzigen Kommentar gebracht.",
-      "aenderung": "Heute 10:00 Axolotl. Morgen 10:00 Leopardgecko („braucht KEINEN Sand“), erstmals mit 3D-Abfrage – Paar Bartagame vs. Degu, bitte absegnen oder tauschen. Reserve/Video 2: Ratte (Kornnatter vs. Rennmaus), nur falls es einen Lauf 2 gibt."
-    },
-    {
-      "name": "Frutiger Professor",
-      "format": "Notfall-Alarm",
-      "ampel": "gelb",
-      "plattformen": [
-        {
-          "p": "TikTok",
-          "views": "Kaufhaus T1 668 · T2 579 · Schulbus T1 3.943 · T2 1.719",
-          "wiedergabe": "nicht verfügbar",
-          "quote": "Kaufhaus 5 / 1 Komm."
-        },
-        {
-          "p": "YouTube",
-          "views": "264.479 Kanal-Aufrufe am 10.12. (Schulbus T1) · Abos 903 → 1.400",
-          "wiedergabe": "Videowerte in Metricool kaputt",
-          "quote": "–"
-        }
-      ],
-      "urteil": "YouTube trägt den Kanal, TikTok ist mit dem Kaufhaus auf ein Sechstel gefallen. Ehrlich: Hook war schwächer (Ich-Form + Diamantkette statt du-Form + akute Gefahr wie beim Schulbus), dazu die flache Stimme.",
-      "aenderung": "⚠ Kaufhaus T3 (10:00) und Gondel T1 (18:00) sind NICHT in Metricool – bitte im Chat einplanen lassen. Hooks ab jetzt in du-Form mit Gefahr. Skript Gondel T2 + T3 für morgen wartet auf Freigabe. Tipp: in YouTube Studio schauen, welcher Short die 264k gebracht hat."
-    },
-    {
-      "name": "Ronblox",
-      "format": "Meine Schule",
-      "ampel": "gelb",
-      "plattformen": [
-        {
-          "p": "TikTok",
-          "views": "Drachenrennen 228 · Krimi 292 · Zauberschule 240",
-          "wiedergabe": "nicht verfügbar",
-          "quote": "12 / 12 / 9 Likes"
-        },
-        {
-          "p": "YouTube",
-          "views": "Abos 74 (+2)",
-          "wiedergabe": "–",
-          "quote": "–"
-        }
-      ],
-      "urteil": "Pausiert, nichts Neues.",
-      "aenderung": "Keine Produktion."
-    },
-    {
-      "name": "Backrooms Geschichten",
-      "format": "Backrooms (Roulette)",
-      "ampel": "gelb",
-      "plattformen": [
-        {
-          "p": "TikTok",
-          "views": "neues Roulette-Format, erstes Video heute 18:00",
-          "wiedergabe": "–",
-          "quote": "–"
-        },
-        {
-          "p": "YouTube",
-          "views": "erstes Roulette-Video heute 18:00",
-          "wiedergabe": "–",
-          "quote": "–"
-        }
-      ],
-      "urteil": "Neustart als „Backrooms Roulette“: Level 37 (Teil 1 + 2 zusammengeschnitten, 98 s) geht heute 18:00 raus."
+     "p": "YouTube",
+     "views": "Videos noch nicht in Metricool · Abos 198 → 3.480 (+3.282)",
+     "wiedergabe": "–",
+     "quote": "–"
     }
-  ],
-  "videos": [
+   ],
+   "urteil": "Die Serie trägt weiter, YouTube zieht jetzt massiv nach – dein Monetarisierungs-Plan mit dem langen Video wird realistisch. F6 Haut war nach 13 h nur halb so schnell wie F4: erste leichte Ermüdung, aber auf hohem Niveau.",
+   "aenderung": "Nichts umbauen. F7 heute 10:00, F8 18:00, bis F13 (16.12. 10:00) alles eingeplant und jetzt im Dashboard."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gruen",
+   "plattformen": [
     {
-      "id": "2026-12-12-14tage-daniel-folge7",
-      "format": "14 Tage bis sie kommt",
-      "ordner": "formate/14-tage/folgen/staffel1-daniel (f7/, src/video_f7.js, src/optiker.js)",
-      "titel": "Daniel – Tag 7 (Brille)",
-      "dauer": "66 s",
-      "was_neu": [
-        "v2 (Nils, 13.12.): neue schwarze Boston-Brille (oben gerade, unten rund, Schlüsselloch-Steg bündig, zwei Silbernieten) statt des dünnen eckigen Gestells + schönere, schmalere Augen (Hunter Eyes) ab „Augen wieder normale Größe“ – gilt ab jetzt für Daniel",
-        "Verlierer-Folge Abstimmung 3: „Und jetzt das, was knapp verloren hat: Brille“",
-        "Neuer Ort: Optik „Scharfblick“ mit Gestell-Wand (45 Brillen), Sehtafel, Phoropter, Garderobenständer, Theke mit Spiegel, Straße mit Nachbarläden",
-        "Gags: Augen doppelt so groß (Flaschenböden), Bügel mit Klebeband, Polaroid „klasse 5b · 2008“ mit derselben Brille, Daniel begrüßt den Garderobenständer, Sehtafel nur Zeile 1, Sternchen-/Ski-/Monokel-Probe – Optikerin: „Nein.“, alte Brille kriegt Ehrenplatz (2008–2026)",
-        "Wortspiel „Er sieht scharf. Und er sieht scharf aus.“ mit Unschärfe → scharf aus seiner Sicht",
-        "Kettenreaktion: zum ersten Mal scharf → Gameshirt + Bart fallen auf → passt zur Abstimmung Outfit/Bart",
-        "Regler 40 → 46, Abstimmung am Ende: Outfit oder Bart (wie F6)"
-      ],
-      "pruefung": [
-        "Durchgang 1: Standbilder aller 47 Einstellungen in 3 Runden, ~10 Einstellungen korrigiert; am laufenden Render Brillen-Montage auf Wortzeiten gelegt + 106 Bilder neu",
-        "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 15,1 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s",
-        "v2: Vergleichsbilder (vorne/Seite/halbnah) mit Nils abgestimmt, ab Sekunde 35,8 neu gerendert (899 Bilder), schwarzbild.py + flimmer.py 0 Treffer, Kontaktblatt ab 35 s, -14,0 LUFS, Musik 15,1 dB unter Stimme; Metricool-Post auf v2 umgestellt"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
-      "metricool_id": 465758009,
-      "upload": {
-        "text": "Und jetzt das, was knapp verloren hat: Brille 👓 Beim Sehtest hat Daniel erst mal den Garderobenständer begrüßt. Outfit oder Bart? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
-        "youtube_titel": "14 Tage bis sie kommt – Tag 7 #shorts"
-      },
-      "vorschau": "vorschau/2026-12-12-14tage-daniel-folge7.mp4",
-      "version": "v2 (13.12., Nils im Chat)"
+     "p": "TikTok",
+     "views": "Chinchilla 68.272 (war 34k) · Hund 4.228 · Salamander 367 (10 h, erst ~20 Uhr raus)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Chinchilla 4.403 Likes, 467 Shares · Salamander 0 Komm."
     },
     {
-      "id": "2026-12-12-tier-doku-axolotl",
-      "format": "Tier-Doku",
-      "ordner": "formate/tier-doku/folgen/2026-12-12-axolotl",
-      "titel": "Dein Axolotl braucht KEINEN Kies",
-      "dauer": "64 s",
-      "was_neu": [
-        "v2 (Nils, 13.12. nachts): Abfrage am Ende neu als 3D-Bühne im Video-Look – zwei Farbhälften mit weißem Karo-Raster, Leopardgecko schaut aus dem Karton (taucht auf, Pfoten auf dem Rand, Kopf dreht sich), Ratte bewegt den Kopf (schnuppert, Ohren zucken, richtet sich bei ihrem Namen auf), Namen über den Tieren",
-        "Thema aus der Abfrage des Salamander-Videos (Axolotl vs. Leopardgecko) – kleines Tier, alles im Becken, Halter-Irrtum im ersten „Aber“: „Dein Axolotl braucht KEINEN Kies“ (Titel ploppt erst bei „Aber dein Axolotl …“, ~1,6 s)",
-        "Einzug in 1,3 s: Styropor-Box auf dem Schreibtisch, Deckel fliegt auf; der Axolotl saugt bunte Kiesel ein, Kies-Sack wird rot durchgestrichen",
-        "Komplett neue Welt: Altbau-Dachgeschoss mitten in der Stadt (Kniestock, Dachschrägen, 2 Dachfenster, Giebelfenster über das Nachbardach, Holzbalken) – außen Altbau-Zeilen, Hinterhof mit Bäumen, Querstraßen, Kirchturm, Fernsehturm; Sommerhitze unterm Dach ist der Grund für die Kühlung",
-        "6 sachliche Bauten: Becken (Unterschrank Teil für Teil, Glas, Wasser läuft ein), Sandboden, Kühlung (2 Lüfter + Kühlgerät im Schrank, 26 → 16 °C am Thermometer), Schattenecke (Steinhöhle, Tonröhre, Schwimmpflanzen), Schwammfilter statt starkem Filter (Kiemen werden nach vorne gedrückt), Futterstelle (Schale + Pinzette)",
-        "Kamera bei allem im Becken innen, unter Wasser leicht türkis statt durchs Glas",
-        "Abfrage am Ende: Leopardgecko (orange) vs. Ratte (blau), dann „Folg mir für mehr glitschige Bewohner!“",
-        "Erstes Tier-Doku-Video in der neuen Render-Qualität (1,5× Supersampling + Lanczos, SMAA, Export crf 15 bt709)"
-      ],
-      "pruefung": [
-        "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Axolotl in der Box hinter hohen Wänden verdeckt → Box flacher, Kameras höher; Deckel blieb riesig im Bild → fliegt weg; Kühlschläuche liefen durchs Becken → hinter das Becken; Lüfter sahen aus wie Scheiben → Gehäuse mit Rotor, zur Kamera geneigt; Dachfenster außen falsch gedreht (weiße Striche) → korrigiert; Mund als dicker schwarzer Bogen → dünn ohne Konturlinie; Schattenecke-Kamera 3 cm vorm Gesicht → Axolotl liegt quer in der Höhle; Schwimmpflanzen-Einstellung durch die Lüfter → von oben zwischen den Lüftern; Bläschen größer + neben dem Steigrohr",
-        "Durchgang 2 (final 1080×1920): Kontaktblatt ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Beine, Abfrage-Zeichnungen). Ehrlich: Axolotl-Modell ist einfach (Kiemen als Kugel-Büschel), die Schwammfilter-Einstellungen sind etwas eintönig (schwarzer Zylinder), die Pinzette ist nur kurz zu erkennen, Hook-Bild in den ersten 1,3 s ist eine ruhige Box-Totale",
-        "Ton: −14,4 LUFS, Musik 13,2 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 41 MB",
-        "v2: Abfrage-Szene (Bilder 1725–1861) neu gerendert (1,5× + SMAA), Standbilder in voller Größe geprüft, 0 Schwarzbilder, 0 Ausreißer; Ton unverändert (13,2 dB). Metricool-Post auf die neue Datei umgestellt (465709222, 13.12. 10:00)."
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "vorschau": "vorschau/2026-12-12-tier-doku-axolotl.mp4",
-      "upload": {
-        "text": "Dein Axolotl braucht KEINEN Kies 🦎 Er saugt beim Fressen alles ein – wir bauen Becken, Sandboden, Kühlung, Schattenecke, Schwammfilter & Futterstelle. Welches Tier als nächstes: Leopardgecko oder Ratte? #tierarchitekt #axolotl #aquarium #haustiere #tiertipps #animation #shorts",
-        "youtube_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
-        "tiktok_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
-        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-12-tier-doku-axolotl.mp4"
-      },
-      "version": "v2",
-      "abfrage": "Leopardgecko vs. Ratte",
-      "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
-      "metricool_id": 465709222
-    },
-    {
-      "id": "2026-12-13-tier-doku-leopardgecko",
-      "format": "Tier-Doku",
-      "ordner": "formate/tier-doku/folgen/2026-12-13-leopardgecko",
-      "titel": "Dein Leopardgecko braucht KEINEN Sand",
-      "dauer": "65 s",
-      "was_neu": [
-        "Erstes Video, das von Anfang an mit der neuen 3D-Abfrage gebaut ist: Bartagame (neu modelliert: flacher Körper, Stachelsaum, Stachelbart, nickt und stellt den Bart auf) auf einem Stein vs. Degu (neu modelliert: Pinselschwanz, runde Ohren, Schnurrhaare) schaut aus dem Karton; Karo-Raster, Namen über den Tieren, Untertitel aus",
-        "Thema aus beiden Abfragen davor (Leopardgecko stand bei Salamander und Axolotl drin) – kleines Terrarium-Tier wie Chinchilla/Hamster, Halter-Irrtum im ersten „Aber“: Sand vom Zoohandel (Titel ploppt erst bei „Aber dein Leopardgecko …“)",
-        "Einzug in ~1,7 s: Faunabox mit Sand auf dem Schreibtisch, Deckel fliegt weg, Gecko stemmt sich mit den Vorderbeinen hoch; danach schnappt er ein Heimchen und schluckt Sandkörner mit, Sand-Sack rot durchgestrichen",
-        "Komplett neue Welt: Jugendzimmer im 1. Stock einer Doppelhaushälfte am Stadtrand (Fenster zur Wohnstraße, Bett, Schrank, Sitzsack, Poster, Kommode) – außen Doppelhaus-Siedlung mit Vorgärten, Autos, Gärten mit Zäunen, Schuppen, Trampolinen, Felder, Kirchturm, Windräder, Hügel-Ring",
-        "6 sachliche Bauten, alle Teil für Teil: Terrarium (Holzkasten, Schiebescheiben, Gitter), Steinboden (Lehm steigt, 8 Platten), Wärmegefälle (Lampe auf dem Gitter + Lichtkegel, Sonnenstein, Thermometer 32 °C / 25 °C), 3 Verstecke (warm, kühl, Feuchthöhle mit Moos – Kopf schaut zum Häuten raus), Kletterwand (Felsplatten, Vorsprünge, Wurzel – er klettert drauf), Futterstelle (glattes Schälchen mit Heimchen, Kalk, Wasser – er frisst und trinkt)",
-        "Erstes Tier-Doku-Video mit Tag → Abend: Außen-Totale der Siedlung mit erleuchteten Fenstern, danach warmes Lampenlicht im Zimmer (nachtaktiv)",
-        "Kamera bei allem im Terrarium innen (Terrarium dafür 50 cm tief gebaut)"
-      ],
-      "pruefung": [
-        "Durchgang 1 (6 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Kameras im Terrarium zu dicht → Terrarium tiefer, Gecko weiter hinten, Kameras schräg aus den Ecken; Gecko in der Faunabox hinter der Wand versteckt → Box flacher, Kameras höher; Sonnenstein verdeckte die warme Höhle → Stein nach vorne, Lampe mit; schlafender Gecko verdeckte den Höhlenbau → ausgeblendet; Gecko stand am Ende und beim Heimchen-Schnappen IN der Feuchtbox → versetzt; Stuhl im Hook-Bild → unter den Tisch; Abend-Fenster leuchteten nicht/verschoben → eigene Abend-Fassade; Laterne direkt vor der Außenkamera → Kamera höher über die Straße; Bartagame-Kopf (Bart wie Kamm, Strich auf der Stirn) → neu modelliert, auf einen Stein gesetzt; Schälchen-Einstellungen zu nah → Kamera weiter weg",
-        "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gitter senkt sich, Bauteile). Ehrlich: Höhlen-Einstellungen zeigen kurz nur Steinplatten (Gecko ausgeblendet), Lehmboden ist eine flache orange Fläche, Tiere in der Abfrage nehmen nur das untere Drittel ein, Bartagame wirkt eher knuffig als echt",
-        "Ton: Musik 13,7 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 46 MB, bt709, 30 fps"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "vorschau": "vorschau/2026-12-13-tier-doku-leopardgecko.mp4",
-      "skript": "skripte/2026-12-13-leopardgecko.md",
-      "abfrage": "Bartagame vs. Degu",
-      "upload": {
-        "text": "Dein Leopardgecko braucht KEINEN Sand 🦎 Er schluckt ihn beim Jagen mit – wir bauen Terrarium, Steinboden, Wärmegefälle, 3 Verstecke, Kletterwand & Futterstelle. Welches Tier als nächstes: Bartagame oder Degu? #tierarchitekt #leopardgecko #terrarium #reptilien #haustiere #tiertipps #animation #shorts",
-        "youtube_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
-        "tiktok_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
-        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-tier-doku-leopardgecko.mp4"
-      },
-      "geplant_fuer": "14.12. 10:00 (TikTok + YouTube, Metricool-Post 466463282)"
-    },
-    {
-      "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale)",
-      "dauer": "59 s",
-      "was_neu": [
-        "Finale der Kaufhaus-Serie nach deinem freigegebenen Skript: Schaufenster → dunkles Erdgeschoss → Parfümerie → Personalgang → Seitengasse mit Polizei",
-        "Stimme Ben wieder wie Bus/Arztpraxis: jede Zeile mit Regie-Tags (panisch, außer Atem, flüsternd) – gemessen ~180–260 Hz statt flacher ~120 Hz im Kaufhaus T1",
-        "Neue Lauf-Animation für alle Figuren: Schritte passen zur Strecke (keine rutschenden Füße), Knie beugen sich, Arme gegengleich, weiche Drehungen, Atmen im Stand, Gesten beim Reden",
-        "Figuren mit Abstand vor der Kamera (kein Gesicht mehr, das das ganze Bild füllt)",
-        "Taschenlampe blendet sichtbar, Parfümflakons fallen, Ausweis „POLIZEI-SET · ab 6 Jahren“ fliegt lesbar in den Schnee",
-        "Auflösung mit Rückblende in Sepia („3 STUNDEN VORHER“): Roth steckt das Etui in die Tüte, Yilmaz sieht es, Kundenbon mit Bens Nummer; am Ende zeigt Yilmaz den Chat mit Regel 1–8",
-        "Ende nur ein Satz: „Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!“"
-      ],
-      "pruefung": [
-        "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k (crf 15 wäre 160 MB > 95 MB)",
-        "85,7 MB, 59,1 s, Ende 0,3 s nach letztem Wort",
-        "Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand",
-        "Blackdetect: 0 Schwarzbilder; Kontaktblätter 2× durchgesehen (Hook, Rückblenden, Gasse, Karte); Naht der Teil-Neuberechnung bei Bild 1499 sauber",
-        "Kamerasprung bei ~52 s behoben"
-      ],
-      "slot": "10:00",
-      "status": "geaendert",
-      "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
-      "upload": {
-        "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
-        "youtube_titel": "Die Nachrichten kamen von der Putzfrau (Teil 3) #shorts",
-        "tiktok_titel": "Das Kaufhaus – Teil 3 (Finale)",
-        "hinweis": "NICHT einplanen: Nils hat am 13.12. 13:48 Änderungen verlangt (Bewegungen, Kollisionen, Untertitel, HQ-Render). Der Chat-Thread baut die neue Version und plant sie nach Nils' Freigabe selbst ein."
-      },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
-      "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
-    },
-    {
-      "id": "2026-12-13-notfall-alarm-gondel-teil1",
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Die Gondel – Teil 1: Die letzte Talfahrt",
-      "dauer": "62 s",
-      "was_neu": [
-        "Neue Miniserie „Die Gondel“ nach deinem freigegebenen Skript: Bergstation in der Dämmerung → Skihütte → Skiraum",
-        "Komplett neue Welt: Bergstation mit fahrenden Umlaufgondeln (Türen öffnen sich, Seilscheibe dreht), Webcam „LIVE-BILD BERGSTATION“ (Spur für Teil 3), Gipfelring, Lichter im Tal, Schneefall; Skihütte mit flackerndem Kamin, Geweih, Bar, Stühle auf den Tischen; Skiraum mit Ski-Regalen, Schuhtrocknern, Helmen, grünem Notausgang",
-        "Stimme Ben mit Regie-Tags (wie Bus/Arztpraxis), neue Stimmen: „Toni“ = Hobbs (tief), Wirtin = Annika, Durchsage = Hannah",
-        "Neue Lauf-Animation, Figuren mit Abstand vor der Kamera, Nahaufnahme vom Ärmel ohne Skischul-Abzeichen, „Toni“ zieht im Skiraum die Brille hoch: fremdes Gesicht mit Narbe",
-        "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
-      ],
-      "pruefung": [
-        "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k",
-        "59,8 MB, 61,8 s, Ende 0,3 s nach letztem Wort",
-        "Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand",
-        "Blackdetect 0; Helligkeits-Check jedes Bild (kein einfarbiges Bild mehr); Kontaktblätter 3× durchgesehen",
-        "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
-      ],
-      "slot": "18:00",
-      "status": "geaendert",
-      "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
-      "upload": {
-        "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
-        "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
-        "tiktok_titel": "Die Gondel – Teil 1",
-        "hinweis": "NICHT einplanen: Nils hat am 13.12. 13:48 Änderungen verlangt (Bewegungen, Kollisionen, Untertitel, HQ-Render). Der Chat-Thread baut die neue Version und plant sie nach Nils' Freigabe selbst ein."
-      },
-      "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1.mp4",
-      "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
-    },
-    {
-      "id": "2026-12-13-14tage-daniel-folge8",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 8 (Outfit)",
-      "dauer": "60 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Ihr habt kommentiert: Outfit 👔 Beim ersten Hemd fliegt ein Knopf quer durch den Laden. Ernährung oder Training?"
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465789531), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "18:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-13T18:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-13-14tage-daniel-folge8.mp4"
-    },
-    {
-      "id": "2026-12-14-14tage-daniel-folge9",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 9 (Bart)",
-      "dauer": "57 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Und jetzt das, was knapp verloren hat: Bart 🪒 Auf dem Rücken hat er mehr Haare als auf dem Kopf."
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465811745), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-14T10:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-14-14tage-daniel-folge9.mp4"
-    },
-    {
-      "id": "2026-12-14-14tage-daniel-folge10",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 10 (Training)",
-      "dauer": "56 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Ihr habt kommentiert: Training 💪 Erst eine Liegestütze, dann fünfzig."
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465833318), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "18:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-14T18:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-14-14tage-daniel-folge10.mp4"
-    },
-    {
-      "id": "2026-12-15-14tage-daniel-folge11",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 11 (Ernährung)",
-      "dauer": "59 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Drei Energydrinks zum Frühstück sind ab heute Geschichte."
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465843005), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-15T10:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-15-14tage-daniel-folge11.mp4"
-    },
-    {
-      "id": "2026-12-15-14tage-daniel-folge12",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 12 (Schlaf)",
-      "dauer": "55 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Um zehn zieht Mama den Stecker, und die Kakerlake zieht beleidigt aus."
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465857457), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "18:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-15T18:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-15-14tage-daniel-folge12.mp4"
-    },
-    {
-      "id": "2026-12-16-14tage-daniel-folge13",
-      "format": "14 Tage bis sie kommt (ron.films)",
-      "titel": "Daniel – Tag 13 (Führerschein)",
-      "dauer": "56 s",
-      "was_neu": [
-        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-        "Beim ersten Einparken steht er im Blumenbeet."
-      ],
-      "pruefung": [
-        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465870540), Vorschau aus der Upload-Datei erzeugt"
-      ],
-      "slot": "10:00",
-      "status": "eingeplant",
-      "geplant_fuer": "2026-12-16T10:00 Europe/Warsaw",
-      "vorschau": "vorschau/2026-12-16-14tage-daniel-folge13.mp4"
-    },
-    {
-      "id": "2026-12-13-backrooms-level37-poolrooms",
-      "format": "Backrooms (Roulette)",
-      "ordner": "formate/backrooms/folgen/2026-12-13-level37-teil2",
-      "titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
-      "dauer": "98 s",
-      "slot": "18:00",
-      "was_neu": [
-        "Teil 1 und Teil 2 auf Nils' Wunsch (13.12. 14:13) zu einem Video zusammengeschnitten: Roulette-Intro aus Teil 2 → Schwimmbad und Umkleide aus Teil 1 bis zum Pfiff → Teil 2 ab der zuknallenden Tür → Rutschen-Frage A/B",
-        "„TEIL 2“-Schild entfernt, Teil-2-Bilder dafür komplett neu in Hochqualität gerendert (1,5× Supersampling)",
-        "Musik: For The First Time in der normalen Welt bis zur Tür, danach „It's just a burning memory“ vom Songanfang durchgehend über beide Teile bis zum Ende"
-      ],
-      "pruefung": [
-        "Schnittstellen als Standbilder geprüft (Intro→Blitz, Pfiff→Tür, Frage am Ende); keine Schwarzbilder (schwarzbild.py, 1363 Bilder)",
-        "Ton −14,3 LUFS, Spitze −1,5 dBFS; Musik wie in den Einzelteilen ~17–19 dB unter der Stimme; 1080×1920, 77,6 MB"
-      ],
-      "status": "eingeplant",
-      "geplant_fuer": "13.12. 18:00 (TikTok + YouTube)",
-      "metricool_post": 466256010,
-      "vorschau": "vorschau/2026-12-13-backrooms-level37-poolrooms.mp4",
-      "skript": "skripte/roulette-level-37-teil2.md",
-      "upload": {
-        "text": "Level 37: Der Bademeister wartet. Welche Rutsche nimmst du – links oder rechts? 👇 #backrooms #poolrooms #liminalspaces #horror #fyp",
-        "youtube_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du? #backrooms #shorts",
-        "tiktok_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
-        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-backrooms-level37-poolrooms.mp4"
-      }
-    },
-    {
-      "id": "2026-12-14-backrooms-levelfun-teil1",
-      "format": "Backrooms (Roulette)",
-      "ordner": "formate/backrooms/folgen/2026-12-14-levelfun-teil1",
-      "titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
-      "dauer": "64 s",
-      "slot": "18:00",
-      "was_neu": [
-        "Neues Level im Roulette-Format: Level Fun =) mit den Partygoers (Roulette landet auf LEVEL FUN, Entität als dunkle Silhouette mit Lächeln)",
-        "Normale Welt: Kindergeburtstag im Indoorspielplatz (Bällebad, Klettergerüst, Rutsche, Partytisch mit Torte, Kinder) – Tür mit gelbem Smiley hinter dem Bällebad",
-        "Level Fun komplett neu gebaut: endlose Partyräume mit gelber Tapete, Konfetti-Teppich, Ballons, Wimpelketten, gedeckten Tischen, Geschenken",
-        "Regel als Einladung an der Wand („Willkommen zur Party! Iss niemals den Kuchen.“), Partygoer am Ende des Gangs, riesige Torte mit Stuhl und Namensschild „DU“, drei Lächeln im Dunkeln",
-        "Eine Stimme (Daniel, v4) für alles; Musik: For The First Time bis zum Türknall, dann It's just a burning memory vom Songanfang; Frage A Kuchen nehmen / B wegrennen"
-      ],
-      "pruefung": [
-        "Durchgang 1 (Kontaktblätter aller Einstellungen in 540er-Vorschau, mehrere Runden): Kameras zu nah/in Figuren, Smiley-Aufkleber unsichtbar, Kind lief durchs Bild, Kuchenraum zu hell → behoben",
-        "Durchgang 2 (finale HQ-Bilder, 1,5× Supersampling, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,2 LUFS, Spitze −1,0 dBFS; Musik 19,0 dB (Normalwelt) bzw. 17,0 dB (Backrooms) unter der Stimme; endet 0,25 s nach dem letzten Wort; 1080×1920, 44 MB"
-      ],
-      "status": "eingeplant",
-      "geplant_fuer": "14.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
-      "metricool_post": 466458382,
-      "vorschau": "vorschau/2026-12-14-backrooms-levelfun-teil1.mp4",
-      "skript": "skripte/roulette-level-fun.md",
-      "upload": {
-        "text": "Level Fun =) – die Partygoers wollen, dass du ein Stück Kuchen isst 🎂 Nimmst du den Kuchen oder rennst du weg? 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
-        "youtube_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen? #backrooms #shorts",
-        "tiktok_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
-        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-backrooms-levelfun-teil1.mp4"
-      }
-    },
-    {
-      "id": "2026-12-15-backrooms-levelfun-teil2",
-      "format": "Backrooms (Roulette)",
-      "ordner": "formate/backrooms/folgen/2026-12-15-levelfun-teil2",
-      "titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
-      "dauer": "60 s",
-      "slot": "18:00",
-      "was_neu": [
-        "Teil 2 knüpft direkt an: du schlägst den Kuchen weg und rennst (die spannendere Option)",
-        "Neue Räume: Geschenke-Gang (ein Geschenk wackelt), riesiges Bällebad (du tauchst unter, die Partygoers laufen vorbei, einer schnuppert), Raum voller Luftballons bis unter die Decke, zwei Türen",
-        "Hinweis in der Mitte: Zettel im Bällebad „Ihr Lächeln lügt IMMER.“ → Frage A Ausgang mit Smiley / B graue Tür ins Dunkle (keine Auflösung)",
-        "Musik: It's just a burning memory vom Songanfang direkt nach dem Intro; Länge ~1 min (Pausen etwas länger gelassen)"
-      ],
-      "pruefung": [
-        "Durchgang 1 (Kontaktblätter aller Einstellungen, mehrere Runden): Kameras in Geschenkstapeln/hinter Wänden, Zettel stand auf dem Kopf, Türen zu weit auseinander, Dunkelheit hinter der grauen Tür fehlte → behoben",
-        "Durchgang 2 (finale HQ-Bilder, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,3 LUFS, Spitze −0,9 dBFS; Musik 17,0 dB unter der Stimme; 1080×1920, 47 MB"
-      ],
-      "status": "eingeplant",
-      "geplant_fuer": "15.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
-      "metricool_post": 466458450,
-      "vorschau": "vorschau/2026-12-15-backrooms-levelfun-teil2.mp4",
-      "skript": "skripte/roulette-level-fun.md",
-      "upload": {
-        "text": "Level Fun =) Teil 2 – du bist weggerannt. Ausgang mit Smiley oder die graue Tür? Denk an den Zettel! 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
-        "youtube_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du? #backrooms #shorts",
-        "tiktok_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
-        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-backrooms-levelfun-teil2.mp4"
-      }
+     "p": "YouTube",
+     "views": "Hund/Chinchilla/Salamander noch nicht da · Abos 815 → 925 (+110)",
+     "wiedergabe": "Ø 37–43 s (45–53 %, ältere)",
+     "quote": "–"
     }
-  ],
-  "skripte": [
+   ],
+   "urteil": "Kleine Gehege-Tiere mit Halter-Irrtum sind das Erfolgsrezept (Chinchilla, Hamster). Salamander startet schwach, aber spät gepostet – noch kein Urteil. Die Abfrage hat bisher keinen einzigen Kommentar gebracht.",
+   "aenderung": "Heute 10:00 Axolotl. Morgen 10:00 Leopardgecko („braucht KEINEN Sand“), erstmals mit 3D-Abfrage – Paar Bartagame vs. Degu, bitte absegnen oder tauschen. Reserve/Video 2: Ratte (Kornnatter vs. Rennmaus), nur falls es einen Lauf 2 gibt."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
     {
-      "format": "Notfall-Alarm (Frutiger Professor)",
-      "titel": "Skript 14.12.: Die Gondel Teil 2 (Schneemobil) + Teil 3 (Finale, Webcam)",
-      "status": "wartet auf dich",
-      "hinweis": "Ohne dein Okay keine Stimmen, kein Render. Freigeben oder ändern im Dashboard oder im Chat.",
-      "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+     "p": "TikTok",
+     "views": "Kaufhaus T1 668 · T2 579 · Schulbus T1 3.943 · T2 1.719",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Kaufhaus 5 / 1 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "264.479 Kanal-Aufrufe am 10.12. (Schulbus T1) · Abos 903 → 1.400",
+     "wiedergabe": "Videowerte in Metricool kaputt",
+     "quote": "–"
     }
-  ]
+   ],
+   "urteil": "YouTube trägt den Kanal, TikTok ist mit dem Kaufhaus auf ein Sechstel gefallen. Ehrlich: Hook war schwächer (Ich-Form + Diamantkette statt du-Form + akute Gefahr wie beim Schulbus), dazu die flache Stimme.",
+   "aenderung": "⚠ Kaufhaus T3 (10:00) und Gondel T1 (18:00) sind NICHT in Metricool – bitte im Chat einplanen lassen. Hooks ab jetzt in du-Form mit Gefahr. Skript Gondel T2 + T3 für morgen wartet auf Freigabe. Tipp: in YouTube Studio schauen, welcher Short die 264k gebracht hat."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Meine Schule",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Drachenrennen 228 · Krimi 292 · Zauberschule 240",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "12 / 12 / 9 Likes"
+    },
+    {
+     "p": "YouTube",
+     "views": "Abos 74 (+2)",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert, nichts Neues.",
+   "aenderung": "Keine Produktion."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Roulette)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "neues Roulette-Format, erstes Video heute 18:00",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "erstes Roulette-Video heute 18:00",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Neustart als „Backrooms Roulette“: Level 37 (Teil 1 + 2 zusammengeschnitten, 98 s) geht heute 18:00 raus."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-12-14tage-daniel-folge7",
+   "format": "14 Tage bis sie kommt",
+   "ordner": "formate/14-tage/folgen/staffel1-daniel (f7/, src/video_f7.js, src/optiker.js)",
+   "titel": "Daniel – Tag 7 (Brille)",
+   "dauer": "66 s",
+   "was_neu": [
+    "v2 (Nils, 13.12.): neue schwarze Boston-Brille (oben gerade, unten rund, Schlüsselloch-Steg bündig, zwei Silbernieten) statt des dünnen eckigen Gestells + schönere, schmalere Augen (Hunter Eyes) ab „Augen wieder normale Größe“ – gilt ab jetzt für Daniel",
+    "Verlierer-Folge Abstimmung 3: „Und jetzt das, was knapp verloren hat: Brille“",
+    "Neuer Ort: Optik „Scharfblick“ mit Gestell-Wand (45 Brillen), Sehtafel, Phoropter, Garderobenständer, Theke mit Spiegel, Straße mit Nachbarläden",
+    "Gags: Augen doppelt so groß (Flaschenböden), Bügel mit Klebeband, Polaroid „klasse 5b · 2008“ mit derselben Brille, Daniel begrüßt den Garderobenständer, Sehtafel nur Zeile 1, Sternchen-/Ski-/Monokel-Probe – Optikerin: „Nein.“, alte Brille kriegt Ehrenplatz (2008–2026)",
+    "Wortspiel „Er sieht scharf. Und er sieht scharf aus.“ mit Unschärfe → scharf aus seiner Sicht",
+    "Kettenreaktion: zum ersten Mal scharf → Gameshirt + Bart fallen auf → passt zur Abstimmung Outfit/Bart",
+    "Regler 40 → 46, Abstimmung am Ende: Outfit oder Bart (wie F6)"
+   ],
+   "pruefung": [
+    "Durchgang 1: Standbilder aller 47 Einstellungen in 3 Runden, ~10 Einstellungen korrigiert; am laufenden Render Brillen-Montage auf Wortzeiten gelegt + 106 Bilder neu",
+    "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 15,1 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s",
+    "v2: Vergleichsbilder (vorne/Seite/halbnah) mit Nils abgestimmt, ab Sekunde 35,8 neu gerendert (899 Bilder), schwarzbild.py + flimmer.py 0 Treffer, Kontaktblatt ab 35 s, -14,0 LUFS, Musik 15,1 dB unter Stimme; Metricool-Post auf v2 umgestellt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
+   "metricool_id": 465758009,
+   "upload": {
+    "text": "Und jetzt das, was knapp verloren hat: Brille 👓 Beim Sehtest hat Daniel erst mal den Garderobenständer begrüßt. Outfit oder Bart? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
+    "youtube_titel": "14 Tage bis sie kommt – Tag 7 #shorts"
+   },
+   "vorschau": "vorschau/2026-12-12-14tage-daniel-folge7.mp4",
+   "version": "v2 (13.12., Nils im Chat)"
+  },
+  {
+   "id": "2026-12-12-tier-doku-axolotl",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-12-axolotl",
+   "titel": "Dein Axolotl braucht KEINEN Kies",
+   "dauer": "64 s",
+   "was_neu": [
+    "v2 (Nils, 13.12. nachts): Abfrage am Ende neu als 3D-Bühne im Video-Look – zwei Farbhälften mit weißem Karo-Raster, Leopardgecko schaut aus dem Karton (taucht auf, Pfoten auf dem Rand, Kopf dreht sich), Ratte bewegt den Kopf (schnuppert, Ohren zucken, richtet sich bei ihrem Namen auf), Namen über den Tieren",
+    "Thema aus der Abfrage des Salamander-Videos (Axolotl vs. Leopardgecko) – kleines Tier, alles im Becken, Halter-Irrtum im ersten „Aber“: „Dein Axolotl braucht KEINEN Kies“ (Titel ploppt erst bei „Aber dein Axolotl …“, ~1,6 s)",
+    "Einzug in 1,3 s: Styropor-Box auf dem Schreibtisch, Deckel fliegt auf; der Axolotl saugt bunte Kiesel ein, Kies-Sack wird rot durchgestrichen",
+    "Komplett neue Welt: Altbau-Dachgeschoss mitten in der Stadt (Kniestock, Dachschrägen, 2 Dachfenster, Giebelfenster über das Nachbardach, Holzbalken) – außen Altbau-Zeilen, Hinterhof mit Bäumen, Querstraßen, Kirchturm, Fernsehturm; Sommerhitze unterm Dach ist der Grund für die Kühlung",
+    "6 sachliche Bauten: Becken (Unterschrank Teil für Teil, Glas, Wasser läuft ein), Sandboden, Kühlung (2 Lüfter + Kühlgerät im Schrank, 26 → 16 °C am Thermometer), Schattenecke (Steinhöhle, Tonröhre, Schwimmpflanzen), Schwammfilter statt starkem Filter (Kiemen werden nach vorne gedrückt), Futterstelle (Schale + Pinzette)",
+    "Kamera bei allem im Becken innen, unter Wasser leicht türkis statt durchs Glas",
+    "Abfrage am Ende: Leopardgecko (orange) vs. Ratte (blau), dann „Folg mir für mehr glitschige Bewohner!“",
+    "Erstes Tier-Doku-Video in der neuen Render-Qualität (1,5× Supersampling + Lanczos, SMAA, Export crf 15 bt709)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Axolotl in der Box hinter hohen Wänden verdeckt → Box flacher, Kameras höher; Deckel blieb riesig im Bild → fliegt weg; Kühlschläuche liefen durchs Becken → hinter das Becken; Lüfter sahen aus wie Scheiben → Gehäuse mit Rotor, zur Kamera geneigt; Dachfenster außen falsch gedreht (weiße Striche) → korrigiert; Mund als dicker schwarzer Bogen → dünn ohne Konturlinie; Schattenecke-Kamera 3 cm vorm Gesicht → Axolotl liegt quer in der Höhle; Schwimmpflanzen-Einstellung durch die Lüfter → von oben zwischen den Lüftern; Bläschen größer + neben dem Steigrohr",
+    "Durchgang 2 (final 1080×1920): Kontaktblatt ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Beine, Abfrage-Zeichnungen). Ehrlich: Axolotl-Modell ist einfach (Kiemen als Kugel-Büschel), die Schwammfilter-Einstellungen sind etwas eintönig (schwarzer Zylinder), die Pinzette ist nur kurz zu erkennen, Hook-Bild in den ersten 1,3 s ist eine ruhige Box-Totale",
+    "Ton: −14,4 LUFS, Musik 13,2 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 41 MB",
+    "v2: Abfrage-Szene (Bilder 1725–1861) neu gerendert (1,5× + SMAA), Standbilder in voller Größe geprüft, 0 Schwarzbilder, 0 Ausreißer; Ton unverändert (13,2 dB). Metricool-Post auf die neue Datei umgestellt (465709222, 13.12. 10:00)."
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-12-tier-doku-axolotl.mp4",
+   "upload": {
+    "text": "Dein Axolotl braucht KEINEN Kies 🦎 Er saugt beim Fressen alles ein – wir bauen Becken, Sandboden, Kühlung, Schattenecke, Schwammfilter & Futterstelle. Welches Tier als nächstes: Leopardgecko oder Ratte? #tierarchitekt #axolotl #aquarium #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
+    "tiktok_titel": "Dein Axolotl braucht KEINEN Kies 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-12-tier-doku-axolotl.mp4"
+   },
+   "version": "v2",
+   "abfrage": "Leopardgecko vs. Ratte",
+   "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
+   "metricool_id": 465709222
+  },
+  {
+   "id": "2026-12-13-tier-doku-leopardgecko",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-13-leopardgecko",
+   "titel": "Dein Leopardgecko braucht KEINEN Sand",
+   "dauer": "65 s",
+   "was_neu": [
+    "Erstes Video, das von Anfang an mit der neuen 3D-Abfrage gebaut ist: Bartagame (neu modelliert: flacher Körper, Stachelsaum, Stachelbart, nickt und stellt den Bart auf) auf einem Stein vs. Degu (neu modelliert: Pinselschwanz, runde Ohren, Schnurrhaare) schaut aus dem Karton; Karo-Raster, Namen über den Tieren, Untertitel aus",
+    "Thema aus beiden Abfragen davor (Leopardgecko stand bei Salamander und Axolotl drin) – kleines Terrarium-Tier wie Chinchilla/Hamster, Halter-Irrtum im ersten „Aber“: Sand vom Zoohandel (Titel ploppt erst bei „Aber dein Leopardgecko …“)",
+    "Einzug in ~1,7 s: Faunabox mit Sand auf dem Schreibtisch, Deckel fliegt weg, Gecko stemmt sich mit den Vorderbeinen hoch; danach schnappt er ein Heimchen und schluckt Sandkörner mit, Sand-Sack rot durchgestrichen",
+    "Komplett neue Welt: Jugendzimmer im 1. Stock einer Doppelhaushälfte am Stadtrand (Fenster zur Wohnstraße, Bett, Schrank, Sitzsack, Poster, Kommode) – außen Doppelhaus-Siedlung mit Vorgärten, Autos, Gärten mit Zäunen, Schuppen, Trampolinen, Felder, Kirchturm, Windräder, Hügel-Ring",
+    "6 sachliche Bauten, alle Teil für Teil: Terrarium (Holzkasten, Schiebescheiben, Gitter), Steinboden (Lehm steigt, 8 Platten), Wärmegefälle (Lampe auf dem Gitter + Lichtkegel, Sonnenstein, Thermometer 32 °C / 25 °C), 3 Verstecke (warm, kühl, Feuchthöhle mit Moos – Kopf schaut zum Häuten raus), Kletterwand (Felsplatten, Vorsprünge, Wurzel – er klettert drauf), Futterstelle (glattes Schälchen mit Heimchen, Kalk, Wasser – er frisst und trinkt)",
+    "Erstes Tier-Doku-Video mit Tag → Abend: Außen-Totale der Siedlung mit erleuchteten Fenstern, danach warmes Lampenlicht im Zimmer (nachtaktiv)",
+    "Kamera bei allem im Terrarium innen (Terrarium dafür 50 cm tief gebaut)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (6 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Kameras im Terrarium zu dicht → Terrarium tiefer, Gecko weiter hinten, Kameras schräg aus den Ecken; Gecko in der Faunabox hinter der Wand versteckt → Box flacher, Kameras höher; Sonnenstein verdeckte die warme Höhle → Stein nach vorne, Lampe mit; schlafender Gecko verdeckte den Höhlenbau → ausgeblendet; Gecko stand am Ende und beim Heimchen-Schnappen IN der Feuchtbox → versetzt; Stuhl im Hook-Bild → unter den Tisch; Abend-Fenster leuchteten nicht/verschoben → eigene Abend-Fassade; Laterne direkt vor der Außenkamera → Kamera höher über die Straße; Bartagame-Kopf (Bart wie Kamm, Strich auf der Stirn) → neu modelliert, auf einen Stein gesetzt; Schälchen-Einstellungen zu nah → Kamera weiter weg",
+    "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gitter senkt sich, Bauteile). Ehrlich: Höhlen-Einstellungen zeigen kurz nur Steinplatten (Gecko ausgeblendet), Lehmboden ist eine flache orange Fläche, Tiere in der Abfrage nehmen nur das untere Drittel ein, Bartagame wirkt eher knuffig als echt",
+    "Ton: Musik 13,7 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 46 MB, bt709, 30 fps"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-13-tier-doku-leopardgecko.mp4",
+   "skript": "skripte/2026-12-13-leopardgecko.md",
+   "abfrage": "Bartagame vs. Degu",
+   "upload": {
+    "text": "Dein Leopardgecko braucht KEINEN Sand 🦎 Er schluckt ihn beim Jagen mit – wir bauen Terrarium, Steinboden, Wärmegefälle, 3 Verstecke, Kletterwand & Futterstelle. Welches Tier als nächstes: Bartagame oder Degu? #tierarchitekt #leopardgecko #terrarium #reptilien #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
+    "tiktok_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-tier-doku-leopardgecko.mp4"
+   },
+   "geplant_fuer": "14.12. 10:00 (TikTok + YouTube, Metricool-Post 466463282)"
+  },
+  {
+   "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale) (v2)",
+   "dauer": "59 s",
+   "was_neu": [
+    "NEU v2 (nach deinen Korrekturen vom 13.12.): Ben und der Weihnachtsmann laufen um den Parfümstand herum statt hindurch, beide im gleichen gleichmäßigen Tempo (kein langsam-dann-schnell mehr)",
+    "Gasse neu gestellt: Polizist packt den Weihnachtsmann von der Seite, beide gut im Bild; niemand läuft mehr durchs Polizeiauto; Tannenbäume im Schaufenster stecken nicht mehr in Puppe/Weihnachtsmann; Passanten laufen nicht mehr durch den Glühweinstand oder ineinander",
+    "Untertitel neu: Schrift Anton wie Backrooms, normale Groß-/Kleinschreibung, feste Farbe pro Sprecher (Ben gelb, Weihnachtsmann rot, Frau Roth lila, Frau Yilmaz türkis), am Ende unter der Karte statt halb verdeckt",
+    "Render in Höchstqualität (intern 2×, x264 slow, crf 18,5)",
+    "Finale der Kaufhaus-Serie nach deinem freigegebenen Skript: Schaufenster → dunkles Erdgeschoss → Parfümerie → Personalgang → Seitengasse mit Polizei",
+    "Stimme Ben wieder wie Bus/Arztpraxis: jede Zeile mit Regie-Tags (panisch, außer Atem, flüsternd) – gemessen ~180–260 Hz statt flacher ~120 Hz im Kaufhaus T1",
+    "Neue Lauf-Animation für alle Figuren: Schritte passen zur Strecke (keine rutschenden Füße), Knie beugen sich, Arme gegengleich, weiche Drehungen, Atmen im Stand, Gesten beim Reden",
+    "Figuren mit Abstand vor der Kamera (kein Gesicht mehr, das das ganze Bild füllt)",
+    "Taschenlampe blendet sichtbar, Parfümflakons fallen, Ausweis „POLIZEI-SET · ab 6 Jahren“ fliegt lesbar in den Schnee",
+    "Auflösung mit Rückblende in Sepia („3 STUNDEN VORHER“): Roth steckt das Etui in die Tüte, Yilmaz sieht es, Kundenbon mit Bens Nummer; am Ende zeigt Yilmaz den Chat mit Regel 1–8",
+    "Ende nur ein Satz: „Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!“"
+   ],
+   "pruefung": [
+    "v2: Kontrollgang Bewegung + Kollision (werkzeuge/kontrolle.mjs) mehrfach durchgelaufen: übrig nur gewollte Stellen (Vorhang, Rückblenden-Schnitt, versteckte Wechsel)",
+    "v2: 87,5 MB, 59,1 s, 1080×1920 bt709, AAC 320k; Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand; Kontaktblatt aus dem fertigen Video geprüft (Hook, Lauf, Gasse, Rückblende, Karte)",
+    "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k (crf 15 wäre 160 MB > 95 MB)",
+    "85,7 MB, 59,1 s, Ende 0,3 s nach letztem Wort",
+    "Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand",
+    "Blackdetect: 0 Schwarzbilder; Kontaktblätter 2× durchgesehen (Hook, Rückblenden, Gasse, Karte); Naht der Teil-Neuberechnung bei Bild 1499 sauber",
+    "Kamerasprung bei ~52 s behoben"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
+   "upload": {
+    "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+    "youtube_titel": "Die Nachrichten kamen von der Putzfrau (Teil 3) #shorts",
+    "tiktok_titel": "Das Kaufhaus – Teil 3 (Finale)",
+    "hinweis": "Von Nils freigegeben und eingeplant – nichts zu tun."
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3-v2.mp4",
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md",
+   "geplant_fuer": "14.12. 10:00 (TikTok + YouTube)",
+   "metricool_post": 466656506
+  },
+  {
+   "id": "2026-12-13-notfall-alarm-gondel-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 1: Die letzte Talfahrt (v2)",
+   "dauer": "62 s",
+   "was_neu": [
+    "NEU v2 (nach deinen Korrekturen vom 13.12.): Die Skifahrer steigen durch die offene Gondeltür ein (Tür geht vorher auf), Toni steigt am Ende des Bahnsteigs ganz normal aus der langsam fahrenden Kabine aus und läuft zurück",
+    "Tonis Füße stehen auf dem Gondelboden (vorher 12 cm im Boden); Ben läuft nicht mehr durch Dachpfeiler und Tisch, rennt gleichmäßig (~4 m/s) in den Skiraum; Wirtin kommt durch die Tür und geht normal ums Regal statt durch die Skier",
+    "Untertitel neu: Schrift Anton wie Backrooms, normale Groß-/Kleinschreibung, feste Farbe pro Sprecher (Ben gelb, Toni blau, Wirtin rosa, Durchsage hellgrau), am Ende unter der Karte",
+    "Render in Höchstqualität (intern 2×, x264 slow, crf 17)",
+    "Neue Miniserie „Die Gondel“ nach deinem freigegebenen Skript: Bergstation in der Dämmerung → Skihütte → Skiraum",
+    "Komplett neue Welt: Bergstation mit fahrenden Umlaufgondeln (Türen öffnen sich, Seilscheibe dreht), Webcam „LIVE-BILD BERGSTATION“ (Spur für Teil 3), Gipfelring, Lichter im Tal, Schneefall; Skihütte mit flackerndem Kamin, Geweih, Bar, Stühle auf den Tischen; Skiraum mit Ski-Regalen, Schuhtrocknern, Helmen, grünem Notausgang",
+    "Stimme Ben mit Regie-Tags (wie Bus/Arztpraxis), neue Stimmen: „Toni“ = Hobbs (tief), Wirtin = Annika, Durchsage = Hannah",
+    "Neue Lauf-Animation, Figuren mit Abstand vor der Kamera, Nahaufnahme vom Ärmel ohne Skischul-Abzeichen, „Toni“ zieht im Skiraum die Brille hoch: fremdes Gesicht mit Narbe",
+    "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
+   ],
+   "pruefung": [
+    "v2: Kontrollgang Bewegung + Kollision (werkzeuge/kontrolle.mjs) mehrfach durchgelaufen: übrig nur die Stufe beim Einsteigen und versteckte Wechsel",
+    "v2: 74,4 MB, 61,8 s, 1080×1920 bt709, AAC 320k; Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand; Kontaktblatt aus dem fertigen Video geprüft (Einsteigen, Aussteigen, Hütte, Skiraum, Karte)",
+    "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k",
+    "59,8 MB, 61,8 s, Ende 0,3 s nach letztem Wort",
+    "Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand",
+    "Blackdetect 0; Helligkeits-Check jedes Bild (kein einfarbiges Bild mehr); Kontaktblätter 3× durchgesehen",
+    "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
+   "upload": {
+    "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
+    "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 1",
+    "hinweis": "Von Nils freigegeben und eingeplant – nichts zu tun."
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1-v2.mp4",
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md",
+   "geplant_fuer": "14.12. 18:00 (TikTok + YouTube)",
+   "metricool_post": 466656588
+  },
+  {
+   "id": "2026-12-13-14tage-daniel-folge8",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 8 (Outfit)",
+   "dauer": "60 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Ihr habt kommentiert: Outfit 👔 Beim ersten Hemd fliegt ein Knopf quer durch den Laden. Ernährung oder Training?"
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465789531), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-13T18:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-13-14tage-daniel-folge8.mp4"
+  },
+  {
+   "id": "2026-12-14-14tage-daniel-folge9",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 9 (Bart)",
+   "dauer": "57 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Und jetzt das, was knapp verloren hat: Bart 🪒 Auf dem Rücken hat er mehr Haare als auf dem Kopf."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465811745), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-14T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge9.mp4"
+  },
+  {
+   "id": "2026-12-14-14tage-daniel-folge10",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 10 (Training)",
+   "dauer": "56 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Ihr habt kommentiert: Training 💪 Erst eine Liegestütze, dann fünfzig."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465833318), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-14T18:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge10.mp4"
+  },
+  {
+   "id": "2026-12-15-14tage-daniel-folge11",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 11 (Ernährung)",
+   "dauer": "59 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Drei Energydrinks zum Frühstück sind ab heute Geschichte."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465843005), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-15T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge11.mp4"
+  },
+  {
+   "id": "2026-12-15-14tage-daniel-folge12",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 12 (Schlaf)",
+   "dauer": "55 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Um zehn zieht Mama den Stecker, und die Kakerlake zieht beleidigt aus."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465857457), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-15T18:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge12.mp4"
+  },
+  {
+   "id": "2026-12-16-14tage-daniel-folge13",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 13 (Führerschein)",
+   "dauer": "56 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Beim ersten Einparken steht er im Blumenbeet."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465870540), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-16T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-16-14tage-daniel-folge13.mp4"
+  },
+  {
+   "id": "2026-12-13-backrooms-level37-poolrooms",
+   "format": "Backrooms (Roulette)",
+   "ordner": "formate/backrooms/folgen/2026-12-13-level37-teil2",
+   "titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
+   "dauer": "98 s",
+   "slot": "18:00",
+   "was_neu": [
+    "Teil 1 und Teil 2 auf Nils' Wunsch (13.12. 14:13) zu einem Video zusammengeschnitten: Roulette-Intro aus Teil 2 → Schwimmbad und Umkleide aus Teil 1 bis zum Pfiff → Teil 2 ab der zuknallenden Tür → Rutschen-Frage A/B",
+    "„TEIL 2“-Schild entfernt, Teil-2-Bilder dafür komplett neu in Hochqualität gerendert (1,5× Supersampling)",
+    "Musik: For The First Time in der normalen Welt bis zur Tür, danach „It's just a burning memory“ vom Songanfang durchgehend über beide Teile bis zum Ende"
+   ],
+   "pruefung": [
+    "Schnittstellen als Standbilder geprüft (Intro→Blitz, Pfiff→Tür, Frage am Ende); keine Schwarzbilder (schwarzbild.py, 1363 Bilder)",
+    "Ton −14,3 LUFS, Spitze −1,5 dBFS; Musik wie in den Einzelteilen ~17–19 dB unter der Stimme; 1080×1920, 77,6 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "13.12. 18:00 (TikTok + YouTube)",
+   "metricool_post": 466256010,
+   "vorschau": "vorschau/2026-12-13-backrooms-level37-poolrooms.mp4",
+   "skript": "skripte/roulette-level-37-teil2.md",
+   "upload": {
+    "text": "Level 37: Der Bademeister wartet. Welche Rutsche nimmst du – links oder rechts? 👇 #backrooms #poolrooms #liminalspaces #horror #fyp",
+    "youtube_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du? #backrooms #shorts",
+    "tiktok_titel": "Backrooms Roulette: Level 37 – Welche Rutsche nimmst du?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-backrooms-level37-poolrooms.mp4"
+   }
+  },
+  {
+   "id": "2026-12-14-backrooms-levelfun-teil1",
+   "format": "Backrooms (Roulette)",
+   "ordner": "formate/backrooms/folgen/2026-12-14-levelfun-teil1",
+   "titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+   "dauer": "64 s",
+   "slot": "18:00",
+   "was_neu": [
+    "Neues Level im Roulette-Format: Level Fun =) mit den Partygoers (Roulette landet auf LEVEL FUN, Entität als dunkle Silhouette mit Lächeln)",
+    "Normale Welt: Kindergeburtstag im Indoorspielplatz (Bällebad, Klettergerüst, Rutsche, Partytisch mit Torte, Kinder) – Tür mit gelbem Smiley hinter dem Bällebad",
+    "Level Fun komplett neu gebaut: endlose Partyräume mit gelber Tapete, Konfetti-Teppich, Ballons, Wimpelketten, gedeckten Tischen, Geschenken",
+    "Regel als Einladung an der Wand („Willkommen zur Party! Iss niemals den Kuchen.“), Partygoer am Ende des Gangs, riesige Torte mit Stuhl und Namensschild „DU“, drei Lächeln im Dunkeln",
+    "Eine Stimme (Daniel, v4) für alles; Musik: For The First Time bis zum Türknall, dann It's just a burning memory vom Songanfang; Frage A Kuchen nehmen / B wegrennen"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter aller Einstellungen in 540er-Vorschau, mehrere Runden): Kameras zu nah/in Figuren, Smiley-Aufkleber unsichtbar, Kind lief durchs Bild, Kuchenraum zu hell → behoben",
+    "Durchgang 2 (finale HQ-Bilder, 1,5× Supersampling, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,2 LUFS, Spitze −1,0 dBFS; Musik 19,0 dB (Normalwelt) bzw. 17,0 dB (Backrooms) unter der Stimme; endet 0,25 s nach dem letzten Wort; 1080×1920, 44 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "14.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+   "metricool_post": 466458382,
+   "vorschau": "vorschau/2026-12-14-backrooms-levelfun-teil1.mp4",
+   "skript": "skripte/roulette-level-fun.md",
+   "upload": {
+    "text": "Level Fun =) – die Partygoers wollen, dass du ein Stück Kuchen isst 🎂 Nimmst du den Kuchen oder rennst du weg? 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+    "youtube_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen? #backrooms #shorts",
+    "tiktok_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-backrooms-levelfun-teil1.mp4"
+   }
+  },
+  {
+   "id": "2026-12-15-backrooms-levelfun-teil2",
+   "format": "Backrooms (Roulette)",
+   "ordner": "formate/backrooms/folgen/2026-12-15-levelfun-teil2",
+   "titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+   "dauer": "60 s",
+   "slot": "18:00",
+   "was_neu": [
+    "Teil 2 knüpft direkt an: du schlägst den Kuchen weg und rennst (die spannendere Option)",
+    "Neue Räume: Geschenke-Gang (ein Geschenk wackelt), riesiges Bällebad (du tauchst unter, die Partygoers laufen vorbei, einer schnuppert), Raum voller Luftballons bis unter die Decke, zwei Türen",
+    "Hinweis in der Mitte: Zettel im Bällebad „Ihr Lächeln lügt IMMER.“ → Frage A Ausgang mit Smiley / B graue Tür ins Dunkle (keine Auflösung)",
+    "Musik: It's just a burning memory vom Songanfang direkt nach dem Intro; Länge ~1 min (Pausen etwas länger gelassen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter aller Einstellungen, mehrere Runden): Kameras in Geschenkstapeln/hinter Wänden, Zettel stand auf dem Kopf, Türen zu weit auseinander, Dunkelheit hinter der grauen Tür fehlte → behoben",
+    "Durchgang 2 (finale HQ-Bilder, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,3 LUFS, Spitze −0,9 dBFS; Musik 17,0 dB unter der Stimme; 1080×1920, 47 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "15.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+   "metricool_post": 466458450,
+   "vorschau": "vorschau/2026-12-15-backrooms-levelfun-teil2.mp4",
+   "skript": "skripte/roulette-level-fun.md",
+   "upload": {
+    "text": "Level Fun =) Teil 2 – du bist weggerannt. Ausgang mit Smiley oder die graue Tür? Denk an den Zettel! 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+    "youtube_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du? #backrooms #shorts",
+    "tiktok_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-backrooms-levelfun-teil2.mp4"
+   }
+  },
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Das Schneemobil",
+   "dauer": "47 s",
+   "was_neu": [
+    "Teil 2 nach deinem freigegebenen Skript: Ben flieht mit dem Schneemobil über das Plateau, die Pistenraupe mit dem falschen Skilehrer kommt entgegen, Versteck in der Liftstation, der Fahrer (Funk-Stimme) findet ihn, Regel 7 am Sessellift, Karte „Wem vertraust du?“",
+    "Neue Welt: Plateau mit Pistenraupen-Spur, Bäumen, Schneezaun, Wegweiser „Talabfahrt → Mittelstation“, ferne Bergkette rundherum (kein Weltrand), runde Schneeflocken, Lichter im Tal",
+    "Schneemobil mit Scheinwerfer, Pistenraupe mit Schild und Lichtern, Fahrer joggt gleichmäßig, Türen gehen vor dem Durchgehen auf",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt auf dem Schneemobil, eigene Arme am Lenker)",
+    "89,2 MB, 47,3 s, 1080×1920 bt709, AAC 320k; Ende 0,2 s nach dem letzten Wort",
+    "Stimme −16,2 / Musik −29,1 LUFS → 12,9 dB Abstand; Gesamt −16,7 LUFS",
+    "Blackdetect 0 Schwarzbilder; Nähte zwischen den Render-Hälften sauber; Kontaktblatt aus dem fertigen Video geprüft (Hook, Fahrt, Raupe, Liftstation, Karte)"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "upload": {
+    "text": "Flucht auf dem Schneemobil… und unten wartet sein Kumpel 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
+    "youtube_titel": "Er flieht mit dem Schneemobil vor dem falschen Skilehrer (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+  },
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil3",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 3: Die Webcam (Finale)",
+   "dauer": "40,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript: Ben springt auf den anlaufenden Sessellift, der Fahrer packt seinen Stiefel, die Pistenraupe jagt hinterher; an der Mittelstation warten Polizei und Bergwacht, Videoanruf vom echten Toni, Rückblende über die Webcam (Ende der Serie)",
+    "Sessellift echt simuliert: Sessel werden in der Station langsam, laufen an, pendeln beim Bremsen; Bügel geht nach dem Einsteigen runter und wird von der Bergwacht hochgeklappt",
+    "Neue Mittelstation mit Flutlicht, Polizei (Taschenlampen, Aufschrift), Bergwacht mit Helmlampe; Raupenfahrer und falscher Toni heben die Hände",
+    "Videoanruf im Handy mit echtem Bild aus dem Hotelzimmer, Webcam-Rückblende „LIVE · BERGSTATION 15:58“ in warmem Ton",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt im Sessel, Beine am Sessel, Rückblenden-Kamera, Toni im Bett)",
+    "88,4 MB, 40,3 s, 1080×1920 bt709, AAC 320k; Ende 0,3 s nach dem letzten Wort",
+    "Stimme −16,5 / Musik −29,1 LUFS → 12,6 dB Abstand",
+    "Blackdetect 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft (Lift, Stiefel, Mittelstation, Anruf, Rückblende, Schluss)"
+   ],
+   "slot": "18:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #ski #sessellift #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Skilehrer (Teil 3) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 3 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+  }
+ ],
+ "skripte": []
 }
