@@ -78,10 +78,13 @@ export function TL(t) {
     st.pfiff = t >= EV.pfiff && t < EV.weg + 0.2 ? 1 : 0;
     // kippender Block
     if (t >= EV.kippt0 + 0.5) { st.tipI = BLK.tip; st.tip = 0.55 * sm((t - EV.kippt0 - 0.5) / 0.7) + 1.0 * sm((t - EV.schaffst - 0.15) / 0.5); st.tipDrop = 2.2 * sm((t - EV.schaffst - 0.1) / 0.9); }
-    // Schatten unter Wasser
+    // Bademeister unter Wasser: gleitet heran, bleibt direkt neben deinem Pfosten stehen und schaut zu dir hoch
     const f = blockPos(BLK.freeze);
-    if (t > EV.unter2 - 0.4 && t < EV.weg + 0.6) { const u = cl((t - (EV.unter2 - 0.4)) / (EV.fuessen + 0.2 - (EV.unter2 - 0.4))), u2 = cl((t - EV.fuessen - 0.2) / (EV.weg + 0.6 - EV.fuessen - 0.2));
-      const x = u < 1 ? lerp(f.x - 9, f.x, sm(u)) : lerp(f.x, f.x + 5, u2); st.uw = { x, z: f.z + 0.2, o: 0.82 * sm((t - EV.unter2 + 0.4) / 0.8) * (1 - sm((t - EV.dann) / (EV.weg + 0.5 - EV.dann))), rot: PI / 2 }; }
+    if (t > EV.unter2 - 0.4 && t < EV.weg + 0.6) {
+      const u = cl((t - (EV.unter2 - 0.4)) / (EV.direkt - (EV.unter2 - 0.4))), u2 = cl((t - EV.dann) / (EV.weg + 0.6 - EV.dann));
+      const x = lerp(f.x + 5.5, f.x + 0.75, sm(u)) + 4 * u2 * u2, z = f.z - 0.55 + 0.15 * Math.sin(t * 0.9);
+      const H = 3.4 * 0.85, eyeY = -0.55 + 0.25 * sm((t - EV.direkt) / 0.8) - 0.6 * u2;   // kommt beim Hochschauen näher an die Oberfläche
+      st.uw = { x, z, y: eyeY - 0.83 * H + 0.04 * Math.sin(t * 2.1), o: 0.62 * sm((t - EV.unter2 + 0.4) / 0.9) * (1 - u2), lean: 0.12 * Math.sin(t * 0.8), look: 0 }; }
     // Platschen + Kopf im Wasser hinten
     const R = []; const sp = (t0, x, z) => { const u = t - t0; if (u > 0 && u < 1.6) R.push({ x, z, s: 0.3 + u * 1.8, o: 0.75 * (1 - u / 1.6) }); };
     sp(EV.schaffst + 0.75, blockPos(BLK.tip).x, blockPos(BLK.tip).z); sp(EV.schaffst + 0.95, blockPos(BLK.tip).x + 0.3, blockPos(BLK.tip).z + 0.4);
@@ -114,8 +117,8 @@ shot(EV.auf, EV.das, 'Zettel auf dem Block', (k, t, st) => ({ pos: L3([B(BLK.not
 shot(EV.das, EV.pfiff, 'Zettel (Blick runter)', (k) => ({ pos: L3([B(BLK.note).x + 0.15, 1.45, B(BLK.note).z - 0.55], [B(BLK.note).x + 0.1, 1.25, B(BLK.note).z - 0.45], sm(k)), tgt: [B(BLK.note).x + 0.05, 0.43, B(BLK.note).z + 0.04], fov: 44, area: 'hall3' }));
 shot(EV.pfiff, EV.erstarrst, 'Pfiff: Gesicht', (k) => ({ pos: L3([B(BLK.freeze).x + 0.3, 1.5, B(BLK.freeze).z + 3.8], [B(BLK.freeze).x + 0.25, 1.45, B(BLK.freeze).z + 3.3], 1 - Math.pow(1 - cl(k * 3), 3)), tgt: [B(BLK.freeze).x, 1.2, B(BLK.freeze).z], fov: 46, shake: 0.012, area: 'hall3' }));
 shot(EV.erstarrst, EV.unter2, 'Allein in der Halle', (k) => ({ pos: L3([-31.6, 2.4, 122.5], [-31.4, 2.5, 122.9], sm(k)), tgt: [B(BLK.freeze).x, 0.8, B(BLK.freeze).z], fov: 46, area: 'hall3' }));
-shot(EV.unter2, EV.ganz, 'Schatten kommt (schräg oben)', (k) => ({ pos: [B(BLK.freeze).x + 3.4, 4.6, B(BLK.freeze).z - 3.4], tgt: [B(BLK.freeze).x - 2.2, -0.6, B(BLK.freeze).z + 0.2], fov: 52, area: 'hall3' }));
-shot(EV.ganz, EV.direkt, 'Ganz langsam (am Wasser)', (k) => ({ pos: [B(BLK.freeze).x - 2.4, 0.3, B(BLK.freeze).z - 2.0], tgt: [B(BLK.freeze).x - 1.4, -0.35, B(BLK.freeze).z + 0.2], fov: 50, area: 'hall3' }));
+shot(EV.unter2, EV.ganz, 'Schatten kommt (schräg oben)', (k) => ({ pos: [B(BLK.freeze).x - 2.8, 4.6, B(BLK.freeze).z - 3.6], tgt: [B(BLK.freeze).x + 1.8, -0.6, B(BLK.freeze).z], fov: 54, area: 'hall3' }));
+shot(EV.ganz, EV.direkt, 'Ganz langsam (schräg aufs Wasser)', (k) => ({ pos: L3([B(BLK.freeze).x + 3.2, 1.9, B(BLK.freeze).z - 2.9], [B(BLK.freeze).x + 3.0, 1.8, B(BLK.freeze).z - 2.7], sm(k)), tgt: [B(BLK.freeze).x + 1.0, -1.1, B(BLK.freeze).z - 0.3], fov: 50, area: 'hall3' }));
 shot(EV.direkt, EV.dann, 'Direkt unter deinen Füßen', (k) => ({ pos: L3([B(BLK.freeze).x + 2.6, 3.6, B(BLK.freeze).z - 2.6], [B(BLK.freeze).x + 2.4, 3.4, B(BLK.freeze).z - 2.4], sm(k)), tgt: [B(BLK.freeze).x, -0.2, B(BLK.freeze).z + 0.2], fov: 50, area: 'hall3' }));
 shot(EV.dann, EV.springst, 'Er ist weg', (k) => ({ pos: [B(BLK.freeze).x - 0.6, 1.5, B(BLK.freeze).z + 3.4], tgt: [B(BLK.freeze).x, 1.15, B(BLK.freeze).z], fov: 46, area: 'hall3' }));
 shot(EV.springst, EV.kippt0, 'Springen (seitlich)', (k, t, st) => ({ pos: [st.du.x - 4.8, 1.7, st.du.z - 1.2], tgt: [st.du.x, 1.0, st.du.z], fov: 52, area: 'hall3' }));

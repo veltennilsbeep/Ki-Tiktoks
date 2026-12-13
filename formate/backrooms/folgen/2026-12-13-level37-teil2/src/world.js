@@ -313,23 +313,33 @@ export function buildWorld(scene, M) {
   tube([[-35, 7.2, 112], [-27, 6.4, 118], [-18, 5.6, 117], [-12, 4.8, 122], [-15, 3.6, 129], [-24, 2.4, 131], [-26.5, 0.4, 134]], 0.45, slideMats[2]);
   tube([[-5, 7.4, 150], [-12, 6.8, 146], [-24, 6.0, 148], [-31, 4.8, 143], [-28, 3.2, 136], [-22.5, 1.6, 139], [-23.2, 0.3, 142.5]], 0.45, slideMats[0]);
   tube([[-35, 6.0, 152], [-29, 5.2, 156], [-21, 6.2, 155.5], [-12, 5.4, 156], [-6, 3.0, 152], [-8.5, 1.0, 148.6]], 0.42, slideMats[1]);
-  // Ende der Halle: zwei Rutschen (links trocken = +x, rechts mit Wasser = -x)
-  const endM = std({ color: 0x8fd3cc, roughness: 0.32, side: THREE.DoubleSide, envMapIntensity: 0.5 }), wetM = std({ color: 0x8fd3cc, roughness: 0.05, side: THREE.DoubleSide, envMapIntensity: 1.6 });
-  const slidePts = (x, sd) => [[x, 1.25, 151.8], [x, 1.05, 153.2], [x, 0.4, 155.0], [x + sd * 0.4, -0.9, 156.8], [x + sd * 1.2, -2.4, 158.5], [x + sd * 2.2, -3.8, 160]];
+  // Ende der Halle: zwei Rutschen (links trocken = +x, gelb | rechts mit Wasser = -x, dunkelblau)
+  const dryM = std({ color: 0xe8b93a, roughness: 0.38, side: THREE.DoubleSide, envMapIntensity: 0.5 }), wetM = std({ color: 0x1c4f9c, roughness: 0.04, side: THREE.DoubleSide, envMapIntensity: 1.4 });
+  const voidM = new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.DoubleSide });
+  const slidePts = (x) => [[x, 1.25, 151.8], [x, 1.15, 153.2], [x, 0.98, 154.8], [x, 0.78, 156.3], [x, 0.62, 157.7], [x, 0.5, 159.2]];
   for (const [x, wet, sd] of [[SL.left, false, 1], [SL.right, true, -1]]) {
     box(g, 1.6, 1.0, 1.7, x, 0.5, 150.6, M.white); for (let k = 0; k < 4; k++) box(g, 1.6, 0.25, 0.4, x, 0.125 + k * 0.25, 148.95 + k * 0.4, M.white);
     for (const dx of [-0.75, 0.75]) { for (const yy of [1.45, 1.85]) box(g, 0.05, 0.05, 1.7, x + dx, yy, 150.6, M.chrome); for (const zz of [149.8, 151.4]) box(g, 0.05, 0.9, 0.05, x + dx, 1.45, zz, M.chrome); }
-    const { cv } = tube(slidePts(x, sd), 0.58, wet ? wetM : endM, 120);
+    const cv = new THREE.CatmullRomCurve3(slidePts(x).map(p => new THREE.Vector3(...p)));
+    const tb = new THREE.Mesh(new THREE.TubeGeometry(cv, 90, 0.58, 24, false), wet ? wetM : dryM); g.add(tb);
+    // Röhre verschwindet hinter der Rückwand ins Dunkle: schwarzer Abschluss im Inneren
+    const cap = new THREE.Mesh(new THREE.CircleGeometry(0.57, 24), voidM); cap.position.set(x, 0.62, 157.75); cap.rotation.x = 0.1; g.add(cap);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(0.6, 0.06, 10, 36), M.coping); rim.position.set(x, 1.25, 151.8); g.add(rim);
-    if (wet) { // Wasserlauf innen + Überlauf
-      const ribbon = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(slidePts(x, sd).map(p => new THREE.Vector3(p[0], p[1] - 0.5, p[2]))), 100, 0.12, 8, false), new THREE.MeshBasicMaterial({ map: (() => { const tt = T.textTex(64, 256, (c, w, h) => { c.fillStyle = 'rgba(120,230,255,0.25)'; c.fillRect(0, 0, w, h); for (let k = 0; k < 40; k++) { c.fillStyle = `rgba(230,255,255,${0.3 + Math.random() * 0.6})`; c.fillRect(Math.random() * w, Math.random() * h, 2 + Math.random() * 3, 10 + Math.random() * 30); } }); tt.wrapS = tt.wrapT = THREE.RepeatWrapping; tt.repeat.set(4, 1); return tt; })(), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, color: new THREE.Color(2.0, 2.4, 2.6) }));
-      g.add(ribbon); U.slideWater = ribbon.material;
-      const spill = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 1.5), U.slideWater); spill.rotation.x = -Math.PI / 2 + 0.25; spill.position.set(x, 1.02, 151.1); g.add(spill);
+    // Wandkragen, wo die Röhre in der Rückwand verschwindet
+    const col = new THREE.Mesh(new THREE.TorusGeometry(0.64, 0.08, 10, 36), M.coping); col.position.set(x, 0.66, 157.93); g.add(col);
+    if (wet) {
+      const wt = T.textTex(64, 256, (c, w, h) => { c.fillStyle = 'rgba(150,235,255,0.55)'; c.fillRect(0, 0, w, h); for (let k = 0; k < 50; k++) { c.fillStyle = `rgba(240,255,255,${0.4 + Math.random() * 0.6})`; c.fillRect(Math.random() * w, Math.random() * h, 2 + Math.random() * 4, 12 + Math.random() * 30); } });
+      wt.wrapS = wt.wrapT = THREE.RepeatWrapping; wt.repeat.set(1, 6);
+      U.slideWater = new THREE.MeshBasicMaterial({ map: wt, transparent: true, depthWrite: false, color: new THREE.Color(1.1, 1.3, 1.4), side: THREE.DoubleSide });
+      // Wasserfilm als flache Rinne am Röhrenboden (folgt genau der Röhre, liegt innen)
+      const pts = cv.getPoints(80), pos = [], uv = [], idx = [];
+      pts.forEach((p, i) => { for (const s2 of [-1, 1]) { const a2 = s2 * 0.62; pos.push(p.x + Math.sin(a2) * 0.53, p.y - Math.cos(a2) * 0.53, p.z); uv.push(s2 < 0 ? 0 : 1, i / 80 * 6); } if (i) idx.push(2 * i - 2, 2 * i - 1, 2 * i, 2 * i - 1, 2 * i + 1, 2 * i); });
+      const fg = new THREE.BufferGeometry(); fg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); fg.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); fg.setIndex(idx);
+      g.add(new THREE.Mesh(fg, U.slideWater));
+      // Rohr mit Wasserstrahl in die Röhre, nasse Pfütze auf dem Podest
       const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.8, 12), M.chrome); pipe.rotation.x = Math.PI / 2; pipe.position.set(x, 2.05, 151.9); g.add(pipe);
-      const wM = std({ color: 0x9fe6f2, emissive: 0x3ab6c8, emissiveIntensity: 0.6, roughness: 0.02, transparent: true, opacity: 0.8, envMapIntensity: 2 });
+      const wM = std({ color: 0xbff2ff, emissive: 0x4cc8dc, emissiveIntensity: 0.7, roughness: 0.02, transparent: true, opacity: 0.85, envMapIntensity: 2 });
       const fall = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.1, 0.85, 14), wM); fall.position.set(x, 1.62, 151.55); g.add(fall);
-      const sheet = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 2.6, 24, 1, true, Math.PI * 0.75, Math.PI * 0.5), wM); sheet.rotation.x = Math.PI / 2; sheet.position.set(x, 1.22, 152.6); g.add(sheet);
-      const fall2 = new THREE.Mesh(new THREE.PlaneGeometry(0.2, 0.85), U.slideWater); fall2.position.set(x, 1.62, 151.5); g.add(fall2);
       const pud = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 1.5), std({ color: 0x0b6a78, roughness: 0.02, metalness: 0.2, transparent: true, opacity: 0.55, envMapIntensity: 1.8 })); pud.rotation.x = -Math.PI / 2; pud.position.set(x, 1.006, 150.55); g.add(pud);
     }
     const sg = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.35), new THREE.MeshBasicMaterial({ map: T.textTex(256, 128, (c, w, h) => { c.fillStyle = '#123'; c.fillRect(0, 0, w, h); c.strokeStyle = '#fff'; c.lineWidth = 6; c.strokeRect(6, 6, w - 12, h - 12); c.fillStyle = '#fff'; c.font = '64px Anton'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(sd > 0 ? '1' : '2', w / 2, h / 2 + 2); }), color: new THREE.Color(1.2, 1.2, 1.2) })); sg.position.set(x, 2.6, 152.3); sg.rotation.y = Math.PI; g.add(sg);

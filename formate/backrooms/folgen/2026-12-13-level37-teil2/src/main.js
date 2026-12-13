@@ -73,6 +73,9 @@ const bm = makeSprite(drawBM, 1.7, 3.4, 1004, 1024); scene.add(bm.root);
 const clipY = new THREE.Plane(new THREE.Vector3(0, 1, 0), 100); bm.mat.clippingPlanes = [clipY];
 const peek = makeSprite(drawPeek, 1.7, 3.4, 1004, 1024); scene.add(peek.root); peek.shadow.visible = false;
 peek.mat.clippingPlanes = [new THREE.Plane(new THREE.Vector3(0, 1, 0), 0.115)];
+// Bademeister unter Wasser (Teil 2): dunkle Gestalt, nur unterhalb der Wasseroberfläche, nach dem Wasser gezeichnet
+const uwBM = makeSprite(drawBM, 1.7 * 0.85, 3.4 * 0.85, 1004, 1024); scene.add(uwBM.root); uwBM.shadow.visible = false;
+uwBM.mat.clippingPlanes = [new THREE.Plane(new THREE.Vector3(0, -1, 0), -0.13)]; uwBM.mat.transparent = true; uwBM.mat.depthWrite = false; uwBM.plane.renderOrder = 6; uwBM.mat.fog = false;
 // Badegäste (nur im normalen Hallenbad)
 const S = (o) => ({ skin: '#fbf8f2', hair: '#3a2a1e', shirt: '#e8584a', shirtD: '#c8443a', shorts: '#222833', towel: false, cap: null, ring: null, bare: false, longHair: false, ...o });
 const NPCS = [
@@ -125,7 +128,12 @@ function renderAt(t) {
     U.doorPivot.rotation.y = -(st.door || 0) * 1.6;
     // Halle 3: Startblöcke (einer kippt), Schatten unter Wasser, Wellenringe, Wasser in der Rutsche
     U.blocks.forEach((b, i) => { b.rotation.x = i === (st.tipI ?? -1) ? (st.tip || 0) : 0; b.position.y = -0.1 - (i === (st.tipI ?? -1) ? (st.tipDrop || 0) : 0); });
-    const sh2 = st.uw || { o: 0 }; U.uwShadow.material.opacity = sh2.o || 0; if (sh2.o) { U.uwShadow.position.set(sh2.x, -0.55, sh2.z); U.uwShadow.rotation.z = sh2.rot || 0; }
+    U.uwShadow.material.opacity = 0;
+    const sh2 = st.uw || { o: 0 }; uwBM.root.visible = !!sh2.o;
+    if (sh2.o) { uwBM.root.position.set(sh2.x, sh2.y, sh2.z); uwBM.plane.rotation.y = Math.atan2(camera.position.x - sh2.x, camera.position.z - sh2.z); uwBM.update({ view: 'front', t, whistle: false, look: sh2.look || 0, lean: sh2.lean || 0, sil: 0.9 });
+      // stark verschwommen, nur angedeutet (wie durch tiefes Wasser gesehen)
+      { const c0 = uwBM.canvas; if (!window.__uwTmp) { window.__uwTmp = document.createElement('canvas'); } const tmp = window.__uwTmp; tmp.width = c0.width; tmp.height = c0.height; const tc = tmp.getContext('2d'); tc.clearRect(0, 0, tmp.width, tmp.height); tc.filter = `blur(${Math.round(c0.width * 0.022)}px)`; tc.drawImage(c0, 0, 0); const cc = c0.getContext('2d'); cc.setTransform(1, 0, 0, 1, 0, 0); cc.clearRect(0, 0, c0.width, c0.height); cc.drawImage(tmp, 0, 0); uwBM.mat.map.needsUpdate = true; }
+      uwBM.mat.opacity = Math.min(1, sh2.o * 1.25); uwBM.mat.color.setRGB(0.2, 0.38, 0.42); }
     U.ripples.forEach((r, i) => { const rp = (st.ripples || [])[i]; if (!rp) { r.material.opacity = 0; return; } r.position.x = rp.x; r.position.z = rp.z; r.scale.setScalar(rp.s); r.material.opacity = rp.o; });
     if (U.slideWater) U.slideWater.map.offset.set(0, -t * 1.6);
     U.pools.forEach((p, i) => { const n = p.wp.material.normalMap; if (n) n.offset.set(t * 0.012 * (i % 2 ? 1 : -1), t * 0.009); if (p.cm) p.cm.map.offset.set(Math.sin(t * 0.4) * 0.15, t * 0.04); });
