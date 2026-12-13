@@ -774,47 +774,72 @@ def lade_emojis(groesse):
         return []
 
 
+TITEL_MAX_BREITE = 780   # Nils 13.12.: Titel schmal halten (Pixel von 1080)
+TITEL_MAX_ZEILEN = 3     # höchstens 3 Zeilen, Emojis hinten an der letzten Zeile
+TITEL_UEBERLAPP = 45     # so viele Pixel ragt der Titel über die Naht in die Facecam
+
+
+def _titel_umbruch(woerter, n, breite):
+    """Wörter auf n Zeilen verteilen, sodass die breiteste Zeile möglichst schmal ist."""
+    import itertools
+    if n == 1:
+        return [" ".join(woerter)]
+    bestes, beste_b = None, 1e9
+    for schnitte in itertools.combinations(range(1, len(woerter)), n - 1):
+        teile = [" ".join(woerter[a:b]) for a, b in zip((0,) + schnitte, schnitte + (len(woerter),))]
+        b = max(breite(t, i == n - 1) for i, t in enumerate(teile))
+        b += 400 * sum(1 for t in teile if len(t) < 5)      # kein einzelnes Mini-Wort allein in einer Zeile
+        if b < beste_b:
+            bestes, beste_b = teile, b
+    return bestes
+
+
 def hook_bild(text, pfad, skala=1.0):
-    """Weiße Box mit schwarzer Schrift, dahinter die Emojis. Gibt die Bildhöhe zurück (oder None)."""
+    """Weiße Box mit schwarzer Schrift, Emojis hinten an der letzten Zeile. Höchstens 3 Zeilen, schmal."""
     try:
         from PIL import Image, ImageDraw
     except ImportError:
         return None
-    gr = int(HOOK_GROESSE * skala)
-    schrift = _schrift(["ariblk.ttf", "arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"], gr)
-    if not schrift:
+    woerter = saeubern(text).upper().split()
+    if not woerter:
         return None
-    breite = lambda t: schrift.getbbox(t)[2] - schrift.getbbox(t)[0]
-    zeilen = hook_zeilen(text, skala)
-    for w in [int(x / skala) for x in (17, 16, 15, 14, 13)]:   # zu breite Zeilen? -> enger umbrechen
-        if max(breite(z) for z in zeilen) <= BREITE - 110:
+    for gr in [int(g * skala) for g in (84, 78, 72, 66, 60, 56, 52)]:
+        schrift = _schrift(["ariblk.ttf", "arialbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"], gr)
+        if not schrift:
+            return None
+        emojis = lade_emojis(int(gr * 0.95))
+        emoji_breite = sum(e.width for e in emojis) + 6 * max(len(emojis) - 1, 0)
+        textb = lambda t: schrift.getbbox(t)[2] - schrift.getbbox(t)[0]
+        breite = lambda t, letzte: textb(t) + ((20 + emoji_breite) if (letzte and emojis) else 0)
+        zeilen = None
+        for n in range(1, min(TITEL_MAX_ZEILEN, len(woerter)) + 1):
+            z = _titel_umbruch(woerter, n, breite)
+            waise = n > 1 and any(len(t) < 5 for t in z)     # einzelnes Mini-Wort allein -> lieber kleiner
+            if not waise and max(breite(t, i == len(z) - 1) for i, t in enumerate(z)) <= TITEL_MAX_BREITE:
+                zeilen = z
+                break
+        if zeilen:
             break
-        zeilen = textwrap.wrap(saeubern(text).upper(), width=w)[:5]
-    emojis = lade_emojis(int(gr * 0.95))
-    emoji_breite = sum(e.width for e in emojis) + 6 * max(len(emojis) - 1, 0)
-    pad_x, pad_y, zh = int(22 * skala), int(12 * skala), int(gr * 1.22)
-    letzte_mit_emoji = emojis and breite(zeilen[-1]) + 20 + emoji_breite <= BREITE - 2 * pad_x - 60
-    if emojis and not letzte_mit_emoji:
-        zeilen.append("")
+    if not zeilen:   # sehr langer Titel: kleinste Schrift, 3 Zeilen, notfalls breiter
+        zeilen = _titel_umbruch(woerter, min(TITEL_MAX_ZEILEN, len(woerter)), breite)
+    pad_x, pad_y, zh = int(22 * gr / 84), int(12 * gr / 84), int(gr * 1.22)
     hoehe = len(zeilen) * zh + 2 * pad_y + 10
     bild = Image.new("RGBA", (BREITE, hoehe), (0, 0, 0, 0))
     zeichnen = ImageDraw.Draw(bild)
     posen = []
     for i, z in enumerate(zeilen):
-        bz = breite(z) if z else 0
-        extra = (emoji_breite + (20 if z else 0)) if (emojis and i == len(zeilen) - 1) else 0
-        gesamt = bz + extra
+        bz = textb(z)
+        gesamt = breite(z, i == len(zeilen) - 1)
         x0 = (BREITE - gesamt) // 2
         y0 = pad_y + i * zh
         zeichnen.rounded_rectangle([x0 - pad_x, y0 - 4, x0 + gesamt + pad_x, y0 + zh + 4], radius=16, fill="white")
         posen.append((x0, y0, z, bz))
     for x0, y0, z, bz in posen:
-        if z:
-            oben = schrift.getbbox(z)[1]
-            zeichnen.text((x0, y0 + (zh - gr) // 2 - oben // 2), z, font=schrift, fill="black")
+        oben = schrift.getbbox(z)[1]
+        zeichnen.text((x0, y0 + (zh - gr) // 2 - oben // 2), z, font=schrift, fill="black")
     if emojis:
         x0, y0, z, bz = posen[-1]
-        x = x0 + bz + (20 if z else 0)
+        x = x0 + bz + 20
         for e in emojis:
             bild.alpha_composite(e, (int(x), int(y0 + (zh - e.height) // 2)))
             x += e.width + 6
@@ -1039,6 +1064,8 @@ def rendere(ordner, hooks, zuletzt_musik=None):
         hooks.pop(clip["id"], None)
         return None, zuletzt_musik
     ohne_titel = bool(eintrag.get("ohne_titel"))
+    if eintrag.get("fertig"):
+        return None, zuletzt_musik            # schon fertig gerendert; für neue Fassung 'fertig' aus hooks.json löschen
     if ohne_titel and eintrag.get("vorschau"):
         return None, zuletzt_musik            # Vorschau gibt es schon, wartet auf Titel vom Nutzer
     hook = "" if ohne_titel else ((eintrag.get("hook") or "").strip() or hook_aus_titel(clip))
@@ -1055,7 +1082,7 @@ def rendere(ordner, hooks, zuletzt_musik=None):
     captions = caption_bloecke(d["woerter"], d["plan"]) if UNTERTITEL else []
     y_fest = eintrag.get("titel_y")
     if not y_fest and hook_hoehe and d["layout"]["typ"] == "facecam":   # Titel unter die Facecam, nicht aufs Gesicht
-        y_fest = d["layout"].get("oben_h", OBEN_H) + hook_hoehe / 2 + 12
+        y_fest = d["layout"].get("oben_h", OBEN_H) - TITEL_UEBERLAPP + hook_hoehe / 2
     y_hook = schreibe_ass(ordner / "untertitel.ass", hook, captions,
                           d["layout"], W, H, d["dauer"], chat, hook_hoehe, y_fest)
     ORDNER_FERTIG.mkdir(exist_ok=True)
@@ -1104,6 +1131,10 @@ def rendere(ordner, hooks, zuletzt_musik=None):
         info(f"  VORSCHAU: {ziel.name}")
         return ziel, song
     schreibe_beschreibung(ziel.with_suffix(".txt"), clip, login, hook, song.name if song else "")
+    if login == "timgioh" or eintrag.get("ohne_titel") is not None:   # Wochenlauf: Arbeitsdateien behalten (schnell neu rendern)
+        eintrag["fertig"] = ziel.name
+        info(f"  FERTIG: {ziel.name}")
+        return ziel, song
     if not ARBEITSDATEIEN_BEHALTEN:
         shutil.rmtree(ordner, ignore_errors=True)
     hooks.pop(clip["id"], None)

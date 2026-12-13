@@ -12,6 +12,8 @@ Fokus: **Timgioh** (twitch.tv/timgioh). Läuft lokal auf Nils' PC (`D:\Projekte\
 - Facecam groß: `FACECAM_H = 860` (oben 860 px, vorher ~620). Pro Clip änderbar mit `cam_hoehe`.
 - Facecam im **fertigen** Video per Real-ESRGAN `realesrgan-x4plus` hochskaliert (deutlich schärfer, ~8 min pro Clip auf Nils' PC, Ausgabe dann 30 fps). Vorschauen ohne KI (nur Lanczos + leichtes Schärfen). `realesr-animevideov3` ist schnell, sieht bei Gesichtern aber wie Plastik aus → nicht nehmen.
 - **Keine Wort-Untertitel** (`UNTERTITEL = False`), nur der große Titel.
-- Titel sitzt direkt **unter** der Facecam (nicht auf der Naht, verdeckt sonst den Mund).
-- Titel = Nils' Text aus dem Dashboard, gern leicht verbessert; Emojis ⁉️💀😂 hängt der Clipbot automatisch an.
+- **Titel (Nils, 13.12. nachmittags):** Nils schreibt den Titel selbst. **Wörtlich übernehmen**, nur Rechtschreibung/Groß-Klein korrigieren (z. B. „Gta“ → „GTA“), nicht umformulieren. Emojis ⁉️💀😂 hängt der Clipbot hinten an die letzte Zeile.
+- Titel **höchstens 3 Zeilen**, **schmal** (max. 780 px breit, `TITEL_MAX_BREITE`), Wörter ausgewogen verteilt, kein einzelnes Mini-Wort allein in einer Zeile (dann lieber kleinere Schrift).
+- Titel sitzt als **Trennlinie** auf der Naht zwischen Facecam und Gameplay: ragt nur leicht (45 px, `TITEL_UEBERLAPP`) in die Facecam, Rest im Gameplay.
+- Arbeitsdateien bleiben nach dem fertigen Rendern erhalten (`fertig` in hooks.json); neue Fassung = `fertig` löschen + `rendern` (KI-Facecam wird wiederverwendet).
 - `inhalt` so wählen, dass der Rand der Facecam unten nicht ins Bild ragt (Ausschnitt ist bei 860er Facecam ca. 1100 px breit).
