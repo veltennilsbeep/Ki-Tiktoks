@@ -1,0 +1,1124 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.96,
+"end": 3.937,
+"words": [
+{
+"w": "Er",
+"start": 0.96,
+"end": 1.193
+},
+{
+"w": "stinkt,",
+"start": 1.193,
+"end": 1.638
+},
+{
+"w": "er",
+"start": 1.638,
+"end": 1.816
+},
+{
+"w": "hat",
+"start": 1.816,
+"end": 2.013
+},
+{
+"w": "Fliegen,",
+"start": 2.013,
+"end": 2.569
+},
+{
+"w": "und",
+"start": 2.569,
+"end": 2.874
+},
+{
+"w": "er",
+"start": 2.874,
+"end": 3.071
+},
+{
+"w": "hat",
+"start": 3.071,
+"end": 3.268
+},
+{
+"w": "ein",
+"start": 3.268,
+"end": 3.538
+},
+{
+"w": "Problem:",
+"start": 3.538,
+"end": 3.937
+}
+]
+},
+{
+"text": "In zwei Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.992,
+"end": 6.354,
+"words": [
+{
+"w": "In",
+"start": 3.992,
+"end": 4.166
+},
+{
+"w": "zwei",
+"start": 4.166,
+"end": 4.394
+},
+{
+"w": "Tagen",
+"start": 4.394,
+"end": 4.776
+},
+{
+"w": "kommt",
+"start": 4.776,
+"end": 4.967
+},
+{
+"w": "seine",
+"start": 4.967,
+"end": 5.257
+},
+{
+"w": "Discord-Freundin",
+"start": 5.257,
+"end": 6.058
+},
+{
+"w": "Lea.",
+"start": 6.058,
+"end": 6.354
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.465,
+"end": 8.183,
+"words": [
+{
+"w": "Sie",
+"start": 6.465,
+"end": 6.654
+},
+{
+"w": "weiß",
+"start": 6.654,
+"end": 6.857
+},
+{
+"w": "nicht,",
+"start": 6.857,
+"end": 7.048
+},
+{
+"w": "wie",
+"start": 7.048,
+"end": 7.191
+},
+{
+"w": "er",
+"start": 7.191,
+"end": 7.382
+},
+{
+"w": "wirklich",
+"start": 7.382,
+"end": 7.729
+},
+{
+"w": "aussieht.",
+"start": 7.729,
+"end": 8.183
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.239,
+"end": 9.553,
+"words": [
+{
+"w": "Und",
+"start": 8.239,
+"end": 8.464
+},
+{
+"w": "ihr",
+"start": 8.464,
+"end": 8.729
+},
+{
+"w": "müsst",
+"start": 8.729,
+"end": 8.931
+},
+{
+"w": "ihm",
+"start": 8.931,
+"end": 9.115
+},
+{
+"w": "helfen.",
+"start": 9.115,
+"end": 9.553
+}
+]
+},
+{
+"text": "Inzwischen ist Daniel schlank, stark und ausgeschlafen.",
+"start": 9.655,
+"end": 12.593,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.655,
+"end": 10.204
+},
+{
+"w": "ist",
+"start": 10.204,
+"end": 10.447
+},
+{
+"w": "Daniel",
+"start": 10.447,
+"end": 10.802
+},
+{
+"w": "schlank,",
+"start": 10.802,
+"end": 11.212
+},
+{
+"w": "stark",
+"start": 11.212,
+"end": 11.584
+},
+{
+"w": "und",
+"start": 11.584,
+"end": 11.771
+},
+{
+"w": "ausgeschlafen.",
+"start": 11.771,
+"end": 12.593
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 12.64,
+"end": 14.487,
+"words": [
+{
+"w": "Und",
+"start": 12.64,
+"end": 12.851
+},
+{
+"w": "jetzt",
+"start": 12.851,
+"end": 13.065
+},
+{
+"w": "das,",
+"start": 13.065,
+"end": 13.353
+},
+{
+"w": "was",
+"start": 13.353,
+"end": 13.529
+},
+{
+"w": "knapp",
+"start": 13.529,
+"end": 13.78
+},
+{
+"w": "verloren",
+"start": 13.78,
+"end": 14.273
+},
+{
+"w": "hat:",
+"start": 14.273,
+"end": 14.487
+}
+]
+},
+{
+"text": "Führerschein.",
+"start": 14.675,
+"end": 15.29,
+"words": [
+{
+"w": "Führerschein.",
+"start": 14.675,
+"end": 15.29
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 15.345,
+"end": 16.043,
+"words": [
+{
+"w": "Also",
+"start": 15.345,
+"end": 15.686
+},
+{
+"w": "gut.",
+"start": 15.686,
+"end": 16.043
+}
+]
+},
+{
+"text": "Sein Plan hat folgende Probleme:",
+"start": 16.225,
+"end": 17.857,
+"words": [
+{
+"w": "Sein",
+"start": 16.225,
+"end": 16.451
+},
+{
+"w": "Plan",
+"start": 16.451,
+"end": 16.702
+},
+{
+"w": "hat",
+"start": 16.702,
+"end": 16.883
+},
+{
+"w": "folgende",
+"start": 16.883,
+"end": 17.334
+},
+{
+"w": "Probleme:",
+"start": 17.334,
+"end": 17.857
+}
+]
+},
+{
+"text": "Lea kommt mit dem Zug, und Daniel kann sie nicht abholen.",
+"start": 17.947,
+"end": 20.765,
+"words": [
+{
+"w": "Lea",
+"start": 17.947,
+"end": 18.239
+},
+{
+"w": "kommt",
+"start": 18.239,
+"end": 18.451
+},
+{
+"w": "mit",
+"start": 18.451,
+"end": 18.626
+},
+{
+"w": "dem",
+"start": 18.626,
+"end": 18.8
+},
+{
+"w": "Zug,",
+"start": 18.8,
+"end": 19.155
+},
+{
+"w": "und",
+"start": 19.155,
+"end": 19.385
+},
+{
+"w": "Daniel",
+"start": 19.385,
+"end": 19.716
+},
+{
+"w": "kann",
+"start": 19.716,
+"end": 19.891
+},
+{
+"w": "sie",
+"start": 19.891,
+"end": 20.053
+},
+{
+"w": "nicht",
+"start": 20.053,
+"end": 20.24
+},
+{
+"w": "abholen.",
+"start": 20.24,
+"end": 20.765
+}
+]
+},
+{
+"text": "Er hat keinen Führerschein.",
+"start": 20.82,
+"end": 21.896,
+"words": [
+{
+"w": "Er",
+"start": 20.82,
+"end": 20.964
+},
+{
+"w": "hat",
+"start": 20.964,
+"end": 21.114
+},
+{
+"w": "keinen",
+"start": 21.114,
+"end": 21.379
+},
+{
+"w": "Führerschein.",
+"start": 21.379,
+"end": 21.896
+}
+]
+},
+{
+"text": "Gefahren ist er nur in Rennspielen.",
+"start": 21.926,
+"end": 23.688,
+"words": [
+{
+"w": "Gefahren",
+"start": 21.926,
+"end": 22.485
+},
+{
+"w": "ist",
+"start": 22.485,
+"end": 22.647
+},
+{
+"w": "er",
+"start": 22.647,
+"end": 22.791
+},
+{
+"w": "nur",
+"start": 22.791,
+"end": 22.953
+},
+{
+"w": "in",
+"start": 22.953,
+"end": 23.097
+},
+{
+"w": "Rennspielen.",
+"start": 23.097,
+"end": 23.688
+}
+]
+},
+{
+"text": "Meistens rückwärts.",
+"start": 23.743,
+"end": 24.591,
+"words": [
+{
+"w": "Meistens",
+"start": 23.743,
+"end": 24.157
+},
+{
+"w": "rückwärts.",
+"start": 24.157,
+"end": 24.591
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 24.683,
+"end": 25.79,
+"words": [
+{
+"w": "Verbesserung",
+"start": 24.683,
+"end": 25.257
+},
+{
+"w": "Nummer",
+"start": 25.257,
+"end": 25.526
+},
+{
+"w": "eins:",
+"start": 25.526,
+"end": 25.79
+}
+]
+},
+{
+"text": "Ab in die Fahrschule.",
+"start": 25.912,
+"end": 27.022,
+"words": [
+{
+"w": "Ab",
+"start": 25.912,
+"end": 26.121
+},
+{
+"w": "in",
+"start": 26.121,
+"end": 26.287
+},
+{
+"w": "die",
+"start": 26.287,
+"end": 26.454
+},
+{
+"w": "Fahrschule.",
+"start": 26.454,
+"end": 27.022
+}
+]
+},
+{
+"text": "In der Theorie kennt er alle Schilder, weil er sie in Spielen umgefahren hat.",
+"start": 27.077,
+"end": 30.273,
+"words": [
+{
+"w": "In",
+"start": 27.077,
+"end": 27.203
+},
+{
+"w": "der",
+"start": 27.203,
+"end": 27.335
+},
+{
+"w": "Theorie",
+"start": 27.335,
+"end": 27.709
+},
+{
+"w": "kennt",
+"start": 27.709,
+"end": 27.897
+},
+{
+"w": "er",
+"start": 27.897,
+"end": 28.065
+},
+{
+"w": "alle",
+"start": 28.065,
+"end": 28.31
+},
+{
+"w": "Schilder,",
+"start": 28.31,
+"end": 28.677
+},
+{
+"w": "weil",
+"start": 28.677,
+"end": 28.808
+},
+{
+"w": "er",
+"start": 28.808,
+"end": 28.921
+},
+{
+"w": "sie",
+"start": 28.921,
+"end": 29.072
+},
+{
+"w": "in",
+"start": 29.072,
+"end": 29.222
+},
+{
+"w": "Spielen",
+"start": 29.222,
+"end": 29.522
+},
+{
+"w": "umgefahren",
+"start": 29.522,
+"end": 30.086
+},
+{
+"w": "hat.",
+"start": 30.086,
+"end": 30.273
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 30.385,
+"end": 31.504,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.385,
+"end": 30.985
+},
+{
+"w": "Nummer",
+"start": 30.985,
+"end": 31.249
+},
+{
+"w": "zwei:",
+"start": 31.249,
+"end": 31.504
+}
+]
+},
+{
+"text": "Die erste Fahrstunde.",
+"start": 31.621,
+"end": 32.788,
+"words": [
+{
+"w": "Die",
+"start": 31.621,
+"end": 31.82
+},
+{
+"w": "erste",
+"start": 31.82,
+"end": 32.162
+},
+{
+"w": "Fahrstunde.",
+"start": 32.162,
+"end": 32.788
+}
+]
+},
+{
+"text": "Er sucht den Nitro-Knopf.",
+"start": 32.81,
+"end": 34.003,
+"words": [
+{
+"w": "Er",
+"start": 32.81,
+"end": 32.973
+},
+{
+"w": "sucht",
+"start": 32.973,
+"end": 33.186
+},
+{
+"w": "den",
+"start": 33.186,
+"end": 33.38
+},
+{
+"w": "Nitro-Knopf.",
+"start": 33.38,
+"end": 34.003
+}
+]
+},
+{
+"text": "Der Fahrlehrer krallt sich ans Armaturenbrett.",
+"start": 34.105,
+"end": 36.199,
+"words": [
+{
+"w": "Der",
+"start": 34.105,
+"end": 34.295
+},
+{
+"w": "Fahrlehrer",
+"start": 34.295,
+"end": 34.811
+},
+{
+"w": "krallt",
+"start": 34.811,
+"end": 35.068
+},
+{
+"w": "sich",
+"start": 35.068,
+"end": 35.239
+},
+{
+"w": "ans",
+"start": 35.239,
+"end": 35.399
+},
+{
+"w": "Armaturenbrett.",
+"start": 35.399,
+"end": 36.199
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 36.295,
+"end": 37.468,
+"words": [
+{
+"w": "Verbesserung",
+"start": 36.295,
+"end": 36.906
+},
+{
+"w": "Nummer",
+"start": 36.906,
+"end": 37.184
+},
+{
+"w": "drei:",
+"start": 37.184,
+"end": 37.468
+}
+]
+},
+{
+"text": "Einparken.",
+"start": 37.523,
+"end": 38.182,
+"words": [
+{
+"w": "Einparken.",
+"start": 37.523,
+"end": 38.182
+}
+]
+},
+{
+"text": "Beim ersten Versuch steht er im Blumenbeet.",
+"start": 38.238,
+"end": 40.147,
+"words": [
+{
+"w": "Beim",
+"start": 38.238,
+"end": 38.41
+},
+{
+"w": "ersten",
+"start": 38.41,
+"end": 38.713
+},
+{
+"w": "Versuch",
+"start": 38.713,
+"end": 39.109
+},
+{
+"w": "steht",
+"start": 39.109,
+"end": 39.288
+},
+{
+"w": "er",
+"start": 39.288,
+"end": 39.431
+},
+{
+"w": "im",
+"start": 39.431,
+"end": 39.573
+},
+{
+"w": "Blumenbeet.",
+"start": 39.573,
+"end": 40.147
+}
+]
+},
+{
+"text": "Beim zehnten Versuch passt es.",
+"start": 40.177,
+"end": 41.776,
+"words": [
+{
+"w": "Beim",
+"start": 40.177,
+"end": 40.44
+},
+{
+"w": "zehnten",
+"start": 40.44,
+"end": 40.816
+},
+{
+"w": "Versuch",
+"start": 40.816,
+"end": 41.273
+},
+{
+"w": "passt",
+"start": 41.273,
+"end": 41.536
+},
+{
+"w": "es.",
+"start": 41.536,
+"end": 41.776
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 41.832,
+"end": 42.495,
+"words": [
+{
+"w": "Das",
+"start": 41.832,
+"end": 41.987
+},
+{
+"w": "Ergebnis:",
+"start": 41.987,
+"end": 42.495
+}
+]
+},
+{
+"text": "Bestanden.",
+"start": 42.62,
+"end": 43.214,
+"words": [
+{
+"w": "Bestanden.",
+"start": 42.62,
+"end": 43.214
+}
+]
+},
+{
+"text": "Mama leiht ihm ihr Auto für den großen Tag.",
+"start": 43.27,
+"end": 45.36,
+"words": [
+{
+"w": "Mama",
+"start": 43.27,
+"end": 43.6
+},
+{
+"w": "leiht",
+"start": 43.6,
+"end": 43.78
+},
+{
+"w": "ihm",
+"start": 43.78,
+"end": 43.947
+},
+{
+"w": "ihr",
+"start": 43.947,
+"end": 44.157
+},
+{
+"w": "Auto",
+"start": 44.157,
+"end": 44.443
+},
+{
+"w": "für",
+"start": 44.443,
+"end": 44.604
+},
+{
+"w": "den",
+"start": 44.604,
+"end": 44.765
+},
+{
+"w": "großen",
+"start": 44.765,
+"end": 45.161
+},
+{
+"w": "Tag.",
+"start": 45.161,
+"end": 45.36
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 45.464,
+"end": 45.991,
+"words": [
+{
+"w": "Aber",
+"start": 45.464,
+"end": 45.756
+},
+{
+"w": "dann:",
+"start": 45.756,
+"end": 45.991
+}
+]
+},
+{
+"text": "Auf dem Führerscheinfoto sieht man, wie krumm er dasitzt.",
+"start": 46.047,
+"end": 48.713,
+"words": [
+{
+"w": "Auf",
+"start": 46.047,
+"end": 46.216
+},
+{
+"w": "dem",
+"start": 46.216,
+"end": 46.385
+},
+{
+"w": "Führerscheinfoto",
+"start": 46.385,
+"end": 47.306
+},
+{
+"w": "sieht",
+"start": 47.306,
+"end": 47.512
+},
+{
+"w": "man,",
+"start": 47.512,
+"end": 47.694
+},
+{
+"w": "wie",
+"start": 47.694,
+"end": 47.851
+},
+{
+"w": "krumm",
+"start": 47.851,
+"end": 48.094
+},
+{
+"w": "er",
+"start": 48.094,
+"end": 48.263
+},
+{
+"w": "dasitzt.",
+"start": 48.263,
+"end": 48.713
+}
+]
+},
+{
+"text": "Stand nach Tag dreizehn:",
+"start": 48.83,
+"end": 50.028,
+"words": [
+{
+"w": "Stand",
+"start": 48.83,
+"end": 49.086
+},
+{
+"w": "nach",
+"start": 49.086,
+"end": 49.298
+},
+{
+"w": "Tag",
+"start": 49.298,
+"end": 49.529
+},
+{
+"w": "dreizehn:",
+"start": 49.529,
+"end": 50.028
+}
+]
+},
+{
+"text": "Daniel darf fahren.",
+"start": 50.139,
+"end": 51.161,
+"words": [
+{
+"w": "Daniel",
+"start": 50.139,
+"end": 50.525
+},
+{
+"w": "darf",
+"start": 50.525,
+"end": 50.738
+},
+{
+"w": "fahren.",
+"start": 50.738,
+"end": 51.161
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 51.216,
+"end": 52.253,
+"words": [
+{
+"w": "Der",
+"start": 51.216,
+"end": 51.407
+},
+{
+"w": "Rest",
+"start": 51.407,
+"end": 51.738
+},
+{
+"w": "noch",
+"start": 51.738,
+"end": 51.992
+},
+{
+"w": "nicht.",
+"start": 51.992,
+"end": 52.253
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 52.309,
+"end": 53.058,
+"words": [
+{
+"w": "Und",
+"start": 52.309,
+"end": 52.512
+},
+{
+"w": "jetzt",
+"start": 52.512,
+"end": 52.785
+},
+{
+"w": "ihr:",
+"start": 52.785,
+"end": 53.058
+}
+]
+},
+{
+"text": "Haltung oder Date-Vorbereitung?",
+"start": 53.165,
+"end": 54.913,
+"words": [
+{
+"w": "Haltung",
+"start": 53.165,
+"end": 53.621
+},
+{
+"w": "oder",
+"start": 53.621,
+"end": 53.944
+},
+{
+"w": "Date-Vorbereitung?",
+"start": 53.944,
+"end": 54.913
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 54.993,
+"end": 56.115,
+"words": [
+{
+"w": "Kommentiert",
+"start": 54.993,
+"end": 55.591
+},
+{
+"w": "ein",
+"start": 55.591,
+"end": 55.814
+},
+{
+"w": "Wort.",
+"start": 55.814,
+"end": 56.115
+}
+]
+}
+],
+"duration": 56.37
+}

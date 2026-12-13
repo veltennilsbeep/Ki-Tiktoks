@@ -83,4 +83,4 @@ SH[32] = [(k, t) => { hideAll(); CLEAN(); const d = place(dE, ROOMSTAND, 0.0, {}
 Object.assign(SH, K.voteShots(VS, [{ wort: 'HALTUNG', zeile: 'Buckel wie ein Fragezeichen.' }, { wort: 'DATE-PLAN', zeile: 'Parfum, Tisch, Plan für den Tag.' }], 33, 34));
 
 K.finish(SH, { KEY: { outfit: 'gruen', schlank: 'gruen', stark: 'gruen', schlaf: 'gelb', vier: 'rot', '4': 'rot', morgens: 'rot', augenringe: 'rot', dunkel: 'rot', sonnenbrille: 'gelb', 'gaming-stuhl': 'rot', 'gaming-entzug': 'blau', '10': 'gelb', mama: 'pink', stecker: 'rot', bett: 'blau', bettwäsche: 'gruen', kakerlake: 'rot', beleidigt: 'rot', acht: 'blau', '8': 'blau', stunden: 'blau', schnarcht: 'gelb', laubbläser: 'gelb', weg: 'gruen', wach: 'gruen', frisch: 'gruen', farbe: 'gruen', ausgeschlafen: 'gruen', zug: 'lila', führerschein: 'rot', haltung: 'gelb', 'date-vorbereitung': 'gelb', '3': 'gelb', '12': 'gelb' },
-  CAPY: { 6: 0.8, 7: 0.8, 10: 0.72, 15: 0.72, 21: 0.74, 28: 0.68, 29: 0.68, 30: 0.68, 32: 0.62, 33: 0.62 } });
+  CAPY: { 6: 0.8, 7: 0.8, 10: 0.72, 15: 0.72, 21: 0.74, 29: 0.68, 30: 0.68, 31: 0.68, 33: 0.62, 34: 0.62 } });
