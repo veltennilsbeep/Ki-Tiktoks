@@ -57,7 +57,8 @@ HOOK_GROESSE = 84                # Schriftgröße des Hook-Textes in der Mitte
 CAPTION_GROESSE = 80             # Schriftgröße der Untertitel
 ARBEITSDATEIEN_BEHALTEN = False
 UNTERTITEL = False               # Nils 13.12.: keine Wort-Untertitel mehr, nur der große Titel
-FACECAM_H = 860                  # Höhe der Facecam oben (Pixel von 1920), vorher ~620 (Nils 13.12.: größer)
+FACECAM_H = 640                  # Höhe der Facecam oben = 1/3 des Bildes (Nils 13.12. nachmittags)
+GESICHT_ANTEIL = 0.42            # Tims Gesicht soll so viel der Facecam-Höhe füllen (Zoom auf ihn, mittig)
 FACECAM_KI = True                # Facecam mit Real-ESRGAN hochskalieren (schärfer), braucht werkzeuge/realesrgan
 KI_MODELL = "realesrgan-x4plus"  # oder "realesr-animevideov3-x4" (schneller, glatter)
 KI_FPS = 30                      # Bildrate, wenn die Facecam hochskaliert wird (ganzes Video dann 30 fps)
@@ -481,6 +482,55 @@ def finde_gesichter(video, W, H, proben=30):
     return stabil[:2]
 
 
+def gesicht_in_cam(video, cam, proben=30):
+    """Median-Mitte und -Größe des Gesichts innerhalb der Facecam-Box (Pixel im Quellbild) oder None."""
+    try:
+        import cv2
+    except ImportError:
+        return None
+    kaskade = os.path.join(getattr(getattr(cv2, "data", None), "haarcascades", ""), "haarcascade_frontalface_default.xml")
+    if not os.path.isfile(kaskade):
+        return None
+    erkenner = cv2.CascadeClassifier(kaskade)
+    x0, y0, x1, y1 = [int(v) for v in cam]
+    cap = cv2.VideoCapture(str(video))
+    gesamt = int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) or 1
+    funde = []
+    for i in range(proben):
+        cap.set(cv2.CAP_PROP_POS_FRAMES, int(gesamt * (i + 0.5) / proben))
+        ok, bild = cap.read()
+        if not ok:
+            continue
+        teil = bild[y0:y1, x0:x1]
+        if teil.size == 0:
+            continue
+        f = 640.0 / teil.shape[1]
+        gross = cv2.resize(teil, (640, int(teil.shape[0] * f)))
+        grau = cv2.equalizeHist(cv2.cvtColor(gross, cv2.COLOR_BGR2GRAY))
+        treffer = erkenner.detectMultiScale(grau, 1.1, 5, minSize=(int(gross.shape[0] * 0.18),) * 2)
+        if len(treffer):
+            x, y, w, h = max(treffer, key=lambda t: t[2] * t[3])
+            funde.append((x0 + (x + w / 2) / f, y0 + (y + h / 2) / f, h / f))
+    cap.release()
+    if len(funde) < 4:
+        return None
+    return tuple(statistics.median(q[k] for q in funde) for k in range(3))
+
+
+def zoom_auf_gesicht(cam, gesicht, seitenverh, W, H):
+    """Ausschnitt in der Facecam: Tim mittig und groß (Gesicht ~GESICHT_ANTEIL der Höhe)."""
+    x0, y0, x1, y1 = cam
+    cx, cy, fh = gesicht
+    ch = min(max(fh / GESICHT_ANTEIL, (y1 - y0) * 0.5), y1 - y0)
+    cw = ch * seitenverh
+    if cw > x1 - x0:
+        cw = x1 - x0
+        ch = cw / seitenverh
+    mx = min(max(cx, x0 + cw / 2), x1 - cw / 2)
+    my = min(max(cy + 0.08 * ch, y0 + ch / 2), y1 - ch / 2)
+    return ausschnitt(mx, my, cw, ch, W, H)
+
+
 def gerade(x, minimum=2):
     return max(minimum, int(x) // 2 * 2)
 
@@ -549,7 +599,7 @@ def _fuellen(box, seitenverh, W, H):
     return ausschnitt((x0 + x1) / 2, (y0 + y1) / 2, cw, ch, W, H)
 
 
-def layout_von_claude(eintrag, W, H):
+def layout_von_claude(eintrag, W, H, gesicht=None):
     """Layout aus hooks.json: 'layout': 'facecam' mit 'cam' (+ 'inhalt'), 'kamera' mit 'cam', oder 'unscharf'."""
     art = eintrag.get("layout")
     if art in ("unscharf", "kamera_aus"):
@@ -559,8 +609,9 @@ def layout_von_claude(eintrag, W, H):
         seitenverh = (cam[2] - cam[0]) / max(cam[3] - cam[1], 1)
         oben_h = int(min(max(float(eintrag.get("cam_hoehe") or FACECAM_H), 600), 1100)) // 2 * 2
         inhalt = _bereich_px(eintrag.get("inhalt") or [0, 0, 1, 1], W, H)
+        oben = zoom_auf_gesicht(cam, gesicht, BREITE / oben_h, W, H) if gesicht else _fuellen(cam, BREITE / oben_h, W, H)
         return {"typ": "facecam", "oben_h": oben_h,
-                "oben": _fuellen(cam, BREITE / oben_h, W, H),
+                "oben": oben,
                 "unten": _fuellen(inhalt, BREITE / (HOEHE - oben_h), W, H)}
     if art == "kamera" and eintrag.get("cam"):
         x0, y0, x1, y1 = _bereich_px(eintrag["cam"], W, H)
@@ -1055,7 +1106,15 @@ def rendere(ordner, hooks, zuletzt_musik=None):
     d = json.loads((ordner / "daten.json").read_text(encoding="utf-8"))
     clip, login, W, H = d["clip"], d["login"], d["W"], d["H"]
     eintrag = hooks.get(clip["id"], {})
-    manuell = layout_von_claude(eintrag, W, H)
+    gesicht = None
+    if eintrag.get("layout") == "facecam" and eintrag.get("cam") and not eintrag.get("kein_zoom"):
+        kennung = json.dumps(eintrag["cam"])
+        if d.get("gesicht_fuer") != kennung:
+            d["gesicht"] = gesicht_in_cam(ordner / "schnitt.mp4", _bereich_px(eintrag["cam"], W, H))
+            d["gesicht_fuer"] = kennung
+            (ordner / "daten.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+        gesicht = d.get("gesicht")
+    manuell = layout_von_claude(eintrag, W, H, gesicht)
     if manuell:
         d["layout"] = manuell
     if eintrag.get("auslassen"):

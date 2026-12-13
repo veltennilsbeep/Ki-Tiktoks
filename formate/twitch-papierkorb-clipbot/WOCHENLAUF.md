@@ -9,7 +9,8 @@ Fokus: **Timgioh** (twitch.tv/timgioh). Läuft lokal auf Nils' PC (`D:\Projekte\
 4. Nach Nils' Bewertung: abgelehnt → `auslassen: true`; umsetzen → `hook` = Nils' Titel, `ohne_titel: false`, Wünsche aus `stoert` umsetzen; `rendern` → `fertig/`. Upload YouTube Studio, 1 Video pro Tag 12:00.
 
 ## Look-Regeln (Nils, 13.12.2026)
-- Facecam groß: `FACECAM_H = 860` (oben 860 px, vorher ~620). Pro Clip änderbar mit `cam_hoehe`.
+- **Facecam = oberes Drittel** (`FACECAM_H = 640`, Nils 13.12. nachmittags; 860 war zu groß/zu weich). Pro Clip änderbar mit `cam_hoehe`.
+- **Tim immer mittig und groß:** Der Clipbot sucht sein Gesicht in der Facecam-Box (`gesicht_in_cam`, Median über 30 Bilder) und zoomt so, dass das Gesicht ~42 % der Facecam-Höhe füllt (`GESICHT_ANTEIL`). Ohne Treffer: ganze Box. Abschalten pro Clip: `kein_zoom: true`. Facecam-Box ein paar Pixel nach innen setzen, sonst blitzt der weiße Overlay-Rahmen durch (GTA `[0.022,0.12,0.248,0.35]`, Mario Kart `[0.755,0.015,0.985,0.245]`, PS5-Menü `[0.024,0.055,0.281,0.29]`).
 - Facecam im **fertigen** Video per Real-ESRGAN `realesrgan-x4plus` hochskaliert (deutlich schärfer, ~8 min pro Clip auf Nils' PC, Ausgabe dann 30 fps). Vorschauen ohne KI (nur Lanczos + leichtes Schärfen). `realesr-animevideov3` ist schnell, sieht bei Gesichtern aber wie Plastik aus → nicht nehmen.
 - **Keine Wort-Untertitel** (`UNTERTITEL = False`), nur der große Titel.
 - **Titel (Nils, 13.12. nachmittags):** Nils schreibt den Titel selbst. **Wörtlich übernehmen**, nur Rechtschreibung/Groß-Klein korrigieren (z. B. „Gta“ → „GTA“), nicht umformulieren. Emojis ⁉️💀😂 hängt der Clipbot hinten an die letzte Zeile.
