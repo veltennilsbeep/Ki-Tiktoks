@@ -1,0 +1,79 @@
+{
+ "titel": "14 Tage bis sie kommt – Die ganze Staffel (mit Finale)",
+ "dauer_s": 755.3,
+ "datei": "videos/2026-12-14-14tage-daniel-staffel1-komplett.mp4",
+ "slot": "2026-12-14 17:00 (nur YouTube)",
+ "metricool_id": 465945294,
+ "kapitel": [
+  [
+   0,
+   "Tag 1"
+  ],
+  [
+   38.979,
+   "Tag 2"
+  ],
+  [
+   96.36,
+   "Tag 3"
+  ],
+  [
+   141.231,
+   "Tag 4"
+  ],
+  [
+   184.04,
+   "Tag 5"
+  ],
+  [
+   230.206,
+   "Tag 6"
+  ],
+  [
+   276.02299999999997,
+   "Tag 7"
+  ],
+  [
+   329.00899999999996,
+   "Tag 8"
+  ],
+  [
+   376.44499999999994,
+   "Tag 9"
+  ],
+  [
+   420.62799999999993,
+   "Tag 10"
+  ],
+  [
+   464.3739999999999,
+   "Tag 11"
+  ],
+  [
+   510.2499999999999,
+   "Tag 12"
+  ],
+  [
+   552.8529999999998,
+   "Tag 13"
+  ],
+  [
+   596.5219999999998,
+   "Tag 14"
+  ],
+  [
+   640.6999999999998,
+   "Tag 15"
+  ],
+  [
+   682.3449999999998,
+   "Das Date"
+  ],
+  [
+   719.7279999999998,
+   "Die Frage"
+  ]
+ ],
+ "bau": "python3 lang/build.py 17, dann 2-Pass 850k (lang_upload.mp4 < 95 MB)",
+ "quellen_f1_f7": "/home/claude/lang_src (aus ki-tiktoks-uploads + Git-Verlauf, F1/F2 dort am 13.12. gelöscht)"
+}
