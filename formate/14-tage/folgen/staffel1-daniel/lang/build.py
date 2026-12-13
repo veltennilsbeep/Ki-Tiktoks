@@ -20,7 +20,8 @@ def run(a): r = subprocess.run(a, capture_output=True, text=True); assert r.retu
 def segment(n, i):
     a, b = CUT[n]; t0 = 0.0 if a is None else S(n, a) - 0.04; t1 = dur(n) if b is None else S(n, b) - 0.04; d = t1 - t0
     fc = (f"[0:v]trim={t0:.3f}:{t1:.3f},setpts=PTS-STARTPTS,split[a][b];"
-          f"[a]scale=480:-2,crop=480:270,boxblur=7:2,eq=brightness=-0.08:saturation=1.15,scale=1920:1080:flags=bicubic[bg];"
+          f"[a]crop=1080:608:0:120,scale=192:108,boxblur=6:3,eq=brightness=-0.1:saturation=1.15,scale=1920:1080:flags=bicubic[bg];"   # Nils 13.12.: Hintergrund ohne Untertitel (nur oberer Bildteil, stark weich)
+
           f"[b]scale=-2:1080:flags=lanczos[fg];[bg][fg]overlay=(W-w)/2:0,format=yuv420p,scale=out_color_matrix=bt709:out_range=tv[v];"
           f"[0:a]atrim={t0:.3f}:{t1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.12,afade=t=out:st={d - 0.3:.3f}:d=0.3[au]")
     o = f'{OUT}s{i:02d}_f{n}.mp4'
@@ -29,15 +30,15 @@ def segment(n, i):
 ANS = json.load(open(D + '/ansagen.json')); ANS_MP3 = P + '/audio/ansagen_tage.mp3'
 def uebergang(kind, text, sub, i, key):
     """Nils 13.12. abends: nur Mond → Sonne (Ausschnitt aus dem 120-fps-Render), so lang wie die Ansage „Tag n“, kein Soundeffekt."""
-    clip = f'{OUT}tn4_mond.mp4'
+    clip = f'{OUT}tn5_mond_hoch.mp4'
     if not os.path.exists(clip):   # Bilder 100–206 von 240 (u 0,42 … 0,86): Nacht mit Mond → Morgen → Sonne oben
-        run(['ffmpeg', '-y', '-v', 'error', '-framerate', '120', '-start_number', '100', '-i', '/tmp/claude-0/tnz3/f_%05d.png', '-frames:v', '107', '-vf', "scale=1920:1080:flags=lanczos,tmix=frames=4:weights='1 2 2 1',framestep=4,setpts=N/30/TB", '-r', '30', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', clip])
+        run(['ffmpeg', '-y', '-v', 'error', '-framerate', '120', '-start_number', '100', '-i', '/tmp/claude-0/tnz3/f_%05d.png', '-frames:v', '107', '-vf', "crop=912:1620:924:0,scale=608:1080:flags=lanczos,tmix=frames=4:weights='1 2 2 1',framestep=4,setpts=N/30/TB", '-r', '30', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', clip])   # Nils 13.12.: hochkant wie die Folgen
     cl = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', clip], capture_output=True, text=True).stdout)
     a = ANS[key]; vs = max(0, a['start'] - 0.03); vl = a['ende'] - vs + 0.08; vo = 0.06; d = round(vo + vl + 0.1, 3); tx = text.replace(':', '\\:')
     v0 = f"trim=start={max(0, cl - d):.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={max(0, d - cl) + 0.1:.3f}"
-    vf = f"drawtext=fontfile={FONT}:text='{tx}':fontsize=170:fontcolor=white:borderw=10:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-150:alpha='if(lt(t,0.1),t/0.1,if(lt(t,{d - 0.08:.2f}),1,({d:.2f}-t)/0.08))',format=yuv420p"
+    vf = f"split[q1][q2];[q1]scale=192:108,boxblur=6:3,eq=brightness=-0.1:saturation=1.15,scale=1920:1080:flags=bicubic[bgu];[bgu][q2]overlay=(W-w)/2:0,drawtext=fontfile={FONT}:text='{tx}':fontsize=130:fontcolor=white:borderw=9:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-170:alpha='if(lt(t,0.1),t/0.1,if(lt(t,{d - 0.08:.2f}),1,({d:.2f}-t)/0.08))',format=yuv420p"
     au = f"[1:a]atrim={vs:.3f}:{vs + vl:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={vl - 0.05:.3f}:d=0.05,adelay={int(vo * 1000)}|{int(vo * 1000)},apad,atrim=0:{d:.3f},aformat=channel_layouts=stereo[au]"
-    o = f'{OUT}s{i:02d}_ueb4.mp4'
+    o = f'{OUT}s{i:02d}_ueb5.mp4'
     if os.path.exists(o): return o, d
     run(['ffmpeg', '-y', '-v', 'error', '-i', clip, '-i', ANS_MP3, '-filter_complex', f'[0:v]{v0},{vf},trim=0:{d:.3f}[vv];' + au, '-map', '[vv]', '-map', '[au]', '-t', f'{d:.3f}', *ENC, o]); return o, d
 if __name__ == '__main__':

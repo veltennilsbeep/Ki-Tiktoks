@@ -1,9 +1,9 @@
 {
  "titel": "14 Tage bis sie kommt – Die ganze Staffel (mit Finale)",
  "dauer_s": 706.4,
- "datei": "videos/2026-12-14-14tage-daniel-staffel1-komplett-v3.mp4",
+ "datei": "videos/2026-12-14-14tage-daniel-staffel1-komplett-v4.mp4",
  "slot": "2026-12-14 17:00 (nur YouTube)",
- "metricool_id": 466408256,
+ "metricool_id": 466547146,
  "kapitel": [
   [
    0,
@@ -77,5 +77,7 @@
  "bau": "python3 lang/build.py 17, dann 2-Pass 850k (lang_upload.mp4 < 95 MB)",
  "quellen_f1_f7": "/home/claude/lang_src (aus ki-tiktoks-uploads + Git-Verlauf, F1/F2 dort am 13.12. gelöscht)",
  "v2": "13.12. nachmittags: Tag-Übergang neu (Haus mit Vorgarten, 2 s, nur „Tag n“ gesprochen, 2880x1620 @ 120 fps gemittelt), F13/F16 korrigiert",
- "v3": "13.12. abends (Nils): Übergang nur Mond → Sonne, so lang wie die Ansage (~1 s), ohne Soundeffekt"
+ "v3": "13.12. abends (Nils): Übergang nur Mond → Sonne, so lang wie die Ansage (~1 s), ohne Soundeffekt",
+ "v4": "13.12. abends (Nils): Hintergrund nur aus oberem Bildteil + stark weich (keine Untertitel sichtbar), Übergänge hochkant mit weichem Hintergrund",
+ "lehre": "build.py nie mit timeout abbrechen – halb geschriebene Segmente gelten sonst als fertig (F7/F14 waren abgeschnitten); Gesamtlänge immer mit ffprobe prüfen"
 }
