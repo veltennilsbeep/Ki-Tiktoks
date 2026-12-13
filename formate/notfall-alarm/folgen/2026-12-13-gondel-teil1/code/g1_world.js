@@ -134,7 +134,7 @@ for (const [a,b] of [[-6.0,-4.4],[0.5,2.4]]) glass(b-a,1.2,0.04,(a+b)/2,HT.F+1.6
 const hutDoor = new THREE.Group(); hutDoor.position.set(-2.2,HT.F,HT.Z0); world.add(hutDoor);
 { B(1.1,2.12,0.07,'#5a3a24',0.55,1.06,0,{},hutDoor); B(0.08,0.3,0.06,'#c9a46a',0.95,1.0,0.06,{},hutDoor); B(0.6,0.35,0.06,'#2b3550',0.55,1.6,0.04,{},hutDoor); }
 GW.hutDoor = hutDoor;
-SG(2.6,0.6,label('GIPFELSTUBE',{w:1024,h:236,bg:'#5a3a24',fg:'#ffe9b0',font:'900 150px "Inter Display"'}),-1.65,HT.F+2.75,HT.Z0-0.13,R,world,0.4);
+SG(2.4,0.55,label('GIPFELSTUBE',{w:1024,h:236,bg:'#5a3a24',fg:'#ffe9b0',font:'900 150px "Inter Display"'}),-1.65,HT.F+2.5,HT.Z0-0.13,R,world,0.4);
 // fireplace (west wall) with fire
 { const fx=HT.X0+0.45, fz=13.2; B(0.7,1.6,1.8,'#8d8577',fx,HT.F+0.8,fz); B(0.75,0.15,2.1,'#6f6a62',fx+0.05,HT.F+1.65,fz); B(0.5,1.4,1.0,'#7a756c',fx-0.1,HT.F+2.4,fz);
   B(0.45,0.9,1.1,'#1b1612',fx+0.15,HT.F+0.55,fz); const logs=[]; for (let i=0;i<3;i++){ const l=mesh(new THREE.CylinderGeometry(0.07,0.07,0.8,8),'#4a2e1c'); l.rotation.set(0,i*0.6,R/2); l.position.set(fx+0.25,HT.F+0.15+i*0.06,fz-0.1+i*0.1); world.add(l); }
