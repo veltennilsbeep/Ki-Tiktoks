@@ -123,9 +123,11 @@
    "TRAINING"
   ],
   "slot": "2026-12-14 10:00",
-  "metricool_id": null,
-  "status": "offen",
-  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+  "metricool_id": 465811745,
+  "status": "eingeplant",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "video": "videos/2026-12-14-14tage-daniel-folge9.mp4",
+  "musikabstand_db": 14.9
  },
  {
   "n": 10,
