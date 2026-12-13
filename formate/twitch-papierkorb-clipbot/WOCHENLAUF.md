@@ -7,3 +7,11 @@ Fokus: **Timgioh** (twitch.tv/timgioh). Läuft lokal auf Nils' PC (`D:\Projekte\
 2. Vorschaubilder + Transkripte prüfen, in `warteschlange/hooks.json` Layout setzen, Schwaches mit `auslassen: true` raus. `rendern` → `fertig/vorschau/timgioh_<clipid>.mp4` (ohne Titel, Arbeitsdateien bleiben für das finale Rendern).
 3. Nils Studio: Vorschauen (540×960) als `twitch/<name>.mp4` + `twitch.json` veröffentlichen (publish_files, patch). Nils wischt durch: Umsetzen/Abgelehnt, Titel, „Was stört dich?“ → DB `twitch/<clip-id>`.
 4. Nach Nils' Bewertung: abgelehnt → `auslassen: true`; umsetzen → `hook` = Nils' Titel, `ohne_titel: false`, Wünsche aus `stoert` umsetzen; `rendern` → `fertig/`. Upload YouTube Studio, 1 Video pro Tag 12:00.
+
+## Look-Regeln (Nils, 13.12.2026)
+- Facecam groß: `FACECAM_H = 860` (oben 860 px, vorher ~620). Pro Clip änderbar mit `cam_hoehe`.
+- Facecam im **fertigen** Video per Real-ESRGAN `realesrgan-x4plus` hochskaliert (deutlich schärfer, ~8 min pro Clip auf Nils' PC, Ausgabe dann 30 fps). Vorschauen ohne KI (nur Lanczos + leichtes Schärfen). `realesr-animevideov3` ist schnell, sieht bei Gesichtern aber wie Plastik aus → nicht nehmen.
+- **Keine Wort-Untertitel** (`UNTERTITEL = False`), nur der große Titel.
+- Titel sitzt direkt **unter** der Facecam (nicht auf der Naht, verdeckt sonst den Mund).
+- Titel = Nils' Text aus dem Dashboard, gern leicht verbessert; Emojis ⁉️💀😂 hängt der Clipbot automatisch an.
+- `inhalt` so wählen, dass der Rand der Facecam unten nicht ins Bild ragt (Ausschnitt ist bei 860er Facecam ca. 1100 px breit).

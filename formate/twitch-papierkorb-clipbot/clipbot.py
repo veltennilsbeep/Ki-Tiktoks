@@ -56,6 +56,11 @@ CAPTION_FARBE = "&H0000F0FF"    # Gelb
 HOOK_GROESSE = 84                # Schriftgröße des Hook-Textes in der Mitte
 CAPTION_GROESSE = 80             # Schriftgröße der Untertitel
 ARBEITSDATEIEN_BEHALTEN = False
+UNTERTITEL = False               # Nils 13.12.: keine Wort-Untertitel mehr, nur der große Titel
+FACECAM_H = 860                  # Höhe der Facecam oben (Pixel von 1920), vorher ~620 (Nils 13.12.: größer)
+FACECAM_KI = True                # Facecam mit Real-ESRGAN hochskalieren (schärfer), braucht werkzeuge/realesrgan
+KI_MODELL = "realesrgan-x4plus"  # oder "realesr-animevideov3-x4" (schneller, glatter)
+KI_FPS = 30                      # Bildrate, wenn die Facecam hochskaliert wird (ganzes Video dann 30 fps)
 
 # Musik: Dateien im Ordner "musik". Stimmung -> Teil des Dateinamens.
 MUSIK = {
@@ -552,7 +557,7 @@ def layout_von_claude(eintrag, W, H):
     if art == "facecam" and eintrag.get("cam"):
         cam = _bereich_px(eintrag["cam"], W, H)
         seitenverh = (cam[2] - cam[0]) / max(cam[3] - cam[1], 1)
-        oben_h = int(min(max(BREITE / seitenverh, 600), 1050)) // 2 * 2
+        oben_h = int(min(max(float(eintrag.get("cam_hoehe") or FACECAM_H), 600), 1100)) // 2 * 2
         inhalt = _bereich_px(eintrag.get("inhalt") or [0, 0, 1, 1], W, H)
         return {"typ": "facecam", "oben_h": oben_h,
                 "oben": _fuellen(cam, BREITE / oben_h, W, H),
@@ -589,8 +594,8 @@ def filter_fuer(layout, W, H, ass_name):
     if typ in ("facecam", "zwei_personen"):
         h1 = layout.get("oben_h", OBEN_H) if typ == "facecam" else SPLIT_H
         (a, b, c, d), (e, f, g, h) = layout["oben"], layout["unten"]
-        return (f"[0:v]split=2[o][u];[o]crop={a}:{b}:{c}:{d},scale={BREITE}:{h1},setsar=1[top];"
-                f"[u]crop={e}:{f}:{g}:{h},scale={BREITE}:{HOEHE - h1},setsar=1[bot];"
+        return (f"[0:v]split=2[o][u];[o]crop={a}:{b}:{c}:{d},scale={BREITE}:{h1}:flags=lanczos,unsharp=5:5:0.6,setsar=1[top];"
+                f"[u]crop={e}:{f}:{g}:{h},scale={BREITE}:{HOEHE - h1}:flags=lanczos,setsar=1[bot];"
                 f"[top][bot]vstack=inputs=2,ass={ass_name}[v]")
     if typ == "kamera":
         a, b, c, d = layout["oben"]
@@ -988,6 +993,39 @@ def schreibe_uebersicht():
     HOOKS_DATEI.write_text(json.dumps(hooks, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def cam_hochskalieren(ordner, layout):
+    """Facecam-Ausschnitt mit Real-ESRGAN x4 hochskalieren -> cam_hq.mp4 (wird wiederverwendet)."""
+    esr = BASIS / "werkzeuge" / "realesrgan" / "realesrgan-ncnn-vulkan.exe"
+    if not esr.is_file():
+        return None
+    a, b, c, e = layout["oben"]
+    kennung = f"{a}:{b}:{c}:{e}:{KI_MODELL}:{KI_FPS}"
+    ziel, info_datei = ordner / "cam_hq.mp4", ordner / "cam_hq.txt"
+    if ziel.is_file() and info_datei.is_file() and info_datei.read_text() == kennung:
+        return ziel
+    ein, aus = ordner / "ki_ein", ordner / "ki_aus"
+    for p in (ein, aus):
+        shutil.rmtree(p, ignore_errors=True)
+        p.mkdir()
+    try:
+        info(f"  Facecam hochskalieren ({KI_MODELL}) ...")
+        ffmpeg(["-i", str(ordner / "schnitt.mp4"), "-vf", f"crop={a}:{b}:{c}:{e},fps={KI_FPS}", str(ein / "%05d.png")])
+        r = subprocess.run([str(esr), "-i", str(ein), "-o", str(aus), "-n", KI_MODELL, "-s", "4", "-f", "jpg"],
+                           capture_output=True, text=True, cwd=str(esr.parent), **OHNE_FENSTER)
+        if r.returncode != 0 or len(list(aus.glob("*.jpg"))) < len(list(ein.glob("*.png"))):
+            raise RuntimeError((r.stderr or "")[-300:])
+        ffmpeg(["-framerate", str(KI_FPS), "-i", str(aus / "%05d.jpg"), "-c:v", "libx264", "-preset", "veryfast",
+                "-crf", "14", "-pix_fmt", "yuv420p", str(ziel)])
+        info_datei.write_text(kennung)
+        return ziel
+    except Exception as ex:
+        info(f"  Hochskalieren nicht möglich ({ex}), nehme normale Facecam.")
+        return None
+    finally:
+        shutil.rmtree(ein, ignore_errors=True)
+        shutil.rmtree(aus, ignore_errors=True)
+
+
 def rendere(ordner, hooks, zuletzt_musik=None):
     d = json.loads((ordner / "daten.json").read_text(encoding="utf-8"))
     clip, login, W, H = d["clip"], d["login"], d["W"], d["H"]
@@ -1014,8 +1052,12 @@ def rendere(ordner, hooks, zuletzt_musik=None):
             hook_hoehe = hook_bild(hook, ordner / "titel.png", float(eintrag.get("titel_skala") or 1.0))
         except Exception as e:
             info(f"  Titelbild nicht möglich ({e}), nehme Text-Titel.")
-    y_hook = schreibe_ass(ordner / "untertitel.ass", hook, caption_bloecke(d["woerter"], d["plan"]),
-                          d["layout"], W, H, d["dauer"], chat, hook_hoehe, eintrag.get("titel_y"))
+    captions = caption_bloecke(d["woerter"], d["plan"]) if UNTERTITEL else []
+    y_fest = eintrag.get("titel_y")
+    if not y_fest and hook_hoehe and d["layout"]["typ"] == "facecam":   # Titel unter die Facecam, nicht aufs Gesicht
+        y_fest = d["layout"].get("oben_h", OBEN_H) + hook_hoehe / 2 + 12
+    y_hook = schreibe_ass(ordner / "untertitel.ass", hook, captions,
+                          d["layout"], W, H, d["dauer"], chat, hook_hoehe, y_fest)
     ORDNER_FERTIG.mkdir(exist_ok=True)
     heute = dt.date.today().isoformat()
     nr = len(list(ORDNER_FERTIG.glob(f"{heute}_*.mp4"))) + 1
@@ -1027,12 +1069,24 @@ def rendere(ordner, hooks, zuletzt_musik=None):
     args = ["-i", str(ordner / "schnitt.mp4")]
     fc = filter_fuer(d["layout"], W, H, "untertitel.ass")
     naechster = 1
+    fps_args = []
+    ki = (FACECAM_KI and not ohne_titel) or bool(eintrag.get("ki"))      # KI nur fürs fertige Video (langsam)
+    cam_hq = cam_hochskalieren(ordner, d["layout"]) if (ki and d["layout"]["typ"] == "facecam") else None
+    if cam_hq:
+        h1 = d["layout"].get("oben_h", OBEN_H)
+        e, f, g, h = d["layout"]["unten"]
+        args += ["-i", str(cam_hq)]
+        fc = (f"[1:v]scale={BREITE}:{h1}:flags=lanczos,setsar=1[top];"
+              f"[0:v]fps={KI_FPS},crop={e}:{f}:{g}:{h},scale={BREITE}:{HOEHE - h1}:flags=lanczos,setsar=1[bot];"
+              f"[top][bot]vstack=inputs=2,ass=untertitel.ass[v]")
+        naechster = 2
+        fps_args = ["-r", str(KI_FPS)]
     if hook_hoehe:
         args += ["-loop", "1", "-i", "titel.png"]
         fc = fc[:-len("[v]")] + "[v0]"
-        fc += (f";[1:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1[t];"
+        fc += (f";[{naechster}:v]format=rgba,fade=t=in:st=0:d=0.25:alpha=1[t];"
                f"[v0][t]overlay=0:{int(y_hook - hook_hoehe / 2)}:shortest=1[v]")
-        naechster = 2
+        naechster += 1
     if song:
         ende = max(d["dauer"] - 1.5, 0)
         args += ["-stream_loop", "-1", "-i", str(song)]
@@ -1041,7 +1095,7 @@ def rendere(ordner, hooks, zuletzt_musik=None):
         audio = "[a]"
     else:
         audio = "0:a"
-    ffmpeg(args + ["-filter_complex", fc, "-map", "[v]", "-map", audio, "-t", f"{d['dauer']:.3f}",
+    ffmpeg(args + ["-filter_complex", fc, "-map", "[v]", "-map", audio, "-t", f"{d['dauer']:.3f}"] + fps_args + [
                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(ziel)], cwd=str(ordner))
     if ohne_titel:                            # Arbeitsdateien behalten: später mit Titel neu rendern
