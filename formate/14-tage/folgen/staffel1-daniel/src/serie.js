@@ -20,7 +20,7 @@ L.EVENING = { ...L.NIGHT, hemi: [0x8a94d0, 0x4a3a3a, 1.15], fill: 0.25, exp: 1.1
 L.DUSK = { skyTop: 0x3a4a8a, skyHor: 0xffa070, fog: 0xe0a080, fogD: 0.0035, key: [0xffa060, 2.0, [0.9, 0.22, -0.45]], hemi: [0xb8a8d8, 0x6a4a40, 1.0], fill: 0.3, rim: [0xffc890, 0.7], env: 0.5, clouds: true, stars: false, vig: 0.22, bloom: 0.3, exp: 1.0, sat: 1.12, con: 1.05 };
 
 // Stand nach Folge 7 (F7 „NEU“): Haare, Zähne, Haut, Brille gemacht
-export const NACH7 = { ...TAG1, stink: 0, fliegen: 0, haarFett: 0, fettHaut: 0, pickel: 0, flecken: 0.5, naegel: 0, frisur: 'mittelscheitel', monobraue: 0, headset: false, zaehne: 0, brille: 'neu' };
+export const NACH7 = { ...TAG1, stink: 0, fliegen: 0, haarFett: 0, fettHaut: 0, pickel: 0, flecken: 0.5, naegel: 0, frisur: 'mittelscheitel', monobraue: 0, headset: false, zaehne: 0, brille: 'boston', augen: 'schoen' };   // Brille + Augen wie Ende F7 (Nils 13.12.)
 export { TAG1 };
 // Nebenfigur (Frau/Mann) als Variante der Daniel-Figur
 export const NEBEN = { ...TAG1, pickel: 0, fettHaut: 0, augenringe: 0, blass: 0.1, muede: 0, haarFett: 0, frisur: 'buzz', bart: 0, monobraue: 0, bauchhaare: 0, rueckenhaare: 0, bauch: 0.15, doppelkinn: 0, buckel: 0, fliegen: 0, stink: 0, zaehne: 0, naegel: 0, flecken: 0, oberteil: 'tshirt', hose: 'jeans', schuhe: 'sneaker', headset: false, brille: 'keine', hautfarbe: 0.2 };
