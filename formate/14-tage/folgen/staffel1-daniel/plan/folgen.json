@@ -183,9 +183,11 @@
    "DATE-VORBEREITUNG"
   ],
   "slot": "2026-12-16 10:00",
-  "metricool_id": null,
-  "status": "offen",
-  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)"
+  "metricool_id": 465870540,
+  "status": "eingeplant",
+  "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
+  "video": "videos/2026-12-16-14tage-daniel-folge13.mp4",
+  "musikabstand_db": 15.4
  },
  {
   "n": 14,
