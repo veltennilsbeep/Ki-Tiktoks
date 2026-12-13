@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-12",
- "stand": "00:25 – Chat: Axolotl v2 (neue Abfrage)",
+ "stand": "00:25 – Chat: Axolotl v2 (neue Abfrage) · 01:40 F7 v2 (Boston-Brille)",
  "zusammenfassung": "14 Tage F1 steht bei 942k TikTok-Views (9,7k Shares), F4 Haare holt 110k in 13 h – die Serie trägt, YouTube-Abos ron.films +164. Tier Architekt: Chinchilla 34k auf TikTok (bestes Video dort) und Hamster auf YouTube von 3k auf 26k nachgezogen – kleine Gehege-Tiere laufen. ⚠ Salamander ist für heute 10:00 NICHT in Metricool eingeplant (wartet auf dein Okay). Notfall-Alarm: Enden fallen ab (Schulbus T2 1,6k), YouTube-Abos aber 391 → 903; Skript für morgen wartet auf Freigabe.",
  "kanaele": [
   {
@@ -125,6 +125,7 @@
    "titel": "Daniel – Tag 7 (Brille)",
    "dauer": "66 s",
    "was_neu": [
+    "v2 (Nils, 13.12.): neue schwarze Boston-Brille (oben gerade, unten rund, Schlüsselloch-Steg bündig, zwei Silbernieten) statt des dünnen eckigen Gestells + schönere, schmalere Augen (Hunter Eyes) ab „Augen wieder normale Größe“ – gilt ab jetzt für Daniel",
     "Verlierer-Folge Abstimmung 3: „Und jetzt das, was knapp verloren hat: Brille“",
     "Neuer Ort: Optik „Scharfblick“ mit Gestell-Wand (45 Brillen), Sehtafel, Phoropter, Garderobenständer, Theke mit Spiegel, Straße mit Nachbarläden",
     "Gags: Augen doppelt so groß (Flaschenböden), Bügel mit Klebeband, Polaroid „klasse 5b · 2008“ mit derselben Brille, Daniel begrüßt den Garderobenständer, Sehtafel nur Zeile 1, Sternchen-/Ski-/Monokel-Probe – Optikerin: „Nein.“, alte Brille kriegt Ehrenplatz (2008–2026)",
@@ -134,17 +135,19 @@
    ],
    "pruefung": [
     "Durchgang 1: Standbilder aller 47 Einstellungen in 3 Runden, ~10 Einstellungen korrigiert; am laufenden Render Brillen-Montage auf Wortzeiten gelegt + 106 Bilder neu",
-    "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 15,1 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s"
+    "Durchgang 2: Kontaktblatt 1 Bild/s am MP4, schwarzbild.py + flimmer.py 0 Treffer, -14,0 LUFS, Musik 15,1 dB unter Stimme (musikpegel.py), Ende letztes Wort + 0,25 s",
+    "v2: Vergleichsbilder (vorne/Seite/halbnah) mit Nils abgestimmt, ab Sekunde 35,8 neu gerendert (899 Bilder), schwarzbild.py + flimmer.py 0 Treffer, Kontaktblatt ab 35 s, -14,0 LUFS, Musik 15,1 dB unter Stimme; Metricool-Post auf v2 umgestellt"
    ],
    "slot": "10:00",
    "status": "eingeplant",
    "geplant_fuer": "2026-12-13T10:00 Europe/Berlin",
-   "metricool_id": 465099047,
+   "metricool_id": 465758009,
    "upload": {
     "text": "Und jetzt das, was knapp verloren hat: Brille 👓 Beim Sehtest hat Daniel erst mal den Garderobenständer begrüßt. Outfit oder Bart? Kommentiert ein Wort! #14tagebissiekommt #glowup #discord #fyp",
     "youtube_titel": "14 Tage bis sie kommt – Tag 7 #shorts"
    },
-   "vorschau": "vorschau/2026-12-12-14tage-daniel-folge7.mp4"
+   "vorschau": "vorschau/2026-12-12-14tage-daniel-folge7.mp4",
+   "version": "v2 (13.12., Nils im Chat)"
   },
   {
    "id": "2026-12-12-tier-doku-axolotl",
