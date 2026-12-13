@@ -42,9 +42,13 @@
   {
    "id": "2026-12-13-notfall-alarm-gondel-teil1",
    "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Gondel – Teil 1: Die letzte Talfahrt",
+   "titel": "Die Gondel – Teil 1: Die letzte Talfahrt (v2)",
    "dauer": "62 s",
    "was_neu": [
+    "NEU v2 (nach deinen Korrekturen vom 13.12.): Die Skifahrer steigen durch die offene Gondeltür ein (Tür geht vorher auf), Toni steigt am Ende des Bahnsteigs ganz normal aus der langsam fahrenden Kabine aus und läuft zurück",
+    "Tonis Füße stehen auf dem Gondelboden (vorher 12 cm im Boden); Ben läuft nicht mehr durch Dachpfeiler und Tisch, rennt gleichmäßig (~4 m/s) in den Skiraum; Wirtin kommt durch die Tür und geht normal ums Regal statt durch die Skier",
+    "Untertitel neu: Schrift Anton wie Backrooms, normale Groß-/Kleinschreibung, feste Farbe pro Sprecher (Ben gelb, Toni blau, Wirtin rosa, Durchsage hellgrau), am Ende unter der Karte",
+    "Render in Höchstqualität (intern 2×, x264 slow, crf 17)",
     "Neue Miniserie „Die Gondel“ nach deinem freigegebenen Skript: Bergstation in der Dämmerung → Skihütte → Skiraum",
     "Komplett neue Welt: Bergstation mit fahrenden Umlaufgondeln (Türen öffnen sich, Seilscheibe dreht), Webcam „LIVE-BILD BERGSTATION“ (Spur für Teil 3), Gipfelring, Lichter im Tal, Schneefall; Skihütte mit flackerndem Kamin, Geweih, Bar, Stühle auf den Tischen; Skiraum mit Ski-Regalen, Schuhtrocknern, Helmen, grünem Notausgang",
     "Stimme Ben mit Regie-Tags (wie Bus/Arztpraxis), neue Stimmen: „Toni“ = Hobbs (tief), Wirtin = Annika, Durchsage = Hannah",
@@ -52,6 +56,8 @@
     "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
    ],
    "pruefung": [
+    "v2: Kontrollgang Bewegung + Kollision (werkzeuge/kontrolle.mjs) mehrfach durchgelaufen: übrig nur die Stufe beim Einsteigen und versteckte Wechsel",
+    "v2: 74,4 MB, 61,8 s, 1080×1920 bt709, AAC 320k; Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand; Kontaktblatt aus dem fertigen Video geprüft (Einsteigen, Aussteigen, Hütte, Skiraum, Karte)",
     "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k",
     "59,8 MB, 61,8 s, Ende 0,3 s nach letztem Wort",
     "Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand",
@@ -59,15 +65,15 @@
     "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
    ],
    "slot": "18:00",
-   "status": "geaendert",
+   "status": "wartet",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
    "upload": {
     "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
     "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
     "tiktok_titel": "Die Gondel – Teil 1",
-    "hinweis": "NICHT einplanen: Nils hat am 13.12. 13:48 Änderungen verlangt (Bewegungen, Kollisionen, Untertitel, HQ-Render). Der Chat-Thread baut die neue Version und plant sie nach Nils' Freigabe selbst ein."
+    "hinweis": "Neue Version v2 vom 13.12. abends – erst nach Nils' Freigabe einplanen (der Chat-Thread plant selbst ein)."
    },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1.mp4",
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1-v2.mp4",
    "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
   }
  ]
