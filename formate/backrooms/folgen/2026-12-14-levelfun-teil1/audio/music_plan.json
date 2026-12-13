@@ -1,0 +1,20 @@
+[
+ {
+  "file": "normalwelt_for_the_first_time.mp3",
+  "t0": 9.35,
+  "t1": 20.856,
+  "off": 1.3,
+  "db": -15.8,
+  "fi": 0.08,
+  "fo": 0.04
+ },
+ {
+  "file": "burning_memory.mp3",
+  "t0": 22.306,
+  "t1": 63.86,
+  "off": 0,
+  "db": -18.2,
+  "fi": 0.03,
+  "fo": 0.3
+ }
+]
