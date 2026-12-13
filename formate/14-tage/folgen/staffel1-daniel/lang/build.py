@@ -2,7 +2,7 @@
 # Abstimmungs-Ende) + Tag-Nacht-Übergänge („TAG n“) vor jeder Folge. Kurzvideos selbst bleiben unverändert (Nils 13.12.).
 # python3 lang/build.py [nur_bis_folge]   → lang/out/lang.mp4
 import json, os, subprocess, sys
-D = os.path.dirname(os.path.abspath(__file__)); P = os.path.dirname(D); UP = '/home/claude/ki-tiktoks-uploads/videos/'
+D = os.path.dirname(os.path.abspath(__file__)); P = os.path.dirname(D); UP = '/home/claude/lang_src/'   # Kopien von F1–F7 (aus ki-tiktoks-uploads bzw. dessen Git-Verlauf, dort werden alte Videos gelöscht)
 OUT = D + '/out/'; os.makedirs(OUT, exist_ok=True)
 FONT = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'; SFX = P + '/sfx/'
 VID = {1: '2026-12-10-14tage-daniel-folge1', 2: '2026-12-10-14tage-daniel-folge2', 3: '2026-12-11-14tage-daniel-folge3', 4: '2026-12-11-14tage-daniel-folge4', 5: '2026-12-11-14tage-daniel-folge5',
