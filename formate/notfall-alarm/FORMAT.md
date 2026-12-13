@@ -31,6 +31,9 @@
 10. **Letzter Teil einer Geschichte: nach der Auflösung sofort Schluss (Nils, 10.12.).** Sobald klar ist, dass die Polizei da ist / die Täter geschnappt sind und Ben sicher ist, ist die Spannung raus – höchstens noch 1 Satz Auflösung, dann der Schluss-Appell, Ende. Keine Nachklapp-Sätze („…und ich kam zu spät zur Schule“).
 11. **Requisiten-Logik (Nils, 11.12.):** Was Ben bei sich trägt, bleibt in seiner Hand – es taucht nie plötzlich irgendwo abgestellt auf (Kaufhaus T1: Tüte stand im Lager auf einem Karton, obwohl Ben sie die ganze Zeit trug). Holt Ben etwas heraus: eine Hand hält die Tüte hoch ins Bild, die andere greift hinein und zieht das Ding heraus. Sauber animieren, im Kontaktblatt prüfen.
 12. **Keine Spiegel-/Reflexions-Tricks (Nils, 11.12.):** Wichtige Figuren hinter Ben nicht über eine Spiegelung in einer Scheibe zeigen (sah nicht gut aus), sondern direkt: Ben schaut zur Seite, z. B. links durch einen Vorhangspalt.
+13. **Kontrollgänge Bewegung + Kollision vor jedem Finale (Nils, 13.12.)** – natürliche Bewegungen ohne „erst langsam, dann plötzlich schnell“, nichts läuft durch Stände/Figuren, Ein- und Aussteigen logisch (Tür auf, Füße auf dem Boden). Ablauf + Werkzeug: PRODUKTION.md „KONTROLLGÄNGE“. Mehrere Durchgänge, bis zwei hintereinander sauber sind.
+14. **Untertitel (Nils, 13.12.):** Backrooms-Stil (Anton, Pop), normale Groß-/Kleinschreibung, eine feste Farbe pro Sprecher, keine Schlüsselwort-Farben. Ben gelb, Wirtin rosa, Skilehrer blau. Details PRODUKTION.md.
+15. **Finale immer in Höchstqualität** (ss=2, crf 15, siehe PRODUKTION.md „Ablauf Technik“).
 
 ## Aufbau (Folge 1 als Muster, ~75–85 s)
 1. **Hook (0–1 s):** Kamera zeigt den Ort (Bewegung), jemand fordert Ben zu etwas auf (Regel 1 oben), DANN schwenkt sie aufs Handy, Regel 1 ploppt auf und widerspricht, Ben liest sie vor.

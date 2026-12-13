@@ -19,7 +19,7 @@ def sfx(n,t,g,flt='',trim=None,fin=0):
 LOOP='aloop=loop=-1:size=2e6,'
 LN2=LN
 JUMP=EV['JUMP']; T_SHOVE=JUMP-0.35; T_TOPPLE=JUMP-0.15; T_FLOOR=JUMP+1.15; ROTH=EV['ROTH']; RUN=EV['RUN']; DOOR=EV['DOOR']; OUTE=EV['OUT']; BADGE=EV['BADGE']
-T_BELL=LN['t08'][0]+1.3; T_DOORK=LN['t09'][0]+0.9; T_SANTA_OUT=OUTE+1.7; T_GRAB=OUTE+2.35; T_DROP=BADGE+1.55; T_PARF=RUN+2.95
+T_BELL=LN['t08'][0]+1.3; T_DOORK=LN['t09'][0]+0.9; T_SANTA_OUT=OUTE+2.0; T_GRAB=OUTE+2.5; T_DROP=BADGE+1.55; T_PARF=RUN+2.95
 L10=[l for l in T['lines'] if l[5]=='t10'][0]; FB1=L10[1]+L10[4][8]-0.12; FB2e=L10[1]+L10[4][28]-0.1
 for t in (EV['R8'],EV['CARD']): sfx('sfx_nachricht',t,0,'highpass=f=180,',1.6)
 # hook in the window

@@ -49,7 +49,7 @@ const MANN=[mannequin(5.6,Z0+1.3,R-0.3,'#3a5a8a','hat',1), mannequin(6.7,Z0+0.8,
   B(1.2,0.35,0.6,'#b3172c',0,0.35,0,{},g); B(0.12,0.5,0.6,'#b3172c',-0.58,0.55,0,{},g); B(0.1,0.7,0.6,'#b3172c',0.6,0.6,0,{},g);
   for (const q of [-1,1]){ B(1.5,0.04,0.04,'#d1a44a',0.05,0.06,q*0.26,{},g); for (const x of [-0.4,0.4]) B(0.04,0.18,0.04,'#d1a44a',x,0.12,q*0.26,{},g); }
   const gc=['#2c5bb8','#d1a44a','#2f8f5a','#f2f2f2']; for (let i=0;i<4;i++){ const s=0.22+0.06*i; RBX(s,s,s,0.02,gc[i],-0.3+i*0.2,0.55+s/2,(i%2?0.1:-0.1),{},g); } }
-for (const [x,z,s] of [[5.3,Z0+2.2,1.0],[11.0,Z0+0.5,0.7],[7.3,Z0+2.3,0.8]]){ const c=mesh(new THREE.ConeGeometry(0.35*s,1.3*s,10),'#285e34'); c.position.set(x,WFL+0.65*s,z); SF.add(c);
+for (const [x,z,s] of [[6.3,Z0+2.35,1.0],[11.0,Z0+0.5,0.7],[8.3,Z0+2.45,0.8]]){ const c=mesh(new THREE.ConeGeometry(0.35*s,1.3*s,10),'#285e34'); c.position.set(x,WFL+0.65*s,z); SF.add(c);
   for (let i=0;i<8;i++){ const b=mesh(sph(0.03),EM(['#ffcf6b','#ff4a3d','#6be0ff'][i%3],2)); const a=i*2.3, yy=0.2+i*0.12*s; b.position.set(x+Math.cos(a)*0.3*s*(1-yy/(1.3*s)),WFL+yy,z+Math.sin(a)*0.3*s*(1-yy/(1.3*s))); SF.add(b); } }
 const winPL=[]; for (const [x,z] of [[6.2,Z0+1.0],[9.8,Z0+1.0]]){ const L=new THREE.PointLight('#ffd7a0',3.2,6,1.6); L.position.set(x,3.6,z); world.add(L); winPL.push(L); const sp=mesh(new THREE.CylinderGeometry(0.08,0.12,0.2,10),'#1b1b20'); sp.position.set(x,3.85,z); SF.add(sp); }
 
@@ -141,7 +141,7 @@ for (const x of [-18,-6,6,18]){ const n=40; const pts=[]; for (let i=0;i<=n;i++)
   const im=new THREE.InstancedMesh(new THREE.SphereGeometry(0.07,8,6),new THREE.MeshBasicMaterial({color:'#ffd98a'}),pts.length); const M=new THREE.Matrix4(); pts.forEach((p,i)=>{ M.makeTranslation(...p); im.setMatrixAt(i,M); }); OUT.add(im);
   const st=new THREE.Mesh(new THREE.OctahedronGeometry(0.45,0),EM('#fff0b0',1.8)); st.scale.set(1,1.2,0.3); st.rotation.y=R/2; st.position.set(x,5.0,(ZS1+ZR1)/2); OUT.add(st); }
 // Glühwein stand on the near sidewalk
-{ const g=new THREE.Group(); g.position.set(-3.2,SY,ZS1+1.6); OUT.add(g);
+{ const g=new THREE.Group(); g.position.set(-3.2,SY,ZS1+0.8); OUT.add(g);
   B(2.8,1.1,1.4,'#7a4e33',0,0.55,0,{},g); B(2.9,0.08,1.5,'#5a3824',0,1.12,0,{},g); for (const x of [-1.35,1.35]) B(0.1,1.4,0.1,'#5a3824',x,1.8,0.6,{},g);
   const rf=B(3.2,0.12,1.9,'#a8202c',0,2.55,0.1,{},g); rf.rotation.x=-0.25; B(3.3,0.3,0.2,'#f4f6fa',0,2.75,-0.6,{},g);
   B(2.8,1.4,0.1,'#6b4129',0,1.85,-0.65,{},g);
@@ -167,8 +167,8 @@ function walkerP(col, hatCol, x0, z, dir, t0, speed, kid=false){ const p=person(
   addCoat(p,col); const h=mesh(new THREE.SphereGeometry(0.145,18,12,0,R*2,0,R*0.55),hatCol); h.position.y=0.03; p.head.add(h);
   if (kid) p.g.scale.setScalar(0.82); OUT.add(p.g); const L=180; walkerY(p, [[-20,x0-dir*speed*(t0+20),SY,z],[DUR+5,x0+dir*speed*(DUR+5-t0),SY,z]], {rate:7.5}); PEDS.push(p); return p; }
 const pedCols=['#3a5a8a','#7a2638','#c96b2f','#2f6b3a','#4a3d6e','#9a9a9a','#2e6e7a','#8a5a20'];
-[[ -2,Z0-2.6, 1,0,1.2],[14,Z0-3.6,-1,0,1.1],[-14,Z0-4.4,1,6,1.3],[24,Z0-2.2,-1,20,1.15],[-24,Z0-3.2,1,30,1.25],[20,Z0-4.6,-1,44,1.2],[-20,Z0-2.8,1,52,1.1],[30,Z0-3.8,-1,60,1.2],
- [-8,Z0-16.4,1,0,1.2],[10,Z0-17.4,-1,3,1.1],[-20,Z0-16.8,1,15,1.3],[18,Z0-17.0,-1,28,1.2],[-16,Z0-16.2,1,40,1.15],[22,Z0-17.6,-1,55,1.25]].forEach((r,i)=> walkerP(pedCols[i%8], ['#c8202a','#e9e4da','#2a2a33','#d1a44a'][i%4], r[0], r[1], r[2], r[3], r[4]));
+[[ -2,Z0-2.35, 1,0,1.2],[14,Z0-2.9,-1,0,1.1],[-14,Z0-4.0,1,6,1.3],[24,Z0-1.8,-1,20,1.15],[-24,Z0-3.45,1,30,1.25],
+ [-8,Z0-16.15,1,0,1.2],[10,Z0-17.25,-1,3,1.1],[-20,Z0-16.7,1,15,1.3],[18,Z0-17.8,-1,28,1.2],[22,Z0-18.35,-1,55,1.25]].forEach((r,i)=> walkerP(pedCols[i%8], ['#c8202a','#e9e4da','#2a2a33','#d1a44a'][i%4], r[0], r[1], r[2], r[3], r[4]));
 // the little girl (red hat) and her mother
 const kid = person({adult:false, seated:false, hairStyle:'long', hairCol:'#8a5a2e', skin:SKIN.light, shirt:'#ff9fcf', jacket:'#ff9fcf', pants:'#3a4a6a', shoes:'#c8202a', face:{mouth:'open', brows:'neutral', look:[0,0]}});
 addCoat(kid,'#ff9fcf'); { const h=mesh(new THREE.SphereGeometry(0.145,18,12,0,R*2,0,R*0.55),'#c8202a'); h.position.y=0.03; kid.head.add(h); const pom=mesh(sph(0.05),'#f6f6f2'); pom.position.y=0.15; kid.head.add(pom); }

@@ -6,7 +6,7 @@ const T_TUG = 0.12, T_SHOVE = EV.JUMP-0.35, T_TOPPLE = EV.JUMP-0.15;
 const T_FLOOR = EV.JUMP+1.15;                          // Ben lands on the EG floor
 const T_BELL = LN.t08[0]+1.3;                          // Santa's bell behind him
 const T_DOORK = LN.t09[0]+0.9;                         // the key turns in the side door
-const T_SANTA_OUT = EV.OUT+1.7, T_GRAB = EV.OUT+2.35;  // Santa bursts out, the cop grabs him
+const T_SANTA_OUT = EV.OUT+2.0, T_GRAB = EV.OUT+2.5;  // Santa bursts out, the cop grabs him
 const T_FLIP = EV.BADGE+0.55, T_DROP = EV.BADGE+1.55;
 // flashbacks inside t10 (word times)
 const tw = (key,i)=> { const l = LINES.find(l=>l[5]===key); return l[1] + l[4][i]; };
@@ -80,11 +80,11 @@ UPD.push(t=>{ let up=0; for (const [a,b] of READ) up=Math.max(up, win(t,a,b,0.4)
 
 // ---------- characters ----------
 // Santa: in the window holding the bag, shoved into the mannequin, through the curtain, follows Ben through the EG, out of the side door, caught
-walker2(santa, [[0,7.7,WFL,Z0+2.1],[T_SHOVE+0.05,7.7,WFL,Z0+2.1],[T_SHOVE+0.45,7.3,WFL,Z0+1.8],[T_BELL-1.6,7.3,WFL,Z0+1.8],[T_BELL-1.0,7.5,WFL,WZ1+0.2],[T_BELL-0.6,7.5,0,WZ1+0.9],
-  [LN.t08[1]-0.6,5.6,0,-10.4],[EV.RUN+0.4,4.6,0,-10.0],[EV.RUN+1.9,1.2,0,-7.6],[EV.RUN+3.6,-3.6,0,-4.0],[EV.RUN+4.6,-6.0,0,-0.3],[EV.RUN+5.4,-9.4,0,1.8],
-  [EV.RUN+5.45,-15.5,0,3.4],[T_SANTA_OUT-0.6,-15.5,0,3.4],[T_SANTA_OUT,-20.4,0,3.4],[T_GRAB,-21.2,0,2.7],[T_DROP+0.5,-21.2,0,2.7],[T_DROP+2.6,-22.6,0,0.6],[DUR+1,-22.6,0,0.6]],
+walker2(santa, [[0,7.7,WFL,Z0+2.1],[T_SHOVE+0.05,7.7,WFL,Z0+2.1],[T_SHOVE+0.45,7.35,WFL,Z0+2.15],[T_BELL-1.6,7.35,WFL,Z0+2.15],[T_BELL-1.0,7.5,WFL,WZ1+0.2],[T_BELL-0.6,7.5,0,WZ1+0.9],
+  [LN.t08[1]-0.6,5.6,0,-10.4],[EV.RUN+0.4,4.6,0,-10.0],[EV.RUN+1.05,1.8,0,-9.2],[EV.RUN+1.9,-1.0,0,-6.6],[EV.RUN+2.77,-3.9,0,-3.9],[EV.RUN+3.37,-4.1,0,-1.2],[EV.RUN+3.83,-4.4,0,0.9],[EV.RUN+4.2,-5.6,0,2.0],
+  [EV.RUN+4.74,-8.0,0,2.6],[EV.RUN+5.14,-9.8,0,3.0],[EV.RUN+5.41,-11.0,0,3.35],[EV.RUN+5.46,-15.5,0,3.4],[T_SANTA_OUT-1.3,-15.5,0,3.4],[T_SANTA_OUT,-20.4,0,3.4],[T_GRAB,-21.7,0,3.3],[T_DROP+0.5,-21.7,0,3.3],[T_DROP+2.6,-22.6,0,0.6],[DUR+1,-22.6,0,0.6]],
   {name:'santa', stride:1.45, face:t=> t>T_GRAB ? [-24.4,0.3] : [camera.position.x, camera.position.z]});
-UPD.push(t=>{ santa.g.visible = !(t>EV.RUN+5.42 && t<T_SANTA_OUT-0.65) && !inFB(t);
+UPD.push(t=>{ santa.g.visible = !(t>EV.RUN+5.43 && t<T_SANTA_OUT-1.35) && !inFB(t);
   // hook: right arm reaches for the bag, grips, staggers back after the shove
   const grip = 1-ease((t-T_SHOVE)/0.2); const stag = win(t, T_SHOVE, T_SHOVE+0.9, 0.15);
   if (t < T_SHOVE+0.9){ santa.arms[1].up.rotation.set(-0.7*grip - 0.6*stag, 0, -0.25*grip); santa.arms[1].lo.rotation.set(-0.75*grip,0,0); santa.arms[0].up.rotation.set(-0.7*stag,0,-0.4*stag); santa.g.rotation.x = -0.18*stag; }
@@ -96,7 +96,7 @@ UPD.push(t=>{ santa.g.visible = !(t>EV.RUN+5.42 && t<T_SANTA_OUT-0.65) && !inFB(
 // Roth: steps out of the dark at the main entrance with the torch, comes closer; later led out of the side door by cop2; in the flashback at the counter
 const ROTH_E = [0.25,0,-12.55];
 walker2(roth, [[0,-1.8,0,-12.6],[EV.ROTH-0.3,-1.8,0,-12.6],[EV.ROTH+0.7,...ROTH_E],[LN.r08[0]+3.2,0.9,0,-11.95],[LN.r08[1],1.15,0,-11.75],[EV.RUN+0.3,1.15,0,-11.75],[EV.RUN+2.5,-1.5,0,-8.5],[EV.RUN+3.0,-1.5,0,-8.5],
-  [EV.RUN+3.05,8.85,F2,-3.75],[FB1[1]+0.05,8.85,F2,-3.75],[FB1[1]+0.1,-19.4,0,3.4],[FB2[1]+0.1,-19.4,0,3.4],[FB2[1]+1.3,-21.0,0,3.1],[FB2[1]+3.2,-22.3,0,0.2],[DUR+1,-22.3,0,0.2]],
+  [EV.RUN+3.05,8.85,F2,-3.75],[FB1[1]+0.05,8.85,F2,-3.75],[FB1[1]+0.1,-19.4,0,3.4],[FB2[1]+0.1,-19.4,0,3.4],[FB2[1]+1.2,-21.6,0,3.2],[FB2[1]+3.2,-22.0,0,0.9],[DUR+1,-22.0,0,0.9]],
   {name:'roth', stride:1.15, face:t=> inFB(t) ? [8.45,-2.9] : (t>FB2[1] ? [-24.4,0.3] : [camera.position.x, camera.position.z])});
 UPD.push(t=>{ roth.g.visible = !(t>EV.RUN+3.0 && t<FB1[0]-0.05) && !(t>FB1[1]+0.05 && t<FB2[1]+0.1) && (inFB(t) ? t<FB1[1] : true);
   // torch held up into Ben's face during r08, lowered after
@@ -130,8 +130,8 @@ UPD.push(t=>{ yilFB.g.visible = inFB(t) && t<FB1[1]; const w=Math.sin(t*5.2); co
   yilFB.head.rotation.set(0.35*(1-look), -0.45*look, 0); yilFB.face.look(look*-0.6, look*0.1); yilFB.face.brow(0.4*look); });
 // cops: cop1 intercepts Santa at the side door, takes the ID, drops it; cop2 brings Roth out of the side door
 
-walker2(cop1, [[0,-21.4,0,-1.6],[T_SANTA_OUT-0.4,-21.4,0,-1.6],[T_GRAB,-21.6,0,2.05],[T_DROP+0.3,-21.6,0,2.05],[T_DROP+2.5,-21.9,0,0.0],[DUR+1,-21.9,0,0.0]], {stride:1.4, runAt:3.5, face:t=> t>T_SANTA_OUT-0.4 ? [santa.g.position.x, santa.g.position.z] : [-20.2,3.4]});
-walker2(cop2, [[0,-24.5,0,-3.6],[T_SANTA_OUT,-24.5,0,-3.6],[T_GRAB+0.4,-21.0,0,3.6],[FB1[0]-0.3,-21.0,0,3.6],[FB1[0]-0.25,-18.7,0,3.4],[FB2[1]+0.3,-18.7,0,3.4],[FB2[1]+1.5,-20.4,0,2.9],[FB2[1]+3.4,-21.7,0,-0.1],[DUR+1,-21.7,0,-0.1]],
+walker2(cop1, [[0,-22.6,0,0.2],[T_SANTA_OUT-1.2,-22.6,0,0.2],[T_GRAB,-22.35,0,3.75],[T_DROP+0.3,-22.35,0,3.75],[T_DROP+2.5,-23.2,0,0.2],[DUR+1,-23.2,0,0.2]], {stride:1.4, runAt:3.5, face:t=> t>T_SANTA_OUT-0.4 ? [santa.g.position.x, santa.g.position.z] : [-20.2,3.4]});
+walker2(cop2, [[0,-21.8,0,-1.4],[FB1[0]-0.3,-21.8,0,-1.4],[FB1[0]-0.25,-18.7,0,3.4],[FB2[1]+0.3,-18.7,0,3.4],[FB2[1]+1.5,-21.2,0,3.6],[FB2[1]+3.4,-21.75,0,1.7],[DUR+1,-21.75,0,1.7]],
   {stride:1.4, runAt:3.5, face:t=> t>FB2[1] ? [-22.3,-1.0] : [santa.g.position.x, santa.g.position.z]});
 const pidDrop = new THREE.Group(); world.add(pidDrop);
 UPD.push(t=>{ cop2.g.visible = !(t>FB1[0]-0.28 && t<FB2[1]+0.15) || inFB(t)===false && t>FB2[1];
@@ -139,7 +139,6 @@ UPD.push(t=>{ cop2.g.visible = !(t>FB1[0]-0.28 && t<FB2[1]+0.15) || inFB(t)===fa
   if ((cop1.__amt||0)<0.4){ const take = win(t, EV.BADGE-0.1, T_DROP+0.1, 0.2), flip = ease((t-T_FLIP)/0.35);
     cop1.arms[0].up.rotation.set(-1.25*grab*(1-take) , 0, 0.3*grab); cop1.arms[0].lo.rotation.set(-0.4*grab,0,0);
     cop1.arms[1].up.rotation.set(-1.0*grab - 0.55*take, 0, 0.05); cop1.arms[1].lo.rotation.set(-0.5*grab - 0.4*take,0,0); }
-  if ((cop2.__amt||0)<0.4 && t<FB1[0]){ cop2.arms.forEach((A,i)=>{ A.up.rotation.set(-1.2*grab,0,(i?1:-1)*0.35*grab); A.lo.rotation.set(-0.3*grab,0,0); }); }
   if (t > FB2[1]){ cop2.arms[1].up.rotation.set(-0.7,0,-0.3); cop2.arms[1].lo.rotation.set(-0.5,0,0); }
   // the ID: from Santa's hand to cop1's hand, flipped, dropped into the snow
   if (t > EV.BADGE && pid.parent !== cop1.arms[1].hand){ cop1.arms[1].hand.add(pid); pid.position.set(0,-0.1,0.06); }
@@ -162,8 +161,8 @@ const KA = [
  k(EV.JUMP+0.8,[9.15,EW,-11.65],9.42,0.0,72),
  k(EV.JUMP+1.0,[9.2,EW-0.05,-11.0],9.3,0.05,72),                         // through the velvet
  k(T_FLOOR,[9.3,E0-0.12,-10.5],8.9,-0.12,72),                            // lands on the EG floor
- k(T_FLOOR+0.45,[8.9,E0,-10.3],7.9,-0.02,70),                             // turns west, runs
- k(LN.b02[0]+1.2,[6.2,E0,-10.25],7.85,0.0,70),
+ k(T_FLOOR+0.45,[8.6,E0,-10.3],7.9,-0.02,70),                             // turns west, runs
+ k(T_FLOOR+1.55,[6.2,E0,-10.25],7.85,0.0,70),
  k(EV.ROTH-0.2,[3.4,E0,-10.3],7.6,0.0,66),
  k(EV.ROTH+0.45,[2.55,E0,-10.2],7.05,0.02,64),                          // stops: Roth + torch at the grille
  k(LN.r08[0]+2.0,[2.65,E0,-10.05],7.02,0.03,62),
@@ -174,23 +173,28 @@ const KA = [
  k(T_BELL+2.9,[2.95,E0,-9.7],7.1,-0.05,64),                           // between the two
  k(EV.R8+0.25,[2.95,E0,-9.7],7.15,-0.3,64),                               // Regel 8
  k(EV.read_r8[1],[2.95,E0,-9.7],7.2,-0.3,64),
- k(EV.RUN+0.5,[1.8,E0,-9.2],8.4,-0.04,70),                                // runs north-west
- k(EV.RUN+1.6,[-1.0,E0,-6.6],8.55,0.0,70),
- k(EV.RUN+2.6,[-4.6,E0,-3.6],8.65,-0.06,70),                              // the perfume table
- k(EV.RUN+3.3,[-7.1,E0,-1.3],8.4,0.0,70),
- k(EV.RUN+4.1,[-9.8,E0,1.9],8.2,0.0,68),
- k(EV.RUN+4.6,[-11.0,E0,3.3],7.85,0.0,68),                                // through the staff door
- k(EV.RUN+5.6,[-15.2,E0,3.4],7.85,0.0,66),
+ k(EV.RUN+0.4,[1.8,E0,-9.2],8.52,-0.04,70),                               // runs north-west
+ k(EV.RUN+1.24,[-1.0,E0,-6.6],8.62,0.0,70),
+ k(EV.RUN+2.11,[-3.9,E0,-3.9],8.85,-0.06,70),                              // round the perfume table
+ k(EV.RUN+2.71,[-4.1,E0,-1.2],9.1,-0.1,70),
+ k(EV.RUN+3.18,[-4.4,E0,0.9],8.9,-0.02,70),
+ k(EV.RUN+3.54,[-5.6,E0,2.0],8.4,0.0,70),
+ k(EV.RUN+4.08,[-8.0,E0,2.6],8.15,0.0,68),
+ k(EV.RUN+4.48,[-9.8,E0,3.0],8.05,0.0,68),
+ k(EV.RUN+4.75,[-11.0,E0,3.35],7.9,0.0,68),                               // through the staff door
+ k(EV.RUN+5.65,[-15.0,E0,3.4],7.85,0.0,66),
  k(LN.t09[0]+0.2,[-17.9,E0,3.4],7.85,-0.02,66),                           // at the side door
  k(T_DOORK+0.2,[-18.2,E0,3.4],7.85,-0.1,60),                            // the knob turns
  k(EV.DOOR+0.4,[-18.3,E0,3.4],7.85,-0.02,66),                              // door flies open: Yilmaz
  k(LN.y01[1]-0.3,[-18.5,E0,3.4],7.9,-0.02,64),
- k(EV.OUT+0.6,[-20.6,E0,3.35],7.9,0.0,70),                                 // out into the snow
- k(EV.OUT+1.3,[-22.6,E0,2.2],8.5,0.0,70),
- k(T_SANTA_OUT-0.4,[-24.3,E0,0.4],10.35,-0.02,64),                        // turns round: the door
- k(T_GRAB+0.4,[-24.4,E0,0.3],10.38,0.0,56),                                // the cop grabs him
- k(LN.w05[1]-0.3,[-24.4,E0,0.3],10.4,0.02,50),
- k(T_FLIP+0.3,[-24.4,E0,0.3],10.36,0.0,46),                                 // the cop looks at the ID, flips it
+ k(EV.OUT+0.5,[-20.6,E0,3.4],7.95,0.0,70),                                 // out into the snow
+ k(EV.OUT+0.95,[-21.8,E0,3.25],8.2,0.0,70),
+ k(EV.OUT+1.45,[-23.0,E0,1.9],8.6,0.0,70),
+ k(EV.OUT+1.9,[-23.9,E0,0.75],9.6,-0.01,68),
+ k(EV.OUT+2.3,[-24.3,E0,0.4],10.35,-0.02,64),                             // turns round: the door
+ k(T_GRAB+0.4,[-24.4,E0,0.3],10.14,0.0,56),                                // the cop grabs him
+ k(LN.w05[1]-0.3,[-24.4,E0,0.3],10.12,0.02,50),
+ k(T_FLIP+0.3,[-24.4,E0,0.3],10.06,0.0,46),                                 // the cop looks at the ID, flips it
  k(T_DROP+0.35,[-24.4,E0,0.3],10.2,-0.6,52),                                // tossed into the snow in front of Ben
  k(LN.t10[0]-0.1,[-24.35,E0-0.05,0.35],10.0,-0.95,44),                     // POLIZEI-SET, ab 6 Jahren
  k(LN.t10[0]+0.9,[-24.4,E0,0.3],8.85,-0.06,58),                            // to Yilmaz

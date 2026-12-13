@@ -18,7 +18,7 @@ def sfx(n,t,g,flt='',trim=None,fin=0):
     items.append((f'sfx/{n}.mp3', t, g, 'silenceremove=start_periods=1:start_threshold=-45dB,'+tr+fi+flt))
 LOOP='aloop=loop=-1:size=2e6,'
 LN2=LN
-DEP=EV['DEPART']; T_GRAB=LN['f02'][0]+0.35; T_JUMP=DEP+3.1; RUNH=EV['RUNH']; T_HUTDOOR=RUNH+2.3; RUNS=EV['RUNS']; T_SKIDOOR=RUNS+1.25; T_HIDE=RUNS+2.6; STOMP=EV['STOMP']; T_WIRT=LN['w02'][0]-1.2
+DEP=EV['DEPART']; T_GRAB=LN['f02'][0]+0.35; T_JUMP=DEP+4.1; RUNH=EV['RUNH']; T_HUTDOOR=RUNH+2.3; RUNS=EV['RUNS']; T_SKIDOOR=EV['read_r3'][1]+0.51; T_HIDE=RUNS+2.6; STOMP=EV['STOMP']; T_WIRT=LN['w02'][0]-1.2
 for t in (EV['R1'],EV['R2'],EV['R3'],EV['R4'],EV['CARD']): sfx('sfx_nachricht',t,0,'highpass=f=180,',1.6)
 # station: gong before the announcement, wind, cabins clacking over the rail
 sfx('gong',0.0,-20,'',2.2)
@@ -30,7 +30,7 @@ sfx('sfx_tension',LN['f01'][1],-22,'',6.0)
 sfx('sfx_herz',EV['R1'],-18,'aloop=loop=14:size=60000,',LN['f02'][1]-EV['R1'])
 sfx('body_hit',T_GRAB,-15,'lowpass=f=3000,',0.6)
 sfx('whoosh_air',DEP,-15,'',0.8)
-sfx('gondeltuer',T_JUMP-0.5,-18,'lowpass=f=3000,',1.3)
+sfx('gondeltuer',T_JUMP+0.4,-18,'lowpass=f=3000,',1.3)
 sfx('snow_steps',T_JUMP+0.4,-17,'',1.4)
 sfx('steps_boots',EV['R2']+0.6,-19,'',2.4)
 # run to the hut
@@ -42,15 +42,15 @@ sfx('tuer_knarr',T_HUTDOOR-1.0,-17,'',1.4)
 sfx('kamin',T_HUTDOOR-0.6,-20,LOOP,RUNS+1.4-T_HUTDOOR+0.6,0.4)
 sfx('wind',T_HUTDOOR,-31,LOOP+'lowpass=f=900,',DUR-T_HUTDOOR,0.5)
 sfx('dielen',T_HUTDOOR+0.6,-16,'',0.6)
-sfx('sfx_run_indoor',RUNS+0.1,-14,'',T_HIDE-RUNS)
+sfx('sfx_run_indoor',EV['read_r3'][0]+1.25,-14,'',T_HIDE-EV['read_r3'][0]-1.25)
 sfx('tuer_knarr',T_SKIDOOR-0.3,-19,'',1.2)
 # ski room: heartbeat, the door, Toni's boots, the Wirtin's steps
 sfx('sfx_herz',T_HIDE,-17,'aloop=loop=30:size=60000,',EV['CARD']-T_HIDE)
 sfx('sfx_atmen',T_HIDE+0.2,-22,'',3.0)
 sfx('tuer_knarr',STOMP-0.6,-15,'',1.4)
 sfx('steps_boots',STOMP-0.2,-13,'',1.8)
-sfx('tuer_knarr',T_WIRT-1.2,-23,'',1.2)
-sfx('dielen',T_WIRT-0.4,-19,'',0.6)
+sfx('tuer_knarr',T_WIRT-3.6,-23,'',1.2)
+sfx('dielen',T_WIRT-2.8,-21,'',0.6); sfx('dielen',T_WIRT-1.2,-20,'',0.6)
 sfx('dielen',T_WIRT+0.4,-19,'',0.6)
 sfx('sfx_tension',LN['w02'][1],-21,'',6.0)
 items.append(('musik/musik_day.mp3',0.0,-15.5,f'atrim=2.1:{DUR+2.1},asetpts=PTS-STARTPTS,afade=t=in:d=0.4,afade=t=out:st={DUR-0.3}:d=0.3,'))

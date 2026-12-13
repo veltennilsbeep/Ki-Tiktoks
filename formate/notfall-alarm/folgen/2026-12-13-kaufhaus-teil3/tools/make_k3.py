@@ -38,5 +38,6 @@ old = next(l for l in lines if l.strip().startswith('tk.style.opacity = 0;'))
 post = '\n'.join(lines).replace(old, "  const kt = easeOutBack((t-EV.CARD)/0.35); tk.style.opacity = t<EV.CARD?0:1; tk.style.transform = `scale(${(0.6+0.4*kt).toFixed(4)}) rotate(-1deg)`;")
 post = rep(post, '<div class="q">WEM VERTRAUST DU?</div>', '<div class="q">HÄTTEST DU DER NACHRICHT VERTRAUT?</div>')
 post = rep(post, 'Schreib A oder B in die Kommentare ▼', 'Schreib es in die Kommentare ▼')
-(H/'code/kaufhaus3.html').write_text(head + '\n' + out + '\n' + post)
+import sys; sys.path.insert(0, str(H.parent.parent/'werkzeuge')); from untertitel_stil import stil
+(H/'code/kaufhaus3.html').write_text(stil(head + '\n' + out + '\n' + post, {'santa':'#ff6b5e','roth':'#c9a2ff','yil':'#5ee6d0','ann':'#e6e6e6','kid':'#ff9fcf'}))
 print('ok')

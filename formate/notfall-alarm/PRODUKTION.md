@@ -27,9 +27,11 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - Figuren, die gleich auftauchen, sind schon unterwegs (Ärztin schon auf der Treppe, wenn die Tür aufgeht); niemand steht sichtbar wartend herum.
 - Ziel-Länge ~75–85 s.
 
-## Untertitel
-- **Ein Wort auf einmal**, Zeiten aus den ElevenLabs-Wort-Zeitstempeln, aber am echten Stimmeinsatz im Audio nachjustiert (`timeline.py`, Energie-Onsets; die Zeitstempel liegen teils 0,2–0,4 s daneben), Wort 40 ms vor dem Laut zeigen, kleiner Pop (120 ms, Skalierung 0,9→1, leicht von unten).
-- **Farbe pro Sprecher:** Ben (laut und Gedanken) hellblau `#cfe6ff`, Gedanken kursiv; Empfang türkis `#4fe0c8` (passend zum Outfit); Mädchen rosé `#ff9fcf`; Ärztin lavendel `#c9b8ff`. Betonte Wörter gelb `<b>` bzw. rot `<i>`. Neue Figuren: Farbe aus ihrem Outfit ableiten.
+## Untertitel (Nils 13.12. – ersetzt die alte Fassung)
+- **Stil wie die neueste Backrooms-Folge:** Schrift **Anton**, weiß/farbig mit dicker schwarzer Kontur + weichem Schatten, Pop `s = 1 − 0,16·e^(−13u)·cos(17u)`, Einblenden 0,07 s, **ein Wort auf einmal**, aber **normale Groß-/Kleinschreibung** (keine Versalien).
+- **Eine feste Farbe pro Sprecher, keine Sonderfarben für Schlüsselwörter** (`<b>`/`<i>` im Skript erben die Sprecherfarbe). Ben (laut und Gedanken, nicht kursiv) **gelb `#ffd23f`**; Skilehrer/Toni **blau `#5fb4ff`**; Wirtin **rosa `#ff8fc8`**; Durchsage hellgrau; Kaufhaus: Weihnachtsmann rot `#ff6b5e`, Frau Roth lila `#c9a2ff`, Frau Yilmaz türkis `#5ee6d0`. Neue Figuren: eigene, gut unterscheidbare Farbe, innerhalb einer Serie nie wechseln.
+- Umsetzung: `werkzeuge/untertitel_stil.py` im make-Skript aufrufen (`stil(html, {sprecher: farbe})`) – setzt CSS, Schrift und verkleinert zu lange Wörter automatisch.
+- Zeiten aus den ElevenLabs-Wort-Zeitstempeln, am echten Stimmeinsatz nachjustiert, Wort 40 ms vor dem Laut.
 - Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
 
 ## Ende
@@ -37,7 +39,7 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 
 ## Ablauf Technik
 - Assets aus ElevenLabs/Mixkit per Downloader (`downloads/auftraege/*.json`, siehe CLAUDE.md), ElevenLabs-Links sofort beauftragen.
-- Render: `PAGE=<folge>.html node seq2.mjs x <f0> <f1> frames` in 4 Prozessen, Mix: `python3 mix.py <audio-ordner> mix.wav`, Mux mit libx264 crf 18 + AAC 192k.
+- **Finale immer in Höchstqualität (Nils 12./13.12.):** `PAGE="<folge>.html?ss=2" Q=100 node seq2.mjs x <f0> <f1> out/hq` in **2 Prozessen** (2 Kerne), danach das erste Bild des 2. Prozesses mit Vorlauf neu rendern. Export: `libx264 -preset slow -tune animation -crf 15 -profile:v high -pix_fmt yuv420p -g 60`, bt709-Flags, AAC 320k 48 kHz, `+faststart`, < 95 MB. Vorlage: `/home/user/render_beide.sh` vom 13.12. (Kopie in `werkzeuge/render_hq_notfall.sh`). Mix: `python3 mix.py <audio-ordner> mix.wav`.
 - Vor Abgabe: Standbilder (Hook in 1 s, Plakate/Karten lesbar), Ton-Pegel, Musikabstand, Stimmeinsätze prüfen.
 
 
@@ -46,3 +48,11 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - Figuren ≥ 1,5 m vor der Kamera, Gesichter im oberen Drittel (Untertitel liegen bei 62 % Höhe).
 - Drehungen ≤ 0,7 s, Kamera-Keys mit Yaw immer nachrechnen: Blickrichtung = (−sin yaw, −cos yaw).
 - Pro Video mindestens 3 Kontaktblatt-Durchgänge (Testbilder bei ss=1) vor dem Finale.
+
+## KONTROLLGÄNGE BEWEGUNG + KOLLISION (Nils 13.12. – Pflicht vor JEDEM Finale, mehrere Durchgänge)
+Nils: „Bewegungen natürlich, nicht erst langsam und dann plötzlich schnell; niemand läuft durch Stände, Figuren und Objekte nie ineinander; Ein-/Aussteigen logisch (Türen gehen auf, Füße stehen auf dem Boden).“
+1. **Automatischer Kontrollgang** (nach jedem Umbau, bis sauber):
+   `python3 werkzeuge/probe_inject.py <seite>.html` → `node werkzeuge/kontrolle.mjs <seite>_probe.html 15` (Server im code-Ordner, Port per `PORT=`). Meldet Tempo-Sprünge (Kamera = Ben und jede Figur, > 2,2 m/s Sprung), Kamera/Hüfte von Ben in Objekten, Figuren in Objekten, Füße im Boden, Figuren ineinander (< 0,5 m). Erlaubt sind nur bewusst versteckte Teleports (Figur unsichtbar), Rückblenden-Schnitte und gewollte Berührungen (Vorhang) – jeden verbleibenden Treffer im Bild nachprüfen und im Lernlog begründen.
+2. **Logik-Durchgang im Kontaktblatt:** jede Handlung mit Türen/Fahrzeugen/Gondeln ansehen: Tür ist offen, BEVOR jemand durchgeht; Ein-/Aussteigen im Gehtempo (Kabine kriecht, Schritt hinunter auf den Bahnsteig); Füße auf dem Boden der Kabine/Ebene (Bodenoberkante nachmessen, z. B. Gondel 0,28 m); wer etwas greift, steht seitlich, verdeckt die sprechende Figur nicht.
+3. **Tempo-Durchgang:** Kamera-Keys so legen, dass Ben gleichmäßig läuft (Rennen 3,5–4,5 m/s, Gehen 1,3–2 m/s), keine zwei Keys mit fast gleicher Zeit an verschiedenen Orten, Verfolger laufen dieselbe Route im selben Tempo mit Abstand. Wege um Tische/Stände/Pfeiler mit ≥ 0,6 m Abstand planen.
+4. Nach jedem Fix Durchgang 1–3 wiederholen; erst wenn zwei Durchgänge hintereinander nichts Neues finden, das Finale rendern.
