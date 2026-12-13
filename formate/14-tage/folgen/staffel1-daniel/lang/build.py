@@ -25,26 +25,27 @@ def segment(n, i):
     o = f'{OUT}s{i:02d}_f{n}.mp4'
     if os.path.exists(o) and os.path.getmtime(o) > os.path.getmtime(src(n)): return o, d
     run(['ffmpeg', '-y', '-v', 'error', '-i', src(n), '-filter_complex', fc, '-map', '[v]', '-map', '[au]', *ENC, o]); return o, d
-def uebergang(kind, text, sub, i):
-    clip = f'{OUT}tn_{kind}.mp4'
+ANS = json.load(open(D + '/ansagen.json')); ANS_MP3 = P + '/audio/ansagen_tage.mp3'
+def uebergang(kind, text, sub, i, key):
+    """Nils 13.12.: kurz (≈1,8 s), Haus mit Vorgarten, Ansage „Tag n“ von Richard, Text groß im Bild."""
+    clip = f'{OUT}tn2_{kind}.mp4'
     if not os.path.exists(clip):
-        fr = '/tmp/claude-0/tnz' if kind == 'zyklus' else '/tmp/claude-0/tna'
+        fr = '/tmp/claude-0/tnz2' if kind == 'zyklus' else '/tmp/claude-0/tna2'
         run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', fr + '/f_%05d.png', '-vf', 'scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', clip])
-    d = 4.0 if kind == 'zyklus' else 3.0; t_in = d * (0.7 if kind == 'zyklus' else 0.35)
-    tx = text.replace(':', '\\:')
-    vf = (f"drawtext=fontfile={FONT}:text='{tx}':fontsize=170:fontcolor=white:borderw=10:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-40:"
-          f"alpha='if(lt(t,{t_in}),0,if(lt(t,{t_in + 0.25}),(t-{t_in})/0.25,if(lt(t,{d - 0.25}),1,({d}-t)/0.25)))',"
-          f"drawtext=fontfile={FONT}:text='{sub}':fontsize=46:fontcolor=0xffe066:borderw=6:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2+110:"
-          f"alpha='if(lt(t,{t_in + 0.1}),0,if(lt(t,{t_in + 0.35}),(t-{t_in + 0.1})/0.25,if(lt(t,{d - 0.25}),1,({d}-t)/0.25)))',format=yuv420p")
-    au = (f"[1:a]volume=0.5,afade=t=out:st=0.6:d=0.3[w];[2:a]volume={0.22 if kind == 'zyklus' else 0.0},atrim=0:{d},afade=t=in:d=0.4,afade=t=out:st={d - 0.6}:d=0.6,adelay={int(d * 650)}|{int(d * 650)}[v];"
-          f"[w][v]amix=inputs=2:normalize=0,apad,atrim=0:{d}[au]")
-    o = f'{OUT}s{i:02d}_ueb.mp4'
+    d = 1.8 if kind == 'zyklus' else 1.4; a = ANS[key]; vs = max(0, a['start'] - 0.04); vl = a['ende'] - vs + 0.12; vo = 0.15
+    d = max(d, vo + vl + 0.15); tx = text.replace(':', '\\:')
+    fade = f"if(lt(t,{vo:.2f}),0,if(lt(t,{vo + 0.12:.2f}),(t-{vo:.2f})/0.12,if(lt(t,{d - 0.12:.2f}),1,({d:.2f}-t)/0.12)))"
+    vf = (f"drawtext=fontfile={FONT}:text='{tx}':fontsize=170:fontcolor=white:borderw=10:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-170:alpha='{fade}',"
+          f"drawtext=fontfile={FONT}:text='{sub}':fontsize=48:fontcolor=0xffe066:borderw=6:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-40:alpha='{fade}',format=yuv420p")
+    au = (f"[1:a]atrim={vs:.3f}:{vs + vl:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={vl - 0.06:.3f}:d=0.06,adelay={int(vo * 1000)}|{int(vo * 1000)},apad,atrim=0:{d:.3f},aformat=channel_layouts=stereo[v];"
+          f"[2:a]volume=0.22,afade=t=out:st=0.5:d=0.3,apad,atrim=0:{d:.3f},aformat=channel_layouts=stereo[w];[v][w]amix=inputs=2:normalize=0[au]")
+    o = f'{OUT}s{i:02d}_ueb2.mp4'
     if os.path.exists(o): return o, d
-    run(['ffmpeg', '-y', '-v', 'error', '-i', clip, '-i', SFX + 'uebergang_swoosh.mp3', '-i', SFX + 'voegel.mp3', '-filter_complex', f'[0:v]{vf}[vv];' + au, '-map', '[vv]', '-map', '[au]', '-t', str(d), *ENC, o]); return o, d
+    run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', clip, '-i', ANS_MP3, '-i', SFX + 'swoosh_kurz.mp3', '-filter_complex', f'[0:v]trim=0:{d:.3f},setpts=PTS-STARTPTS,{vf}[vv];' + au, '-map', '[vv]', '-map', '[au]', '-t', f'{d:.3f}', *ENC, o]); return o, d
 if __name__ == '__main__':
     bis = int(sys.argv[1]) if len(sys.argv) > 1 else 17; teile = []; t = 0; kap = []
     for n in range(1, bis + 1):
-        if n in UEB: o, d = uebergang(*UEB[n], len(teile)); teile.append(o); kap.append((t, UEB[n][1].title())); t += d
+        if n in UEB: o, d = uebergang(*UEB[n], len(teile), str(n) if n < 16 else ('date' if n == 16 else 'frage')); teile.append(o); kap.append((t, UEB[n][1].title())); t += d
         elif n == 1: kap.append((0, 'Tag 1'))
         o, d = segment(n, len(teile)); teile.append(o); t += d; print(f'F{n}: {d:.1f} s', flush=True)
     open(OUT + 'liste.txt', 'w').write(''.join(f"file '{x}'\n" for x in teile))

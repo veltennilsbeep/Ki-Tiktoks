@@ -183,10 +183,10 @@
    "DATE-VORBEREITUNG"
   ],
   "slot": "2026-12-16 10:00",
-  "metricool_id": 465870540,
+  "metricool_id": 466260801,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
-  "video": "videos/2026-12-16-14tage-daniel-folge13.mp4",
+  "video": "videos/2026-12-16-14tage-daniel-folge13-v2.mp4",
   "musikabstand_db": 15.4
  },
  {
@@ -228,9 +228,9 @@
   ],
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "slot": "2026-12-17 18:00",
-  "metricool_id": 465918742,
+  "metricool_id": 466232739,
   "status": "eingeplant",
-  "video": "videos/2026-12-17-14tage-daniel-folge16.mp4",
+  "video": "videos/2026-12-17-14tage-daniel-folge16-v2.mp4",
   "musikabstand_db": 14.8
  },
  {
