@@ -53,13 +53,13 @@ for n in range(N):
     im.convert('RGB').save(FR + 'p_%05d.png' % n)
 # Ton: Stimme (unverändert), Swoosh beim Reinfliegen, Pop, Musik leise drunter (≥ 10 dB unter der Stimme)
 SFX = P + '/sfx/'; MUS = '/home/claude/ki-tiktoks/formate/14-tage/musik/animal_crossing_6am.mp3'
-# Nils 14.12.: kein Swoosh; Karte = kurzer, weicher Pop-up-Ton, jeder Text = Plopp
-POPS = [0.2, 1.6, 3.1, 3.5]
-fc = (f"[1:a]adelay=150|150,loudnorm=I=-15:TP=-1.5,apad[v];[2:a]volume=0.55,adelay=380|380,apad[w];"
-      + "".join(f"[{3 + k}:a]atrim=0:0.35,volume=0.32,adelay={int(t * 1000)}|{int(t * 1000)},apad[p{k}];" for k, t in enumerate(POPS))
-      + f"[{3 + len(POPS)}:a]atrim=30:{30 + DUR},asetpts=PTS-STARTPTS,loudnorm=I=-29,afade=t=in:d=0.2,afade=t=out:st={DUR - 0.3}:d=0.3[m];"
-      + "[v][w]" + "".join(f"[p{k}]" for k in range(len(POPS))) + f"[m]amix=inputs={3 + len(POPS)}:normalize=0,atrim=0:{DUR},afade=t=out:st={DUR - 0.2}:d=0.2,aresample=48000[a]")
-subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', str(FPS), '-i', FR + 'p_%05d.png', '-i', VO, '-i', SFX + 'popup_karte.mp3', *sum([['-i', SFX + 'pop_klick.mp3'] for _ in POPS], []), '-i', MUS,
+# Nils 14.12.: kein Swoosh, kein eigener Karten-Ton – Karte und jeder Text bekommen denselben Plopp
+POPS = [0.2, 0.5, 1.6, 3.1, 3.5]
+fc = (f"[1:a]adelay=150|150,loudnorm=I=-15:TP=-1.5,apad[v];"
+      + "".join(f"[{2 + k}:a]atrim=0:0.35,volume=0.32,adelay={int(t * 1000)}|{int(t * 1000)},apad[p{k}];" for k, t in enumerate(POPS))
+      + f"[{2 + len(POPS)}:a]atrim=30:{30 + DUR},asetpts=PTS-STARTPTS,loudnorm=I=-29,afade=t=in:d=0.2,afade=t=out:st={DUR - 0.3}:d=0.3[m];"
+      + "[v]" + "".join(f"[p{k}]" for k in range(len(POPS))) + f"[m]amix=inputs={2 + len(POPS)}:normalize=0,atrim=0:{DUR},afade=t=out:st={DUR - 0.2}:d=0.2,aresample=48000[a]")
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', str(FPS), '-i', FR + 'p_%05d.png', '-i', VO, *sum([['-i', SFX + 'pop_klick.mp3'] for _ in POPS], []), '-i', MUS,
   '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-t', str(DUR), '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
   '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '15', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '60', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
   '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', OUT + 'promo.mp4'], check=True)
