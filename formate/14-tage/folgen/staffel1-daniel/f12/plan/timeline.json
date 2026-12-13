@@ -1,0 +1,1102 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.035,
+"end": 0.839,
+"words": [
+{
+"w": "Das",
+"start": 0.035,
+"end": 0.218
+},
+{
+"w": "ist",
+"start": 0.218,
+"end": 0.39
+},
+{
+"w": "Daniel.",
+"start": 0.39,
+"end": 0.839
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.98,
+"end": 4.071,
+"words": [
+{
+"w": "Er",
+"start": 0.98,
+"end": 1.219
+},
+{
+"w": "stinkt,",
+"start": 1.219,
+"end": 1.662
+},
+{
+"w": "er",
+"start": 1.662,
+"end": 1.845
+},
+{
+"w": "hat",
+"start": 1.845,
+"end": 2.084
+},
+{
+"w": "Fliegen,",
+"start": 2.084,
+"end": 2.73
+},
+{
+"w": "und",
+"start": 2.73,
+"end": 2.987
+},
+{
+"w": "er",
+"start": 2.987,
+"end": 3.189
+},
+{
+"w": "hat",
+"start": 3.189,
+"end": 3.373
+},
+{
+"w": "ein",
+"start": 3.373,
+"end": 3.557
+},
+{
+"w": "Problem:",
+"start": 3.557,
+"end": 4.071
+}
+]
+},
+{
+"text": "In drei Tagen kommt seine Discord-Freundin Lea.",
+"start": 4.126,
+"end": 6.458,
+"words": [
+{
+"w": "In",
+"start": 4.126,
+"end": 4.301
+},
+{
+"w": "drei",
+"start": 4.301,
+"end": 4.546
+},
+{
+"w": "Tagen",
+"start": 4.546,
+"end": 4.889
+},
+{
+"w": "kommt",
+"start": 4.889,
+"end": 5.078
+},
+{
+"w": "seine",
+"start": 5.078,
+"end": 5.402
+},
+{
+"w": "Discord-Freundin",
+"start": 5.402,
+"end": 6.161
+},
+{
+"w": "Lea.",
+"start": 6.161,
+"end": 6.458
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.555,
+"end": 8.143,
+"words": [
+{
+"w": "Sie",
+"start": 6.555,
+"end": 6.704
+},
+{
+"w": "weiß",
+"start": 6.704,
+"end": 6.924
+},
+{
+"w": "nicht,",
+"start": 6.924,
+"end": 7.097
+},
+{
+"w": "wie",
+"start": 7.097,
+"end": 7.239
+},
+{
+"w": "er",
+"start": 7.239,
+"end": 7.382
+},
+{
+"w": "wirklich",
+"start": 7.382,
+"end": 7.757
+},
+{
+"w": "aussieht.",
+"start": 7.757,
+"end": 8.143
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.198,
+"end": 9.557,
+"words": [
+{
+"w": "Und",
+"start": 8.198,
+"end": 8.416
+},
+{
+"w": "ihr",
+"start": 8.416,
+"end": 8.715
+},
+{
+"w": "müsst",
+"start": 8.715,
+"end": 8.921
+},
+{
+"w": "ihm",
+"start": 8.921,
+"end": 9.108
+},
+{
+"w": "helfen.",
+"start": 9.108,
+"end": 9.557
+}
+]
+},
+{
+"text": "Inzwischen sitzt das Outfit, und Daniel ist schlank und stark.",
+"start": 9.659,
+"end": 12.918,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.659,
+"end": 10.264
+},
+{
+"w": "sitzt",
+"start": 10.264,
+"end": 10.491
+},
+{
+"w": "das",
+"start": 10.491,
+"end": 10.719
+},
+{
+"w": "Outfit,",
+"start": 10.719,
+"end": 11.248
+},
+{
+"w": "und",
+"start": 11.248,
+"end": 11.438
+},
+{
+"w": "Daniel",
+"start": 11.438,
+"end": 11.856
+},
+{
+"w": "ist",
+"start": 11.856,
+"end": 12.084
+},
+{
+"w": "schlank",
+"start": 12.084,
+"end": 12.385
+},
+{
+"w": "und",
+"start": 12.385,
+"end": 12.576
+},
+{
+"w": "stark.",
+"start": 12.576,
+"end": 12.918
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 12.948,
+"end": 13.954,
+"words": [
+{
+"w": "Ihr",
+"start": 12.948,
+"end": 13.141
+},
+{
+"w": "habt",
+"start": 13.141,
+"end": 13.334
+},
+{
+"w": "kommentiert:",
+"start": 13.334,
+"end": 13.954
+}
+]
+},
+{
+"text": "Schlaf.",
+"start": 14.009,
+"end": 14.569,
+"words": [
+{
+"w": "Schlaf.",
+"start": 14.009,
+"end": 14.569
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 14.625,
+"end": 15.256,
+"words": [
+{
+"w": "Also",
+"start": 14.625,
+"end": 14.977
+},
+{
+"w": "gut.",
+"start": 14.977,
+"end": 15.256
+}
+]
+},
+{
+"text": "Sein Schlaf hat folgende Probleme:",
+"start": 15.358,
+"end": 16.89,
+"words": [
+{
+"w": "Sein",
+"start": 15.358,
+"end": 15.542
+},
+{
+"w": "Schlaf",
+"start": 15.542,
+"end": 15.776
+},
+{
+"w": "hat",
+"start": 15.776,
+"end": 15.972
+},
+{
+"w": "folgende",
+"start": 15.972,
+"end": 16.413
+},
+{
+"w": "Probleme:",
+"start": 16.413,
+"end": 16.89
+}
+]
+},
+{
+"text": "Er geht um vier Uhr morgens ins Bett.",
+"start": 16.98,
+"end": 18.71,
+"words": [
+{
+"w": "Er",
+"start": 16.98,
+"end": 17.149
+},
+{
+"w": "geht",
+"start": 17.149,
+"end": 17.318
+},
+{
+"w": "um",
+"start": 17.318,
+"end": 17.523
+},
+{
+"w": "vier",
+"start": 17.523,
+"end": 17.728
+},
+{
+"w": "Uhr",
+"start": 17.728,
+"end": 17.915
+},
+{
+"w": "morgens",
+"start": 17.915,
+"end": 18.271
+},
+{
+"w": "ins",
+"start": 18.271,
+"end": 18.44
+},
+{
+"w": "Bett.",
+"start": 18.44,
+"end": 18.71
+}
+]
+},
+{
+"text": "Seine Augenringe sind so dunkel, dass man sie für eine Sonnenbrille hält.",
+"start": 18.75,
+"end": 21.887,
+"words": [
+{
+"w": "Seine",
+"start": 18.75,
+"end": 19.027
+},
+{
+"w": "Augenringe",
+"start": 19.027,
+"end": 19.567
+},
+{
+"w": "sind",
+"start": 19.567,
+"end": 19.771
+},
+{
+"w": "so",
+"start": 19.771,
+"end": 19.957
+},
+{
+"w": "dunkel,",
+"start": 19.957,
+"end": 20.279
+},
+{
+"w": "dass",
+"start": 20.279,
+"end": 20.44
+},
+{
+"w": "man",
+"start": 20.44,
+"end": 20.57
+},
+{
+"w": "sie",
+"start": 20.57,
+"end": 20.701
+},
+{
+"w": "für",
+"start": 20.701,
+"end": 20.837
+},
+{
+"w": "eine",
+"start": 20.837,
+"end": 21.073
+},
+{
+"w": "Sonnenbrille",
+"start": 21.073,
+"end": 21.705
+},
+{
+"w": "hält.",
+"start": 21.705,
+"end": 21.887
+}
+]
+},
+{
+"text": "Und meistens schläft er im Gaming-Stuhl.",
+"start": 21.91,
+"end": 23.857,
+"words": [
+{
+"w": "Und",
+"start": 21.91,
+"end": 22.121
+},
+{
+"w": "meistens",
+"start": 22.121,
+"end": 22.601
+},
+{
+"w": "schläft",
+"start": 22.601,
+"end": 22.861
+},
+{
+"w": "er",
+"start": 22.861,
+"end": 23.006
+},
+{
+"w": "im",
+"start": 23.006,
+"end": 23.19
+},
+{
+"w": "Gaming-Stuhl.",
+"start": 23.19,
+"end": 23.857
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 23.912,
+"end": 25.026,
+"words": [
+{
+"w": "Verbesserung",
+"start": 23.912,
+"end": 24.491
+},
+{
+"w": "Nummer",
+"start": 24.491,
+"end": 24.761
+},
+{
+"w": "eins:",
+"start": 24.761,
+"end": 25.026
+}
+]
+},
+{
+"text": "Gaming-Entzug.",
+"start": 25.153,
+"end": 25.965,
+"words": [
+{
+"w": "Gaming-Entzug.",
+"start": 25.153,
+"end": 25.965
+}
+]
+},
+{
+"text": "Um zehn Uhr abends zieht Mama den Stecker.",
+"start": 26.02,
+"end": 28.08,
+"words": [
+{
+"w": "Um",
+"start": 26.02,
+"end": 26.217
+},
+{
+"w": "zehn",
+"start": 26.217,
+"end": 26.385
+},
+{
+"w": "Uhr",
+"start": 26.385,
+"end": 26.589
+},
+{
+"w": "abends",
+"start": 26.589,
+"end": 26.999
+},
+{
+"w": "zieht",
+"start": 26.999,
+"end": 27.204
+},
+{
+"w": "Mama",
+"start": 27.204,
+"end": 27.502
+},
+{
+"w": "den",
+"start": 27.502,
+"end": 27.707
+},
+{
+"w": "Stecker.",
+"start": 27.707,
+"end": 28.08
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 28.135,
+"end": 29.288,
+"words": [
+{
+"w": "Verbesserung",
+"start": 28.135,
+"end": 28.712
+},
+{
+"w": "Nummer",
+"start": 28.712,
+"end": 28.987
+},
+{
+"w": "zwei:",
+"start": 28.987,
+"end": 29.288
+}
+]
+},
+{
+"text": "Ein richtiges Bett.",
+"start": 29.318,
+"end": 30.338,
+"words": [
+{
+"w": "Ein",
+"start": 29.318,
+"end": 29.519
+},
+{
+"w": "richtiges",
+"start": 29.519,
+"end": 30.085
+},
+{
+"w": "Bett.",
+"start": 30.085,
+"end": 30.338
+}
+]
+},
+{
+"text": "Frische Bettwäsche, ohne Kakerlake.",
+"start": 30.46,
+"end": 32.249,
+"words": [
+{
+"w": "Frische",
+"start": 30.46,
+"end": 30.799
+},
+{
+"w": "Bettwäsche,",
+"start": 30.799,
+"end": 31.335
+},
+{
+"w": "ohne",
+"start": 31.335,
+"end": 31.605
+},
+{
+"w": "Kakerlake.",
+"start": 31.605,
+"end": 32.249
+}
+]
+},
+{
+"text": "Die Kakerlake zieht beleidigt aus.",
+"start": 32.305,
+"end": 34.127,
+"words": [
+{
+"w": "Die",
+"start": 32.305,
+"end": 32.447
+},
+{
+"w": "Kakerlake",
+"start": 32.447,
+"end": 33.126
+},
+{
+"w": "zieht",
+"start": 33.126,
+"end": 33.328
+},
+{
+"w": "beleidigt",
+"start": 33.328,
+"end": 33.861
+},
+{
+"w": "aus.",
+"start": 33.861,
+"end": 34.127
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 34.183,
+"end": 35.317,
+"words": [
+{
+"w": "Verbesserung",
+"start": 34.183,
+"end": 34.749
+},
+{
+"w": "Nummer",
+"start": 34.749,
+"end": 35.022
+},
+{
+"w": "drei:",
+"start": 35.022,
+"end": 35.317
+}
+]
+},
+{
+"text": "Acht Stunden Schlaf.",
+"start": 35.347,
+"end": 36.435,
+"words": [
+{
+"w": "Acht",
+"start": 35.347,
+"end": 35.638
+},
+{
+"w": "Stunden",
+"start": 35.638,
+"end": 36.076
+},
+{
+"w": "Schlaf.",
+"start": 36.076,
+"end": 36.435
+}
+]
+},
+{
+"text": "Er schnarcht wie ein Laubbläser.",
+"start": 36.5,
+"end": 38.047,
+"words": [
+{
+"w": "Er",
+"start": 36.5,
+"end": 36.719
+},
+{
+"w": "schnarcht",
+"start": 36.719,
+"end": 37.03
+},
+{
+"w": "wie",
+"start": 37.03,
+"end": 37.194
+},
+{
+"w": "ein",
+"start": 37.194,
+"end": 37.377
+},
+{
+"w": "Laubbläser.",
+"start": 37.377,
+"end": 38.047
+}
+]
+},
+{
+"text": "Am nächsten Morgen sind die Augenringe weg.",
+"start": 38.103,
+"end": 39.869,
+"words": [
+{
+"w": "Am",
+"start": 38.103,
+"end": 38.244
+},
+{
+"w": "nächsten",
+"start": 38.244,
+"end": 38.558
+},
+{
+"w": "Morgen",
+"start": 38.558,
+"end": 38.854
+},
+{
+"w": "sind",
+"start": 38.854,
+"end": 39.001
+},
+{
+"w": "die",
+"start": 39.001,
+"end": 39.13
+},
+{
+"w": "Augenringe",
+"start": 39.13,
+"end": 39.702
+},
+{
+"w": "weg.",
+"start": 39.702,
+"end": 39.869
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 40.067,
+"end": 40.773,
+"words": [
+{
+"w": "Das",
+"start": 40.067,
+"end": 40.249
+},
+{
+"w": "Ergebnis:",
+"start": 40.249,
+"end": 40.773
+}
+]
+},
+{
+"text": "Wach, frisch, und er hat Farbe im Gesicht.",
+"start": 40.85,
+"end": 43.201,
+"words": [
+{
+"w": "Wach,",
+"start": 40.85,
+"end": 41.223
+},
+{
+"w": "frisch,",
+"start": 41.223,
+"end": 41.54
+},
+{
+"w": "und",
+"start": 41.54,
+"end": 41.808
+},
+{
+"w": "er",
+"start": 41.808,
+"end": 42.001
+},
+{
+"w": "hat",
+"start": 42.001,
+"end": 42.194
+},
+{
+"w": "Farbe",
+"start": 42.194,
+"end": 42.579
+},
+{
+"w": "im",
+"start": 42.579,
+"end": 42.753
+},
+{
+"w": "Gesicht.",
+"start": 42.753,
+"end": 43.201
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 43.257,
+"end": 43.798,
+"words": [
+{
+"w": "Aber",
+"start": 43.257,
+"end": 43.581
+},
+{
+"w": "dann:",
+"start": 43.581,
+"end": 43.798
+}
+]
+},
+{
+"text": "Ausgeschlafen fällt ihm ein:",
+"start": 43.854,
+"end": 45.206,
+"words": [
+{
+"w": "Ausgeschlafen",
+"start": 43.854,
+"end": 44.639
+},
+{
+"w": "fällt",
+"start": 44.639,
+"end": 44.81
+},
+{
+"w": "ihm",
+"start": 44.81,
+"end": 45.017
+},
+{
+"w": "ein:",
+"start": 45.017,
+"end": 45.206
+}
+]
+},
+{
+"text": "Lea kommt mit dem Zug, und er hat keinen Führerschein.",
+"start": 45.261,
+"end": 47.865,
+"words": [
+{
+"w": "Lea",
+"start": 45.261,
+"end": 45.537
+},
+{
+"w": "kommt",
+"start": 45.537,
+"end": 45.73
+},
+{
+"w": "mit",
+"start": 45.73,
+"end": 45.885
+},
+{
+"w": "dem",
+"start": 45.885,
+"end": 46.097
+},
+{
+"w": "Zug,",
+"start": 46.097,
+"end": 46.399
+},
+{
+"w": "und",
+"start": 46.399,
+"end": 46.573
+},
+{
+"w": "er",
+"start": 46.573,
+"end": 46.747
+},
+{
+"w": "hat",
+"start": 46.747,
+"end": 46.922
+},
+{
+"w": "keinen",
+"start": 46.922,
+"end": 47.233
+},
+{
+"w": "Führerschein.",
+"start": 47.233,
+"end": 47.865
+}
+]
+},
+{
+"text": "Stand nach Tag zwölf:",
+"start": 47.92,
+"end": 49.089,
+"words": [
+{
+"w": "Stand",
+"start": 47.92,
+"end": 48.209
+},
+{
+"w": "nach",
+"start": 48.209,
+"end": 48.447
+},
+{
+"w": "Tag",
+"start": 48.447,
+"end": 48.704
+},
+{
+"w": "zwölf:",
+"start": 48.704,
+"end": 49.089
+}
+]
+},
+{
+"text": "Daniel ist ausgeschlafen.",
+"start": 49.144,
+"end": 50.422,
+"words": [
+{
+"w": "Daniel",
+"start": 49.144,
+"end": 49.508
+},
+{
+"w": "ist",
+"start": 49.508,
+"end": 49.711
+},
+{
+"w": "ausgeschlafen.",
+"start": 49.711,
+"end": 50.422
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 50.5,
+"end": 51.495,
+"words": [
+{
+"w": "Der",
+"start": 50.5,
+"end": 50.766
+},
+{
+"w": "Rest",
+"start": 50.766,
+"end": 51.007
+},
+{
+"w": "noch",
+"start": 51.007,
+"end": 51.218
+},
+{
+"w": "nicht.",
+"start": 51.218,
+"end": 51.495
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 51.551,
+"end": 52.294,
+"words": [
+{
+"w": "Und",
+"start": 51.551,
+"end": 51.742
+},
+{
+"w": "jetzt",
+"start": 51.742,
+"end": 52.014
+},
+{
+"w": "ihr:",
+"start": 52.014,
+"end": 52.294
+}
+]
+},
+{
+"text": "Haltung oder Date-Vorbereitung?",
+"start": 52.35,
+"end": 54.14,
+"words": [
+{
+"w": "Haltung",
+"start": 52.35,
+"end": 52.831
+},
+{
+"w": "oder",
+"start": 52.831,
+"end": 53.158
+},
+{
+"w": "Date-Vorbereitung?",
+"start": 53.158,
+"end": 54.14
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 54.208,
+"end": 55.234,
+"words": [
+{
+"w": "Kommentiert",
+"start": 54.208,
+"end": 54.753
+},
+{
+"w": "ein",
+"start": 54.753,
+"end": 54.929
+},
+{
+"w": "Wort.",
+"start": 54.929,
+"end": 55.234
+}
+]
+}
+],
+"duration": 55.48
+}
