@@ -1,0 +1,1186 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.176,
+"end": 0.352
+},
+{
+"w": "Daniel.",
+"start": 0.352,
+"end": 0.815
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.942,
+"end": 3.919,
+"words": [
+{
+"w": "Er",
+"start": 0.942,
+"end": 1.159
+},
+{
+"w": "stinkt,",
+"start": 1.159,
+"end": 1.597
+},
+{
+"w": "er",
+"start": 1.597,
+"end": 1.777
+},
+{
+"w": "hat",
+"start": 1.777,
+"end": 1.975
+},
+{
+"w": "Fliegen,",
+"start": 1.975,
+"end": 2.559
+},
+{
+"w": "und",
+"start": 2.559,
+"end": 2.868
+},
+{
+"w": "er",
+"start": 2.868,
+"end": 3.066
+},
+{
+"w": "hat",
+"start": 3.066,
+"end": 3.246
+},
+{
+"w": "ein",
+"start": 3.246,
+"end": 3.426
+},
+{
+"w": "Problem:",
+"start": 3.426,
+"end": 3.919
+}
+]
+},
+{
+"text": "In vier Tagen kommt seine Discord-Freundin Lea.",
+"start": 3.985,
+"end": 6.245,
+"words": [
+{
+"w": "In",
+"start": 3.985,
+"end": 4.189
+},
+{
+"w": "vier",
+"start": 4.189,
+"end": 4.392
+},
+{
+"w": "Tagen",
+"start": 4.392,
+"end": 4.763
+},
+{
+"w": "kommt",
+"start": 4.763,
+"end": 4.948
+},
+{
+"w": "seine",
+"start": 4.948,
+"end": 5.227
+},
+{
+"w": "Discord-Freundin",
+"start": 5.227,
+"end": 6.005
+},
+{
+"w": "Lea.",
+"start": 6.005,
+"end": 6.245
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 6.405,
+"end": 7.973,
+"words": [
+{
+"w": "Sie",
+"start": 6.405,
+"end": 6.557
+},
+{
+"w": "weiß",
+"start": 6.557,
+"end": 6.775
+},
+{
+"w": "nicht,",
+"start": 6.775,
+"end": 6.947
+},
+{
+"w": "wie",
+"start": 6.947,
+"end": 7.105
+},
+{
+"w": "er",
+"start": 7.105,
+"end": 7.253
+},
+{
+"w": "wirklich",
+"start": 7.253,
+"end": 7.583
+},
+{
+"w": "aussieht.",
+"start": 7.583,
+"end": 7.973
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 8.092,
+"end": 9.325,
+"words": [
+{
+"w": "Und",
+"start": 8.092,
+"end": 8.272
+},
+{
+"w": "ihr",
+"start": 8.272,
+"end": 8.539
+},
+{
+"w": "müsst",
+"start": 8.539,
+"end": 8.735
+},
+{
+"w": "ihm",
+"start": 8.735,
+"end": 8.93
+},
+{
+"w": "helfen.",
+"start": 8.93,
+"end": 9.325
+}
+]
+},
+{
+"text": "Inzwischen sitzt das Outfit, der Bart ist weg, und Daniel hat Muskeln.",
+"start": 9.405,
+"end": 13.193,
+"words": [
+{
+"w": "Inzwischen",
+"start": 9.405,
+"end": 9.996
+},
+{
+"w": "sitzt",
+"start": 9.996,
+"end": 10.218
+},
+{
+"w": "das",
+"start": 10.218,
+"end": 10.439
+},
+{
+"w": "Outfit,",
+"start": 10.439,
+"end": 10.952
+},
+{
+"w": "der",
+"start": 10.952,
+"end": 11.137
+},
+{
+"w": "Bart",
+"start": 11.137,
+"end": 11.358
+},
+{
+"w": "ist",
+"start": 11.358,
+"end": 11.543
+},
+{
+"w": "weg,",
+"start": 11.543,
+"end": 11.873
+},
+{
+"w": "und",
+"start": 11.873,
+"end": 12.128
+},
+{
+"w": "Daniel",
+"start": 12.128,
+"end": 12.535
+},
+{
+"w": "hat",
+"start": 12.535,
+"end": 12.719
+},
+{
+"w": "Muskeln.",
+"start": 12.719,
+"end": 13.193
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 13.249,
+"end": 15.034,
+"words": [
+{
+"w": "Und",
+"start": 13.249,
+"end": 13.411
+},
+{
+"w": "jetzt",
+"start": 13.411,
+"end": 13.677
+},
+{
+"w": "das,",
+"start": 13.677,
+"end": 13.906
+},
+{
+"w": "was",
+"start": 13.906,
+"end": 14.079
+},
+{
+"w": "knapp",
+"start": 14.079,
+"end": 14.327
+},
+{
+"w": "verloren",
+"start": 14.327,
+"end": 14.828
+},
+{
+"w": "hat:",
+"start": 14.828,
+"end": 15.034
+}
+]
+},
+{
+"text": "Ernährung.",
+"start": 15.09,
+"end": 15.645,
+"words": [
+{
+"w": "Ernährung.",
+"start": 15.09,
+"end": 15.645
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 15.704,
+"end": 16.2,
+"words": [
+{
+"w": "Also",
+"start": 15.704,
+"end": 15.97
+},
+{
+"w": "gut.",
+"start": 15.97,
+"end": 16.2
+}
+]
+},
+{
+"text": "Seine Ernährung hat folgende Probleme:",
+"start": 16.455,
+"end": 18.2,
+"words": [
+{
+"w": "Seine",
+"start": 16.455,
+"end": 16.733
+},
+{
+"w": "Ernährung",
+"start": 16.733,
+"end": 17.173
+},
+{
+"w": "hat",
+"start": 17.173,
+"end": 17.32
+},
+{
+"w": "folgende",
+"start": 17.32,
+"end": 17.723
+},
+{
+"w": "Probleme:",
+"start": 17.723,
+"end": 18.2
+}
+]
+},
+{
+"text": "Zum Frühstück trinkt er drei Energydrinks.",
+"start": 18.265,
+"end": 20.403,
+"words": [
+{
+"w": "Zum",
+"start": 18.265,
+"end": 18.478
+},
+{
+"w": "Frühstück",
+"start": 18.478,
+"end": 18.914
+},
+{
+"w": "trinkt",
+"start": 18.914,
+"end": 19.132
+},
+{
+"w": "er",
+"start": 19.132,
+"end": 19.331
+},
+{
+"w": "drei",
+"start": 19.331,
+"end": 19.605
+},
+{
+"w": "Energydrinks.",
+"start": 19.605,
+"end": 20.403
+}
+]
+},
+{
+"text": "Gemüse kennt er nur aus Videospielen.",
+"start": 20.504,
+"end": 22.351,
+"words": [
+{
+"w": "Gemüse",
+"start": 20.504,
+"end": 21.012
+},
+{
+"w": "kennt",
+"start": 21.012,
+"end": 21.189
+},
+{
+"w": "er",
+"start": 21.189,
+"end": 21.31
+},
+{
+"w": "nur",
+"start": 21.31,
+"end": 21.487
+},
+{
+"w": "aus",
+"start": 21.487,
+"end": 21.645
+},
+{
+"w": "Videospielen.",
+"start": 21.645,
+"end": 22.351
+}
+]
+},
+{
+"text": "Und in seiner Schublade liegen mehr Chips als Socken.",
+"start": 22.585,
+"end": 25.066,
+"words": [
+{
+"w": "Und",
+"start": 22.585,
+"end": 22.81
+},
+{
+"w": "in",
+"start": 22.81,
+"end": 22.949
+},
+{
+"w": "seiner",
+"start": 22.949,
+"end": 23.23
+},
+{
+"w": "Schublade",
+"start": 23.23,
+"end": 23.755
+},
+{
+"w": "liegen",
+"start": 23.755,
+"end": 24.053
+},
+{
+"w": "mehr",
+"start": 24.053,
+"end": 24.263
+},
+{
+"w": "Chips",
+"start": 24.263,
+"end": 24.524
+},
+{
+"w": "als",
+"start": 24.524,
+"end": 24.716
+},
+{
+"w": "Socken.",
+"start": 24.716,
+"end": 25.066
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 25.195,
+"end": 26.258,
+"words": [
+{
+"w": "Verbesserung",
+"start": 25.195,
+"end": 25.743
+},
+{
+"w": "Nummer",
+"start": 25.743,
+"end": 26.002
+},
+{
+"w": "eins:",
+"start": 26.002,
+"end": 26.258
+}
+]
+},
+{
+"text": "Alle Energydrinks fliegen raus.",
+"start": 26.375,
+"end": 28.073,
+"words": [
+{
+"w": "Alle",
+"start": 26.375,
+"end": 26.68
+},
+{
+"w": "Energydrinks",
+"start": 26.68,
+"end": 27.428
+},
+{
+"w": "fliegen",
+"start": 27.428,
+"end": 27.802
+},
+{
+"w": "raus.",
+"start": 27.802,
+"end": 28.073
+}
+]
+},
+{
+"text": "Das Pfand reicht für ein neues Fahrrad.",
+"start": 28.135,
+"end": 29.806,
+"words": [
+{
+"w": "Das",
+"start": 28.135,
+"end": 28.348
+},
+{
+"w": "Pfand",
+"start": 28.348,
+"end": 28.634
+},
+{
+"w": "reicht",
+"start": 28.634,
+"end": 28.866
+},
+{
+"w": "für",
+"start": 28.866,
+"end": 29.007
+},
+{
+"w": "ein",
+"start": 29.007,
+"end": 29.166
+},
+{
+"w": "neues",
+"start": 29.166,
+"end": 29.379
+},
+{
+"w": "Fahrrad.",
+"start": 29.379,
+"end": 29.806
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 29.897,
+"end": 31.063,
+"words": [
+{
+"w": "Verbesserung",
+"start": 29.897,
+"end": 30.475
+},
+{
+"w": "Nummer",
+"start": 30.475,
+"end": 30.789
+},
+{
+"w": "zwei:",
+"start": 30.789,
+"end": 31.063
+}
+]
+},
+{
+"text": "Ab in die Küche.",
+"start": 31.093,
+"end": 31.893,
+"words": [
+{
+"w": "Ab",
+"start": 31.093,
+"end": 31.277
+},
+{
+"w": "in",
+"start": 31.277,
+"end": 31.412
+},
+{
+"w": "die",
+"start": 31.412,
+"end": 31.548
+},
+{
+"w": "Küche.",
+"start": 31.548,
+"end": 31.893
+}
+]
+},
+{
+"text": "Mama zeigt ihm, wie man Gemüse schneidet.",
+"start": 31.988,
+"end": 33.821,
+"words": [
+{
+"w": "Mama",
+"start": 31.988,
+"end": 32.304
+},
+{
+"w": "zeigt",
+"start": 32.304,
+"end": 32.517
+},
+{
+"w": "ihm,",
+"start": 32.517,
+"end": 32.681
+},
+{
+"w": "wie",
+"start": 32.681,
+"end": 32.813
+},
+{
+"w": "man",
+"start": 32.813,
+"end": 32.971
+},
+{
+"w": "Gemüse",
+"start": 32.971,
+"end": 33.406
+},
+{
+"w": "schneidet.",
+"start": 33.406,
+"end": 33.821
+}
+]
+},
+{
+"text": "Er hält die Gurke wie einen Controller.",
+"start": 33.877,
+"end": 35.553,
+"words": [
+{
+"w": "Er",
+"start": 33.877,
+"end": 34.026
+},
+{
+"w": "hält",
+"start": 34.026,
+"end": 34.157
+},
+{
+"w": "die",
+"start": 34.157,
+"end": 34.289
+},
+{
+"w": "Gurke",
+"start": 34.289,
+"end": 34.627
+},
+{
+"w": "wie",
+"start": 34.627,
+"end": 34.777
+},
+{
+"w": "einen",
+"start": 34.777,
+"end": 35.151
+},
+{
+"w": "Controller.",
+"start": 35.151,
+"end": 35.553
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 35.66,
+"end": 36.792,
+"words": [
+{
+"w": "Verbesserung",
+"start": 35.66,
+"end": 36.261
+},
+{
+"w": "Nummer",
+"start": 36.261,
+"end": 36.527
+},
+{
+"w": "drei:",
+"start": 36.527,
+"end": 36.792
+}
+]
+},
+{
+"text": "Wasser statt Cola.",
+"start": 36.822,
+"end": 37.882,
+"words": [
+{
+"w": "Wasser",
+"start": 36.822,
+"end": 37.275
+},
+{
+"w": "statt",
+"start": 37.275,
+"end": 37.473
+},
+{
+"w": "Cola.",
+"start": 37.473,
+"end": 37.882
+}
+]
+},
+{
+"text": "Jeden Tag zwei Liter.",
+"start": 37.938,
+"end": 39.245,
+"words": [
+{
+"w": "Jeden",
+"start": 37.938,
+"end": 38.328
+},
+{
+"w": "Tag",
+"start": 38.328,
+"end": 38.622
+},
+{
+"w": "zwei",
+"start": 38.622,
+"end": 38.842
+},
+{
+"w": "Liter.",
+"start": 38.842,
+"end": 39.245
+}
+]
+},
+{
+"text": "Und über Nacht passiert es:",
+"start": 39.343,
+"end": 40.72,
+"words": [
+{
+"w": "Und",
+"start": 39.343,
+"end": 39.558
+},
+{
+"w": "über",
+"start": 39.558,
+"end": 39.86
+},
+{
+"w": "Nacht",
+"start": 39.86,
+"end": 40.094
+},
+{
+"w": "passiert",
+"start": 40.094,
+"end": 40.531
+},
+{
+"w": "es:",
+"start": 40.531,
+"end": 40.72
+}
+]
+},
+{
+"text": "Der Bauch ist weg.",
+"start": 40.745,
+"end": 41.812,
+"words": [
+{
+"w": "Der",
+"start": 40.745,
+"end": 40.981
+},
+{
+"w": "Bauch",
+"start": 40.981,
+"end": 41.267
+},
+{
+"w": "ist",
+"start": 41.267,
+"end": 41.514
+},
+{
+"w": "weg.",
+"start": 41.514,
+"end": 41.812
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 41.914,
+"end": 42.643,
+"words": [
+{
+"w": "Das",
+"start": 41.914,
+"end": 42.073
+},
+{
+"w": "Ergebnis:",
+"start": 42.073,
+"end": 42.643
+}
+]
+},
+{
+"text": "Kein Doppelkinn, kein Bauch, nur noch Muskeln.",
+"start": 42.745,
+"end": 45.255,
+"words": [
+{
+"w": "Kein",
+"start": 42.745,
+"end": 42.986
+},
+{
+"w": "Doppelkinn,",
+"start": 42.986,
+"end": 43.71
+},
+{
+"w": "kein",
+"start": 43.71,
+"end": 43.946
+},
+{
+"w": "Bauch,",
+"start": 43.946,
+"end": 44.309
+},
+{
+"w": "nur",
+"start": 44.309,
+"end": 44.527
+},
+{
+"w": "noch",
+"start": 44.527,
+"end": 44.764
+},
+{
+"w": "Muskeln.",
+"start": 44.764,
+"end": 45.255
+}
+]
+},
+{
+"text": "Das Hemd sitzt zum ersten Mal richtig.",
+"start": 45.311,
+"end": 47.199,
+"words": [
+{
+"w": "Das",
+"start": 45.311,
+"end": 45.508
+},
+{
+"w": "Hemd",
+"start": 45.508,
+"end": 45.742
+},
+{
+"w": "sitzt",
+"start": 45.742,
+"end": 45.977
+},
+{
+"w": "zum",
+"start": 45.977,
+"end": 46.193
+},
+{
+"w": "ersten",
+"start": 46.193,
+"end": 46.551
+},
+{
+"w": "Mal",
+"start": 46.551,
+"end": 46.767
+},
+{
+"w": "richtig.",
+"start": 46.767,
+"end": 47.199
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 47.291,
+"end": 47.802,
+"words": [
+{
+"w": "Aber",
+"start": 47.291,
+"end": 47.561
+},
+{
+"w": "dann:",
+"start": 47.561,
+"end": 47.802
+}
+]
+},
+{
+"text": "Vom Chips-Entzug kann er nachts nicht schlafen.",
+"start": 47.857,
+"end": 49.924,
+"words": [
+{
+"w": "Vom",
+"start": 47.857,
+"end": 48.069
+},
+{
+"w": "Chips-Entzug",
+"start": 48.069,
+"end": 48.712
+},
+{
+"w": "kann",
+"start": 48.712,
+"end": 48.89
+},
+{
+"w": "er",
+"start": 48.89,
+"end": 49.067
+},
+{
+"w": "nachts",
+"start": 49.067,
+"end": 49.263
+},
+{
+"w": "nicht",
+"start": 49.263,
+"end": 49.478
+},
+{
+"w": "schlafen.",
+"start": 49.478,
+"end": 49.924
+}
+]
+},
+{
+"text": "Seine Augenringe werden immer dunkler.",
+"start": 49.98,
+"end": 51.699,
+"words": [
+{
+"w": "Seine",
+"start": 49.98,
+"end": 50.244
+},
+{
+"w": "Augenringe",
+"start": 50.244,
+"end": 50.79
+},
+{
+"w": "werden",
+"start": 50.79,
+"end": 51.1
+},
+{
+"w": "immer",
+"start": 51.1,
+"end": 51.336
+},
+{
+"w": "dunkler.",
+"start": 51.336,
+"end": 51.699
+}
+]
+},
+{
+"text": "Stand nach Tag elf:",
+"start": 51.755,
+"end": 52.934,
+"words": [
+{
+"w": "Stand",
+"start": 51.755,
+"end": 52.069
+},
+{
+"w": "nach",
+"start": 52.069,
+"end": 52.309
+},
+{
+"w": "Tag",
+"start": 52.309,
+"end": 52.605
+},
+{
+"w": "elf:",
+"start": 52.605,
+"end": 52.934
+}
+]
+},
+{
+"text": "Daniel ist fit.",
+"start": 52.989,
+"end": 54.022,
+"words": [
+{
+"w": "Daniel",
+"start": 52.989,
+"end": 53.459
+},
+{
+"w": "ist",
+"start": 53.459,
+"end": 53.699
+},
+{
+"w": "fit.",
+"start": 53.699,
+"end": 54.022
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 54.077,
+"end": 55.104,
+"words": [
+{
+"w": "Der",
+"start": 54.077,
+"end": 54.276
+},
+{
+"w": "Rest",
+"start": 54.276,
+"end": 54.594
+},
+{
+"w": "noch",
+"start": 54.594,
+"end": 54.834
+},
+{
+"w": "nicht.",
+"start": 54.834,
+"end": 55.104
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 55.125,
+"end": 55.893,
+"words": [
+{
+"w": "Und",
+"start": 55.125,
+"end": 55.332
+},
+{
+"w": "jetzt",
+"start": 55.332,
+"end": 55.615
+},
+{
+"w": "ihr:",
+"start": 55.615,
+"end": 55.893
+}
+]
+},
+{
+"text": "Führerschein oder Schlaf?",
+"start": 56.005,
+"end": 57.312,
+"words": [
+{
+"w": "Führerschein",
+"start": 56.005,
+"end": 56.672
+},
+{
+"w": "oder",
+"start": 56.672,
+"end": 56.996
+},
+{
+"w": "Schlaf?",
+"start": 56.996,
+"end": 57.312
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 57.367,
+"end": 58.341,
+"words": [
+{
+"w": "Kommentiert",
+"start": 57.367,
+"end": 57.885
+},
+{
+"w": "ein",
+"start": 57.885,
+"end": 58.057
+},
+{
+"w": "Wort.",
+"start": 58.057,
+"end": 58.341
+}
+]
+}
+],
+"duration": 58.59
+}

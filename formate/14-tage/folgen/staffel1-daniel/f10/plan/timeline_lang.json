@@ -1,0 +1,1125 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.8,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.133
+},
+{
+"w": "ist",
+"start": 0.16,
+"end": 0.293
+},
+{
+"w": "Daniel.",
+"start": 0.32,
+"end": 0.8
+}
+]
+},
+{
+"text": "Er stinkt, er hat Fliegen, und er hat ein Problem:",
+"start": 0.88,
+"end": 4.72,
+"words": [
+{
+"w": "Er",
+"start": 0.88,
+"end": 1.28
+},
+{
+"w": "stinkt,",
+"start": 1.44,
+"end": 2.16
+},
+{
+"w": "er",
+"start": 2.2,
+"end": 2.24
+},
+{
+"w": "hat",
+"start": 2.32,
+"end": 2.4
+},
+{
+"w": "Fliegen,",
+"start": 2.48,
+"end": 3.2
+},
+{
+"w": "und",
+"start": 3.32,
+"end": 3.44
+},
+{
+"w": "er",
+"start": 3.6,
+"end": 3.68
+},
+{
+"w": "hat",
+"start": 3.76,
+"end": 3.84
+},
+{
+"w": "ein",
+"start": 3.88,
+"end": 3.92
+},
+{
+"w": "Problem:",
+"start": 4.0,
+"end": 4.72
+}
+]
+},
+{
+"text": "In fünf Tagen kommt seine Discord-Freundin Lea.",
+"start": 4.96,
+"end": 7.44,
+"words": [
+{
+"w": "In",
+"start": 4.96,
+"end": 5.12
+},
+{
+"w": "fünf",
+"start": 5.16,
+"end": 5.36
+},
+{
+"w": "Tagen",
+"start": 5.44,
+"end": 5.76
+},
+{
+"w": "kommt",
+"start": 5.84,
+"end": 6.0
+},
+{
+"w": "seine",
+"start": 6.04,
+"end": 6.16
+},
+{
+"w": "Discord-Freundin",
+"start": 6.24,
+"end": 7.04
+},
+{
+"w": "Lea.",
+"start": 7.12,
+"end": 7.44
+}
+]
+},
+{
+"text": "Sie weiß nicht, wie er wirklich aussieht.",
+"start": 7.84,
+"end": 9.68,
+"words": [
+{
+"w": "Sie",
+"start": 7.84,
+"end": 8.0
+},
+{
+"w": "weiß",
+"start": 8.08,
+"end": 8.24
+},
+{
+"w": "nicht,",
+"start": 8.32,
+"end": 8.52
+},
+{
+"w": "wie",
+"start": 8.56,
+"end": 8.64
+},
+{
+"w": "er",
+"start": 8.72,
+"end": 8.8
+},
+{
+"w": "wirklich",
+"start": 8.853,
+"end": 9.12
+},
+{
+"w": "aussieht.",
+"start": 9.2,
+"end": 9.68
+}
+]
+},
+{
+"text": "Und ihr müsst ihm helfen.",
+"start": 10.0,
+"end": 11.36,
+"words": [
+{
+"w": "Und",
+"start": 10.0,
+"end": 10.16
+},
+{
+"w": "ihr",
+"start": 10.24,
+"end": 10.48
+},
+{
+"w": "müsst",
+"start": 10.64,
+"end": 10.8
+},
+{
+"w": "ihm",
+"start": 10.84,
+"end": 10.96
+},
+{
+"w": "helfen.",
+"start": 11.04,
+"end": 11.36
+}
+]
+},
+{
+"text": "Inzwischen sitzt das Outfit, und Bart und Rückenhaare sind weg.",
+"start": 12.08,
+"end": 15.72,
+"words": [
+{
+"w": "Inzwischen",
+"start": 12.08,
+"end": 12.56
+},
+{
+"w": "sitzt",
+"start": 12.6,
+"end": 12.853
+},
+{
+"w": "das",
+"start": 12.907,
+"end": 12.96
+},
+{
+"w": "Outfit,",
+"start": 13.04,
+"end": 13.68
+},
+{
+"w": "und",
+"start": 13.76,
+"end": 13.84
+},
+{
+"w": "Bart",
+"start": 13.92,
+"end": 14.24
+},
+{
+"w": "und",
+"start": 14.32,
+"end": 14.4
+},
+{
+"w": "Rückenhaare",
+"start": 14.48,
+"end": 15.04
+},
+{
+"w": "sind",
+"start": 15.08,
+"end": 15.2
+},
+{
+"w": "weg.",
+"start": 15.28,
+"end": 15.72
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 15.92,
+"end": 16.88,
+"words": [
+{
+"w": "Ihr",
+"start": 15.92,
+"end": 16.04
+},
+{
+"w": "habt",
+"start": 16.08,
+"end": 16.24
+},
+{
+"w": "kommentiert:",
+"start": 16.32,
+"end": 16.88
+}
+]
+},
+{
+"text": "Training.",
+"start": 17.12,
+"end": 17.8,
+"words": [
+{
+"w": "Training.",
+"start": 17.12,
+"end": 17.8
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 18.0,
+"end": 18.56,
+"words": [
+{
+"w": "Also",
+"start": 18.0,
+"end": 18.24
+},
+{
+"w": "gut.",
+"start": 18.28,
+"end": 18.56
+}
+]
+},
+{
+"text": "Seine Fitness hat folgende Probleme:",
+"start": 18.96,
+"end": 20.8,
+"words": [
+{
+"w": "Seine",
+"start": 18.96,
+"end": 19.2
+},
+{
+"w": "Fitness",
+"start": 19.4,
+"end": 19.6
+},
+{
+"w": "hat",
+"start": 19.72,
+"end": 19.84
+},
+{
+"w": "folgende",
+"start": 19.92,
+"end": 20.24
+},
+{
+"w": "Probleme:",
+"start": 20.32,
+"end": 20.8
+}
+]
+},
+{
+"text": "Nach einer Liegestütze braucht er eine Pause.",
+"start": 21.2,
+"end": 23.56,
+"words": [
+{
+"w": "Nach",
+"start": 21.2,
+"end": 21.36
+},
+{
+"w": "einer",
+"start": 21.4,
+"end": 21.6
+},
+{
+"w": "Liegestütze",
+"start": 21.68,
+"end": 22.32
+},
+{
+"w": "braucht",
+"start": 22.4,
+"end": 22.64
+},
+{
+"w": "er",
+"start": 22.68,
+"end": 22.72
+},
+{
+"w": "eine",
+"start": 22.773,
+"end": 22.88
+},
+{
+"w": "Pause.",
+"start": 22.96,
+"end": 23.56
+}
+]
+},
+{
+"text": "Die Treppe zu seinem Zimmer schafft er nur mit Zwischenstopp.",
+"start": 23.76,
+"end": 26.76,
+"words": [
+{
+"w": "Die",
+"start": 23.76,
+"end": 23.92
+},
+{
+"w": "Treppe",
+"start": 23.96,
+"end": 24.24
+},
+{
+"w": "zu",
+"start": 24.32,
+"end": 24.4
+},
+{
+"w": "seinem",
+"start": 24.48,
+"end": 24.64
+},
+{
+"w": "Zimmer",
+"start": 24.72,
+"end": 25.04
+},
+{
+"w": "schafft",
+"start": 25.12,
+"end": 25.36
+},
+{
+"w": "er",
+"start": 25.44,
+"end": 25.52
+},
+{
+"w": "nur",
+"start": 25.6,
+"end": 25.76
+},
+{
+"w": "mit",
+"start": 25.84,
+"end": 25.92
+},
+{
+"w": "Zwischenstopp.",
+"start": 25.96,
+"end": 26.76
+}
+]
+},
+{
+"text": "Und seine Arme sind dünner als sein Ladekabel.",
+"start": 26.96,
+"end": 29.84,
+"words": [
+{
+"w": "Und",
+"start": 26.96,
+"end": 27.2
+},
+{
+"w": "seine",
+"start": 27.44,
+"end": 27.6
+},
+{
+"w": "Arme",
+"start": 27.76,
+"end": 28.0
+},
+{
+"w": "sind",
+"start": 28.08,
+"end": 28.32
+},
+{
+"w": "dünner",
+"start": 28.4,
+"end": 28.64
+},
+{
+"w": "als",
+"start": 28.72,
+"end": 28.88
+},
+{
+"w": "sein",
+"start": 28.96,
+"end": 29.04
+},
+{
+"w": "Ladekabel.",
+"start": 29.12,
+"end": 29.84
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 30.4,
+"end": 31.6,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.4,
+"end": 30.88
+},
+{
+"w": "Nummer",
+"start": 30.96,
+"end": 31.12
+},
+{
+"w": "eins:",
+"start": 31.2,
+"end": 31.6
+}
+]
+},
+{
+"text": "Ein Laufband.",
+"start": 31.92,
+"end": 32.8,
+"words": [
+{
+"w": "Ein",
+"start": 31.92,
+"end": 32.0
+},
+{
+"w": "Laufband.",
+"start": 32.08,
+"end": 32.8
+}
+]
+},
+{
+"text": "Er stellt es direkt vor den PC.",
+"start": 32.96,
+"end": 34.72,
+"words": [
+{
+"w": "Er",
+"start": 32.96,
+"end": 33.04
+},
+{
+"w": "stellt",
+"start": 33.12,
+"end": 33.36
+},
+{
+"w": "es",
+"start": 33.44,
+"end": 33.52
+},
+{
+"w": "direkt",
+"start": 33.64,
+"end": 33.92
+},
+{
+"w": "vor",
+"start": 33.96,
+"end": 34.0
+},
+{
+"w": "den",
+"start": 34.08,
+"end": 34.16
+},
+{
+"w": "PC.",
+"start": 34.24,
+"end": 34.72
+}
+]
+},
+{
+"text": "Er läuft, und moderiert dabei weiter seinen Discord.",
+"start": 35.04,
+"end": 37.92,
+"words": [
+{
+"w": "Er",
+"start": 35.04,
+"end": 35.2
+},
+{
+"w": "läuft,",
+"start": 35.4,
+"end": 35.76
+},
+{
+"w": "und",
+"start": 35.84,
+"end": 35.92
+},
+{
+"w": "moderiert",
+"start": 36.0,
+"end": 36.4
+},
+{
+"w": "dabei",
+"start": 36.507,
+"end": 36.72
+},
+{
+"w": "weiter",
+"start": 36.8,
+"end": 37.04
+},
+{
+"w": "seinen",
+"start": 37.12,
+"end": 37.28
+},
+{
+"w": "Discord.",
+"start": 37.36,
+"end": 37.92
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 38.4,
+"end": 39.6,
+"words": [
+{
+"w": "Verbesserung",
+"start": 38.4,
+"end": 38.88
+},
+{
+"w": "Nummer",
+"start": 38.96,
+"end": 39.12
+},
+{
+"w": "zwei:",
+"start": 39.28,
+"end": 39.6
+}
+]
+},
+{
+"text": "Hanteln.",
+"start": 39.92,
+"end": 40.48,
+"words": [
+{
+"w": "Hanteln.",
+"start": 39.92,
+"end": 40.48
+}
+]
+},
+{
+"text": "Bei jeder Wiederholung levelt er auf.",
+"start": 40.72,
+"end": 42.96,
+"words": [
+{
+"w": "Bei",
+"start": 40.72,
+"end": 40.88
+},
+{
+"w": "jeder",
+"start": 40.96,
+"end": 41.2
+},
+{
+"w": "Wiederholung",
+"start": 41.24,
+"end": 41.84
+},
+{
+"w": "levelt",
+"start": 41.92,
+"end": 42.2
+},
+{
+"w": "er",
+"start": 42.24,
+"end": 42.32
+},
+{
+"w": "auf.",
+"start": 42.4,
+"end": 42.96
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 43.2,
+"end": 44.4,
+"words": [
+{
+"w": "Verbesserung",
+"start": 43.2,
+"end": 43.76
+},
+{
+"w": "Nummer",
+"start": 43.84,
+"end": 44.0
+},
+{
+"w": "drei:",
+"start": 44.08,
+"end": 44.4
+}
+]
+},
+{
+"text": "Liegestütze.",
+"start": 44.72,
+"end": 45.44,
+"words": [
+{
+"w": "Liegestütze.",
+"start": 44.72,
+"end": 45.44
+}
+]
+},
+{
+"text": "Erst eine.",
+"start": 45.76,
+"end": 46.68,
+"words": [
+{
+"w": "Erst",
+"start": 45.76,
+"end": 46.08
+},
+{
+"w": "eine.",
+"start": 46.16,
+"end": 46.68
+}
+]
+},
+{
+"text": "Dann zehn.",
+"start": 46.88,
+"end": 47.72,
+"words": [
+{
+"w": "Dann",
+"start": 46.88,
+"end": 47.04
+},
+{
+"w": "zehn.",
+"start": 47.2,
+"end": 47.72
+}
+]
+},
+{
+"text": "Dann fünfzig.",
+"start": 47.92,
+"end": 49.12,
+"words": [
+{
+"w": "Dann",
+"start": 47.92,
+"end": 48.16
+},
+{
+"w": "fünfzig.",
+"start": 48.4,
+"end": 49.12
+}
+]
+},
+{
+"text": "Und über Nacht passiert es:",
+"start": 49.28,
+"end": 50.92,
+"words": [
+{
+"w": "Und",
+"start": 49.28,
+"end": 49.44
+},
+{
+"w": "über",
+"start": 49.56,
+"end": 49.68
+},
+{
+"w": "Nacht",
+"start": 49.72,
+"end": 50.0
+},
+{
+"w": "passiert",
+"start": 50.08,
+"end": 50.48
+},
+{
+"w": "es:",
+"start": 50.6,
+"end": 50.92
+}
+]
+},
+{
+"text": "Daniel hat Muskeln.",
+"start": 51.12,
+"end": 52.76,
+"words": [
+{
+"w": "Daniel",
+"start": 51.12,
+"end": 51.6
+},
+{
+"w": "hat",
+"start": 51.76,
+"end": 51.92
+},
+{
+"w": "Muskeln.",
+"start": 52.0,
+"end": 52.76
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 52.96,
+"end": 53.76,
+"words": [
+{
+"w": "Das",
+"start": 52.96,
+"end": 53.12
+},
+{
+"w": "Ergebnis:",
+"start": 53.2,
+"end": 53.76
+}
+]
+},
+{
+"text": "Er öffnet ein Gurkenglas mit einer Hand.",
+"start": 54.08,
+"end": 56.32,
+"words": [
+{
+"w": "Er",
+"start": 54.08,
+"end": 54.16
+},
+{
+"w": "öffnet",
+"start": 54.24,
+"end": 54.56
+},
+{
+"w": "ein",
+"start": 54.64,
+"end": 54.72
+},
+{
+"w": "Gurkenglas",
+"start": 54.76,
+"end": 55.36
+},
+{
+"w": "mit",
+"start": 55.44,
+"end": 55.6
+},
+{
+"w": "einer",
+"start": 55.68,
+"end": 55.92
+},
+{
+"w": "Hand.",
+"start": 56.0,
+"end": 56.32
+}
+]
+},
+{
+"text": "Mama ist beeindruckt.",
+"start": 56.72,
+"end": 58.0,
+"words": [
+{
+"w": "Mama",
+"start": 56.72,
+"end": 57.04
+},
+{
+"w": "ist",
+"start": 57.12,
+"end": 57.28
+},
+{
+"w": "beeindruckt.",
+"start": 57.4,
+"end": 58.0
+}
+]
+},
+{
+"text": "Aber dann:",
+"start": 58.4,
+"end": 59.08,
+"words": [
+{
+"w": "Aber",
+"start": 58.4,
+"end": 58.56
+},
+{
+"w": "dann:",
+"start": 58.64,
+"end": 59.08
+}
+]
+},
+{
+"text": "Die Muskeln sind da.",
+"start": 59.28,
+"end": 60.52,
+"words": [
+{
+"w": "Die",
+"start": 59.28,
+"end": 59.36
+},
+{
+"w": "Muskeln",
+"start": 59.44,
+"end": 59.76
+},
+{
+"w": "sind",
+"start": 59.84,
+"end": 60.0
+},
+{
+"w": "da.",
+"start": 60.08,
+"end": 60.52
+}
+]
+},
+{
+"text": "Der Bauch leider auch noch.",
+"start": 60.72,
+"end": 62.4,
+"words": [
+{
+"w": "Der",
+"start": 60.72,
+"end": 60.88
+},
+{
+"w": "Bauch",
+"start": 60.96,
+"end": 61.28
+},
+{
+"w": "leider",
+"start": 61.36,
+"end": 61.6
+},
+{
+"w": "auch",
+"start": 61.68,
+"end": 61.84
+},
+{
+"w": "noch.",
+"start": 61.92,
+"end": 62.4
+}
+]
+},
+{
+"text": "Stand nach Tag zehn:",
+"start": 62.64,
+"end": 64.16,
+"words": [
+{
+"w": "Stand",
+"start": 62.64,
+"end": 62.96
+},
+{
+"w": "nach",
+"start": 63.013,
+"end": 63.12
+},
+{
+"w": "Tag",
+"start": 63.2,
+"end": 63.36
+},
+{
+"w": "zehn:",
+"start": 63.44,
+"end": 64.16
+}
+]
+},
+{
+"text": "Daniel ist stark.",
+"start": 64.36,
+"end": 65.48,
+"words": [
+{
+"w": "Daniel",
+"start": 64.36,
+"end": 64.56
+},
+{
+"w": "ist",
+"start": 64.68,
+"end": 64.8
+},
+{
+"w": "stark.",
+"start": 64.88,
+"end": 65.48
+}
+]
+},
+{
+"text": "Der Rest noch nicht.",
+"start": 65.68,
+"end": 67.12,
+"words": [
+{
+"w": "Der",
+"start": 65.68,
+"end": 65.76
+},
+{
+"w": "Rest",
+"start": 65.84,
+"end": 66.16
+},
+{
+"w": "noch",
+"start": 66.4,
+"end": 66.56
+},
+{
+"w": "nicht.",
+"start": 66.6,
+"end": 67.12
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 67.36,
+"end": 68.16,
+"words": [
+{
+"w": "Und",
+"start": 67.36,
+"end": 67.52
+},
+{
+"w": "jetzt",
+"start": 67.6,
+"end": 67.76
+},
+{
+"w": "ihr:",
+"start": 67.84,
+"end": 68.16
+}
+]
+},
+{
+"text": "Führerschein oder Schlaf?",
+"start": 68.56,
+"end": 70.16,
+"words": [
+{
+"w": "Führerschein",
+"start": 68.56,
+"end": 69.2
+},
+{
+"w": "oder",
+"start": 69.36,
+"end": 69.52
+},
+{
+"w": "Schlaf?",
+"start": 69.6,
+"end": 70.16
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 70.32,
+"end": 71.76,
+"words": [
+{
+"w": "Kommentiert",
+"start": 70.32,
+"end": 70.88
+},
+{
+"w": "ein",
+"start": 70.96,
+"end": 71.04
+},
+{
+"w": "Wort.",
+"start": 71.12,
+"end": 71.76
+}
+]
+}
+],
+"duration": 72.01
+}
