@@ -4,13 +4,25 @@
    "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",
    "format": "Notfall-Alarm (Frutiger Professor)",
    "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale)",
-   "dauer": "~78 s",
-   "was_neu": [],
+   "dauer": "59 s",
+   "was_neu": [
+    "Finale der Kaufhaus-Serie nach deinem freigegebenen Skript: Schaufenster → dunkles Erdgeschoss → Parfümerie → Personalgang → Seitengasse mit Polizei",
+    "Stimme Ben wieder wie Bus/Arztpraxis: jede Zeile mit Regie-Tags (panisch, außer Atem, flüsternd) – gemessen ~180–260 Hz statt flacher ~120 Hz im Kaufhaus T1",
+    "Neue Lauf-Animation für alle Figuren: Schritte passen zur Strecke (keine rutschenden Füße), Knie beugen sich, Arme gegengleich, weiche Drehungen, Atmen im Stand, Gesten beim Reden",
+    "Figuren mit Abstand vor der Kamera (kein Gesicht mehr, das das ganze Bild füllt)",
+    "Taschenlampe blendet sichtbar, Parfümflakons fallen, Ausweis „POLIZEI-SET · ab 6 Jahren“ fliegt lesbar in den Schnee",
+    "Auflösung mit Rückblende in Sepia („3 STUNDEN VORHER“): Roth steckt das Etui in die Tüte, Yilmaz sieht es, Kundenbon mit Bens Nummer; am Ende zeigt Yilmaz den Chat mit Regel 1–8",
+    "Ende nur ein Satz: „Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!“"
+   ],
    "pruefung": [],
    "slot": "10:00",
    "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
-   "upload": {},
+   "upload": {
+    "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
+    "youtube_titel": "Die Nachrichten kamen von der Putzfrau (Teil 3) #shorts",
+    "tiktok_titel": "Das Kaufhaus – Teil 3 (Finale)"
+   },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
    "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
   },
@@ -18,13 +30,23 @@
    "id": "2026-12-13-notfall-alarm-gondel-teil1",
    "format": "Notfall-Alarm (Frutiger Professor)",
    "titel": "Die Gondel – Teil 1: Die letzte Talfahrt",
-   "dauer": "~78 s",
-   "was_neu": [],
+   "dauer": "62 s",
+   "was_neu": [
+    "Neue Miniserie „Die Gondel“ nach deinem freigegebenen Skript: Bergstation in der Dämmerung → Skihütte → Skiraum",
+    "Komplett neue Welt: Bergstation mit fahrenden Umlaufgondeln (Türen öffnen sich, Seilscheibe dreht), Webcam „LIVE-BILD BERGSTATION“ (Spur für Teil 3), Gipfelring, Lichter im Tal, Schneefall; Skihütte mit flackerndem Kamin, Geweih, Bar, Stühle auf den Tischen; Skiraum mit Ski-Regalen, Schuhtrocknern, Helmen, grünem Notausgang",
+    "Stimme Ben mit Regie-Tags (wie Bus/Arztpraxis), neue Stimmen: „Toni“ = Hobbs (tief), Wirtin = Annika, Durchsage = Hannah",
+    "Neue Lauf-Animation, Figuren mit Abstand vor der Kamera, Nahaufnahme vom Ärmel ohne Skischul-Abzeichen, „Toni“ zieht im Skiraum die Brille hoch: fremdes Gesicht mit Narbe",
+    "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
+   ],
    "pruefung": [],
    "slot": "18:00",
    "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
-   "upload": {},
+   "upload": {
+    "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
+    "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 1"
+   },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1.mp4",
    "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
   }
