@@ -44,9 +44,15 @@
     "Neue Lauf-Animation, Figuren mit Abstand vor der Kamera, Nahaufnahme vom Ärmel ohne Skischul-Abzeichen, „Toni“ zieht im Skiraum die Brille hoch: fremdes Gesicht mit Narbe",
     "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
    ],
-   "pruefung": [],
+   "pruefung": [
+    "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k",
+    "59,8 MB, 61,8 s, Ende 0,3 s nach letztem Wort",
+    "Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand",
+    "Blackdetect 0; Helligkeits-Check jedes Bild (kein einfarbiges Bild mehr); Kontaktblätter 3× durchgesehen",
+    "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
+   ],
    "slot": "18:00",
-   "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
+   "status": "fertig",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
    "upload": {
     "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",

@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-13",
- "stand": "06:20 – Analyse",
+ "stand": "~08:30 – Chat: Notfall-Alarm Kaufhaus T3 + Gondel T1 fertig",
  "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
  "kanaele": [
   {
@@ -178,7 +178,7 @@
     "Kamerasprung bei ~52 s behoben"
    ],
    "slot": "10:00",
-   "status": "fertig – noch NICHT eingeplant",
+   "status": "fertig",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
    "upload": {
     "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
@@ -200,9 +200,16 @@
     "Neue Lauf-Animation, Figuren mit Abstand vor der Kamera, Nahaufnahme vom Ärmel ohne Skischul-Abzeichen, „Toni“ zieht im Skiraum die Brille hoch: fremdes Gesicht mit Narbe",
     "Ende nur ein Satz: „Vertraust du der Wirtin oder der Nachricht? …“"
    ],
-   "pruefung": [],
+   "pruefung": [
+    "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k",
+    "59,8 MB, 61,8 s, Ende 0,3 s nach letztem Wort",
+    "Stimme −16,5 / Musik −29,0 LUFS → 12,5 dB Abstand",
+    "Blackdetect 0; Helligkeits-Check jedes Bild (kein einfarbiges Bild mehr); Kontaktblätter 3× durchgesehen",
+    "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
+   ],
    "slot": "18:00",
-   "status": "in Produktion (Chat mit Nils, 13.12. nachts)",
+   "status": "fertig",
+   "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
    "upload": {
     "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
     "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
