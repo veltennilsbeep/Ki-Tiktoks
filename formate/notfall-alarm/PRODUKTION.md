@@ -32,7 +32,8 @@ Nils fand Sounds und vor allem die Musik von Folge 1 „richtig stark“. Genau 
 - **Eine feste Farbe pro Sprecher, keine Sonderfarben für Schlüsselwörter** (`<b>`/`<i>` im Skript erben die Sprecherfarbe). Ben (laut und Gedanken, nicht kursiv) **gelb `#ffd23f`**; Skilehrer/Toni **blau `#5fb4ff`**; Wirtin **rosa `#ff8fc8`**; Durchsage hellgrau; Kaufhaus: Weihnachtsmann rot `#ff6b5e`, Frau Roth lila `#c9a2ff`, Frau Yilmaz türkis `#5ee6d0`. Neue Figuren: eigene, gut unterscheidbare Farbe, innerhalb einer Serie nie wechseln.
 - Umsetzung: `werkzeuge/untertitel_stil.py` im make-Skript aufrufen (`stil(html, {sprecher: farbe})`) – setzt CSS, Schrift und verkleinert zu lange Wörter automatisch.
 - Zeiten aus den ElevenLabs-Wort-Zeitstempeln, am echten Stimmeinsatz nachjustiert, Wort 40 ms vor dem Laut.
-- Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte).
+- Position: **weiter unten** (Nils 13.12.) – top 1310 px, Wortmitte ~72 % Höhe; ab der Schlusskarte top 1440 unter die Karte.
+- Während Ben eine Nachricht vorliest, keine Untertitel (Text steht in der Karte). **Vorgelesen wird nur der Text, ohne „Regel 1“ davor** (Nils 13.12.).
 
 ## Ende
 **Seit 11.12. (Nils): nur noch EIN kurzer Satz** – „Vertraust du <X> oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil!“ (Ben, Stimmzeile `fin`, `who='me'`, Untertitel Wort für Wort). Kein Vorlesen der Optionen, kein extra Appell-Satz. Notification-Karte „UNBEKANNTE NUMMER · WEM VERTRAUST DU?“ mit A/B bleibt als Bild. Video endet 0,3 s nach dem letzten Wort.

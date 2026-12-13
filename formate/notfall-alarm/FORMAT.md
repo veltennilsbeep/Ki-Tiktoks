@@ -34,6 +34,8 @@
 13. **Kontrollgänge Bewegung + Kollision vor jedem Finale (Nils, 13.12.)** – natürliche Bewegungen ohne „erst langsam, dann plötzlich schnell“, nichts läuft durch Stände/Figuren, Ein- und Aussteigen logisch (Tür auf, Füße auf dem Boden). Ablauf + Werkzeug: PRODUKTION.md „KONTROLLGÄNGE“. Mehrere Durchgänge, bis zwei hintereinander sauber sind.
 14. **Untertitel (Nils, 13.12.):** Backrooms-Stil (Anton, Pop), normale Groß-/Kleinschreibung, eine feste Farbe pro Sprecher, keine Schlüsselwort-Farben. Ben gelb, Wirtin rosa, Skilehrer blau. Details PRODUKTION.md.
 15. **Finale immer in Höchstqualität** (ss=2, crf 15, siehe PRODUKTION.md „Ablauf Technik“).
+16. **Nachricht vorlesen ohne „Regel X“ (Nils, 13.12.):** Die Stimme liest nur den Regeltext (z. B. „Steig NICHT mit Toni in die Gondel. Das ist nicht Toni.“), nie „Regel 1:“ davor. Im Skript die VO-Zeilen `r1`, `r2` … ohne Nummer schreiben; die Karte im Bild zeigt „REGEL 1“ weiter.
+17. **Untertitel weiter unten (Nils, 13.12.):** top 1310 px (Wortmitte ~72 % Höhe), siehe `werkzeuge/untertitel_stil.py`.
 
 ## Aufbau (Folge 1 als Muster, ~75–85 s)
 1. **Hook (0–1 s):** Kamera zeigt den Ort (Bewegung), jemand fordert Ben zu etwas auf (Regel 1 oben), DANN schwenkt sie aufs Handy, Regel 1 ploppt auf und widerspricht, Ben liest sie vor.

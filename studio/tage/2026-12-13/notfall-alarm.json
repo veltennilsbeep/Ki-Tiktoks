@@ -28,16 +28,18 @@
     "Kamerasprung bei ~52 s behoben"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
    "upload": {
     "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
     "youtube_titel": "Die Nachrichten kamen von der Putzfrau (Teil 3) #shorts",
     "tiktok_titel": "Das Kaufhaus – Teil 3 (Finale)",
-    "hinweis": "Neue Version v2 vom 13.12. abends – erst nach Nils' Freigabe einplanen (der Chat-Thread plant selbst ein)."
+    "hinweis": "Von Nils am 13.12. 21:08 freigegeben und vom Chat-Thread eingeplant – nichts zu tun."
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3-v2.mp4",
-   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md",
+   "geplant_fuer": "14.12. 10:00 (TikTok + YouTube)",
+   "metricool_post": 466656506
   },
   {
    "id": "2026-12-13-notfall-alarm-gondel-teil1",
@@ -65,16 +67,18 @@
     "Kontrolldurchgang fand und behob: Ben lief durch geschlossene Skiraum-Tür, Schlussschwenk in die Holzwand, Hüttenschild halb unter der Traufe; Skiraum mit Leih-Ski, Stockkübel, Bank, Schildern ergänzt"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-gondel-teil1.mp4",
    "upload": {
     "text": "Mein Skilehrer will mit mir in die letzte Gondel… aber das ist nicht Toni 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
     "youtube_titel": "Das ist nicht mein Skilehrer (Teil 1) #shorts",
     "tiktok_titel": "Die Gondel – Teil 1",
-    "hinweis": "Neue Version v2 vom 13.12. abends – erst nach Nils' Freigabe einplanen (der Chat-Thread plant selbst ein)."
+    "hinweis": "Von Nils am 13.12. 21:08 freigegeben und vom Chat-Thread eingeplant – nichts zu tun."
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-gondel-teil1-v2.mp4",
-   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
+   "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md",
+   "geplant_fuer": "14.12. 18:00 (TikTok + YouTube)",
+   "metricool_post": 466656588
   }
  ]
 }

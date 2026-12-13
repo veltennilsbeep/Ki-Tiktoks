@@ -5,6 +5,7 @@ Status: wartet auf Nils
 Die Gondel bleibt bei 3 Teilen (Lernlog 12.12.: Story-Starts holen ~3,8k, Schluss-Teile die Hälfte → kurz halten). Teil 2 eskaliert draußen im Dunkeln, Teil 3 löst auf. Beide Teile sind ohne Vorwissen verständlich (Ben fasst die Lage früh in einem Satz zusammen).
 
 Neu umgesetzt nach deinen Wünschen vom 13.12.:
+- **Nachrichten ohne „Regel X“ vorlesen** (Nils 13.12. abends): die Stimme liest nur den Text, die Karte zeigt die Nummer. **Untertitel weiter unten** (Wortmitte ~72 % Höhe).
 - **Stimme Ben mit Energie:** jede Ben-Zeile mit Regie-Tags (`[panicked]`, `[out of breath]`, `[whispering]` …) – genauso klang Ben in Arztpraxis/Schulbus (gemessen: Kaufhaus T1 lag bei ~120 Hz Grundton, Arztpraxis/Schulbus und die neuen Zeilen bei ~180–260 Hz).
 - **Ende = 1 kurzer Satz.** Requisiten bleiben in der Hand, keine Spiegel-Tricks.
 - **Bewegungen:** neue Lauf-Animation (Schritte passen zur Strecke, keine rutschenden Füße), Figuren halten ≥ 1,5 m Abstand zur Kamera, Drehungen weich.
@@ -22,16 +23,16 @@ Uhrzeit im Bild: 16:34.
 | – | | | Ben springt auf, Motor brüllt, Scheinwerfer an. In der Tür erscheint „Toni“ ohne Brille (Narbe am Kinn) und brüllt ihm hinterher |
 | f04 | „Toni“ | Ben! Komm sofort zurück! | Toni rennt los, gibt auf, zieht das Handy |
 | – | | | Fahrt die Piste runter: Dämmerung, Lichter im Tal, Fahnenstangen fliegen vorbei, Schnee spritzt (die schnellste Szene der Serie) |
-| R5 | Nachricht | Regel 5: Fahr NICHT ins Tal. Unten wartet sein Kumpel. | Handy am Lenker |
+| R5 | Nachricht (Karte „REGEL 5“, vorgelesen nur der Text) | Fahr NICHT ins Tal. Unten wartet sein Kumpel. | Handy am Lenker |
 | – | | | Unter Ben tauchen zwei riesige Scheinwerfer auf: eine Pistenraupe kommt den Hang hoch und stellt sich quer |
 | t04 | Ben (Gedanke) | Die Pistenraupe! Der fährt mir direkt in den Weg! | Ben reißt den Lenker rum, Schneemobil kippt fast, kommt neben der Liftstation der Sesselbahn zum Stehen |
-| R6 | Nachricht | Regel 6: Versteck dich in der Liftstation. Unter dem Pult. | Ben kriecht in die dunkle Station: Steuerpult, Sessel hängen still über ihm, ein Schild „LIVE-BILD SESSELBAHN“ mit Kamera (Spur) |
+| R6 | Nachricht (Karte „REGEL 6“, vorgelesen nur der Text) | Versteck dich in der Liftstation. Unter dem Pult. | Ben kriecht in die dunkle Station: Steuerpult, Sessel hängen still über ihm, ein Schild „LIVE-BILD SESSELBAHN“ mit Kamera (Spur) |
 | – | | | Schritte im Schnee, eine Taschenlampe streift über den Boden. Der Fahrer (Mütze, Warnweste, Funkgerät) kommt rein |
 | p01 | Fahrer | Hey, Kleiner! Alles gut, ich hab dich gesehen. Komm raus, ich bring dich in die Pistenraupe, da ist es warm. | Er hockt sich vor das Pult, freundlich, hält die Hand hin |
 | – | | | Sein Funkgerät knackt. Eine Stimme: Tonis Stimme |
 | f05 | „Toni“ (Funk) | Hast du ihn? | Ben erkennt die Stimme |
 | t05 | Ben (Gedanke) | Das ist Tonis Stimme. Die zwei gehören zusammen. | **Konklusion Teil 2** |
-| R7 | Nachricht | Regel 7: Geh NICHT mit ihm. Wenn der Lift anläuft: Spring in den Sessel. | Handy |
+| R7 | Nachricht (Karte „REGEL 7“, vorgelesen nur der Text) | Geh NICHT mit ihm. Wenn der Lift anläuft: Spring in den Sessel. | Handy |
 | fin2 | Ben | Vertraust du dem Fahrer oder der Nachricht? Schreib es in die Kommentare und folge für den nächsten Teil! | Karte „WEM VERTRAUST DU?“ A Fahrer / B Nachricht, unten „DIE GONDEL · TEIL 2“, Ende 0,3 s nach dem letzten Wort |
 
 Sprechende Namen: Wirtin, „Toni“, Fahrer (+ Ben). Ben gezwungen: die Wirtin hält ihn fest, die Pistenraupe versperrt den Weg ins Tal, der Fahrer steht vor dem Pult.
@@ -49,7 +50,7 @@ Uhrzeit im Bild: 16:41.
 | t06 | Ben (Gedanke) | Der Lift läuft! Wer hat den eingeschaltet?! | Ben rennt zur Einstiegsrampe, der nächste Sessel kommt |
 | – | | | Ben springt in den Sessel, Bügel runter, hebt ab. Der Fahrer greift ins Leere, rennt zur Pistenraupe |
 | t07 | Ben (Gedanke) | Ich häng im Dunkeln über der Piste. Und unten fährt die Pistenraupe mit. | Unter ihm die Pistenraupe mit Toni auf dem Beifahrersitz, die Scheinwerfer folgen dem Lift; Wind, Schnee |
-| R8 | Nachricht | Regel 8: Halt durch. An der Mittelstation wartet die Bergwacht. | Handy, Akku 4 % |
+| R8 | Nachricht (Karte „REGEL 8“, vorgelesen nur der Text) | Halt durch. An der Mittelstation wartet die Bergwacht. | Handy, Akku 4 % |
 | – | | | Die Mittelstation taucht auf: Blaulicht, Bergwacht-Schneemobile, Scheinwerfer auf die Pistenraupe. Ben gleitet hinein |
 | b01 | Bergwacht | Wir haben dich, Ben! Ihr zwei: Motor aus und raus da! | Bergretter (rote Jacke, weißes Kreuz) hebt Ben aus dem Sessel; Polizei umstellt die Pistenraupe, Toni + Fahrer steigen mit erhobenen Händen aus |
 | – | | | Bens Handy klingelt: Videoanruf, „Toni (Skischule)“ |
