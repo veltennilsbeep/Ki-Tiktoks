@@ -3,6 +3,7 @@
 Eine feste Farbe pro Sprecher, KEINE Sonderfarben für Schlüsselwörter.
 Nutzung im make-Skript:  from untertitel_stil import stil;  html = stil(html, {'toni':'#5fb4ff', ...})
 Feste Farben: Ben (me/think) gelb #ffd23f. Weitere Sprecher bekommen pro Serie eine feste Farbe
+(Ab der Schlusskarte rutscht der Untertitel unter die Karte, top 1440.)
 (Gondel: Toni blau, Wirtin rosa, Durchsage hellgrau; Kaufhaus: Weihnachtsmann rot, Frau Roth lila, Frau Yilmaz türkis)."""
 BEN = '#ffd23f'
 GROESSE = 116          # px bei 1080 breit (Backrooms: 66*W/540 = 132 in Versalien; gemischt etwas kleiner)
@@ -24,5 +25,5 @@ def stil(html, farben):
     old = "sub.className = 'sub' + (W? ' '+W[2] : ''); lastW=W; }"
     assert html.count(old) == 1, 'Untertitel-Code nicht gefunden'
     fit = ("sub.className = 'sub' + (W? ' '+W[2] : ''); lastW=W; "
-           f"if (W){{ const sp=sub.firstChild; sp.style.fontSize='{GROESSE}px'; const w=sp.offsetWidth; if (w>{BREITE}) sp.style.fontSize=({GROESSE}*{BREITE}/w).toFixed(1)+'px'; }} }}")
+           f"if (W){{ const sp=sub.firstChild; sp.style.fontSize='{GROESSE}px'; const w=sp.offsetWidth; if (w>{BREITE}) sp.style.fontSize=({GROESSE}*{BREITE}/w).toFixed(1)+'px'; }} sub.style.top = (typeof EV!=='undefined' && EV.CARD && t>=EV.CARD-0.05) ? '1440px' : ''; }}")
     return html.replace(old, fit)

@@ -3,9 +3,13 @@
   {
    "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",
    "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale)",
+   "titel": "Das Kaufhaus – Teil 3: Die Putzfrau (Finale) (v2)",
    "dauer": "59 s",
    "was_neu": [
+    "NEU v2 (nach deinen Korrekturen vom 13.12.): Ben und der Weihnachtsmann laufen um den Parfümstand herum statt hindurch, beide im gleichen gleichmäßigen Tempo (kein langsam-dann-schnell mehr)",
+    "Gasse neu gestellt: Polizist packt den Weihnachtsmann von der Seite, beide gut im Bild; niemand läuft mehr durchs Polizeiauto; Tannenbäume im Schaufenster stecken nicht mehr in Puppe/Weihnachtsmann; Passanten laufen nicht mehr durch den Glühweinstand oder ineinander",
+    "Untertitel neu: Schrift Anton wie Backrooms, normale Groß-/Kleinschreibung, feste Farbe pro Sprecher (Ben gelb, Weihnachtsmann rot, Frau Roth lila, Frau Yilmaz türkis), am Ende unter der Karte statt halb verdeckt",
+    "Render in Höchstqualität (intern 2×, x264 slow, crf 18,5)",
     "Finale der Kaufhaus-Serie nach deinem freigegebenen Skript: Schaufenster → dunkles Erdgeschoss → Parfümerie → Personalgang → Seitengasse mit Polizei",
     "Stimme Ben wieder wie Bus/Arztpraxis: jede Zeile mit Regie-Tags (panisch, außer Atem, flüsternd) – gemessen ~180–260 Hz statt flacher ~120 Hz im Kaufhaus T1",
     "Neue Lauf-Animation für alle Figuren: Schritte passen zur Strecke (keine rutschenden Füße), Knie beugen sich, Arme gegengleich, weiche Drehungen, Atmen im Stand, Gesten beim Reden",
@@ -15,6 +19,8 @@
     "Ende nur ein Satz: „Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!“"
    ],
    "pruefung": [
+    "v2: Kontrollgang Bewegung + Kollision (werkzeuge/kontrolle.mjs) mehrfach durchgelaufen: übrig nur gewollte Stellen (Vorhang, Rückblenden-Schnitt, versteckte Wechsel)",
+    "v2: 87,5 MB, 59,1 s, 1080×1920 bt709, AAC 320k; Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand; Kontaktblatt aus dem fertigen Video geprüft (Hook, Lauf, Gasse, Rückblende, Karte)",
     "Render 1080×1920, intern 2× + eigener Downsample, Export x264 crf 19 -tune animation bt709, AAC 320k (crf 15 wäre 160 MB > 95 MB)",
     "85,7 MB, 59,1 s, Ende 0,3 s nach letztem Wort",
     "Stimme −16,6 / Musik −29,0 LUFS → 12,4 dB Abstand",
@@ -22,15 +28,15 @@
     "Kamerasprung bei ~52 s behoben"
    ],
    "slot": "10:00",
-   "status": "geaendert",
+   "status": "wartet",
    "vorschau": "vorschau/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
    "upload": {
     "text": "Die Putzfrau hat alles gesehen… 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #kaufhaus #weihnachten #plottwist",
     "youtube_titel": "Die Nachrichten kamen von der Putzfrau (Teil 3) #shorts",
     "tiktok_titel": "Das Kaufhaus – Teil 3 (Finale)",
-    "hinweis": "NICHT einplanen: Nils hat am 13.12. 13:48 Änderungen verlangt (Bewegungen, Kollisionen, Untertitel, HQ-Render). Der Chat-Thread baut die neue Version und plant sie nach Nils' Freigabe selbst ein."
+    "hinweis": "Neue Version v2 vom 13.12. abends – erst nach Nils' Freigabe einplanen (der Chat-Thread plant selbst ein)."
    },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3.mp4",
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-notfall-alarm-kaufhaus-teil3-v2.mp4",
    "skript": "skripte/2026-12-12-kaufhaus-teil3-und-gondel.md"
   },
   {

@@ -928,7 +928,7 @@ OV.push(t=>{
     const kk = easeOutBack((t-r[0])/0.35), out = ease((t-r[4])/0.35);
     n.style.opacity=1; n.style.transform=`translateY(${-out*620}px) scale(${0.6+0.4*kk}) rotate(-1deg)`; } else n.style.opacity=0;
   const W = WORDS.find(w=>t>=w[0] && t<w[1]);
-  if (W!==lastW){ sub.innerHTML = W ? `<span>${W[3]}</span>` : ''; sub.className = 'sub' + (W? ' '+W[2] : ''); lastW=W; if (W){ const sp=sub.firstChild; sp.style.fontSize='116px'; const w=sp.offsetWidth; if (w>940) sp.style.fontSize=(116*940/w).toFixed(1)+'px'; } }
+  if (W!==lastW){ sub.innerHTML = W ? `<span>${W[3]}</span>` : ''; sub.className = 'sub' + (W? ' '+W[2] : ''); lastW=W; if (W){ const sp=sub.firstChild; sp.style.fontSize='116px'; const w=sp.offsetWidth; if (w>940) sp.style.fontSize=(116*940/w).toFixed(1)+'px'; } sub.style.top = (typeof EV!=='undefined' && EV.CARD && t>=EV.CARD-0.05) ? '1440px' : ''; }
   if (W){ const u=Math.max(0,t-W[0]), sc=1-0.16*Math.exp(-13*u)*Math.cos(17*u), rot=1.0*Math.exp(-11*u)*Math.sin(19*u); const sp=sub.firstChild; sp.style.transform=`scale(${sc.toFixed(4)}) rotate(${rot.toFixed(3)}deg)`; sp.style.opacity=Math.min(1,u/0.07).toFixed(3); }
   const kt = easeOutBack((t-EV.CARD)/0.35); tk.style.opacity = t<EV.CARD?0:1; tk.style.transform = `scale(${(0.6+0.4*kt).toFixed(4)}) rotate(-1deg)`;
 });
