@@ -1,106 +1,113 @@
 {
- "videos": [
-  {
-   "id": "2026-12-13-14tage-daniel-folge8",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 8 (Outfit)",
-   "dauer": "60 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Ihr habt kommentiert: Outfit 👔 Beim ersten Hemd fliegt ein Knopf quer durch den Laden. Ernährung oder Training?"
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465789531), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "18:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-13T18:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-13-14tage-daniel-folge8.mp4"
-  },
-  {
-   "id": "2026-12-14-14tage-daniel-folge9",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 9 (Bart)",
-   "dauer": "57 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Und jetzt das, was knapp verloren hat: Bart 🪒 Auf dem Rücken hat er mehr Haare als auf dem Kopf."
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465811745), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-14T10:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge9.mp4"
-  },
-  {
-   "id": "2026-12-14-14tage-daniel-folge10",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 10 (Training)",
-   "dauer": "56 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Ihr habt kommentiert: Training 💪 Erst eine Liegestütze, dann fünfzig."
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465833318), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "18:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-14T18:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge10.mp4"
-  },
-  {
-   "id": "2026-12-15-14tage-daniel-folge11",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 11 (Ernährung)",
-   "dauer": "59 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Drei Energydrinks zum Frühstück sind ab heute Geschichte."
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465843005), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-15T10:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge11.mp4"
-  },
-  {
-   "id": "2026-12-15-14tage-daniel-folge12",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 12 (Schlaf)",
-   "dauer": "55 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Um zehn zieht Mama den Stecker, und die Kakerlake zieht beleidigt aus."
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465857457), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "18:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-15T18:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge12.mp4"
-  },
-  {
-   "id": "2026-12-16-14tage-daniel-folge13",
-   "format": "14 Tage bis sie kommt (ron.films)",
-   "titel": "Daniel – Tag 13 (Führerschein)",
-   "dauer": "56 s",
-   "was_neu": [
-    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
-    "Beim ersten Einparken steht er im Blumenbeet."
-   ],
-   "pruefung": [
-    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465870540), Vorschau aus der Upload-Datei erzeugt"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "geplant_fuer": "2026-12-16T10:00 Europe/Warsaw",
-   "vorschau": "vorschau/2026-12-16-14tage-daniel-folge13.mp4"
+  "videos": [
+    {
+      "id": "2026-12-13-14tage-daniel-folge8",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 8 (Outfit)",
+      "dauer": "60 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Ihr habt kommentiert: Outfit 👔 Beim ersten Hemd fliegt ein Knopf quer durch den Laden. Ernährung oder Training?"
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465789531), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "18:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-13T18:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-13-14tage-daniel-folge8.mp4"
+    },
+    {
+      "id": "2026-12-14-14tage-daniel-folge9",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 9 (Bart)",
+      "dauer": "57 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Und jetzt das, was knapp verloren hat: Bart 🪒 Auf dem Rücken hat er mehr Haare als auf dem Kopf."
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465811745), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-14T10:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-14-14tage-daniel-folge9.mp4"
+    },
+    {
+      "id": "2026-12-14-14tage-daniel-folge10",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 10 (Training)",
+      "dauer": "56 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Ihr habt kommentiert: Training 💪 Erst eine Liegestütze, dann fünfzig."
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465833318), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "18:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-14T18:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-14-14tage-daniel-folge10.mp4"
+    },
+    {
+      "id": "2026-12-15-14tage-daniel-folge11",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 11 (Ernährung)",
+      "dauer": "59 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Drei Energydrinks zum Frühstück sind ab heute Geschichte."
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465843005), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-15T10:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-15-14tage-daniel-folge11.mp4"
+    },
+    {
+      "id": "2026-12-15-14tage-daniel-folge12",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 12 (Schlaf)",
+      "dauer": "55 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Um zehn zieht Mama den Stecker, und die Kakerlake zieht beleidigt aus."
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465857457), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "18:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-15T18:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-15-14tage-daniel-folge12.mp4"
+    },
+    {
+      "id": "2026-12-16-14tage-daniel-folge13",
+      "format": "14 Tage bis sie kommt (ron.films)",
+      "titel": "Daniel – Tag 13 (Führerschein)",
+      "dauer": "56 s",
+      "was_neu": [
+        "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+        "Beim ersten Einparken steht er im Blumenbeet."
+      ],
+      "pruefung": [
+        "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465870540), Vorschau aus der Upload-Datei erzeugt"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "geplant_fuer": "2026-12-16T10:00 Europe/Warsaw",
+      "vorschau": "vorschau/2026-12-16-14tage-daniel-folge13.mp4"
+    }
+  ],
+  "lauf_a": {
+    "zeit": "2026-12-13 06:37",
+    "ergebnis": "Slot belegt",
+    "folge": 8,
+    "metricool_id": 465789531,
+    "hinweis": "18:00 schon eingeplant (TikTok + YouTube, PENDING) – nichts zu tun"
   }
- ]
 }
