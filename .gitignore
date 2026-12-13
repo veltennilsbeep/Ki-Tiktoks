@@ -10,3 +10,6 @@ __pycache__/
 zugangsdaten*
 .env
 node_modules
+
+# Kontrollgang-Probeseiten (werkzeuge/probe_inject.py erzeugt sie neu)
+*_probe.html
