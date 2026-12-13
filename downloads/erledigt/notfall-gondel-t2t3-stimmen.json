@@ -1,0 +1,97 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_w03.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_t03.mp3",
+  "bytes": 104104,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_f04.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_r5.mp3",
+  "bytes": 63144,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_t04.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_r6.mp3",
+  "bytes": 65652,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_p01.mp3",
+  "bytes": 122076,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_f05.mp3",
+  "bytes": 34723,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_t05.mp3",
+  "bytes": 71921,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_r7.mp3",
+  "bytes": 84878,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil2/audio/vo/vo_fin2.mp3",
+  "bytes": 99924,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_p02.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_t06.mp3",
+  "bytes": 64398,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_t07.mp3",
+  "bytes": 88640,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_r8.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_b01.mp3",
+  "bytes": 82370,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_r01.mp3",
+  "bytes": 75683,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_t08.mp3",
+  "bytes": 107866,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-14-gondel-teil3/audio/vo/vo_fin3.mp3",
+  "bytes": 96163,
+  "ok": true
+ }
+]
