@@ -125,3 +125,88 @@ export function poseRat(S, p) {
   u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 1.4 - i * 0.5) * 0.12 - (i < 3 ? 0.3 : 0.08); s.rotation.x = i < 2 ? 0.25 : -0.02; });
   const blink = Math.sin(tf * 1.1 + 0.6) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
 }
+
+// ---------- Bartagame (+z = vorne, Körper ~0,25 m + Schwanz) – Nils 13.12.: Abfrage-Tiere echt in 3D ----------
+export function makeDragon() {
+  const G = { group: 'dragon' }, skin = mat('#e3b26f'), skin2 = mat('#d39a55'), belly = mat('#f3dcb0'), spike = mat('#c98a45'), beardM = mat('#b98048'), eyeM = mat('#221d1a'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' });
+  const root = new THREE.Group();
+  const body = group(root, [0, 0.034, 0]);
+  add(body, new THREE.SphereGeometry(1, 24, 16), skin, [0, 0, -0.03], [0, 0, 0], [0.058, 0.03, 0.085], G);   // breit und flach
+  add(body, new THREE.SphereGeometry(1, 18, 12), belly, [0, -0.012, -0.03], [0, 0, 0], [0.05, 0.02, 0.075], G);
+  // Rückenmuster (dunklere Flecken) + Stachelsaum an den Flanken
+  for (let k = 0; k < 5; k++) add(body, new THREE.SphereGeometry(1, 10, 8), skin2, [0, 0.026, 0.03 - k * 0.028], [0, 0, 0], [0.026 - k * 0.002, 0.006, 0.011], { ...G, cast: false });
+  for (const sx of [-1, 1]) for (let k = 0; k < 7; k++) { const z = 0.035 - k * 0.022; const sg = new THREE.ConeGeometry(0.0055, 0.016, 6); sg.rotateZ(-sx * PI / 2);
+    add(body, sg, spike, [sx * (0.056 - Math.abs(k - 3) * 0.002), 0.004, z], [0, 0, 0], 1, G); }
+  // Kopf: breit-dreieckig, Stacheln am Hinterkopf, Stachelbart unter dem Kiefer
+  const neck = group(body, [0, 0.008, 0.05]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(1, 20, 14), skin, [0, 0.006, 0.026], [0, 0, 0], [0.037, 0.018, 0.04], G);
+  add(head, new THREE.SphereGeometry(1, 18, 12), skin, [0, 0.002, 0.058], [0, 0, 0], [0.022, 0.013, 0.026], G);   // Schnauze
+  add(head, new THREE.TorusGeometry(0.02, 0.0012, 6, 20, PI * 0.6).rotateZ(PI + PI * 0.2).rotateX(PI / 2), mat('#3a2a20'), [0, -0.004, 0.062], [0, 0, 0], [1, 1.25, 1], { group: 'dragonM', cast: false, noPass: true });
+  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const sg = new THREE.ConeGeometry(0.0045, 0.014, 6); sg.rotateZ(-sx * 1.0); add(head, sg, spike, [sx * 0.033, 0.012, 0.006 + k * 0.011], [0, 0, 0], 1, G); }
+  const beard = group(head, [0, -0.015, 0.024]); beard.scale.setScalar(0.75);
+  add(beard, new THREE.SphereGeometry(1, 14, 10), beardM, [0, 0.002, 0.0], [0, 0, 0], [0.028, 0.007, 0.022], G);
+  for (let k = 0; k < 11; k++) { const a = (k / 10 - 0.5) * 3.0; const sg = new THREE.ConeGeometry(0.003, 0.009, 6); sg.translate(0, -0.0045, 0); add(beard, sg, beardM, [Math.sin(a) * 0.028, -0.002, Math.cos(a) * 0.022], [Math.cos(a) * 0.7, 0, -Math.sin(a) * 0.7], 1, G); }
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.027, 0.014, 0.038]); add(e, new THREE.SphereGeometry(0.0085, 12, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G); add(e, new THREE.SphereGeometry(0.0026, 8, 6), white, [sx * 0.002, 0.003, 0.006], [0, 0, 0], 1, { ...G, cast: false });
+    add(e, new THREE.TorusGeometry(0.009, 0.0016, 6, 18), skin2, [sx * 0.001, 0, 0.0], [0, sx * 1.2, 0], 1, { group: 'dragonER', cast: false, noPass: true }); return e; });
+  // Beine (gespreizt) mit Krallen
+  const legs = [];
+  for (const [z, fr] of [[0.035, 1], [-0.085, 0]]) for (const sx of [-1, 1]) { const lg = group(body, [sx * 0.048, -0.008, z]);
+    const ug = new THREE.CylinderGeometry(0.009, 0.008, 0.03, 8); ug.rotateZ(PI / 2); ug.translate(sx * 0.015, 0, 0); add(lg, ug, skin, [0, 0, 0], [0, 0, 0], 1, G);
+    const low = group(lg, [sx * 0.03, 0, 0]); const g2 = new THREE.CylinderGeometry(0.008, 0.007, 0.026, 8); g2.translate(0, -0.013, 0); add(low, g2, skin, [0, 0, 0], [0, 0, 0], 1, G);
+    for (let f = -2; f <= 2; f++) add(low, new THREE.SphereGeometry(1, 8, 6), skin2, [sx * 0.002 + f * 0.004, -0.026, 0.006], [0, f * 0.3, 0], [0.0022, 0.002, 0.008], G);
+    lg.rotation.z = -sx * 0.15; low.rotation.z = sx * 0.15; legs.push(lg); }
+  // Schwanz: Kette, verjüngt, mit Ringen
+  const tail = []; let tp = group(body, [0, -0.004, -0.11]);
+  for (let i = 0; i < 12; i++) { const r = 0.016 * (1 - i / 13); const s = group(tp, [0, 0, i ? -0.022 : 0]); const cg = new THREE.CylinderGeometry(r * 0.9, r, 0.024, 10); cg.rotateX(PI / 2); cg.translate(0, 0, -0.011);
+    add(s, cg, i % 2 ? skin2 : skin, [0, 0, 0], [0, 0, 0], 1, G); tail.push(s); tp = s; }
+  root.userData = { body, neck, head, beard, eyes, tail, legs };
+  return root;
+}
+export function poseDragon(S, p) {
+  const u = S.userData, tf = p.tf || 0;
+  u.neck.rotation.set((p.headX || 0) - (p.up || 0) * 0.35, p.headY || 0, p.headZ || 0);
+  u.body.rotation.x = -(p.up || 0) * 0.18; u.body.position.y = 0.034 + (p.up || 0) * 0.014;
+  u.beard.scale.set(0.75 * (1 + (p.puff || 0) * 0.35), 0.75 * (1 + (p.puff || 0) * 0.6), 0.75 * (1 + (p.puff || 0) * 0.2));
+  u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 0.9 - i * 0.4) * 0.07 + (i < 4 ? 0.12 : 0.03); s.rotation.x = -0.02; });
+  const blink = Math.sin(tf * 0.9 + 2.1) > 0.99; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}
+
+// ---------- Degu (+z = vorne, ~0,13 m + Pinselschwanz) ----------
+export function makeDegu() {
+  const G = { group: 'degu' }, fur = mat('#a07a52'), fur2 = mat('#8a6644'), belly = mat('#e9d6b4'), ear = mat('#8f7a6a'), earIn = mat('#d9a7a0'), eyeM = mat('#1e1b22'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' });
+  const root = new THREE.Group();
+  const body = group(root, [0, 0.045, 0]);
+  add(body, new THREE.SphereGeometry(1, 22, 16), fur, [0, 0, -0.015], [0, 0, 0], [0.045, 0.043, 0.065], G);
+  add(body, new THREE.SphereGeometry(1, 18, 12), belly, [0, -0.012, 0.004], [0, 0, 0], [0.034, 0.03, 0.05], G);
+  const neck = group(body, [0, 0.022, 0.04]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(1, 20, 14), fur, [0, 0.006, 0.018], [0, 0, 0], [0.031, 0.029, 0.034], G);
+  add(head, new THREE.SphereGeometry(1, 16, 12), fur, [0, -0.002, 0.042], [0, 0, 0], [0.019, 0.017, 0.02], G);   // Schnauze
+  add(head, new THREE.SphereGeometry(1, 12, 10), belly, [0, -0.01, 0.042], [0, 0, 0], [0.014, 0.008, 0.016], G);
+  const nose = add(head, new THREE.SphereGeometry(0.0045, 12, 10), mat('#5a4038'), [0, 0.002, 0.061], [0, 0, 0], 1, G);
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.02, 0.016, 0.034]); add(e, new THREE.SphereGeometry(0.0068, 12, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G); add(e, new THREE.SphereGeometry(0.0022, 8, 6), white, [sx * 0.0015, 0.0028, 0.0045], [0, 0, 0], 1, { ...G, cast: false });
+    add(e, new THREE.TorusGeometry(0.0075, 0.0012, 6, 18), belly, [0, 0, 0.001], [0, sx * 0.9, 0], 1, { group: 'deguER', cast: false, noPass: true }); return e; });
+  const ears = [-1, 1].map(sx => { const e = group(head, [sx * 0.022, 0.03, 0.008], [0, 0, -sx * 0.4]);
+    add(e, new THREE.SphereGeometry(1, 16, 12), ear, [0, 0.011, 0], [0, 0, 0], [0.014, 0.016, 0.004], G); add(e, new THREE.SphereGeometry(1, 14, 10), earIn, [0, 0.011, 0.0025], [0, 0, 0], [0.009, 0.011, 0.002], G); return e; });
+  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const wg = new THREE.CylinderGeometry(0.0006, 0.0006, 0.036, 4); wg.rotateZ(PI / 2); wg.translate(sx * 0.019, 0, 0);
+    add(head, wg, mat('#3a3330'), [sx * 0.008, -0.003 + k * 0.004, 0.055], [0, sx * -0.25, (k - 1) * 0.18 * sx], 1, { group: 'deguW', cast: false, noPass: true }); }
+  const paws = [];
+  for (const [x, z, fr] of [[-0.022, 0.04, 1], [0.022, 0.04, 1], [-0.032, -0.04, 0], [0.032, -0.04, 0]]) { const pw = group(root, [x, 0, z]);
+    add(pw, new THREE.SphereGeometry(1, 10, 8), fr ? fur2 : fur, [0, 0.018, 0], [0, 0, 0], fr ? [0.007, 0.017, 0.007] : [0.017, 0.022, 0.026], G);
+    add(pw, new THREE.SphereGeometry(1, 10, 8), mat('#6a5040'), [0, 0.003, 0.007], [0, 0, 0], [0.007, 0.003, 0.011], G); paws.push(pw); }
+  // Schwanz mit dunkler Quaste
+  const tail = []; let tp = group(body, [0, -0.02, -0.075]);
+  for (let i = 0; i < 9; i++) { const r = 0.0042 * (1 - i / 14); const s = group(tp, [0, 0, i ? -0.014 : 0]); const cg = new THREE.CylinderGeometry(r * 0.9, r, 0.016, 8); cg.rotateX(PI / 2); cg.translate(0, 0, -0.007);
+    add(s, cg, fur2, [0, 0, 0], [0, 0, 0], 1, G); if (i === 8) add(s, new THREE.SphereGeometry(1, 12, 8), mat('#2f2620'), [0, 0, -0.02], [0, 0, 0], [0.009, 0.009, 0.02], G); tail.push(s); tp = s; }
+  root.userData = { body, neck, head, nose, eyes, ears, tail, paws };
+  return root;
+}
+export function poseDegu(S, p) {
+  const u = S.userData, tf = p.tf || 0;
+  u.body.rotation.x = -(p.rear || 0) * 0.6; u.body.position.y = 0.045 + (p.rear || 0) * 0.03;
+  u.paws.slice(0, 2).forEach(pw => { pw.position.y = (p.rear || 0) * 0.055 + (p.pawUp || 0) * 0.03; pw.position.z = 0.04 - (p.rear || 0) * 0.01 + (p.pawUp || 0) * 0.02; });
+  u.neck.rotation.set((p.headX || 0) + (p.rear || 0) * 0.5, p.headY || 0, p.headZ || 0);
+  u.nose.scale.setScalar(1 + 0.2 * Math.max(0, Math.sin(tf * 20)) * (p.sniff ?? 1));
+  u.ears.forEach((e, k) => { e.rotation.x = Math.max(0, Math.sin(tf * 2.6 + k * 1.9)) ** 8 * 0.4; });
+  u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 1.6 - i * 0.5) * 0.1; s.rotation.x = i < 2 ? 0.3 : -0.04; });
+  const blink = Math.sin(tf * 1.05 + 1.3) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}
