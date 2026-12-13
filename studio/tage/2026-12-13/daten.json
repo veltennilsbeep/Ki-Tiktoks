@@ -1,6 +1,6 @@
 {
   "datum": "2026-12-13",
-  "stand": "18:10 – Backrooms Level Fun Teil 1 + 2 fertig (14.12./15.12. 18:00)",
+  "stand": "18:14 – Upload-Lauf: Leopardgecko für 14.12. 10:00 eingeplant",
   "zusammenfassung": "14 Tage explodiert jetzt auch auf YouTube: ron.films-Abos 198 → 3.480 an einem Tag, F1 1,29 Mio. und F4 400k auf TikTok; F7–F13 sind bis 16.12. eingeplant. Tier Architekt: Chinchilla verdoppelt (68k TikTok), Abos +110, heute 10:00 Axolotl. ⚠ Notfall-Alarm: für heute ist in Metricool NICHTS eingeplant (Kaufhaus T3 fertig, Gondel T1 noch im Chat) – und TikTok ist mit dem Kaufhaus eingebrochen (668/579), während YouTube boomt (Abos 1.400).",
   "kanaele": [
     {
@@ -197,7 +197,7 @@
         "Ton: Musik 13,7 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 46 MB, bt709, 30 fps"
       ],
       "slot": "10:00",
-      "status": "wartet",
+      "status": "eingeplant",
       "vorschau": "vorschau/2026-12-13-tier-doku-leopardgecko.mp4",
       "skript": "skripte/2026-12-13-leopardgecko.md",
       "abfrage": "Bartagame vs. Degu",
@@ -206,7 +206,8 @@
         "youtube_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
         "tiktok_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
         "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-tier-doku-leopardgecko.mp4"
-      }
+      },
+      "geplant_fuer": "14.12. 10:00 (TikTok + YouTube, Metricool-Post 466463282)"
     },
     {
       "id": "2026-12-13-notfall-alarm-kaufhaus-teil3",

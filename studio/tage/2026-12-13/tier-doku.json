@@ -1,36 +1,37 @@
 {
- "videos": [
-  {
-   "id": "2026-12-13-tier-doku-leopardgecko",
-   "format": "Tier-Doku",
-   "ordner": "formate/tier-doku/folgen/2026-12-13-leopardgecko",
-   "titel": "Dein Leopardgecko braucht KEINEN Sand",
-   "dauer": "65 s",
-   "was_neu": [
-    "Erstes Video, das von Anfang an mit der neuen 3D-Abfrage gebaut ist: Bartagame (neu modelliert: flacher Körper, Stachelsaum, Stachelbart, nickt und stellt den Bart auf) auf einem Stein vs. Degu (neu modelliert: Pinselschwanz, runde Ohren, Schnurrhaare) schaut aus dem Karton; Karo-Raster, Namen über den Tieren, Untertitel aus",
-    "Thema aus beiden Abfragen davor (Leopardgecko stand bei Salamander und Axolotl drin) – kleines Terrarium-Tier wie Chinchilla/Hamster, Halter-Irrtum im ersten „Aber“: Sand vom Zoohandel (Titel ploppt erst bei „Aber dein Leopardgecko …“)",
-    "Einzug in ~1,7 s: Faunabox mit Sand auf dem Schreibtisch, Deckel fliegt weg, Gecko stemmt sich mit den Vorderbeinen hoch; danach schnappt er ein Heimchen und schluckt Sandkörner mit, Sand-Sack rot durchgestrichen",
-    "Komplett neue Welt: Jugendzimmer im 1. Stock einer Doppelhaushälfte am Stadtrand (Fenster zur Wohnstraße, Bett, Schrank, Sitzsack, Poster, Kommode) – außen Doppelhaus-Siedlung mit Vorgärten, Autos, Gärten mit Zäunen, Schuppen, Trampolinen, Felder, Kirchturm, Windräder, Hügel-Ring",
-    "6 sachliche Bauten, alle Teil für Teil: Terrarium (Holzkasten, Schiebescheiben, Gitter), Steinboden (Lehm steigt, 8 Platten), Wärmegefälle (Lampe auf dem Gitter + Lichtkegel, Sonnenstein, Thermometer 32 °C / 25 °C), 3 Verstecke (warm, kühl, Feuchthöhle mit Moos – Kopf schaut zum Häuten raus), Kletterwand (Felsplatten, Vorsprünge, Wurzel – er klettert drauf), Futterstelle (glattes Schälchen mit Heimchen, Kalk, Wasser – er frisst und trinkt)",
-    "Erstes Tier-Doku-Video mit Tag → Abend: Außen-Totale der Siedlung mit erleuchteten Fenstern, danach warmes Lampenlicht im Zimmer (nachtaktiv)",
-    "Kamera bei allem im Terrarium innen (Terrarium dafür 50 cm tief gebaut)"
-   ],
-   "pruefung": [
-    "Durchgang 1 (6 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Kameras im Terrarium zu dicht → Terrarium tiefer, Gecko weiter hinten, Kameras schräg aus den Ecken; Gecko in der Faunabox hinter der Wand versteckt → Box flacher, Kameras höher; Sonnenstein verdeckte die warme Höhle → Stein nach vorne, Lampe mit; schlafender Gecko verdeckte den Höhlenbau → ausgeblendet; Gecko stand am Ende und beim Heimchen-Schnappen IN der Feuchtbox → versetzt; Stuhl im Hook-Bild → unter den Tisch; Abend-Fenster leuchteten nicht/verschoben → eigene Abend-Fassade; Laterne direkt vor der Außenkamera → Kamera höher über die Straße; Bartagame-Kopf (Bart wie Kamm, Strich auf der Stirn) → neu modelliert, auf einen Stein gesetzt; Schälchen-Einstellungen zu nah → Kamera weiter weg",
-    "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gitter senkt sich, Bauteile). Ehrlich: Höhlen-Einstellungen zeigen kurz nur Steinplatten (Gecko ausgeblendet), Lehmboden ist eine flache orange Fläche, Tiere in der Abfrage nehmen nur das untere Drittel ein, Bartagame wirkt eher knuffig als echt",
-    "Ton: Musik 13,7 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 46 MB, bt709, 30 fps"
-   ],
-   "slot": "10:00",
-   "status": "wartet",
-   "vorschau": "vorschau/2026-12-13-tier-doku-leopardgecko.mp4",
-   "skript": "skripte/2026-12-13-leopardgecko.md",
-   "abfrage": "Bartagame vs. Degu",
-   "upload": {
-    "text": "Dein Leopardgecko braucht KEINEN Sand 🦎 Er schluckt ihn beim Jagen mit – wir bauen Terrarium, Steinboden, Wärmegefälle, 3 Verstecke, Kletterwand & Futterstelle. Welches Tier als nächstes: Bartagame oder Degu? #tierarchitekt #leopardgecko #terrarium #reptilien #haustiere #tiertipps #animation #shorts",
-    "youtube_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
-    "tiktok_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-tier-doku-leopardgecko.mp4"
-   }
-  }
- ]
+  "videos": [
+    {
+      "id": "2026-12-13-tier-doku-leopardgecko",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-13-leopardgecko",
+      "titel": "Dein Leopardgecko braucht KEINEN Sand",
+      "dauer": "65 s",
+      "was_neu": [
+        "Erstes Video, das von Anfang an mit der neuen 3D-Abfrage gebaut ist: Bartagame (neu modelliert: flacher Körper, Stachelsaum, Stachelbart, nickt und stellt den Bart auf) auf einem Stein vs. Degu (neu modelliert: Pinselschwanz, runde Ohren, Schnurrhaare) schaut aus dem Karton; Karo-Raster, Namen über den Tieren, Untertitel aus",
+        "Thema aus beiden Abfragen davor (Leopardgecko stand bei Salamander und Axolotl drin) – kleines Terrarium-Tier wie Chinchilla/Hamster, Halter-Irrtum im ersten „Aber“: Sand vom Zoohandel (Titel ploppt erst bei „Aber dein Leopardgecko …“)",
+        "Einzug in ~1,7 s: Faunabox mit Sand auf dem Schreibtisch, Deckel fliegt weg, Gecko stemmt sich mit den Vorderbeinen hoch; danach schnappt er ein Heimchen und schluckt Sandkörner mit, Sand-Sack rot durchgestrichen",
+        "Komplett neue Welt: Jugendzimmer im 1. Stock einer Doppelhaushälfte am Stadtrand (Fenster zur Wohnstraße, Bett, Schrank, Sitzsack, Poster, Kommode) – außen Doppelhaus-Siedlung mit Vorgärten, Autos, Gärten mit Zäunen, Schuppen, Trampolinen, Felder, Kirchturm, Windräder, Hügel-Ring",
+        "6 sachliche Bauten, alle Teil für Teil: Terrarium (Holzkasten, Schiebescheiben, Gitter), Steinboden (Lehm steigt, 8 Platten), Wärmegefälle (Lampe auf dem Gitter + Lichtkegel, Sonnenstein, Thermometer 32 °C / 25 °C), 3 Verstecke (warm, kühl, Feuchthöhle mit Moos – Kopf schaut zum Häuten raus), Kletterwand (Felsplatten, Vorsprünge, Wurzel – er klettert drauf), Futterstelle (glattes Schälchen mit Heimchen, Kalk, Wasser – er frisst und trinkt)",
+        "Erstes Tier-Doku-Video mit Tag → Abend: Außen-Totale der Siedlung mit erleuchteten Fenstern, danach warmes Lampenlicht im Zimmer (nachtaktiv)",
+        "Kamera bei allem im Terrarium innen (Terrarium dafür 50 cm tief gebaut)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (6 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s): Kameras im Terrarium zu dicht → Terrarium tiefer, Gecko weiter hinten, Kameras schräg aus den Ecken; Gecko in der Faunabox hinter der Wand versteckt → Box flacher, Kameras höher; Sonnenstein verdeckte die warme Höhle → Stein nach vorne, Lampe mit; schlafender Gecko verdeckte den Höhlenbau → ausgeblendet; Gecko stand am Ende und beim Heimchen-Schnappen IN der Feuchtbox → versetzt; Stuhl im Hook-Bild → unter den Tisch; Abend-Fenster leuchteten nicht/verschoben → eigene Abend-Fassade; Laterne direkt vor der Außenkamera → Kamera höher über die Straße; Bartagame-Kopf (Bart wie Kamm, Strich auf der Stirn) → neu modelliert, auf einen Stein gesetzt; Schälchen-Einstellungen zu nah → Kamera weiter weg",
+        "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gitter senkt sich, Bauteile). Ehrlich: Höhlen-Einstellungen zeigen kurz nur Steinplatten (Gecko ausgeblendet), Lehmboden ist eine flache orange Fläche, Tiere in der Abfrage nehmen nur das untere Drittel ein, Bartagame wirkt eher knuffig als echt",
+        "Ton: Musik 13,7 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 46 MB, bt709, 30 fps"
+      ],
+      "slot": "10:00",
+      "status": "eingeplant",
+      "vorschau": "vorschau/2026-12-13-tier-doku-leopardgecko.mp4",
+      "skript": "skripte/2026-12-13-leopardgecko.md",
+      "abfrage": "Bartagame vs. Degu",
+      "upload": {
+        "text": "Dein Leopardgecko braucht KEINEN Sand 🦎 Er schluckt ihn beim Jagen mit – wir bauen Terrarium, Steinboden, Wärmegefälle, 3 Verstecke, Kletterwand & Futterstelle. Welches Tier als nächstes: Bartagame oder Degu? #tierarchitekt #leopardgecko #terrarium #reptilien #haustiere #tiertipps #animation #shorts",
+        "youtube_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
+        "tiktok_titel": "Dein Leopardgecko braucht KEINEN Sand 🦎",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-13-tier-doku-leopardgecko.mp4"
+      },
+      "geplant_fuer": "14.12. 10:00 (TikTok + YouTube, Metricool-Post 466463282)"
+    }
+  ]
 }
