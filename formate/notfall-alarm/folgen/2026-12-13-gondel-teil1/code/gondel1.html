@@ -775,10 +775,10 @@ const KA = [
  k(LN.w02[1]-1.0,[10.0,EC,11.95],3.25,0.56,60),
  k(LN.w02[1]+0.3,[10.0,EC,11.95],2.2,0.06,56),                // Toni turns round
  k(EV.R4+0.25,[10.0,EC,11.95],2.3,-0.25,62),                  // Regel 4
- k(EV.read_r4[1]-1.5,[10.0,EC,11.95],4.9,-0.2,62),
- k(EV.read_r4[1],[10.0,EC,11.95],6.13,-0.02,62),              // back left: NOTAUSGANG
- k(EV.CARD+0.6,[10.0,EC,11.95],6.15,0.0,56),
- k(DUR+0.5,[10.0,EC,11.95],6.15,0.0,52),
+ k(EV.read_r4[1]-1.5,[9.8,EC,11.95],1.1,-0.15,62),
+ k(EV.read_r4[1],[9.75,EC,11.95],-0.28,-0.02,62),              // back left: NOTAUSGANG
+ k(EV.CARD+0.6,[9.75,EC,11.95],-0.27,0.0,56),
+ k(DUR+0.5,[9.75,EC,11.95],-0.27,0.0,52),
 ];
 for (let i=1;i<KA.length;i++) if (KA[i][0] < KA[i-1][0]+0.12){ console.warn('cam key pushed', i, KA[i][0]); KA[i][0]=KA[i-1][0]+0.12; }
 const camA = mono(KA); camera.rotation.order='YXZ'; window.__camAt = camA;
