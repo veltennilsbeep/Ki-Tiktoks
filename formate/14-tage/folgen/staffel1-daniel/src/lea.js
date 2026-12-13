@@ -11,6 +11,8 @@ export function addLea(d, o = {}) {
   // langes Haar hinten (abgerundete Platte) + seitliche Strähnen
   const back = new THREE.Mesh(new THREE.CapsuleGeometry(0.15, 0.22, 6, 16), hm); back.scale.set(1.15, 1.0, 0.45); back.position.set(0, 0.05, -0.1); back.castShadow = true; H.add(back);
   for (const sx of [-1, 1]) { const s = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.22, 4, 10), hm); s.position.set(sx * 0.15, 0.05, -0.01); s.rotation.z = sx * 0.08; s.castShadow = true; H.add(s); }
+  // feinere Augenbrauen
+  d.userData.brows?.forEach(b => b.scale.set(0.85, 0.5, 0.7));
   // Lippen
   const lip = box(0.05, 0.012, 0.01, M({ color: o.alt ? 0xb07070 : 0xd8607a, roughness: 0.4 }), 0, 0.055, 0.158, 0.005); H.add(lip); d.userData.lip = lip;
   // Oberteil + Rock
