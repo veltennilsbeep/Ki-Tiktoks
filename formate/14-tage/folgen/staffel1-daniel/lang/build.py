@@ -12,7 +12,8 @@ def S(n, i): return json.load(open(f'{P}/f{n}/plan/timeline.json'))['sentences']
 def dur(n): return json.load(open(f'{P}/f{n}/plan/timeline.json'))['duration']
 # (Folge, Start-Satz, End-Satz [exklusiv, None = bis Schluss], Übergang davor)
 CUT = {1: (None, 29), 2: (None, 35), 3: (5, 34), 4: (6, 35), 5: (6, 34), 6: (6, 35), 7: (6, 36), 8: (6, 32), 9: (6, 33), 10: (6, 36), 11: (6, 34), 12: (6, 32), 13: (6, 33), 14: (6, 34), 15: (6, 32), 16: (5, 31), 17: (3, None)}
-UEB = {n: ('zyklus', f'TAG {n}', f'LEA KOMMT IN {15 - n} TAGEN' if n < 14 else ('LEA KOMMT MORGEN' if n == 14 else 'LEA KOMMT HEUTE')) for n in range(2, 16)}; UEB[16] = ('abend', 'DAS DATE', 'TAG 15 · NACHMITTAGS'); UEB[17] = ('abend', 'DIE FRAGE', 'TAG 15 · ABENDS')
+UEB = {n: ('zyklus', f'TAG {n}', '') for n in range(2, 16)}   # Nils 13.12.: nur „Tag n“, F16/F17 ohne Übergang (gleicher Tag 15)
+KAP = {16: 'Das Date', 17: 'Die Frage'}
 ENC = ['-c:v', 'libx264', '-preset', 'fast', '-tune', 'animation', '-crf', '17', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', '30', '-g', '60',
        '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2']
 def run(a): r = subprocess.run(a, capture_output=True, text=True); assert r.returncode == 0, r.stderr[-2000:]
@@ -28,24 +29,24 @@ def segment(n, i):
 ANS = json.load(open(D + '/ansagen.json')); ANS_MP3 = P + '/audio/ansagen_tage.mp3'
 def uebergang(kind, text, sub, i, key):
     """Nils 13.12.: kurz (≈1,8 s), Haus mit Vorgarten, Ansage „Tag n“ von Richard, Text groß im Bild."""
-    clip = f'{OUT}tn2_{kind}.mp4'
+    clip = f'{OUT}tn3_{kind}.mp4'
     if not os.path.exists(clip):
-        fr = '/tmp/claude-0/tnz2' if kind == 'zyklus' else '/tmp/claude-0/tna2'
-        run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', fr + '/f_%05d.png', '-vf', 'scale=1920:1080:flags=lanczos', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', clip])
-    d = 1.8 if kind == 'zyklus' else 1.4; a = ANS[key]; vs = max(0, a['start'] - 0.04); vl = a['ende'] - vs + 0.12; vo = 0.15
+        fr = '/tmp/claude-0/tnz3'   # 2880x1620 @ 120 fps → Lanczos 1920x1080, je 4 Bilder gemittelt = 30 fps mit Bewegungsunschärfe
+        run(['ffmpeg', '-y', '-v', 'error', '-framerate', '120', '-i', fr + '/f_%05d.png', '-vf', "scale=1920:1080:flags=lanczos,tmix=frames=4:weights='1 2 2 1',framestep=4,setpts=N/30/TB", '-r', '30', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', clip])
+    d = 2.0; a = ANS[key]; vs = max(0, a['start'] - 0.04); vl = a['ende'] - vs + 0.12; vo = 0.15
     d = max(d, vo + vl + 0.15); tx = text.replace(':', '\\:')
     fade = f"if(lt(t,{vo:.2f}),0,if(lt(t,{vo + 0.12:.2f}),(t-{vo:.2f})/0.12,if(lt(t,{d - 0.12:.2f}),1,({d:.2f}-t)/0.12)))"
-    vf = (f"drawtext=fontfile={FONT}:text='{tx}':fontsize=170:fontcolor=white:borderw=10:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-170:alpha='{fade}',"
-          f"drawtext=fontfile={FONT}:text='{sub}':fontsize=48:fontcolor=0xffe066:borderw=6:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-40:alpha='{fade}',format=yuv420p")
+    vf = f"drawtext=fontfile={FONT}:text='{tx}':fontsize=170:fontcolor=white:borderw=10:bordercolor=0x1a1a24:x=(w-text_w)/2:y=(h-text_h)/2-150:alpha='{fade}',format=yuv420p"
     au = (f"[1:a]atrim={vs:.3f}:{vs + vl:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={vl - 0.06:.3f}:d=0.06,adelay={int(vo * 1000)}|{int(vo * 1000)},apad,atrim=0:{d:.3f},aformat=channel_layouts=stereo[v];"
           f"[2:a]volume=0.22,afade=t=out:st=0.5:d=0.3,apad,atrim=0:{d:.3f},aformat=channel_layouts=stereo[w];[v][w]amix=inputs=2:normalize=0[au]")
-    o = f'{OUT}s{i:02d}_ueb2.mp4'
+    o = f'{OUT}s{i:02d}_ueb3.mp4'
     if os.path.exists(o): return o, d
     run(['ffmpeg', '-y', '-v', 'error', '-stream_loop', '-1', '-i', clip, '-i', ANS_MP3, '-i', SFX + 'swoosh_kurz.mp3', '-filter_complex', f'[0:v]trim=0:{d:.3f},setpts=PTS-STARTPTS,{vf}[vv];' + au, '-map', '[vv]', '-map', '[au]', '-t', f'{d:.3f}', *ENC, o]); return o, d
 if __name__ == '__main__':
     bis = int(sys.argv[1]) if len(sys.argv) > 1 else 17; teile = []; t = 0; kap = []
     for n in range(1, bis + 1):
-        if n in UEB: o, d = uebergang(*UEB[n], len(teile), str(n) if n < 16 else ('date' if n == 16 else 'frage')); teile.append(o); kap.append((t, UEB[n][1].title())); t += d
+        if n in KAP: kap.append((t, KAP[n]))
+        if n in UEB: o, d = uebergang(*UEB[n], len(teile), str(n)); teile.append(o); kap.append((t, UEB[n][1].title())); t += d
         elif n == 1: kap.append((0, 'Tag 1'))
         o, d = segment(n, len(teile)); teile.append(o); t += d; print(f'F{n}: {d:.1f} s', flush=True)
     open(OUT + 'liste.txt', 'w').write(''.join(f"file '{x}'\n" for x in teile))
