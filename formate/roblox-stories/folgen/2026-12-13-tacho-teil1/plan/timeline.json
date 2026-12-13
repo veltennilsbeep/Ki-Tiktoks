@@ -1,0 +1,1104 @@
+{
+ "provisional": false,
+ "tempo": 1.1,
+ "duration": 53.43,
+ "audio": 52.529,
+ "fps": 30,
+ "sentences": [
+  {
+   "text": "Mein Chef drückte einer jungen Familie gerade die Schlüssel für ihr erstes Auto in die Hand.",
+   "start": 0.0,
+   "end": 4.342,
+   "f0": 0,
+   "f1": 130,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 0.0,
+     "end": 0.202
+    },
+    {
+     "w": "Chef",
+     "start": 0.222,
+     "end": 0.461
+    },
+    {
+     "w": "drückte",
+     "start": 0.481,
+     "end": 0.793
+    },
+    {
+     "w": "einer",
+     "start": 0.813,
+     "end": 0.978
+    },
+    {
+     "w": "jungen",
+     "start": 0.998,
+     "end": 1.336
+    },
+    {
+     "w": "Familie",
+     "start": 1.356,
+     "end": 1.755
+    },
+    {
+     "w": "gerade",
+     "start": 1.775,
+     "end": 2.198
+    },
+    {
+     "w": "die",
+     "start": 2.218,
+     "end": 2.346
+    },
+    {
+     "w": "Schlüssel",
+     "start": 2.366,
+     "end": 2.79
+    },
+    {
+     "w": "für",
+     "start": 2.81,
+     "end": 2.938
+    },
+    {
+     "w": "ihr",
+     "start": 2.958,
+     "end": 3.159
+    },
+    {
+     "w": "erstes",
+     "start": 3.179,
+     "end": 3.603
+    },
+    {
+     "w": "Auto",
+     "start": 3.623,
+     "end": 3.862
+    },
+    {
+     "w": "in",
+     "start": 3.882,
+     "end": 3.973
+    },
+    {
+     "w": "die",
+     "start": 3.993,
+     "end": 4.158
+    },
+    {
+     "w": "Hand.",
+     "start": 4.178,
+     "end": 4.342
+    }
+   ]
+  },
+  {
+   "text": "Top Zustand, nur vierzigtausend Kilometer.",
+   "start": 4.373,
+   "end": 6.691,
+   "f0": 131,
+   "f1": 201,
+   "words": [
+    {
+     "w": "Top",
+     "start": 4.373,
+     "end": 4.567
+    },
+    {
+     "w": "Zustand,",
+     "start": 4.587,
+     "end": 5.207
+    },
+    {
+     "w": "nur",
+     "start": 5.227,
+     "end": 5.527
+    },
+    {
+     "w": "vierzigtausend",
+     "start": 5.547,
+     "end": 6.168
+    },
+    {
+     "w": "Kilometer.",
+     "start": 6.188,
+     "end": 6.691
+    }
+   ]
+  },
+  {
+   "text": "Und ich hielt das Diagnosegerät, das die Wahrheit kannte.",
+   "start": 6.723,
+   "end": 9.544,
+   "f0": 202,
+   "f1": 286,
+   "words": [
+    {
+     "w": "Und",
+     "start": 6.723,
+     "end": 6.884
+    },
+    {
+     "w": "ich",
+     "start": 6.904,
+     "end": 7.065
+    },
+    {
+     "w": "hielt",
+     "start": 7.085,
+     "end": 7.319
+    },
+    {
+     "w": "das",
+     "start": 7.339,
+     "end": 7.427
+    },
+    {
+     "w": "Diagnosegerät,",
+     "start": 7.447,
+     "end": 8.477
+    },
+    {
+     "w": "das",
+     "start": 8.497,
+     "end": 8.622
+    },
+    {
+     "w": "die",
+     "start": 8.642,
+     "end": 8.73
+    },
+    {
+     "w": "Wahrheit",
+     "start": 8.75,
+     "end": 9.129
+    },
+    {
+     "w": "kannte.",
+     "start": 9.149,
+     "end": 9.544
+    }
+   ]
+  },
+  {
+   "text": "Ein Jahr vorher.",
+   "start": 9.771,
+   "end": 10.643,
+   "f0": 293,
+   "f1": 319,
+   "words": [
+    {
+     "w": "Ein",
+     "start": 9.771,
+     "end": 9.94
+    },
+    {
+     "w": "Jahr",
+     "start": 9.96,
+     "end": 10.167
+    },
+    {
+     "w": "vorher.",
+     "start": 10.187,
+     "end": 10.643
+    }
+   ]
+  },
+  {
+   "text": "Ich bin Mechaniker im Autohaus Stein.",
+   "start": 10.675,
+   "end": 12.383,
+   "f0": 320,
+   "f1": 371,
+   "words": [
+    {
+     "w": "Ich",
+     "start": 10.675,
+     "end": 10.802
+    },
+    {
+     "w": "bin",
+     "start": 10.822,
+     "end": 10.986
+    },
+    {
+     "w": "Mechaniker",
+     "start": 11.006,
+     "end": 11.464
+    },
+    {
+     "w": "im",
+     "start": 11.484,
+     "end": 11.647
+    },
+    {
+     "w": "Autohaus",
+     "start": 11.667,
+     "end": 12.088
+    },
+    {
+     "w": "Stein.",
+     "start": 12.108,
+     "end": 12.383
+    }
+   ]
+  },
+  {
+   "text": "Mein Chef Ralf hatte nur eine Regel: Verkauft wird alles.",
+   "start": 12.415,
+   "end": 15.543,
+   "f0": 372,
+   "f1": 466,
+   "words": [
+    {
+     "w": "Mein",
+     "start": 12.415,
+     "end": 12.574
+    },
+    {
+     "w": "Chef",
+     "start": 12.594,
+     "end": 12.789
+    },
+    {
+     "w": "Ralf",
+     "start": 12.809,
+     "end": 13.112
+    },
+    {
+     "w": "hatte",
+     "start": 13.132,
+     "end": 13.363
+    },
+    {
+     "w": "nur",
+     "start": 13.383,
+     "end": 13.578
+    },
+    {
+     "w": "eine",
+     "start": 13.598,
+     "end": 13.9
+    },
+    {
+     "w": "Regel:",
+     "start": 13.92,
+     "end": 14.295
+    },
+    {
+     "w": "Verkauft",
+     "start": 14.315,
+     "end": 14.868
+    },
+    {
+     "w": "wird",
+     "start": 14.888,
+     "end": 15.155
+    },
+    {
+     "w": "alles.",
+     "start": 15.175,
+     "end": 15.543
+    }
+   ]
+  },
+  {
+   "text": "Unfallwagen?",
+   "start": 15.575,
+   "end": 16.195,
+   "f0": 467,
+   "f1": 486,
+   "words": [
+    {
+     "w": "Unfallwagen?",
+     "start": 15.575,
+     "end": 16.195
+    }
+   ]
+  },
+  {
+   "text": "Wird lackiert.",
+   "start": 16.227,
+   "end": 16.813,
+   "f0": 487,
+   "f1": 504,
+   "words": [
+    {
+     "w": "Wird",
+     "start": 16.227,
+     "end": 16.452
+    },
+    {
+     "w": "lackiert.",
+     "start": 16.472,
+     "end": 16.813
+    }
+   ]
+  },
+  {
+   "text": "Zu viele Kilometer?",
+   "start": 16.845,
+   "end": 17.703,
+   "f0": 505,
+   "f1": 531,
+   "words": [
+    {
+     "w": "Zu",
+     "start": 16.845,
+     "end": 16.943
+    },
+    {
+     "w": "viele",
+     "start": 16.963,
+     "end": 17.156
+    },
+    {
+     "w": "Kilometer?",
+     "start": 17.176,
+     "end": 17.703
+    }
+   ]
+  },
+  {
+   "text": "Wird zurückgedreht.",
+   "start": 17.735,
+   "end": 18.537,
+   "f0": 532,
+   "f1": 556,
+   "words": [
+    {
+     "w": "Wird",
+     "start": 17.735,
+     "end": 17.849
+    },
+    {
+     "w": "zurückgedreht.",
+     "start": 17.869,
+     "end": 18.537
+    }
+   ]
+  },
+  {
+   "text": "Und zurückdrehen musste ich.",
+   "start": 18.569,
+   "end": 19.931,
+   "f0": 557,
+   "f1": 598,
+   "words": [
+    {
+     "w": "Und",
+     "start": 18.569,
+     "end": 18.699
+    },
+    {
+     "w": "zurückdrehen",
+     "start": 18.719,
+     "end": 19.338
+    },
+    {
+     "w": "musste",
+     "start": 19.358,
+     "end": 19.676
+    },
+    {
+     "w": "ich.",
+     "start": 19.696,
+     "end": 19.931
+    }
+   ]
+  },
+  {
+   "text": "Dann hat meine Oma bei ihm ein Auto gekauft, während ich im Urlaub war.",
+   "start": 19.985,
+   "end": 22.951,
+   "f0": 600,
+   "f1": 689,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 19.985,
+     "end": 20.147
+    },
+    {
+     "w": "hat",
+     "start": 20.167,
+     "end": 20.255
+    },
+    {
+     "w": "meine",
+     "start": 20.275,
+     "end": 20.509
+    },
+    {
+     "w": "Oma",
+     "start": 20.529,
+     "end": 20.799
+    },
+    {
+     "w": "bei",
+     "start": 20.819,
+     "end": 20.908
+    },
+    {
+     "w": "ihm",
+     "start": 20.928,
+     "end": 21.089
+    },
+    {
+     "w": "ein",
+     "start": 21.109,
+     "end": 21.235
+    },
+    {
+     "w": "Auto",
+     "start": 21.255,
+     "end": 21.452
+    },
+    {
+     "w": "gekauft,",
+     "start": 21.472,
+     "end": 21.935
+    },
+    {
+     "w": "während",
+     "start": 21.955,
+     "end": 22.177
+    },
+    {
+     "w": "ich",
+     "start": 22.197,
+     "end": 22.286
+    },
+    {
+     "w": "im",
+     "start": 22.306,
+     "end": 22.395
+    },
+    {
+     "w": "Urlaub",
+     "start": 22.415,
+     "end": 22.794
+    },
+    {
+     "w": "war.",
+     "start": 22.814,
+     "end": 22.951
+    }
+   ]
+  },
+  {
+   "text": "Zwei Wochen später blieb sie damit auf der Autobahn liegen.",
+   "start": 22.983,
+   "end": 25.361,
+   "f0": 689,
+   "f1": 761,
+   "words": [
+    {
+     "w": "Zwei",
+     "start": 22.983,
+     "end": 23.172
+    },
+    {
+     "w": "Wochen",
+     "start": 23.192,
+     "end": 23.416
+    },
+    {
+     "w": "später",
+     "start": 23.436,
+     "end": 23.765
+    },
+    {
+     "w": "blieb",
+     "start": 23.785,
+     "end": 23.975
+    },
+    {
+     "w": "sie",
+     "start": 23.995,
+     "end": 24.114
+    },
+    {
+     "w": "damit",
+     "start": 24.134,
+     "end": 24.324
+    },
+    {
+     "w": "auf",
+     "start": 24.344,
+     "end": 24.428
+    },
+    {
+     "w": "der",
+     "start": 24.448,
+     "end": 24.533
+    },
+    {
+     "w": "Autobahn",
+     "start": 24.553,
+     "end": 25.021
+    },
+    {
+     "w": "liegen.",
+     "start": 25.041,
+     "end": 25.361
+    }
+   ]
+  },
+  {
+   "text": "Motorschaden.",
+   "start": 25.393,
+   "end": 26.099,
+   "f0": 762,
+   "f1": 783,
+   "words": [
+    {
+     "w": "Motorschaden.",
+     "start": 25.393,
+     "end": 26.099
+    }
+   ]
+  },
+  {
+   "text": "Es war einer von meinen Wagen.",
+   "start": 26.13,
+   "end": 27.376,
+   "f0": 784,
+   "f1": 821,
+   "words": [
+    {
+     "w": "Es",
+     "start": 26.13,
+     "end": 26.256
+    },
+    {
+     "w": "war",
+     "start": 26.276,
+     "end": 26.402
+    },
+    {
+     "w": "einer",
+     "start": 26.422,
+     "end": 26.62
+    },
+    {
+     "w": "von",
+     "start": 26.64,
+     "end": 26.729
+    },
+    {
+     "w": "meinen",
+     "start": 26.749,
+     "end": 27.021
+    },
+    {
+     "w": "Wagen.",
+     "start": 27.041,
+     "end": 27.376
+    }
+   ]
+  },
+  {
+   "text": "Ralf hat nur gelacht: Gekauft wie gesehen.",
+   "start": 27.408,
+   "end": 29.591,
+   "f0": 822,
+   "f1": 888,
+   "words": [
+    {
+     "w": "Ralf",
+     "start": 27.408,
+     "end": 27.677
+    },
+    {
+     "w": "hat",
+     "start": 27.697,
+     "end": 27.786
+    },
+    {
+     "w": "nur",
+     "start": 27.806,
+     "end": 27.967
+    },
+    {
+     "w": "gelacht:",
+     "start": 27.987,
+     "end": 28.481
+    },
+    {
+     "w": "Gekauft",
+     "start": 28.501,
+     "end": 28.987
+    },
+    {
+     "w": "wie",
+     "start": 29.007,
+     "end": 29.132
+    },
+    {
+     "w": "gesehen.",
+     "start": 29.152,
+     "end": 29.591
+    }
+   ]
+  },
+  {
+   "text": "Und als ich mich geweigert hab, weiter zu drehen, hat er mir vor der ganzen Werkstatt das Gehalt gekürzt.",
+   "start": 29.623,
+   "end": 34.289,
+   "f0": 889,
+   "f1": 1029,
+   "words": [
+    {
+     "w": "Und",
+     "start": 29.623,
+     "end": 29.712
+    },
+    {
+     "w": "als",
+     "start": 29.732,
+     "end": 29.857
+    },
+    {
+     "w": "ich",
+     "start": 29.877,
+     "end": 29.977
+    },
+    {
+     "w": "mich",
+     "start": 29.997,
+     "end": 30.147
+    },
+    {
+     "w": "geweigert",
+     "start": 30.167,
+     "end": 30.582
+    },
+    {
+     "w": "hab,",
+     "start": 30.602,
+     "end": 30.763
+    },
+    {
+     "w": "weiter",
+     "start": 30.783,
+     "end": 31.089
+    },
+    {
+     "w": "zu",
+     "start": 31.109,
+     "end": 31.198
+    },
+    {
+     "w": "drehen,",
+     "start": 31.218,
+     "end": 31.742
+    },
+    {
+     "w": "hat",
+     "start": 31.762,
+     "end": 31.887
+    },
+    {
+     "w": "er",
+     "start": 31.907,
+     "end": 32.032
+    },
+    {
+     "w": "mir",
+     "start": 32.052,
+     "end": 32.141
+    },
+    {
+     "w": "vor",
+     "start": 32.161,
+     "end": 32.249
+    },
+    {
+     "w": "der",
+     "start": 32.269,
+     "end": 32.467
+    },
+    {
+     "w": "ganzen",
+     "start": 32.487,
+     "end": 32.757
+    },
+    {
+     "w": "Werkstatt",
+     "start": 32.777,
+     "end": 33.264
+    },
+    {
+     "w": "das",
+     "start": 33.284,
+     "end": 33.409
+    },
+    {
+     "w": "Gehalt",
+     "start": 33.429,
+     "end": 33.772
+    },
+    {
+     "w": "gekürzt.",
+     "start": 33.792,
+     "end": 34.289
+    }
+   ]
+  },
+  {
+   "text": "Dann kam die große Neueröffnung.",
+   "start": 34.343,
+   "end": 36.023,
+   "f0": 1030,
+   "f1": 1081,
+   "words": [
+    {
+     "w": "Dann",
+     "start": 34.343,
+     "end": 34.533
+    },
+    {
+     "w": "kam",
+     "start": 34.553,
+     "end": 34.743
+    },
+    {
+     "w": "die",
+     "start": 34.763,
+     "end": 34.917
+    },
+    {
+     "w": "große",
+     "start": 34.937,
+     "end": 35.232
+    },
+    {
+     "w": "Neueröffnung.",
+     "start": 35.252,
+     "end": 36.023
+    }
+   ]
+  },
+  {
+   "text": "Presse, Luftballons, roter Teppich.",
+   "start": 36.055,
+   "end": 38.241,
+   "f0": 1082,
+   "f1": 1147,
+   "words": [
+    {
+     "w": "Presse,",
+     "start": 36.055,
+     "end": 36.527
+    },
+    {
+     "w": "Luftballons,",
+     "start": 36.547,
+     "end": 37.396
+    },
+    {
+     "w": "roter",
+     "start": 37.416,
+     "end": 37.774
+    },
+    {
+     "w": "Teppich.",
+     "start": 37.794,
+     "end": 38.241
+    }
+   ]
+  },
+  {
+   "text": "Und ich sollte im Overall neben dem Auto stehen und lächeln.",
+   "start": 38.273,
+   "end": 41.084,
+   "f0": 1148,
+   "f1": 1233,
+   "words": [
+    {
+     "w": "Und",
+     "start": 38.273,
+     "end": 38.364
+    },
+    {
+     "w": "ich",
+     "start": 38.384,
+     "end": 38.512
+    },
+    {
+     "w": "sollte",
+     "start": 38.532,
+     "end": 38.807
+    },
+    {
+     "w": "im",
+     "start": 38.827,
+     "end": 38.955
+    },
+    {
+     "w": "Overall",
+     "start": 38.975,
+     "end": 39.472
+    },
+    {
+     "w": "neben",
+     "start": 39.492,
+     "end": 39.694
+    },
+    {
+     "w": "dem",
+     "start": 39.714,
+     "end": 39.842
+    },
+    {
+     "w": "Auto",
+     "start": 39.862,
+     "end": 40.211
+    },
+    {
+     "w": "stehen",
+     "start": 40.231,
+     "end": 40.581
+    },
+    {
+     "w": "und",
+     "start": 40.601,
+     "end": 40.692
+    },
+    {
+     "w": "lächeln.",
+     "start": 40.712,
+     "end": 41.084
+    }
+   ]
+  },
+  {
+   "text": "Was er nicht wusste: Auf dem Gerät stand der echte Kilometerstand.",
+   "start": 41.266,
+   "end": 44.474,
+   "f0": 1238,
+   "f1": 1334,
+   "words": [
+    {
+     "w": "Was",
+     "start": 41.266,
+     "end": 41.424
+    },
+    {
+     "w": "er",
+     "start": 41.444,
+     "end": 41.506
+    },
+    {
+     "w": "nicht",
+     "start": 41.526,
+     "end": 41.672
+    },
+    {
+     "w": "wusste:",
+     "start": 41.692,
+     "end": 42.106
+    },
+    {
+     "w": "Auf",
+     "start": 42.126,
+     "end": 42.319
+    },
+    {
+     "w": "dem",
+     "start": 42.339,
+     "end": 42.461
+    },
+    {
+     "w": "Gerät",
+     "start": 42.481,
+     "end": 42.957
+    },
+    {
+     "w": "stand",
+     "start": 42.977,
+     "end": 43.135
+    },
+    {
+     "w": "der",
+     "start": 43.155,
+     "end": 43.312
+    },
+    {
+     "w": "echte",
+     "start": 43.332,
+     "end": 43.596
+    },
+    {
+     "w": "Kilometerstand.",
+     "start": 43.616,
+     "end": 44.474
+    }
+   ]
+  },
+  {
+   "text": "Zweihundertvierzigtausend.",
+   "start": 44.506,
+   "end": 46.137,
+   "f0": 1335,
+   "f1": 1384,
+   "words": [
+    {
+     "w": "Zweihundertvierzigtausend.",
+     "start": 44.506,
+     "end": 46.137
+    }
+   ]
+  },
+  {
+   "text": "Und die Reporterin von der Zeitung stand direkt neben mir.",
+   "start": 46.169,
+   "end": 48.78,
+   "f0": 1385,
+   "f1": 1463,
+   "words": [
+    {
+     "w": "Und",
+     "start": 46.169,
+     "end": 46.222
+    },
+    {
+     "w": "die",
+     "start": 46.242,
+     "end": 46.332
+    },
+    {
+     "w": "Reporterin",
+     "start": 46.352,
+     "end": 46.918
+    },
+    {
+     "w": "von",
+     "start": 46.938,
+     "end": 47.027
+    },
+    {
+     "w": "der",
+     "start": 47.047,
+     "end": 47.137
+    },
+    {
+     "w": "Zeitung",
+     "start": 47.157,
+     "end": 47.65
+    },
+    {
+     "w": "stand",
+     "start": 47.67,
+     "end": 47.943
+    },
+    {
+     "w": "direkt",
+     "start": 47.963,
+     "end": 48.257
+    },
+    {
+     "w": "neben",
+     "start": 48.277,
+     "end": 48.55
+    },
+    {
+     "w": "mir.",
+     "start": 48.57,
+     "end": 48.78
+    }
+   ]
+  },
+  {
+   "text": "Schreibt in die Kommentare, ob ich ihn auffliegen lassen soll.",
+   "start": 48.907,
+   "end": 51.197,
+   "f0": 1467,
+   "f1": 1536,
+   "words": [
+    {
+     "w": "Schreibt",
+     "start": 48.907,
+     "end": 49.138
+    },
+    {
+     "w": "in",
+     "start": 49.158,
+     "end": 49.246
+    },
+    {
+     "w": "die",
+     "start": 49.266,
+     "end": 49.353
+    },
+    {
+     "w": "Kommentare,",
+     "start": 49.373,
+     "end": 49.892
+    },
+    {
+     "w": "ob",
+     "start": 49.912,
+     "end": 49.999
+    },
+    {
+     "w": "ich",
+     "start": 50.019,
+     "end": 50.107
+    },
+    {
+     "w": "ihn",
+     "start": 50.127,
+     "end": 50.215
+    },
+    {
+     "w": "auffliegen",
+     "start": 50.235,
+     "end": 50.681
+    },
+    {
+     "w": "lassen",
+     "start": 50.701,
+     "end": 50.932
+    },
+    {
+     "w": "soll.",
+     "start": 50.952,
+     "end": 51.197
+    }
+   ]
+  },
+  {
+   "text": "Folgt für Teil zwei.",
+   "start": 51.229,
+   "end": 52.42,
+   "f0": 1537,
+   "f1": 1573,
+   "words": [
+    {
+     "w": "Folgt",
+     "start": 51.229,
+     "end": 51.539
+    },
+    {
+     "w": "für",
+     "start": 51.559,
+     "end": 51.649
+    },
+    {
+     "w": "Teil",
+     "start": 51.669,
+     "end": 51.942
+    },
+    {
+     "w": "zwei.",
+     "start": 51.962,
+     "end": 52.42
+    }
+   ]
+  }
+ ]
+}
