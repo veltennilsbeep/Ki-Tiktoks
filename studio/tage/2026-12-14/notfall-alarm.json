@@ -20,7 +20,7 @@
     "Blackdetect 0 Schwarzbilder; Nähte zwischen den Render-Hälften sauber; Kontaktblatt aus dem fertigen Video geprüft (Hook, Fahrt, Raupe, Liftstation, Karte)"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil2.mp4",
    "upload": {
     "text": "Flucht auf dem Schneemobil… und unten wartet sein Kumpel 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
@@ -28,7 +28,9 @@
     "tiktok_titel": "Die Gondel – Teil 2"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil2.mp4",
-   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md",
+   "geplant_fuer": "2026-12-15 10:00",
+   "metricool_post": 468084701
   },
   {
    "id": "2026-12-14-notfall-alarm-gondel-teil3",
@@ -51,7 +53,7 @@
     "Blackdetect 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft (Lift, Stiefel, Mittelstation, Anruf, Rückblende, Schluss)"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil3.mp4",
    "upload": {
     "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #ski #sessellift #plottwist",
@@ -59,7 +61,9 @@
     "tiktok_titel": "Die Gondel – Teil 3 (Finale)"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil3.mp4",
-   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md",
+   "geplant_fuer": "2026-12-15 18:00",
+   "metricool_post": 468084867
   }
  ]
 }
