@@ -80,7 +80,7 @@ export function TL(t) {
   du.shadow = y > -0.05;
   du.light = t < EV.tuer ? 0.9 : 1;
   // ---------- Licht ----------
-  st.allDark = t < EV.tuer - 0.1;
+  st.allDark = t < EV.tuer - 0.1; st.dimAll = t >= EV.tuer - 0.1 ? 0.16 : null;
   st.dim = { [R.exit.join(',')]: 0.85, [R.balloons.join(',')]: 0.85, [R.cake.join(',')]: 0.05 };
   const fl = (t0, d) => t > t0 && t < t0 + d ? (Math.sin(t * 61) > 0.1 ? 1 : 0.3) : 1;
   st.flick = fl(EV.sie - 0.05, 0.6) * fl(EV.kichern2, 0.8);
@@ -111,6 +111,7 @@ export function TL(t) {
   }
   if (t > EV.sie - 0.1 && t < EV.am) { st.pg[0] = { x: PIT.x0 - 0.5, z: BR.z + 0.1, head: W_, light: 0.2, s: {} }; st.pg[1] = { x: PIT.x0 - 0.2, z: BR.z - 0.7, head: W_, light: 0.17, s: {} }; }
   if (t > EV.kichern2 - 0.2 && t < EV.q) { const u = sm((t - EV.kichern2 + 0.2) / 1.6); st.pg[0] = { x: lerp(BR.x + 1.0, BR.x - 1.2, u), z: BR.z + 0.05, head: W_, light: 0.18, s: { walk: 0.8, phase: t * 5 } }; st.pg[1] = { x: lerp(BR.x + 2.0, BR.x - 0.3, u), z: BR.z - 0.3, head: W_, light: 0.15, s: { walk: 0.8, phase: t * 5 + 2 } }; }
+  if (st.dimAll) st.pg.forEach(p => { if (p) p.light *= 0.55; });
   // ---------- Dinge ----------
   st.pops = [];
   const P = (t0, p) => { const u = t - t0; if (u >= 0 && u < 1.6) st.pops.push({ ...p, u }); };

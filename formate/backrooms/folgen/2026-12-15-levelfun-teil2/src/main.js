@@ -56,9 +56,9 @@ function setArea(a, k = 1, focus = null, opt = {}) {
     const cells = []; for (let i = 0; i < NI; i++) for (let j = 0; j < NJ; j++) { const c = cc(i, j); cells.push({ i, j, c, d: Math.hypot(c.x - f.x, c.z - f.z) }); }
     cells.sort((a, b) => a.d - b.d);
     pts.forEach((l, n) => { const q = cells[n]; const key = q.i + ',' + q.j; const dark = DARK.has(key); const dim = DIM[key] ?? 1;
-      l.position.set(q.c.x, FH - 0.5, q.c.z); l.color.setHex(WARM); l.distance = 11; l.intensity = dark || opt.allDark ? 0 : 9 * k * FLICK * dim; });
-    for (const key in U.panelMats) { const d = DARK.has(key) || opt.allDark ? 0.03 : (DIM[key] ?? 1); U.panelMats[key].color.setRGB(1.35 * d * FLICK, 1.25 * d * FLICK, 0.95 * d * FLICK); }
-    hemi.intensity = (opt.allDark ? 0.05 : 0.1) * k; hemi.color.setHex(0xffe6a8); hemi.groundColor.setHex(0x3a1010);
+      l.position.set(q.c.x, FH - 0.5, q.c.z); l.color.setHex(WARM); l.distance = 11; l.intensity = dark || opt.allDark ? 0 : 9 * k * FLICK * dim * (opt.dimAll ?? 1); });
+    for (const key in U.panelMats) { const d = DARK.has(key) || opt.allDark ? 0.03 : (DIM[key] ?? 1) * (opt.dimAll ? Math.max(0.12, opt.dimAll) : 1); U.panelMats[key].color.setRGB(1.35 * d * FLICK, 1.25 * d * FLICK, 0.95 * d * FLICK); }
+    hemi.intensity = (opt.allDark || opt.dimAll ? 0.05 : 0.1) * k; hemi.color.setHex(0xffe6a8); hemi.groundColor.setHex(0x3a1010);
     scene.fog.color.setHex(0x1e1608); scene.fog.density = opt.fog ?? 0.06; scene.background.copy(scene.fog.color);
     scene.environmentIntensity = 0.12; renderer.toneMappingExposure = 1.05;
     if (opt.spot) { spot.position.set(...opt.spot.pos); spot.target.position.set(...opt.spot.tgt); spot.target.updateMatrixWorld(); spot.intensity = opt.spot.k; } else spot.intensity = 0;
@@ -111,7 +111,7 @@ function renderAt(t) {
   if (c.roulette) { img = roul.render(c, t); }
   else {
     const area = c.area || st.area;
-    setArea(area, c.light ?? 1, c.focus || { x: st.du.x, z: st.du.z }, { spot: c.spot || st.spot, fog: c.fog, both: c.both, allDark: st.allDark });
+    setArea(area, c.light ?? 1, c.focus || { x: st.du.x, z: st.du.z }, { spot: c.spot || st.spot, fog: c.fog, both: c.both, allDark: st.allDark, dimAll: st.dimAll });
     camera.position.set(...c.pos); camera.fov = c.fov; camera.updateProjectionMatrix(); camera.up.set(0, 1, 0); camera.lookAt(...c.tgt);
     const sh = (c.shake || 0); if (sh) { camera.position.x += Math.sin(t * 53) * sh * 0.6; camera.position.y += Math.sin(t * 61 + 1) * sh * 0.6; camera.rotateZ(Math.sin(t * 37) * sh * 0.3); }
     camera.updateMatrixWorld();
