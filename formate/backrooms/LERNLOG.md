@@ -21,9 +21,13 @@ Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
 | 07.12. | Level 33 Tag 1 | TikTok | 231 | – | – | 10 Likes (Stand 09.12.) |
 | 08.12. | Tage: Level 33 Tag 2 Kino (49 s, 18:03) | TikTok | 211 | – | – | 6 Likes nach ~12 h – wieder altes Niveau |
 | 07./08.12. | Tag 1, Tag 2 | YouTube | noch nicht da | – | – | Metricool zeigt YouTube-Videos nur bis 04.12.; Kanal 21 → 25 Abos |
+| 13.12. | **Roulette: Level 37 Poolrooms (98 s, 18:00)** | TikTok | **1.877** | – | – | 64 Likes, 7 Komm. nach ~13 h – **7× das alte Tage-Niveau (~250)** |
+| 07.–09.12. | Level 33 Tag 1 / 2 / 3 | YouTube | 1.241 / 1.615 / 2.172 | – | – | erste YouTube-Videowerte der Tage-Folgen |
+| 14.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 36 |
 YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 
 ## Erkenntnisse (06.12., Chat mit Nils)
+- 14.12. (Analyse): **Roulette-Neustart zündet auf TikTok:** Level 37 (Teil 1+2 zusammengeschnitten, 98 s) 1.877 Views / 7 Kommentare nach ~13 h – sieben Mal so viel wie jede Tage-Folge. Ein Video ist noch kein Trend, aber das erste echte Signal seit Wochen. Heute 18:00 Level Fun T1, morgen 18:00 T2 (beide eingeplant). Format läuft im Chat mit Nils, nicht in der Routine – kein Themen-Plan.
 - 09.12. (Analyse): **Tag 2 = 211 TikTok-Views** (Tag 1: 231). Zwei Videos im Tage-Format in Folge exakt auf dem alten Niveau (210–290, seit 10 Tagen). Auf TikTok hat weder das neue Format noch der direkte Einstieg etwas bewegt – Nils’ Regel „2 ähnliche Videos klar schwach → kräftig umbauen“ greift für TikTok. YouTube (eigentlicher Maßstab, früher ~1.500) zeigt Metricool noch nicht; Abos +4. Tag 3 geht heute 10:00 raus. Umbau für heute: **erster Frame = Gefahr in Aktion** (Puppe direkt hinter einem rennenden Forscher, Schreck-Moment), Nils’ fester Einstiegssatz läuft über dieser Action statt über ruhigem Reinlaufen; Gefahr in den Titel/Hook-Text (nicht „Tag 4“ vorne). **Für Backrooms gibt es keinen zweiten Produktionslauf** – 18:00-Slot heute leer.
 - 08.12. (Analyse): **Tag 1 = 219 TikTok-Views** – exakt das alte Niveau (215–290). Das Tage-Format hat auf TikTok (noch) nichts geändert; YouTube-Zahl fehlt noch und ist hier der eigentliche Maßstab (vorher ~1.500 für Teil 1). Noch nicht umbauen – Tag 2 (heute 19:00, direkter Einstieg ohne Fahrstuhl) ist der Test „Intro vs. direkt“. Bleiben Tag 2 und 3 bei ~220 TikTok und YouTube unter 1.500, ist das Format auf TikTok gescheitert und braucht einen anderen Hook (z. B. Gefahr zuerst, Forscher in Not ab Frame 0).
 - YouTube: Shorts bleiben bei ~1.000–1.750 hängen (Testgruppe), keins bricht aus. Weitergeschaut 58–63 %, Level Fun 67 % – knapp unter Ziel 70 %.
