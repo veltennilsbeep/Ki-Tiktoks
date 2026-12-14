@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-14",
- "stand": "06:20 – Analyse",
+ "stand": "06:33 – Produktion Notfall-Alarm",
  "zusammenfassung": "14 Tage zieht auf YouTube weiter: Abos 3.480 → 6.460 an einem Tag, Tag 3 hat dort 54k; auf TikTok flacht die Serie langsam ab (F7 58k, F8 53k), alles bis F16 eingeplant. Tier Architekt: Axolotl 43k TikTok in 21 h – zweiter Treffer in Folge, erste Abfrage mit Kommentaren; heute 10:00 Leopardgecko, Thema 15.12. = Degu (Abfrage Bartagame vs. Ratte, bitte absegnen). Notfall-Alarm: gestern ging nichts raus, heute Kaufhaus T3 + Gondel T1; für 16.12. fehlt noch ein Skript. Backrooms Roulette L37: 1.877 TikTok – 7× das alte Niveau.",
  "kanaele": [
   {
@@ -541,5 +541,13 @@
    "skript": "skripte/2026-12-14-gondel-teil2-und-3.md"
   }
  ],
- "skripte": []
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 1 + 2 (Finale) für 16.12.",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie in 2 Teilen, du-Form + Gefahr ab Bild 1: falscher Bademeister will dein Handy, weil du ihn beim Tresor-Klau gefilmt hast. Auflösung: der echte Bademeister, eingesperrt im Technikraum. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-15-hallenbad.md"
+  }
+ ]
 }
