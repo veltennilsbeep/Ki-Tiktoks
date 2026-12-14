@@ -1,0 +1,36 @@
+{
+  "videos": [
+    {
+      "id": "2026-12-14-tier-doku-degu",
+      "format": "Tier-Doku",
+      "ordner": "formate/tier-doku/folgen/2026-12-14-degu",
+      "titel": "Dein Degu braucht KEIN Obst",
+      "dauer": "60 s",
+      "was_neu": [
+        "Thema aus der Leopardgecko-Abfrage (Bartagame vs. Degu): Degu = Nagetier mit Gehege wie der Chinchilla-Hit; Halter-Irrtum im ersten „Aber“: Obst (Zucker → Diabetes). Titel ploppt erst bei „Aber dein Degu …“ auf",
+        "Kürzestes Tier-Doku-Video bisher: 59,5 s (220 Wörter) – Einzug in ~1,2 s (Transportbox auf dem Couchtisch, Gittertür klappt auf, Degu hüpft raus, schnuppert am Apfelschnitz, Obstschale rot durchgestrichen)",
+        "Degu-Modell aus der Abfrage verfeinert: Fell-Textur, helle Augenringe, orange Nagezähne, Pfoten mit Fingerchen, Pinselschwanz, Lider; neue Bewegungen: hüpfen, rennen im Rad, buddeln, Männchen, kauen, putzen, im Sand wälzen, traurig (Ohren hängen)",
+        "Komplett neue Welt: Altbau-Wohnzimmer im Hochparterre (3,3 m Decke, Stuck, Rosette, Dielen, hohe Fenster, Sofa, Bücherregal) in einer Gründerzeit-Straße mit Straßenbahn (fährt durch die Außen-Totale), Blockrand rundherum, Hinterhof mit Kastanie, Kirchturm, Fernsehturm",
+        "6 sachliche Bauten, alle Teil für Teil: Gehege 120×75 (Unterbau mit Türen, Glas, Gitteraufsatz; Plastikhaus rot durchgestrichen), Buddelschicht (3 Schichten steigen, Tunnel an der Scheibe, Degu taucht aus dem Loch auf), Laufrad (geschlossene Lauffläche, dreht sich), Sandbad (Tonschale, Sand, er wälzt sich – Sandwolken), Etage + Schlafhaus für zwei (zweiter Degu zieht ein, beide schauen raus), Futterecke (Heuraufe, Äste, Kräuter)",
+        "Abfrage als 3D-Bühne: Bartagame (nickt, Bart) vs. Ratte (schaut aus dem Karton) – beide Tiere waren schon einmal Zweiter",
+        "Untertitel im unteren Drittel (72 % Bildhöhe, Regel 13.12.)"
+      ],
+      "pruefung": [
+        "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s, Flacker-Skript): ganze Zimmeransichten voller schwarzer Streifen → ein Häuserblock stand mitten im Zimmer (Blockrand-Abschnitte falsch ausgerichtet) → Abschnitte neu gelegt; Gehege zu flach für Innenkameras (Degu-Hintern im Vordergrund, Köpfe angeschnitten) → Gehege 75 cm tief, Degus nach hinten, Kamerapositionen neu; Degu beim Abspann und bei „statt Obst“ stand IN der Kräuterschale bzw. im Sandbad → versetzt; Plastikhaus-Einstellung zeigte den Hintern → Seitenansicht; leere Wand bei „großes Gehege“ → Degu auf dem Tisch schaut hin + Label 120×75 cm; Nagezähne sahen aus wie eine Fliege → kleiner, ohne Kontur; Kräuter-Einstellung wurde vom Schnitt verschluckt → fester Schnitt; Fell-Textur flimmerte beim Hüpfen → weicher; Außen-Totale zu nah am Baum → höher über die Straße",
+        "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Wälzen im Sand, Einstreu-Muster beim Laufen). Ehrlich: Unterbau-/Glas-Einstellungen sind eher karg (nur Möbel vor der Wand), die Kräuter-Einstellung zeigt den Topf erst mit 1–2 Blättern, die Tiere in der Abfrage nehmen nur das untere Drittel ein, Heuraufe wirkt etwas grob",
+        "Ton: Musik 13,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 51 MB, bt709, 30 fps"
+      ],
+      "slot": "10:00",
+      "status": "wartet",
+      "vorschau": "vorschau/2026-12-14-tier-doku-degu.mp4",
+      "skript": "skripte/2026-12-14-degu.md",
+      "abfrage": "Bartagame vs. Ratte",
+      "upload": {
+        "text": "Dein Degu braucht KEIN Obst 🐭 Zucker macht ihn krank – wir bauen Gehege, Buddelschicht, Laufrad, Sandbad, Schlafhaus & Futterecke. Welches Tier als nächstes: Bartagame oder Ratte? #tierarchitekt #degu #nagetiere #haustiere #tiertipps #gehege #animation #shorts",
+        "youtube_titel": "Dein Degu braucht KEIN Obst 🐭",
+        "tiktok_titel": "Dein Degu braucht KEIN Obst 🐭",
+        "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-tier-doku-degu.mp4"
+      }
+    }
+  ]
+}
