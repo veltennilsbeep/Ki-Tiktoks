@@ -31,23 +31,32 @@ intro, story = W[:iStory], W[iStory:]
 INTRO_AT = 0.1
 segs = [{'src': [0, W[iStory - 1][2] + 0.15], 'at': INTRO_AT, 'tempo': 1.0, 'file': 'audio/voiceover.mp3'}]
 iw = [{'w': w, 's': round(INTRO_AT + a, 3), 'e': round(INTRO_AT + b, 3)} for w, a, b in intro]
-# Geschichte: Pausen kürzen
+# Geschichte: NUR echte Stille kürzen (Energie der Aufnahme), nie zwischen Wörtern schneiden, die durchgehend gesprochen sind
 S0 = story[0][1] - 0.03; END = story[-1][2] + 0.25
+_s = _e < _e.max() * 0.025
+SIL = []; i = int(S0 * 100)
+while i < min(len(_s), int(END * 100)):
+    if _s[i]:
+        j = i
+        while j < len(_s) and _s[j]: j += 1
+        if (j - i) * 0.01 >= 0.14: SIL.append((i * 0.01, j * 0.01))
+        i = j
+    else: i += 1
+def tgt_for(t0):
+    prev = [w for w in story if w[1] < t0 + 0.05]
+    w = prev[-1][0] if prev else ''
+    if w in ('Kichern.', 'Stille.', 'immer.', 'gehört.', 'unter.', 'Dunkelheit.'): return 0.4
+    if w.endswith(('.', '?', '!')): return 0.26
+    if w.endswith(':'): return 0.24
+    if w.endswith(','): return 0.14
+    return 0.1
 keep = []; cur = S0
-for i in range(len(story) - 1):
-    a, b = story[i], story[i + 1]; gap = b[1] - a[2]; w = a[0]
-    if w.endswith(('.', '?', '!')): tgt = 0.26
-    elif w.endswith(':'): tgt = 0.24
-    elif w.endswith(','): tgt = 0.10
-    else: tgt = 0.05
-    if w in ('Dann:',): tgt = 0.3
-    if w == 'Pfiff.': tgt = 0.35
-    if w in ('zu.', 'weg.'): tgt = 0.18
-    if w in ('Kichern.', 'Stille.', 'immer.', 'gehört.', 'unter.', 'Dunkelheit.'): tgt = 0.4
-    if w in ('Dann:',): tgt = 0.2
-    if gap > tgt + 0.02:
-        s = a[2] + min(0.04, tgt * 0.6); e = b[1] - (tgt - min(0.04, tgt * 0.6))
-        if e > s: keep.append([cur, s]); cur = e
+for g0, g1 in SIL:
+    if g1 >= END - 0.05: break
+    tgt = tgt_for(g0)
+    if g1 - g0 > tgt + 0.03:
+        s = g0 + min(0.08, tgt * 0.5); e = g1 - (tgt - min(0.08, tgt * 0.5))
+        if e > s + 0.01: keep.append([cur, s]); cur = e
 keep.append([cur, END])
 STORY0 = RL['push1'] + 0.15
 def mapt(t):
