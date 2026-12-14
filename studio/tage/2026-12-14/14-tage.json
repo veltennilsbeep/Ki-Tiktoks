@@ -3,6 +3,19 @@
   "lauf_a": "Slot belegt",
   "folge": 10,
   "slot": "2026-12-14 18:00",
-  "metricool_ids": {"tiktok": 466893903, "youtube": 466893956},
-  "geprueft": "2026-12-14 06:37 (getScheduledPosts, beide PENDING)"
+  "metricool_ids": {
+    "tiktok": 466893903,
+    "youtube": 466893956
+  },
+  "geprueft": "2026-12-14 06:37 (getScheduledPosts, beide PENDING)",
+  "lauf_b": {
+    "ergebnis": "Slot belegt",
+    "folge": 11,
+    "slot": "2026-12-15 10:00",
+    "metricool_ids": {
+      "tiktok": 466893967,
+      "youtube": 466894015
+    },
+    "geprueft": "2026-12-14 09:43 (getScheduledPosts, beide PENDING)"
+  }
 }
