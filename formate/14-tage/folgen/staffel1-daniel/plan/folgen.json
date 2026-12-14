@@ -123,11 +123,15 @@
    "TRAINING"
   ],
   "slot": "2026-12-14 10:00",
-  "metricool_id": 465811745,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-14-14tage-daniel-folge9.mp4",
-  "musikabstand_db": 14.9
+  "musikabstand_db": 14.9,
+  "metricool_id_tiktok": 466893080,
+  "metricool_id_youtube": 466893181,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 10,
@@ -138,11 +142,15 @@
    "SCHLAF"
   ],
   "slot": "2026-12-14 18:00",
-  "metricool_id": 465833318,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-14-14tage-daniel-folge10.mp4",
-  "musikabstand_db": 15.3
+  "musikabstand_db": 15.3,
+  "metricool_id_tiktok": 466893903,
+  "metricool_id_youtube": 466893956,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 11,
@@ -153,11 +161,15 @@
    "SCHLAF"
   ],
   "slot": "2026-12-15 10:00",
-  "metricool_id": 465843005,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-15-14tage-daniel-folge11.mp4",
-  "musikabstand_db": 14.8
+  "musikabstand_db": 14.8,
+  "metricool_id_tiktok": 466893967,
+  "metricool_id_youtube": 466894015,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 12,
@@ -168,11 +180,15 @@
    "DATE-VORBEREITUNG"
   ],
   "slot": "2026-12-15 18:00",
-  "metricool_id": 465857457,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-15-14tage-daniel-folge12.mp4",
-  "musikabstand_db": 15.4
+  "musikabstand_db": 15.4,
+  "metricool_id_tiktok": 466894029,
+  "metricool_id_youtube": 466894098,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 13,
@@ -183,11 +199,15 @@
    "DATE-VORBEREITUNG"
   ],
   "slot": "2026-12-16 10:00",
-  "metricool_id": 466260801,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-16-14tage-daniel-folge13-v2.mp4",
-  "musikabstand_db": 15.4
+  "musikabstand_db": 15.4,
+  "metricool_id_tiktok": 466894115,
+  "metricool_id_youtube": 466894159,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 14,
@@ -198,11 +218,15 @@
    "PRALINEN"
   ],
   "slot": "2026-12-16 18:00",
-  "metricool_id": 465894774,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-16-14tage-daniel-folge14.mp4",
-  "musikabstand_db": 15.5
+  "musikabstand_db": 15.5,
+  "metricool_id_tiktok": 466894165,
+  "metricool_id_youtube": 466894208,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 15,
@@ -213,11 +237,15 @@
    "PRALINEN"
   ],
   "slot": "2026-12-17 10:00",
-  "metricool_id": 465903178,
+  "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-17-14tage-daniel-folge15.mp4",
-  "musikabstand_db": 15.2
+  "musikabstand_db": 15.2,
+  "metricool_id_tiktok": 466894224,
+  "metricool_id_youtube": 466894272,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 16,
@@ -228,10 +256,14 @@
   ],
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "slot": "2026-12-17 18:00",
-  "metricool_id": 466232739,
+  "metricool_id": null,
   "status": "eingeplant",
   "video": "videos/2026-12-17-14tage-daniel-folge16-v2.mp4",
-  "musikabstand_db": 14.8
+  "musikabstand_db": 14.8,
+  "metricool_id_tiktok": 466894282,
+  "metricool_id_youtube": 466894345,
+  "youtube_endsequenz": true,
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
  },
  {
   "n": 17,
