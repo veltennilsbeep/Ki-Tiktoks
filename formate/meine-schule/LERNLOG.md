@@ -42,7 +42,10 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 
 | 13.12. | Roblox-Story „Die Fernbedienung“ T1 (54 s, 18:00, neues Format `roblox-stories`) | TikTok | 244 | – | – | 18 Likes, 4 Komm. nach ~12 h |
 | 14.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 76 |
+| 14.12. | Roblox-Story „Der Tacho“ T1 (52 s, 18:00) | TikTok | 232 | – | – | 6 Likes, 0 Komm. nach ~13 h |
+| 13.12. | Fernbedienung T1 | TikTok | 269 | – | – | 19 Likes, 5 Komm. (Stand 15.12.) |
 ## Erkenntnisse
+- 15.12. (Analyse): Zweites Story-Video (Tacho T1) 232 Views / 0 Kommentare nach ~13 h – das neue Format liegt genau auf dem alten Niveau (230–300). Noch kein Signal; läuft im Chat mit Nils.
 - 14.12. (Analyse): Erstes Video im neuen Roblox-Story-Format (Fernbedienung T1, Chef klaut Idee) startet mit **244 Views / 4 Kommentaren** nach ~12 h – gleiches Niveau wie die letzten Schul-Folgen (230–300), also noch kein Unterschied. Heute 18:00 „Der Tacho“ T1. Format wird mit Nils im Chat gemacht – keine Pläne aus der Routine.
 - 12.12. (Analyse, Format pausiert): Drachenrennen (letztes eingeplantes, 11.12. 10:00) nur **221 Views / 11 Likes** nach ~20 h – auf dem Niveau von Zauberschule (240) und Krimi (288). Die letzten drei Fantasy/Krimi/Wettkampf-Folgen liegen alle bei ~250, die Wunsch-Systeme (Noten-Geld 2.862, Superkraft 3.225) 10× drüber. YouTube-Abos 72 (+10). Keine Themen/Pläne (pausiert).
 - 11.12. (Analyse, Format pausiert): Zauberschule (236) und Tierschule-Krimi (280) sind klar unter Noten-Geld (2.850) und Superkraft (3.219) – die Wunsch-Systeme („Geld für Noten“, „Superkraft mit 12“) schlagen Fantasy (Zauberschule) und Krimi deutlich. Heute 10:00 läuft noch Drachenrennen (letztes eingeplantes Video). Für Nils' Neuausrichtung: der Hook „ein Schulsystem, das jedes Kind sofort will“ ist das Einzige, was über 2.000 kam (+ See 10,8k auf YouTube). Keine Themen/Pläne (pausiert).

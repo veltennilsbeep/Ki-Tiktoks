@@ -1,0 +1,11 @@
+{
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 1 + 2 (Finale) für 16.12.",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie in 2 Teilen, du-Form + Gefahr ab Bild 1: falscher Bademeister will dein Handy, weil du ihn beim Tresor-Klau gefilmt hast. Auflösung: der echte Bademeister, eingesperrt im Technikraum. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-15-hallenbad.md"
+  }
+ ]
+}

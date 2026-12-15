@@ -34,6 +34,14 @@
 | 10.–12.12. | F1 / F2 / F3 / F4 / F5 / F6 | TikTok | 1.387.946 / 240.373 / 120.558 / 457.722 / 122.465 / 87.014 | – | – | Stand 14.12. |
 | 10.–11.12. | Tag 1 / 2 / 3 / 4 | YouTube | 5.130 / 7.848 / **53.663** / 27.428 | Ø 18 / 28 / 24 / 24 s | – | erste YouTube-Videowerte in Metricool; Tag 3 (Aufräumen) ist auf YouTube der Hit, nicht Tag 1 |
 | 14.12. | (Kanal gesamt) | YouTube | – | – | – | **Abos 3.480 → 6.460 (+2.980)** |
+| 13.12. | F7 Brille / F8 Outfit | TikTok | 72.197 / 79.482 | – | – | 3.465 / 4.440 Likes, 271 / 271 Komm. (Stand 15.12.) |
+| 14.12. | F9 Bart (56 s, 10:00) | TikTok | 74.242 | – | – | 4.167 Likes, 224 Komm., 323 Shares nach ~21 h – besser als F7 (58k) zur gleichen Zeit |
+| 14.12. | F10 Training (56 s, 18:00) | TikTok | 54.122 | – | – | 3.451 Likes, 149 Komm., 300 Shares nach ~13 h – wie F8 (53k) |
+| 12.12. | F5 Zähne / F6 Haut | TikTok | 132.712 / 96.949 | – | – | Stand 15.12. |
+| 10.–11.12. | F1 / F2 / F3 / F4 | TikTok | 1.465.492 / 248.936 / 127.678 / 494.096 | – | – | Stand 15.12. |
+| 15.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 6.460 → **7.280 (+820)** – Zuwachs nur noch ein Viertel vom Vortag; Videowerte ab Tag 5 noch nicht in Metricool |
+
+- 15.12. (Analyse): **TikTok hat sich auf ~55–80k pro Folge eingependelt** (F9 Bart 74k nach 21 h, F10 Training 54k nach 13 h – beide auf F7/F8-Niveau, das Abbröckeln stoppt). F1 bei 1,47 Mio. **YouTube-Abos nur noch +820 (7.280)** nach +2.980 am Vortag – die YouTube-Welle flacht ab; ob das lange Video (Endsequenz ab F9) Wiedergabestunden bringt, sieht man erst, wenn Metricool die Videowerte nachliefert.
 
 - 14.12. (Analyse): **YouTube legt wieder +2.980 Abos drauf (6.460)** – erste Videowerte: Tag 3 Aufräumen 53,7k, Tag 4 Haare 27,4k (Ø 24 s ≈ 45 %). Auf TikTok flacht die Serie langsam ab: F7 Brille 58k nach 21 h (F5 nach 20 h: 103k), F8 Outfit 53k nach 13 h (F6 60k, F4 110k) – jede Folge bringt etwa 10–40 % weniger als die vorige im gleichen Zeitfenster, aber jede liegt 200× über dem alten Kanal-Niveau und die Kommentare (230–270) bleiben stabil. Normaler Serien-Verlauf, kein Umbau. Der eigentliche Hebel ist jetzt das lange Video (YouTube-Werbung über die Endsequenz ab F9) – messen, ob Wiedergabestunden steigen. Bis F16 (17.12.) alles eingeplant; kein Themen-Plan nötig.
 
