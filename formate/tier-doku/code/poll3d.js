@@ -210,3 +210,48 @@ export function poseDegu(S, p) {
   u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 1.6 - i * 0.5) * 0.1; s.rotation.x = i < 2 ? 0.3 : -0.04; });
   const blink = Math.sin(tf * 1.05 + 1.3) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
 }
+// Rennmaus (Gerbil): sandfarben-goldenes Fell, weißer Bauch, große dunkle Augen, kleine runde Ohren,
+// lange Hinterfüße, langer behaarter Schwanz mit dunkler Quaste. Sitzt gern aufrecht (Männchen).
+const gerFur = () => canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#d9a45e'; g.fillRect(0, 0, w, h); let s = 17; const r = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  for (let i = 0; i < 1000; i++) { g.fillStyle = r() < 0.5 ? '#c08a48' : '#ebbc78'; g.fillRect(r() * w, r() * h, 2, 5 + r() * 4); } for (let i = 0; i < 160; i++) { g.fillStyle = '#5a4030'; g.fillRect(r() * w, r() * h, 1.5, 4); } });
+export function makeGerbil() {
+  const G = { group: 'gerbil' }, fur = new THREE.MeshLambertMaterial({ color: '#ffffff', map: gerFur() }), fur2 = mat('#b98245'), belly = mat('#fbf6ee'), earM = mat('#c99a72'), earIn = mat('#f0bfae'), eyeM = mat('#14111a'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' }), pink = mat('#f0c0b4');
+  const root = new THREE.Group();
+  const body = group(root, [0, 0.042, 0]);
+  add(body, new THREE.SphereGeometry(1, 24, 16), fur, [0, 0, -0.01], [0, 0, 0], [0.04, 0.04, 0.06], G);
+  add(body, new THREE.SphereGeometry(1, 18, 12), belly, [0, -0.012, 0.006], [0, 0, 0], [0.031, 0.029, 0.047], G);
+  const neck = group(body, [0, 0.022, 0.04]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(1, 22, 16), fur, [0, 0.006, 0.016], [0, 0, 0], [0.028, 0.026, 0.03], G);
+  add(head, new THREE.SphereGeometry(1, 16, 12), fur, [0, -0.001, 0.036], [0, 0, 0], [0.016, 0.015, 0.018], G);   // kurze Schnauze
+  add(head, new THREE.SphereGeometry(1, 12, 10), belly, [0, -0.009, 0.036], [0, 0, 0], [0.012, 0.007, 0.014], G);
+  const nose = add(head, new THREE.SphereGeometry(0.0042, 12, 10), mat('#e8a0a0'), [0, 0.001, 0.053], [0, 0, 0], 1, G);
+  // große, glänzende Augen mit hellem Ring
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.019, 0.013, 0.028]); add(e, new THREE.SphereGeometry(0.0085, 14, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G);
+    add(e, new THREE.SphereGeometry(0.0028, 8, 6), white, [sx * 0.002, 0.0035, 0.0055], [0, 0, 0], 1, { ...G, cast: false }); add(e, new THREE.SphereGeometry(0.0013, 6, 5), white, [-sx * 0.002, -0.003, 0.0068], [0, 0, 0], 1, { ...G, cast: false });
+    add(e, new THREE.TorusGeometry(0.0092, 0.0013, 6, 18), belly, [0, 0, 0.001], [0, sx * 0.9, 0], 1, { group: 'gerER', cast: false, noPass: true }); return e; });
+  const ears = [-1, 1].map(sx => { const e = group(head, [sx * 0.019, 0.027, 0.004], [0, 0, -sx * 0.45]);
+    add(e, new THREE.SphereGeometry(1, 16, 12), earM, [0, 0.009, 0], [0, 0, 0], [0.011, 0.012, 0.0035], G); add(e, new THREE.SphereGeometry(1, 14, 10), earIn, [0, 0.009, 0.002], [0, 0, 0], [0.007, 0.008, 0.002], G); return e; });
+  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const wg = new THREE.CylinderGeometry(0.0005, 0.0005, 0.034, 4); wg.rotateZ(PI / 2); wg.translate(sx * 0.018, 0, 0);
+    add(head, wg, mat('#4a3a30'), [sx * 0.007, -0.002 + k * 0.0035, 0.047], [0, sx * -0.25, (k - 1) * 0.18 * sx], 1, { group: 'gerW', cast: false, noPass: true }); }
+  // Vorderpfötchen (vor der Brust), lange Hinterfüße
+  const paws = [];
+  for (const [x, z, fr] of [[-0.016, 0.042, 1], [0.016, 0.042, 1], [-0.03, -0.03, 0], [0.03, -0.03, 0]]) { const pw = group(root, [x, 0, z]);
+    add(pw, new THREE.SphereGeometry(1, 10, 8), fr ? belly : fur, [0, 0.016, 0], [0, 0, 0], fr ? [0.0055, 0.013, 0.0055] : [0.016, 0.022, 0.024], G);
+    add(pw, new THREE.SphereGeometry(1, 10, 8), pink, [0, 0.003, fr ? 0.005 : 0.016], [0, 0, 0], fr ? [0.005, 0.0025, 0.007] : [0.007, 0.003, 0.02], G); paws.push(pw); }
+  // langer, behaarter Schwanz mit Quaste
+  const tail = []; let tp = group(body, [0, -0.02, -0.065]);
+  for (let i = 0; i < 10; i++) { const r = 0.0048 * (1 - i / 16); const s = group(tp, [0, 0, i ? -0.014 : 0]); const cg = new THREE.CylinderGeometry(r * 0.92, r, 0.016, 8); cg.rotateX(PI / 2); cg.translate(0, 0, -0.007);
+    add(s, cg, fur2, [0, 0, 0], [0, 0, 0], 1, G); if (i === 9) add(s, new THREE.SphereGeometry(1, 12, 8), mat('#4a3424'), [0, 0, -0.016], [0, 0, 0], [0.007, 0.007, 0.018], G); tail.push(s); tp = s; }
+  root.userData = { body, neck, head, nose, eyes, ears, tail, paws };
+  return root;
+}
+export function poseGerbil(S, p) {
+  const u = S.userData, tf = p.tf || 0, rear = p.rear || 0;
+  u.body.rotation.x = -rear * 0.95; u.body.position.y = 0.042 + rear * 0.035;
+  u.paws.slice(0, 2).forEach((pw, k) => { pw.position.y = rear * 0.068 + Math.max(0, Math.sin(tf * 9 + k)) * 0.004 * rear; pw.position.z = 0.042 - rear * 0.012; });
+  u.neck.rotation.set((p.headX || 0) + rear * 0.85, p.headY || 0, p.headZ || 0);
+  u.nose.scale.setScalar(1 + 0.22 * Math.max(0, Math.sin(tf * 22)) * (p.sniff ?? 1));
+  u.ears.forEach((e, k) => { e.rotation.x = Math.max(0, Math.sin(tf * 3.1 + k * 1.3)) ** 8 * 0.45; });
+  u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 1.8 - i * 0.45) * 0.12; s.rotation.x = i < 2 ? 0.45 - rear * 0.2 : -0.05; });
+  const blink = Math.sin(tf * 1.2 + 0.4) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}

@@ -35,7 +35,8 @@ export function planShots(main, hard, duration, toNew, toOld, { MIN = 1.0, MAX =
   const cuts = [];
   for (let c = 0; c + 1 < hardX.length; c++) {
     const A = hardX[c], B = hardX[c + 1], L = B - A;
-    if (L <= MAX) { cuts.push(A); continue; }
+    if (L <= MAX + 0.2) { cuts.push(A); continue; }   // bis 1,7 s lieber eine Einstellung als zwei unter 0,9 s
+    if (L < 2 * MIN + 0.1) { cuts.push(A, A + L / 2); continue; }   // kurzer Abschnitt zwischen zwei harten Schnitten: genau halbieren (je ≥ 0,9 s statt 1,0 + 0,8)
     const P = [{ x: A, key: 1 }, ...keyX.filter(x => x > A + 0.3 && x < B - 0.3).map(x => ({ x, key: 1 })), { x: B, key: 1 }];
     for (let x = A + MIN; x < B - 0.3; x += 0.05) P.push({ x, key: 0 });
     P.sort((a, b) => a.x - b.x);
