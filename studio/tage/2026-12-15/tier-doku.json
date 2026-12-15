@@ -1,0 +1,35 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-15-tier-doku-ratte",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-15-ratte",
+   "titel": "Halte eine Ratte NIEMALS allein",
+   "dauer": "61 s",
+   "was_neu": [
+    "Thema aus der Degu-Abfrage (laut Plan Ratte statt Bartagame: Fell + Nager + Gruppentier = Chinchilla-Muster). Hook „Halte eine Ratte NIEMALS allein“, Titel ploppt erst beim „Aber“ (~1,3 s) auf; Einzug in ~1 s (Transportbox auf dem Teppich, Gittertür klappt auf)",
+    "Zum ersten Mal zwei Ratten von Anfang an: Agouti + Schwester (weiß mit grauer Kappe) – neues, detailliertes Rattenmodell (Fell-Textur, rosa Ohren/Pfoten/Schwanz, Nagezähne, Lider) mit Klettern, Liegen in der Hängematte, Buddeln, Nagen und eingerollt Schlafen",
+    "Komplett neue Welt: Wohnstube im 1. Stock eines Fachwerkhauses am Marktplatz (Fachwerk + Deckenbalken innen, Kachelofen, Sprossenfenster, Flickenteppich), Altstadt mit Fachwerk-Giebeln im Straßenraster bis zum Horizont, Brunnen, Marktstände, Kirche; Nachmittag → Abend mit warm erleuchteten Fenstern in der Außen-Totale",
+    "Erstes hohes Gehege mit 3 Etagen (1 m × 60 cm × 1,6 m), Kamera bei allem im Gehege innen; 6 Bauten Teil für Teil: Gehege, Hängematten + Kletterseil, Nage-Ecke, Buddelkiste (Futter versinkt in der Erde), Auslauf auf dem Teppich (Rampe aus der Tür, Brücke, Röhre, Tunnel), Kuschelhaus (beide schlafen eingerollt – Blick durch den runden Eingang)",
+    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Rennmaus (neu modelliert, große Augen, Quastenschwanz, schaut aus dem Karton)",
+    "60,9 s – im Zielbereich knapp 1 Minute; Schnitte zwischen zwei harten Schnitten jetzt gleichmäßig geteilt (keine 0,75-s-Einstellungen mehr)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (4 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, Hook mit 6 Bildern/s, Flacker-/Schwarzbild-Skript): Etagen-Bretter, Rampen und Seil hingen vor der Innenkamera → Etagen enden 15 cm vor der Front, Rampen nach hinten, Seil an die rechte Wand; Wannenrand war eine geschlossene Platte (alles blau) → nur noch Rand-Leisten; Regal war ein geschlossener Kasten (Bücher unsichtbar) → offenes Regal; Lücke neben unserem Haus zeigte Himmel → zwei schmale Nachbarhäuser; Z-Fighting Hausfront ↔ Zimmerwand und Dachkante → 1–2 cm versetzt; Tunnel lag als Halbschale seitlich → richtig herum; Hängematten-Bänder schwarz und zu nah vor der Linse → Stoff-Farbe, Matten weiter nach hinten; Kuschelhaus-Bau von Ratten verdeckt → Ratten nach links, Kamera von rechts; Ratte von hinten bei „Schwester“ → Kamera von vorne; Abend-Fenster wirkten blass-lila → eigene Abend-Fassadentextur mit warm leuchtenden Fenstern; Boden der Transportbox flackerte an der Kante → eingerückt; 9 Einstellungen unter 1 s → gleichmäßig geteilt",
+    "Durchgang 2 (Vorschau neu + final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gittertür klappt vor dem Gitter auf, Fell beim Laufen). Ehrlich: Einige Innen-Nahaufnahmen sind sehr nah (Ratte füllt das Bild), der Tunnel ist nur kurz zu sehen, Hängematten-Bänder sind in einer Einstellung im Vordergrund, bei „Bodenwanne“ sieht man erst nur das Gestell",
+    "Ton: Musik 13,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“; 62 MB, bt709, 30 fps"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-15-tier-doku-ratte.mp4",
+   "skript": "skripte/2026-12-15-ratte.md",
+   "abfrage": "Bartagame vs. Rennmaus",
+   "upload": {
+    "text": "Halte eine Ratte NIEMALS allein 🐀 Ratten sind Gruppentiere – wir bauen hohes Gehege, Hängematten, Nage-Ecke, Buddelkiste, Auslauf & Kuschelhaus. Welches Tier als nächstes: Bartagame oder Rennmaus? #tierarchitekt #ratte #ratten #haustiere #tiertipps #gehege #animation #shorts",
+    "youtube_titel": "Halte eine Ratte NIEMALS allein 🐀",
+    "tiktok_titel": "Halte eine Ratte NIEMALS allein 🐀",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-tier-doku-ratte.mp4"
+   }
+  }
+ ]
+}
