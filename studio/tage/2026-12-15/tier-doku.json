@@ -20,7 +20,7 @@
     "Ton: Musik 13,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“; 62 MB, bt709, 30 fps"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-15-tier-doku-ratte.mp4",
    "skript": "skripte/2026-12-15-ratte.md",
    "abfrage": "Bartagame vs. Rennmaus",
@@ -28,8 +28,10 @@
     "text": "Halte eine Ratte NIEMALS allein 🐀 Ratten sind Gruppentiere – wir bauen hohes Gehege, Hängematten, Nage-Ecke, Buddelkiste, Auslauf & Kuschelhaus. Welches Tier als nächstes: Bartagame oder Rennmaus? #tierarchitekt #ratte #ratten #haustiere #tiertipps #gehege #animation #shorts",
     "youtube_titel": "Halte eine Ratte NIEMALS allein 🐀",
     "tiktok_titel": "Halte eine Ratte NIEMALS allein 🐀",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-tier-doku-ratte.mp4"
-   }
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-tier-doku-ratte.mp4",
+    "metricool_id": 469824514
+   },
+   "geplant_fuer": "2026-12-16 10:00"
   }
  ]
 }
