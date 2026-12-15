@@ -170,7 +170,7 @@ if os.path.exists(VO):
     def place(y, t):
         i = int(t * SR); n = min(len(y), N - i)
         if n > 0: vo[i:i + n] += y[:n]
-    for g in seg['intro']: y = fade(piece(*g['src'], g['tempo'], g.get('file', VO)), 0.005, 0.03); y = y * (0.12 / np.sqrt((y[np.abs(y).mean(1) > np.abs(y).mean(1).max() * 0.05] ** 2).mean())) * db(1.5); place(y, g['at'])
+    for g in seg['intro']: y = fade(piece(*g['src'], g['tempo'], g.get('file', VO)), 0.005, 0.03); y = y * (0.12 / np.sqrt((y[np.abs(y).mean(1) > np.abs(y).mean(1).max() * 0.05] ** 2).mean())) * db(-3.5); place(y, g['at'])  # Intro-Stimme 5 dB leiser (Nils 15.12.)
     # Geschichte: Stücke ohne Pausen hart aneinander (5 ms Blende), dann atempo
     raw = load(VO); parts = []
     for a, b in seg['story']['keep']:
