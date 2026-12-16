@@ -1,0 +1,1112 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.96,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.2
+},
+{
+"w": "ist",
+"start": 0.24,
+"end": 0.373
+},
+{
+"w": "Daniel.",
+"start": 0.4,
+"end": 0.96
+}
+]
+},
+{
+"text": "Er übt gerade mit einer Pappfigur, wie man mit Mädchen redet.",
+"start": 1.36,
+"end": 4.4,
+"words": [
+{
+"w": "Er",
+"start": 1.36,
+"end": 1.44
+},
+{
+"w": "übt",
+"start": 1.52,
+"end": 1.68
+},
+{
+"w": "gerade",
+"start": 1.8,
+"end": 2.0
+},
+{
+"w": "mit",
+"start": 2.08,
+"end": 2.16
+},
+{
+"w": "einer",
+"start": 2.24,
+"end": 2.4
+},
+{
+"w": "Pappfigur,",
+"start": 2.48,
+"end": 3.04
+},
+{
+"w": "wie",
+"start": 3.12,
+"end": 3.2
+},
+{
+"w": "man",
+"start": 3.28,
+"end": 3.36
+},
+{
+"w": "mit",
+"start": 3.44,
+"end": 3.52
+},
+{
+"w": "Mädchen",
+"start": 3.6,
+"end": 3.92
+},
+{
+"w": "redet.",
+"start": 4.0,
+"end": 4.4
+}
+]
+},
+{
+"text": "Und das war Daniel vor vierzehn Tagen, als er erfahren hat, dass seine Discord-Freundin Lea kommt.",
+"start": 4.88,
+"end": 10.0,
+"words": [
+{
+"w": "Und",
+"start": 4.88,
+"end": 5.04
+},
+{
+"w": "das",
+"start": 5.16,
+"end": 5.28
+},
+{
+"w": "war",
+"start": 5.36,
+"end": 5.44
+},
+{
+"w": "Daniel",
+"start": 5.52,
+"end": 5.84
+},
+{
+"w": "vor",
+"start": 5.92,
+"end": 6.0
+},
+{
+"w": "vierzehn",
+"start": 6.08,
+"end": 6.4
+},
+{
+"w": "Tagen,",
+"start": 6.48,
+"end": 6.96
+},
+{
+"w": "als",
+"start": 7.04,
+"end": 7.12
+},
+{
+"w": "er",
+"start": 7.16,
+"end": 7.2
+},
+{
+"w": "erfahren",
+"start": 7.28,
+"end": 7.6
+},
+{
+"w": "hat,",
+"start": 7.68,
+"end": 7.92
+},
+{
+"w": "dass",
+"start": 8.0,
+"end": 8.08
+},
+{
+"w": "seine",
+"start": 8.12,
+"end": 8.32
+},
+{
+"w": "Discord-Freundin",
+"start": 8.44,
+"end": 9.12
+},
+{
+"w": "Lea",
+"start": 9.2,
+"end": 9.44
+},
+{
+"w": "kommt.",
+"start": 9.52,
+"end": 10.0
+}
+]
+},
+{
+"text": "Und sie weiß nicht, wie er wirklich aussieht.",
+"start": 10.24,
+"end": 12.52,
+"words": [
+{
+"w": "Und",
+"start": 10.24,
+"end": 10.32
+},
+{
+"w": "sie",
+"start": 10.4,
+"end": 10.48
+},
+{
+"w": "weiß",
+"start": 10.56,
+"end": 10.8
+},
+{
+"w": "nicht,",
+"start": 10.88,
+"end": 11.067
+},
+{
+"w": "wie",
+"start": 11.093,
+"end": 11.12
+},
+{
+"w": "er",
+"start": 11.2,
+"end": 11.36
+},
+{
+"w": "wirklich",
+"start": 11.413,
+"end": 11.68
+},
+{
+"w": "aussieht.",
+"start": 11.76,
+"end": 12.52
+}
+]
+},
+{
+"text": "Heute ist es so weit.",
+"start": 12.8,
+"end": 14.16,
+"words": [
+{
+"w": "Heute",
+"start": 12.8,
+"end": 13.12
+},
+{
+"w": "ist",
+"start": 13.2,
+"end": 13.28
+},
+{
+"w": "es",
+"start": 13.36,
+"end": 13.44
+},
+{
+"w": "so",
+"start": 13.52,
+"end": 13.6
+},
+{
+"w": "weit.",
+"start": 13.76,
+"end": 14.16
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 14.37,
+"end": 16.53,
+"words": [
+{
+"w": "Und",
+"start": 14.37,
+"end": 14.45
+},
+{
+"w": "jetzt",
+"start": 14.53,
+"end": 14.69
+},
+{
+"w": "das,",
+"start": 14.85,
+"end": 15.17
+},
+{
+"w": "was",
+"start": 15.25,
+"end": 15.33
+},
+{
+"w": "knapp",
+"start": 15.41,
+"end": 15.65
+},
+{
+"w": "verloren",
+"start": 15.73,
+"end": 16.05
+},
+{
+"w": "hat:",
+"start": 16.13,
+"end": 16.53
+}
+]
+},
+{
+"text": "Date-Vorbereitung.",
+"start": 16.77,
+"end": 18.13,
+"words": [
+{
+"w": "Date-Vorbereitung.",
+"start": 16.77,
+"end": 18.13
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 18.53,
+"end": 19.17,
+"words": [
+{
+"w": "Also",
+"start": 18.53,
+"end": 18.77
+},
+{
+"w": "gut.",
+"start": 18.85,
+"end": 19.17
+}
+]
+},
+{
+"text": "Es ist der große Tag.",
+"start": 19.49,
+"end": 20.93,
+"words": [
+{
+"w": "Es",
+"start": 19.49,
+"end": 19.65
+},
+{
+"w": "ist",
+"start": 19.73,
+"end": 19.89
+},
+{
+"w": "der",
+"start": 19.97,
+"end": 20.05
+},
+{
+"w": "große",
+"start": 20.13,
+"end": 20.45
+},
+{
+"w": "Tag.",
+"start": 20.53,
+"end": 20.93
+}
+]
+},
+{
+"text": "Sein Date hat folgende Probleme:",
+"start": 21.33,
+"end": 23.13,
+"words": [
+{
+"w": "Sein",
+"start": 21.33,
+"end": 21.49
+},
+{
+"w": "Date",
+"start": 21.65,
+"end": 21.81
+},
+{
+"w": "hat",
+"start": 21.89,
+"end": 21.97
+},
+{
+"w": "folgende",
+"start": 22.05,
+"end": 22.37
+},
+{
+"w": "Probleme:",
+"start": 22.45,
+"end": 23.13
+}
+]
+},
+{
+"text": "Er hat keinen Plan.",
+"start": 23.33,
+"end": 24.57,
+"words": [
+{
+"w": "Er",
+"start": 23.33,
+"end": 23.41
+},
+{
+"w": "hat",
+"start": 23.49,
+"end": 23.57
+},
+{
+"w": "keinen",
+"start": 23.65,
+"end": 23.89
+},
+{
+"w": "Plan.",
+"start": 23.97,
+"end": 24.57
+}
+]
+},
+{
+"text": "Sein einziges Parfum riecht nach Energydrink.",
+"start": 24.77,
+"end": 27.25,
+"words": [
+{
+"w": "Sein",
+"start": 24.77,
+"end": 24.93
+},
+{
+"w": "einziges",
+"start": 25.01,
+"end": 25.33
+},
+{
+"w": "Parfum",
+"start": 25.41,
+"end": 25.81
+},
+{
+"w": "riecht",
+"start": 25.89,
+"end": 26.13
+},
+{
+"w": "nach",
+"start": 26.183,
+"end": 26.29
+},
+{
+"w": "Energydrink.",
+"start": 26.37,
+"end": 27.25
+}
+]
+},
+{
+"text": "Und Dates kennt er nur aus Videospielen.",
+"start": 27.41,
+"end": 29.81,
+"words": [
+{
+"w": "Und",
+"start": 27.41,
+"end": 27.57
+},
+{
+"w": "Dates",
+"start": 27.65,
+"end": 27.97
+},
+{
+"w": "kennt",
+"start": 28.13,
+"end": 28.29
+},
+{
+"w": "er",
+"start": 28.33,
+"end": 28.37
+},
+{
+"w": "nur",
+"start": 28.41,
+"end": 28.53
+},
+{
+"w": "aus",
+"start": 28.61,
+"end": 28.69
+},
+{
+"w": "Videospielen.",
+"start": 28.89,
+"end": 29.81
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 30.13,
+"end": 31.33,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.13,
+"end": 30.61
+},
+{
+"w": "Nummer",
+"start": 30.69,
+"end": 30.85
+},
+{
+"w": "eins:",
+"start": 30.93,
+"end": 31.33
+}
+]
+},
+{
+"text": "Parfum.",
+"start": 31.65,
+"end": 32.33,
+"words": [
+{
+"w": "Parfum.",
+"start": 31.65,
+"end": 32.33
+}
+]
+},
+{
+"text": "In der Parfümerie testet er so viele Düfte, dass die Verkäuferin niesen muss.",
+"start": 32.53,
+"end": 36.85,
+"words": [
+{
+"w": "In",
+"start": 32.53,
+"end": 32.61
+},
+{
+"w": "der",
+"start": 32.65,
+"end": 32.69
+},
+{
+"w": "Parfümerie",
+"start": 32.77,
+"end": 33.33
+},
+{
+"w": "testet",
+"start": 33.45,
+"end": 33.73
+},
+{
+"w": "er",
+"start": 33.81,
+"end": 33.89
+},
+{
+"w": "so",
+"start": 33.97,
+"end": 34.05
+},
+{
+"w": "viele",
+"start": 34.13,
+"end": 34.29
+},
+{
+"w": "Düfte,",
+"start": 34.45,
+"end": 34.93
+},
+{
+"w": "dass",
+"start": 34.983,
+"end": 35.09
+},
+{
+"w": "die",
+"start": 35.13,
+"end": 35.17
+},
+{
+"w": "Verkäuferin",
+"start": 35.25,
+"end": 35.81
+},
+{
+"w": "niesen",
+"start": 35.89,
+"end": 36.21
+},
+{
+"w": "muss.",
+"start": 36.25,
+"end": 36.85
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 37.17,
+"end": 38.69,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.17,
+"end": 37.65
+},
+{
+"w": "Nummer",
+"start": 37.73,
+"end": 37.89
+},
+{
+"w": "zwei:",
+"start": 38.05,
+"end": 38.69
+}
+]
+},
+{
+"text": "Ein Tisch im Restaurant.",
+"start": 38.77,
+"end": 40.09,
+"words": [
+{
+"w": "Ein",
+"start": 38.77,
+"end": 38.85
+},
+{
+"w": "Tisch",
+"start": 38.93,
+"end": 39.17
+},
+{
+"w": "im",
+"start": 39.25,
+"end": 39.33
+},
+{
+"w": "Restaurant.",
+"start": 39.61,
+"end": 40.09
+}
+]
+},
+{
+"text": "Er reserviert am Telefon und sagt zum Schluss aus Versehen:",
+"start": 40.29,
+"end": 43.33,
+"words": [
+{
+"w": "Er",
+"start": 40.29,
+"end": 40.37
+},
+{
+"w": "reserviert",
+"start": 40.45,
+"end": 40.77
+},
+{
+"w": "am",
+"start": 40.85,
+"end": 40.93
+},
+{
+"w": "Telefon",
+"start": 41.01,
+"end": 41.57
+},
+{
+"w": "und",
+"start": 41.65,
+"end": 41.73
+},
+{
+"w": "sagt",
+"start": 41.77,
+"end": 41.97
+},
+{
+"w": "zum",
+"start": 42.023,
+"end": 42.13
+},
+{
+"w": "Schluss",
+"start": 42.21,
+"end": 42.45
+},
+{
+"w": "aus",
+"start": 42.53,
+"end": 42.69
+},
+{
+"w": "Versehen:",
+"start": 42.77,
+"end": 43.33
+}
+]
+},
+{
+"text": "Over.",
+"start": 43.49,
+"end": 43.89,
+"words": [
+{
+"w": "Over.",
+"start": 43.49,
+"end": 43.89
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 44.45,
+"end": 45.89,
+"words": [
+{
+"w": "Verbesserung",
+"start": 44.45,
+"end": 44.93
+},
+{
+"w": "Nummer",
+"start": 45.01,
+"end": 45.17
+},
+{
+"w": "drei:",
+"start": 45.25,
+"end": 45.89
+}
+]
+},
+{
+"text": "Ein Plan für den Tag.",
+"start": 45.97,
+"end": 47.37,
+"words": [
+{
+"w": "Ein",
+"start": 45.97,
+"end": 46.05
+},
+{
+"w": "Plan",
+"start": 46.21,
+"end": 46.45
+},
+{
+"w": "für",
+"start": 46.53,
+"end": 46.61
+},
+{
+"w": "den",
+"start": 46.69,
+"end": 46.77
+},
+{
+"w": "Tag.",
+"start": 46.85,
+"end": 47.37
+}
+]
+},
+{
+"text": "Bahnhof, Eis essen, Park, Restaurant.",
+"start": 47.57,
+"end": 50.37,
+"words": [
+{
+"w": "Bahnhof,",
+"start": 47.57,
+"end": 48.37
+},
+{
+"w": "Eis",
+"start": 48.41,
+"end": 48.61
+},
+{
+"w": "essen,",
+"start": 48.69,
+"end": 49.25
+},
+{
+"w": "Park,",
+"start": 49.41,
+"end": 49.73
+},
+{
+"w": "Restaurant.",
+"start": 50.01,
+"end": 50.37
+}
+]
+},
+{
+"text": "Auf einem Zettel, mit Uhrzeiten.",
+"start": 50.69,
+"end": 52.77,
+"words": [
+{
+"w": "Auf",
+"start": 50.69,
+"end": 50.77
+},
+{
+"w": "einem",
+"start": 50.85,
+"end": 51.01
+},
+{
+"w": "Zettel,",
+"start": 51.09,
+"end": 51.65
+},
+{
+"w": "mit",
+"start": 51.73,
+"end": 51.81
+},
+{
+"w": "Uhrzeiten.",
+"start": 51.89,
+"end": 52.77
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 53.09,
+"end": 54.01,
+"words": [
+{
+"w": "Das",
+"start": 53.09,
+"end": 53.17
+},
+{
+"w": "Ergebnis:",
+"start": 53.25,
+"end": 54.01
+}
+]
+},
+{
+"text": "Daniel ist bereit.",
+"start": 54.21,
+"end": 55.57,
+"words": [
+{
+"w": "Daniel",
+"start": 54.21,
+"end": 54.61
+},
+{
+"w": "ist",
+"start": 54.69,
+"end": 54.85
+},
+{
+"w": "bereit.",
+"start": 54.93,
+"end": 55.57
+}
+]
+},
+{
+"text": "Vom Typen mit Fliegen zu dem hier.",
+"start": 55.73,
+"end": 57.89,
+"words": [
+{
+"w": "Vom",
+"start": 55.73,
+"end": 55.89
+},
+{
+"w": "Typen",
+"start": 55.97,
+"end": 56.21
+},
+{
+"w": "mit",
+"start": 56.29,
+"end": 56.37
+},
+{
+"w": "Fliegen",
+"start": 56.45,
+"end": 56.85
+},
+{
+"w": "zu",
+"start": 57.09,
+"end": 57.17
+},
+{
+"w": "dem",
+"start": 57.25,
+"end": 57.41
+},
+{
+"w": "hier.",
+"start": 57.49,
+"end": 57.89
+}
+]
+},
+{
+"text": "In fünfzehn Tagen.",
+"start": 58.05,
+"end": 59.29,
+"words": [
+{
+"w": "In",
+"start": 58.05,
+"end": 58.13
+},
+{
+"w": "fünfzehn",
+"start": 58.29,
+"end": 58.69
+},
+{
+"w": "Tagen.",
+"start": 58.77,
+"end": 59.29
+}
+]
+},
+{
+"text": "Stand am großen Tag:",
+"start": 59.49,
+"end": 60.89,
+"words": [
+{
+"w": "Stand",
+"start": 59.49,
+"end": 59.73
+},
+{
+"w": "am",
+"start": 59.81,
+"end": 59.89
+},
+{
+"w": "großen",
+"start": 59.97,
+"end": 60.29
+},
+{
+"w": "Tag:",
+"start": 60.37,
+"end": 60.89
+}
+]
+},
+{
+"text": "Fast Chad.",
+"start": 61.09,
+"end": 62.13,
+"words": [
+{
+"w": "Fast",
+"start": 61.09,
+"end": 61.41
+},
+{
+"w": "Chad.",
+"start": 61.49,
+"end": 62.13
+}
+]
+},
+{
+"text": "Eine Sache fehlt noch.",
+"start": 62.45,
+"end": 63.57,
+"words": [
+{
+"w": "Eine",
+"start": 62.45,
+"end": 62.61
+},
+{
+"w": "Sache",
+"start": 62.69,
+"end": 62.93
+},
+{
+"w": "fehlt",
+"start": 63.01,
+"end": 63.25
+},
+{
+"w": "noch.",
+"start": 63.37,
+"end": 63.57
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 63.89,
+"end": 64.69,
+"words": [
+{
+"w": "Und",
+"start": 63.89,
+"end": 64.05
+},
+{
+"w": "jetzt",
+"start": 64.13,
+"end": 64.29
+},
+{
+"w": "ihr:",
+"start": 64.37,
+"end": 64.69
+}
+]
+},
+{
+"text": "Was bringt er Lea mit?",
+"start": 65.01,
+"end": 66.29,
+"words": [
+{
+"w": "Was",
+"start": 65.01,
+"end": 65.17
+},
+{
+"w": "bringt",
+"start": 65.25,
+"end": 65.41
+},
+{
+"w": "er",
+"start": 65.49,
+"end": 65.57
+},
+{
+"w": "Lea",
+"start": 65.65,
+"end": 65.81
+},
+{
+"w": "mit?",
+"start": 65.89,
+"end": 66.29
+}
+]
+},
+{
+"text": "Blumen oder Pralinen?",
+"start": 66.45,
+"end": 67.89,
+"words": [
+{
+"w": "Blumen",
+"start": 66.45,
+"end": 66.85
+},
+{
+"w": "oder",
+"start": 67.01,
+"end": 67.17
+},
+{
+"w": "Pralinen?",
+"start": 67.21,
+"end": 67.89
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 68.05,
+"end": 69.49,
+"words": [
+{
+"w": "Kommentiert",
+"start": 68.05,
+"end": 68.61
+},
+{
+"w": "ein",
+"start": 68.69,
+"end": 68.85
+},
+{
+"w": "Wort.",
+"start": 68.93,
+"end": 69.49
+}
+]
+}
+],
+"duration": 69.74
+}

@@ -1,0 +1,1112 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Daniel.",
+"start": 0.0,
+"end": 0.841,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.192
+},
+{
+"w": "ist",
+"start": 0.192,
+"end": 0.371
+},
+{
+"w": "Daniel.",
+"start": 0.371,
+"end": 0.841
+}
+]
+},
+{
+"text": "Er übt gerade mit einer Pappfigur, wie man mit Mädchen redet.",
+"start": 0.957,
+"end": 3.731,
+"words": [
+{
+"w": "Er",
+"start": 0.957,
+"end": 1.088
+},
+{
+"w": "übt",
+"start": 1.088,
+"end": 1.295
+},
+{
+"w": "gerade",
+"start": 1.295,
+"end": 1.655
+},
+{
+"w": "mit",
+"start": 1.655,
+"end": 1.807
+},
+{
+"w": "einer",
+"start": 1.807,
+"end": 2.072
+},
+{
+"w": "Pappfigur,",
+"start": 2.072,
+"end": 2.599
+},
+{
+"w": "wie",
+"start": 2.599,
+"end": 2.75
+},
+{
+"w": "man",
+"start": 2.75,
+"end": 2.901
+},
+{
+"w": "mit",
+"start": 2.901,
+"end": 3.053
+},
+{
+"w": "Mädchen",
+"start": 3.053,
+"end": 3.392
+},
+{
+"w": "redet.",
+"start": 3.392,
+"end": 3.731
+}
+]
+},
+{
+"text": "Und das war Daniel vor vierzehn Tagen, als er erfahren hat, dass seine Discord-Freundin Lea kommt.",
+"start": 3.856,
+"end": 8.472,
+"words": [
+{
+"w": "Und",
+"start": 3.856,
+"end": 4.07
+},
+{
+"w": "das",
+"start": 4.07,
+"end": 4.255
+},
+{
+"w": "war",
+"start": 4.255,
+"end": 4.421
+},
+{
+"w": "Daniel",
+"start": 4.421,
+"end": 4.791
+},
+{
+"w": "vor",
+"start": 4.791,
+"end": 4.958
+},
+{
+"w": "vierzehn",
+"start": 4.958,
+"end": 5.327
+},
+{
+"w": "Tagen,",
+"start": 5.327,
+"end": 5.771
+},
+{
+"w": "als",
+"start": 5.771,
+"end": 5.919
+},
+{
+"w": "er",
+"start": 5.919,
+"end": 6.067
+},
+{
+"w": "erfahren",
+"start": 6.067,
+"end": 6.529
+},
+{
+"w": "hat,",
+"start": 6.529,
+"end": 6.77
+},
+{
+"w": "dass",
+"start": 6.77,
+"end": 6.918
+},
+{
+"w": "seine",
+"start": 6.918,
+"end": 7.25
+},
+{
+"w": "Discord-Freundin",
+"start": 7.25,
+"end": 7.972
+},
+{
+"w": "Lea",
+"start": 7.972,
+"end": 8.212
+},
+{
+"w": "kommt.",
+"start": 8.212,
+"end": 8.472
+}
+]
+},
+{
+"text": "Und sie weiß nicht, wie er wirklich aussieht.",
+"start": 8.528,
+"end": 10.439,
+"words": [
+{
+"w": "Und",
+"start": 8.528,
+"end": 8.691
+},
+{
+"w": "sie",
+"start": 8.691,
+"end": 8.861
+},
+{
+"w": "weiß",
+"start": 8.861,
+"end": 9.105
+},
+{
+"w": "nicht,",
+"start": 9.105,
+"end": 9.299
+},
+{
+"w": "wie",
+"start": 9.299,
+"end": 9.444
+},
+{
+"w": "er",
+"start": 9.444,
+"end": 9.638
+},
+{
+"w": "wirklich",
+"start": 9.638,
+"end": 9.99
+},
+{
+"w": "aussieht.",
+"start": 9.99,
+"end": 10.439
+}
+]
+},
+{
+"text": "Heute ist es so weit.",
+"start": 10.495,
+"end": 11.575,
+"words": [
+{
+"w": "Heute",
+"start": 10.495,
+"end": 10.849
+},
+{
+"w": "ist",
+"start": 10.849,
+"end": 11.013
+},
+{
+"w": "es",
+"start": 11.013,
+"end": 11.177
+},
+{
+"w": "so",
+"start": 11.177,
+"end": 11.378
+},
+{
+"w": "weit.",
+"start": 11.378,
+"end": 11.575
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 11.631,
+"end": 13.434,
+"words": [
+{
+"w": "Und",
+"start": 11.631,
+"end": 11.801
+},
+{
+"w": "jetzt",
+"start": 11.801,
+"end": 12.049
+},
+{
+"w": "das,",
+"start": 12.049,
+"end": 12.304
+},
+{
+"w": "was",
+"start": 12.304,
+"end": 12.478
+},
+{
+"w": "knapp",
+"start": 12.478,
+"end": 12.726
+},
+{
+"w": "verloren",
+"start": 12.726,
+"end": 13.212
+},
+{
+"w": "hat:",
+"start": 13.212,
+"end": 13.434
+}
+]
+},
+{
+"text": "Date-Vorbereitung.",
+"start": 13.49,
+"end": 14.419,
+"words": [
+{
+"w": "Date-Vorbereitung.",
+"start": 13.49,
+"end": 14.419
+}
+]
+},
+{
+"text": "Also gut.",
+"start": 14.475,
+"end": 15.053,
+"words": [
+{
+"w": "Also",
+"start": 14.475,
+"end": 14.809
+},
+{
+"w": "gut.",
+"start": 14.809,
+"end": 15.053
+}
+]
+},
+{
+"text": "Es ist der große Tag.",
+"start": 15.356,
+"end": 16.668,
+"words": [
+{
+"w": "Es",
+"start": 15.356,
+"end": 15.565
+},
+{
+"w": "ist",
+"start": 15.565,
+"end": 15.786
+},
+{
+"w": "der",
+"start": 15.786,
+"end": 15.969
+},
+{
+"w": "große",
+"start": 15.969,
+"end": 16.373
+},
+{
+"w": "Tag.",
+"start": 16.373,
+"end": 16.668
+}
+]
+},
+{
+"text": "Sein Date hat folgende Probleme:",
+"start": 16.775,
+"end": 18.311,
+"words": [
+{
+"w": "Sein",
+"start": 16.775,
+"end": 16.999
+},
+{
+"w": "Date",
+"start": 16.999,
+"end": 17.264
+},
+{
+"w": "hat",
+"start": 17.264,
+"end": 17.414
+},
+{
+"w": "folgende",
+"start": 17.414,
+"end": 17.83
+},
+{
+"w": "Probleme:",
+"start": 17.83,
+"end": 18.311
+}
+]
+},
+{
+"text": "Er hat keinen Plan.",
+"start": 18.366,
+"end": 19.355,
+"words": [
+{
+"w": "Er",
+"start": 18.366,
+"end": 18.524
+},
+{
+"w": "hat",
+"start": 18.524,
+"end": 18.697
+},
+{
+"w": "keinen",
+"start": 18.697,
+"end": 19.043
+},
+{
+"w": "Plan.",
+"start": 19.043,
+"end": 19.355
+}
+]
+},
+{
+"text": "Sein einziges Parfum riecht nach Energydrink.",
+"start": 19.411,
+"end": 21.598,
+"words": [
+{
+"w": "Sein",
+"start": 19.411,
+"end": 19.609
+},
+{
+"w": "einziges",
+"start": 19.609,
+"end": 20.067
+},
+{
+"w": "Parfum",
+"start": 20.067,
+"end": 20.472
+},
+{
+"w": "riecht",
+"start": 20.472,
+"end": 20.699
+},
+{
+"w": "nach",
+"start": 20.699,
+"end": 20.876
+},
+{
+"w": "Energydrink.",
+"start": 20.876,
+"end": 21.598
+}
+]
+},
+{
+"text": "Und Dates kennt er nur aus Videospielen.",
+"start": 21.66,
+"end": 23.607,
+"words": [
+{
+"w": "Und",
+"start": 21.66,
+"end": 21.858
+},
+{
+"w": "Dates",
+"start": 21.858,
+"end": 22.253
+},
+{
+"w": "kennt",
+"start": 22.253,
+"end": 22.433
+},
+{
+"w": "er",
+"start": 22.433,
+"end": 22.558
+},
+{
+"w": "nur",
+"start": 22.558,
+"end": 22.738
+},
+{
+"w": "aus",
+"start": 22.738,
+"end": 22.954
+},
+{
+"w": "Videospielen.",
+"start": 22.954,
+"end": 23.607
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 23.663,
+"end": 24.781,
+"words": [
+{
+"w": "Verbesserung",
+"start": 23.663,
+"end": 24.245
+},
+{
+"w": "Nummer",
+"start": 24.245,
+"end": 24.516
+},
+{
+"w": "eins:",
+"start": 24.516,
+"end": 24.781
+}
+]
+},
+{
+"text": "Parfum.",
+"start": 24.913,
+"end": 25.377,
+"words": [
+{
+"w": "Parfum.",
+"start": 24.913,
+"end": 25.377
+}
+]
+},
+{
+"text": "In der Parfümerie testet er so viele Düfte, dass die Verkäuferin niesen muss.",
+"start": 25.433,
+"end": 29.199,
+"words": [
+{
+"w": "In",
+"start": 25.433,
+"end": 25.561
+},
+{
+"w": "der",
+"start": 25.561,
+"end": 25.699
+},
+{
+"w": "Parfümerie",
+"start": 25.699,
+"end": 26.341
+},
+{
+"w": "testet",
+"start": 26.341,
+"end": 26.671
+},
+{
+"w": "er",
+"start": 26.671,
+"end": 26.827
+},
+{
+"w": "so",
+"start": 26.827,
+"end": 26.983
+},
+{
+"w": "viele",
+"start": 26.983,
+"end": 27.295
+},
+{
+"w": "Düfte,",
+"start": 27.295,
+"end": 27.706
+},
+{
+"w": "dass",
+"start": 27.706,
+"end": 27.856
+},
+{
+"w": "die",
+"start": 27.856,
+"end": 27.993
+},
+{
+"w": "Verkäuferin",
+"start": 27.993,
+"end": 28.617
+},
+{
+"w": "niesen",
+"start": 28.617,
+"end": 28.947
+},
+{
+"w": "muss.",
+"start": 28.947,
+"end": 29.199
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 29.254,
+"end": 30.418,
+"words": [
+{
+"w": "Verbesserung",
+"start": 29.254,
+"end": 29.834
+},
+{
+"w": "Nummer",
+"start": 29.834,
+"end": 30.148
+},
+{
+"w": "zwei:",
+"start": 30.148,
+"end": 30.418
+}
+]
+},
+{
+"text": "Ein Tisch im Restaurant.",
+"start": 30.46,
+"end": 31.598,
+"words": [
+{
+"w": "Ein",
+"start": 30.46,
+"end": 30.645
+},
+{
+"w": "Tisch",
+"start": 30.645,
+"end": 30.888
+},
+{
+"w": "im",
+"start": 30.888,
+"end": 31.149
+},
+{
+"w": "Restaurant.",
+"start": 31.149,
+"end": 31.598
+}
+]
+},
+{
+"text": "Er reserviert am Telefon und sagt zum Schluss aus Versehen:",
+"start": 31.653,
+"end": 34.388,
+"words": [
+{
+"w": "Er",
+"start": 31.653,
+"end": 31.807
+},
+{
+"w": "reserviert",
+"start": 31.807,
+"end": 32.249
+},
+{
+"w": "am",
+"start": 32.249,
+"end": 32.408
+},
+{
+"w": "Telefon",
+"start": 32.408,
+"end": 32.961
+},
+{
+"w": "und",
+"start": 32.961,
+"end": 33.102
+},
+{
+"w": "sagt",
+"start": 33.102,
+"end": 33.305
+},
+{
+"w": "zum",
+"start": 33.305,
+"end": 33.477
+},
+{
+"w": "Schluss",
+"start": 33.477,
+"end": 33.71
+},
+{
+"w": "aus",
+"start": 33.71,
+"end": 33.907
+},
+{
+"w": "Versehen:",
+"start": 33.907,
+"end": 34.388
+}
+]
+},
+{
+"text": "Over.",
+"start": 34.41,
+"end": 34.803,
+"words": [
+{
+"w": "Over.",
+"start": 34.41,
+"end": 34.803
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 34.888,
+"end": 35.994,
+"words": [
+{
+"w": "Verbesserung",
+"start": 34.888,
+"end": 35.447
+},
+{
+"w": "Nummer",
+"start": 35.447,
+"end": 35.716
+},
+{
+"w": "drei:",
+"start": 35.716,
+"end": 35.994
+}
+]
+},
+{
+"text": "Ein Plan für den Tag.",
+"start": 36.049,
+"end": 37.249,
+"words": [
+{
+"w": "Ein",
+"start": 36.049,
+"end": 36.282
+},
+{
+"w": "Plan",
+"start": 36.282,
+"end": 36.55
+},
+{
+"w": "für",
+"start": 36.55,
+"end": 36.744
+},
+{
+"w": "den",
+"start": 36.744,
+"end": 36.938
+},
+{
+"w": "Tag.",
+"start": 36.938,
+"end": 37.249
+}
+]
+},
+{
+"text": "Bahnhof, Eis essen, Park, Restaurant.",
+"start": 37.27,
+"end": 39.495,
+"words": [
+{
+"w": "Bahnhof,",
+"start": 37.27,
+"end": 37.832
+},
+{
+"w": "Eis",
+"start": 37.832,
+"end": 38.086
+},
+{
+"w": "essen,",
+"start": 38.086,
+"end": 38.606
+},
+{
+"w": "Park,",
+"start": 38.606,
+"end": 38.955
+},
+{
+"w": "Restaurant.",
+"start": 38.955,
+"end": 39.495
+}
+]
+},
+{
+"text": "Auf einem Zettel, mit Uhrzeiten.",
+"start": 39.551,
+"end": 41.019,
+"words": [
+{
+"w": "Auf",
+"start": 39.551,
+"end": 39.707
+},
+{
+"w": "einem",
+"start": 39.707,
+"end": 39.982
+},
+{
+"w": "Zettel,",
+"start": 39.982,
+"end": 40.347
+},
+{
+"w": "mit",
+"start": 40.347,
+"end": 40.503
+},
+{
+"w": "Uhrzeiten.",
+"start": 40.503,
+"end": 41.019
+}
+]
+},
+{
+"text": "Das Ergebnis:",
+"start": 41.075,
+"end": 41.859,
+"words": [
+{
+"w": "Das",
+"start": 41.075,
+"end": 41.25
+},
+{
+"w": "Ergebnis:",
+"start": 41.25,
+"end": 41.859
+}
+]
+},
+{
+"text": "Daniel ist bereit.",
+"start": 41.885,
+"end": 43.054,
+"words": [
+{
+"w": "Daniel",
+"start": 41.885,
+"end": 42.344
+},
+{
+"w": "ist",
+"start": 42.344,
+"end": 42.555
+},
+{
+"w": "bereit.",
+"start": 42.555,
+"end": 43.054
+}
+]
+},
+{
+"text": "Vom Typen mit Fliegen zu dem hier.",
+"start": 43.11,
+"end": 44.911,
+"words": [
+{
+"w": "Vom",
+"start": 43.11,
+"end": 43.311
+},
+{
+"w": "Typen",
+"start": 43.311,
+"end": 43.659
+},
+{
+"w": "mit",
+"start": 43.659,
+"end": 43.834
+},
+{
+"w": "Fliegen",
+"start": 43.834,
+"end": 44.282
+},
+{
+"w": "zu",
+"start": 44.282,
+"end": 44.456
+},
+{
+"w": "dem",
+"start": 44.456,
+"end": 44.667
+},
+{
+"w": "hier.",
+"start": 44.667,
+"end": 44.911
+}
+]
+},
+{
+"text": "In fünfzehn Tagen.",
+"start": 44.967,
+"end": 45.955,
+"words": [
+{
+"w": "In",
+"start": 44.967,
+"end": 45.172
+},
+{
+"w": "fünfzehn",
+"start": 45.172,
+"end": 45.592
+},
+{
+"w": "Tagen.",
+"start": 45.592,
+"end": 45.955
+}
+]
+},
+{
+"text": "Stand am großen Tag:",
+"start": 46.011,
+"end": 47.26,
+"words": [
+{
+"w": "Stand",
+"start": 46.011,
+"end": 46.31
+},
+{
+"w": "am",
+"start": 46.31,
+"end": 46.509
+},
+{
+"w": "großen",
+"start": 46.509,
+"end": 46.944
+},
+{
+"w": "Tag:",
+"start": 46.944,
+"end": 47.26
+}
+]
+},
+{
+"text": "Fast Chad.",
+"start": 47.4,
+"end": 48.098,
+"words": [
+{
+"w": "Fast",
+"start": 47.4,
+"end": 47.763
+},
+{
+"w": "Chad.",
+"start": 47.763,
+"end": 48.098
+}
+]
+},
+{
+"text": "Eine Sache fehlt noch.",
+"start": 48.154,
+"end": 49.213,
+"words": [
+{
+"w": "Eine",
+"start": 48.154,
+"end": 48.453
+},
+{
+"w": "Sache",
+"start": 48.453,
+"end": 48.777
+},
+{
+"w": "fehlt",
+"start": 48.777,
+"end": 49.032
+},
+{
+"w": "noch.",
+"start": 49.032,
+"end": 49.213
+}
+]
+},
+{
+"text": "Und jetzt ihr:",
+"start": 49.28,
+"end": 49.979,
+"words": [
+{
+"w": "Und",
+"start": 49.28,
+"end": 49.487
+},
+{
+"w": "jetzt",
+"start": 49.487,
+"end": 49.714
+},
+{
+"w": "ihr:",
+"start": 49.714,
+"end": 49.979
+}
+]
+},
+{
+"text": "Was bringt er Lea mit?",
+"start": 50.055,
+"end": 51.192,
+"words": [
+{
+"w": "Was",
+"start": 50.055,
+"end": 50.279
+},
+{
+"w": "bringt",
+"start": 50.279,
+"end": 50.504
+},
+{
+"w": "er",
+"start": 50.504,
+"end": 50.692
+},
+{
+"w": "Lea",
+"start": 50.692,
+"end": 50.917
+},
+{
+"w": "mit?",
+"start": 50.917,
+"end": 51.192
+}
+]
+},
+{
+"text": "Blumen oder Pralinen?",
+"start": 51.248,
+"end": 52.405,
+"words": [
+{
+"w": "Blumen",
+"start": 51.248,
+"end": 51.634
+},
+{
+"w": "oder",
+"start": 51.634,
+"end": 51.892
+},
+{
+"w": "Pralinen?",
+"start": 51.892,
+"end": 52.405
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 52.43,
+"end": 53.603,
+"words": [
+{
+"w": "Kommentiert",
+"start": 52.43,
+"end": 53.063
+},
+{
+"w": "ein",
+"start": 53.063,
+"end": 53.295
+},
+{
+"w": "Wort.",
+"start": 53.295,
+"end": 53.603
+}
+]
+}
+],
+"duration": 53.85
+}
