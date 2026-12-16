@@ -1,6 +1,6 @@
 # Notfall-Alarm 15.12.: Das Hallenbad Teil 1 (Slot 16.12. 10:00) + Teil 2 – Finale (Slot 16.12. 18:00)
 
-Status: wartet auf Nils
+Status: freigegeben (Studio 15.12. 21:34)
 
 Neue Miniserie in 2 Teilen (Plan 14.12.: Story-Starts holen die Reichweite, Schluss-Teile die Hälfte → kurz halten). Muster Schulbus: **du-Form, körperliche Gefahr ab Bild 1**, erst Ort + Aufforderung, dann die Nachricht. Auflösung steht von Anfang an fest (siehe unten), alle Spuren sind in Teil 1 schon im Bild.
 
