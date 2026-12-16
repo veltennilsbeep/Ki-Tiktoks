@@ -1,0 +1,107 @@
+[
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_m01.mp3",
+  "bytes": 63144,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_r1.mp3",
+  "bytes": 74429,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_t01.mp3",
+  "bytes": 89893,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_m02.mp3",
+  "bytes": 61890,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_b01.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_t02.mp3",
+  "bytes": 106612,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_r2.mp3",
+  "bytes": 73175,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_t03.mp3",
+  "bytes": 68160,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_m03.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_r3.mp3",
+  "bytes": 58964,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_l01.mp3",
+  "bytes": 97417,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_r4.mp3",
+  "bytes": 69413,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil1/audio/vo/vo_fin1.mp3",
+  "bytes": 107866,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_l02.mp3",
+  "bytes": 66906,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_t04.mp3",
+  "bytes": 91147,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_t05.mp3",
+  "bytes": 56457,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_r5.mp3",
+  "bytes": 88640,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_k01.mp3",
+  "bytes": 84878,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_p01.mp3",
+  "bytes": 58964,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_t06.mp3",
+  "bytes": 122076,
+  "ok": true
+ },
+ {
+  "ziel": "formate/notfall-alarm/folgen/2026-12-16-hallenbad-teil2/audio/vo/vo_fin2.mp3",
+  "bytes": 97417,
+  "ok": true
+ }
+]
