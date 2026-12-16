@@ -255,3 +255,47 @@ export function poseGerbil(S, p) {
   u.tail.forEach((s, i) => { s.rotation.y = Math.sin(tf * 1.8 - i * 0.45) * 0.12; s.rotation.x = i < 2 ? 0.45 - rear * 0.2 : -0.05; });
   const blink = Math.sin(tf * 1.2 + 0.4) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
 }
+
+// ---------- Frettchen (Iltisfarben: helles Fell mit dunklem Deckhaar, dunkle Beine/Schwanz, Maske) ----------
+// Wird aufrecht aus dem Karton gezeigt: Körper als Kette nach oben (+y), Kopf oben schaut nach +z.
+const ferFur = () => canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#e8d6b0'; g.fillRect(0, 0, w, h); let s = 23; const r = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  for (let i = 0; i < 1400; i++) { g.fillStyle = r() < 0.55 ? 'rgba(110,80,50,0.55)' : 'rgba(255,245,220,0.6)'; g.fillRect(r() * w, r() * h, 2, 6 + r() * 5); } });
+export function makeFerret() {
+  const G = { group: 'ferret' }, fur = new THREE.MeshLambertMaterial({ color: '#ffffff', map: ferFur() }), darkF = mat('#4a3426'), cream = mat('#fbf3e2'), mask = mat('#5a4030'),
+    pink = mat('#f0a8a8'), eyeM = mat('#141018'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' }), earIn = mat('#f2c8bc');
+  const root = new THREE.Group(); const segs = []; let parent = root;
+  const R = [0.036, 0.034, 0.031, 0.028, 0.025];
+  for (let i = 0; i < R.length; i++) { const s = new THREE.Group(); s.position.set(0, i ? 0.042 : 0, 0); parent.add(s);
+    add(s, new THREE.SphereGeometry(1, 20, 14), fur, [0, 0.02, 0], [0, 0, 0], [R[i], 0.036, R[i] * 0.92], G);
+    add(s, new THREE.SphereGeometry(1, 14, 10), cream, [0, 0.02, R[i] * 0.42], [0, 0, 0], [R[i] * 0.7, 0.03, R[i] * 0.55], G);   // heller Bauch/Brust
+    segs.push(s); parent = s; }
+  const top = segs[segs.length - 1];
+  const neck = group(top, [0, 0.04, 0.004]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(1, 22, 16), fur, [0, 0.012, 0.006], [0, 0, 0], [0.03, 0.026, 0.034], G);
+  add(head, new THREE.SphereGeometry(1, 16, 12), cream, [0, 0.004, 0.034], [0, 0, 0], [0.018, 0.015, 0.022], G);          // helle Schnauze
+  add(head, new THREE.SphereGeometry(1, 14, 10), cream, [0, 0.028, 0.012], [0, 0, 0], [0.014, 0.008, 0.018], { ...G, cast: false });   // helle Stirn
+  for (const sx of [-1, 1]) add(head, new THREE.SphereGeometry(1, 14, 10), mask, [sx * 0.015, 0.015, 0.024], [0, sx * 0.5, 0], [0.013, 0.009, 0.012], { group: 'ferretMask', cast: false });   // Maske
+  const nose = add(head, new THREE.SphereGeometry(0.0055, 12, 10), pink, [0, 0.008, 0.055], [0, 0, 0], [1.2, 0.85, 1], G);
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.016, 0.017, 0.031]); add(e, new THREE.SphereGeometry(0.0058, 12, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G);
+    add(e, new THREE.SphereGeometry(0.0019, 8, 6), white, [sx * 0.0012, 0.0024, 0.004], [0, 0, 0], 1, { ...G, cast: false }); return e; });
+  const ears = [-1, 1].map(sx => { const e = group(head, [sx * 0.024, 0.03, -0.004], [0, sx * 0.3, -sx * 0.4]);
+    add(e, new THREE.SphereGeometry(1, 14, 10), cream, [0, 0.006, 0], [0, 0, 0], [0.011, 0.01, 0.004], G); add(e, new THREE.SphereGeometry(1, 12, 8), earIn, [0, 0.006, 0.002], [0, 0, 0], [0.007, 0.0065, 0.0025], G); return e; });
+  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const wg = new THREE.CylinderGeometry(0.0005, 0.0005, 0.04, 4); wg.rotateZ(PI / 2); wg.translate(sx * 0.02, 0, 0);
+    add(head, wg, mat('#f8f4ec'), [sx * 0.008, 0.004 + k * 0.003, 0.048], [0, sx * -0.25, (k - 1) * 0.18 * sx], 1, { group: 'ferretW', cast: false, noPass: true }); }
+  // Vorderpfoten (dunkel) hängen über den Kartonrand
+  const arms = [-1, 1].map(sx => { const a = group(segs[2], [sx * 0.026, 0.03, 0.02]);
+    const ag = new THREE.CylinderGeometry(0.0085, 0.008, 0.05, 10); ag.translate(0, -0.025, 0); add(a, ag, darkF, [0, 0, 0], [0, 0, 0], 1, G);
+    add(a, new THREE.SphereGeometry(1, 10, 8), darkF, [0, -0.052, 0.006], [0, 0, 0], [0.009, 0.006, 0.012], G); a.userData = { sx }; return a; });
+  root.userData = { segs, neck, head, nose, eyes, ears, arms };
+  return root;
+}
+// p: { tf, rise (0..1), headY, headX, headZ, sway, up (Aufrichten beim Namen) }
+export function poseFerret(S, p) {
+  const u = S.userData, tf = p.tf || 0, sway = p.sway ?? 1;
+  u.segs.forEach((s, i) => { if (!i) return; s.rotation.z = Math.sin(tf * 1.3 - i * 0.5) * 0.06 * sway; s.rotation.x = (i === 4 ? 0.12 : 0.02) - (p.up || 0) * 0.04; });
+  u.neck.rotation.set((p.headX || 0) + 0.15, p.headY || 0, p.headZ || 0);
+  u.nose.scale.setScalar(1 + 0.2 * Math.max(0, Math.sin(tf * 20)));
+  u.ears.forEach((e, k) => { e.rotation.x = Math.max(0, Math.sin(tf * 2.7 + k * 1.7)) ** 8 * 0.5; });
+  u.arms.forEach(a => { a.rotation.set(-1.15 + Math.sin(tf * 3 + a.userData.sx) * 0.04, 0, a.userData.sx * 0.12); });
+  const blink = Math.sin(tf * 1.05 + 0.7) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}
