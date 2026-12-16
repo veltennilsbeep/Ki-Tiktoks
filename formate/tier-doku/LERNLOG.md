@@ -120,6 +120,8 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 
 - 13.12. (Chat, nachts): **Abfrage-Ende sah „richtig scheiße“ aus** (zu simpel, gezeichnete 2D-Tiere auf Farbflächen). Ab jetzt dauerhaft: 3D-Bühne im Video-Look, zwei Farbhälften mit weißem Karo-Raster, beide Tiere als echte 3D-Modelle wie die Haupttiere, beide animiert (eins schaut aus dem Karton, eins bewegt den Kopf), Namen über den Tieren, Frage oben. Regel in `studio/ABLAUF.md`, Vorlage `formate/tier-doku/code/poll3d.js`. Axolotl-Video (13.12. 10:00) vor der Veröffentlichung damit umgebaut und in Metricool ausgetauscht.
 
+- 16.12. abends (Chat, Rennmaus): Nils versteht nicht, warum Schwächen („Gang sieht wie Rinne aus“, „Haus-Bau von hinten nur Holzwände“) gemeldet, aber nicht behoben wurden. **Ab jetzt: jedes Video mindestens 3-mal durchgehen, alles Unperfekte sofort verbessern, wiederholen bis nichts mehr auffällt – nicht melden statt fixen.** Regel in CLAUDE.md + ABLAUF B 4c. Rennmaus-Video daraufhin nachgebessert (v2).
+
 ## Skill-Vorschläge (noch nicht gespeichert)
 - tier-doku-video: Abspann nicht mehr 1,5–2 s stehen lassen – Video endet ≤ 0,3 s nach dem letzten Wort (CLAUDE.md-Regel 05.12.), Musik nur in den letzten 0,3 s ausblenden. In der Timeline DURATION = letztes Wort + 0,3.
 - tier-doku-skript: Regel „ab 30.11. nur verrückte Tiere“ zurücknehmen → Standard wieder normale Haus-/Gartentiere (Stil Folgen 01–05), verrückte Tiere nur gelegentlich als Test. Bauten pro Folge dürfen trotzdem sauber animiert bleiben.
