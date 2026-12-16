@@ -12,12 +12,14 @@
     "Komplett neue Welt: Holz-Chalet in einem verschneiten Bergdorf (Blockbohlen, Schwedenofen, Kuckucksuhr mit schwingendem Pendel, karierte Vorhänge; draußen Chalets mit Schneedächern im Straßenraster, Tannen, Zwiebelturm-Kirche, Schneemann, Berge). Tag → Abend mit Außen-Totale über das Dorf",
     "6 Bauten: Glasgehege (Unterschrank, Glas nur als Kanten + Glanz, Gitteraufsatz), Buddelschicht 40 cm mit Gang-Querschnitt an der Scheibe (Maus läuft sichtbar durch die Röhre), Sandbad (Maus wälzt sich), Nage-Ecke (Äste + Korkröhre), Futterstelle (Heuraufe, Körner versinken im Heu), Schlafhaus, das die beiden selbst einbuddeln – zum Schluss schlafen sie eingerollt hinter dem runden Eingang",
     "Zwei neue Rennmaus-Modelle (Agouti + Bruder creme, große Augen, Quastenschwanz, Lider), Gehege 67 cm tief + Kameras auch an der Rückscheibe, damit Innen-Einstellungen nicht mehr so eng sind",
-    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Frettchen (neu modelliert, Iltis-Maske, schaut aus dem Karton)"
+    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Frettchen (neu modelliert, Iltis-Maske, schaut aus dem Karton)",
+    "v2 (Chat 16.12. abends, 3 weitere Prüfrunden): Gänge an der Scheibe als echte runde Röhre (dunkle Decke, heller Boden mit Krümeln), Maus im Gang komplett sichtbar; Schlafhaus mit Brettern, Hintereingang und Schindeldach, Hügel deckt es ganz ab, beide schlafen nebeneinander; Kamera-Ausschnitte nachgebessert (Nage-Ecke, Sandbad, Heuraufe, Schluss); Käfig klappt sauber zusammen statt zu flimmern; Render jetzt 2× Supersampling (intern 2160×3840) + CRF 14"
    ],
    "pruefung": [
     "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, Hook mit 6 Bildern/s, Flacker-Skript, Schnitt-Check): Innenkameras zu nah (Gehege nur 55 cm tief) → Gehege 67 cm tief, Schale kleiner, Kameras höher/weiter; Haus-Bau vorne an der Scheibe war von innen nicht filmbar → Kameras an der Rückscheibe; eine Kamera stand in der Heuraufe → versetzt; Sandschale verdeckte die Nage-Ecke → nach hinten; leere Einstellungen bei „Also legst du …“, „Heuraufe“, „Schale“ → Mäuse ins Bild gesetzt; Gang sah wie ein Brett aus → Kamera frontal auf Ganghöhe, Gang dunkler; 5 Einstellungen unter 0,9 s → harte Schnitte zusammengelegt (nur noch die Schluss-Einstellung 0,8 s)",
     "Durchgang 2 (Vorschau neu + final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, erste 4 Bilder ok, 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Schnurrhaare in Nahaufnahmen, Sandwölkchen). Ehrlich: der Gang-Querschnitt liest sich eher als dunkle Rinne als als runde Röhre, und beim Haus-Bau sieht man von hinten vor allem Holzwände",
-    "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps"
+    "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps",
+    "v2: 3 Prüfrunden (Kontaktblätter 1 Bild/s + Vorschau + Volle-Größe-Ausschnitte des 2×-Renders); dabei gefunden und behoben: Kopf im Gang verschwand in der Röhrendecke, zwei Köpfe im Schlafhaus überlappten, Hügel verschluckte die Schluss-Kamera, Gitterstäbe flimmerten beim Verschwinden. Danach: 0 Schwarzbilder, 0 Kamerasprünge, Musik 14,1 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort, 64 MB"
    ],
    "slot": "10:00",
    "status": "eingeplant",
@@ -28,7 +30,8 @@
     "text": "Deine Rennmaus braucht KEINEN Käfig 🐭 Rennmäuse graben Gänge – wir bauen Glasgehege, 40 cm Buddelschicht, Sandbad, Nage-Ecke, Futterstelle & Schlafhaus unter der Erde. Welches Tier als nächstes: Bartagame oder Frettchen? #tierarchitekt #rennmaus #rennmäuse #haustiere #tiertipps #gehege #animation #shorts",
     "youtube_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
     "tiktok_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus.mp4"
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus-v2.mp4",
+    "metricool_id": 471985886
    },
    "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
    "metricool_id": 471516024

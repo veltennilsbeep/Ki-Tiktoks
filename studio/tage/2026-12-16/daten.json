@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-16",
- "stand": "18:12 – Upload",
- "zusammenfassung": "Upload 18 Uhr: alle drei Videos von heute ohne Einwand eingeplant – Tier-Doku Rennmaus (17.12. 10:00), Notfall-Alarm Hallenbad Teil 1 (17.12. 10:00) und Teil 2/Finale (17.12. 18:00). Skript Achterbahn wartet noch auf deine Freigabe. Gemischter Morgen: 14 Tage bröckelt jetzt sichtbar (F11 33k, F12 18k – halb bzw. ein Drittel der Vorgänger), YouTube trägt mit +370 Abos (7.650). Tier Architekt: Degu nur 10k trotz Kommentar-Rekord – die Serie fällt seit dem Axolotl, der Hook-Irrtum muss wieder knallen. Notfall-Alarm: Gondel T2/T3 auf TikTok bei 260 – Folgeteile funktionieren nicht; heute kein Post, Hallenbad (gestern Abend freigegeben) wird für morgen gebaut.",
+ "stand": "00:05 – Chat: Rennmaus v2",
+ "zusammenfassung": "Gemischter Morgen: 14 Tage bröckelt jetzt sichtbar (F11 33k, F12 18k – halb bzw. ein Drittel der Vorgänger), YouTube trägt mit +370 Abos (7.650). Tier Architekt: Degu nur 10k trotz Kommentar-Rekord – die Serie fällt seit dem Axolotl, der Hook-Irrtum muss wieder knallen. Notfall-Alarm: Gondel T2/T3 auf TikTok bei 260 – Folgeteile funktionieren nicht; heute kein Post, Hallenbad (gestern Abend freigegeben) wird für morgen gebaut.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -556,12 +556,14 @@
     "Komplett neue Welt: Holz-Chalet in einem verschneiten Bergdorf (Blockbohlen, Schwedenofen, Kuckucksuhr mit schwingendem Pendel, karierte Vorhänge; draußen Chalets mit Schneedächern im Straßenraster, Tannen, Zwiebelturm-Kirche, Schneemann, Berge). Tag → Abend mit Außen-Totale über das Dorf",
     "6 Bauten: Glasgehege (Unterschrank, Glas nur als Kanten + Glanz, Gitteraufsatz), Buddelschicht 40 cm mit Gang-Querschnitt an der Scheibe (Maus läuft sichtbar durch die Röhre), Sandbad (Maus wälzt sich), Nage-Ecke (Äste + Korkröhre), Futterstelle (Heuraufe, Körner versinken im Heu), Schlafhaus, das die beiden selbst einbuddeln – zum Schluss schlafen sie eingerollt hinter dem runden Eingang",
     "Zwei neue Rennmaus-Modelle (Agouti + Bruder creme, große Augen, Quastenschwanz, Lider), Gehege 67 cm tief + Kameras auch an der Rückscheibe, damit Innen-Einstellungen nicht mehr so eng sind",
-    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Frettchen (neu modelliert, Iltis-Maske, schaut aus dem Karton)"
+    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Frettchen (neu modelliert, Iltis-Maske, schaut aus dem Karton)",
+    "v2 (Chat 16.12. abends, 3 weitere Prüfrunden): Gänge an der Scheibe als echte runde Röhre (dunkle Decke, heller Boden mit Krümeln), Maus im Gang komplett sichtbar; Schlafhaus mit Brettern, Hintereingang und Schindeldach, Hügel deckt es ganz ab, beide schlafen nebeneinander; Kamera-Ausschnitte nachgebessert (Nage-Ecke, Sandbad, Heuraufe, Schluss); Käfig klappt sauber zusammen statt zu flimmern; Render jetzt 2× Supersampling (intern 2160×3840) + CRF 14"
    ],
    "pruefung": [
     "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, Hook mit 6 Bildern/s, Flacker-Skript, Schnitt-Check): Innenkameras zu nah (Gehege nur 55 cm tief) → Gehege 67 cm tief, Schale kleiner, Kameras höher/weiter; Haus-Bau vorne an der Scheibe war von innen nicht filmbar → Kameras an der Rückscheibe; eine Kamera stand in der Heuraufe → versetzt; Sandschale verdeckte die Nage-Ecke → nach hinten; leere Einstellungen bei „Also legst du …“, „Heuraufe“, „Schale“ → Mäuse ins Bild gesetzt; Gang sah wie ein Brett aus → Kamera frontal auf Ganghöhe, Gang dunkler; 5 Einstellungen unter 0,9 s → harte Schnitte zusammengelegt (nur noch die Schluss-Einstellung 0,8 s)",
     "Durchgang 2 (Vorschau neu + final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, erste 4 Bilder ok, 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Schnurrhaare in Nahaufnahmen, Sandwölkchen). Ehrlich: der Gang-Querschnitt liest sich eher als dunkle Rinne als als runde Röhre, und beim Haus-Bau sieht man von hinten vor allem Holzwände",
-    "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps"
+    "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps",
+    "v2: 3 Prüfrunden (Kontaktblätter 1 Bild/s + Vorschau + Volle-Größe-Ausschnitte des 2×-Renders); dabei gefunden und behoben: Kopf im Gang verschwand in der Röhrendecke, zwei Köpfe im Schlafhaus überlappten, Hügel verschluckte die Schluss-Kamera, Gitterstäbe flimmerten beim Verschwinden. Danach: 0 Schwarzbilder, 0 Kamerasprünge, Musik 14,1 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort, 64 MB"
    ],
    "slot": "10:00",
    "status": "eingeplant",
@@ -572,83 +574,12 @@
     "text": "Deine Rennmaus braucht KEINEN Käfig 🐭 Rennmäuse graben Gänge – wir bauen Glasgehege, 40 cm Buddelschicht, Sandbad, Nage-Ecke, Futterstelle & Schlafhaus unter der Erde. Welches Tier als nächstes: Bartagame oder Frettchen? #tierarchitekt #rennmaus #rennmäuse #haustiere #tiertipps #gehege #animation #shorts",
     "youtube_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
     "tiktok_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
-    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus.mp4"
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus-v2.mp4",
+    "metricool_id": 471985886
    },
    "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
    "metricool_id": 471516024
-  },
-  {
-   "id": "2026-12-17-notfall-alarm-hallenbad-teil1",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Das Hallenbad – Teil 1: Die Pfeife",
-   "dauer": "56,8 s",
-   "was_neu": [
-    "Neue Geschichte nach deinem freigegebenen Skript: du bist der letzte Gast im Stadtbad, ein falscher Bademeister stürmt mit Pfiff auf dich zu (Hook in Sekunde 0), Duschgang mit Team-Tafel (echter Herr Kaya), dein Video zeigt die Diebe mit dem Tresor, Flucht auf den 3-m-Turm, die „Badleiterin“ stürmt rein, Regel 4: Spring!",
-    "Komplett neue Welt: Halle mit Sportbecken (Bahnleinen, Startblöcke) und Tauchbecken, Sprungturm 1/3/5 m mit Leiter, Unterwasserfenster, Duschgang mit Dampf, Glasfront zur Eingangshalle mit Kasse und Drehkreuzen, verschneite Stadt draußen rundherum",
-    "Handy in wasserdichter Hülle am Band um den Hals (bleibt die ganze Zeit am Körper, auch in Teil 2 unter Wasser)",
-    "Video im Handy wird live gerendert (Selfie am Beckenrand, hinten tragen zwei Männer den Tresor raus, Zoom aufs rote Shirt)",
-    "Ben hat eine neue Stimme (ähnlich, gleicher Stil): die alte ElevenLabs-Stimme wurde vom Besitzer deaktiviert"
-   ],
-   "pruefung": [
-    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Ben greift oben an der Leiter das Geländer, Abbremsen an der Leiter)",
-    "Kontaktblatt geprüft und korrigiert: eine Außenwand stand mitten im Duschgang (entfernt), Bademeister-Szene im Duschgang neu gefilmt, Schriftzug BADEAUFSICHT war abgeschnitten",
-    "Stimme −16,3 / Musik −29,0 LUFS → 12,7 dB Abstand; Ende 0,3 s nach dem letzten Wort",
-    "84,7 MB (crf 17, weil crf 15 107 MB hatte), 56,8 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
-    "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
-   ],
-   "slot": "10:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
-   "upload": {
-    "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
-    "youtube_titel": "Der falsche Bademeister will dein Handy (Teil 1) #shorts",
-    "tiktok_titel": "Das Hallenbad – Teil 1"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md",
-   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
-   "metricool_id": 471516160
-  },
-  {
-   "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Das Hallenbad – Teil 2: Das Fenster (Finale)",
-   "dauer": "43,3 s",
-   "was_neu": [
-    "Finale nach deinem freigegebenen Skript (Voting B angenommen): die Badleiterin greift nach dir auf dem 3-m-Brett, du springst, unter Wasser klopft der echte Herr Kaya ans Unterwasserfenster, Regel 5 mit dem Code, der falsche Bademeister springt hinterher, Tastenfeld 1-9-5-2, Technikraum, Notverriegelung, Rollgitter fährt runter, Polizei, Rückblende, Auflösung",
-    "Neu gebaut: Unterwasser-Look (blauer Nebel, Blasen, Handy-Hülle schwebt vor der Brust, Wasseroberfläche von unten), Technikraum unter dem Beckenumgang mit Treppe, Pumpen, Filter, Chlorkanistern, 3 Monitoren mit Live-Bild, Warnleuchte und rotem Knopf; Polizeiauto mit Blaulicht vor dem Eingang",
-    "Live-Bild auf dem Monitor: man sieht im Technikraum, wie das Rollgitter die beiden Diebe mit dem Tresor einsperrt; Rückblende in Sepia: Kaya tippt mit gefesselten Händen, auf dem Monitor Ben im Duschgang",
-    "Herr Kaya als neue Figur (grauer Bart, Namensschild, Kabelbinder), zwei Polizisten",
-    "Ben mit der neuen Stimme (alte wurde vom Besitzer deaktiviert)"
-   ],
-   "pruefung": [
-    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Sprung/Eintauchen und Kopfsprung des Bademeisters sind schnell, Wasserspritzer)",
-    "Kontaktblätter 3× geprüft und korrigiert (Kamera zu nah an der Badleiterin, Kaya hinterm Glas nicht mittig, Blasen im Technikraum, Rollgitter-Konturen, Kamera lief durch die Stahltür, Diebe am Bildrand)",
-    "Stimme −16,5 / Musik −29,4 LUFS → 12,9 dB Abstand; Unterwasser-Geräusche dumpf, die Stimme nie; Ende 0,3 s nach dem letzten Wort",
-    "92,0 MB (crf 15), 43,3 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
-    "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
-   ],
-   "slot": "18:00",
-   "status": "eingeplant",
-   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
-   "upload": {
-    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
-    "youtube_titel": "Die Nachrichten kamen vom echten Bademeister (Teil 2) #shorts",
-    "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
-   },
-   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md",
-   "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
-   "metricool_id": 471516294
   }
  ],
- "skripte": [
-  {
-   "format": "Notfall-Alarm (Frutiger Professor)",
-   "titel": "Die Achterbahn – Teil 1 + 2 (Finale) für 18.12.",
-   "status": "wartet",
-   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render.",
-   "skript": "skripte/2026-12-17-achterbahn.md"
-  }
- ]
+ "skripte": []
 }
