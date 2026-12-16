@@ -1,0 +1,506 @@
+{
+ "l02": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/avM0YWNA52UZMlLnSthR/b9Ne101H4orYaDkKb4uv/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=x8xZc-aVyKF5pbsdWa8FZ0DQU9k=",
+  "voice": "Hannah",
+  "prompt": "[shouting, desperate] Ben, nicht springen! Bleib da oben!",
+  "dur": 3.04,
+  "words": [
+   [
+    "Ben,",
+    0.08,
+    0.52
+   ],
+   [
+    "nicht",
+    0.64,
+    0.96
+   ],
+   [
+    "springen!",
+    1.12,
+    1.6
+   ],
+   [
+    "Bleib",
+    1.76,
+    2
+   ],
+   [
+    "da",
+    2.08,
+    2.16
+   ],
+   [
+    "oben!",
+    2.24,
+    3.04
+   ]
+  ]
+ },
+ "t04": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/PO2vwoVbvuoLVWAvJWVD/ekEC5QQ0FG7PqSAbxRvX/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=Yi9ipJ_PiMuUidcWDO-niqRYovM=",
+  "voice": "Daniel",
+  "prompt": "[panicked, breathless] Ein falscher Bademeister und eine falsche Badleiterin. Und beide wollen mein Handy!",
+  "dur": 4.56,
+  "words": [
+   [
+    "Ein",
+    0.08,
+    0.24
+   ],
+   [
+    "falscher",
+    0.28,
+    0.56
+   ],
+   [
+    "Bademeister",
+    0.64,
+    1.2
+   ],
+   [
+    "und",
+    1.28,
+    1.36
+   ],
+   [
+    "eine",
+    1.413,
+    1.52
+   ],
+   [
+    "falsche",
+    1.6,
+    1.84
+   ],
+   [
+    "Badleiterin.",
+    1.92,
+    2.96
+   ],
+   [
+    "Und",
+    3.04,
+    3.12
+   ],
+   [
+    "beide",
+    3.16,
+    3.36
+   ],
+   [
+    "wollen",
+    3.44,
+    3.6
+   ],
+   [
+    "mein",
+    3.64,
+    3.76
+   ],
+   [
+    "Handy!",
+    3.84,
+    4.56
+   ]
+  ]
+ },
+ "t05": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/njmNlU0P6NdobrW9cdww/zmXNLi75jl6zPhEWXoCH/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=CEwBuYGtOQEvokgwEhBG_siqKKg=",
+  "voice": "Daniel",
+  "prompt": "[shocked, excited] Das ist Herr Kaya! Der echte!",
+  "dur": 2.4,
+  "words": [
+   [
+    "Das",
+    0.08,
+    0.24
+   ],
+   [
+    "ist",
+    0.32,
+    0.4
+   ],
+   [
+    "Herr",
+    0.44,
+    0.56
+   ],
+   [
+    "Kaya!",
+    0.64,
+    1.32
+   ],
+   [
+    "Der",
+    1.52,
+    1.68
+   ],
+   [
+    "echte!",
+    1.76,
+    2.48
+   ]
+  ]
+ },
+ "r5": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/7nNIaTnMLSu5dgEgKU38/zLyG4v9D9Zr0TNdZs1TO/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=VDpbA_0cyAdkE6VMEAv5deh78mY=",
+  "voice": "Daniel",
+  "prompt": "[reading fast, tense] Tür neben dem Turm. Technikraum. Code eins, neun, fünf, zwei.",
+  "dur": 4.4,
+  "words": [
+   [
+    "Tür",
+    0.208,
+    0.24
+   ],
+   [
+    "neben",
+    0.28,
+    0.48
+   ],
+   [
+    "dem",
+    0.56,
+    0.64
+   ],
+   [
+    "Turm.",
+    0.76,
+    1.12
+   ],
+   [
+    "Technikraum.",
+    1.28,
+    2.04
+   ],
+   [
+    "Code",
+    2.24,
+    2.48
+   ],
+   [
+    "eins,",
+    2.64,
+    3.04
+   ],
+   [
+    "neun,",
+    3.08,
+    3.44
+   ],
+   [
+    "fünf,",
+    3.467,
+    3.72
+   ],
+   [
+    "zwei.",
+    3.76,
+    4.4
+   ]
+  ]
+ },
+ "k01": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/Ua5okijZhNZJDpUNinwB/bkljAT8T41cd4huAf17T/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=X2weAUrIW_Hg_v1sn8Z5CcrTJ2U=",
+  "voice": "Wolfgang",
+  "prompt": "[urgent, strained] Ben! Der rote Knopf am Pult! Damit gehen alle Türen zu!",
+  "dur": 4.16,
+  "words": [
+   [
+    "Ben!",
+    0.08,
+    0.6
+   ],
+   [
+    "Der",
+    0.8,
+    0.88
+   ],
+   [
+    "rote",
+    0.96,
+    1.12
+   ],
+   [
+    "Knopf",
+    1.2,
+    1.44
+   ],
+   [
+    "am",
+    1.52,
+    1.68
+   ],
+   [
+    "Pult!",
+    1.72,
+    2.16
+   ],
+   [
+    "Damit",
+    2.32,
+    2.56
+   ],
+   [
+    "gehen",
+    2.64,
+    2.88
+   ],
+   [
+    "alle",
+    3,
+    3.12
+   ],
+   [
+    "Türen",
+    3.2,
+    3.52
+   ],
+   [
+    "zu!",
+    3.64,
+    4.16
+   ]
+  ]
+ },
+ "p01": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/WmHd3aOb0mPQjixCaKNe/0kVv9TOCRgAPIbZpUFQr/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=xAjj0CRggKznGvk4mXqFMNGthEs=",
+  "voice": "Leonard Berger",
+  "prompt": "[commanding, shouting] Polizei! Hände hoch, alle beide!",
+  "dur": 2.56,
+  "words": [
+   [
+    "Polizei!",
+    0.08,
+    0.72
+   ],
+   [
+    "Hände",
+    0.88,
+    1.12
+   ],
+   [
+    "hoch,",
+    1.2,
+    1.52
+   ],
+   [
+    "alle",
+    1.6,
+    1.76
+   ],
+   [
+    "beide!",
+    1.84,
+    2.56
+   ]
+  ]
+ },
+ "t06": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/sMKB80aY9TQRU9ekoNLd/MpfqizKIXB12JatNQbLt/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=bCt9slEj1fu710cggpIBb-NDzTY=",
+  "voice": "Daniel",
+  "prompt": "[relieved, excited] Die Nachrichten kamen von Herrn Kaya. Er war eingesperrt und hat mich auf den Kameras gesehen. Meine Nummer hatte er vom Schwimmkurs.",
+  "dur": 6.48,
+  "words": [
+   [
+    "Die",
+    0.145,
+    0.16
+   ],
+   [
+    "Nachrichten",
+    0.28,
+    0.64
+   ],
+   [
+    "kamen",
+    0.72,
+    0.96
+   ],
+   [
+    "von",
+    1,
+    1.04
+   ],
+   [
+    "Herrn",
+    1.12,
+    1.28
+   ],
+   [
+    "Kaya.",
+    1.36,
+    1.92
+   ],
+   [
+    "Er",
+    2.16,
+    2.24
+   ],
+   [
+    "war",
+    2.32,
+    2.4
+   ],
+   [
+    "eingesperrt",
+    2.48,
+    2.96
+   ],
+   [
+    "und",
+    3.04,
+    3.12
+   ],
+   [
+    "hat",
+    3.2,
+    3.28
+   ],
+   [
+    "mich",
+    3.307,
+    3.36
+   ],
+   [
+    "auf",
+    3.4,
+    3.44
+   ],
+   [
+    "den",
+    3.52,
+    3.6
+   ],
+   [
+    "Kameras",
+    3.64,
+    4
+   ],
+   [
+    "gesehen.",
+    4.08,
+    4.76
+   ],
+   [
+    "Meine",
+    4.8,
+    5.04
+   ],
+   [
+    "Nummer",
+    5.08,
+    5.28
+   ],
+   [
+    "hatte",
+    5.32,
+    5.44
+   ],
+   [
+    "er",
+    5.52,
+    5.6
+   ],
+   [
+    "vom",
+    5.653,
+    5.76
+   ],
+   [
+    "Schwimmkurs.",
+    5.8,
+    6.56
+   ]
+  ]
+ },
+ "fin2": {
+  "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/8ViQQhkycIeoLMTEwoIi/GwbGnUJTVZCcwHhVYtLm/content.mp3?Expires=1797408000&KeyName=assets-cdn-key-1&Signature=hxYwR8zwB18T9IDuU1ELyGMqwTk=",
+  "voice": "Daniel",
+  "prompt": "[excited, energetic] Hättest du der Nachricht vertraut? Schreib es in die Kommentare und folge für die nächste Geschichte!",
+  "dur": 4.96,
+  "words": [
+   [
+    "Hättest",
+    0.08,
+    0.4
+   ],
+   [
+    "du",
+    0.48,
+    0.56
+   ],
+   [
+    "der",
+    0.64,
+    0.72
+   ],
+   [
+    "Nachricht",
+    0.8,
+    1.04
+   ],
+   [
+    "vertraut?",
+    1.12,
+    1.72
+   ],
+   [
+    "Schreib",
+    1.92,
+    2.16
+   ],
+   [
+    "es",
+    2.2,
+    2.24
+   ],
+   [
+    "in",
+    2.28,
+    2.32
+   ],
+   [
+    "die",
+    2.36,
+    2.4
+   ],
+   [
+    "Kommentare",
+    2.48,
+    3.04
+   ],
+   [
+    "und",
+    3.12,
+    3.28
+   ],
+   [
+    "folge",
+    3.36,
+    3.6
+   ],
+   [
+    "für",
+    3.68,
+    3.76
+   ],
+   [
+    "die",
+    3.8,
+    3.84
+   ],
+   [
+    "nächste",
+    3.92,
+    4.16
+   ],
+   [
+    "Geschichte!",
+    4.2,
+    4.96
+   ]
+  ]
+ }
+}
