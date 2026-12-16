@@ -29,6 +29,36 @@
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
    "skript": "skripte/2026-12-15-hallenbad.md"
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 2: Das Fenster (Finale)",
+   "dauer": "43,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript (Voting B angenommen): die Badleiterin greift nach dir auf dem 3-m-Brett, du springst, unter Wasser klopft der echte Herr Kaya ans Unterwasserfenster, Regel 5 mit dem Code, der falsche Bademeister springt hinterher, Tastenfeld 1-9-5-2, Technikraum, Notverriegelung, Rollgitter fährt runter, Polizei, Rückblende, Auflösung",
+    "Neu gebaut: Unterwasser-Look (blauer Nebel, Blasen, Handy-Hülle schwebt vor der Brust, Wasseroberfläche von unten), Technikraum unter dem Beckenumgang mit Treppe, Pumpen, Filter, Chlorkanistern, 3 Monitoren mit Live-Bild, Warnleuchte und rotem Knopf; Polizeiauto mit Blaulicht vor dem Eingang",
+    "Live-Bild auf dem Monitor: man sieht im Technikraum, wie das Rollgitter die beiden Diebe mit dem Tresor einsperrt; Rückblende in Sepia: Kaya tippt mit gefesselten Händen, auf dem Monitor Ben im Duschgang",
+    "Herr Kaya als neue Figur (grauer Bart, Namensschild, Kabelbinder), zwei Polizisten",
+    "Ben mit der neuen Stimme (alte wurde vom Besitzer deaktiviert)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Sprung/Eintauchen und Kopfsprung des Bademeisters sind schnell, Wasserspritzer)",
+    "Kontaktblätter 3× geprüft und korrigiert (Kamera zu nah an der Badleiterin, Kaya hinterm Glas nicht mittig, Blasen im Technikraum, Rollgitter-Konturen, Kamera lief durch die Stahltür, Diebe am Bildrand)",
+    "Stimme −16,5 / Musik −29,4 LUFS → 12,9 dB Abstand; Unterwasser-Geräusche dumpf, die Stimme nie; Ende 0,3 s nach dem letzten Wort",
+    "92,0 MB (crf 15), 43,3 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
+   ],
+   "slot": "18:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Bademeister (Teil 2) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md"
   }
  ]
 }

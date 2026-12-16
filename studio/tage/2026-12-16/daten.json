@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-16",
- "stand": "08:00 – Produktion Tier-Doku (Video 1)",
+ "stand": "08:20 – Produktion Notfall-Alarm (Hallenbad T1 + T2)",
  "zusammenfassung": "Gemischter Morgen: 14 Tage bröckelt jetzt sichtbar (F11 33k, F12 18k – halb bzw. ein Drittel der Vorgänger), YouTube trägt mit +370 Abos (7.650). Tier Architekt: Degu nur 10k trotz Kommentar-Rekord – die Serie fällt seit dem Axolotl, der Hook-Irrtum muss wieder knallen. Notfall-Alarm: Gondel T2/T3 auf TikTok bei 260 – Folgeteile funktionieren nicht; heute kein Post, Hallenbad (gestern Abend freigegeben) wird für morgen gebaut.",
  "kanaele": [
   {
@@ -574,7 +574,75 @@
     "tiktok_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus.mp4"
    }
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 1: Die Pfeife",
+   "dauer": "56,8 s",
+   "was_neu": [
+    "Neue Geschichte nach deinem freigegebenen Skript: du bist der letzte Gast im Stadtbad, ein falscher Bademeister stürmt mit Pfiff auf dich zu (Hook in Sekunde 0), Duschgang mit Team-Tafel (echter Herr Kaya), dein Video zeigt die Diebe mit dem Tresor, Flucht auf den 3-m-Turm, die „Badleiterin“ stürmt rein, Regel 4: Spring!",
+    "Komplett neue Welt: Halle mit Sportbecken (Bahnleinen, Startblöcke) und Tauchbecken, Sprungturm 1/3/5 m mit Leiter, Unterwasserfenster, Duschgang mit Dampf, Glasfront zur Eingangshalle mit Kasse und Drehkreuzen, verschneite Stadt draußen rundherum",
+    "Handy in wasserdichter Hülle am Band um den Hals (bleibt die ganze Zeit am Körper, auch in Teil 2 unter Wasser)",
+    "Video im Handy wird live gerendert (Selfie am Beckenrand, hinten tragen zwei Männer den Tresor raus, Zoom aufs rote Shirt)",
+    "Ben hat eine neue Stimme (ähnlich, gleicher Stil): die alte ElevenLabs-Stimme wurde vom Besitzer deaktiviert"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Ben greift oben an der Leiter das Geländer, Abbremsen an der Leiter)",
+    "Kontaktblatt geprüft und korrigiert: eine Außenwand stand mitten im Duschgang (entfernt), Bademeister-Szene im Duschgang neu gefilmt, Schriftzug BADEAUFSICHT war abgeschnitten",
+    "Stimme −16,3 / Musik −29,0 LUFS → 12,7 dB Abstand; Ende 0,3 s nach dem letzten Wort",
+    "84,7 MB (crf 17, weil crf 15 107 MB hatte), 56,8 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "upload": {
+    "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Der falsche Bademeister will dein Handy (Teil 1) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md"
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 2: Das Fenster (Finale)",
+   "dauer": "43,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript (Voting B angenommen): die Badleiterin greift nach dir auf dem 3-m-Brett, du springst, unter Wasser klopft der echte Herr Kaya ans Unterwasserfenster, Regel 5 mit dem Code, der falsche Bademeister springt hinterher, Tastenfeld 1-9-5-2, Technikraum, Notverriegelung, Rollgitter fährt runter, Polizei, Rückblende, Auflösung",
+    "Neu gebaut: Unterwasser-Look (blauer Nebel, Blasen, Handy-Hülle schwebt vor der Brust, Wasseroberfläche von unten), Technikraum unter dem Beckenumgang mit Treppe, Pumpen, Filter, Chlorkanistern, 3 Monitoren mit Live-Bild, Warnleuchte und rotem Knopf; Polizeiauto mit Blaulicht vor dem Eingang",
+    "Live-Bild auf dem Monitor: man sieht im Technikraum, wie das Rollgitter die beiden Diebe mit dem Tresor einsperrt; Rückblende in Sepia: Kaya tippt mit gefesselten Händen, auf dem Monitor Ben im Duschgang",
+    "Herr Kaya als neue Figur (grauer Bart, Namensschild, Kabelbinder), zwei Polizisten",
+    "Ben mit der neuen Stimme (alte wurde vom Besitzer deaktiviert)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Sprung/Eintauchen und Kopfsprung des Bademeisters sind schnell, Wasserspritzer)",
+    "Kontaktblätter 3× geprüft und korrigiert (Kamera zu nah an der Badleiterin, Kaya hinterm Glas nicht mittig, Blasen im Technikraum, Rollgitter-Konturen, Kamera lief durch die Stahltür, Diebe am Bildrand)",
+    "Stimme −16,5 / Musik −29,4 LUFS → 12,9 dB Abstand; Unterwasser-Geräusche dumpf, die Stimme nie; Ende 0,3 s nach dem letzten Wort",
+    "92,0 MB (crf 15), 43,3 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
+   ],
+   "slot": "18:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Bademeister (Teil 2) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md"
   }
  ],
- "skripte": []
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Finale) für 18.12.",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ]
 }
