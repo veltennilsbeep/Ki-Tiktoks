@@ -6,5 +6,15 @@
   "titel": "Haltung",
   "metricool_id_tiktok": 466894165,
   "metricool_id_youtube": 466894208,
-  "geprueft": "2026-12-16 06:37 (getScheduledPosts, Brand 8268711, Europe/Berlin)"
+  "geprueft": "2026-12-16 06:37 (getScheduledPosts, Brand 8268711, Europe/Berlin)",
+  "lauf_b": {
+    "zeit": "09:37",
+    "ergebnis": "Slot belegt",
+    "slot": "2026-12-17 10:00",
+    "metricool_ids": [
+      466894224,
+      466894272
+    ],
+    "folge": "Tag 15 – Date-Vorbereitung (Verlierer)"
+  }
 }
