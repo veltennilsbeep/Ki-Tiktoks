@@ -85,7 +85,7 @@ const A1 = [
   // buddeln das Haus ein
   K(62.276, HOUSE.x - 0.27, SURF, HOUSE.z - 0.12, { tp: true, rot: 0.9, dig: 1 }), K(63.8, HOUSE.x - 0.27, SURF, HOUSE.z - 0.12, { rot: 0.95, dig: 1 }),
   // schlafen im Haus (Querschnitt an der Scheibe)
-  K(63.855, HOUSE.x - 0.035, SURF + 0.028, HOUSE.z - 0.01, { tp: true, rot: 0.9, curl: 1, sleep: 1 }), K(65.3, HOUSE.x - 0.035, SURF + 0.028, HOUSE.z - 0.01, { rot: 0.9, curl: 1, sleep: 1 }),
+  K(63.855, HOUSE.x - 0.052, SURF + 0.028, HOUSE.z - 0.012, { tp: true, rot: 0.45, curl: 1, sleep: 1 }), K(65.3, HOUSE.x - 0.052, SURF + 0.028, HOUSE.z - 0.012, { rot: 0.45, curl: 1, sleep: 1 }),
   HIDE(POLL_T, { tp: true }),
   // Abspann: beide Köpfe nebeneinander auf der Buddelschicht
   K(END_T, -0.9, SURF, -2.0, { tp: true, rot: 0.25, look: -0.1 }), K(DURATION, -0.9, SURF, -2.0, { rot: 0.15, look: 0.12, lookUp: 0.08 }),
@@ -111,12 +111,12 @@ const A2 = [
   K(58.166, -0.8, SURF, -2.18, { tp: true, rot: 0.5, sleep: 0.5, curl: 0.3 }), K(59.12, -0.8, SURF, -2.18, { rot: 0.55, sleep: 0.45, curl: 0.3 }),
   K(59.164, -0.8, SURF, -2.18, { rot: 0.6, rear: 0.3, sleep: 0.3 }), K(62.2, -0.75, SURF, -2.05, { rot: 1.05, rear: 0.5, sniff: 1 }),
   K(62.276, HOUSE.x + 0.22, SURF, HOUSE.z - 0.2, { tp: true, rot: -0.6, dig: 1 }), K(63.8, HOUSE.x + 0.22, SURF, HOUSE.z - 0.2, { rot: -0.6, dig: 1 }),
-  K(63.855, HOUSE.x + 0.04, SURF + 0.028, HOUSE.z - 0.02, { tp: true, rot: -2.0, curl: 1, sleep: 1 }), K(65.3, HOUSE.x + 0.04, SURF + 0.028, HOUSE.z - 0.02, { rot: -2.0, curl: 1, sleep: 1 }),
+  K(63.855, HOUSE.x + 0.052, SURF + 0.028, HOUSE.z - 0.02, { tp: true, rot: -0.5, curl: 1, sleep: 1 }), K(65.3, HOUSE.x + 0.052, SURF + 0.028, HOUSE.z - 0.02, { rot: -0.5, curl: 1, sleep: 1 }),
   HIDE(POLL_T, { tp: true }),
   K(END_T, -0.8, SURF, -2.03, { tp: true, rot: -0.3, look: 0.12 }), K(DURATION, -0.8, SURF, -2.03, { rot: -0.15, look: -0.1 }),
 ];
 function lerpAngle(a, b, u) { let d = ((b - a + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI; return a + d * clamp01(u); }
-const NUM = ['walk', 'rear', 'dig', 'sniff', 'look', 'lookUp', 'chew', 'sad', 'sleep', 'curl', 'groom', 'roll', 'show', 'headX', 'pitch', 'inBox'];
+const NUM = ['tunnel', 'walk', 'rear', 'dig', 'sniff', 'look', 'lookUp', 'chew', 'sad', 'sleep', 'curl', 'groom', 'roll', 'show', 'headX', 'pitch', 'inBox'];
 const DEF = { show: 1, sniff: 0.35 };
 function animAt(A, t, seed) {
   let i = A.findIndex(k => k.t > t); if (i < 0) i = A.length;
@@ -128,7 +128,7 @@ function animAt(A, t, seed) {
   else { const u = U(t, a.t, b.t), su = smooth(u), lu = (a.walk || b.walk) ? u : su; NUM.forEach(k => out[k] = lerp(val(k, a), val(k, b), su)); x = lerp(a.x, b.x, lu); y = lerp(a.y, b.y, lu); z = lerp(a.z, b.z, lu); rot = lerpAngle(a.rot || 0, b.rot || 0, su); }
   // im Gang: Höhe + Neigung folgen der Röhre
   if (Math.abs(z - TZ) < 1e-6 && out.show) { const xs = TUN.map(p => p[0]); let uu = 0; for (let k = 0; k < xs.length - 1; k++) if (x >= Math.min(xs[k], xs[k + 1]) - 1e-6 && x <= Math.max(xs[k], xs[k + 1]) + 1e-6) { uu = k + (x - xs[k]) / ((xs[k + 1] - xs[k]) || 1); break; }
-    const p = tunP(uu); y = p[1]; out.pitch = p[3]; rot = p[2]; }
+    const p = tunP(uu); y = p[1] - 0.004; out.pitch = p[3]; rot = p[2]; out.tunnel = 1; out.headX = 0.3; out.rear = 0; out.sad = 0.6; }
   return { ...out, x, y, z, rot };
 }
 export const gerAt = t => animAt(A1, t, 0);

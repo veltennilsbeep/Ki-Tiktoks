@@ -30,7 +30,7 @@ export function apply(s) {
   const tf = s.tf, cp = s.cam.pos;
   // Einzug + Gitterkäfig
   O.box.visible = !!s.box; O.boxDoorG.rotation.z = -smooth(s.boxDoor) * 1.62;
-  O.cage.visible = s.cage > 0.02; O.cage.scale.setScalar(Math.max(0.001, s.cage < 1 ? smooth(s.cage) : 1));
+  O.cage.visible = s.cage > 0.02; { const k = s.cage < 1 ? s.cage : 1; O.cage.scale.set(Math.max(0.001, smooth(Math.min(1, k * 3))), Math.max(0.001, smooth(Math.min(1, k * 1.3))), Math.max(0.001, smooth(Math.min(1, k * 3)))); }
   O.spill.visible = s.cage > 0.02; O.spillBits.forEach((m, k) => { m.visible = k < Math.round(s.spill * O.spillBits.length); });
   O.flyBits.forEach((m, k) => { m.visible = !!s.fly; if (!m.visible) return; const ph = (tf * 1.9 + k * 0.173) % 1, side = 1, zz = CAGE.z + ((k * 37) % 11 - 5) * 0.022;
     const x0 = s.a.x + 0.06, x1 = CAGE.x + CAGE.w / 2 + 0.05 + (k % 4) * 0.03; m.position.set(lerp(x0, x1, ph), TT + 0.05 + Math.sin(ph * Math.PI) * 0.09 * (0.7 + (k % 3) * 0.2), zz); m.rotation.set(ph * 9 + k, k, ph * 7); });
@@ -70,7 +70,7 @@ export function apply(s) {
   // Rennmäuse
   const posA = { ...s.a }, posB = { ...s.b };
   if (s.b.inBox) { posB.y = s.b.y - 0.07 * (1 - s.b.rear); }
-  poseGerbil(O.ger, posA); poseGerbil(O.ger2, posB);
+  poseGerbil(O.ger, posA); poseGerbil(O.ger2, posB); O.ger.scale.setScalar(s.a.tunnel ? 0.86 : 1); O.ger2.scale.setScalar(s.b.tunnel ? 0.86 : 1);
   // Erdkrümel beim Graben (hinter der grabenden Maus)
   if (!O.dirt) { O.dirt = []; for (let k = 0; k < 10; k++) { const m = new THREE.Mesh(new THREE.SphereGeometry(1, 6, 5), new THREE.MeshLambertMaterial({ color: '#d9c08a' })); m.userData.lineGroup = 'dirt'; scene.add(m); O.dirt.push(m); } }
   O.dirt.forEach((m, k) => { m.visible = !!s.dirt && s.a.dig > 0.3 && s.a.show !== 0; if (!m.visible) return; const r = k % 2 && s.b.show !== 0 && s.b.dig > 0.3 ? s.b : s.a; const ph = (tf * 1.8 + k * 0.137) % 1, a = k * 2.4 + 0.5;
