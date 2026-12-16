@@ -40,7 +40,15 @@
 | 12.12. | F5 Zähne / F6 Haut | TikTok | 132.712 / 96.949 | – | – | Stand 15.12. |
 | 10.–11.12. | F1 / F2 / F3 / F4 | TikTok | 1.465.492 / 248.936 / 127.678 / 494.096 | – | – | Stand 15.12. |
 | 15.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 6.460 → **7.280 (+820)** – Zuwachs nur noch ein Viertel vom Vortag; Videowerte ab Tag 5 noch nicht in Metricool |
+| 15.12. | F11 Ernährung (58 s, 10:00) | TikTok | 33.243 | – | – | 2.371 Likes, 128 Komm. nach ~21 h – **halb so viel wie F9 Bart zur gleichen Zeit (74k)** |
+| 15.12. | F12 Schlaf (55 s, 18:00) | TikTok | 17.562 | – | – | 1.485 Likes, 66 Komm. nach ~13 h – **ein Drittel von F10 (54k nach 13 h)** |
+| 14.12. | F9 Bart / F10 Training | TikTok | 86.552 / 75.161 | – | – | Stand 16.12. |
+| 12.–13.12. | F5 Zähne / F6 Haut / F7 Brille / F8 Outfit | TikTok | 137.700 / 100.890 / 76.989 / 85.107 | – | – | Stand 16.12. |
+| 10.–11.12. | F1 / F2 / F3 / F4 | TikTok | 1.515.798 / 253.753 / 131.538 / 502.705 | – | – | Stand 16.12. |
+| 10.–13.12. | YouTube Tag 1–8 | YouTube | 47.063 / 49.389 / 161.190 / 247.273 / 107.945 / **368.904** / 245.008 / 140.011 | Ø 17–27 s (≈ 40–45 %) | – | Tag 6 Haut ist der YouTube-Hit |
+| 16.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 7.280 → **7.650 (+370)** |
 
+- 16.12. (Analyse): **Jetzt bröckelt es doch:** F11 Ernährung 33k nach 21 h (F9: 74k), F12 Schlaf 17,6k nach 13 h (F10: 54k) – die Folgen ab F11 holen nur noch ein Drittel bis die Hälfte. Wahrscheinlich Serienmüdigkeit + weniger „Glow-up“-Kategorien mit Bildwirkung (Ernährung/Schlaf zeigen wenig Verwandlung). YouTube: Tag 6–8 mit 140–369k sehr stark, Abos +370 (7.650), aber der Zuwachs schrumpft weiter. F13–F16 sind eingeplant (bis 17.12.). **Die Staffel endet morgen – was danach auf ron.films kommt, ist jetzt die wichtigste offene Frage** (Staffel 2 mit neuer Figur/neuem Countdown solange die Reichweite da ist).
 - 15.12. (Analyse): **TikTok hat sich auf ~55–80k pro Folge eingependelt** (F9 Bart 74k nach 21 h, F10 Training 54k nach 13 h – beide auf F7/F8-Niveau, das Abbröckeln stoppt). F1 bei 1,47 Mio. **YouTube-Abos nur noch +820 (7.280)** nach +2.980 am Vortag – die YouTube-Welle flacht ab; ob das lange Video (Endsequenz ab F9) Wiedergabestunden bringt, sieht man erst, wenn Metricool die Videowerte nachliefert.
 
 - 14.12. (Analyse): **YouTube legt wieder +2.980 Abos drauf (6.460)** – erste Videowerte: Tag 3 Aufräumen 53,7k, Tag 4 Haare 27,4k (Ø 24 s ≈ 45 %). Auf TikTok flacht die Serie langsam ab: F7 Brille 58k nach 21 h (F5 nach 20 h: 103k), F8 Outfit 53k nach 13 h (F6 60k, F4 110k) – jede Folge bringt etwa 10–40 % weniger als die vorige im gleichen Zeitfenster, aber jede liegt 200× über dem alten Kanal-Niveau und die Kommentare (230–270) bleiben stabil. Normaler Serien-Verlauf, kein Umbau. Der eigentliche Hebel ist jetzt das lange Video (YouTube-Werbung über die Endsequenz ab F9) – messen, ob Wiedergabestunden steigen. Bis F16 (17.12.) alles eingeplant; kein Themen-Plan nötig.

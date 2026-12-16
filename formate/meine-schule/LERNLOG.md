@@ -44,7 +44,10 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 14.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 76 |
 | 14.12. | Roblox-Story „Der Tacho“ T1 (52 s, 18:00) | TikTok | 232 | – | – | 6 Likes, 0 Komm. nach ~13 h |
 | 13.12. | Fernbedienung T1 | TikTok | 269 | – | – | 19 Likes, 5 Komm. (Stand 15.12.) |
+| 14.12. / 13.12. | Roblox-Story Tacho T1 / Fernbedienung T1 | TikTok | 259 / 286 | – | – | Stand 16.12., 0 / 5 Komm.; 15.12. kein Post · YouTube-Abos 76 |
+
 ## Erkenntnisse
+- 16.12. (Analyse): Kein neues Video seit Tacho T1. Beide Story-Videos bleiben bei ~260–290 – das neue Story-Format hat noch kein Signal gegeben. Läuft im Chat, keine Routine-Produktion.
 - 15.12. (Analyse): Zweites Story-Video (Tacho T1) 232 Views / 0 Kommentare nach ~13 h – das neue Format liegt genau auf dem alten Niveau (230–300). Noch kein Signal; läuft im Chat mit Nils.
 - 14.12. (Analyse): Erstes Video im neuen Roblox-Story-Format (Fernbedienung T1, Chef klaut Idee) startet mit **244 Views / 4 Kommentaren** nach ~12 h – gleiches Niveau wie die letzten Schul-Folgen (230–300), also noch kein Unterschied. Heute 18:00 „Der Tacho“ T1. Format wird mit Nils im Chat gemacht – keine Pläne aus der Routine.
 - 12.12. (Analyse, Format pausiert): Drachenrennen (letztes eingeplantes, 11.12. 10:00) nur **221 Views / 11 Likes** nach ~20 h – auf dem Niveau von Zauberschule (240) und Krimi (288). Die letzten drei Fantasy/Krimi/Wettkampf-Folgen liegen alle bei ~250, die Wunsch-Systeme (Noten-Geld 2.862, Superkraft 3.225) 10× drüber. YouTube-Abos 72 (+10). Keine Themen/Pläne (pausiert).

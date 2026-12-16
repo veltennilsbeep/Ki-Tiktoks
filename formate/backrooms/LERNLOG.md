@@ -27,9 +27,13 @@ Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
 | 13.12. | **Roulette: Level 37 Poolrooms** | TikTok | **3.375** | – | – | 129 Likes, 20 Komm. (Stand 15.12., fast verdoppelt) |
 | 14.12. | Level Fun T1 (63 s, 18:00) | TikTok | 220 | – | – | 11 Likes, 1 Komm. nach ~13 h – zurück auf altem Niveau |
 | 15.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 37 |
+| 15.12. | Level Fun Teil 2 (63 s, 18:00) | TikTok | 89 | – | – | 3 Likes nach ~13 h |
+| 14.12. / 13.12. | Level Fun T1 / Roulette Level 37 | TikTok | 240 / 3.440 | – | – | Stand 16.12. – L37 wächst kaum noch |
+| 16.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 40 |
 YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 
 ## Erkenntnisse (06.12., Chat mit Nils)
+- 16.12. (Analyse): Level Fun T2 nur 89 Views – Fortsetzungsteil wie bei Notfall-Alarm ohne Reichweite. Bestätigt: ganze Geschichte in einem Video (L37 3.440) statt Teil 1/2. Format läuft im Chat mit Nils, keine Routine-Planung.
 - 15.12. (Analyse): Level 37 Roulette wächst weiter (3.375 / 20 Komm.), aber **Level Fun T1 fällt auf 220** zurück. Unterschied: L37 war Teil 1+2 zusammengeschnitten in einem Video (98 s, Auflösung drin), Level Fun ist wieder ein Teil-1-Cliffhanger. Hinweis für den Chat mit Nils: ganze Geschichte in einem Video schlägt Teile.
 - 14.12. (Analyse): **Roulette-Neustart zündet auf TikTok:** Level 37 (Teil 1+2 zusammengeschnitten, 98 s) 1.877 Views / 7 Kommentare nach ~13 h – sieben Mal so viel wie jede Tage-Folge. Ein Video ist noch kein Trend, aber das erste echte Signal seit Wochen. Heute 18:00 Level Fun T1, morgen 18:00 T2 (beide eingeplant). Format läuft im Chat mit Nils, nicht in der Routine – kein Themen-Plan.
 - 09.12. (Analyse): **Tag 2 = 211 TikTok-Views** (Tag 1: 231). Zwei Videos im Tage-Format in Folge exakt auf dem alten Niveau (210–290, seit 10 Tagen). Auf TikTok hat weder das neue Format noch der direkte Einstieg etwas bewegt – Nils’ Regel „2 ähnliche Videos klar schwach → kräftig umbauen“ greift für TikTok. YouTube (eigentlicher Maßstab, früher ~1.500) zeigt Metricool noch nicht; Abos +4. Tag 3 geht heute 10:00 raus. Umbau für heute: **erster Frame = Gefahr in Aktion** (Puppe direkt hinter einem rennenden Forscher, Schreck-Moment), Nils’ fester Einstiegssatz läuft über dieser Action statt über ruhigem Reinlaufen; Gefahr in den Titel/Hook-Text (nicht „Tag 4“ vorne). **Für Backrooms gibt es keinen zweiten Produktionslauf** – 18:00-Slot heute leer.
