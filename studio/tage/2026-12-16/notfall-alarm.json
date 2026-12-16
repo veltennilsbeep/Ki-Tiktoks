@@ -20,7 +20,7 @@
     "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
    "upload": {
     "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
@@ -28,7 +28,9 @@
     "tiktok_titel": "Das Hallenbad – Teil 1"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md"
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516160
   },
   {
    "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
@@ -50,7 +52,7 @@
     "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
    "upload": {
     "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
@@ -58,7 +60,9 @@
     "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md"
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
+   "metricool_id": 471516294
   }
  ]
 }

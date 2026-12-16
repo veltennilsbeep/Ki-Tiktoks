@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-16",
- "stand": "08:20 – Produktion Notfall-Alarm (Hallenbad T1 + T2)",
- "zusammenfassung": "Gemischter Morgen: 14 Tage bröckelt jetzt sichtbar (F11 33k, F12 18k – halb bzw. ein Drittel der Vorgänger), YouTube trägt mit +370 Abos (7.650). Tier Architekt: Degu nur 10k trotz Kommentar-Rekord – die Serie fällt seit dem Axolotl, der Hook-Irrtum muss wieder knallen. Notfall-Alarm: Gondel T2/T3 auf TikTok bei 260 – Folgeteile funktionieren nicht; heute kein Post, Hallenbad (gestern Abend freigegeben) wird für morgen gebaut.",
+ "stand": "18:12 – Upload",
+ "zusammenfassung": "Upload 18 Uhr: alle drei Videos von heute ohne Einwand eingeplant – Tier-Doku Rennmaus (17.12. 10:00), Notfall-Alarm Hallenbad Teil 1 (17.12. 10:00) und Teil 2/Finale (17.12. 18:00). Skript Achterbahn wartet noch auf deine Freigabe. Gemischter Morgen: 14 Tage bröckelt jetzt sichtbar (F11 33k, F12 18k – halb bzw. ein Drittel der Vorgänger), YouTube trägt mit +370 Abos (7.650). Tier Architekt: Degu nur 10k trotz Kommentar-Rekord – die Serie fällt seit dem Axolotl, der Hook-Irrtum muss wieder knallen. Notfall-Alarm: Gondel T2/T3 auf TikTok bei 260 – Folgeteile funktionieren nicht; heute kein Post, Hallenbad (gestern Abend freigegeben) wird für morgen gebaut.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -564,7 +564,7 @@
     "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-16-tier-doku-rennmaus.mp4",
    "skript": "skripte/2026-12-16-rennmaus.md",
    "abfrage": "Bartagame vs. Frettchen",
@@ -573,7 +573,9 @@
     "youtube_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
     "tiktok_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516024
   },
   {
    "id": "2026-12-17-notfall-alarm-hallenbad-teil1",
@@ -595,7 +597,7 @@
     "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
    "upload": {
     "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
@@ -603,7 +605,9 @@
     "tiktok_titel": "Das Hallenbad – Teil 1"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md"
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516160
   },
   {
    "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
@@ -625,7 +629,7 @@
     "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
    ],
    "slot": "18:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
    "upload": {
     "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
@@ -633,7 +637,9 @@
     "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
    },
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
-   "skript": "skripte/2026-12-15-hallenbad.md"
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
+   "metricool_id": 471516294
   }
  ],
  "skripte": [
