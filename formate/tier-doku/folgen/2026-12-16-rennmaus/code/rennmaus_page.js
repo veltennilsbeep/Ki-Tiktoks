@@ -46,14 +46,14 @@ export function apply(s) {
   O.roof.visible = s.roof > 0.02; O.roof.userData.y0 ??= O.roof.position.y; O.roof.position.y = O.roof.userData.y0 + (1 - smooth(s.roof)) * 0.3;
   // Buddelschicht
   O.fill.visible = s.fill > 0.01; O.fill.scale.y = Math.max(0.001, s.fill);
-  O.slabs.forEach((m, k) => { m.visible = k === s.tun; });
+  O.slabs.forEach((m, k) => { m.visible = k === s.tun; }); O.tubeShade.forEach((m, k) => { m.visible = k === s.tun; });
   O.hayBits.forEach((m, k) => popS(m, s.hay[k]));
   O.mounds.forEach((m, k) => { m.visible = !!s.mounds[k]; O.holes[k].visible = !!s.mounds[k]; });
   // Karton (Bruder)
   O.cart.visible = s.cart > 0.02; O.cart.scale.setScalar(Math.max(0.001, pop(s.cart))); O.cartFlaps.forEach((f, k) => { f.rotation.x = -(1.9 + 0.06 * Math.sin(tf * 2 + k)) * smooth(s.cartFlaps); });
   // Sandbad
   O.sand.visible = s.bowl > 0.02; O.sand.scale.setScalar(Math.max(0.001, pop(s.bowl))); O.sandFill.visible = s.sandF > 0.02; O.sandFill.scale.y = Math.max(0.001, smooth(s.sandF));
-  O.puffs.forEach((m, k) => { m.visible = !!s.puff; if (!m.visible) return; const ph = (tf * 1.3 + k * 0.1) % 1, a = k * 2.4; m.position.set(SAND.x + Math.cos(a) * (0.03 + ph * 0.1), SURF + 0.05 + Math.sin(ph * Math.PI) * 0.06, SAND.z + Math.sin(a) * (0.03 + ph * 0.08)); m.scale.setScalar(0.004 + 0.006 * (1 - ph)); });
+  O.puffs.forEach((m, k) => { m.visible = !!s.puff; if (!m.visible) return; const ph = (tf * 1.3 + k * 0.1) % 1, a = k * 2.4; m.position.set(SAND.x + Math.cos(a) * (0.03 + ph * 0.1), SURF + 0.05 + Math.sin(ph * Math.PI) * 0.06, SAND.z + Math.sin(a) * (0.03 + ph * 0.08)); m.scale.setScalar(0.002 + 0.0035 * (1 - ph)); });
   // Nage-Ecke
   O.branches.forEach((g, k) => { g.visible = s.branches[k] > 0.02; g.scale.setScalar(pop(s.branches[k])); });
   O.kork.visible = s.kork > 0.02; O.kork.scale.setScalar(Math.max(0.001, pop(s.kork)));

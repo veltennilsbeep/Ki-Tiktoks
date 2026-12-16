@@ -62,13 +62,13 @@ const A1 = [
   // Fell fettig: putzt sich
   K(34.935, -0.6, SURF, -2.02, { tp: true, rot: 0.25, rear: 0.85, groom: 1 }), K(36.5, -0.6, SURF, -2.02, { rot: 0.3, rear: 0.85, groom: 1 }),
   // Schale + Sand kommen: sitzt daneben
-  K(36.548, -0.7, SURF, -2.06, { tp: true, rot: -1.9, look: 0.1 }), K(38.8, -0.7, SURF, -2.06, { rot: -1.95, rear: 0.5, sniff: 1 }),
+  K(36.548, -0.99, SURF, -2.2, { tp: true, rot: 0.6, look: 0.1 }), K(38.8, -0.99, SURF, -2.2, { rot: 0.5, rear: 0.5, sniff: 1 }),
   // wälzt sich im Sand
   K(38.859, SAND.x, SURF + 0.028, SAND.z, { tp: true, rot: 0.5, roll: 1 }), K(41.8, SAND.x, SURF + 0.028, SAND.z, { rot: 0.6, roll: 1 }),
   // Zähne: Nahaufnahme, nagt
   K(42.179, -0.6, SURF, -2.03, { tp: true, rot: 0.1, rear: 0.6, chew: 1 }), K(43.7, -0.6, SURF, -2.03, { rot: 0.12, rear: 0.6, chew: 1 }),
   // Äste + Korkröhre kommen: schaut zu
-  K(43.782, -0.95, SURF, -2.06, { tp: true, rot: -1.5, look: -0.3 }), K(46.2, -0.95, SURF, -2.06, { rot: -1.6, look: -0.4, sniff: 1 }),
+  K(43.782, -0.92, SURF, -1.97, { tp: true, rot: -1.6, look: -0.2 }), K(46.2, -0.92, SURF, -1.97, { rot: -1.7, look: -0.3, sniff: 1 }),
   // Nage-Ecke: nagt am Ast
   K(46.347, GNAW.x + 0.13, SURF, GNAW.z + 0.04, { tp: true, rot: -2.2, rear: 0.75, chew: 1, headX: 0.05 }), K(47.6, GNAW.x + 0.13, SURF, GNAW.z + 0.04, { rot: -2.25, rear: 0.75, chew: 1 }),
   // sucht Futter: schnuppert + scharrt
@@ -79,16 +79,16 @@ const A1 = [
   K(54.799, RACK.x + 0.05, SURF, RACK.z + 0.09, { tp: true, rot: PI + 0.1, rear: 1, chew: 1, lookUp: 0.15 }), K(56.1, RACK.x + 0.05, SURF, RACK.z + 0.09, { rot: PI + 0.15, rear: 1, chew: 1, lookUp: 0.15 }),
   HIDE(56.958),
   // müde neben dem Bauplatz
-  K(58.166, -0.47, SURF, -1.98, { tp: true, rot: 0.9, sleep: 0.35, sad: 0.3 }), K(59.12, -0.47, SURF, -1.98, { rot: 0.95, sleep: 0.3, sad: 0.3 }),
+  K(58.166, -0.6, SURF, -2.12, { tp: true, rot: 0.6, sleep: 0.35, sad: 0.3 }), K(59.12, -0.6, SURF, -2.12, { rot: 0.65, sleep: 0.3, sad: 0.3 }),
   // Haus-Bau: schaut zu
-  K(59.164, -0.47, SURF, -1.98, { rot: 0.9, look: 0.1, sleep: 0.2 }), K(62.2, -0.5, SURF, -2.08, { rot: 0.8, look: -0.1, sniff: 1 }),
+  K(59.164, -0.6, SURF, -2.12, { rot: 0.65, look: 0.1, sleep: 0.2 }), K(62.2, -0.5, SURF, -2.08, { rot: 0.8, look: -0.1, sniff: 1 }),
   // buddeln das Haus ein
-  K(62.276, HOUSE.x - 0.17, SURF, HOUSE.z - 0.07, { tp: true, rot: -0.9, dig: 1 }), K(63.8, HOUSE.x - 0.17, SURF, HOUSE.z - 0.07, { rot: -0.95, dig: 1 }),
+  K(62.276, HOUSE.x - 0.27, SURF, HOUSE.z - 0.12, { tp: true, rot: 0.9, dig: 1 }), K(63.8, HOUSE.x - 0.27, SURF, HOUSE.z - 0.12, { rot: 0.95, dig: 1 }),
   // schlafen im Haus (Querschnitt an der Scheibe)
   K(63.855, HOUSE.x - 0.035, SURF + 0.028, HOUSE.z - 0.01, { tp: true, rot: 0.9, curl: 1, sleep: 1 }), K(65.3, HOUSE.x - 0.035, SURF + 0.028, HOUSE.z - 0.01, { rot: 0.9, curl: 1, sleep: 1 }),
   HIDE(POLL_T, { tp: true }),
   // Abspann: beide Köpfe nebeneinander auf der Buddelschicht
-  K(END_T, -0.7, SURF, -2.0, { tp: true, rot: 0.25, look: -0.1 }), K(DURATION, -0.7, SURF, -2.0, { rot: 0.15, look: 0.12, lookUp: 0.08 }),
+  K(END_T, -0.9, SURF, -2.0, { tp: true, rot: 0.25, look: -0.1 }), K(DURATION, -0.9, SURF, -2.0, { rot: 0.15, look: 0.12, lookUp: 0.08 }),
 ];
 const A2 = [
   HIDE(0), HIDE(31.1),
@@ -97,7 +97,7 @@ const A2 = [
   K(32.15, CART.x - 0.04, SURF + 0.07, CART.z + 0.01, { rot: -1.4, rear: 0.3 }), K(32.45, CART.x - 0.16, SURF, CART.z + 0.03, { rot: -1.5, walk: 1 }),
   TK(32.914, 2.4, { tp: true, walk: 1 }), TK(34.9, 4.0, { walk: 1 }),
   K(34.935, -0.42, SURF, -2.15, { tp: true, rot: -0.6, sniff: 1 }), K(36.5, -0.42, SURF, -2.15, { rot: -0.55, look: 0.2 }),
-  K(36.548, -1.08, SURF, -2.08, { tp: true, rot: 1.9, rear: 0.4 }), K(38.8, -1.08, SURF, -2.08, { rot: 1.95, rear: 0.6, look: 0.1 }),
+  K(36.548, -0.72, SURF, -2.2, { tp: true, rot: -0.6, rear: 0.4 }), K(38.8, -0.72, SURF, -2.2, { rot: -0.65, rear: 0.6, look: 0.1 }),
   K(38.859, SAND.x + 0.2, SURF, SAND.z + 0.04, { tp: true, rot: -1.6, rear: 0.7, look: 0.1 }), K(41.8, SAND.x + 0.2, SURF, SAND.z + 0.04, { rot: -1.65, rear: 0.7, look: -0.1, sniff: 1 }),
   K(42.179, -0.48, SURF, -2.2, { tp: true, rot: -0.5, groom: 1, rear: 0.7 }), K(43.7, -0.48, SURF, -2.2, { rot: -0.5, groom: 1, rear: 0.7 }),
   K(43.782, -0.6, SURF, -2.12, { tp: true, rot: -2.0, rear: 0.5 }), K(46.2, -0.6, SURF, -2.12, { rot: -2.05, rear: 0.6, sniff: 1 }),
@@ -108,12 +108,12 @@ const A2 = [
   // wühlt im Heuhaufen nach Körnern
   K(54.799, HAY.x - 0.1, SURF + 0.004, HAY.z + 0.05, { tp: true, rot: 2.0, dig: 0.8, sniff: 1 }), K(56.1, HAY.x - 0.1, SURF + 0.004, HAY.z + 0.05, { rot: 2.05, dig: 0.8, chew: 0.5 }),
   HIDE(56.958),
-  K(58.166, -0.6, SURF, -2.08, { tp: true, rot: 0.5, sleep: 0.5, curl: 0.3 }), K(59.12, -0.6, SURF, -2.08, { rot: 0.55, sleep: 0.45, curl: 0.3 }),
-  K(59.164, -0.6, SURF, -2.08, { rot: 0.6, rear: 0.3, sleep: 0.3 }), K(62.2, -0.62, SURF, -2.0, { rot: 1.05, rear: 0.5, sniff: 1 }),
-  K(62.276, HOUSE.x + 0.17, SURF, HOUSE.z - 0.08, { tp: true, rot: -2.3, dig: 1 }), K(63.8, HOUSE.x + 0.17, SURF, HOUSE.z - 0.08, { rot: -2.3, dig: 1 }),
+  K(58.166, -0.8, SURF, -2.18, { tp: true, rot: 0.5, sleep: 0.5, curl: 0.3 }), K(59.12, -0.8, SURF, -2.18, { rot: 0.55, sleep: 0.45, curl: 0.3 }),
+  K(59.164, -0.8, SURF, -2.18, { rot: 0.6, rear: 0.3, sleep: 0.3 }), K(62.2, -0.75, SURF, -2.05, { rot: 1.05, rear: 0.5, sniff: 1 }),
+  K(62.276, HOUSE.x + 0.22, SURF, HOUSE.z - 0.2, { tp: true, rot: -0.6, dig: 1 }), K(63.8, HOUSE.x + 0.22, SURF, HOUSE.z - 0.2, { rot: -0.6, dig: 1 }),
   K(63.855, HOUSE.x + 0.04, SURF + 0.028, HOUSE.z - 0.02, { tp: true, rot: -2.0, curl: 1, sleep: 1 }), K(65.3, HOUSE.x + 0.04, SURF + 0.028, HOUSE.z - 0.02, { rot: -2.0, curl: 1, sleep: 1 }),
   HIDE(POLL_T, { tp: true }),
-  K(END_T, -0.58, SURF, -2.03, { tp: true, rot: -0.3, look: 0.12 }), K(DURATION, -0.58, SURF, -2.03, { rot: -0.15, look: -0.1 }),
+  K(END_T, -0.8, SURF, -2.03, { tp: true, rot: -0.3, look: 0.12 }), K(DURATION, -0.8, SURF, -2.03, { rot: -0.15, look: -0.1 }),
 ];
 function lerpAngle(a, b, u) { let d = ((b - a + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI; return a + d * clamp01(u); }
 const NUM = ['walk', 'rear', 'dig', 'sniff', 'look', 'lookUp', 'chew', 'sad', 'sleep', 'curl', 'groom', 'roll', 'show', 'headX', 'pitch', 'inBox'];
@@ -157,7 +157,7 @@ const MAIN = [
   // nagt an den Stäben: von vorne außen
   [6.896, 'ah', [0.74, CL + 0.07, 0.12], 40], [7.6, 'ah', [0.55, CL + 0.12, 0.08], 44],
   // Käfig weg, Blick zur leeren Rückwand
-  [8.417, [0.68, TT + 0.12, -0.2], [1.1, TT + 0.5, 0.55], 50], [9.311, [-0.6, FY + 0.8, -2.1], [1.55, FY + 1.65, 1.1], 54],
+  [8.417, [0.6, TT + 0.1, -0.26], [1.0, TT + 0.26, 0.3], 50], [9.311, [-0.6, FY + 0.85, -2.2], [0.95, TT + 0.22, 0.2], 52],
   // Bau
   [10.67, [GCX, FY + 0.45, GCZ], [0.45, FY + 1.15, -0.55], 52], [11.35, [GCX, FY + 0.6, GCZ], [-1.6, FY + 0.95, -0.9], 52],
   [12.028, [GCX, TB + 0.25, GCZ], [0.3, TB + 0.55, -0.85], 52], [12.8, [GCX, TB + 0.25, GCZ], [-1.55, TB + 0.6, -1.0], 50],
@@ -191,8 +191,8 @@ const MAIN = [
   // Zähne
   [42.179, 'ah', IN(-0.6, S1 + 0.08), 36], [42.9, 'ah', IN(-0.66, S1 + 0.06), 38],
   // Äste + Korkröhre
-  [43.782, [GNAW.x + 0.1, S1 + 0.08, GNAW.z + 0.05], IN(-0.78, S1 + 0.17), 54], [44.536, [GNAW.x + 0.08, S1 + 0.1, GNAW.z], IN(-1.05, S1 + 0.16), 52],
-  [45.233, [GNAW.x + 0.1, S1 + 0.05, GNAW.z + 0.12], IN(-0.85, S1 + 0.12), 50],
+  [43.782, [GNAW.x + 0.1, S1 + 0.08, GNAW.z + 0.05], IN(-0.78, S1 + 0.17), 54], [44.536, [GNAW.x + 0.1, S1 + 0.08, GNAW.z + 0.04], IN(-0.68, S1 + 0.25), 62],
+  [45.233, [GNAW.x + 0.1, S1 + 0.05, GNAW.z + 0.08], IN(-0.72, S1 + 0.25), 66],
   // Das ist die Nage-Ecke
   [46.347, [GNAW.x + 0.1, S1 + 0.08, GNAW.z + 0.08], IN(-0.75, S1 + 0.16), 56], [47.0, 'ah', IN(-0.95, S1 + 0.1), 42],
   // Futter suchen
@@ -209,12 +209,12 @@ const MAIN = [
   [59.164, [HOUSE.x, S1 + 0.03, HOUSE.z], IB(-0.25, S1 + 0.2), 50], [60.151, [HOUSE.x, S1 + 0.06, HOUSE.z], IB(-0.1, S1 + 0.17), 50],
   [61.068, [HOUSE.x, S1 + 0.09, HOUSE.z], IB(-0.32, S1 + 0.25), 50],
   // einbuddeln
-  [62.276, [HOUSE.x, S1 + 0.07, HOUSE.z - 0.04], IB(-0.2, S1 + 0.22), 56], [62.9, [HOUSE.x, S1 + 0.08, HOUSE.z], [HOUSE.x + 0.35, S1 + 0.32, -1.5], 50],
+  [62.276, [HOUSE.x, S1 + 0.08, HOUSE.z - 0.04], IB(-0.78, S1 + 0.26), 52], [62.9, [HOUSE.x, S1 + 0.08, HOUSE.z], [HOUSE.x + 0.35, S1 + 0.32, -1.5], 50],
   // Das ist das Schlafhaus: Querschnitt durch die Scheibe
   [63.855, [HOUSE.x, S1 + 0.06, HOUSE.z], [HOUSE.x + 0.02, S1 + 0.1, -1.3], 36], [64.5, [HOUSE.x, S1 + 0.08, HOUSE.z], [HOUSE.x - 0.25, S1 + 0.22, -1.2], 40],
   [POLL_T, [0, -100 + 0.16, 0], [0, -100 + 0.36, 1.95], 33],
   // Abspann: beide Köpfe nebeneinander
-  [END_T, [-0.64, S1 + 0.06, -2.02], IN(-0.64, S1 + 0.09), 46], [72.4, 'bh', IN(-0.48, S1 + 0.09), 44],
+  [END_T, [-0.86, S1 + 0.06, -2.02], IN(-0.86, S1 + 0.09), 46], [72.4, 'bh', IN(-0.72, S1 + 0.09), 44],
 ];
 export const SHOTS = [];
 export const HARD = [...new Set([...A1.filter(k => k.tp).map(k => k.t), ...A2.filter(k => k.tp).map(k => k.t), OUTSIDE[0], OUTSIDE[1], POLL_T, END_T, 21.188, 25.008])].filter(h => h > 0).sort((a, b) => a - b);

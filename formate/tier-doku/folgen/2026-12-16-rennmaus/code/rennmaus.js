@@ -380,6 +380,19 @@ export function buildWorld(scene) {
       g.translate(0, 0, GI.z1 - SLAB + 0.001); return g; };
     const tunM = mat('#3f2c1a');
     O.slabs = [0, 1, 2, 3].map(st => add(O.fill, slabGeo(st), [sideM, tunM], [0, 0, 0], 0, 1, { group: 'fillFront', cast: false }));
+    // Röhren-Schattierung hinter den Gang-Löchern: oben dunkel (Decke), unten heller Boden mit Krümeln → liest sich als runde Röhre
+    const tubeTex = (stage) => { const W = 1024, H = Math.round(1024 * fillH / iw); return canvasTex(W, H, (g) => {
+      g.fillStyle = '#4f3822'; g.fillRect(0, 0, W, H); if (TUN_N[stage] < 2) return;
+      const P = TUN.slice(0, TUN_N[stage]).map(p => [(p[0] - GI.x0) / iw * W, H - Math.min(p[1], fillH - 0.042) / fillH * H]), r = 0.037 / iw * W;
+      const path = (dy) => { g.beginPath(); P.forEach(([x, y], i) => i ? g.lineTo(x, y + dy) : g.moveTo(x, y + dy)); };
+      g.lineCap = 'round'; g.lineJoin = 'round';
+      path(0); g.strokeStyle = '#2e1e10'; g.lineWidth = 2 * r; g.stroke();
+      path(r * 0.22); g.strokeStyle = '#5a3e24'; g.lineWidth = 1.45 * r; g.stroke();
+      path(r * 0.45); g.strokeStyle = '#7a5634'; g.lineWidth = 0.95 * r; g.stroke();
+      path(r * 0.66); g.strokeStyle = '#a07a4c'; g.lineWidth = 0.5 * r; g.stroke();
+      const rr = rng(40 + stage); for (let k = 0; k < 160; k++) { const i = Math.floor(rr() * (P.length - 1)), f = rr(), x = P[i][0] + (P[i + 1][0] - P[i][0]) * f, y = P[i][1] + (P[i + 1][1] - P[i][1]) * f + r * (0.5 + rr() * 0.35);
+        g.fillStyle = ['#c4a070', '#8a6440', '#d9bc8a'][k % 3]; g.save(); g.translate(x, y); g.rotate(rr() * PI); g.fillRect(-5, -1.5, 10, 3); g.restore(); } }); };
+    O.tubeShade = [0, 1, 2, 3].map(st => add(O.fill, new THREE.PlaneGeometry(iw, fillH - 0.002).translate(gx, (fillH - 0.002) / 2, 0), new THREE.MeshLambertMaterial({ color: '#ffffff', map: tubeTex(st) }), [0, 0, GI.z1 - SLAB + 0.0004], 0, 1, { group: 'tubeShade', cast: false, noPass: true }));
     // Oberfläche der vorderen Scheibe (Deckel, damit oben alles geschlossen ist) – liegt 1 mm unter der Hinter-Oberfläche
     O.mounds = []; for (const [x, k] of [[TUN[0][0], 0], [TUN[10][0], 2]]) { const m = add(scene, new THREE.SphereGeometry(1, 16, 8, 0, PI * 2, 0, PI / 2), mat('#d9c08a'), [x, SURF, GI.z1 - 0.06], 0, [0.045, 0.02, 0.035], { group: 'mound' + k, cast: false }); O.mounds.push(m); }
     O.holes = O.mounds.map((m, k) => add(scene, new THREE.CircleGeometry(0.022, 16).rotateX(-PI / 2), mat('#5a4028'), [m.position.x, SURF + 0.0205, m.position.z], 0, 1, { group: 'hole' + k, cast: false }));
@@ -424,17 +437,22 @@ export function buildWorld(scene) {
       O.cartFlaps = []; for (const [px, pz, ry, fw] of [[0, -cd / 2, 0, cw], [0, cd / 2, PI, cw], [-cw / 2, 0, PI / 2, cd], [cw / 2, 0, -PI / 2, cd]]) { const f = group(O.cart, [px, ch, pz], [0, ry, 0]); const fl = group(f); add(fl, boxB(fw - 0.004, 0.05, t), cb, [0, 0, -t / 2], 0, 1, { group: 'cartF' }); O.cartFlaps.push(fl); } }
     // Schlafhaus vorne rechts an der Scheibe: Boden, Wände (runder Eingang nach vorne), Dach; danach Hügel aus Streu darüber
     O.house = group(scene, [HOUSE.x, SURF + 0.002, HOUSE.z]);
-    { const { w: hw, d: hd, h: hh } = HOUSE; const hm = mat('#e2b07a'), hm2 = mat('#c48a56');
+    { const { w: hw, d: hd, h: hh } = HOUSE;
+      const plankT = canvasTex(128, 128, (g, W, H) => { for (let i = 0; i < 6; i++) { g.fillStyle = ['#e6b47c', '#d9a46c', '#ecc08c'][i % 3]; g.fillRect(0, i * H / 6, W, H / 6); g.fillStyle = 'rgba(90,50,20,0.45)'; g.fillRect(0, i * H / 6, W, 2); }
+        g.fillStyle = 'rgba(90,50,20,0.5)'; for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(14 + (i * 37) % 100, 10 + i * H / 6, 2.5, 0, 7); g.fill(); } });
+      const hm = mat('#ffffff', { map: plankT }), hm2 = mat('#b07a48');
       O.hFloor = add(O.house, boxB(hw, 0.01, hd), hm2, [0, 0.001, 0], 0, 1, { group: 'hFloor' });
       const fs = new THREE.Shape(); fs.moveTo(0, 0); fs.lineTo(hw, 0); fs.lineTo(hw, hh); fs.lineTo(0, hh); fs.closePath(); const hp = new THREE.Path(); hp.absarc(hw / 2, 0.052, 0.042, 0, PI * 2, true); fs.holes.push(hp);
-      const front = new THREE.ExtrudeGeometry(fs, { depth: 0.01, bevelEnabled: false, curveSegments: 20 }); front.translate(-hw / 2, 0.01, hd / 2 - 0.01);
-      O.hWalls = [add(O.house, front, hm, [0, 0, 0], 0, 1, { group: 'hW' }), add(O.house, boxB(hw, hh, 0.01), hm, [0, 0.01, -hd / 2 + 0.005], 0, 1, { group: 'hW' }),
+      const front = new THREE.ExtrudeGeometry(fs, { depth: 0.01, bevelEnabled: false, curveSegments: 20 }); { const uv = front.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / hw, uv.getY(i) / hh); } front.translate(-hw / 2, 0.01, hd / 2 - 0.01);
+      O.hWalls = [add(O.house, front, hm, [0, 0, 0], 0, 1, { group: 'hW' }), add(O.house, (() => { const bs = new THREE.Shape(); bs.moveTo(0, 0); bs.lineTo(hw, 0); bs.lineTo(hw, hh); bs.lineTo(0, hh); bs.closePath(); const bp = new THREE.Path(); bp.absarc(hw * 0.3, 0.042, 0.034, 0, PI * 2, true); bs.holes.push(bp);
+        const bg = new THREE.ExtrudeGeometry(bs, { depth: 0.01, bevelEnabled: false, curveSegments: 20 }); const uv = bg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / hw, uv.getY(i) / hh); bg.translate(-hw / 2, 0.01, -hd / 2); return bg; })(), hm, [0, 0, 0], 0, 1, { group: 'hW' }),
         add(O.house, boxB(0.01, hh, hd - 0.02), hm, [-hw / 2 + 0.005, 0.01, 0], 0, 1, { group: 'hW' }), add(O.house, boxB(0.01, hh, hd - 0.02), hm, [hw / 2 - 0.005, 0.01, 0], 0, 1, { group: 'hW' })];
-      O.hRoof = group(O.house, [0, 0.01 + hh, 0]); add(O.hRoof, boxB(hw + 0.024, 0.012, hd + 0.01), hm2, [0, 0.001, -0.005], 0, 1, { group: 'hRoof' });
+      O.hRoof = group(O.house, [0, 0.01 + hh, 0]); add(O.hRoof, boxB(hw + 0.04, 0.012, hd + 0.02), hm2, [0, 0.001, -0.008], 0, 1, { group: 'hRoof' });
+      for (let k = 0; k < 4; k++) add(O.hRoof, boxB(hw + 0.044, 0.006, 0.022), mat(['#9a6a3c', '#a8743f'][k % 2]), [0, 0.013, -hd / 2 + 0.01 + k * (hd - 0.01) / 3.6], 0, 1, { group: 'hRoofS' + (k % 2), cast: false });
       add(O.house, boxB(hw - 0.024, 0.016, hd - 0.024), mat('#f6ead6'), [0, 0.011, 0], 0, 1, { group: 'hBed', cast: false });
       // Hügel (offene Halbkuppel, vorne an der Scheibe aufgeschnitten → man sieht das Haus im Querschnitt)
       const dg = new THREE.SphereGeometry(1, 24, 12, 0, PI, 0, PI / 2); dg.rotateY(PI);
-      const mT = beddingTex(13); O.dome = add(O.house, dg, new THREE.MeshLambertMaterial({ color: '#ffffff', map: mT, side: THREE.DoubleSide }), [0, 0.0, hd / 2 + 0.004], 0, [hw * 0.95, hh + 0.09, hd + 0.08], { group: 'dome', cast: false }); }
+      const mT = beddingTex(13); O.dome = add(O.house, dg, new THREE.MeshLambertMaterial({ color: '#ffffff', map: mT, side: THREE.DoubleSide }), [0, 0.0, hd / 2 + 0.004], 0, [hw * 1.25, hh + 0.17, hd + 0.17], { group: 'dome', cast: false }); }
   }
 
   // ================= Licht =================
@@ -483,7 +501,7 @@ export function makeGerbilHQ(kind = 'a') {
     const lid = add(e, new THREE.SphereGeometry(0.0073, 14, 10, 0, PI * 2, 0, PI / 2), fur, [0, 0, 0], 0, 1, Gp); lid.visible = false; return { e, lid }; });
   const ears = [-1, 1].map(sx => { const e = group(head, [sx * 0.0155, 0.021, 0.004], [0, 0, -sx * 0.5]);
     add(e, new THREE.SphereGeometry(1, 16, 12), earM, [0, 0.0075, 0], 0, [0.0088, 0.0095, 0.003], Gp); add(e, new THREE.SphereGeometry(1, 14, 10), earIn, [0, 0.0075, 0.0017], 0, [0.0058, 0.0065, 0.0018], Gp); return e; });
-  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const wg = new THREE.CylinderGeometry(0.0004, 0.0004, 0.03, 4); wg.rotateZ(PI / 2); wg.translate(sx * 0.016, 0, 0);
+  for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { const wg = new THREE.CylinderGeometry(0.00055, 0.00055, 0.03, 4); wg.rotateZ(PI / 2); wg.translate(sx * 0.016, 0, 0);
     add(head, wg, mat('#4a3a30'), [sx * 0.006, -0.002 + k * 0.003, 0.04], [0, sx * -0.25, (k - 1) * 0.18 * sx], 1, { group: 'gerW', cast: false, noPass: true }); }
   const fronts = [-1, 1].map(sx => { const pw = group(body, [sx * 0.014, -0.014, 0.034]);
     add(pw, new THREE.SphereGeometry(1, 10, 8), belly, [0, -0.006, 0], 0, [0.0055, 0.012, 0.0055], Gp);
