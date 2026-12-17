@@ -1,0 +1,11 @@
+Soundeffekte Spielshow S1 · Gondel Teil 1 (keine ElevenLabs-SFX)
+sfx_nachricht.mp3  – Nils' Notification-Sound (aus Notfall-Alarm), als Durchsage-Gong
+sfx_tension/atmen/herz – aus Notfall-Alarm Gondel T1
+musik_echoes.mp3  – Mixkit #188 „Echoes“ (aus Notfall-Alarm)
+rollen.mp3        – Mixkit 2504 Industrial machine hum (shared/sound-effects/schneesturm)
+knarzen.mp3       – Mixkit 199 Creaking door open and close (schneesturm), tiefer gepitcht
+tuer_metall.mp3   – Mixkit 1534 Metallic door sliding (tornado)
+ruck.mp3          – Mixkit 2609 Whoosh resonating metallic hit (tornado)
+riss.mp3          – Mixkit 2302 Spring metal hit (zug)
+metall_crash.mp3  – Mixkit 1687 Dramatic metal explosion impact (hotel)
+übrige            – shared/sound-effects/ (Mixkit/Pixabay)
