@@ -43,7 +43,7 @@ const D = [
   // schaut zu, wie die Schale verschwindet und die Kräuterbox entsteht
   K(10.089, 0.5, TT, 0.3, { tp: true, rot: 1.75, look: -0.1 }), K(16.6, 0.5, TT, 0.3, { rot: 1.75, look: 0.12, bob: 0.3 }),
   // Das ist die Kräuterbox: knabbert am Löwenzahn
-  K(16.672, 0.7, TT, 0.24, { tp: true, rot: PI / 2, headX: 0.3, tongue: 0 }), K(18.45, 0.7, TT, 0.24, { rot: PI / 2, headX: 0.32 }),
+  K(16.672, 0.6, TT + 0.02, 0.24, { tp: true, rot: PI / 2, pitch: 0.38, up: 1, headX: 0.45 }), K(18.45, 0.6, TT + 0.02, 0.24, { rot: PI / 2, pitch: 0.38, up: 1, headX: 0.5 }),
   // über einen halben Meter: liegt gestreckt neben dem Maßband
   K(18.541, 0.42, TT, 0.56, { tp: true, rot: PI / 2, look: 0.0 }), K(21.0, 0.44, TT, 0.56, { rot: PI / 2, look: 0.25 }),
   HIDE(21.084), HIDE(28.4),
@@ -65,7 +65,7 @@ const D = [
   // zehn Zentimeter: buddelt im Sand
   K(44.733, -0.9, SY, -2.3, { tp: true, rot: -0.6, dig: 1, headX: 0.3 }), K(46.2, -0.9, SY, -2.3, { rot: -0.65, dig: 1, headX: 0.3 }),
   // Steine stapeln sich: schaut zu
-  K(46.266, -0.95, SY, -2.05, { tp: true, rot: -1.85, look: 0.1 }), K(48.7, -0.95, SY, -2.05, { rot: -1.95, look: -0.1, bob: 0.4 }),
+  K(46.266, -0.78, SY, -2.22, { tp: true, rot: -1.75, look: 0.1 }), K(48.7, -0.78, SY, -2.22, { rot: -1.85, look: -0.1, bob: 0.4 }),
   // Wüstenhöhle: schaut aus der Höhle
   K(48.797, CAVE.x, SY, CAVE.z - 0.02, { tp: true, rot: 0.1, curl: 1, look: 0.15 }), K(50.5, CAVE.x, SY, CAVE.z - 0.02, { rot: 0.12, curl: 1, look: -0.2 }),
   // klettert gern nach oben: richtet sich an der Rückwand auf
@@ -134,7 +134,7 @@ const MAIN = [
   // Hook: Gesicht + Salatschale
   [1.834, [0.8, TT + 0.07, 0.42], [0.6, TT + 0.22, 1.08], 42], [3.1, 'dh', [0.95, TT + 0.12, 0.98], 40],
   // Eisbergsalat: Blatt mit Tropfen
-  [4.807, [SAL.x - 0.2, TT + 0.03, SAL.z + 0.08], [SAL.x - 0.1, TT + 0.12, SAL.z + 0.45], 40], [5.759, [SAL.x - 0.08, TT + 0.06, SAL.z + 0.02], [SAL.x + 0.3, TT + 0.22, SAL.z + 0.42], 44],
+  [4.807, [SAL.x - 0.24, TT + 0.035, SAL.z + 0.07], [SAL.x - 0.3, TT + 0.2, SAL.z + 0.52], 42], [5.759, [SAL.x - 0.08, TT + 0.06, SAL.z + 0.02], [SAL.x + 0.3, TT + 0.22, SAL.z + 0.42], 44],
   // nicht satt, kaum Vitamine
   [6.85, [0.62, TT + 0.05, 0.38], [0.45, TT + 0.3, 1.3], 44], [8.092, [0.7, TT + 0.06, 0.35], [0.6, TT + 0.45, 1.5], 46],
   // Salat weg, Kräuterkasten entsteht
@@ -142,7 +142,7 @@ const MAIN = [
   [12.19, [KB.x, TT + 0.05, KB.z], [0.75, TT + 0.72, 1.6], 44], [13.131, [KB.x, TT + 0.08, KB.z], [1.8, TT + 0.75, 1.4], 42],
   [14.118, [KB.x - 0.16, TT + 0.14, KB.z], [0.92, TT + 0.42, 1.05], 42], [15.476, [KB.x + 0.06, TT + 0.14, KB.z], [1.4, TT + 0.42, 1.0], 42],
   // Das ist die Kräuterbox
-  [16.672, [KB.x - 0.15, TT + 0.1, KB.z], [1.45, TT + 0.65, 1.65], 44], [17.322, 'dh', [1.1, TT + 0.22, 0.85], 40],
+  [16.672, [KB.x - 0.26, TT + 0.12, KB.z], [1.0, TT + 0.48, 1.25], 44], [17.322, 'dh', [1.1, TT + 0.22, 0.85], 40],
   // halber Meter: Maßband
   [18.541, [0.32, TT + 0.04, 0.6], [0.36, TT + 0.72, 1.65], 46], [19.888, [0.32, TT + 0.04, 0.62], [-0.45, TT + 0.48, 1.5], 46],
   // Platz an der Rückwand, Klebeband 150 × 80

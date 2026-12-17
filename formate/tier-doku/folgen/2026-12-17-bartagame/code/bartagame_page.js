@@ -32,7 +32,7 @@ export function apply(s) {
   O.box.visible = !!s.box; O.boxDoorG.rotation.y = smooth(s.boxDoor) * 1.75;
   popS(O.salad, s.salad); O.leaf.visible = s.salad > 0.02; O.leaf.userData.s0 ??= O.leaf.scale.clone(); { const c = Math.max(0.001, s.salad < 1 ? smooth(s.salad) : 1); O.leaf.scale.set(O.leaf.userData.s0.x * c, O.leaf.userData.s0.y * c, O.leaf.userData.s0.z * c); }
   O.puddle.visible = s.salad > 0.5; O.puddle.scale.set(0.05 + 0.012 * (s.drops ? clamp01((tf - 3.4) / 1.5) : 0), 1, 0.035);
-  O.drops.forEach((m, k) => { m.visible = !!s.drops; if (!m.visible) return; const ph = (tf * 1.1 + k / 6) % 1; m.position.set(SAL.x - 0.22 + Math.cos(k * 2.1) * 0.035, TT + 0.022 - ph * 0.018, SAL.z + 0.08 + Math.sin(k * 2.1) * 0.025); m.scale.setScalar(0.006 * (1 - ph * 0.4)); });
+  O.drops.forEach((m, k) => { m.visible = !!s.drops; if (!m.visible) return; const ph = (tf * 1.1 + k / 6) % 1; m.position.set(SAL.x - 0.22 + Math.cos(k * 1.05 + 0.4) * 0.07, TT + 0.034 - ph * 0.03, SAL.z + 0.08 + Math.sin(k * 1.05 + 0.4) * 0.056); m.scale.setScalar(0.006 * (1 - ph * 0.4)); });
   // Kräuterbox
   O.kb.visible = s.kbFloor > 0.02; O.kbFloor.scale.set(pop(s.kbFloor), 1, pop(s.kbFloor));
   O.kbWalls.forEach((m, k) => sy(m, s.kbWalls[k]));

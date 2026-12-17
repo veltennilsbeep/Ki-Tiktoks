@@ -7,7 +7,19 @@
 **Setting (neue Welt):** Backstein-Loft im 2. Stock eines alten Speichers am Kanal (Speicherstadt-Stil), Winter. Innen: Backsteinwände, Stahlträger, Gusseisen-Säule, Eichendielen, hohe Stahlsprossenfenster zum Kanal, Cognac-Ledersofa, Berber-Teppich, Altholz-Couchtisch, Regal mit Büchern, Hängelampen, Wüsten-Bild. Außen: Kanal mit Kaimauern, Speicher mit Kupferdächern und Windenerkern auf beiden Seiten und quer an den Kanal-Enden, zwei Bogenbrücken, Barkasse + Schute, weitere Speicher-Reihen, Ring aus Speichern, Türme und Hafenkräne am Horizont. Außen-Totale über den Kanal bei „Im Kalten“ (kühler Himmel), dann kaltes, graublaues Licht im Terrarium, bis die Lampen angehen (warmes Licht + Lichtkegel).
 
 ## Voice-over
-siehe `voiceover.txt`
+> Eine Bartagame zieht bei dir ein. Aber deine Bartagame braucht keinen Salat. Eisbergsalat ist fast nur Wasser. Davon wird sie nicht satt, und Vitamine hat er kaum.
+> Also baust du ihr einen Kräuterkasten. Erst der Kasten, dann die Erde, dann wachsen Löwenzahn, Klee und Wegerich. Das ist die Kräuterbox.
+> Aber Bartagamen werden über einen halben Meter lang.
+> Also baust du ihr ein Terrarium, hundertfünfzig Zentimeter breit und achtzig tief. Erst der Unterschrank, dann die Holzwände, dann die Glasscheiben. Das ist das Terrarium.
+> Aber sie kommt aus der Wüste Australiens. Im Kalten wird sie träge.
+> Also hängst du eine Wärmelampe und eine UV-Lampe unter den Deckel. Darunter liegt ein flacher Stein, fünfundvierzig Grad warm. Das ist der Sonnenplatz.
+> Aber Bartagamen graben gern.
+> Also füllst du Sand mit Lehm ein, zehn Zentimeter hoch. Hinten stapelst du Steine zu einer Höhle. Das ist die Wüstenhöhle.
+> Aber sie klettert gern nach oben.
+> Also baust du eine Felswand mit Stufen und legst einen dicken Ast schräg davor. Das ist die Kletterwand.
+> Zum Schluss braucht sie Futter, das sich bewegt.
+> Also bekommt sie Heimchen in einer glatten Schale, aus der sie nicht rausklettern. Dazu frische Kräuter aus der Box. Das ist die Futterstelle.
+> Welches Tier soll als nächstes einziehen? Kornnatter oder Frettchen? Schreib es in die Kommentare! Folg mir für mehr schuppige Bewohner!
 
 | # | Bereich | Problem | Lösung | Bau | Einblendung |
 |---|---|---|---|---|---|

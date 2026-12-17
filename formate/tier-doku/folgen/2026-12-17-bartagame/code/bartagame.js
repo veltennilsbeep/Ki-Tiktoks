@@ -285,7 +285,10 @@ export function buildWorld(scene) {
     const lm = [mat('#cfe8a8'), mat('#b9dc8e'), mat('#e2f2c4')];
     add(O.salad, new THREE.SphereGeometry(1, 20, 14), lm[0], [0, 0.085, 0], 0, [0.1, 0.075, 0.1], { group: 'salH' });
     for (let k = 0; k < 9; k++) { const a = k / 9 * PI * 2; add(O.salad, new THREE.SphereGeometry(1, 14, 10, 0, PI * 2, 0, PI / 2), lm[k % 3], [Math.cos(a) * 0.055, 0.075, Math.sin(a) * 0.055], [Math.sin(a) * 0.6, 0, -Math.cos(a) * 0.6], [0.07, 0.03, 0.06], { group: 'salL' + (k % 3) }); }
-    O.leaf = add(scene, new THREE.SphereGeometry(1, 16, 10, 0, PI * 2, 0, PI / 2), lm[2], [SAL.x - 0.22, TT + 0.006, SAL.z + 0.08], [0, 0.4, 0], [0.065, 0.012, 0.05], { group: 'salLeaf' });
+    { const lt = canvasTex(128, 128, (g, W, H) => { g.fillStyle = '#d8eeb4'; g.fillRect(0, 0, W, H); g.strokeStyle = '#f4fbe6'; g.lineWidth = 5; g.beginPath(); g.moveTo(W / 2, H); g.lineTo(W / 2, 0); g.stroke(); g.lineWidth = 2.5;
+        for (let i = 1; i < 6; i++) { const y = H - i * H / 6; g.beginPath(); g.moveTo(W / 2, y + 10); g.quadraticCurveTo(W * 0.3, y, 4, y - 12); g.moveTo(W / 2, y + 10); g.quadraticCurveTo(W * 0.7, y, W - 4, y - 12); g.stroke(); } });
+      const lg = new THREE.SphereGeometry(1, 28, 14, 0, PI * 2, 0, PI / 2); const pp = lg.attributes.position; for (let i = 0; i < pp.count; i++) { const a = Math.atan2(pp.getZ(i), pp.getX(i)), r = Math.hypot(pp.getX(i), pp.getZ(i)); pp.setY(i, pp.getY(i) + r * r * 0.35 * (1 + Math.sin(a * 9))); } lg.computeVertexNormals();
+      O.leaf = add(scene, lg, new THREE.MeshLambertMaterial({ color: '#ffffff', map: lt, side: THREE.DoubleSide }), [SAL.x - 0.22, TT + 0.006, SAL.z + 0.08], [0, 0.4, 0], [0.07, 0.03, 0.055], { group: 'salLeaf' }); }
     O.drops = []; for (let k = 0; k < 6; k++) O.drops.push(add(scene, new THREE.SphereGeometry(1, 10, 8), new THREE.MeshLambertMaterial({ color: '#8fd0f0', emissive: '#4fa0d0', emissiveIntensity: 0.25 }), [0, 0, 0], 0, 0.008, { group: 'drop' + k, cast: false }));
     O.puddle = add(scene, new THREE.CircleGeometry(1, 24).rotateX(-PI / 2), new THREE.MeshBasicMaterial({ color: '#a8d8ee', transparent: true, opacity: 0.6, depthWrite: false }), [SAL.x - 0.22, TT + 0.002, SAL.z + 0.08], 0, [0.05, 1, 0.035], { group: 'puddle', cast: false, noPass: true }); }
   { // Kräuterbox: Boden, 4 Bretter-Wände, Erde steigt, Löwenzahn / Klee / Wegerich wachsen

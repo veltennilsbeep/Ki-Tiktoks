@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-17",
- "stand": "06:05 – Analyse",
+ "stand": "08:31 – Produktion Tier-Doku",
  "zusammenfassung": "Heute ist Staffelfinale bei 14 Tage (F15 10:00, Das Date 18:00) – danach ist für ron.films nichts eingeplant, und die Kurve fällt weiter (F14 Haltung nur 9,9k nach 13 h). Tier Architekt: Metricool liefert für TikTok keine neuen Zahlen (Ratte fehlt), Rennmaus v2 läuft heute 10:00, morgen Bartagame. Notfall-Alarm: Hallenbad läuft heute, aber für morgen ist noch nichts freigegeben (Achterbahn wartet) – und der YouTube-Abozuwachs ist von +150 auf +20 eingebrochen.",
  "kanaele": [
   {
@@ -485,6 +485,39 @@
    "skript": "skripte/2026-12-15-hallenbad.md",
    "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
    "metricool_id": 471516294
+  },
+  {
+   "id": "2026-12-17-tier-doku-bartagame",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-17-bartagame",
+   "titel": "Deine Bartagame braucht KEINEN Salat",
+   "dauer": "59 s",
+   "was_neu": [
+    "Tier aus der Rennmaus-Abfrage (Bartagame stand schon dreimal zur Wahl). Hook-Irrtum diesmal beim Futter: „Deine Bartagame braucht KEINEN Salat“ – Eisbergsalat ist fast nur Wasser. Titel ploppt erst beim „Aber“ (~1,4 s), Einzug in ~1,4 s (Transportbox auf dem Couchtisch)",
+    "Das Problem bekommt eine eigene, sichtbare Lösung: Salatschale verschwindet, auf dem Tisch wächst eine Kräuterbox (Bretter, Erde, Löwenzahn, Klee, Wegerich) – die Kräuter kommen am Ende in die Futterstelle zurück",
+    "Komplett neue Welt: Backstein-Loft in einem alten Speicher am Kanal (Speicherstadt-Stil) – Backstein, Stahlträger, Gusseisen-Säule, Stahlsprossenfenster; draußen Kanal mit Kaimauern, Speicher mit Kupferdächern und Windenerkern, Bogenbrücken, Boote, Kräne und Türme am Horizont",
+    "Licht erzählt mit: Außen-Totale über den Winter-Kanal bei „Im Kalten“, dann kaltes graublaues Terrarium mit träger Agame – bis Wärme- und UV-Lampe angehen (warmer Lichtkegel, Lichtfleck auf dem Sonnenstein)",
+    "6 Bauten im Holz-Terrarium 150 × 80: Unterschrank + Holzwände + Glasschiebetüren, Sonnenplatz, Sand-Lehm 10 cm + Wüstenhöhle aus gestapelten Steinen (Agame schaut raus), Felswand mit Stufen + dickem Ast (sie klettert hoch), Futterstelle mit Heimchen in glatter Schale + Kräuter-Teller",
+    "Neues Bartagamen-Modell (Schuppen, Stachelsaum, Bart, Zunge, gespreizte Beine mit Zehen und Krallen, Kopfnicken, flache Sonnen-Pose) + Heimchen",
+    "Abfrage als 3D-Bühne: Kornnatter (neu modelliert, liegt eingerollt, richtet sich bei ihrem Namen auf, züngelt) vs. Frettchen (aus dem Karton)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s + Einzelbilder): Hochkant-Ausschnitt war überall zu eng (Kräuterbox, Maßband, Terrarium-Totale nur halb im Bild) → Kameras 1,3–1,6 m weg; Agame-Beine sahen aus wie Holzpflöcke → neue Beine mit Ellbogen, Hand und Zehen; Höcker auf dem Rücken → flache Zeichnung; Sperrholz-Maserung zu grob → feiner; Außen-Totale stand vor einer Hauswand → Blick über den Kanal; Brückenbogen war eine Kuppel → flacher Bogen; Ast-Zweig steckte im Kopf → entfernt; Kornnatter zu klein, Kopf weg → größer, Kopf zur Kamera",
+    "Durchgang 2: Transportbox-Tür verdeckte den Hook → Box beim Schnitt weg, Agame mittig vor der Salatschale; Agame lief beim Einzug aus dem Bild → Kamera mitgenommen; Pflanze verdeckte die Klebeband-Markierung → entfernt; Sand an der Glasfront hinter der Holzblende unsichtbar → Füllen von innen oben gefilmt; zwei Einstellungen unter 0,7 s (Außen-Totale) → zusammengelegt",
+    "Durchgang 3 (am fertigen 2×-Render, volle Größe): Salatblatt sah wie eine grüne Pfütze aus → gewelltes Blatt mit Adern, Tropfen fallen vom Rand, Agame schnuppert daran (neu gerendert); Agame stand bei „Das ist die Kräuterbox“ unsichtbar hinter der Kiste → stützt sich jetzt auf den Rand; Kopf ragte am Höhlen-Bau ins Bild → versetzt (beides neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Gittertür, laufende Beine); Musik 14,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 56 MB"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-17-tier-doku-bartagame.mp4",
+   "skript": "skripte/2026-12-17-bartagame.md",
+   "abfrage": "Kornnatter vs. Frettchen",
+   "upload": {
+    "text": "Deine Bartagame braucht KEINEN Salat 🦎 Eisbergsalat ist fast nur Wasser – wir bauen Kräuterbox, Terrarium 150×80, Sonnenplatz mit 45 °C, Wüstenhöhle, Kletterwand & Futterstelle. Welches Tier als nächstes: Kornnatter oder Frettchen? #tierarchitekt #bartagame #reptilien #terrarium #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
+    "tiktok_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-tier-doku-bartagame.mp4"
+   }
   }
  ],
  "skripte": [
