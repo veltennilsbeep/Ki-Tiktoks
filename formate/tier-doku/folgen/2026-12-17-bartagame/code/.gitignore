@@ -1,0 +1,6 @@
+prev/
+stills/
+*.log
+out/
+dbg/
+node_modules/

@@ -1,0 +1,11 @@
+import { chromium } from '/opt/npm-tools/node_modules/playwright/index.mjs';
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const types = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2' };
+const srv = http.createServer((q, s) => { const f = path.join(path.resolve('.'), decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, d) => { if (e) { s.writeHead(404); s.end(); return; } s.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); s.end(d); }); });
+await new Promise(r => srv.listen(0, r));
+const br = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const p = await br.newPage({ viewport: { width: 540, height: 960 } });
+await p.goto(`http://localhost:${srv.address().port}/bartagame.html?ss=0.5`);
+await p.waitForFunction(() => window.ready, null, { timeout: 120000 });
+console.log(await p.evaluate(() => { const s = window.TD.stateAt(28.5, window.TD.baseState(), window.TD.words); s.cam = { pos: [-0.35, 7.45, -1.84], target: [-1, 7.07, -2.2], fov: 50, dist: 0.8 }; window.TD.renderState(s); const O = window.TD.O; const v = new O.drag.position.constructor(); O.drag.getWorldPosition(v); return JSON.stringify([v, O.drag.scale, O.drag.parent === null, window.TD.E.camera.position, O.drag.userData.body.scale]); }));
+await br.close(); srv.close();

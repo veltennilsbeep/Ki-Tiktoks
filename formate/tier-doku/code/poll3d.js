@@ -299,3 +299,48 @@ export function poseFerret(S, p) {
   u.arms.forEach(a => { a.rotation.set(-1.15 + Math.sin(tf * 3 + a.userData.sx) * 0.04, 0, a.userData.sx * 0.12); });
   const blink = Math.sin(tf * 1.05 + 0.7) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
 }
+
+// ---------- Kornnatter (Nils-Abfrage 17.12.): liegt eingerollt, Hals richtet sich auf, Kopf pendelt, Zunge züngelt ----------
+const cornTex = () => { const t = canvasTex(1024, 64, (g, W, H) => { g.fillStyle = '#f29a52'; g.fillRect(0, 0, W, H);
+  for (let x = 10; x < W; x += 46) { g.fillStyle = '#1a1a21'; g.beginPath(); g.ellipse(x + 14, H / 2, 17, 20, 0, 0, 7); g.fill(); g.fillStyle = '#d8442c'; g.beginPath(); g.ellipse(x + 14, H / 2, 14, 17, 0, 0, 7); g.fill();
+    g.fillStyle = '#e0602e'; g.beginPath(); g.ellipse(x + 37, 6, 5, 5, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(x + 37, H - 6, 5, 5, 0, 0, 7); g.fill(); } });
+  t.wrapS = THREE.RepeatWrapping; return t; };
+export function makeCornSnake() {
+  const G = { group: 'corn' }, tex = cornTex(), skin = new THREE.MeshLambertMaterial({ color: '#ffffff', map: tex }), skinH = mat('#f29a52'), belly = mat('#f6e6c8'), eyeM = mat('#1a1214'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' }), tongueM = mat('#d8303a');
+  const root = new THREE.Group(); const R = 0.017;
+  // Spirale (2,2 Windungen) von außen nach innen, Schwanzspitze außen
+  const pts = []; for (let i = 0; i <= 90; i++) { const u = i / 90, a = u * PI * 2 * 2.2, r = 0.13 - u * 0.085; pts.push(new THREE.Vector3(Math.cos(a) * r, R * (0.9 + 0.9 * u * u), Math.sin(a) * r)); }
+  const curve = new THREE.CatmullRomCurve3(pts); const L = curve.getLength();
+  const tg = new THREE.TubeGeometry(curve, 220, R, 14, false);
+  { const p = tg.attributes.position, n = 221, m = 15; for (let i = 0; i < n; i++) { const u = i / (n - 1), s = Math.min(1, 0.25 + u * 4) ; const c = curve.getPointAt(u); for (let j = 0; j < m; j++) { const k = i * m + j; p.setXYZ(k, c.x + (p.getX(k) - c.x) * s, c.y + (p.getY(k) - c.y) * s, c.z + (p.getZ(k) - c.z) * s); } } tg.computeVertexNormals(); }
+  tex.repeat.set(L / 1.0, 1);
+  add(root, tg, skin, [0, 0, 0], [0, 0, 0], 1, G);
+  // Hals: Kette aus 9 Segmenten ab dem inneren Ende
+  const end = curve.getPointAt(1), dir = curve.getTangentAt(1);
+  const neckBase = group(root, [end.x, end.y, end.z]); neckBase.rotation.y = Math.atan2(dir.x, dir.z);
+  const segs = []; let pp = neckBase;
+  for (let i = 0; i < 9; i++) { const s = group(pp, [0, 0, i ? 0.02 : 0]); const rr = R * (1 - i * 0.025); const cg = new THREE.CylinderGeometry(rr, rr, 0.024, 14); cg.rotateX(PI / 2); cg.translate(0, 0, 0.01);
+    add(s, cg, skin, [0, 0, 0], [0, 0, 0], 1, G); add(s, new THREE.SphereGeometry(rr, 12, 8), skin, [0, 0, 0], [0, 0, 0], 1, G); segs.push(s); pp = s; }
+  const head = group(pp, [0, 0, 0.022]); head.scale.setScalar(1.3);
+  add(head, new THREE.SphereGeometry(1, 20, 14), skinH, [0, 0.002, 0.016], [0, 0, 0], [0.019, 0.012, 0.028], G);
+  add(head, new THREE.SphereGeometry(1, 14, 10), belly, [0, -0.005, 0.018], [0, 0, 0], [0.016, 0.006, 0.024], { ...G, cast: false });
+  add(head, new THREE.SphereGeometry(1, 12, 8), mat('#d8442c'), [0, 0.011, 0.01], [0, 0, 0], [0.012, 0.003, 0.012], { ...G, cast: false });   // Kopfzeichnung
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.0145, 0.006, 0.026]); add(e, new THREE.SphereGeometry(0.0058, 12, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G); add(e, new THREE.SphereGeometry(0.0019, 8, 6), white, [sx * 0.001, 0.0024, 0.004], [0, 0, 0], 1, { ...G, cast: false }); return e; });
+  const tongue = group(head, [0, -0.002, 0.042]);
+  for (const sx of [-1, 1]) { const f = new THREE.CylinderGeometry(0.0011, 0.0013, 0.016, 5); f.rotateX(PI / 2); f.translate(0, 0, 0.008); add(tongue, f, tongueM, [sx * 0.0012, 0, 0], [0, sx * 0.35, 0], 1, { group: 'cornT', cast: false }); }
+  const tb = new THREE.CylinderGeometry(0.0016, 0.0018, 0.012, 6); tb.rotateX(PI / 2); add(tongue, tb, tongueM, [0, 0, -0.004], [0, 0, 0], 1, { group: 'cornT', cast: false });
+  root.userData = { segs, head, eyes, tongue, neckBase };
+  return root;
+}
+// p: { tf, up (0..1 Aufrichten beim Namen), sway }
+export function poseCornSnake(S, p) {
+  const u = S.userData, tf = p.tf || 0, up = p.up || 0;
+  const rise = 0.55 + 0.45 * up;
+  u.segs.forEach((s, i) => { const k = i / 8;
+    s.rotation.x = i < 4 ? -0.32 * rise : (i < 6 ? 0.22 * rise : 0.3 * rise);
+    s.rotation.y = Math.sin(tf * 1.6 - i * 0.6) * 0.1 * (p.sway ?? 1) * (0.4 + k); });
+  u.head.rotation.set(0.25 * rise - 0.12 + Math.sin(tf * 1.1) * 0.06, Math.sin(tf * 0.8) * 0.25, 0);
+  const fl = Math.max(0, Math.sin(tf * 5.5)) * (Math.sin(tf * 1.3) > 0 ? 1 : 0);
+  u.tongue.scale.set(1, 1, Math.max(0.001, fl)); u.tongue.visible = fl > 0.05; u.tongue.rotation.x = Math.sin(tf * 30) * 0.15;
+  const blink = false; u.eyes.forEach(e => e.scale.set(1, 1, 1));
+}
