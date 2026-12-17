@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-17",
- "stand": "08:31 – Produktion Tier-Doku",
+ "stand": "18:13 – Upload",
  "zusammenfassung": "Heute ist Staffelfinale bei 14 Tage (F15 10:00, Das Date 18:00) – danach ist für ron.films nichts eingeplant, und die Kurve fällt weiter (F14 Haltung nur 9,9k nach 13 h). Tier Architekt: Metricool liefert für TikTok keine neuen Zahlen (Ratte fehlt), Rennmaus v2 läuft heute 10:00, morgen Bartagame. Notfall-Alarm: Hallenbad läuft heute, aber für morgen ist noch nichts freigegeben (Achterbahn wartet) – und der YouTube-Abozuwachs ist von +150 auf +20 eingebrochen.",
  "kanaele": [
   {
@@ -508,7 +508,7 @@
     "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Gittertür, laufende Beine); Musik 14,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 56 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-tier-doku-bartagame.mp4",
    "skript": "skripte/2026-12-17-bartagame.md",
    "abfrage": "Kornnatter vs. Frettchen",
@@ -517,7 +517,9 @@
     "youtube_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
     "tiktok_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-tier-doku-bartagame.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-18T10:00 Europe/Warsaw",
+   "metricool_id": 473198183
   }
  ],
  "skripte": [

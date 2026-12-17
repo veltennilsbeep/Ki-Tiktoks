@@ -22,7 +22,7 @@
     "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Gittertür, laufende Beine); Musik 14,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 56 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-17-tier-doku-bartagame.mp4",
    "skript": "skripte/2026-12-17-bartagame.md",
    "abfrage": "Kornnatter vs. Frettchen",
@@ -31,7 +31,9 @@
     "youtube_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
     "tiktok_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-tier-doku-bartagame.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-18T10:00 Europe/Warsaw",
+   "metricool_id": 473198183
   }
  ]
 }
