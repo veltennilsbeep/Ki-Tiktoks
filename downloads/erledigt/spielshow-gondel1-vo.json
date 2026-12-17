@@ -1,0 +1,37 @@
+[
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ansage1.mp3",
+  "bytes": 179337,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ansage2.mp3",
+  "bytes": 60636,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/mira1.mp3",
+  "bytes": 91147,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/mira2.mp3",
+  "bytes": 57711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/kalle.mp3",
+  "bytes": 57711,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/rocco.mp3",
+  "bytes": 58964,
+  "ok": true
+ },
+ {
+  "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ruth.mp3",
+  "bytes": 61890,
+  "ok": true
+ }
+]
