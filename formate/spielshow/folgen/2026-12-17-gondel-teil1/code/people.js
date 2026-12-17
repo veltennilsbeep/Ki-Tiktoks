@@ -32,8 +32,8 @@ export function makePerson(o = {}) {
   const P = { root: new THREE.Group(), o };
   const OL = o.outline === false ? 0 : 0.008;
   const guard = o.type === 'guard';
-  const suitC = guard ? 0xc4262f : 0xf4a6c6;
-  const suit = toon(suitC), suitD = toon(guard ? 0x7e141b : 0xd9789f);
+  const suitC = guard ? 0xc4262f : 0x298a81;
+  const suit = toon(suitC), suitD = toon(guard ? 0x7e141b : 0x1d6660);
   const skin = toon(o.skin ?? SKINS[0], { roughness: 0.55 });
   const dark = toon(0x1a1b22);
   const root = P.root;

@@ -7,34 +7,32 @@ scene.traverse(o => { if (o.isMesh && o.geometry && o.geometry.type === 'CircleG
 const head = P => { P.root.updateMatrixWorld(true); return new THREE.Vector3().setFromMatrixPosition(P.head.matrixWorld); };
 const gondolaPt = (G, dy = -3.6) => t => G.root.position.clone().add(V(0, dy, 0));
 const fallPt = t => { G1.root.updateMatrixWorld(true); const p = new THREE.Vector3().setFromMatrixPosition(G1.cabin.matrixWorld).add(V(0, 1.2, 0)); p.y = Math.max(p.y, -9); return p; };
-const LOOK = [
-  [0, 0, () => V(1.8, 1.45, -4.6), 0.05],                  // Gong: Blick in die Menge
-  [0.2, 0.68, () => V(-5.6, 1.5, -6.4), 0.05],             // hektisch nach rechts
-  [0.95, 0.76, () => V(3.5, 1.7, -5.5), 0.05],             // nach links
-  [1.78, 0.58, () => V(-3.2, 1.4, -3.4), 0.05],            // rechts vorne
-  [2.45, 0.6, gondolaPt(G1), 0.18],                        // Gondel kommt aus dem Tunnel
-  [7.0, 0.5, () => V(0, 1.1, 0.6), 0.1],                   // Tür geht auf
-  [7.65, 0.5, () => V(0.8, -0.8, 2.6), 0.15],              // Blick in den Abgrund
-  [8.3, 0.55, () => head(ROCCO), 0.05],                    // Rocco
-  [9.15, 0.45, () => V(0.2, 1.2, -2.2), 0.25],             // alle rennen los
-  [T.TURN_MIRA, 1.0, () => M0.clone().add(V(0, 1.52, 0)), 0.03],
-  [T.GRAB - 0.25, 1.4, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0.0],
-  [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0.3],
-  [E1 - 0.35, 0.5, () => head(KALLE), 0.04],
-  [T.G1_DEP - 0.35, 0.6, gondolaPt(G1, -4.0), 0.1],
-  [T.SNAP + 0.05, 0.35, fallPt, 0.2],
-  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0.04],
-  [T.GONG2, 1.6, gondolaPt(G2), 0.2],
-  [T.RUTH_TURN, 1.6, () => head(RUTH), 0.08],
-  [T.BACK_TURN, 1.5, () => head(MIRA), 0.04],
+const LOOK = [   // ruhiger Kopf: Mitte → links → ruhig nach rechts → Gondel anvisieren und festhalten
+  [0, 0, () => V(0.3, 1.55, -1.0), 0],
+  [0.6, 1.2, () => V(4.6, 1.7, -5.0), 0],
+  [2.0, 1.6, () => V(-5.0, 1.6, -4.2), 0],
+  [3.7, 1.45, gondolaPt(G1), 0],
+  [7.0, 0.6, () => V(0, 1.1, 0.6), 0],                     // Tür geht auf
+  [7.7, 0.6, () => V(0.8, -0.8, 2.6), 0],                  // Blick in den Abgrund
+  [8.35, 0.6, () => head(ROCCO), 0],                       // Rocco
+  [9.15, 0.55, () => V(0.2, 1.2, -2.2), 0],                // alle rennen los
+  [T.TURN_MIRA, 0.85, () => M0.clone().add(V(0, 1.52, 0)), 0],   // Mira spricht von rechts: schneller hin
+  [T.GRAB - 0.25, 1.4, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0],
+  [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0],
+  [E1 - 0.45, 0.8, () => head(KALLE), 0],
+  [T.G1_DEP - 0.35, 0.7, gondolaPt(G1, -4.0), 0],
+  [T.SNAP + 0.05, 0.35, fallPt, 0],
+  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0],
+  [T.GONG2, 1.7, gondolaPt(G2), 0],
+  [T.RUTH_TURN, 1.6, () => head(RUTH), 0],               // Ruth ruft von hinten
+  [T.BACK_TURN, 1.5, () => head(MIRA), 0],
 ];
-const GL = [[0, 0, 0]]; { let t = 2.4; while (t < T.CARD) { const quiet = DL.some(d => d[2] !== 'ansage' && t > d[0] - 0.2 && t < d[1]); const amp = quiet ? 0.04 : 0.17 + r2() * 0.2; GL.push([t, (GL.length % 2 ? 1 : -1) * amp * (0.5 + r2() * 0.5), (r2() - 0.55) * 0.08 * (amp > 0.1 ? 1 : 0)]); t += 0.6 + r2() * 0.35; } }
-function glanceAt(t) { let i = 0; while (i < GL.length - 1 && GL[i + 1][0] <= t) i++; const a = GL[Math.max(0, i - 1)], b = GL[i]; const k = smooth((t - b[0]) / 0.22); return [lerp(a[1], b[1], k), lerp(a[2], b[2], k)]; }
+function glanceAt(t) { return [0, 0]; }
 function lookAt(t, camPos) {
   let i = 0; while (i < LOOK.length - 1 && LOOK[i + 1][0] <= t) i++;
   const ang = L => { const p = L[2](t); const dx = p.x - camPos.x, dz = p.z - camPos.z; return [Math.atan2(dx, dz), Math.atan2(p.y - camPos.y, Math.hypot(dx, dz)), L[3]]; };
   const [y1, p1, h1] = ang(LOOK[i]); if (i === 0) return [y1, p1, h1];
-  const [y0, p0, h0] = ang(LOOK[i - 1]); const k = smooth((t - LOOK[i][0]) / LOOK[i][1]);
+  const [y0, p0, h0] = ang(LOOK[i - 1]); const u = clamp01((t - LOOK[i][0]) / LOOK[i][1]); const k = u * u * u * (u * (6 * u - 15) + 10);
   return [lerpAng(y0, y1, k), lerp(p0, p1, k), lerp(h0, h1, k)];
 }
 

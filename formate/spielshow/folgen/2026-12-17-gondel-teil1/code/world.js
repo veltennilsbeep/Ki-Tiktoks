@@ -84,6 +84,7 @@ function mural(m) {
 }
 const MURALS = [0, 1, 2, 3, 4, 5].map(mural);
 const concrete = new THREE.MeshStandardMaterial({ color: 0xffffff, map: pitTex, roughness: 0.95 });
+const TUNNEL = { z: 1.75, y: 3.3, w: 3.5, h: 7.9 };
 const wallBack = toon(0xf4efe6);
 // Wand aus Feldern: von (x0,z0) nach (x1,z1), Wandbild von y=yb bis WH, darunter Beton bis -40
 function wall(a, b, yb = 0, skip) {
@@ -93,17 +94,31 @@ function wall(a, b, yb = 0, skip) {
     const w = L / n, c = a.clone().addScaledVector(dir, (i + 0.5) * w);
     const g = new THREE.Group(); g.position.copy(c); g.rotation.y = Math.atan2(nrm.x, nrm.z); scene.add(g);
     if (skip && skip(c)) continue;
-    const pm = new THREE.Mesh(new THREE.PlaneGeometry(w, HALL.WH - yb), MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]);
-    pm.position.set(0, yb + (HALL.WH - yb) / 2, 0.02); g.add(pm);
-    const back = new THREE.Mesh(new THREE.BoxGeometry(w, HALL.WH + 41, 0.4), wallBack); back.position.set(0, (HALL.WH - 41) / 2, -0.2); g.add(back);
+    const lxDir = new THREE.Vector3(Math.cos(g.rotation.y), 0, -Math.sin(g.rotation.y));
+    const hz = TUNNEL.z, hx = Math.abs(a.x) > 5 && Math.abs(c.x) > 5 ? Math.sign(c.x) * X : null;
+    const hl = hx !== null ? new THREE.Vector3(hx, 0, hz).sub(c).dot(lxDir) : 1e9;
+    const hasHole = Math.abs(hl) < w / 2 - TUNNEL.w / 2 - 0.05;
+    let geo;
+    if (hasHole) {   // Wandfeld mit echtem Loch für den Gondel-Tunnel
+      const H0 = yb, H1 = HALL.WH; const x0 = hl - TUNNEL.w / 2, x1 = hl + TUNNEL.w / 2, y0 = H0, y1 = Math.min(TUNNEL.y + TUNNEL.h / 2, H1 - 0.3);
+      const sh = new THREE.Shape(); sh.moveTo(-w / 2, H0); sh.lineTo(x0, H0); sh.lineTo(x0, y1); sh.lineTo(x1, y1); sh.lineTo(x1, H0); sh.lineTo(w / 2, H0); sh.lineTo(w / 2, H1); sh.lineTo(-w / 2, H1); sh.lineTo(-w / 2, H0);
+      geo = new THREE.ShapeGeometry(sh); const pa = geo.attributes.position, uv = geo.attributes.uv; for (let k = 0; k < pa.count; k++) uv.setXY(k, (pa.getX(k) + w / 2) / w, (pa.getY(k) - H0) / (H1 - H0)); uv.needsUpdate = true;
+      const pm = new THREE.Mesh(geo, MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]); pm.position.z = 0.02; g.add(pm);
+      // dicke Wand um das Loch (Laibung), damit man die Wandstärke sieht
+      for (const [bw, bh, bx, by] of [[w, H1 - y1 + 41, 0, (y1 + H1 - 41) / 2 + 20.5], [x0 + w / 2, y1 - y0, (x0 - w / 2) / 2, (y0 + y1) / 2], [w / 2 - x1, y1 - y0, (x1 + w / 2) / 2, (y0 + y1) / 2]]) { const bk = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.5), wallBack); bk.position.set(bx, by, -0.25); g.add(bk); }
+    } else {
+      const pm = new THREE.Mesh(new THREE.PlaneGeometry(w, HALL.WH - yb), MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]);
+      pm.position.set(0, yb + (HALL.WH - yb) / 2, 0.02); g.add(pm);
+      const back = new THREE.Mesh(new THREE.BoxGeometry(w, HALL.WH + 41, 0.4), wallBack); back.position.set(0, (HALL.WH - 41) / 2, -0.2); g.add(back);
+    }
     if (yb < 0 || true) { const low = new THREE.Mesh(new THREE.PlaneGeometry(w, 40 + yb), concrete); low.position.set(0, yb - (40 + yb) / 2, 0.03); g.add(low); }
   }
 }
 const { X, Z0, EDGE, FAR, Z1, WH } = HALL;
 const V3 = (x, z) => new THREE.Vector3(x, 0, z);
 // Seitenwände über die ganze Länge; im Bereich des Abgrunds geht das Wandbild bis y=0 und darunter dunkler Beton
-wall(V3(-X, Z0), V3(-X, Z1), 0, c => false);
-wall(V3(X, Z1), V3(X, Z0), 0, c => false);
+wall(V3(-X, Z0), V3(-X, -0.3), 0); wall(V3(-X, -0.3), V3(-X, Z1), 0);
+wall(V3(X, Z1), V3(X, -0.3), 0); wall(V3(X, -0.3), V3(X, Z0), 0);
 wall(V3(X, Z0), V3(-X, Z0), 0);
 wall(V3(-X, Z1), V3(X, Z1), 0);
 // Sockelleiste auf den Plattformen
@@ -149,8 +164,11 @@ for (const zz of [RAIL_Z, FAR - (RAIL_Z - EDGE)]) {
 }
 // Tunnel-Öffnungen in den Seitenwänden (Gondel-Garage)
 for (const s of [-1, 1]) {
-  const hole = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 4.0), new THREE.MeshBasicMaterial({ color: 0x010102 })); hole.position.set(s * (X - 0.05), CABLE_Y - 1.2, RAIL_Z); hole.rotation.y = -s * Math.PI / 2; scene.add(hole);
-  for (const [w, h, dz, dy] of [[0.25, 4.3, -1.07, 0], [0.25, 4.3, 1.07, 0], [2.4, 0.3, 0, 2.15]]) { const f = new THREE.Mesh(new RoundedBoxGeometry(0.2, h, w, 2, 0.06), s > 0 ? red : blue); f.position.set(s * (X - 0.1), CABLE_Y - 1.2 + dy, RAIL_Z + dz); scene.add(f); }
+  const tun = new THREE.Mesh(new THREE.BoxGeometry(6, TUNNEL.h, TUNNEL.w), new THREE.MeshStandardMaterial({ color: 0x1b1c22, roughness: 0.9, side: THREE.BackSide })); tun.position.set(s * (X + 3), TUNNEL.y, TUNNEL.z); scene.add(tun);
+  const endw = new THREE.Mesh(new THREE.PlaneGeometry(TUNNEL.w, TUNNEL.h), new THREE.MeshBasicMaterial({ color: 0x000000 })); endw.position.set(s * (X + 5.9), TUNNEL.y, TUNNEL.z); endw.rotation.y = -s * Math.PI / 2; scene.add(endw);
+  const trail = new THREE.Mesh(new THREE.BoxGeometry(6, 0.5, 0.7), toon(0x3a3a40)); trail.position.set(s * (X + 3), CABLE_Y + 0.62, RAIL_Z); scene.add(trail);
+  const tl = new THREE.PointLight(0xffd9a0, 6, 5, 2); tl.position.set(s * (X + 1.6), TUNNEL.y + 1.6, TUNNEL.z); scene.add(tl);
+  { const tw = TUNNEL.w, top = Math.min(TUNNEL.y + TUNNEL.h / 2, WH - 0.3); for (const [w, h, dz, cy] of [[0.3, top + 0.3, -tw / 2 - 0.15, top / 2], [0.3, top + 0.3, tw / 2 + 0.15, top / 2], [tw + 0.6, 0.35, 0, top + 0.17]]) { const f = new THREE.Mesh(new RoundedBoxGeometry(0.24, h, w, 2, 0.06), s > 0 ? red : blue); f.position.set(s * (X - 0.12), cy, RAIL_Z + dz); scene.add(f); } }
 }
 // Ziel: leuchtende Tür am anderen Ende
 { const door = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 3.2), new THREE.MeshBasicMaterial({ color: 0xc8ffd8, fog: false })); door.position.set(0, 1.6, Z1 - 0.05); door.rotation.y = Math.PI; scene.add(door);

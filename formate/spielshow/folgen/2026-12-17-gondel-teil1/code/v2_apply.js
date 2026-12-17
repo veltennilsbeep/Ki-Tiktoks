@@ -15,12 +15,12 @@ export function applyFrame(t) {
   const camPos0 = V(me.pos.x, 1.62, me.pos.z);
   const [ly, lp, hect] = lookAt(tc, camPos0);
   const [gy, gp] = glanceAt(tc);
-  let yaw = ly + gy * hect / 0.3 * 0.6 + noise(tc, 0.7, 2) * 0.012;
-  let pitch = THREE.MathUtils.clamp(lp + gp * hect + noise(tc, 1.1, 8) * 0.01, -1.05, 0.6);
+  let yaw = ly + noise(tc, 0.45, 2) * 0.008;
+  let pitch = THREE.MathUtils.clamp(lp + noise(tc, 0.6, 8) * 0.006, -1.05, 0.6);
   const jolt = (tc > T.LURCH ? 0.05 * Math.exp(-(tc - T.LURCH) * 5) * Math.sin((tc - T.LURCH) * 30) : 0) + (tc > T.SNAP ? 0.07 * Math.exp(-(tc - T.SNAP) * 4) * Math.sin((tc - T.SNAP) * 26) : 0) + (tc > T.IMPACT ? 0.025 * Math.exp(-(tc - T.IMPACT) * 6) * Math.sin((tc - T.IMPACT) * 40) : 0);
   const bob = egoBob(me.v, me.ph, me.a, tc);
   // beim Umschauen am Anfang kleine Tritte auf der Stelle
-  const shuffle = tc < 2.6 ? 0.008 * Math.abs(Math.sin(tc * 5.5)) : 0;
+  const shuffle = 0;
   const right = rightOf(yaw);
   const camPos = camPos0.clone().add(V(0, bob.up - shuffle, 0)).addScaledVector(right, bob.side);
   camera.position.copy(camPos);
