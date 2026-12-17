@@ -1,0 +1,4 @@
+out/
+stills/
+*.log
+node_modules/
