@@ -33,6 +33,10 @@ export const HALL = { X: 11, Z0: -15, EDGE: 0, FAR: 32, Z1: 39, WH: 8.5, CEIL: 1
 export const CABLE_Y = 6.15;        // Laufwerk auf dem Seil
 export const DOCK = new THREE.Vector3(0, CABLE_Y, 1.75); // Gondel an der Station (Kabinenmitte)
 
+
+const pitTex = canvasTex(16, 512, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#3a3b42'); gr.addColorStop(0.12, '#1d1e23'); gr.addColorStop(0.4, '#07070a'); gr.addColorStop(1, '#000000'); g.fillStyle = gr; g.fillRect(0, 0, w, h); });
+const fadeTex = (() => { const c = document.createElement('canvas'); c.width = 4; c.height = 256; const g = c.getContext('2d'); const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.45, '#888888'); gr.addColorStop(1, '#000000'); g.fillStyle = gr; g.fillRect(0, 0, 4, 256); const t = new THREE.CanvasTexture(c); return t; })();
+
 // ---------- Licht ----------
 scene.background = new THREE.Color(0x07080c);
 scene.fog = new THREE.Fog(0x0b0c11, 14, 48);
@@ -45,14 +49,16 @@ key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.camera.nea
 const center = new THREE.SpotLight(0xfff0d8, 700, 0, 0.3, 0.45, 2);
 center.position.set(0, 19, -2.2); center.target.position.set(0, 0, -2.2); scene.add(center, center.target);
 center.castShadow = true; center.shadow.mapSize.set(1536, 1536); center.shadow.camera.near = 8; center.shadow.camera.far = 26; center.shadow.bias = -0.0004; center.shadow.normalBias = 0.02; center.shadow.radius = 3;
-{ const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 5.0, 18.5, 48, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe6c0, transparent: true, opacity: 0.04, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); cone.position.set(0, 9.7, -2.2); scene.add(cone);
+{ const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 5.0, 18.5, 48, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe6c0, alphaMap: fadeTex, transparent: true, opacity: 0.06, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); cone.position.set(0, 9.7, -2.2); scene.add(cone);
   const lampH = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.7, 0.8, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.5 })); lampH.position.set(0, 19.3, -2.2); scene.add(lampH); }
 // schräge Bühnenlichter auf die Wartefläche
 for (let k = 0; k < 4; k++) { const a = k / 4 * Math.PI * 2 + 0.6; const s = new THREE.SpotLight(0xffe9d2, 190, 0, 0.45, 0.5, 2); s.position.set(9 * Math.sin(a), 9.5, -5 + 6 * Math.cos(a)); s.target.position.set(0, 1.2, -4); scene.add(s, s.target); }
 // Licht über dem Abgrund: Seilbahn bleibt sichtbar
-for (const z of [7, 16]) { const s = new THREE.SpotLight(0xdfe8ff, 520, 0, 0.32, 0.6, 2); s.position.set(0, 16, z); s.target.position.set(0, 4, z); scene.add(s, s.target); const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 3.6, 30, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, transparent: true, opacity: 0.022, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); cone.position.set(0, 1, z); scene.add(cone); }
+for (const z of [7, 16]) { const s = new THREE.SpotLight(0xdfe8ff, 620, 0, 0.3, 0.7, 2); s.position.set(0, 16, z); s.target.position.set(0, -20, z); scene.add(s, s.target); const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 5.2, 40, 32, 1, true), new THREE.MeshBasicMaterial({ color: 0xcfe0ff, alphaMap: fadeTex, transparent: true, opacity: 0.05, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); cone.position.set(0, -4, z); scene.add(cone); }
+// schwacher Lichtschimmer, der in der Tiefe verschwindet
+for (const z of [3, 11, 20]) { const p = new THREE.PointLight(0x8090b0, 25, 22, 2); p.position.set(0, -6, z); scene.add(p); }
 // rotes Glimmen tief unten im Abgrund
-{ const r = new THREE.PointLight(0xff2a1a, 60, 40, 1.6); r.position.set(0, -26, 12); scene.add(r); }
+
 const rim = new THREE.DirectionalLight(0x6f8fc8, 0.3); rim.position.set(-8, 6, 14); scene.add(rim);
 
 // ---------- Wandbilder (Kindermalerei) ----------
@@ -77,7 +83,7 @@ function mural(m) {
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return new THREE.MeshStandardMaterial({ roughness: 0.84, map: t });
 }
 const MURALS = [0, 1, 2, 3, 4, 5].map(mural);
-const concrete = new THREE.MeshStandardMaterial({ color: 0x1c1d22, roughness: 0.95 });
+const concrete = new THREE.MeshStandardMaterial({ color: 0xffffff, map: pitTex, roughness: 0.95 });
 const wallBack = toon(0xf4efe6);
 // Wand aus Feldern: von (x0,z0) nach (x1,z1), Wandbild von y=yb bis WH, darunter Beton bis -40
 function wall(a, b, yb = 0, skip) {
@@ -187,7 +193,7 @@ export function makeGondola(colHex, num) {
   for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const p = new THREE.Mesh(new RoundedBoxGeometry(0.16, CH - LH, 0.16, 2, 0.05), white); p.position.set(x * (CW / 2 - 0.08), LH + 0.1 + (CH - LH) / 2, z * (CD / 2 - 0.08)); cabin.add(p); }
   for (const [w, x, z, ry] of [[CW - 0.2, 0, CD / 2 - 0.05, 0], [CD - 0.2, -CW / 2 + 0.05, 0, Math.PI / 2], [CD - 0.2, CW / 2 - 0.05, 0, Math.PI / 2], [sideW - 0.1, -(DOORW / 2 + sideW / 2), -CD / 2 + 0.05, 0], [sideW - 0.1, DOORW / 2 + sideW / 2, -CD / 2 + 0.05, 0]]) {
     const gp = new THREE.Mesh(new THREE.PlaneGeometry(w, CH - LH - 0.1), glassMat); gp.position.set(x, LH + 0.1 + (CH - LH) / 2, z); gp.rotation.y = ry; cabin.add(gp); }
-  const rail = new THREE.Mesh(new THREE.BoxGeometry(CW + 0.04, 0.1, CD + 0.04), white); rail.position.y = LH + 0.12; cabin.add(rail);
+  for (const [w, d, x, z] of [[CW + 0.04, 0.1, 0, CD / 2 - 0.03], [sideW, 0.1, -(DOORW / 2 + sideW / 2), -CD / 2 + 0.03], [sideW, 0.1, DOORW / 2 + sideW / 2, -CD / 2 + 0.03], [0.1, CD + 0.04, -CW / 2 + 0.03, 0], [0.1, CD + 0.04, CW / 2 - 0.03, 0]]) { const rl = new THREE.Mesh(new THREE.BoxGeometry(w, 0.1, d), white); rl.position.set(x, LH + 0.12, z); cabin.add(rl); }
   // Dach
   const roof = new THREE.Mesh(new RoundedBoxGeometry(CW + 0.3, 0.32, CD + 0.3, 3, 0.12), toon(0xffc83a)); roof.position.y = CH + 0.25; cabin.add(roof);
   const dome = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2), toon(0xffc83a)); dome.scale.set(CW / 2, 0.35, CD / 2); dome.position.y = CH + 0.38; cabin.add(dome);

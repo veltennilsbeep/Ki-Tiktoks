@@ -32,8 +32,8 @@ export function makePerson(o = {}) {
   const P = { root: new THREE.Group(), o };
   const OL = o.outline === false ? 0 : 0.008;
   const guard = o.type === 'guard';
-  const suitC = guard ? 0xe9edf3 : 0xf4a6c6;
-  const suit = toon(suitC), suitD = toon(guard ? 0xc5ccd8 : 0xd9789f);
+  const suitC = guard ? 0xc4262f : 0xf4a6c6;
+  const suit = toon(suitC), suitD = toon(guard ? 0x7e141b : 0xd9789f);
   const skin = toon(o.skin ?? SKINS[0], { roughness: 0.55 });
   const dark = toon(0x1a1b22);
   const root = P.root;
@@ -65,10 +65,10 @@ export function makePerson(o = {}) {
   seg(neck, cap(0.05, 0.06), guard ? dark : skin, 0, 0.04, 0, 1, 1, 1, 0);
   const head = new THREE.Group(); head.position.y = 0.11; neck.add(head); P.head = head;
   if (guard) {
-    seg(head, SPH, toon(0xf2f4f8), 0, 0.02, 0, 0.145, 0.16, 0.15, OL);
+    seg(head, SPH, toon(0x18181d, { roughness: 0.35 }), 0, 0.02, 0, 0.145, 0.16, 0.15, OL);
     const visor = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 20, -1.2, 2.4, 0.95, 1.05), new THREE.MeshStandardMaterial({ color: 0x111318, metalness: 1, roughness: 0.08, envMap: envTex, envMapIntensity: 1.6 }));
     visor.scale.set(0.15, 0.165, 0.155); visor.position.set(0, 0.02, 0.004); visor.rotation.y = 0; head.add(visor);
-    const ridge = new THREE.Mesh(new THREE.TorusGeometry(0.145, 0.012, 6, 32, Math.PI), toon(0xffb020)); ridge.rotation.y = Math.PI / 2; ridge.position.y = 0.02; head.add(ridge);
+    const ridge = new THREE.Mesh(new THREE.TorusGeometry(0.145, 0.012, 6, 32, Math.PI), toon(0x2a2a30)); ridge.rotation.y = Math.PI / 2; ridge.position.y = 0.02; head.add(ridge);
   } else {
     seg(head, SPH, skin, 0, 0.03, 0, 0.118, 0.135, 0.125, OL);
     seg(head, SPH, skin, 0, -0.04, 0.03, 0.095, 0.08, 0.09, 0); // Kiefer
@@ -95,9 +95,9 @@ export function makePerson(o = {}) {
     if (hs === 'perm') { for (let k = 0; k < 34; k++) { const a = k * 2.399, yy = 1 - (k / 33) * 1.25; const r = Math.sqrt(Math.max(0, 1 - yy * yy)); const x = Math.cos(a) * r, z = Math.sin(a) * r; if (z > 0.55 && yy < 0.55) continue; seg(head, SPH, hm, x * 0.13, 0.04 + yy * 0.13, z * 0.13 - 0.01, 0.045, 0.045, 0.045, 0); } }
     if (hs !== 'bald' && hs !== 'mohawk' && hs !== 'perm') {
       const capG = new THREE.SphereGeometry(1, 28, 16, 0, Math.PI * 2, 0, hs === 'buzz' ? 1.3 : (o.female ? 1.85 : 1.6));
-      const c = new THREE.Mesh(capG, hm); c.scale.set(0.128, 0.148, 0.135); c.position.set(0, 0.035, -0.008); c.rotation.x = -0.35; head.add(c); ol(c, 0.05);
+      const c = new THREE.Mesh(capG, hm); c.scale.set(0.128, 0.148, 0.135); c.position.set(0, 0.035, -0.008); c.rotation.x = hs === 'bun' ? -0.6 : -0.35; head.add(c); ol(c, 0.05);
       if (hs === 'short' || hs === 'quiff') { const q = seg(head, SPH, hm, 0, 0.14, 0.05, 0.09, 0.04, 0.07, OL); q.rotation.x = -0.4; }
-      if (hs === 'bun') seg(head, SPH, hm, 0, 0.13, -0.1, 0.06, 0.06, 0.06, OL);
+      if (hs === 'bun') { seg(head, SPH, hm, 0, 0.215, -0.045, 0.07, 0.062, 0.068, OL); if (o.scrunchie) { const sc = new THREE.Mesh(new THREE.TorusGeometry(0.052, 0.022, 10, 28), toon(o.scrunchie, { roughness: 0.95 })); sc.position.set(0, 0.168, -0.04); sc.lookAt(new THREE.Vector3(0, 0.168 + 0.95, -0.04 - 0.3)); head.add(sc); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2; const pf = new THREE.Mesh(SPH, sc.material); pf.scale.setScalar(0.016); pf.position.set(Math.cos(a) * 0.05, Math.sin(a) * 0.05, 0); sc.add(pf); } } }
       if (hs === 'long') { seg(head, cap(0.1, 0.12), hm, 0, -0.04, -0.06, 1.25, 1, 0.6, OL); }
       if (hs === 'bob') { for (const s of [-1, 1]) seg(head, SPH, hm, s * 0.1, -0.01, -0.01, 0.05, 0.11, 0.1, OL); seg(head, SPH, hm, 0, -0.01, -0.07, 0.12, 0.11, 0.07, OL); }
       if (hs === 'curly') for (let k = 0; k < 14; k++) { const a = k / 14 * 6.283; seg(head, SPH, hm, Math.cos(a) * 0.1, 0.1 + Math.sin(k * 1.7) * 0.03, Math.sin(a) * 0.09 - 0.02, 0.045, 0.045, 0.045, 0); }
@@ -110,7 +110,34 @@ export function makePerson(o = {}) {
     if (o.goldTooth) { const gt = new THREE.Mesh(new THREE.BoxGeometry(0.01, 0.009, 0.006), toon(0xffc830, { metalness: 1, roughness: 0.2, envMap: envTex })); gt.position.set(0.008, -0.043, (P.mouth.position.z) + 0.002); head.add(gt); }
     if (o.freckles) for (let k = 0; k < 10; k++) { const s = k % 2 ? 1 : -1; const f = new THREE.Mesh(SPH, toon(0x9a5a3a)); f.scale.setScalar(0.003); f.position.set(s * (0.035 + (k % 5) * 0.008), 0.005 - ((k * 7) % 3) * 0.008, 0.118); head.add(f); }
     if (o.lipstick) P.lip.material = toon(o.lipstick);
-    if (o.beard) { const b = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 14, 0, Math.PI * 2, 2.05, 1.0), toon(o.hairC ?? 0x1a1210)); b.scale.set(0.124, 0.135, 0.132); const mo = new THREE.Mesh(new RoundedBoxGeometry(0.07, 0.016, 0.02, 1, 0.006), b.material); mo.position.set(0, -0.026, 0.124); head.add(mo); b.position.set(0, 0.01, 0.002); head.add(b); P.mouth.position.z = 0.134; P.lip.position.z = 0.135; P.lip.material = toon(0xb06a5a); P.mouth.scale.z = 0.006; }
+    if (o.beard) {
+      const curly = o.beard === 'curly', bc = new THREE.Color(o.beardC ?? o.hairC ?? 0x1a1210);
+      const pts = [];
+      const rr = curly ? 0.024 : 0.0165;
+      for (let a = -1.75; a <= 1.75001; a += curly ? 0.2 : 0.15) for (let y = -0.118; y <= 0.022; y += curly ? 0.017 : 0.013) {
+        const ca = Math.cos(a), sa = Math.sin(a);
+        if (y > -0.012 && Math.abs(a) < 1.25) continue;          // Wangen frei (nur Koteletten oben)
+        if (y > 0.0 && Math.abs(a) < 1.45) continue;
+        if (Math.abs(sa * 0.1) < 0.034 && y > -0.066 && y < -0.03 && ca > 0.6) continue;   // Mund frei
+        const jy = THREE.MathUtils.clamp((y + 0.04) / 0.08, -1, 1), jf = Math.sqrt(Math.max(0, 1 - jy * jy));
+        const sy = THREE.MathUtils.clamp((y - 0.03) / 0.135, -1, 1), sf = Math.sqrt(Math.max(0, 1 - sy * sy));
+        let px = Math.max(0.095 * jf, 0.118 * sf) * sa, pz = Math.max(0.03 + 0.09 * jf * ca, 0.125 * sf * ca);
+        if (y < -0.1 && !curly) continue;
+        if (y < -0.1 && Math.abs(a) > 0.9) continue;            // nur das Kinn geht tiefer
+        if (y < -0.1) { pz = 0.07 + 0.04 * ca; px = 0.06 * sa; }
+        if (jf < 0.05 && sf < 0.05) continue;
+        const n = new THREE.Vector3(px, 0, pz - 0.02).normalize();
+        pts.push([px + n.x * rr * 0.45, y, pz + n.z * rr * 0.45]);
+      }
+      // Schnurrbart
+      for (const sgn of [-1, 1]) for (let k = 0; k < 4; k++) pts.push([sgn * (0.008 + k * 0.012), -0.03 - k * 0.004, 0.123 - k * 0.006, 0.6]);
+      const im = new THREE.InstancedMesh(SPH, new THREE.MeshStandardMaterial({ roughness: 0.95 }), pts.length);
+      const m4 = new THREE.Matrix4(), col = new THREE.Color(); let r3 = 7;
+      pts.forEach(([x, y, z, sc = 1], i) => { r3 = (r3 * 16807) % 2147483647; const j = r3 / 2147483647; const r = rr * sc * (0.85 + 0.35 * j);
+        m4.compose(new THREE.Vector3(x, y, z), new THREE.Quaternion(), new THREE.Vector3(r, r * (curly ? 1 : 0.8), r)); im.setMatrixAt(i, m4); im.setColorAt(i, col.copy(bc).multiplyScalar(0.78 + 0.34 * j)); });
+      head.add(im); P.beard = im;
+      P.mouth.position.z = 0.122; P.lip.position.z = 0.123; P.lip.material = toon(0xb06a5a);
+    }
   }
   // Arme
   P.arm = {};
@@ -143,7 +170,10 @@ export function makePerson(o = {}) {
   // Blob-Schatten
   const sh = new THREE.Mesh(new THREE.CircleGeometry(0.32, 24), new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.35, depthWrite: false }));
   sh.material.opacity = 0.22; sh.scale.setScalar(0.8); sh.rotation.x = -Math.PI / 2; sh.position.y = 0.006; root.add(sh); P.shadow = sh;
-  if (o.bulk) { spine.scale.set(o.bulk, 1, o.bulk); neck.scale.set(1 / o.bulk, 1, 1 / o.bulk); for (const s of [-1, 1]) P.leg[s].hip.scale.set(o.bulk * 0.95, 1, o.bulk * 0.95); }
+  if (o.bulk) { // breiter Oberkörper, aber Arme bleiben unverzerrt (sonst stimmt die Arm-Steuerung nicht)
+    for (const c of spine.children) { if (c === neck || c === P.arm[-1].sh || c === P.arm[1].sh) continue; c.scale.x *= o.bulk; c.scale.z *= o.bulk; c.position.x *= o.bulk; c.position.z *= o.bulk; }
+    for (const s of [-1, 1]) { P.arm[s].sh.position.x *= o.bulk; P.arm[s].sh.scale.setScalar(1 + (o.bulk - 1) * 0.5); P.leg[s].hip.scale.set(o.bulk * 0.95, 1, o.bulk * 0.95); }
+    pelvis.children[0].scale.x *= o.bulk; pelvis.children[0].scale.z *= o.bulk; }
   if (o.height) root.scale.setScalar(o.height);
   return P;
 }
@@ -180,11 +210,11 @@ export function reachArm(P, s, targetW, poleW) {
   const A = P.arm[s];
   P.root.updateMatrixWorld(true);
   const S = new THREE.Vector3().setFromMatrixPosition(A.sh.matrixWorld);
-  const a = 0.28, b = 0.33; // Oberarm, Unterarm+Hand-Mitte
+  const ws = new THREE.Vector3(); A.sh.getWorldScale(ws); const a = 0.28 * ws.y, b = 0.33 * ws.y; // Oberarm, Unterarm+Hand-Mitte (mit Körpergröße)
   const D = targetW.clone().sub(S); let d = Math.min(D.length(), a + b - 0.001); D.normalize();
   const cosA = (a * a + d * d - b * b) / (2 * a * d); const ang = Math.acos(THREE.MathUtils.clamp(cosA, -1, 1));
   const pole = (poleW || new THREE.Vector3(0, -1, 0)).clone(); const n = new THREE.Vector3().crossVectors(D, pole).normalize();
-  const E = S.clone().add(D.clone().applyAxisAngle(n, -ang).multiplyScalar(a));
+  const E = S.clone().add(D.clone().applyAxisAngle(n, ang).multiplyScalar(a));   // Ellbogen zeigt zum Pol (nach unten/außen)
   // Welt-Richtungen -> lokale Rotationen (Glieder zeigen entlang -Y)
   const parentQ = new THREE.Quaternion(); A.sh.parent.getWorldQuaternion(parentQ);
   const dir1 = E.clone().sub(S).normalize();

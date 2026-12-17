@@ -1,5 +1,5 @@
-// Spiel 1 „Die Gondel“ – Teil 1. EINE durchgehende Einstellung aus Julians Sicht.
-import { THREE, scene, camera, renderer, composer, W, H, HALL, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip, envTex } from './world.js';
+// Spiel 1 „Die Gondel“ – Teil 1 (Fassung 2: schnelles Pacing). EINE durchgehende Einstellung aus Julians Sicht.
+import { THREE, scene, camera, renderer, composer, W, H, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip } from './world.js';
 import { makePerson, reachArm, makeEgoArms, egoArm, SKINS, HAIRC } from './people.js';
 import { smooth, makePath, simulate, poseLoco, egoBob } from './motion.js';
 
@@ -11,85 +11,84 @@ const lerpAng = (a, b, k) => a + angDiff(a, b) * k;
 const noise = (t, f, s) => Math.sin(t * f + s) * 0.6 + Math.sin(t * f * 2.13 + s * 1.7) * 0.3 + Math.sin(t * f * 4.7 + s * 0.3) * 0.1;
 const yawTo = (a, b) => Math.atan2(b.x - a.x, b.z - a.z);
 const r2 = (() => { let s = 777; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
-const DOOR_Z = DOCK.z - CAB.CD / 2 - 0.08;   // Türschwelle der angedockten Gondel
+const DOOR_Z = DOCK.z - CAB.CD / 2 - 0.08;
 const inCab = p => p.z > DOOR_Z - 0.05 && p.z < DOCK.z + CAB.CD / 2 && Math.abs(p.x) < CAB.CW / 2;
 const groundY = p => inCab(p) ? CAB.FLOOR : 0;
-const slotW = (lx, lz) => V(lx, 0, DOCK.z + lz);   // Platz in der angedockten Kabine (Welt)
+const slotW = (lx, lz) => V(lx, 0, DOCK.z + lz);
+const pulse = (t, a, b, fi = 0.3, fo = 0.3) => smooth((t - a) / fi) * (1 - smooth((t - b) / fo));
 
-// ================= ZEITPLAN (Sprechzeiten vorläufig, werden an die Stimmen angepasst) =================
+// ================= ZEITPLAN =================
 const T = {
-  GONG1: 3.35,
-  G1_IN0: 3.9, G1_IN1: 10.0, G1_OPEN: 10.6,
-  TURN_MIRA: 13.9, BOARD0: 14.6,
-  GRAB: 18.8, GO: 19.9,
-  G1_CLOSE: 23.3, G1_DEP: 24.4, LURCH: 27.7, SNAP: 28.8,
-  ROCCO_TURN: 31.0, GONG2: 33.7,
-  G2_IN0: 34.0, G2_IN1: 39.4, G2_OPEN: 39.9,
-  RUTH_TURN: 40.5, BACK_TURN: 43.0, STEP: 43.8, KALLE_ASIDE: 24.45,
-  CARD: 46.95,
+  GONG1: 0.0, G1_IN0: 0.9, G1_IN1: 6.6, G1_OPEN: 7.1, RUSH: 8.9,
+  TURN_MIRA: 9.85, GRAB: 12.7, GO: 13.5,
+  G1_CLOSE: 17.7, G1_DEP: 18.4, LURCH: 20.9, SNAP: 21.8,
+  ROCCO_TURN: 24.3, GONG2: 26.75, G2_IN0: 26.2, G2_IN1: 30.3, G2_OPEN: 30.7, RB_GO: 28.0,
+  RUTH_GO: 28.6, RUTH_TURN: 30.9, MIRA_DOOR: 31.6, BACK_TURN: 33.9, STEP: 34.5,
+  CARD: 38.0, KALLE_ASIDE: 18.5,
 };
-const VO = { ansage1: 3.5, mira1: 15.22, kalle: 21.84, rocco: 31.04, ansage2: 34.0, ruth: 40.76, mira2: 44.24 }; // Startzeit der Sprachdatei
-const DL = [ // [start, ende, sprecher, zeile1, zeile2 (gelb)] – aus den ElevenLabs-Wortzeiten
-  [3.66, 5.94, 'ansage', 'Spiel eins:', 'Die Gondel.'],
-  [6.3, 8.66, 'ansage', 'Jede Gondel bringt euch auf die', 'andere Seite.'],
-  [8.94, 11.5, 'ansage', 'Wie viele Gondeln kommen,', 'wissen nur wir.'],
-  [11.58, 13.66, 'ansage', 'Wer zurückbleibt,', 'scheidet aus.'],
-  [15.3, 17.82, 'mira', 'Julian! Wir müssen die', 'erste Gondel kriegen!'],
-  [17.86, 19.86, 'mira', 'Wenn keine mehr kommt,', "war's das mit uns!"],
-  [22.0, 24.4, 'kalle', 'Warte, Kleiner. Die ist', 'zu voll.'],
-  [32.0, 33.6, 'rocco', 'Danke fürs', 'Testen.'],
-  [34.16, 36.65, 'ansage', 'Zwölf Spieler –', 'ausgeschieden.'],
-  [41.0, 43.48, 'ruth', 'Schätzchen,', 'wartet auf mich!'],
-  [44.4, 46.72, 'mira', 'Julian, jetzt', 'oder nie!'],
-];
-const VOTE_VO = [T.CARD + 0.2, T.CARD + 7.0];
-const END = VOTE_VO[1] + 0.3;
+T.IMPACT = T.SNAP + 2.6;
+const VO = { ansage1: 0.35, mira1: 10.55, kalle: 15.9, rocco: 24.1, ansage2: 27.0, ruth: 31.2, mira2: 35.3, frage: T.CARD + 0.2 };
+const END = VO.frage + 6.8 + 0.3;
 window.DURATION = END;
-const TAGS = [ // Namensschilder beim ersten Auftritt [start, ende, figur, name, nummer]
-  [10.7, 12.9, 'rocco', 'ROCCO', '017'], [15.5, 17.6, 'mira', 'MIRA', '342'], [22.0, 24.0, 'kalle', 'KALLE', '205'], [41.5, 43.3, 'ruth', 'OMA RUTH', '402'],
-];
+// Untertitel: 2–4 Wörter, Zeiten aus den ElevenLabs-Wortzeiten (relativ zur Datei). *Wort* = gelb
+const WORDS = {
+  ansage1: [['Spiel eins:', 0.161, 1.201], ['Die *Gondel.*', 1.441, 2.441], ['Jede Gondel bringt euch', 2.801, 3.841], ['auf die andere *Seite.*', 3.921, 5.161], ['Wie viele *Gondeln* kommen,', 5.441, 6.721], ['wissen nur *wir.*', 6.828, 8.001], ['Wer zurückbleibt,', 8.081, 9.121], ['*scheidet aus.*', 9.201, 10.161]],
+  mira1: [['*Julian!*', 0.08, 0.68], ['Wir müssen die', 0.88, 1.36], ['*erste Gondel* kriegen!', 1.44, 2.6], ['Wenn keine mehr kommt,', 2.64, 3.48], ["war's das mit *uns!*", 3.52, 4.64]],
+  kalle: [['Warte, Kleiner.', 0.16, 1.12], ['Die ist *zu voll.*', 1.36, 2.56]],
+  rocco: [['Danke fürs *Testen.*', 0.96, 2.56]],
+  ansage2: [['*Zwölf* Spieler –', 0.161, 1.487], ['*ausgeschieden.*', 1.527, 2.647]],
+  ruth: [['*Schätzchen,*', 0.24, 1.12], ['wartet auf *mich!*', 1.44, 2.72]],
+  mira2: [['*Julian,*', 0.16, 0.8], ['jetzt oder *nie!*', 0.96, 2.48]],
+};
+const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', kalle: 'kalle', rocco: 'rocco', ruth: 'ruth' };
+const CAPS = []; for (const [k, ws] of Object.entries(WORDS)) ws.forEach(([txt, a, b], i) => { const st = VO[k] + a - 0.04; const nx = ws[i + 1] ? VO[k] + ws[i + 1][1] - 0.04 : VO[k] + b + 0.3; CAPS.push([st, Math.min(nx, VO[k] + b + 0.45), WHO[k], txt]); });
+const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k]]);   // Sprechzeiten (Mundbewegung)
+const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [31.6, 33.4, 'ruth', 'OMA RUTH', '402']];
 
 // ================= ORTE =================
 const ME0 = V(-2.6, 0, -8.2), RUN_END = V(-0.45, 0, -2.75), ME2 = V(-0.35, 0, -1.75);
-const M0 = V(-3.85, 0, -8.45);
-const K0 = V(-1.15, 0, -5.4), K1 = V(-0.25, 0, -1.3), K2 = V(-2.25, 0, -1.15);
-const R0 = V(-4.7, 0, -6.3), R1 = V(-2.95, 0, -3.85), B0 = V(-5.4, 0, -7.1), B1 = V(-3.85, 0, -4.7);
+const M0 = V(-3.6, 0, -7.35);
+const K0 = V(-4.1, 0, -5.3), K1 = V(-0.25, 0, -1.3), K2 = V(-2.25, 0, -1.15);
+const R0 = V(1.6, 0, -6.0), R1 = V(2.6, 0, -2.1), B0 = V(2.5, 0, -6.7), B1 = V(3.4, 0, -2.8);
 const RUTH0 = V(-3.3, 0, -9.9), RUTH1 = V(-2.05, 0, -5.5);
-const GUARD0 = V(-2.55, 0, -6.95);
 
 // ================= GONDELN =================
 const G1 = makeGondola(0xff4a4f, '1');
 const G2 = makeGondola(0x3db8ff, '2');
 const railX = (t, t0, t1) => 12.6 * (1 - smooth(clamp01((t - t0) / (t1 - t0))));
-// Abfahrt Gondel 1: Weg entlang des Seils
-const DEP_ACC = 0.62, DEP_V = 1.55;
+const DEP_ACC = 1.0, DEP_V = 2.0;
 const depS = t => { const u = Math.max(0, t - T.G1_DEP); const tA = DEP_V / DEP_ACC; return u < tA ? 0.5 * DEP_ACC * u * u : 0.5 * DEP_ACC * tA * tA + DEP_V * (u - tA); };
+const signMat = G => G.sign.material[5];
 function placeGondola(G, t, which) {
-  const b = G.body, root = G.root; b.rotation.set(0, 0, 0); b.position.set(0, 0, 0); G.trolley.visible = true; G.arm.visible = true;
+  const b = G.body, root = G.root; b.rotation.set(0, 0, 0); b.position.set(0, 0, 0); G.trolley.visible = true; G.arm.visible = true; G.trolley.position.set(0, 0, 0);
   if (which === 1) {
+    signMat(G).emissiveIntensity = 0.55;
     if (t < T.G1_DEP) {
-      const x = railX(t, T.G1_IN0, T.G1_IN1); root.position.set(x, CABLE_Y, DOCK.z);
+      root.position.set(railX(t, T.G1_IN0, T.G1_IN1), CABLE_Y, DOCK.z);
       const ts = t - T.G1_IN1; b.rotation.z = ts > 0 ? 0.07 * Math.exp(-ts * 1.1) * Math.sin(ts * 3.1) : -0.03 * Math.sin(Math.PI * clamp01((t - T.G1_IN0) / (T.G1_IN1 - T.G1_IN0)));
+      if (t > T.G1_CLOSE) { const u = t - T.G1_CLOSE; b.rotation.x = 0.02 * Math.sin(u * 7) * Math.exp(-u); }   // Gedränge innen
     } else {
       const s = Math.min(depS(t), depS(T.SNAP)); const z = DOCK.z + s; const zc = Math.max(z, 2.25);
-      const extra = 0.25 * smooth(s / 3);  // Übergewicht: hängt durch
+      const extra = 0.3 * smooth(s / 3);
       root.position.set(0, (z <= 2.25 ? CABLE_Y : cableY(zc)) - extra, z);
-      const u = t - T.G1_DEP; b.rotation.x = -0.05 * smooth(u / 0.8) * Math.exp(-u * 0.5) + 0.025 * Math.sin(u * 2.6) * smooth(u / 1.2);
-      b.rotation.z = 0.018 * Math.sin(u * 1.9 + 1);
-      if (t > T.LURCH) { const l = t - T.LURCH; const drop = 0.45 * smooth(l / 0.12); root.position.y -= drop; b.rotation.x += 0.16 * Math.exp(-l * 1.6) * Math.sin(l * 5.2); b.rotation.z += 0.09 * Math.exp(-l * 1.3) * Math.sin(l * 4.4 + 0.5); }
-      if (t > T.SNAP) { // Gehänge reißt: Kabine fällt, Laufwerk bleibt am Seil
-        const f = t - T.SNAP; G.arm.visible = f < 0.05;
-        b.position.set(0.3 * f, -0.5 * 9.0 * f * f, 0.8 * f);
-        b.rotation.x = 0.16 * Math.sin(f * 5) * Math.exp(-f) + 0.55 * f * f; b.rotation.z = -0.35 * f * f - 0.12 * f;
-        G.trolley.position.y = 0.25 * Math.exp(-f * 2) * Math.sin(f * 14);
+      const u = t - T.G1_DEP; b.rotation.x = -0.06 * smooth(u / 0.6) * Math.exp(-u * 0.6) + 0.03 * Math.sin(u * 2.8) * smooth(u / 1.0);
+      b.rotation.z = 0.022 * Math.sin(u * 2.1 + 1);
+      if (t > T.LURCH) { const l = t - T.LURCH; root.position.y -= 0.45 * smooth(l / 0.12); b.rotation.x += 0.17 * Math.exp(-l * 1.6) * Math.sin(l * 5.2); b.rotation.z += 0.1 * Math.exp(-l * 1.3) * Math.sin(l * 4.4 + 0.5); }
+      if (t > T.SNAP) {   // Gehänge reißt: erst kippt eine Seite weg, dann freier Fall mit Schwung nach vorn, die Kabine dreht sich langsam
+        const f = t - T.SNAP; G.arm.visible = f < 0.04;
+        b.position.set(0.22 * f, -0.5 * 9.81 * f * f, 1.4 * f);
+        b.rotation.x = 0.55 * (1 - Math.exp(-2.6 * f)) + 0.42 * f; b.rotation.z = -0.32 * f - 0.06 * Math.sin(f * 4) * Math.exp(-f);
+        G.trolley.position.y = 0.22 * Math.exp(-f * 2.2) * Math.sin(f * 14);
+        const dark = clamp01(1 - f / 1.1); signMat(G).emissiveIntensity = 0.55 * dark;
       }
     }
-    G.setDoor(t < T.G1_OPEN ? 0 : t < T.G1_CLOSE ? smooth((t - T.G1_OPEN) / 0.7) : 1 - smooth((t - T.G1_CLOSE) / 0.6));
-    G.root.visible = !(t > T.SNAP + 3.2);
+    G.setDoor(t < T.G1_OPEN ? 0 : t < T.G1_CLOSE ? smooth((t - T.G1_OPEN) / 0.6) : 1 - smooth((t - T.G1_CLOSE) / 0.55));
+    G.root.visible = t < T.SNAP + 2.7;
+    G.body.visible = t < T.SNAP + 2.7;
   } else {
-    const x = railX(t, T.G2_IN0, T.G2_IN1); root.position.set(x, CABLE_Y, DOCK.z);
+    root.position.set(railX(t, T.G2_IN0, T.G2_IN1), CABLE_Y, DOCK.z);
     const ts = t - T.G2_IN1; b.rotation.z = ts > 0 ? 0.07 * Math.exp(-ts * 1.1) * Math.sin(ts * 3.1) : -0.03 * Math.sin(Math.PI * clamp01((t - T.G2_IN0) / (T.G2_IN1 - T.G2_IN0)));
-    G.setDoor(t < T.G2_OPEN ? 0 : smooth((t - T.G2_OPEN) / 0.7));
+    G.setDoor(t < T.G2_OPEN ? 0 : smooth((t - T.G2_OPEN) / 0.6));
     G.root.visible = t > T.G2_IN0 - 0.5;
   }
 }
@@ -97,60 +96,15 @@ function placeGondola(G, t, which) {
 // ================= FIGUREN =================
 const nums = new Set(['271', '342', '017', '078', '205', '402']);
 const uniqNum = () => { let n; do { n = String(Math.floor(rnd() * 455) + 1).padStart(3, '0'); } while (nums.has(n)); nums.add(n); return n; };
-const MIRA = makePerson({ num: '342', skin: SKINS[4], hair: 'bun', hairC: 0xb48cff, female: true, freckles: true });
-const KALLE = makePerson({ num: '205', skin: SKINS[0], hair: 'curly', hairC: 0xc2562a, beard: true, plaster: true, belly: true, bulk: 1.22, height: 1.1 });
+const MIRA = makePerson({ num: '342', skin: SKINS[4], hair: 'bun', hairC: 0xe2c17a, female: true, freckles: true, scrunchie: 0x8a2be2 });
+const KALLE = makePerson({ num: '205', skin: SKINS[0], hair: 'curly', hairC: 0xc2562a, beard: 'curly', plaster: true, belly: true, bulk: 1.22, height: 1.1 });
 const ROCCO = makePerson({ num: '017', skin: SKINS[1], hair: 'bald', hairC: 0x1a1210, beard: true, scar: true, goldTooth: true, chain: 'gold', neckTattoo: true, bulk: 1.18, height: 1.09 });
 const BULLE = makePerson({ num: '078', skin: SKINS[2], hair: 'mohawk', hairC: 0x111111, bulk: 1.3, height: 1.11 });
 const RUTH = makePerson({ num: '402', skin: SKINS[4], hair: 'perm', hairC: 0xf0efea, female: true, glasses: true, chain: 'pearl', height: 0.95 });
-const JULIAN = makePerson({ num: '271', skin: SKINS[1], hair: 'short', hairC: HAIRC[2] }); // nur im Spiegelhelm sichtbar
-for (const P of [MIRA, KALLE, ROCCO, BULLE, RUTH, JULIAN]) scene.add(P.root);
-JULIAN.root.traverse(o => o.layers.set(1));
-const guards = []; for (let k = 0; k < 7; k++) { const G = makePerson({ type: 'guard' }); scene.add(G.root); guards.push(G); }
-const GUARD_POS = [[-10.2, -4.5], [10.2, -4.5], [-10.2, -11], [10.2, -11], [-4.5, -14.3], [4.5, -14.3]];
-
-// Menge: 12 steigen in Gondel 1, der Rest drängt an die Kante
-const SLOTS = []; for (const lz of [0.75, 0.05, -0.65]) for (const lx of [-1.0, -0.33, 0.33, 1.0]) SLOTS.push([lx + (r2() - 0.5) * 0.08, lz + (r2() - 0.5) * 0.08]);
-const crowd = [];
-const startSpots = [];
-const occupied = [ME0, M0, K0, R0, B0, RUTH0, GUARD0];
-for (let i = 0; i < 26; i++) {
-  let st; for (let tries = 0; tries < 200; tries++) { st = V(-7.5 + r2() * 15, 0, -11.5 + r2() * 8.2); if (occupied.every(o => o.distanceTo(st) > 1.0) && startSpots.every(o => o.distanceTo(st) > 0.85)) break; }
-  startSpots.push(st);
-}
-// die vorderen (näher an der Kante) steigen ein
-const order = startSpots.map((p, i) => [p.z + Math.abs(p.x) * 0.25, i]).sort((a, b) => b[0] - a[0]).map(a => a[1]);
-order.forEach((idx, rank) => {
-  const st = startSpots[idx]; const fem = r2() < 0.45;
-  const hair = fem ? ['bun', 'long', 'bob', 'short'][rank % 4] : ['short', 'buzz', 'quiff', 'short', 'buzz'][rank % 5];
-  const P = makePerson({ num: uniqNum(), skin: SKINS[Math.floor(r2() * SKINS.length)], hair, hairC: HAIRC[Math.floor(r2() * HAIRC.length)], female: fem, beard: !fem && r2() < 0.2 });
-  scene.add(P.root);
-  const board = rank < 12;
-  let pts, sim, slot = null, edge = null;
-  if (board) {
-    slot = SLOTS[rank]; const sw = slotW(slot[0], slot[1]);
-    const doorX = THREE.MathUtils.clamp(st.x * 0.12, -0.45, 0.45);
-    pts = [st, V(st.x * 0.55 + doorX * 0.45, 0, (st.z - 1.2) * 0.5), V(doorX, 0, -0.55), V(doorX, 0, DOOR_Z + 0.25), sw];
-    const path = makePath(pts);
-    const t0 = T.BOARD0 + rank * 0.42 + r2() * 0.25;
-    sim = simulate(path, { tStart: t0, tEnd: 60, acc: 4.6 + r2(), vmax: 4.2 + r2() * 1.2, dec: 4.4, marks: [{ s: path.L - 1.9, v: 1.4 }], ph0: r2() * 6, yaw0: Math.PI * (r2() - 0.5) * 0.5 });
-  } else {
-    const k = rank - 12; const side = k % 2 ? 1 : -1;
-    edge = V(side * (2.0 + (k >> 1) * 0.95 + r2() * 0.4), 0, -1.0 - r2() * 1.3 - ((k >> 1) % 2) * 0.9);
-    if (side < 0 && edge.x > -2.6) edge.x -= 0.9;   // Platz vor Julian frei lassen
-    pts = [st, st.clone().lerp(edge, 0.5).add(V((r2() - 0.5) * 0.6, 0, 0)), edge];
-    const path = makePath(pts);
-    sim = simulate(path, { tStart: T.BOARD0 + 0.2 + r2() * 1.2, tEnd: 60, acc: 4.2 + r2(), vmax: 3.6 + r2() * 1.4, dec: 4.4, ph0: r2() * 6 });
-  }
-  crowd.push({ P, st, sim, slot, edge, board, seed: r2() * 10, face: r2() * 6.283, back: V((r2() - 0.5) * 0.4, 0, -0.7 - r2() * 0.5) });
-});
-const ego = makeEgoArms(camera, SKINS[1], '271');
-// Spiegelhelm des Wächters vor mir: echte Spiegelung (Würfelkamera)
-const cubeRT = new THREE.WebGLCubeRenderTarget(256, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
-const cubeCam = new THREE.CubeCamera(0.05, 40, cubeRT); scene.add(cubeCam); cubeCam.children.forEach(c => c.layers.enable(1));
-const mirrorMat = new THREE.MeshStandardMaterial({ color: 0x9aa0aa, metalness: 1, roughness: 0.04, envMap: cubeRT.texture, envMapIntensity: 1.25 });
-guards[6].head.traverse(o => { if (o.isMesh && o.material.metalness === 1) { o.material = mirrorMat; guards[6].visor = o; } });
-enableShadows(scene);
-scene.traverse(o => { if (o.isMesh && o.geometry && o.geometry.type === 'CircleGeometry' && o.material.isMeshBasicMaterial) o.castShadow = false; });
+for (const P of [MIRA, KALLE, ROCCO, BULLE, RUTH]) scene.add(P.root);
+// rote Wachen an den Wänden und an der Station
+const GUARD_POS = [[-10.1, -12.5], [-10.1, -8.8], [-10.1, -5.0], [-10.1, -1.6], [10.1, -12.5], [10.1, -8.8], [10.1, -5.0], [10.1, -1.6], [-5, -14.3], [0, -14.3], [5, -14.3], [-5.4, -0.7], [5.4, -0.7]];
+const guards = GUARD_POS.map(() => { const G = makePerson({ type: 'guard' }); scene.add(G.root); return G; });
 
 // ================= MEINE WEGE =================
 const runPath = makePath([ME0, ME0.clone().lerp(RUN_END, 0.45).add(V(0.25, 0, 0)), RUN_END]);
@@ -159,42 +113,35 @@ const E1 = mRun.stopTime;
 function stepState(A, B, t0, dur, t) {
   const k = smooth((t - t0) / dur), d = A.distanceTo(B);
   const v = (smooth((t + 1 / 60 - t0) / dur) - smooth((t - 1 / 60 - t0) / dur)) * d * 30;
-  return { pos: A.clone().lerp(B, k), v, a: 0, ph: k * d * 2 * Math.PI, moving: v > 0.05 };
+  return { pos: A.clone().lerp(B, k), v, a: 0, ph: k * d * 2 * Math.PI / 1.5, moving: v > 0.05 };
 }
+const EDGE_P = V(-0.4, 0, -0.95);
 function meState(t) {
   if (t < T.GO) return { pos: ME0.clone(), v: 0, a: 0, ph: 0 };
-  if (t > T.SNAP + 0.05 && t < T.SNAP + 3.2) { // nach vorn an die Kante stürzen, runterschauen, wieder zurück
-    const EP = V(-0.4, 0, -0.95); const ph0 = mRun(E1).ph;
-    if (t < T.SNAP + 2.1) { const st = stepState(RUN_END, EP, T.SNAP + 0.05, 0.6, t); return { pos: st.pos, v: st.v, a: 0, ph: ph0 + st.ph }; }
-    const st = stepState(EP, RUN_END, T.SNAP + 2.1, 1.0, t); return { pos: st.pos, v: st.v, a: 0, ph: ph0 + 1.85 / 3.3 * 2 * Math.PI + st.ph }; }
+  if (t > T.SNAP + 0.05 && t < T.SNAP + 3.1) { const ph0 = mRun(E1).ph;
+    if (t < T.SNAP + 2.1) { const st = stepState(RUN_END, EDGE_P, T.SNAP + 0.05, 0.6, t); return { pos: st.pos, v: st.v, a: 0, ph: ph0 + st.ph }; }
+    const st = stepState(EDGE_P, RUN_END, T.SNAP + 2.1, 1.0, t); return { pos: st.pos, v: st.v, a: 0, ph: ph0 + 3.5 + st.ph }; }
   if (t < T.STEP) { const m = mRun(t); return { pos: runPath.at(m.s), v: m.v, a: m.a, ph: m.ph }; }
   const st = stepState(RUN_END, ME2, T.STEP, 0.9, t); return { pos: st.pos, v: st.v, a: 0, ph: mRun(E1).ph + st.ph };
 }
 
 // ================= NEBENFIGUREN-WEGE =================
 const kPath = makePath([K0, K0.clone().lerp(K1, 0.5).add(V(-0.2, 0, 0)), K1]);
-const kSim = simulate(kPath, { tStart: T.BOARD0 + 0.6, tEnd: 60, acc: 4.2, vmax: 3.8, dec: 4.0, ph0: 1 });
-const rPath = makePath([R0, R0.clone().lerp(R1, 0.5).add(V(0.2, 0, 0)), R1]);
-const rSim = simulate(rPath, { tStart: 16.2, tEnd: 60, acc: 2.4, vmax: 1.35, dec: 2.5, ph0: 0.3 });
-const bPath = makePath([B0, B1]);
-const bSim = simulate(bPath, { tStart: 16.5, tEnd: 60, acc: 2.4, vmax: 1.3, dec: 2.5, ph0: 2 });
-// Gondel 2: Rocco + Bulle drängen zur Tür und steigen ein
+const kSim = simulate(kPath, { tStart: T.RUSH + 0.7, tEnd: 60, acc: 4.2, vmax: 3.8, dec: 4.0, ph0: 1 });
+const rPath = makePath([R0, R0.clone().lerp(R1, 0.5).add(V(0.25, 0, 0)), R1]);
+const rSim = simulate(rPath, { tStart: 11.0, tEnd: 60, acc: 2.4, vmax: 1.4, dec: 2.5, ph0: 0.3 });
+const bPath = makePath([B0, B0.clone().lerp(B1, 0.5).add(V(0.2, 0, 0)), B1]);
+const bSim = simulate(bPath, { tStart: 11.3, tEnd: 60, acc: 2.4, vmax: 1.35, dec: 2.5, ph0: 2 });
 const R_IN = slotW(0.7, 0.55), B_IN = slotW(-0.75, 0.6);
-const r2Path = makePath([R1, V(-1.3, 0, -1.95), V(0.35, 0, -0.45), V(0.35, 0, DOOR_Z + 0.3), R_IN]);
-const r2Sim = simulate(r2Path, { tStart: 36.9, tEnd: 60, acc: 3.4, vmax: 2.4, dec: 3.2, marks: [{ s: r2Path.L - 1.35, v: 0.0 }], ph0: 1 });
-const RWAIT = r2Sim.stopTime;   // wartet vor der geschlossenen Tür
-const r3Path = makePath([r2Path.at(r2Path.L - 1.35), V(0.35, 0, DOOR_Z + 0.3), R_IN]);
-const r3Sim = simulate(r3Path, { tStart: T.G2_OPEN + 0.45, tEnd: 60, acc: 2.8, vmax: 1.5, dec: 3, ph0: 2 });
-const b2Path = makePath([B1, V(-1.9, 0, -2.3), V(-0.3, 0, -0.6), V(-0.3, 0, DOOR_Z + 0.3), B_IN]);
-const b2Sim = simulate(b2Path, { tStart: 37.2, tEnd: 60, acc: 3.4, vmax: 2.4, dec: 3.2, marks: [{ s: b2Path.L - 1.3, v: 0.0 }], ph0: 0.5 });
-const b3Path = makePath([b2Path.at(b2Path.L - 1.3), V(-0.3, 0, DOOR_Z + 0.3), B_IN]);
-const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.85, tEnd: 60, acc: 2.8, vmax: 1.5, dec: 3, ph0: 1 });
+const RWAIT = V(0.45, 0, -0.35), BWAIT = V(-0.45, 0, -0.45);
+const r2Path = makePath([R1, V(1.6, 0, -1.0), RWAIT]); const r2Sim = simulate(r2Path, { tStart: T.RB_GO, tEnd: 60, acc: 3.4, vmax: 2.4, dec: 3.2, ph0: 1 });
+const r3Path = makePath([RWAIT, V(0.4, 0, DOOR_Z + 0.3), R_IN]); const r3Sim = simulate(r3Path, { tStart: T.G2_OPEN + 0.4, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 2 });
+const b2Path = makePath([B1, V(2.2, 0, -1.5), V(0.6, 0, -0.9), BWAIT]); const b2Sim = simulate(b2Path, { tStart: T.RB_GO + 0.25, tEnd: 60, acc: 3.4, vmax: 2.6, dec: 3.2, ph0: 0.5 });
+const b3Path = makePath([BWAIT, V(-0.35, 0, DOOR_Z + 0.3), B_IN]); const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.8, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 1 });
 const ruthPath = makePath([RUTH0, RUTH0.clone().lerp(RUTH1, 0.5).add(V(-0.3, 0, 0)), RUTH1]);
-const ruthSim = simulate(ruthPath, { tStart: 38.4, tEnd: 60, acc: 1.4, vmax: 0.95, dec: 1.6, ph0: 0 });
-const guardPath = makePath([GUARD0, V(-1.0, 0, -7.6), V(3.8, 0, -9.6)]);
-const guardSim = simulate(guardPath, { tStart: 3.05, tEnd: 60, acc: 2.2, vmax: 1.4, dec: 2, ph0: 0 });
+const ruthSim = simulate(ruthPath, { tStart: T.RUTH_GO, tEnd: 60, acc: 1.4, vmax: 0.95, dec: 1.6, ph0: 0 });
 
-// Mira: rechts neben mir → beim Griff nach vorne links → läuft vorne links → lässt los → steigt in Gondel 2
+// Mira: vorne rechts → beim Griff nach vorne links → läuft vorne links → lässt beim Absturz los → steigt in Gondel 2
 const GAP = 0.72, LEAD = 0.15;
 const dir0 = runPath.tan(0.1); const left0 = V(dir0.z, 0, -dir0.x);
 const M_LEAD0 = runPath.at(GAP).addScaledVector(left0, 0.34);
@@ -202,90 +149,179 @@ const dirE = runPath.tan(runPath.L - 0.05), leftE = V(dirE.z, 0, -dirE.x);
 const M_END = RUN_END.clone().addScaledVector(dirE, 0.05).addScaledVector(leftE, 0.72);
 const M_IN = V(0.12, 0, DOOR_Z + 0.45);
 const mPath2 = makePath([M_END, V(0.05, 0, -0.75), V(0.1, 0, DOOR_Z + 0.05), M_IN]);
-const mSim2 = simulate(mPath2, { tStart: 41.4, tEnd: 60, acc: 3.6, vmax: 2.0, dec: 3.4, ph0: 0.5 });
+const mSim2 = simulate(mPath2, { tStart: T.MIRA_DOOR, tEnd: 60, acc: 3.6, vmax: 2.0, dec: 3.4, ph0: 0.5 });
 function miraState(t) {
   if (t < T.GRAB - 0.1) return { pos: M0.clone(), v: 0, a: 0, ph: 0, phase: 'idle' };
   if (t < T.GO - LEAD) { const st = stepState(M0, M_LEAD0, T.GRAB - 0.1, T.GO - LEAD - T.GRAB + 0.1, t); return { ...st, phase: 'step' }; }
   if (t < E1 + 0.2) { const m = mRun(t + LEAD); const s = Math.min(m.s, mRun(t).s + 0.22) + GAP; const tg = runPath.tan(Math.min(s, runPath.L)); const k = smooth((t - (E1 - 0.7)) / 0.9);
     const p = (s <= runPath.L ? runPath.at(s) : RUN_END.clone().addScaledVector(dirE, s - runPath.L)); const lf = V(tg.z, 0, -tg.x); p.addScaledVector(lf, 0.34);
     return { pos: p.lerp(M_END, k * 0.9), yaw: Math.atan2(tg.x, tg.z), v: m.v, a: m.a, ph: m.ph + 1.2, phase: 'run' }; }
-  if (t < 41.4) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
+  if (t < T.MIRA_DOOR) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
   const m = mSim2(t); return { pos: mPath2.at(m.s), yaw: mSim2.yaw(t), v: m.v, a: m.a, ph: m.ph, phase: 'door' };
 }
 
+// ================= STATISTEN (≈ 46, jeder mit eigenem Verhalten) =================
+const AVOID_SEG = [[ME0, RUN_END, 1.15], [RUN_END, K1, 0.9], [K0, K1, 0.8], [RUTH0, RUTH1, 0.9], [R0, R1, 0.85], [B0, B1, 0.85], [M0, M_LEAD0, 0.9], [RUN_END, EDGE_P, 0.9], [R1, RWAIT, 0.7], [B1, BWAIT, 0.7], [RUN_END, RUTH1, 0.8]];
+const segDist = (p, a, b) => { const ab = b.clone().sub(a), t = THREE.MathUtils.clamp(p.clone().sub(a).dot(ab) / ab.lengthSq(), 0, 1); return p.distanceTo(a.clone().addScaledVector(ab, t)); };
+const freeSpot = (p, r = 0) => AVOID_SEG.every(([a, b, d]) => segDist(p, a, b) > d + r) && Math.abs(p.x) < 9.4 && p.z > -13.6;
+const crowd = [], spots = [];
+const START_AVOID = [[ME0, 1.1], [M0, 0.9], [K0, 0.9], [R0, 0.9], [B0, 0.9], [RUTH0, 0.9], [M_LEAD0, 0.8]];
+const VIEW_G = ME0.clone().add(V(0, 0, 1.75).sub(ME0).setY(0).setLength(5.0));
+const freeStart = p => START_AVOID.every(([q, d]) => q.distanceTo(p) > d) && segDist(p, ME0, VIEW_G) > 0.8 && Math.abs(p.x) < 9.4 && p.z > -13.6 && p.z < -2.4;
+const okSpot = (p, d = 0.62) => freeStart(p) && spots.every(q => q.distanceTo(p) > d);
+function addStat(home, kind, extra = {}) {
+  const fem = r2() < 0.45;
+  const hair = fem ? ['bun', 'long', 'bob', 'short', 'curly'][Math.floor(r2() * 5)] : ['short', 'buzz', 'quiff', 'short', 'buzz', 'bald', 'curly'][Math.floor(r2() * 7)];
+  const beard = !fem && r2() < 0.22 ? (r2() < 0.4 ? 'curly' : true) : false;
+  const P = makePerson({ num: uniqNum(), skin: SKINS[Math.floor(r2() * SKINS.length)], hair, hairC: HAIRC[Math.floor(r2() * HAIRC.length)], female: fem, beard, height: 0.94 + r2() * 0.12, bulk: r2() < 0.25 ? 1.08 + r2() * 0.12 : undefined });
+  scene.add(P.root); spots.push(home);
+  const c = { P, home, kind, seed: r2() * 10, ...extra }; crowd.push(c); return c;
+}
+// Gruppen, die sich unterhalten
+for (let g = 0; g < 15; g++) { let cen; for (let k = 0; k < 300; k++) { cen = V(-8.4 + r2() * 16.8, 0, (k % 3 ? -9.0 : -12.0) + r2() * (k % 3 ? 6.0 : 3.5)); if (freeStart(cen) && spots.every(q => q.distanceTo(cen) > 1.5)) break; }
+  const n = 2 + Math.floor(r2() * 3), a0 = r2() * 6.28, gs = r2() * 10;
+  for (let i = 0; i < n; i++) { const a = a0 + i / n * Math.PI * 2 + (r2() - 0.5) * 0.4; const p = cen.clone().add(V(Math.sin(a) * 0.62, 0, Math.cos(a) * 0.62)); if (!okSpot(p, 0.5)) continue; addStat(p, 'group', { cen, gi: i, gn: n, gs }); } }
+// Sitzende (einzeln oder zu zweit)
+for (let k = 0; k < 7; k++) { let p; for (let j = 0; j < 300; j++) { p = V(-8.8 + r2() * 17.6, 0, -10.5 + r2() * 7.5); if (okSpot(p, 0.9)) break; } const c = addStat(p, 'sit', { face: r2() * 6.28, standT: k < 3 ? 0.4 + r2() * 1.2 : 2.5 + r2() * 5.0 }); if (r2() < 0.4) { const q = p.clone().add(V(0.6, 0, 0.1)); if (okSpot(q, 0.5)) addStat(q, 'sit', { face: c.face + 0.4, standT: c.standT + 0.5 + r2() }); } }
+// Hin-und-her-Laufende (nervös)
+for (let k = 0; k < 5; k++) { let p; for (let j = 0; j < 300; j++) { p = V(-8 + r2() * 16, 0, -10 + r2() * 6.5); if (okSpot(p, 1.0)) break; } const ang = r2() * 6.28; const q = p.clone().add(V(Math.sin(ang) * 1.5, 0, Math.cos(ang) * 1.5)); if (!freeStart(q)) continue; addStat(p, 'pace', { A: p, B: q, period: 4.2 + r2() * 2.5, pph: r2() }); }
+// Einzelne: Arme verschränkt, schauen sich um
+for (let k = 0; k < 8; k++) { let p; for (let j = 0; j < 300; j++) { p = V(-9 + r2() * 18, 0, -11 + r2() * 8.5); if (okSpot(p, 0.7)) break; } addStat(p, 'lone', { face: yawTo(p, V(0, 0, 0)) + (r2() - 0.5) * 1.2, crossed: r2() < 0.5 }); }
+
+// ---- Ansturm: Persönlichkeit, Ziel, Weg ----
+const DOORPT = V(0, 0, -0.35);
+for (const c of crowd) {
+  const u = r2(); c.pers = u < 0.28 ? 'sprint' : u < 0.72 ? 'normal' : 'hesitant';
+  const base = T.RUSH + (c.pers === 'sprint' ? r2() * 0.35 : c.pers === 'normal' ? 0.3 + r2() * 0.8 : 1.0 + r2() * 1.4);
+  c.t0 = c.kind === 'sit' ? Math.max(base, c.standT + 0.9) : base;
+  c.vmax = c.pers === 'sprint' ? 5.4 + r2() * 0.9 : c.pers === 'normal' ? 4.0 + r2() * 1.1 : 2.8 + r2() * 0.9;
+  c.est = c.t0 + c.home.distanceTo(DOORPT) / c.vmax;
+}
+const byArrival = [...crowd].sort((a, b) => a.est - b.est);
+const SLOTS = []; for (const lz of [0.75, 0.05, -0.65]) for (const lx of [-1.0, -0.33, 0.33, 1.0]) SLOTS.push([lx + (r2() - 0.5) * 0.08, lz + (r2() - 0.5) * 0.08]);
+// Ziele am Rand für alle anderen (Gedränge vor der Kante, Spur für Julian, Kalle, Rocco frei)
+const FRONT = []; for (let k = 0; k < 400 && FRONT.length < 48; k++) { const p = V(-6.5 + r2() * 13, 0, -0.55 - r2() * 3.6); if (Math.abs(p.x) < 1.25 && p.z > -1.1) continue; if (p.x > -1.8 && p.x < 1.2 && p.z > -2.5) continue; if (segDist(p, RUN_END, R1) < 0.75 || segDist(p, RUN_END, RUTH1) < 1.0) continue; if (freeSpot(p, 0.1) && p.distanceTo(K2) > 0.9 && FRONT.every(q => q.distanceTo(p) > 0.62)) FRONT.push(p); }
+FRONT.sort((a, b) => a.distanceTo(DOORPT) - b.distanceTo(DOORPT));
+let doorFree = T.RUSH + 1.2, fi = 0, pushers = 0;
+byArrival.forEach((c, rank) => {
+  const st = c.home; let pts, marks = [];
+  if (rank < 12) {   // steigen ein (wer zuerst da ist)
+    c.board = true; c.slot = SLOTS[rank]; const sw = slotW(c.slot[0], c.slot[1]);
+    const dx = THREE.MathUtils.clamp(st.x * 0.1, -0.45, 0.45);
+    pts = [st, V(st.x * 0.55 + dx * 0.45, 0, Math.min(st.z * 0.5 - 0.6, -2.0)), V(dx, 0, -0.75), V(dx, 0, DOOR_Z + 0.25), sw];
+    marks = [{ s: 0, v: 99 }];
+  } else if (pushers < 3 && c.pers !== 'hesitant') {   // kommen zu spät, drängeln an der Tür
+    pushers++; c.pusher = true; c.target = [V(-0.55, 0, -0.32), V(0.55, 0, -0.35), V(0.0, 0, -0.75)][pushers - 1];
+    pts = [st, st.clone().lerp(c.target, 0.55).add(V((r2() - 0.5) * 0.8, 0, 0)), c.target];
+  } else if (c.pers === 'hesitant' && r2() < 0.6) {   // zögern, bleiben auf halbem Weg stehen
+    let p; for (let j = 0; j < 200; j++) { p = st.clone().lerp(V(st.x * 0.6, 0, -1.5), 0.35 + r2() * 0.3).add(V((r2() - 0.5) * 1.2, 0, 0)); if (freeSpot(p, 0.1) && !(p.x > -1.9 && p.x < 1.3 && p.z > -2.6) && segDist(p, RUN_END, RUTH1) > 1.0 && spots.every(q => q === st || q.distanceTo(p) > 0.6)) break; }
+    c.target = p; spots.push(p); pts = [st, st.clone().lerp(p, 0.5).add(V((r2() - 0.5) * 0.4, 0, 0)), p];
+  } else { c.target = FRONT[fi++ % FRONT.length]; pts = [st, st.clone().lerp(c.target, 0.5).add(V((r2() - 0.5) * 0.9, 0, 0)), c.target]; }
+  // Weg darf Julians Spur nicht kreuzen, solange er läuft: Wegpunkte, die in die Spur fallen, zur Seite schieben
+  pts = pts.map((p, i) => { if (i === 0 || i === pts.length - 1 || c.board) return p; if (segDist(p, ME0, RUN_END) < 1.0) { const q = p.clone(); q.x += p.x > -1.4 ? 1.2 : -1.2; return q; } return p; });
+  c.path = makePath(pts);
+  let t0 = c.t0;
+  const mk = () => simulate(c.path, { tStart: t0, tEnd: 60, acc: c.pers === 'sprint' ? 5.6 : 4.2 + r2() * 0.8, vmax: c.vmax, dec: 4.4, ph0: c.seed, marks: c.board ? [{ s: c.path.L - 1.9, v: 1.3 }] : c.pers === 'hesitant' ? [{ s: c.path.L * 0.45, v: 0.7 }] : [] });
+  c.sim = mk();
+  if (c.board) { // Tür ist ein Nadelöhr: einer nach dem anderen
+    const doorS = c.path.L - 1.25; const tDoor = s => { for (let t = t0; t < 60; t += 1 / 60) if (c.sim(t).s >= s) return t; return 60; };
+    let td = tDoor(doorS); if (td < doorFree) { t0 += doorFree - td; c.sim = mk(); td = tDoor(doorS); } doorFree = td + 0.32;
+  }
+  c.arrive = c.sim.stopTime;
+  c.back = V((r2() - 0.5) * 0.5, 0, -0.6 - r2() * 0.7);
+  if (c.target) { const blocked = q => (q.x > -1.9 && q.x < 1.3 && q.z > -2.6) || segDist(q, RUN_END, RUTH1) < 1.1 || segDist(q, RUN_END, R1) < 0.8;
+    if (blocked(c.target.clone().add(c.back))) { const sx = c.target.x > -0.3 ? 1 : -1; c.back = V(sx * (0.9 + r2() * 0.5), 0, -0.2 - r2() * 0.3); }
+    if (c.pusher) { c.pushBack = V(c.target.x > 0 ? 1.9 : -1.9, 0, -0.75); c.back = V(Math.sign(c.pushBack.x) * 0.6, 0, -0.3); } }
+});
+window.BOARD_LAST = Math.max(...crowd.filter(c => c.board).map(c => c.arrive));
+
+const ego = makeEgoArms(camera, SKINS[1], '271');
+enableShadows(scene);
+scene.traverse(o => { if (o.isMesh && o.geometry && o.geometry.type === 'CircleGeometry' && o.material.isMeshBasicMaterial) o.castShadow = false; });
+
 // ================= BLICK-REGIE =================
-// Ziele: Funktionen t → Weltpunkt. Übergänge mit Smoothstep, Dauer ≥ Winkel/2.2 rad/s.
 const head = P => { P.root.updateMatrixWorld(true); return new THREE.Vector3().setFromMatrixPosition(P.head.matrixWorld); };
-const gondolaPt = (G, dy = -3.6) => t => { return G.root.position.clone().add(V(0, dy, 0)); };
-const fallPt = t => { G1.root.updateMatrixWorld(true); const p = new THREE.Vector3().setFromMatrixPosition(G1.cabin.matrixWorld).add(V(0, 1.2, 0)); if (t > T.SNAP + 1.1) p.y = Math.max(p.y, -5.5); return p; };
+const gondolaPt = (G, dy = -3.6) => t => G.root.position.clone().add(V(0, dy, 0));
+const fallPt = t => { G1.root.updateMatrixWorld(true); const p = new THREE.Vector3().setFromMatrixPosition(G1.cabin.matrixWorld).add(V(0, 1.2, 0)); p.y = Math.max(p.y, -9); return p; };
 const LOOK = [
-  [0, 0, () => V(-2.6, 0.75, -7.75), 0.0],                 // Hände
-  [1.25, 0.55, () => head(guards[6]), 0.0],                // Wächter vor mir
-  [3.45, 0.75, gondolaPt(G1), 0.35],                        // Gondel kommt aus dem Tunnel
-  [8.6, 0.7, () => V(0.6, -0.4, 1.6), 0.5],                  // Abgrund
-  [10.4, 0.65, () => head(ROCCO), 0.15],                   // Rocco grinst
-  [12.25, 0.6, gondolaPt(G1, -4.2), 0.3],                  // offene Tür
-  [T.TURN_MIRA, 1.5, () => M0.clone().add(V(0, 1.52, 0)), 0.05],              // Mira rechts
-  [T.GRAB - 0.25, 1.75, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0.0],
-  [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0.35],
-  [E1 - 0.35, 0.5, () => head(KALLE), 0.05],               // Kalle stoppt mich
-  [24.05, 0.6, gondolaPt(G1, -4.0), 0.12],                 // Gondel fährt ab
-  [T.SNAP + 0.05, 0.35, fallPt, 0.25],                     // fällt
-  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0.05],            // Rocco klatscht
-  [33.9, 1.95, gondolaPt(G2), 0.25],                        // Gondel 2 kommt
-  [T.RUTH_TURN, 1.6, () => head(RUTH), 0.12],              // Oma Ruth hinten
-  [T.BACK_TURN, 1.5, () => head(MIRA), 0.05],              // Mira in der Tür
+  [0, 0, () => V(1.8, 1.45, -4.6), 0.05],                  // Gong: Blick in die Menge
+  [0.2, 0.68, () => V(-5.6, 1.5, -6.4), 0.05],             // hektisch nach rechts
+  [0.95, 0.76, () => V(3.5, 1.7, -5.5), 0.05],             // nach links
+  [1.78, 0.58, () => V(-3.2, 1.4, -3.4), 0.05],            // rechts vorne
+  [2.45, 0.6, gondolaPt(G1), 0.18],                        // Gondel kommt aus dem Tunnel
+  [7.0, 0.5, () => V(0, 1.1, 0.6), 0.1],                   // Tür geht auf
+  [7.65, 0.5, () => V(0.8, -0.8, 2.6), 0.15],              // Blick in den Abgrund
+  [8.3, 0.55, () => head(ROCCO), 0.05],                    // Rocco
+  [9.15, 0.45, () => V(0.2, 1.2, -2.2), 0.25],             // alle rennen los
+  [T.TURN_MIRA, 1.0, () => M0.clone().add(V(0, 1.52, 0)), 0.03],
+  [T.GRAB - 0.25, 1.4, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0.0],
+  [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0.3],
+  [E1 - 0.35, 0.5, () => head(KALLE), 0.04],
+  [T.G1_DEP - 0.35, 0.6, gondolaPt(G1, -4.0), 0.1],
+  [T.SNAP + 0.05, 0.35, fallPt, 0.2],
+  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0.04],
+  [T.GONG2, 1.6, gondolaPt(G2), 0.2],
+  [T.RUTH_TURN, 1.6, () => head(RUTH), 0.08],
+  [T.BACK_TURN, 1.5, () => head(MIRA), 0.04],
 ];
-// hektische Seitenblicke
-const GL = [[0, 0, 0]]; { let t = 3.6; while (t < T.CARD) { const amp = (t > 22 && t < 24) || (t > 31.5 && t < 33.4) || (t > 44.2) || (t > 15.2 && t < 19.2) ? 0.04 : 0.17 + r2() * 0.2; GL.push([t, (GL.length % 2 ? 1 : -1) * amp * (0.5 + r2() * 0.5), (r2() - 0.55) * 0.08 * (amp > 0.1 ? 1 : 0)]); t += 0.6 + r2() * 0.35; } }
+const GL = [[0, 0, 0]]; { let t = 2.4; while (t < T.CARD) { const quiet = DL.some(d => d[2] !== 'ansage' && t > d[0] - 0.2 && t < d[1]); const amp = quiet ? 0.04 : 0.17 + r2() * 0.2; GL.push([t, (GL.length % 2 ? 1 : -1) * amp * (0.5 + r2() * 0.5), (r2() - 0.55) * 0.08 * (amp > 0.1 ? 1 : 0)]); t += 0.6 + r2() * 0.35; } }
 function glanceAt(t) { let i = 0; while (i < GL.length - 1 && GL[i + 1][0] <= t) i++; const a = GL[Math.max(0, i - 1)], b = GL[i]; const k = smooth((t - b[0]) / 0.22); return [lerp(a[1], b[1], k), lerp(a[2], b[2], k)]; }
 function lookAt(t, camPos) {
   let i = 0; while (i < LOOK.length - 1 && LOOK[i + 1][0] <= t) i++;
-  const ang = (L) => { const p = L[2](t); const dx = p.x - camPos.x, dz = p.z - camPos.z; return [Math.atan2(dx, dz), Math.atan2(p.y - camPos.y, Math.hypot(dx, dz)), L[3]]; };
-  const [y1, p1, h1] = ang(LOOK[i]);
-  if (i === 0) return [y1, p1, h1];
-  const [y0, p0, h0] = ang(LOOK[i - 1]);
-  const k = smooth((t - LOOK[i][0]) / LOOK[i][1]);
+  const ang = L => { const p = L[2](t); const dx = p.x - camPos.x, dz = p.z - camPos.z; return [Math.atan2(dx, dz), Math.atan2(p.y - camPos.y, Math.hypot(dx, dz)), L[3]]; };
+  const [y1, p1, h1] = ang(LOOK[i]); if (i === 0) return [y1, p1, h1];
+  const [y0, p0, h0] = ang(LOOK[i - 1]); const k = smooth((t - LOOK[i][0]) / LOOK[i][1]);
   return [lerpAng(y0, y1, k), lerp(p0, p1, k), lerp(h0, h1, k)];
 }
 
-// ================= LICHT AN DER KAMERA =================
+// ================= HILFEN FÜR KÖRPER =================
 camera.rotation.order = 'YXZ';
 const eyeLight = new THREE.PointLight(0xffe8d0, 2.6, 8, 2); eyeLight.position.set(0.3, 0.35, 0.2); camera.add(eyeLight);
 function setPerson(P, pos, yaw, st) { P.root.position.set(pos.x, groundY(pos), pos.z); P.root.rotation.set(0, yaw, 0); poseLoco(P, st); P.root.visible = true; }
-const talking = (who, t) => DL.some(d => d[2] === who && t > d[0] + 0.05 && t < d[1] - 0.12) ? Math.abs(Math.sin(t * 13)) * 0.9 : 0;
-const panicArms = (P, t, k, seed) => { for (const s of [-1, 1]) { P.arm[s].sh.rotation.x = lerp(P.arm[s].sh.rotation.x, -2.5 + 0.3 * Math.sin(t * 7 + seed + s), k); P.arm[s].sh.rotation.z = lerp(P.arm[s].sh.rotation.z, s * 0.35, k); P.arm[s].el.rotation.x = lerp(P.arm[s].el.rotation.x, -0.7, k); } };
+const talking = (who, t) => DL.some(d => d[2] === who && t > d[0] - 0.02 && t < d[1] - 0.08) ? Math.abs(Math.sin(t * 13)) * 0.9 : 0;
+const wpos = o => new THREE.Vector3().setFromMatrixPosition(o.matrixWorld);
+const fwdOf = y => V(Math.sin(y), 0, Math.cos(y)), rightOf = y => V(-Math.cos(y), 0, Math.sin(y));
+// Hände an den Kopf (Schock)
+function handsToHead(P, k, yaw) { if (k < 0.01) return; P.root.updateMatrixWorld(true); const h = wpos(P.head); for (const s of [-1, 1]) { const out = rightOf(yaw).multiplyScalar(-s); const sh = wpos(P.arm[s].sh); reachArm(P, s, sh.clone().add(V(0, -0.55, 0)).lerp(h.clone().addScaledVector(out, 0.12).add(V(0, 0.02, 0)).addScaledVector(fwdOf(yaw), 0.03), k), out.clone().add(V(0, -0.3, 0)).normalize()); } }
+// Hand vor den Mund
+function handToMouth(P, k, yaw) { if (k < 0.01) return; P.root.updateMatrixWorld(true); const h = wpos(P.head).addScaledVector(fwdOf(yaw), 0.13).add(V(0, -0.06, 0)); const sh = wpos(P.arm[-1].sh); reachArm(P, -1, sh.clone().add(V(0, -0.55, 0)).lerp(h, k), rightOf(yaw).add(V(0, -1, 0)).normalize()); }
+// mit dem Arm zeigen
+function point(P, k, yaw, tgt) { if (k < 0.01) return; P.root.updateMatrixWorld(true); const sh = wpos(P.arm[-1].sh); const d = tgt.clone().sub(sh).normalize(); reachArm(P, -1, sh.clone().add(V(0, -0.55, 0)).lerp(sh.clone().addScaledVector(d, 0.6), k), V(0, -1, 0)); }
+// nach etwas greifen (Tür)
+function reach(P, k, yaw, tgt, s = -1) { if (k < 0.01) return; P.root.updateMatrixWorld(true); const sh = wpos(P.arm[s].sh); const d = tgt.clone().sub(sh); if (d.length() > 0.58) d.setLength(0.58); reachArm(P, s, sh.clone().add(V(0, -0.55, 0)).lerp(sh.clone().add(d), k), V(0, -1, 0).addScaledVector(rightOf(yaw), -s * 0.6).normalize()); }
+// beim Reden gestikulieren
+function gesture(P, k, yaw, t, seed) { if (k < 0.01) return; P.root.updateMatrixWorld(true); const sp = wpos(P.spine); const f = fwdOf(yaw), r = rightOf(yaw); const s = Math.sin(t * 2.3 + seed) > 0 ? -1 : 1;
+  const tgt = sp.clone().add(V(0, 0.22 + 0.05 * Math.sin(t * 5.1 + seed), 0)).addScaledVector(f, 0.33 + 0.05 * Math.sin(t * 3.7)).addScaledVector(r, -s * (0.16 + 0.05 * Math.sin(t * 4.3 + seed))); const sh = wpos(P.arm[s].sh); reachArm(P, s, sh.clone().add(V(0, -0.55, 0)).lerp(tgt, k), V(0, -1, 0).addScaledVector(r, -s * 0.7).normalize()); }
+// Arme verschränken
+function crossArms(P, yaw) { P.root.updateMatrixWorld(true); const sp = wpos(P.spine); const f = fwdOf(yaw), r = rightOf(yaw); for (const s of [-1, 1]) { const tgt = sp.clone().add(V(0, 0.2 + s * 0.02, 0)).addScaledVector(f, 0.2).addScaledVector(r, s * 0.13); reachArm(P, s, tgt, V(0, -1, 0).addScaledVector(r, -s * 0.8).normalize()); } }
+// Sitzen (Knie angezogen, Arme um die Knie) – k = 1 sitzend
+function sitPose(P, k) { if (k < 0.001) return; P.pelvis.position.y = lerp(P.pelvis.position.y, 0.17, k); P.spine.rotation.x = lerp(P.spine.rotation.x, 0.32, k); P.head.rotation.x = lerp(P.head.rotation.x, -0.25, k);
+  for (const s of [-1, 1]) { const L = P.leg[s]; L.hip.rotation.x = lerp(L.hip.rotation.x, -1.35, k); L.hip.rotation.z = lerp(L.hip.rotation.z, s * 0.18, k); L.kn.rotation.x = lerp(L.kn.rotation.x, 2.05, k); L.ft.rotation.x = lerp(L.ft.rotation.x, -0.5, k);
+    const A = P.arm[s]; A.sh.rotation.x = lerp(A.sh.rotation.x, -0.75, k); A.sh.rotation.z = lerp(A.sh.rotation.z, s * 0.25, k); A.el.rotation.x = lerp(A.el.rotation.x, -1.0, k); } }
+// kleine Schritte im Gedränge (echte Schritte statt Rutschen)
+function jostle(c, t, t0, amp = 0.16) { const per = 1.3 + (c.seed % 1) * 0.8; const n = Math.floor(Math.max(0, t - t0) / per); const u = Math.max(0, t - t0) / per - n; const off = i => i < 0 ? V(0, 0, 0) : V(Math.sin(i * 7.1 + c.seed * 3) * amp, 0, Math.cos(i * 5.3 + c.seed) * amp * 0.7);
+  const A = off(n - 1), B = off(n); const k = smooth(u / 0.45); const v = (smooth((u + 0.02) / 0.45) - smooth((u - 0.02) / 0.45)) / (0.04 * per) * A.distanceTo(B); return { off: A.clone().lerp(B, k), v, ph: (n + k) * 2.4 }; }
 
 // ================= OVERLAY =================
 const popS = u => 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * u);
-const NAME = { ansage: null, mira: 'MIRA', kalle: 'KALLE', rocco: 'ROCCO', ruth: 'OMA RUTH' };
 function overlay(ctx, t) {
-  // Kicker
-  if (t < 2.4) { ctx.save(); ctx.globalAlpha = 1 - smooth((t - 2.0) / 0.4); ctx.font = '900 44px Anton'; ctx.textAlign = 'center'; ctx.lineJoin = 'round'; ctx.fillStyle = '#ffd93b'; ctx.strokeStyle = '#000'; ctx.lineWidth = 9; ctx.strokeText('SPIEL 1 · TEIL 1', W / 2, 250); ctx.fillText('SPIEL 1 · TEIL 1', W / 2, 250); ctx.restore(); }
-  // Anzeige oben: wie viele Gondeln? (niemand weiß es)
-  if (t > 5.6) {
-    const txt = t < T.SNAP + 0.3 ? 'GONDELN ÜBRIG:  ?' : 'GONDELN ÜBRIG:  ?';
-    const red = t > T.SNAP && t < T.SNAP + 2.5 ? Math.abs(Math.sin((t - T.SNAP) * 7)) : 0;
-    ctx.save(); ctx.globalAlpha = smooth((t - 5.6) / 0.3); ctx.font = '900 50px Montserrat'; const w = ctx.measureText(txt).width + 80; const x = (W - w) / 2, y = 190;
-    ctx.fillStyle = red > 0.5 ? 'rgba(225,30,40,0.94)' : 'rgba(255,255,255,0.93)'; ctx.strokeStyle = red > 0.5 ? '#ffd0d0' : '#2a2440'; ctx.lineWidth = 6;
+  if (t < 2.4) { ctx.save(); ctx.globalAlpha = smooth(t / 0.25) * (1 - smooth((t - 2.0) / 0.4)); ctx.font = '900 46px Anton'; ctx.textAlign = 'center'; ctx.lineJoin = 'round'; ctx.fillStyle = '#ffd93b'; ctx.strokeStyle = '#000'; ctx.lineWidth = 9; ctx.strokeText('SPIEL 1 · TEIL 1', W / 2, 250); ctx.fillText('SPIEL 1 · TEIL 1', W / 2, 250); ctx.restore(); }
+  if (t > 2.6) {
+    const txt = 'GONDELN ÜBRIG:  ?'; const red = t > T.SNAP && t < T.SNAP + 2.5 && Math.abs(Math.sin((t - T.SNAP) * 7)) > 0.5;
+    ctx.save(); ctx.globalAlpha = smooth((t - 2.6) / 0.3); ctx.font = '900 50px Montserrat'; const w = ctx.measureText(txt).width + 80; const x = (W - w) / 2, y = 190;
+    ctx.fillStyle = red ? 'rgba(225,30,40,0.94)' : 'rgba(255,255,255,0.93)'; ctx.strokeStyle = red ? '#ffd0d0' : '#2a2440'; ctx.lineWidth = 6;
     ctx.beginPath(); ctx.roundRect(x, y, w, 88, 44); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = red > 0.5 ? '#fff' : '#2a2440'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, W / 2, y + 47); ctx.restore();
+    ctx.fillStyle = red ? '#fff' : '#2a2440'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, W / 2, y + 47); ctx.restore();
   }
-  // Untertitel (ruhiger Pop)
-  for (const [a, b, who, s1, s2] of DL) if (t >= a && t < b) {
-    const u = t - a; const sc = popS(u); const al = Math.min(1, u / 0.07) * (1 - smooth((t - b + 0.08) / 0.08));
-    ctx.save(); ctx.globalAlpha = al; ctx.translate(W / 2, 1390); ctx.scale(sc, sc); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-    ctx.font = '900 76px Montserrat';
-    let w1 = ctx.measureText(s1).width, w2 = ctx.measureText(s2).width; const two = w1 + w2 + 20 > 940;
-    if (two && Math.max(w1, w2) > 960) { const f = 960 / Math.max(w1, w2); ctx.scale(f, f); }
-    const lines = two ? [[s1, '#ffffff', -50], [s2, '#ffc61a', 50]] : [[s1 + ' ' + s2, null, 0]];
-    ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 14;
-    for (const [s, c, dy] of lines) {
-      if (c) { ctx.lineWidth = 15; ctx.strokeStyle = '#000'; ctx.strokeText(s, 0, dy); ctx.shadowBlur = 0; ctx.fillStyle = c; ctx.fillText(s, 0, dy); ctx.shadowBlur = 14; }
-      else { const wa = ctx.measureText(s1 + ' ').width, wb = ctx.measureText(s2).width; let x = -(wa + wb) / 2; for (const [ss, cc] of [[s1 + ' ', '#ffffff'], [s2, '#ffc61a']]) { const ww = ctx.measureText(ss).width; ctx.lineWidth = 15; ctx.strokeStyle = '#000'; ctx.strokeText(ss, x + ww / 2, 0); ctx.shadowBlur = 0; ctx.fillStyle = cc; ctx.fillText(ss, x + ww / 2, 0); ctx.shadowBlur = 14; x += ww; } }
-    }
-    // Sprecher-Label klein darüber
-    if (who === 'ansage') { ctx.shadowBlur = 0; ctx.font = '800 30px Montserrat'; ctx.fillStyle = 'rgba(255,217,59,0.95)'; ctx.fillText('🔔  DURCHSAGE', 0, two ? -125 : -78); }
+  for (const [a, b, who, txt] of CAPS) if (t >= a && t < b) {
+    const u = t - a; const sc = popS(u); const al = Math.min(1, u / 0.07) * (1 - smooth((t - b + 0.06) / 0.06));
+    ctx.save(); ctx.globalAlpha = al; ctx.translate(W / 2, 1390); ctx.scale(sc, sc); ctx.rotate(1.0 * Math.exp(-11 * u) * Math.sin(19 * u) * Math.PI / 180);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.font = '900 92px Montserrat';
+    const parts = txt.split(/(\*[^*]+\*)/).filter(Boolean).map(p => p.startsWith('*') ? [p.slice(1, -1), '#ffc61a'] : [p, '#ffffff']);
+    const tw = parts.reduce((s, [p]) => s + ctx.measureText(p).width, 0); if (tw > 960) { const f = 960 / tw; ctx.scale(f, f); }
+    let x = -tw / 2;
+    for (const [p, c] of parts) { ctx.lineWidth = 17; ctx.strokeStyle = '#000'; ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 14; ctx.strokeText(p, x, 0); ctx.shadowBlur = 0; ctx.fillStyle = c; ctx.fillText(p, x, 0); x += ctx.measureText(p).width; }
+    if (who === 'ansage') { ctx.textAlign = 'center'; ctx.font = '800 32px Montserrat'; ctx.fillStyle = 'rgba(255,217,59,0.95)'; ctx.strokeStyle = '#000'; ctx.lineWidth = 7; ctx.strokeText('DURCHSAGE', 0, -88); ctx.fillText('DURCHSAGE', 0, -88); }
     ctx.restore();
   }
 }
@@ -339,154 +375,156 @@ function endCard(ctx, t) {
   ctx.restore();
 }
 
+
 // ================= FRAME =================
-export function applyFrame(t, pre = false) {
+export function applyFrame(t) {
   const tc = Math.min(t, T.CARD);
   placeGondola(G1, tc, 1); placeGondola(G2, tc, 2);
-  if (tc > T.SNAP) cableWhip(0.9 * Math.exp(-(tc - T.SNAP) * 1.1), tc, G1.root.position.z); else if (t > 0 && window.__whip) { cableWhip(0, 0, 0); }
+  if (tc > T.SNAP) cableWhip(0.9 * Math.exp(-(tc - T.SNAP) * 1.1), tc, DOCK.z + depS(T.SNAP)); else if (window.__whip) cableWhip(0, 0, 0);
   window.__whip = tc > T.SNAP;
+  const G1pos = G1.root.position.clone().setY(0), G2pos = G2.root.position.clone().setY(0), PIT = V(0, 0, 6);
 
-  // Wächter am Rand + der vor mir
-  GUARD_POS.forEach(([x, z], k) => { const p = V(x, 0, z); setPerson(guards[k], p, yawTo(p, V(0, 0, -4)), { v: 0, t: tc, seed: k * 3, look: noise(tc, 0.35, k) * 0.5 }); });
-  { const s = guardSim(tc); const p = guardPath.at(s.s); let y = s.moving ? guardSim.yaw(tc) : yawTo(p, ME0); if (tc < 3.05) y = yawTo(p, ME0); setPerson(guards[6], p, y, { v: s.v, a: s.a, ph: s.ph, t: tc, seed: 5, nod: tc < 3.0 ? 0.12 : 0, look: tc < 3.0 ? -0.08 : 0 }); }
+  // Wachen: stehen still, Kopf dreht sich langsam, Gewicht verlagert sich
+  GUARD_POS.forEach(([x, z], k) => { const p = V(x, 0, z); setPerson(guards[k], p, yawTo(p, V(x * 0.3, 0, -5)), { v: 0, t: tc + k, seed: k * 3, look: noise(tc, 0.3, k) * 0.45 }); });
 
   // --- Ich ---
   const me = meState(tc);
   const camPos0 = V(me.pos.x, 1.62, me.pos.z);
   const [ly, lp, hect] = lookAt(tc, camPos0);
   const [gy, gp] = glanceAt(tc);
-  const runK = tc > T.GO && tc < E1 ? 1 : 0;
   let yaw = ly + gy * hect / 0.3 * 0.6 + noise(tc, 0.7, 2) * 0.012;
-  let pitch = lp + gp * hect + noise(tc, 1.1, 8) * 0.01;
-  
-  pitch = THREE.MathUtils.clamp(pitch, -1.05, 0.6);
-  // Erschrecken beim Ruck und beim Absturz: Kamera zuckt zurück
-  const jolt = (tc > T.LURCH ? 0.05 * Math.exp(-(tc - T.LURCH) * 5) * Math.sin((tc - T.LURCH) * 30) : 0) + (tc > T.SNAP ? 0.07 * Math.exp(-(tc - T.SNAP) * 4) * Math.sin((tc - T.SNAP) * 26) : 0);
+  let pitch = THREE.MathUtils.clamp(lp + gp * hect + noise(tc, 1.1, 8) * 0.01, -1.05, 0.6);
+  const jolt = (tc > T.LURCH ? 0.05 * Math.exp(-(tc - T.LURCH) * 5) * Math.sin((tc - T.LURCH) * 30) : 0) + (tc > T.SNAP ? 0.07 * Math.exp(-(tc - T.SNAP) * 4) * Math.sin((tc - T.SNAP) * 26) : 0) + (tc > T.IMPACT ? 0.025 * Math.exp(-(tc - T.IMPACT) * 6) * Math.sin((tc - T.IMPACT) * 40) : 0);
   const bob = egoBob(me.v, me.ph, me.a, tc);
-  const right = V(-Math.cos(yaw), 0, Math.sin(yaw));
-  const fwd = V(Math.sin(yaw), 0, Math.cos(yaw));
-  const recoil = tc > T.SNAP ? -0.12 * smooth((tc - T.SNAP) / 0.35) * (1 - smooth((tc - T.SNAP - 2.2) / 1.2)) : 0;
-  const camPos = camPos0.clone().add(V(0, bob.up, 0)).addScaledVector(right, bob.side).addScaledVector(fwd, recoil);
+  // beim Umschauen am Anfang kleine Tritte auf der Stelle
+  const shuffle = tc < 2.6 ? 0.008 * Math.abs(Math.sin(tc * 5.5)) : 0;
+  const right = rightOf(yaw);
+  const camPos = camPos0.clone().add(V(0, bob.up - shuffle, 0)).addScaledVector(right, bob.side);
   camera.position.copy(camPos);
   camera.rotation.set(pitch - bob.pitch + jolt, yaw + Math.PI, bob.roll + jolt * 0.4);
   camera.fov = 72 + bob.fovAdd; camera.updateProjectionMatrix(); camera.updateMatrixWorld(true);
 
-  // Julian (Spiegelbild): steht genau, wo ich stehe
-  setPerson(JULIAN, me.pos, yaw, { v: 0, t: tc, seed: 4, nod: -0.4 * (tc < 1.4 ? 1 : 0) });
-  for (const s of [-1, 1]) { JULIAN.arm[s].sh.rotation.x = tc < 2.8 ? -0.9 : JULIAN.arm[s].sh.rotation.x; JULIAN.arm[s].el.rotation.x = tc < 2.8 ? -1.3 : JULIAN.arm[s].el.rotation.x; }
-
   // --- Mira ---
-  const ms = miraState(tc);
-  let myaw, mlook = 0;
-  if (ms.phase === 'idle') { myaw = tc < T.TURN_MIRA ? yawTo(M0, V(0.3, 0, 1.6)) + noise(tc, 0.6, 1) * 0.3 : lerpAng(yawTo(M0, V(0.3, 0, 1.6)), yawTo(M0, camPos), smooth((tc - T.TURN_MIRA - 0.3) / 0.7)); mlook = tc < T.TURN_MIRA ? noise(tc, 1.8, 3) * 0.5 : 0; }
-  else if (ms.phase === 'step') { myaw = lerpAng(yawTo(M0, camPos), Math.atan2(dir0.x, dir0.z), smooth((tc - T.GRAB) / 0.5)); }
-  else if (ms.phase === 'run') { myaw = ms.yaw; mlook = 0.5 + noise(tc, 1.6, 2) * 0.2; if (tc > E1 - 0.3) { myaw = lerpAng(ms.yaw, yawTo(ms.pos, G1.root.position), smooth((tc - E1 + 0.3) / 0.6)); mlook = 0.4 * (1 - smooth((tc - E1) / 0.5)); } }
-  else if (ms.phase === 'stand') { myaw = yawTo(ms.pos, tc < T.SNAP + 2.5 ? G1.root.position.clone().setY(0) : tc < T.ROCCO_TURN + 2.5 ? ROCCO.root.position : G2.root.position); if (tc > 33.0 && tc < 36) myaw = lerpAng(myaw, yawTo(ms.pos, camPos), 0.7 * (1 - smooth((tc - 35.2) / 0.8))); mlook = noise(tc, 1.2, 5) * 0.25; }
-  else { myaw = ms.v > 0.25 ? ms.yaw : lerpAng(mSim2.yaw(tc), yawTo(ms.pos, camPos), smooth((tc - mSim2.stopTime + 0.25) / 0.6)); }
+  const ms = miraState(tc); let myaw, mlook = 0;
+  if (ms.phase === 'idle') { const toG = yawTo(M0, tc < 6.8 ? G1pos : V(0.3, 0, 1.6)); myaw = tc < T.TURN_MIRA ? lerpAng(yawTo(M0, V(-6, 0, -9)), toG, smooth((tc - 1.2) / 0.8)) + noise(tc, 0.7, 1) * 0.2 : lerpAng(toG, yawTo(M0, camPos), smooth((tc - T.TURN_MIRA + 0.1) / 0.5)); mlook = tc < T.TURN_MIRA ? noise(tc, 1.8, 3) * 0.5 : 0; }
+  else if (ms.phase === 'step') myaw = lerpAng(yawTo(M0, camPos), Math.atan2(dir0.x, dir0.z), smooth((tc - T.GRAB) / 0.5));
+  else if (ms.phase === 'run') { myaw = ms.yaw; mlook = 0.5 + noise(tc, 1.6, 2) * 0.2; if (tc > E1 - 0.3) { myaw = lerpAng(ms.yaw, yawTo(ms.pos, G1pos), smooth((tc - E1 + 0.3) / 0.6)); mlook = 0.4 * (1 - smooth((tc - E1) / 0.5)); } }
+  else if (ms.phase === 'stand') { myaw = yawTo(ms.pos, tc < T.SNAP + 2.6 ? (tc > T.SNAP ? PIT : G1pos) : tc < T.GONG2 ? ROCCO.root.position : G2pos); mlook = noise(tc, 1.2, 5) * 0.25; }
+  else myaw = ms.v > 0.25 ? ms.yaw : lerpAng(mSim2.yaw(tc), yawTo(ms.pos, camPos), smooth((tc - mSim2.stopTime + 0.25) / 0.6));
   setPerson(MIRA, ms.pos, myaw, { v: ms.v, a: ms.a, ph: ms.ph, t: tc, seed: 1, brow: 0.95, look: mlook, mouth: talking('mira', tc) });
-  // Hand halten: ihre rechte Hand in meiner linken (Griff → bis nach dem Absturz)
-  const HOLD0 = T.GRAB + 0.25, HOLD1 = 33.0;
-  const grabK = smooth((tc - HOLD0) / 0.35) * (1 - smooth((tc - HOLD1) / 0.35));
+  if (ms.phase === 'stand') { handToMouth(MIRA, pulse(tc, T.SNAP + 0.25, T.SNAP + 2.4, 0.3, 0.5), myaw); }
+  const HOLD0 = T.GRAB + 0.25, HOLD1 = T.SNAP + 0.1;
+  const grabK = smooth((tc - HOLD0) / 0.35) * (1 - smooth((tc - HOLD1) / 0.3));
   const w = smooth(me.v / 0.8), rr = smooth((me.v - 1.6) / 3.2);
   if (grabK > 0.01) {
     MIRA.root.updateMatrixWorld(true);
-    const sR = new THREE.Vector3().setFromMatrixPosition(MIRA.arm[-1].sh.matrixWorld);
-    const myShW = camera.localToWorld(V(-0.22, -0.32, 0.05));
+    const sR = wpos(MIRA.arm[-1].sh); const myShW = camera.localToWorld(V(-0.22, -0.32, 0.05));
     const meet = sR.clone().lerp(myShW, 0.46).add(V(0, -0.16, 0));
-    const herRight = V(-Math.cos(myaw), 0, Math.sin(myaw));
-    reachArm(MIRA, -1, sR.clone().add(V(0, -0.55, 0)).lerp(meet.clone().add(V(0, 0.02, 0)), grabK), V(0, -1, 0).addScaledVector(herRight, 0.6).normalize());
-    const meetC = camera.worldToLocal(meet.clone());
-    meetC.z = Math.min(meetC.z, -0.3); meetC.y = Math.max(meetC.y, -0.62);
+    reachArm(MIRA, -1, sR.clone().add(V(0, -0.55, 0)).lerp(meet.clone().add(V(0, 0.02, 0)), grabK), V(0, -1, 0).addScaledVector(rightOf(myaw), 0.6).normalize());
+    const meetC = camera.worldToLocal(meet.clone()); meetC.z = Math.min(meetC.z, -0.3); meetC.y = Math.max(meetC.y, -0.62);
     egoArm(ego[-1], true, V(-0.22, -0.32, 0.05), V(-0.25, -0.75, -0.3).lerp(meetC, grabK), V(-0.5, -1, 0.1).normalize(), 0.75, -0.4);
-  } else if (tc < 2.9) { // Anfang: Hände hochnehmen und ansehen
-    const up = smooth(tc / 0.4) * (1 - smooth((tc - 2.35) / 0.5));
-    for (const s of [-1, 1]) egoArm(ego[s], up > 0.02, V(s * 0.22, -0.32, 0.05), V(s * 0.24, -0.95, -0.2).lerp(V(s * 0.13, -0.13 + 0.01 * Math.sin(tc * 2 + s), -0.5), up), V(s * 0.6, -1, 0.2).normalize(), 0.35 + 0.15 * Math.sin(tc * 1.3 + s), s * 0.9);
-  } else if (ms.phase === 'door' && tc > mSim2.stopTime + 0.2) { // Mira streckt mir die Hand hin, ich greife zu
-    const k2 = smooth((tc - mSim2.stopTime - 0.2) / 0.5);
-    MIRA.root.updateMatrixWorld(true); reachArm(MIRA, -1, new THREE.Vector3().setFromMatrixPosition(MIRA.arm[-1].sh.matrixWorld).add(V(0, -0.55, 0)).lerp(camera.localToWorld(V(-0.05, -0.28, -0.75)), k2), V(0, -1, 0));
-    const kk = smooth((tc - 44.9) / 0.5); egoArm(ego[-1], kk > 0.02, V(-0.22, -0.32, 0.05), V(-0.25, -0.9, -0.25).lerp(V(-0.08, -0.3, -0.58), kk), V(-0.5, -1, 0.1).normalize(), 0.5, -0.2);
+  } else if (ms.phase === 'door' && tc > mSim2.stopTime + 0.2) {
+    const k2 = smooth((tc - mSim2.stopTime - 0.2) / 0.5); MIRA.root.updateMatrixWorld(true);
+    reachArm(MIRA, -1, wpos(MIRA.arm[-1].sh).add(V(0, -0.55, 0)).lerp(camera.localToWorld(V(-0.05, -0.28, -0.75)), k2), V(0, -1, 0));
+    const kk = smooth((tc - (VO.mira2 + 0.9)) / 0.5); egoArm(ego[-1], kk > 0.02, V(-0.22, -0.32, 0.05), V(-0.25, -0.9, -0.25).lerp(V(-0.08, -0.3, -0.58), kk), V(-0.5, -1, 0.1).normalize(), 0.5, -0.2);
   } else if (w > 0.05) { const sw = Math.sin(me.ph); egoArm(ego[-1], true, V(-0.22, -0.32, 0.05), V(-0.2 - 0.04 * rr, -0.5 + 0.1 * rr * Math.max(0, sw) - (1 - w) * 0.3, -0.3 - 0.2 * sw * (0.4 + rr)), V(0, -1, 0), 0.85, 0); }
   else egoArm(ego[-1], false);
-  if (tc >= 2.9 || grabK > 0.01) { if (w > 0.05) { const sw = Math.sin(me.ph + Math.PI); egoArm(ego[1], true, V(0.22, -0.32, 0.05), V(0.2 + 0.04 * rr, -0.5 + 0.1 * rr * Math.max(0, sw) - (1 - w) * 0.3, -0.3 - 0.2 * sw * (0.4 + rr)), V(0, -1, 0), 0.85, 0); } else egoArm(ego[1], false); }
+  if (w > 0.05) { const sw = Math.sin(me.ph + Math.PI); egoArm(ego[1], true, V(0.22, -0.32, 0.05), V(0.2 + 0.04 * rr, -0.5 + 0.1 * rr * Math.max(0, sw) - (1 - w) * 0.3, -0.3 - 0.2 * sw * (0.4 + rr)), V(0, -1, 0), 0.85, 0); } else egoArm(ego[1], false);
 
-  // --- Kalle: läuft zur Tür, dreht sich zu mir, hält den Arm vor mich, tritt zur Seite ---
+  // --- Kalle ---
   { let p, y, st = { v: 0, a: 0, ph: 0 };
-    if (tc < T.KALLE_ASIDE) { const s = kSim(tc); p = kPath.at(s.s); st = s; y = s.moving ? kSim.yaw(tc) : yawTo(p, G1.root.position); if (tc < T.BOARD0 + 0.6) y = yawTo(p, V(0.5, 0, 1.6)) + noise(tc, 0.5, 7) * 0.3; if (tc > E1 - 0.9) y = lerpAng(y, yawTo(p, camPos), smooth((tc - E1 + 0.9) / 0.6)); }
-    else { const ss = stepState(K1, K2, T.KALLE_ASIDE, 1.0, tc); p = ss.pos; st = ss; y = ss.moving ? yawTo(K1, K2) : yawTo(p, tc < T.SNAP + 3 ? G1.root.position : tc < 37 ? ROCCO.root.position : G2.root.position); if (tc > T.KALLE_ASIDE + 1.0 && tc < T.KALLE_ASIDE + 2.0) y = lerpAng(yawTo(K1, K2), y, smooth((tc - T.KALLE_ASIDE - 0.8) / 0.6)); }
-    setPerson(KALLE, p, y, { ...st, t: tc, seed: 3, brow: 0.8, mouth: talking('kalle', tc), look: tc > 24.9 && tc < T.SNAP ? 0.2 : 0 });
+    if (tc < T.KALLE_ASIDE) { const s = kSim(tc); p = kPath.at(s.s); st = s; y = s.moving ? kSim.yaw(tc) : yawTo(p, G1pos); if (tc < T.RUSH + 0.7) y = lerpAng(yawTo(p, V(-4, 0, -7)), yawTo(p, G1pos), smooth((tc - 2.2) / 0.8)); if (tc > E1 - 0.9) y = lerpAng(y, yawTo(p, camPos), smooth((tc - E1 + 0.9) / 0.6)); }
+    else { const ss = stepState(K1, K2, T.KALLE_ASIDE, 1.0, tc); p = ss.pos; st = ss; y = ss.moving ? yawTo(K1, K2) : yawTo(p, tc < T.SNAP + 3 ? (tc > T.SNAP ? PIT : G1pos) : tc < T.GONG2 ? ROCCO.root.position : G2pos); if (tc > T.KALLE_ASIDE + 1.0 && tc < T.KALLE_ASIDE + 1.8) y = lerpAng(yawTo(K1, K2), y, smooth((tc - T.KALLE_ASIDE - 0.8) / 0.6)); }
+    setPerson(KALLE, p, y, { ...st, t: tc, seed: 3, brow: 0.8, mouth: talking('kalle', tc) });
     const armK = smooth((tc - (E1 - 0.6)) / 0.4) * (1 - smooth((tc - T.KALLE_ASIDE - 0.05) / 0.4));
-    if (armK > 0.01) { KALLE.root.updateMatrixWorld(true); const sh = new THREE.Vector3().setFromMatrixPosition(KALLE.arm[1].sh.matrixWorld); reachArm(KALLE, 1, sh.clone().add(V(0, -0.6, 0)).lerp(camera.localToWorld(V(0.05, -0.38, -0.62)), armK * 0.85), V(0, -1, 0)); }
-    if (tc > T.SNAP && tc < T.SNAP + 2.5) panicArms(KALLE, tc, 0.0, 3);
+    if (armK > 0.01) { KALLE.root.updateMatrixWorld(true); const sh = wpos(KALLE.arm[1].sh); reachArm(KALLE, 1, sh.clone().add(V(0, -0.6, 0)).lerp(camera.localToWorld(V(0.05, -0.38, -0.62)), armK * 0.85), V(0, -1, 0).addScaledVector(rightOf(y), -0.6).normalize()); }
+    handsToHead(KALLE, pulse(tc, T.SNAP + 0.2, T.SNAP + 2.3, 0.3, 0.6), y);
   }
-
-  // --- Rocco + Bulle ---
+  // --- Rocco ---
   { let p, y, st;
-    if (tc < 36.9) { const s = rSim(tc); p = rPath.at(s.s); st = s; y = s.moving ? rSim.yaw(tc) : yawTo(p, tc < 23 ? G1.root.position : tc < T.ROCCO_TURN - 0.2 ? G1.root.position : camPos); if (tc < 16.2) y = lerpAng(yawTo(p, V(0, 0, 1.5)), yawTo(p, camPos), tc > 10.1 && tc < 13.2 ? smooth((tc - 10.1) / 0.5) * (1 - smooth((tc - 12.7) / 0.5)) : 0); if (tc > T.ROCCO_TURN - 0.4 && tc < 36.9) y = lerpAng(yawTo(p, G1.root.position), yawTo(p, camPos), smooth((tc - T.ROCCO_TURN + 0.4) / 0.5)); }
-    else if (tc < T.G2_OPEN + 0.45) { const s = r2Sim(tc); p = r2Path.at(s.s); st = s; y = s.moving ? r2Sim.yaw(tc) : yawTo(p, G2.root.position.clone().setY(0)); }
+    if (tc < T.RB_GO) { const s = rSim(tc); p = rPath.at(s.s); st = s; y = s.moving ? rSim.yaw(tc) : yawTo(p, G1pos);
+      if (tc < 11.0) y = lerpAng(yawTo(p, G1pos), yawTo(p, camPos), pulse(tc, 8.2, 10.3, 0.5, 0.5));
+      if (tc > T.SNAP && tc < T.ROCCO_TURN - 0.4) y = yawTo(p, PIT);
+      if (tc >= T.ROCCO_TURN - 0.4) y = lerpAng(yawTo(p, PIT), yawTo(p, camPos), smooth((tc - T.ROCCO_TURN + 0.4) / 0.5)); }
+    else if (tc < T.G2_OPEN + 0.4) { const s = r2Sim(tc); p = r2Path.at(s.s); st = s; y = s.moving ? r2Sim.yaw(tc) : yawTo(p, G2pos); }
     else { const s = r3Sim(tc); p = r3Path.at(s.s); st = s; y = s.moving ? r3Sim.yaw(tc) : lerpAng(r3Sim.yaw(tc), yawTo(p, camPos), smooth((tc - r3Sim.stopTime) / 0.6)); }
-    const grin = (tc > 10.5 && tc < 12.8) || (tc > T.ROCCO_TURN && tc < 34.2) || tc > 42.5;
-    setPerson(ROCCO, p, y, { ...st, t: tc, seed: 8, brow: grin ? 0.1 : 0.4, mouth: talking('rocco', tc) + (grin ? 0.35 : 0), eyeX: 0 });
-    // Klatschen
-    const clapK = smooth((tc - T.ROCCO_TURN + 0.1) / 0.3) * (1 - smooth((tc - 33.9) / 0.3));
-    if (clapK > 0.01) { ROCCO.root.updateMatrixWorld(true); const c = new THREE.Vector3().setFromMatrixPosition(ROCCO.spine.matrixWorld).add(V(0, 0.1, 0)).addScaledVector(V(Math.sin(y), 0, Math.cos(y)), 0.4); const gap = 0.06 + 0.12 * Math.abs(Math.sin(tc * 6.5)); const rgt = V(-Math.cos(y), 0, Math.sin(y)); for (const s of [-1, 1]) { const sh = new THREE.Vector3().setFromMatrixPosition(ROCCO.arm[s].sh.matrixWorld); reachArm(ROCCO, s, sh.clone().add(V(0, -0.6, 0)).lerp(c.clone().addScaledVector(rgt, -s * gap), clapK), V(0, -1, 0).addScaledVector(rgt, -s * 0.8).normalize()); } }
-    if (tc > 10.7 && tc < 12.8) { const k = smooth((tc - 10.8) / 0.3) * (1 - smooth((tc - 12.4) / 0.3)); ROCCO.root.updateMatrixWorld(true); const c = new THREE.Vector3().setFromMatrixPosition(ROCCO.spine.matrixWorld).add(V(0, 0.3, 0)).addScaledVector(V(Math.sin(y), 0, Math.cos(y)), 0.3); for (const s of [-1, 1]) { const sh = new THREE.Vector3().setFromMatrixPosition(ROCCO.arm[s].sh.matrixWorld); reachArm(ROCCO, s, sh.clone().add(V(0, -0.6, 0)).lerp(c, k), V(0, -1, 0)); } } // Fingerknacken
+    const grin = (tc > 8.4 && tc < 10.2) || (tc > T.ROCCO_TURN && tc < 27) || tc > 33;
+    setPerson(ROCCO, p, y, { ...st, t: tc, seed: 8, brow: grin ? 0.1 : 0.4, mouth: talking('rocco', tc) + (grin ? 0.35 : 0) });
+    ROCCO.root.updateMatrixWorld(true); const f = fwdOf(y), r = rightOf(y);
+    // Fingerknacken: Hände vor der Brust ineinander
+    const kn = pulse(tc, 8.45, 9.9, 0.3, 0.3); if (kn > 0.01) { const c = wpos(ROCCO.spine).add(V(0, 0.2, 0)).addScaledVector(f, 0.3); for (const s of [-1, 1]) reachArm(ROCCO, s, wpos(ROCCO.arm[s].sh).add(V(0, -0.6, 0)).lerp(c.clone().addScaledVector(r, -s * 0.03), kn), V(0, -1, 0).addScaledVector(r, -s).normalize()); }
+    // langsames, höhnisches Klatschen
+    const cl = pulse(tc, T.ROCCO_TURN + 0.2, VO.rocco + 2.7, 0.35, 0.35); if (cl > 0.01) { const gap = 0.05 + 0.11 * Math.pow(Math.abs(Math.sin((tc - T.ROCCO_TURN) * 3.4)), 0.7); const c = wpos(ROCCO.spine).add(V(0, 0.24, 0)).addScaledVector(f, 0.4); for (const s of [-1, 1]) reachArm(ROCCO, s, wpos(ROCCO.arm[s].sh).add(V(0, -0.6, 0)).lerp(c.clone().addScaledVector(r, -s * gap), cl), V(0, -0.6, 0).addScaledVector(r, -s).normalize()); }
   }
+  // --- Bulle ---
   { let p, y, st;
-    if (tc < 37.2) { const s = bSim(tc); p = bPath.at(s.s); st = s; y = s.moving ? bSim.yaw(tc) : yawTo(p, tc < T.SNAP + 2 ? G1.root.position : camPos); if (tc < 16.5) y = yawTo(p, V(0, 0, 1.5)) + noise(tc, 0.4, 3) * 0.2; }
-    else if (tc < T.G2_OPEN + 0.85) { const s = b2Sim(tc); p = b2Path.at(s.s); st = s; y = s.moving ? b2Sim.yaw(tc) : yawTo(p, G2.root.position.clone().setY(0)); }
+    if (tc < T.RB_GO + 0.25) { const s = bSim(tc); p = bPath.at(s.s); st = s; y = s.moving ? bSim.yaw(tc) : yawTo(p, tc > T.SNAP ? (tc > T.ROCCO_TURN ? camPos : PIT) : G1pos); if (tc < 11.3) y = yawTo(p, G1pos) + noise(tc, 0.4, 3) * 0.2; }
+    else if (tc < T.G2_OPEN + 0.8) { const s = b2Sim(tc); p = b2Path.at(s.s); st = s; y = s.moving ? b2Sim.yaw(tc) : yawTo(p, G2pos); }
     else { const s = b3Sim(tc); p = b3Path.at(s.s); st = s; y = s.moving ? b3Sim.yaw(tc) : lerpAng(b3Sim.yaw(tc), yawTo(p, camPos), smooth((tc - b3Sim.stopTime) / 0.6)); }
-    setPerson(BULLE, p, y, { ...st, t: tc, seed: 9, brow: 0.2, look: 0 }); }
-
+    setPerson(BULLE, p, y, { ...st, t: tc, seed: 9, brow: 0.2 });
+    if (tc > T.RB_GO + 0.25 && tc < T.G2_OPEN + 1.0) crossArms(BULLE, y); }
   // --- Oma Ruth ---
-  { const s = ruthSim(tc); const p = ruthPath.at(s.s); let y = s.moving ? ruthSim.yaw(tc) : yawTo(p, tc < 39 ? G1.root.position.clone().setY(0) : camPos);
-    setPerson(RUTH, p, y, { v: s.v * 1.5, a: 0, ph: s.ph, t: tc, seed: 11, brow: 1, lean: 0.22, mouth: talking('ruth', tc), look: 0 });
-    if (tc > 40.9) { const k = smooth((tc - 40.9) / 0.4); RUTH.root.updateMatrixWorld(true); const sh = new THREE.Vector3().setFromMatrixPosition(RUTH.arm[1].sh.matrixWorld); reachArm(RUTH, 1, sh.clone().add(V(0, -0.55, 0)).lerp(sh.clone().add(V(0, 0.1, 0)).addScaledVector(V(Math.sin(y), 0, Math.cos(y)), 0.5), k), V(0, -1, 0)); } }
+  { const s = ruthSim(tc); const p = ruthPath.at(s.s); const y = s.moving ? ruthSim.yaw(tc) : yawTo(p, tc < T.RUTH_GO ? G1pos : camPos);
+    setPerson(RUTH, p, y, { v: s.v * 1.5, a: 0, ph: s.ph, t: tc, seed: 11, brow: 1, lean: 0.22, mouth: talking('ruth', tc) });
+    if (tc < T.RUTH_GO) handToMouth(RUTH, pulse(tc, T.SNAP + 0.3, T.SNAP + 3.5, 0.3, 0.6), y);
+    reach(RUTH, smooth((tc - VO.ruth) / 0.4), y, camPos.clone().setY(1.3), 1); }
 
-  // --- Menge ---
+  // --- Statisten ---
   for (const c of crowd) {
-    const s = c.sim(tc); let p, y;
-    if (c.board && tc >= T.G1_DEP) { // in der Kabine
-      if (c.P.root.parent !== G1.cabin) G1.cabin.add(c.P.root);
-      const ly = Math.PI + (c.seed - 5) * 0.12;
-      c.P.root.position.set(c.slot[0], CAB.FLOOR, c.slot[1]); c.P.root.rotation.set(0, ly, 0); c.P.root.visible = true;
-      poseLoco(c.P, { v: 0, t: tc, seed: c.seed, brow: 1, look: noise(tc, 1.5, c.seed) * 0.6 });
-      if (tc > T.LURCH) panicArms(c.P, tc, smooth((tc - T.LURCH) / 0.25), c.seed);
+    const P = c.P;
+    if (c.board && tc >= T.G1_DEP) {   // in der Kabine, fallen mit
+      if (P.root.parent !== G1.cabin) G1.cabin.add(P.root);
+      const ly2 = Math.PI + (c.seed - 5) * 0.12; P.root.position.set(c.slot[0], CAB.FLOOR, c.slot[1]); P.root.rotation.set(0, ly2, 0); P.root.visible = G1.body.visible;
+      poseLoco(P, { v: 0, t: tc, seed: c.seed, brow: 1, look: noise(tc, 1.5, c.seed) * 0.6, mouth: tc > T.LURCH ? 0.9 : 0 });
+      if (tc > T.LURCH) { const k = smooth((tc - T.LURCH) / 0.25); for (const s of [-1, 1]) { P.arm[s].sh.rotation.x = lerp(P.arm[s].sh.rotation.x, -2.5 + 0.3 * Math.sin(tc * 7 + c.seed + s), k); P.arm[s].sh.rotation.z = lerp(P.arm[s].sh.rotation.z, s * 0.35, k); P.arm[s].el.rotation.x = lerp(P.arm[s].el.rotation.x, -0.7, k); } }
       continue;
     }
-    if (c.P.root.parent !== scene) scene.add(c.P.root);
-    if (!s.moving && s.s < 0.01) { p = c.st; y = yawTo(p, V(0, 0, 1.5)) + noise(tc, 0.3, c.seed) * 0.4; }
-    else { p = c.sim.path.at(s.s); y = s.moving ? c.sim.yaw(tc) : yawTo(p, c.board ? V(0, 0, -4) : G1.root.position.clone().setY(0)); }
-    let st = { v: s.v, a: s.a, ph: s.ph };
-    if (!c.board && tc > T.SNAP + 0.1) { const bs = stepState(c.edge, c.edge.clone().add(c.back), T.SNAP + 0.15 + c.seed * 0.03, 0.7, tc); p = bs.pos; st = bs; y = yawTo(p, V(c.edge.x * 0.3, 0, 6)); }
-    if (p.distanceTo(camPos.clone().setY(0)) < 0.55) { c.P.root.visible = false; continue; }
-    setPerson(c.P, p, y, { ...st, t: tc, seed: c.seed, look: s.moving ? noise(tc, 1.4, c.seed) * 0.3 : noise(tc, 0.8, c.seed) * 0.6, brow: 0.8, mouth: tc > T.SNAP && tc < T.SNAP + 2 ? 0.8 : 0 });
-    if (!c.board && tc > T.SNAP && tc < T.SNAP + 3.5) { const k = smooth((tc - T.SNAP) / 0.3) * (1 - smooth((tc - T.SNAP - 2.6) / 0.8)); for (const sd of [-1, 1]) { c.P.arm[sd].sh.rotation.x = lerp(c.P.arm[sd].sh.rotation.x, -1.9, k); c.P.arm[sd].el.rotation.x = lerp(c.P.arm[sd].el.rotation.x, -2.0, k); } }
+    if (P.root.parent !== scene) scene.add(P.root);
+    const s = c.sim(tc); let p, y, st = { v: s.v, a: s.a, ph: s.ph }, mouth = 0, look = 0, brow = 0.7, after = null;
+    const started = s.s > 0.01 || s.moving;
+    if (!started) {   // ---- vor dem Ansturm: normales Verhalten ----
+      p = c.home.clone(); const toG = yawTo(p, G1pos); const notice = smooth((tc - (1.0 + (c.seed % 1) * 3.0)) / 0.8);  // jeder bemerkt die Durchsage/Gondel zu seiner Zeit
+      if (c.kind === 'group') { const toC = yawTo(p, c.cen); y = lerpAng(toC, toG, notice * (c.gi === 0 ? 0.9 : 0.6)); const spk = Math.floor(tc * 0.55 + c.gs) % c.gn; const isSpk = spk === c.gi; mouth = isSpk ? Math.abs(Math.sin(tc * 11 + c.seed)) * 0.7 * (1 - 0.6 * notice) : 0; look = isSpk ? 0 : noise(tc, 0.8, c.seed) * 0.3;
+        after = () => { gesture(P, isSpk ? 0.85 * (1 - 0.5 * notice) : 0, y, tc, c.seed); if (c.gi === 0) point(P, pulse(tc, 3.0 + (c.seed % 1), 6.2 + (c.seed % 1), 0.4, 0.5), y, G1.root.position.clone().add(V(0, -3.5, 0))); }; }
+      else if (c.kind === 'sit') { y = c.face + notice * angDiff(c.face, toG) * 0.5; const sk = 1 - smooth((tc - c.standT) / 0.85); look = noise(tc, 0.6, c.seed) * 0.4; after = () => sitPose(P, sk); st = { v: 0, a: 0, ph: 0 }; }
+      else if (c.kind === 'pace') { const per = c.period, u = (tc / per + c.pph) * 2; const n = Math.floor(u), fr = u - n; const e = smooth(fr); const [A, B] = n % 2 ? [c.B, c.A] : [c.A, c.B];
+        p = A.clone().lerp(B, e); const v = (smooth(fr + 0.01) - smooth(fr - 0.01)) / 0.02 * 2 / per * A.distanceTo(B); st = { v, a: 0, ph: (n + e) * A.distanceTo(B) * 2 * Math.PI / 1.5 }; y = v > 0.15 ? yawTo(A, B) : lerpAng(yawTo(A, B), yawTo(B, A), smooth((fr - 0.85) / 0.15)); look = noise(tc, 1.2, c.seed) * 0.4; }
+      else { y = lerpAng(c.face, toG, notice * 0.8); look = noise(tc, 1.0, c.seed) * 0.5; if (c.crossed) after = () => crossArms(P, y); }
+      if (c.kind !== 'pace') { const jj = jostle(c, tc, 0, 0.05); p.add(jj.off); if (c.kind !== 'sit') st = { v: jj.v, a: 0, ph: jj.ph }; }
+      brow = 0.3 + notice * 0.6;
+    } else {   // ---- Ansturm ----
+      p = c.path.at(s.s); y = s.moving ? c.sim.yaw(tc) : yawTo(p, G1pos); brow = 1;
+      if (!s.moving && tc > c.arrive) {   // angekommen: drängeln, recken, nach dem Absturz zurückweichen
+        const jj = jostle(c, tc, c.arrive, c.pusher ? 0.12 : 0.18); p = p.clone().add(jj.off); st = { v: jj.v, a: 0, ph: jj.ph };
+        if (c.pusher && tc > T.G1_CLOSE) { const bs = stepState(c.path.at(c.path.L), c.pushBack, T.G1_CLOSE + 0.1, 1.0, tc); p = bs.pos.add(jj.off); if (bs.moving) st = bs; }
+        if (tc > T.SNAP + 0.15) { const bs = stepState(V(0, 0, 0), c.back, T.SNAP + 0.15 + (c.seed % 1) * 0.3, 0.75, tc); p.add(bs.pos); if (bs.moving) st = bs; }
+        y = yawTo(p, tc > T.SNAP ? PIT : G1pos) + noise(tc, 0.9, c.seed) * 0.25; if (tc > T.GONG2 + 0.5 + (c.seed % 1)) y = lerpAng(y, yawTo(p, G2pos), 0.8);
+        mouth = tc > T.SNAP && tc < T.SNAP + 1.6 ? 0.8 : (Math.sin(tc * 1.3 + c.seed * 5) > 0.75 ? Math.abs(Math.sin(tc * 12)) * 0.6 : 0);
+        const sh = pulse(tc, T.SNAP + 0.1 + (c.seed % 1) * 0.3, T.SNAP + 2.2 + (c.seed % 1) * 1.5, 0.3, 0.6);
+        const kind = Math.floor(c.seed * 3) % 3;
+        after = () => { if (kind === 0) handsToHead(P, sh, y); else if (kind === 1) handToMouth(P, sh, y); else point(P, sh * 0.9, y, V(0, -2, 5));
+          if (c.pusher && tc < T.G1_CLOSE + 0.2) reach(P, pulse(tc, c.arrive, T.G1_CLOSE, 0.25, 0.2), y, V(c.path.at(c.path.L).x * 0.5, 1.2, DOOR_Z + 0.5), (c.seed % 1) < 0.5 ? -1 : 1);
+          else if (tc < T.G1_CLOSE && tc > T.G1_OPEN && (c.seed % 1) < 0.3) reach(P, 0.7 * pulse(tc, c.arrive, T.G1_CLOSE, 0.3, 0.3), y, V(0, 1.4, DOOR_Z + 0.6)); };
+      } else after = () => { if (c.pers === 'hesitant' && s.v < 1.0) handToMouth(P, 0.6, y); };
+      look = s.moving ? noise(tc, 1.4, c.seed) * 0.3 : noise(tc, 0.8, c.seed) * 0.5;
+    }
+    if (p.distanceTo(camPos.clone().setY(0)) < 0.55) { P.root.visible = false; continue; }
+    setPerson(P, p, y, { ...st, t: tc, seed: c.seed, look, brow, mouth });
+    if (after) after();
   }
-
-  // Spiegelhelm aktualisieren (nur solange er im Bild ist)
-  if (tc < 3.6 && !pre) {
-    guards[6].root.updateMatrixWorld(true); cubeCam.position.setFromMatrixPosition(guards[6].visor.matrixWorld);
-    ego[-1].g.visible = ego[1].g.visible = false; const ev = [ego[-1].g.visible, ego[1].g.visible];
-    guards[6].visor.visible = false; JULIAN.root.visible = true; cubeCam.update(renderer, scene); guards[6].visor.visible = true;
-  }
-  JULIAN.root.visible = tc < 3.6;
 }
 
-// Ego-Hände wieder sichtbar machen nach dem Würfel-Render: egoArm setzt visible bei jedem Frame neu → nach applyFrame erneut setzen
 const out = document.createElement('canvas'); out.width = W; out.height = H; const octx = out.getContext('2d');
 window.renderAt = async (t, q = 0.92) => {
-  applyFrame(t, true); applyFrame(t);
-  // Hände nach dem Würfel-Render wiederherstellen
-  if (t < 3.6) { applyHands(t); }
+  applyFrame(t); applyFrame(t);   // 2× damit Blickziele die aktuellen Positionen haben
   composer.render();
   octx.filter = 'contrast(1.12) saturate(0.88)'; octx.drawImage(renderer.domElement, 0, 0, W, H); octx.filter = 'none';
   const vg = octx.createRadialGradient(W / 2, H * 0.48, H * 0.28, W / 2, H * 0.5, H * 0.75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); octx.fillStyle = vg; octx.fillRect(0, 0, W, H);
-  if (t < 0.35) { octx.fillStyle = `rgba(0,0,0,${1 - smooth(t / 0.35)})`; octx.fillRect(0, 0, W, H); }
+  if (t < 0.12) { octx.fillStyle = `rgba(0,0,0,${1 - smooth(t / 0.12)})`; octx.fillRect(0, 0, W, H); }
   if (t < T.CARD) { overlay(octx, t); nameTags(octx, t); frozen = null; } else endCard(octx, t);
   return out.toDataURL('image/jpeg', q);
 };
-function applyHands(t) { const up = smooth(t / 0.4) * (1 - smooth((t - 2.35) / 0.5)); for (const s of [-1, 1]) egoArm(ego[s], up > 0.02, V(s * 0.22, -0.32, 0.05), V(s * 0.24, -0.95, -0.2).lerp(V(s * 0.13, -0.13 + 0.01 * Math.sin(t * 2 + s), -0.5), up), V(s * 0.6, -1, 0.2).normalize(), 0.35 + 0.15 * Math.sin(t * 1.3 + s), s * 0.9); }
-window.TIMES = { VO, VOTE_VO, DL: DL.map(d => [d[0], d[1], d[2]]), ...T, E1, RWAIT, END, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, boardLast: Math.max(...crowd.filter(c => c.board).map(c => c.sim.stopTime)) };
-window.traceAt = t => { applyFrame(t, true); applyFrame(t); const q = camera.quaternion; return [camera.position.x, camera.position.y, camera.position.z, q.x, q.y, q.z, q.w]; };
+window.TIMES = { ...T, VO, END, E1, BOARD_LAST: window.BOARD_LAST, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, crowd: crowd.length };
+window.traceAt = t => { applyFrame(t); applyFrame(t); const q = camera.quaternion; return [camera.position.x, camera.position.y, camera.position.z, q.x, q.y, q.z, q.w]; };
+window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)}`; };
 window.VIDEO_READY = true;
-window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)} | kalle ${f(KALLE.root.position)}`; };
