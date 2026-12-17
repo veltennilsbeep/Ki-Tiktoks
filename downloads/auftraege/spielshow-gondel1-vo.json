@@ -1,0 +1,32 @@
+{
+ "dateien": [
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/V1JVexwH2EkZ6DONl9cQ/J7mfvGqEx3MgIRzZtAxD/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=a2NTP_N0_iR_JZaY8DSR3cxLR-0=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ansage1.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/Xtzx4MBlJ5SbbZFVNnOl/qlSPeOxSAjpvUXFHCxdF/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=KzbeIHn8nkPYQIjgOw6l10LRJLU=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ansage2.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/9bPPjheeJvGUOKgKmZYJ/kzCUyRhuVqMCFDuuGTTG/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=eSnwNW9pGqq1klSz7rEOgUaae1g=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/mira1.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/OXLMFE2VUMNSQSbqfkWx/9TbxsbnoUaDCJlSJ6CzT/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=25YDBVOeUBtIEAmc4zovtPP9toE=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/mira2.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/ClZkyjVVGTDEV1SjkvmJ/mr8H4lr1OLfZbB3dWI1A/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=NS6lw_QnrSVXjrm4HYnnTSl1Lc0=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/kalle.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/GP2iyQAOdPWlfxKVygmk/2eIrbxfT5ZSwOIw42nDd/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=qa_tUvW6qE7ahdFuvn6MXT8lmrQ=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/rocco.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/CMtmH56CHH183Dj0MdNx/6amNbvcBZFvTec1tZtEx/content.mp3?Expires=1797534000&KeyName=assets-cdn-key-1&Signature=y9gzvF7CHZQXh7bRnvzM8D_9d4M=",
+   "ziel": "formate/spielshow/folgen/2026-12-17-gondel-teil1/audio/vo/ruth.mp3"
+  }
+ ]
+}
