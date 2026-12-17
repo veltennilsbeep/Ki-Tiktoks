@@ -16,6 +16,8 @@ const DATE = { ...NACH9, muskel: 1, bauch: 0.15, doppelkinn: 0, augenringe: 0, m
 // ---------- Welt ----------
 const RS = buildLaden(E, 'restaurant', RX), BH = buildBahnhof(E), PK = buildPark(E);
 (RS.A.near || []).forEach(o => { const x = o.position.x; if (Math.abs(x) < 6 || Math.abs(x - (RS.A.shops['EISCAFÉ'].position.x)) < 4) o.visible = false; });
+// Ring-Bäume/Deko der Nachbar-Welten ragen in die anderen Orte (Baumstamm im Park, F15/F16) – ausblenden
+{ const LOCS = [RX, BX, PKX]; E.scene.children.forEach(g => { const X0 = g.position.x; if (!LOCS.includes(X0) || !g.isGroup) return; g.children.forEach(o => { const wx = X0 + o.position.x; if (LOCS.some(X1 => X1 !== X0 && Math.abs(wx - X1) < 8)) o.visible = false; }); }); }
 const dD = person(DATE), lea = addLea(person(LEA));
 const camR = K.camAt(RX), camB = K.camAt(BX), camP = K.camAt(PKX);
 // Requisiten
@@ -122,7 +124,7 @@ SH[26] = [(k, t) => { hideAll(); const [d, l] = sitDate(t, 'smug', 'neutral'); r
 SH[27] = [(k, t) => { hideAll(); const [d, l] = sitDate(t, 'neutral', 'neutral'); return { c: faceCam(l, 0.95, 0.0, 0.03, k, 0.3, 42, 2), mode: ABEND }; }];
 SH[28] = [(k, t) => { hideAll(); const [d, l] = sitDate(t, 'grin', 'neutral'); const bp = wpos(d.userData.torso, [0, 0.1, 0.2]); const c = faceCam(d, 1.4, 0.55, -0.3, k, 0.1, 48, 3); return { c, mode: ABEND, draw: x => { const p = proj(bp); falter(x, t, [p[0] / s, p[1] / s]); HUD.arrowLabel(x, s, 'KRIBBELN 🦋', p, [760, 1480], since(t, Wt('kribbeln'), 0.25)); } }; }];
 SH[29] = [(k, t) => { hideAll(); const [d, l] = sitDate(t, 'angst', 'neutral'); const c = faceCam(d, 0.85, -0.2, 0.02, k, 0.15, 42, 2); c.pos.add(shake(t, S(29), 0.003)); return { c, mode: ABEND }; }];
-SH[30] = [(k, t) => { hideAll(); sitDate(t, 'angst', 'grin'); const cp = wpos(tbl.userData.candle); return { c: cam([cp.x - 0.3, 1.5, cp.z + 1.7], [cp.x - 0.28, 1.48, cp.z + 1.55], [cp.x, 1.05, cp.z], [cp.x, 1.05, cp.z], k, 50, 4), mode: ABEND, draw: x => herzen(x, t, 4, [540, 520, 300]) }; }];
+SH[30] = [(k, t) => { hideAll(); sitDate(t, 'angst', 'grin'); return { c: camR([-1.6, 1.7, 2.1], [-1.45, 1.62, 1.85], [0.6, 0.95, 0.9], [0.6, 0.95, 0.9], k, 50, 5), mode: ABEND, draw: x => herzen(x, t, 4, [540, 420, 300]) }; }];
 Object.assign(SH, K.voteShots(VS, [{ wort: 'JA', zeile: 'Er fragt sie heute Abend.' }, { wort: 'NEIN', zeile: 'Er wartet lieber noch.' }], 31, 32));
 
 K.finish(SH, { KEY: { daniel: 'gelb', mädchen: 'pink', kerzenlicht: 'gelb', '15': 'gelb', tagen: 'gelb', wirklich: 'rot', lea: 'pink', 'discord-freundin': 'lila', geholfen: 'gruen', blumen: 'gelb', mamas: 'pink', auto: 'blau', bahnhof: 'lila', zug: 'lila', profilbild: 'gelb', rot: 'rot', station: 'gelb', eis: 'blau', witze: 'gelb', park: 'gruen', stunden: 'blau', 'gaming-wort': 'lila', restaurant: 'gelb', kerzenlicht: 'gelb', tür: 'blau', kerzengerade: 'gruen', schönste: 'pink', lange: 'pink', kribbeln: 'pink', bauch: 'pink', frage: 'gelb', zusammen: 'pink', ja: 'gruen', nein: 'rot' },

@@ -1,7 +1,7 @@
 #!/bin/bash
 # Bilder (720x1280 gerendert wie F1–F5, Lanczos auf 1080x1920, Untertitel schon im Bild) + Ton -> final.mp4
 # Export-Einstellungen nach Nils' Regel 12.12. (CLAUDE.md); Ende = letztes Wort + 0,25 s
-set -e; cd "$(dirname "$0")"; A=${1:-audio/mix.wav}; OUT=${2:-final.mp4}; CRF=${CRF:-15}
+set -e; cd "$(dirname "$0")"; A=${1:-audio/mix.wav}; OUT=${2:-final.mp4}; CRF=${CRF:-14}
 D=$(python3 -c "import json;print(json.load(open('plan/timeline.json'))['duration'])"); F=$(python3 -c "print(round($D-0.2,2))")
 ffmpeg -y -v error -framerate 30 -start_number 0 -i ../frames16b/f_%05d.png -i "$A" \
   -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:0.45:5:5:0.0,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" \

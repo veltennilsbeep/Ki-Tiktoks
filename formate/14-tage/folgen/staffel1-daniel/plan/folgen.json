@@ -238,7 +238,7 @@
   ],
   "slot": "2026-12-17 10:00",
   "metricool_id": null,
-  "status": "eingeplant",
+  "status": "veröffentlicht",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
   "video": "videos/2026-12-17-14tage-daniel-folge15-v2.mp4",
   "musikabstand_db": 12.0,
@@ -260,12 +260,14 @@
   "slot": "2026-12-17 18:00",
   "metricool_id": null,
   "status": "eingeplant",
-  "video": "videos/2026-12-17-14tage-daniel-folge16-v2.mp4",
-  "musikabstand_db": 14.8,
-  "metricool_id_tiktok": 466894282,
-  "metricool_id_youtube": 466894345,
+  "video": "videos/2026-12-17-14tage-daniel-folge16-v3.mp4",
+  "musikabstand_db": 12.1,
+  "metricool_id_tiktok": 472849748,
+  "metricool_id_youtube": 472849875,
   "youtube_endsequenz": true,
-  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)",
+  "video_youtube": "videos/2026-12-17-14tage-daniel-folge16-youtube-v3.mp4",
+  "version": "v3 (17.12.): neues Intro (Kerzenlicht-Flash-forward → vor 15 Tagen, Lea-Chat, vorher/nachher), Render 2x, Projekt f16b/ + src/video_f16b.js"
  },
  {
   "n": 17,
