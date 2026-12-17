@@ -1,0 +1,17 @@
+[
+ {
+  "ziel": "formate/tier-doku/intro-outro/audio/intro_a.mp3",
+  "bytes": 62726,
+  "ok": true
+ },
+ {
+  "ziel": "formate/tier-doku/intro-outro/audio/intro_b.mp3",
+  "bytes": 34723,
+  "ok": true
+ },
+ {
+  "ziel": "formate/tier-doku/intro-outro/audio/outro.mp3",
+  "bytes": 135033,
+  "ok": true
+ }
+]
