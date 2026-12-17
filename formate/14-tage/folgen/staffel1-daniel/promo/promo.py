@@ -7,11 +7,11 @@ W, H, FPS = 1080, 1920, 30
 VO = P + '/audio/promo_lang.mp3'; VO_END = 5.6; DUR = round(VO_END + 0.25 + 0.15, 2)   # 0,15 s Vorlauf, endet 0,25 s nach dem letzten Wort
 THUMB = P + '/promo/thumbnail.png'
 AN = '/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'; PB = '/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf'
-SRC = sorted(glob.glob(P + '/frames16/f_*.png'))
-CLIPS = [(1160, 1225), (775, 840), (1060, 1125)]   # Date-Szenen: Restaurant (Lea nah), Park, Kerzenlicht
+SRCD = os.environ.get('PROMO_SRC', P + '/frames16'); SH = int(os.environ.get('PROMO_SHIFT', 0))   # F16b: PROMO_SHIFT=50 (neues Intro 1,65 s länger)
+CLIPS = [(a + SH, b + SH) for a, b in [(1160, 1225), (775, 840), (1060, 1125)]]   # Date-Szenen: Restaurant (Lea nah), Park, Kerzenlicht
 def bg(t):
     seg = DUR / len(CLIPS); i = min(len(CLIPS) - 1, int(t / seg)); a, b = CLIPS[i]; f = a + int(((t - i * seg) / seg) * (b - a))
-    im = Image.open(SRC[min(f, len(SRC) - 1)]).convert('RGB').resize((W, H), Image.BILINEAR)
+    im = Image.open(f'{SRCD}/f_{f:05d}.png').convert('RGB').resize((W, H), Image.BILINEAR)
     px = im.resize((W // 45, H // 45), Image.BILINEAR).resize((W, H), Image.NEAREST).filter(ImageFilter.GaussianBlur(6))   # verpixelt, nicht zu erkennen
     return Image.blend(px, Image.new('RGB', (W, H), (12, 10, 24)), 0.45)
 def rounded(im, r):

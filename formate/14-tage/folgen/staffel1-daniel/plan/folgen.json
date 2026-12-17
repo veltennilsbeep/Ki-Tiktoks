@@ -240,12 +240,14 @@
   "metricool_id": null,
   "status": "eingeplant",
   "vorproduziert": "13.12. (Nils: alle Folgen vorab, langes Video 14.12.)",
-  "video": "videos/2026-12-17-14tage-daniel-folge15.mp4",
-  "musikabstand_db": 15.2,
-  "metricool_id_tiktok": 466894224,
-  "metricool_id_youtube": 466894272,
+  "video": "videos/2026-12-17-14tage-daniel-folge15-v2.mp4",
+  "musikabstand_db": 12.0,
+  "metricool_id_tiktok": 472342786,
+  "metricool_id_youtube": 472342830,
   "youtube_endsequenz": true,
-  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)"
+  "hinweis": "TikTok = Original ohne Werbung, YouTube = Fassung mit Endsequenz (Nils 14.12.: Werbung NIE auf TikTok)",
+  "video_youtube": "videos/2026-12-17-14tage-daniel-folge15-youtube-v2.mp4",
+  "version": "v2 (17.12. nachts): neues Intro (Nils 16.12.), Render 2x, Projekt f15b/ + src/video_f15b.js"
  },
  {
   "n": 16,

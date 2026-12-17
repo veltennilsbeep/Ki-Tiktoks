@@ -1,11 +1,21 @@
 {
-  "lauf_a": {
-    "zeit": "2026-12-17 06:37",
-    "ergebnis": "Slot belegt",
-    "folge": 16,
-    "metricool_ids": [
-      466894282,
-      466894345
-    ]
-  }
+ "lauf_a": {
+  "zeit": "2026-12-17 06:37",
+  "ergebnis": "Slot belegt",
+  "folge": 16,
+  "metricool_ids": [
+   466894282,
+   466894345
+  ]
+ },
+ "umbau_nacht": {
+  "folge": 15,
+  "slot": "2026-12-17 10:00",
+  "was": "neues Intro (Daniel übt mit Papp-Lea → vor 14 Tagen, Lea-Chat), Render 2x, Parfümerie-Baumstamm entfernt",
+  "metricool_ids": [
+   472342786,
+   472342830
+  ],
+  "f16": "Intro neu gebaut (f16b), HQ-Render läuft, Tausch vor 18:00 geplant"
+ }
 }
