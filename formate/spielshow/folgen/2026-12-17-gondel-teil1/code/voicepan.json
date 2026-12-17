@@ -1,0 +1,50 @@
+{
+ "ansage1": {
+  "pan": 0,
+  "dist": 0
+ },
+ "mira1": {
+  "pan": -0.78,
+  "dist": 8.75
+ },
+ "kalle2": {
+  "pan": 0,
+  "dist": 1.45
+ },
+ "kalle3": {
+  "pan": 0,
+  "dist": 2.4
+ },
+ "mira3": {
+  "pan": 0,
+  "dist": 0.7
+ },
+ "rocco": {
+  "pan": 0,
+  "dist": 3.1
+ },
+ "ansage2": {
+  "pan": 0,
+  "dist": 0
+ },
+ "omg": {
+  "pan": -0.63,
+  "dist": 4.08
+ },
+ "rocco2": {
+  "pan": 0.25,
+  "dist": 1.21
+ },
+ "mira4": {
+  "pan": 0,
+  "dist": 0.89
+ },
+ "ruth2": {
+  "pan": 0,
+  "dist": 3.33
+ },
+ "mira2": {
+  "pan": -0.01,
+  "dist": 2.59
+ }
+}

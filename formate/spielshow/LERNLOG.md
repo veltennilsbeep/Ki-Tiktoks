@@ -33,3 +33,15 @@
 - **In jeder Folge Antipathie gegen den Antagonisten** durch eine brutale Tat, die man sieht (z. B. Rocco tritt beim Reinrennen jemanden über die Kante, der in den Abgrund fällt). Danach ein Raunen der Menge, evtl. eingesprochen („Oh mein Gott!“) – nur wenn es akustisch passt. Dann schnappt er sich z. B. ein Mädchen und zieht es mit.
 - **In jeder Folge Sympathie** für eingeschränkte Nebenfiguren (z. B. Oma Ruth: „Warte auf mich, ich muss mitkommen!“).
 - **Brutalität in jeder Folge zeigen.** Schüsse dürfen angedeutet werden: Das Wort „schießen“ ist okay, „erschießen“ nicht verwenden.
+
+**v3 (45 s):** ruhige Kamera, Tunnel-Loch, Farbe #298a81.
+
+**Nils' Feedback zu v3 (17.12. nachts) – gilt dauerhaft für das Format:**
+- **Kein Schwarzbild und keine Einblendung am Anfang.** Ab Bild 1 ist alles zu sehen.
+- **Hook: Die Kamera bewegt sich ab Bild 1 leicht nach links** (ruhig, aber sichtbar). Kein Standbild am Start.
+- **Hinter jeder Öffnung ist der Innenraum gebaut** (Tunnel, Türen, Fenster, Schächte): ein dunkler Raum/Schacht, der weitergeht, mit Tiefe, Rippen/Wänden und schwachem Licht. Nie eine flache Fläche vor dem Loch.
+- **Die Stimme muss zum Moment passen.** Kalle (Daniel) war zu ruhig → jetzt Bastian, gehetzt/erschrocken. Bei jeder Zeile prüfen: Passt die Energie zur Szene?
+- **Stimmen kommen aus der Richtung der Figur:** für jede Zeile Position der Figur relativ zur Kamera berechnen (`voicePan` → `voicepan.json`), im Mix links/rechts verteilen (max. 70 %) und mit Abstand etwas leiser (höchstens −4 dB). Stimme dabei nie filtern. Durchsage und Endfrage bleiben in der Mitte.
+- Sprech-Linien-Idee: vorerst nicht umsetzen.
+
+**v4 (57 s):** neuer Plot: Rocco tritt einen Spieler in den Abgrund („Oh mein Gott!“), packt Mira am Handgelenk und zieht sie in Gondel 2, gleichzeitig ruft Oma Ruth von hinten „Wartet auf mich, ich muss mitkommen!“. Frage: Mira hinterher oder bei Oma Ruth bleiben.

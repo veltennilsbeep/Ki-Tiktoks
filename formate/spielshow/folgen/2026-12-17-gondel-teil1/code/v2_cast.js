@@ -40,10 +40,14 @@ const bPath = makePath([B0, B0.clone().lerp(B1, 0.5).add(V(0.2, 0, 0)), B1]);
 const bSim = simulate(bPath, { tStart: 11.3, tEnd: 60, acc: 2.4, vmax: 1.35, dec: 2.5, ph0: 2 });
 const R_IN = slotW(0.7, 0.55), B_IN = slotW(-0.75, 0.6);
 const RWAIT = V(0.45, 0, -0.35), BWAIT = V(-0.45, 0, -0.45);
-const r2Path = makePath([R1, V(1.6, 0, -1.0), RWAIT]); const r2Sim = simulate(r2Path, { tStart: T.RB_GO, tEnd: 60, acc: 3.4, vmax: 2.4, dec: 3.2, ph0: 1 });
-const r3Path = makePath([RWAIT, V(0.4, 0, DOOR_Z + 0.3), R_IN]); const r3Sim = simulate(r3Path, { tStart: T.G2_OPEN + 0.4, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 2 });
-const b2Path = makePath([B1, V(2.2, 0, -1.5), V(0.6, 0, -0.9), BWAIT]); const b2Sim = simulate(b2Path, { tStart: T.RB_GO + 0.25, tEnd: 60, acc: 3.4, vmax: 2.6, dec: 3.2, ph0: 0.5 });
-const b3Path = makePath([BWAIT, V(-0.35, 0, DOOR_Z + 0.3), B_IN]); const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.8, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 1 });
+// Rocco: geht an die Kante (RK), tritt den Spieler in den Abgrund, holt sich Mira, zieht sie in Gondel 2
+const RK = V(2.25, 0, -1.4), VS0 = V(4.9, 0, -3.4), VS = V(2.3, 0, -0.62);
+const r2Path = makePath([R1, R1.clone().lerp(RK, 0.5).add(V(0.15, 0, 0)), RK]); const r2Sim = simulate(r2Path, { tStart: T.RB_GO, tEnd: 80, acc: 2.6, vmax: 1.3, dec: 2.6, ph0: 1 });
+const b2Path = makePath([B1, V(2.2, 0, -1.9), V(0.6, 0, -0.9), BWAIT]); const b2Sim = simulate(b2Path, { tStart: T.RB_GO + 0.25, tEnd: 80, acc: 3.4, vmax: 2.6, dec: 3.2, ph0: 0.5 });
+const b3Path = makePath([BWAIT, V(-0.35, 0, DOOR_Z + 0.3), B_IN]); const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.8, tEnd: 80, acc: 2.8, vmax: 1.6, dec: 3, ph0: 1 });
+// Opfer: rennt zur Tür, wird von Rocco getreten
+const VICTIM = makePerson({ num: '118', skin: SKINS[2], hair: 'quiff', hairC: HAIRC[1] }); scene.add(VICTIM.root);
+const vPath = makePath([VS0, VS0.clone().lerp(VS, 0.5).add(V(0.2, 0, 0.3)), VS]); const vSim = simulate(vPath, { tStart: T.VRUN, tEnd: 80, acc: 5, vmax: 3.6, dec: 4.4, ph0: 0.7 });
 const ruthPath = makePath([RUTH0, RUTH0.clone().lerp(RUTH1, 0.5).add(V(-0.3, 0, 0)), RUTH1]);
 const ruthSim = simulate(ruthPath, { tStart: T.RUTH_GO, tEnd: 60, acc: 1.4, vmax: 0.95, dec: 1.6, ph0: 0 });
 
@@ -54,24 +58,28 @@ const M_LEAD0 = runPath.at(GAP).addScaledVector(left0, 0.34);
 const dirE = runPath.tan(runPath.L - 0.05), leftE = V(dirE.z, 0, -dirE.x);
 const M_END = RUN_END.clone().addScaledVector(dirE, 0.05).addScaledVector(leftE, 0.72);
 const M_IN = V(0.12, 0, DOOR_Z + 0.45);
-const mPath2 = makePath([M_END, V(0.05, 0, -0.75), V(0.1, 0, DOOR_Z + 0.05), M_IN]);
-const mSim2 = simulate(mPath2, { tStart: T.MIRA_DOOR, tEnd: 60, acc: 3.6, vmax: 2.0, dec: 3.4, ph0: 0.5 });
+const RG = M_END.clone().add(V(0.42, 0, 0.62));            // Rocco vor Mira
+const RIN2 = V(0.5, 0, DOOR_Z + 1.15);                       // Rocco in der Kabine, hält Mira fest
+const r3Path = makePath([RK, RK.clone().lerp(RG, 0.5).add(V(0.25, 0, 0.1)), RG]); const r3Sim = simulate(r3Path, { tStart: T.R_TO_MIRA, tEnd: 80, acc: 3.4, vmax: 2.8, dec: 3.2, ph0: 2 });
+const r4Path = makePath([RG, V(0.45, 0, -0.9), V(0.45, 0, DOOR_Z + 0.2), RIN2]); const r4Sim = simulate(r4Path, { tStart: T.PULL, tEnd: 80, acc: 2.4, vmax: 1.5, dec: 2.6, ph0: 0.4 });
+const mPath2 = makePath([M_END, V(0.12, 0, -0.95), V(0.12, 0, DOOR_Z + 0.05), M_IN]);
+const mSim2 = simulate(mPath2, { tStart: T.PULL + 0.25, tEnd: 80, acc: 2.2, vmax: 1.45, dec: 2.8, ph0: 0.5 });
 function miraState(t) {
   if (t < T.GRAB - 0.1) return { pos: M0.clone(), v: 0, a: 0, ph: 0, phase: 'idle' };
   if (t < T.GO - LEAD) { const st = stepState(M0, M_LEAD0, T.GRAB - 0.1, T.GO - LEAD - T.GRAB + 0.1, t); return { ...st, phase: 'step' }; }
   if (t < E1 + 0.2) { const m = mRun(t + LEAD); const s = Math.min(m.s, mRun(t).s + 0.22) + GAP; const tg = runPath.tan(Math.min(s, runPath.L)); const k = smooth((t - (E1 - 0.7)) / 0.9);
     const p = (s <= runPath.L ? runPath.at(s) : RUN_END.clone().addScaledVector(dirE, s - runPath.L)); const lf = V(tg.z, 0, -tg.x); p.addScaledVector(lf, 0.34);
     return { pos: p.lerp(M_END, k * 0.9), yaw: Math.atan2(tg.x, tg.z), v: m.v, a: m.a, ph: m.ph + 1.2, phase: 'run' }; }
-  if (t < T.MIRA_DOOR) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
+  if (t < T.PULL + 0.25) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
   const m = mSim2(t); return { pos: mPath2.at(m.s), yaw: mSim2.yaw(t), v: m.v, a: m.a, ph: m.ph, phase: 'door' };
 }
 
 // ================= STATISTEN (≈ 46, jeder mit eigenem Verhalten) =================
-const AVOID_SEG = [[ME0, RUN_END, 1.15], [RUN_END, K1, 0.9], [K0, K1, 0.8], [RUTH0, RUTH1, 0.9], [R0, R1, 0.85], [B0, B1, 0.85], [M0, M_LEAD0, 0.9], [RUN_END, EDGE_P, 0.9], [R1, RWAIT, 0.7], [B1, BWAIT, 0.7], [RUN_END, RUTH1, 0.8]];
+const AVOID_SEG = [[ME0, RUN_END, 1.15], [RUN_END, K1, 0.9], [K0, K1, 0.8], [RUTH0, RUTH1, 0.9], [R0, R1, 0.85], [B0, B1, 0.85], [M0, M_LEAD0, 0.9], [RUN_END, EDGE_P, 0.9], [B1, BWAIT, 0.7], [RUN_END, RUTH1, 0.8], [VS0, VS, 0.9], [R1, RK, 0.8], [RK, VS, 0.9], [RK, M_END, 0.9]];
 const segDist = (p, a, b) => { const ab = b.clone().sub(a), t = THREE.MathUtils.clamp(p.clone().sub(a).dot(ab) / ab.lengthSq(), 0, 1); return p.distanceTo(a.clone().addScaledVector(ab, t)); };
 const freeSpot = (p, r = 0) => AVOID_SEG.every(([a, b, d]) => segDist(p, a, b) > d + r) && Math.abs(p.x) < 9.4 && p.z > -13.6;
 const crowd = [], spots = [];
-const START_AVOID = [[ME0, 1.1], [M0, 0.9], [K0, 0.9], [R0, 0.9], [B0, 0.9], [RUTH0, 0.9], [M_LEAD0, 0.8]];
+const START_AVOID = [[ME0, 1.1], [M0, 0.9], [K0, 0.9], [R0, 0.9], [B0, 0.9], [RUTH0, 0.9], [M_LEAD0, 0.8], [VS0, 1.0]];
 const VIEW_G = ME0.clone().add(V(0, 0, 1.75).sub(ME0).setY(0).setLength(5.0));
 const freeStart = p => START_AVOID.every(([q, d]) => q.distanceTo(p) > d) && segDist(p, ME0, VIEW_G) > 0.8 && Math.abs(p.x) < 9.4 && p.z > -13.6 && p.z < -2.4;
 const okSpot = (p, d = 0.62) => freeStart(p) && spots.every(q => q.distanceTo(p) > d);
@@ -106,7 +114,7 @@ for (const c of crowd) {
 const byArrival = [...crowd].sort((a, b) => a.est - b.est);
 const SLOTS = []; for (const lz of [0.75, 0.05, -0.65]) for (const lx of [-1.0, -0.33, 0.33, 1.0]) SLOTS.push([lx + (r2() - 0.5) * 0.08, lz + (r2() - 0.5) * 0.08]);
 // Ziele am Rand für alle anderen (Gedränge vor der Kante, Spur für Julian, Kalle, Rocco frei)
-const FRONT = []; for (let k = 0; k < 400 && FRONT.length < 48; k++) { const p = V(-6.5 + r2() * 13, 0, -0.55 - r2() * 3.6); if (Math.abs(p.x) < 1.25 && p.z > -1.1) continue; if (p.x > -1.8 && p.x < 1.2 && p.z > -2.5) continue; if (segDist(p, RUN_END, R1) < 0.75 || segDist(p, RUN_END, RUTH1) < 1.0) continue; if (freeSpot(p, 0.1) && p.distanceTo(K2) > 0.9 && FRONT.every(q => q.distanceTo(p) > 0.62)) FRONT.push(p); }
+const FRONT = []; for (let k = 0; k < 400 && FRONT.length < 48; k++) { const p = V(-6.5 + r2() * 13, 0, -0.55 - r2() * 3.6); if (Math.abs(p.x) < 1.25 && p.z > -1.1) continue; if (p.x > -1.8 && p.x < 1.2 && p.z > -2.5) continue; if (segDist(p, RUN_END, R1) < 0.75 || segDist(p, RUN_END, RUTH1) < 1.0 || segDist(p, RUN_END, VS) < 0.9 || segDist(p, VS0, VS) < 0.9 || p.distanceTo(VS) < 1.4) continue; if (freeSpot(p, 0.1) && p.distanceTo(K2) > 0.9 && FRONT.every(q => q.distanceTo(p) > 0.62)) FRONT.push(p); }
 FRONT.sort((a, b) => a.distanceTo(DOORPT) - b.distanceTo(DOORPT));
 let doorFree = T.RUSH + 1.2, fi = 0, pushers = 0;
 byArrival.forEach((c, rank) => {
@@ -135,7 +143,7 @@ byArrival.forEach((c, rank) => {
   }
   c.arrive = c.sim.stopTime;
   c.back = V((r2() - 0.5) * 0.5, 0, -0.6 - r2() * 0.7);
-  if (c.target) { const blocked = q => (q.x > -1.9 && q.x < 1.3 && q.z > -2.6) || segDist(q, RUN_END, RUTH1) < 1.1 || segDist(q, RUN_END, R1) < 0.8;
+  if (c.target) { const blocked = q => (q.x > -1.9 && q.x < 1.3 && q.z > -2.6) || segDist(q, RUN_END, RUTH1) < 1.1 || segDist(q, RUN_END, R1) < 0.8 || segDist(q, RUN_END, VS) < 0.9 || q.distanceTo(VS) < 1.2;
     if (blocked(c.target.clone().add(c.back))) { const sx = c.target.x > -0.3 ? 1 : -1; c.back = V(sx * (0.9 + r2() * 0.5), 0, -0.2 - r2() * 0.3); }
     if (c.pusher) { c.pushBack = V(c.target.x > 0 ? 1.9 : -1.9, 0, -0.75); c.back = V(Math.sign(c.pushBack.x) * 0.6, 0, -0.3); } }
 });

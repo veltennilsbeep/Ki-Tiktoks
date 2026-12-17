@@ -21,29 +21,37 @@ const pulse = (t, a, b, fi = 0.3, fo = 0.3) => smooth((t - a) / fi) * (1 - smoot
 const T = {
   GONG1: 0.0, G1_IN0: 0.9, G1_IN1: 6.6, G1_OPEN: 7.1, RUSH: 8.9,
   TURN_MIRA: 9.85, GRAB: 12.7, GO: 13.5,
-  G1_CLOSE: 17.7, G1_DEP: 18.4, LURCH: 20.9, SNAP: 21.8,
-  ROCCO_TURN: 24.3, GONG2: 26.75, G2_IN0: 26.2, G2_IN1: 30.3, G2_OPEN: 30.7, RB_GO: 28.0,
-  RUTH_GO: 28.6, RUTH_TURN: 30.9, MIRA_DOOR: 31.6, BACK_TURN: 33.9, STEP: 34.5,
-  CARD: 38.0, KALLE_ASIDE: 18.5,
+  G1_CLOSE: 17.9, G1_DEP: 18.6, LURCH: 21.1, SNAP: 22.0,
+  ROCCO_TURN: 30.5, GONG2: 33.2, G2_IN0: 32.7, G2_IN1: 36.8, G2_OPEN: 37.2, RB_GO: 34.6,
+  VRUN: 34.8, KICK: 37.45, R_TO_MIRA: 37.95, GRAB2: 39.5, PULL: 39.95,
+  RUTH_GO: 39.3, RUTH_TURN: 42.2, BACK_TURN: 45.6, STEP: 46.4,
+  CARD: 49.6, KALLE_ASIDE: 18.7,
 };
-T.IMPACT = T.SNAP + 2.6;
-const VO = { ansage1: 0.35, mira1: 10.55, kalle: 15.9, rocco: 24.1, ansage2: 27.0, ruth: 31.2, mira2: 35.3, frage: T.CARD + 0.2 };
-const END = VO.frage + 6.8 + 0.3;
+T.IMPACT = T.SNAP + 2.6; T.VFALL = T.KICK + 0.42; T.VIMPACT = T.VFALL + 2.3;
+const VO = { ansage1: 0.35, mira1: 10.55, kalle2: 15.85, kalle3: 24.9, mira3: 27.7, rocco: 30.4, ansage2: 33.45, omg: T.KICK + 0.5, rocco2: 38.9, mira4: 39.7, ruth2: 42.3, mira2: 46.9, frage2: T.CARD + 0.2 };
+const END = VO.frage2 + 6.64 + 0.3;
 window.DURATION = END;
 // Untertitel: 2–4 Wörter, Zeiten aus den ElevenLabs-Wortzeiten (relativ zur Datei). *Wort* = gelb
 const WORDS = {
   ansage1: [['Spiel eins:', 0.161, 1.201], ['Die *Gondel.*', 1.441, 2.441], ['Jede Gondel bringt euch', 2.801, 3.841], ['auf die andere *Seite.*', 3.921, 5.161], ['Wie viele *Gondeln* kommen,', 5.441, 6.721], ['wissen nur *wir.*', 6.828, 8.001], ['Wer zurückbleibt,', 8.081, 9.121], ['*scheidet aus.*', 9.201, 10.161]],
   mira1: [['*Julian!*', 0.08, 0.68], ['Wir müssen die', 0.88, 1.36], ['*erste Gondel* kriegen!', 1.44, 2.6], ['Wenn keine mehr kommt,', 2.64, 3.48], ["war's das mit *uns!*", 3.52, 4.64]],
-  kalle: [['Warte, Kleiner.', 0.16, 1.12], ['Die ist *zu voll.*', 1.36, 2.56]],
+  kalle2: [['Warte, Kleiner!', 0.155, 1.121], ['Die ist *viel zu voll!*', 1.281, 2.721]],
+  kalle3: [['Oh Gott...', 0.08, 1.16], ['die sind *alle weg.*', 1.44, 2.64]],
+  mira3: [['*Julian...*', 0.24, 1.2], ['das hätten wir', 1.52, 2.32], ['*sein können.*', 2.44, 3.2]],
   rocco: [['Danke fürs *Testen.*', 0.96, 2.56]],
   ansage2: [['*Zwölf* Spieler –', 0.161, 1.487], ['*ausgeschieden.*', 1.527, 2.647]],
-  ruth: [['*Schätzchen,*', 0.24, 1.12], ['wartet auf *mich!*', 1.44, 2.72]],
+  omg: [['*Oh mein Gott!*', 0.16, 1.52]],
+  rocco2: [['Du kommst mit,', 0.08, 1.08], ['*Süße.*', 1.2, 2.0]],
+  mira4: [['*Lass mich los!*', 0.16, 1.48], ['*Julian!*', 1.68, 2.72]],
+  ruth2: [['*Schätzchen,*', 0.24, 1.0], ['wartet auf mich!', 1.2, 2.2], ['Ich muss *mitkommen!*', 2.4, 3.76]],
   mira2: [['*Julian,*', 0.16, 0.8], ['jetzt oder *nie!*', 0.96, 2.48]],
 };
-const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', kalle: 'kalle', rocco: 'rocco', ruth: 'ruth' };
+const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', mira3: 'mira', mira4: 'mira', kalle2: 'kalle', kalle3: 'kalle', rocco: 'rocco', rocco2: 'rocco', ruth2: 'ruth', omg: 'crowd' };
 const CAPS = []; for (const [k, ws] of Object.entries(WORDS)) ws.forEach(([txt, a, b], i) => { const st = VO[k] + a - 0.04; const nx = ws[i + 1] ? VO[k] + ws[i + 1][1] - 0.04 : VO[k] + b + 0.3; CAPS.push([st, Math.min(nx, VO[k] + b + 0.45), WHO[k], txt]); });
-const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k]]);   // Sprechzeiten (Mundbewegung)
-const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [31.6, 33.4, 'ruth', 'OMA RUTH', '402']];
+const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k], k]);
+window.VOICE_LINES = DL.map(d => ({ k: d[3], who: d[2], a: d[0], b: d[1] }));
+const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [43.7, 45.5, 'ruth', 'OMA RUTH', '402']];
+window.VOTE = { kicker: 'Deine Entscheidung', title: ['Würdest du', 'eher …'], A: ['Mira hinterher', 'in die Gondel – zu Rocco'], B: ['Bei Oma Ruth bleiben', 'vielleicht kommt keine mehr'] };
 
 // ================= ORTE =================
 const ME0 = V(-2.6, 0, -8.2), RUN_END = V(-0.45, 0, -2.75), ME2 = V(-0.35, 0, -1.75);

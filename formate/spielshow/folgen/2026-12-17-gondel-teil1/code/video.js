@@ -21,29 +21,37 @@ const pulse = (t, a, b, fi = 0.3, fo = 0.3) => smooth((t - a) / fi) * (1 - smoot
 const T = {
   GONG1: 0.0, G1_IN0: 0.9, G1_IN1: 6.6, G1_OPEN: 7.1, RUSH: 8.9,
   TURN_MIRA: 9.85, GRAB: 12.7, GO: 13.5,
-  G1_CLOSE: 17.7, G1_DEP: 18.4, LURCH: 20.9, SNAP: 21.8,
-  ROCCO_TURN: 24.3, GONG2: 26.75, G2_IN0: 26.2, G2_IN1: 30.3, G2_OPEN: 30.7, RB_GO: 28.0,
-  RUTH_GO: 28.6, RUTH_TURN: 30.9, MIRA_DOOR: 31.6, BACK_TURN: 33.9, STEP: 34.5,
-  CARD: 38.0, KALLE_ASIDE: 18.5,
+  G1_CLOSE: 17.9, G1_DEP: 18.6, LURCH: 21.1, SNAP: 22.0,
+  ROCCO_TURN: 30.5, GONG2: 33.2, G2_IN0: 32.7, G2_IN1: 36.8, G2_OPEN: 37.2, RB_GO: 34.6,
+  VRUN: 34.8, KICK: 37.45, R_TO_MIRA: 37.95, GRAB2: 39.5, PULL: 39.95,
+  RUTH_GO: 39.3, RUTH_TURN: 42.2, BACK_TURN: 45.6, STEP: 46.4,
+  CARD: 49.6, KALLE_ASIDE: 18.7,
 };
-T.IMPACT = T.SNAP + 2.6;
-const VO = { ansage1: 0.35, mira1: 10.55, kalle: 15.9, rocco: 24.1, ansage2: 27.0, ruth: 31.2, mira2: 35.3, frage: T.CARD + 0.2 };
-const END = VO.frage + 6.8 + 0.3;
+T.IMPACT = T.SNAP + 2.6; T.VFALL = T.KICK + 0.42; T.VIMPACT = T.VFALL + 2.3;
+const VO = { ansage1: 0.35, mira1: 10.55, kalle2: 15.85, kalle3: 24.9, mira3: 27.7, rocco: 30.4, ansage2: 33.45, omg: T.KICK + 0.5, rocco2: 38.9, mira4: 39.7, ruth2: 42.3, mira2: 46.9, frage2: T.CARD + 0.2 };
+const END = VO.frage2 + 6.64 + 0.3;
 window.DURATION = END;
 // Untertitel: 2–4 Wörter, Zeiten aus den ElevenLabs-Wortzeiten (relativ zur Datei). *Wort* = gelb
 const WORDS = {
   ansage1: [['Spiel eins:', 0.161, 1.201], ['Die *Gondel.*', 1.441, 2.441], ['Jede Gondel bringt euch', 2.801, 3.841], ['auf die andere *Seite.*', 3.921, 5.161], ['Wie viele *Gondeln* kommen,', 5.441, 6.721], ['wissen nur *wir.*', 6.828, 8.001], ['Wer zurückbleibt,', 8.081, 9.121], ['*scheidet aus.*', 9.201, 10.161]],
   mira1: [['*Julian!*', 0.08, 0.68], ['Wir müssen die', 0.88, 1.36], ['*erste Gondel* kriegen!', 1.44, 2.6], ['Wenn keine mehr kommt,', 2.64, 3.48], ["war's das mit *uns!*", 3.52, 4.64]],
-  kalle: [['Warte, Kleiner.', 0.16, 1.12], ['Die ist *zu voll.*', 1.36, 2.56]],
+  kalle2: [['Warte, Kleiner!', 0.155, 1.121], ['Die ist *viel zu voll!*', 1.281, 2.721]],
+  kalle3: [['Oh Gott...', 0.08, 1.16], ['die sind *alle weg.*', 1.44, 2.64]],
+  mira3: [['*Julian...*', 0.24, 1.2], ['das hätten wir', 1.52, 2.32], ['*sein können.*', 2.44, 3.2]],
   rocco: [['Danke fürs *Testen.*', 0.96, 2.56]],
   ansage2: [['*Zwölf* Spieler –', 0.161, 1.487], ['*ausgeschieden.*', 1.527, 2.647]],
-  ruth: [['*Schätzchen,*', 0.24, 1.12], ['wartet auf *mich!*', 1.44, 2.72]],
+  omg: [['*Oh mein Gott!*', 0.16, 1.52]],
+  rocco2: [['Du kommst mit,', 0.08, 1.08], ['*Süße.*', 1.2, 2.0]],
+  mira4: [['*Lass mich los!*', 0.16, 1.48], ['*Julian!*', 1.68, 2.72]],
+  ruth2: [['*Schätzchen,*', 0.24, 1.0], ['wartet auf mich!', 1.2, 2.2], ['Ich muss *mitkommen!*', 2.4, 3.76]],
   mira2: [['*Julian,*', 0.16, 0.8], ['jetzt oder *nie!*', 0.96, 2.48]],
 };
-const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', kalle: 'kalle', rocco: 'rocco', ruth: 'ruth' };
+const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', mira3: 'mira', mira4: 'mira', kalle2: 'kalle', kalle3: 'kalle', rocco: 'rocco', rocco2: 'rocco', ruth2: 'ruth', omg: 'crowd' };
 const CAPS = []; for (const [k, ws] of Object.entries(WORDS)) ws.forEach(([txt, a, b], i) => { const st = VO[k] + a - 0.04; const nx = ws[i + 1] ? VO[k] + ws[i + 1][1] - 0.04 : VO[k] + b + 0.3; CAPS.push([st, Math.min(nx, VO[k] + b + 0.45), WHO[k], txt]); });
-const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k]]);   // Sprechzeiten (Mundbewegung)
-const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [31.6, 33.4, 'ruth', 'OMA RUTH', '402']];
+const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k], k]);
+window.VOICE_LINES = DL.map(d => ({ k: d[3], who: d[2], a: d[0], b: d[1] }));
+const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [43.7, 45.5, 'ruth', 'OMA RUTH', '402']];
+window.VOTE = { kicker: 'Deine Entscheidung', title: ['Würdest du', 'eher …'], A: ['Mira hinterher', 'in die Gondel – zu Rocco'], B: ['Bei Oma Ruth bleiben', 'vielleicht kommt keine mehr'] };
 
 // ================= ORTE =================
 const ME0 = V(-2.6, 0, -8.2), RUN_END = V(-0.45, 0, -2.75), ME2 = V(-0.35, 0, -1.75);
@@ -134,10 +142,14 @@ const bPath = makePath([B0, B0.clone().lerp(B1, 0.5).add(V(0.2, 0, 0)), B1]);
 const bSim = simulate(bPath, { tStart: 11.3, tEnd: 60, acc: 2.4, vmax: 1.35, dec: 2.5, ph0: 2 });
 const R_IN = slotW(0.7, 0.55), B_IN = slotW(-0.75, 0.6);
 const RWAIT = V(0.45, 0, -0.35), BWAIT = V(-0.45, 0, -0.45);
-const r2Path = makePath([R1, V(1.6, 0, -1.0), RWAIT]); const r2Sim = simulate(r2Path, { tStart: T.RB_GO, tEnd: 60, acc: 3.4, vmax: 2.4, dec: 3.2, ph0: 1 });
-const r3Path = makePath([RWAIT, V(0.4, 0, DOOR_Z + 0.3), R_IN]); const r3Sim = simulate(r3Path, { tStart: T.G2_OPEN + 0.4, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 2 });
-const b2Path = makePath([B1, V(2.2, 0, -1.5), V(0.6, 0, -0.9), BWAIT]); const b2Sim = simulate(b2Path, { tStart: T.RB_GO + 0.25, tEnd: 60, acc: 3.4, vmax: 2.6, dec: 3.2, ph0: 0.5 });
-const b3Path = makePath([BWAIT, V(-0.35, 0, DOOR_Z + 0.3), B_IN]); const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.8, tEnd: 60, acc: 2.8, vmax: 1.6, dec: 3, ph0: 1 });
+// Rocco: geht an die Kante (RK), tritt den Spieler in den Abgrund, holt sich Mira, zieht sie in Gondel 2
+const RK = V(2.25, 0, -1.4), VS0 = V(4.9, 0, -3.4), VS = V(2.3, 0, -0.62);
+const r2Path = makePath([R1, R1.clone().lerp(RK, 0.5).add(V(0.15, 0, 0)), RK]); const r2Sim = simulate(r2Path, { tStart: T.RB_GO, tEnd: 80, acc: 2.6, vmax: 1.3, dec: 2.6, ph0: 1 });
+const b2Path = makePath([B1, V(2.2, 0, -1.9), V(0.6, 0, -0.9), BWAIT]); const b2Sim = simulate(b2Path, { tStart: T.RB_GO + 0.25, tEnd: 80, acc: 3.4, vmax: 2.6, dec: 3.2, ph0: 0.5 });
+const b3Path = makePath([BWAIT, V(-0.35, 0, DOOR_Z + 0.3), B_IN]); const b3Sim = simulate(b3Path, { tStart: T.G2_OPEN + 0.8, tEnd: 80, acc: 2.8, vmax: 1.6, dec: 3, ph0: 1 });
+// Opfer: rennt zur Tür, wird von Rocco getreten
+const VICTIM = makePerson({ num: '118', skin: SKINS[2], hair: 'quiff', hairC: HAIRC[1] }); scene.add(VICTIM.root);
+const vPath = makePath([VS0, VS0.clone().lerp(VS, 0.5).add(V(0.2, 0, 0.3)), VS]); const vSim = simulate(vPath, { tStart: T.VRUN, tEnd: 80, acc: 5, vmax: 3.6, dec: 4.4, ph0: 0.7 });
 const ruthPath = makePath([RUTH0, RUTH0.clone().lerp(RUTH1, 0.5).add(V(-0.3, 0, 0)), RUTH1]);
 const ruthSim = simulate(ruthPath, { tStart: T.RUTH_GO, tEnd: 60, acc: 1.4, vmax: 0.95, dec: 1.6, ph0: 0 });
 
@@ -148,24 +160,28 @@ const M_LEAD0 = runPath.at(GAP).addScaledVector(left0, 0.34);
 const dirE = runPath.tan(runPath.L - 0.05), leftE = V(dirE.z, 0, -dirE.x);
 const M_END = RUN_END.clone().addScaledVector(dirE, 0.05).addScaledVector(leftE, 0.72);
 const M_IN = V(0.12, 0, DOOR_Z + 0.45);
-const mPath2 = makePath([M_END, V(0.05, 0, -0.75), V(0.1, 0, DOOR_Z + 0.05), M_IN]);
-const mSim2 = simulate(mPath2, { tStart: T.MIRA_DOOR, tEnd: 60, acc: 3.6, vmax: 2.0, dec: 3.4, ph0: 0.5 });
+const RG = M_END.clone().add(V(0.42, 0, 0.62));            // Rocco vor Mira
+const RIN2 = V(0.5, 0, DOOR_Z + 1.15);                       // Rocco in der Kabine, hält Mira fest
+const r3Path = makePath([RK, RK.clone().lerp(RG, 0.5).add(V(0.25, 0, 0.1)), RG]); const r3Sim = simulate(r3Path, { tStart: T.R_TO_MIRA, tEnd: 80, acc: 3.4, vmax: 2.8, dec: 3.2, ph0: 2 });
+const r4Path = makePath([RG, V(0.45, 0, -0.9), V(0.45, 0, DOOR_Z + 0.2), RIN2]); const r4Sim = simulate(r4Path, { tStart: T.PULL, tEnd: 80, acc: 2.4, vmax: 1.5, dec: 2.6, ph0: 0.4 });
+const mPath2 = makePath([M_END, V(0.12, 0, -0.95), V(0.12, 0, DOOR_Z + 0.05), M_IN]);
+const mSim2 = simulate(mPath2, { tStart: T.PULL + 0.25, tEnd: 80, acc: 2.2, vmax: 1.45, dec: 2.8, ph0: 0.5 });
 function miraState(t) {
   if (t < T.GRAB - 0.1) return { pos: M0.clone(), v: 0, a: 0, ph: 0, phase: 'idle' };
   if (t < T.GO - LEAD) { const st = stepState(M0, M_LEAD0, T.GRAB - 0.1, T.GO - LEAD - T.GRAB + 0.1, t); return { ...st, phase: 'step' }; }
   if (t < E1 + 0.2) { const m = mRun(t + LEAD); const s = Math.min(m.s, mRun(t).s + 0.22) + GAP; const tg = runPath.tan(Math.min(s, runPath.L)); const k = smooth((t - (E1 - 0.7)) / 0.9);
     const p = (s <= runPath.L ? runPath.at(s) : RUN_END.clone().addScaledVector(dirE, s - runPath.L)); const lf = V(tg.z, 0, -tg.x); p.addScaledVector(lf, 0.34);
     return { pos: p.lerp(M_END, k * 0.9), yaw: Math.atan2(tg.x, tg.z), v: m.v, a: m.a, ph: m.ph + 1.2, phase: 'run' }; }
-  if (t < T.MIRA_DOOR) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
+  if (t < T.PULL + 0.25) return { pos: M_END.clone(), v: 0, a: 0, ph: 0, phase: 'stand' };
   const m = mSim2(t); return { pos: mPath2.at(m.s), yaw: mSim2.yaw(t), v: m.v, a: m.a, ph: m.ph, phase: 'door' };
 }
 
 // ================= STATISTEN (≈ 46, jeder mit eigenem Verhalten) =================
-const AVOID_SEG = [[ME0, RUN_END, 1.15], [RUN_END, K1, 0.9], [K0, K1, 0.8], [RUTH0, RUTH1, 0.9], [R0, R1, 0.85], [B0, B1, 0.85], [M0, M_LEAD0, 0.9], [RUN_END, EDGE_P, 0.9], [R1, RWAIT, 0.7], [B1, BWAIT, 0.7], [RUN_END, RUTH1, 0.8]];
+const AVOID_SEG = [[ME0, RUN_END, 1.15], [RUN_END, K1, 0.9], [K0, K1, 0.8], [RUTH0, RUTH1, 0.9], [R0, R1, 0.85], [B0, B1, 0.85], [M0, M_LEAD0, 0.9], [RUN_END, EDGE_P, 0.9], [B1, BWAIT, 0.7], [RUN_END, RUTH1, 0.8], [VS0, VS, 0.9], [R1, RK, 0.8], [RK, VS, 0.9], [RK, M_END, 0.9]];
 const segDist = (p, a, b) => { const ab = b.clone().sub(a), t = THREE.MathUtils.clamp(p.clone().sub(a).dot(ab) / ab.lengthSq(), 0, 1); return p.distanceTo(a.clone().addScaledVector(ab, t)); };
 const freeSpot = (p, r = 0) => AVOID_SEG.every(([a, b, d]) => segDist(p, a, b) > d + r) && Math.abs(p.x) < 9.4 && p.z > -13.6;
 const crowd = [], spots = [];
-const START_AVOID = [[ME0, 1.1], [M0, 0.9], [K0, 0.9], [R0, 0.9], [B0, 0.9], [RUTH0, 0.9], [M_LEAD0, 0.8]];
+const START_AVOID = [[ME0, 1.1], [M0, 0.9], [K0, 0.9], [R0, 0.9], [B0, 0.9], [RUTH0, 0.9], [M_LEAD0, 0.8], [VS0, 1.0]];
 const VIEW_G = ME0.clone().add(V(0, 0, 1.75).sub(ME0).setY(0).setLength(5.0));
 const freeStart = p => START_AVOID.every(([q, d]) => q.distanceTo(p) > d) && segDist(p, ME0, VIEW_G) > 0.8 && Math.abs(p.x) < 9.4 && p.z > -13.6 && p.z < -2.4;
 const okSpot = (p, d = 0.62) => freeStart(p) && spots.every(q => q.distanceTo(p) > d);
@@ -200,7 +216,7 @@ for (const c of crowd) {
 const byArrival = [...crowd].sort((a, b) => a.est - b.est);
 const SLOTS = []; for (const lz of [0.75, 0.05, -0.65]) for (const lx of [-1.0, -0.33, 0.33, 1.0]) SLOTS.push([lx + (r2() - 0.5) * 0.08, lz + (r2() - 0.5) * 0.08]);
 // Ziele am Rand für alle anderen (Gedränge vor der Kante, Spur für Julian, Kalle, Rocco frei)
-const FRONT = []; for (let k = 0; k < 400 && FRONT.length < 48; k++) { const p = V(-6.5 + r2() * 13, 0, -0.55 - r2() * 3.6); if (Math.abs(p.x) < 1.25 && p.z > -1.1) continue; if (p.x > -1.8 && p.x < 1.2 && p.z > -2.5) continue; if (segDist(p, RUN_END, R1) < 0.75 || segDist(p, RUN_END, RUTH1) < 1.0) continue; if (freeSpot(p, 0.1) && p.distanceTo(K2) > 0.9 && FRONT.every(q => q.distanceTo(p) > 0.62)) FRONT.push(p); }
+const FRONT = []; for (let k = 0; k < 400 && FRONT.length < 48; k++) { const p = V(-6.5 + r2() * 13, 0, -0.55 - r2() * 3.6); if (Math.abs(p.x) < 1.25 && p.z > -1.1) continue; if (p.x > -1.8 && p.x < 1.2 && p.z > -2.5) continue; if (segDist(p, RUN_END, R1) < 0.75 || segDist(p, RUN_END, RUTH1) < 1.0 || segDist(p, RUN_END, VS) < 0.9 || segDist(p, VS0, VS) < 0.9 || p.distanceTo(VS) < 1.4) continue; if (freeSpot(p, 0.1) && p.distanceTo(K2) > 0.9 && FRONT.every(q => q.distanceTo(p) > 0.62)) FRONT.push(p); }
 FRONT.sort((a, b) => a.distanceTo(DOORPT) - b.distanceTo(DOORPT));
 let doorFree = T.RUSH + 1.2, fi = 0, pushers = 0;
 byArrival.forEach((c, rank) => {
@@ -229,7 +245,7 @@ byArrival.forEach((c, rank) => {
   }
   c.arrive = c.sim.stopTime;
   c.back = V((r2() - 0.5) * 0.5, 0, -0.6 - r2() * 0.7);
-  if (c.target) { const blocked = q => (q.x > -1.9 && q.x < 1.3 && q.z > -2.6) || segDist(q, RUN_END, RUTH1) < 1.1 || segDist(q, RUN_END, R1) < 0.8;
+  if (c.target) { const blocked = q => (q.x > -1.9 && q.x < 1.3 && q.z > -2.6) || segDist(q, RUN_END, RUTH1) < 1.1 || segDist(q, RUN_END, R1) < 0.8 || segDist(q, RUN_END, VS) < 0.9 || q.distanceTo(VS) < 1.2;
     if (blocked(c.target.clone().add(c.back))) { const sx = c.target.x > -0.3 ? 1 : -1; c.back = V(sx * (0.9 + r2() * 0.5), 0, -0.2 - r2() * 0.3); }
     if (c.pusher) { c.pushBack = V(c.target.x > 0 ? 1.9 : -1.9, 0, -0.75); c.back = V(Math.sign(c.pushBack.x) * 0.6, 0, -0.3); } }
 });
@@ -243,24 +259,31 @@ scene.traverse(o => { if (o.isMesh && o.geometry && o.geometry.type === 'CircleG
 const head = P => { P.root.updateMatrixWorld(true); return new THREE.Vector3().setFromMatrixPosition(P.head.matrixWorld); };
 const gondolaPt = (G, dy = -3.6) => t => G.root.position.clone().add(V(0, dy, 0));
 const fallPt = t => { G1.root.updateMatrixWorld(true); const p = new THREE.Vector3().setFromMatrixPosition(G1.cabin.matrixWorld).add(V(0, 1.2, 0)); p.y = Math.max(p.y, -9); return p; };
-const LOOK = [   // ruhiger Kopf: Mitte → links → ruhig nach rechts → Gondel anvisieren und festhalten
-  [0, 0, () => V(0.3, 1.55, -1.0), 0],
+const victimPt = () => { VICTIM.root.updateMatrixWorld(true); const p = wpos(VICTIM.head); p.y = Math.max(p.y, -6); return p; };
+const LOOK = [   // ruhiger Kopf; von Bild 1 an eine leichte Bewegung nach links
+  [0, 0, t => V(0.3 + 1.5 * t, 1.55, -1.0 - 0.5 * t), 0],
   [0.6, 1.2, () => V(4.6, 1.7, -5.0), 0],
   [2.0, 1.6, () => V(-5.0, 1.6, -4.2), 0],
   [3.7, 1.45, gondolaPt(G1), 0],
-  [7.0, 0.6, () => V(0, 1.1, 0.6), 0],                     // Tür geht auf
-  [7.7, 0.6, () => V(0.8, -0.8, 2.6), 0],                  // Blick in den Abgrund
-  [8.35, 0.6, () => head(ROCCO), 0],                       // Rocco
-  [9.15, 0.55, () => V(0.2, 1.2, -2.2), 0],                // alle rennen los
-  [T.TURN_MIRA, 0.85, () => M0.clone().add(V(0, 1.52, 0)), 0],   // Mira spricht von rechts: schneller hin
+  [7.0, 0.6, () => V(0, 1.1, 0.6), 0],
+  [7.7, 0.6, () => V(0.8, -0.8, 2.6), 0],
+  [8.35, 0.6, () => head(ROCCO), 0],
+  [9.15, 0.55, () => V(0.2, 1.2, -2.2), 0],
+  [T.TURN_MIRA, 0.85, () => M0.clone().add(V(0, 1.52, 0)), 0],
   [T.GRAB - 0.25, 1.4, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0],
   [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0],
   [E1 - 0.45, 0.8, () => head(KALLE), 0],
   [T.G1_DEP - 0.35, 0.7, gondolaPt(G1, -4.0), 0],
   [T.SNAP + 0.05, 0.35, fallPt, 0],
-  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0],
-  [T.GONG2, 1.7, gondolaPt(G2), 0],
-  [T.RUTH_TURN, 1.6, () => head(RUTH), 0],               // Ruth ruft von hinten
+  [VO.kalle3 - 0.15, 1.0, () => head(KALLE), 0],             // Kalle: „Oh Gott …“
+  [VO.mira3 - 0.35, 1.35, () => head(MIRA), 0],              // Mira: „Das hätten wir sein können.“
+  [T.ROCCO_TURN - 0.1, 0.9, () => head(ROCCO), 0],           // Rocco klatscht
+  [T.GONG2, 1.6, gondolaPt(G2), 0],
+  [T.KICK - 0.65, 0.6, () => wpos(VICTIM.head).lerp(wpos(ROCCO.head), 0.5), 0],   // Rocco und der Spieler an der Kante
+  [T.KICK + 0.1, 0.8, () => V(2.5, -0.6, 1.0), 0],                       // er fällt
+  [T.R_TO_MIRA + 0.55, 0.9, () => wpos(ROCCO.head).lerp(wpos(MIRA.head), 0.5), 0],   // Rocco packt Mira
+  [T.PULL + 0.4, 0.9, () => head(MIRA), 0],
+  [T.RUTH_TURN, 1.6, () => head(RUTH), 0],                   // Ruth ruft von hinten
   [T.BACK_TURN, 1.5, () => head(MIRA), 0],
 ];
 function glanceAt(t) { return [0, 0]; }
@@ -407,10 +430,10 @@ export function applyFrame(t) {
   if (ms.phase === 'idle') { const toG = yawTo(M0, tc < 6.8 ? G1pos : V(0.3, 0, 1.6)); myaw = tc < T.TURN_MIRA ? lerpAng(yawTo(M0, V(-6, 0, -9)), toG, smooth((tc - 1.2) / 0.8)) + noise(tc, 0.7, 1) * 0.2 : lerpAng(toG, yawTo(M0, camPos), smooth((tc - T.TURN_MIRA + 0.1) / 0.5)); mlook = tc < T.TURN_MIRA ? noise(tc, 1.8, 3) * 0.5 : 0; }
   else if (ms.phase === 'step') myaw = lerpAng(yawTo(M0, camPos), Math.atan2(dir0.x, dir0.z), smooth((tc - T.GRAB) / 0.5));
   else if (ms.phase === 'run') { myaw = ms.yaw; mlook = 0.5 + noise(tc, 1.6, 2) * 0.2; if (tc > E1 - 0.3) { myaw = lerpAng(ms.yaw, yawTo(ms.pos, G1pos), smooth((tc - E1 + 0.3) / 0.6)); mlook = 0.4 * (1 - smooth((tc - E1) / 0.5)); } }
-  else if (ms.phase === 'stand') { myaw = yawTo(ms.pos, tc < T.SNAP + 2.6 ? (tc > T.SNAP ? PIT : G1pos) : tc < T.GONG2 ? ROCCO.root.position : G2pos); mlook = noise(tc, 1.2, 5) * 0.25; }
-  else myaw = ms.v > 0.25 ? ms.yaw : lerpAng(mSim2.yaw(tc), yawTo(ms.pos, camPos), smooth((tc - mSim2.stopTime + 0.25) / 0.6));
-  setPerson(MIRA, ms.pos, myaw, { v: ms.v, a: ms.a, ph: ms.ph, t: tc, seed: 1, brow: 0.95, look: mlook, mouth: talking('mira', tc) });
-  if (ms.phase === 'stand') { handToMouth(MIRA, pulse(tc, T.SNAP + 0.25, T.SNAP + 2.4, 0.3, 0.5), myaw); }
+  else if (ms.phase === 'stand') { myaw = yawTo(ms.pos, tc < T.SNAP + 2.6 ? (tc > T.SNAP ? PIT : G1pos) : tc < VO.mira3 - 0.2 ? KALLE.root.position : tc < VO.mira3 + 3.3 ? camPos : tc < T.GONG2 ? ROCCO.root.position : tc < T.KICK - 0.3 ? G2pos : tc < T.R_TO_MIRA + 0.3 ? VS : ROCCO.root.position); mlook = tc > T.GRAB2 ? 0.6 * Math.sin(tc * 6) : noise(tc, 1.2, 5) * 0.25; }
+  else { myaw = ms.v > 0.25 ? ms.yaw : lerpAng(mSim2.yaw(tc), yawTo(ms.pos, camPos), smooth((tc - mSim2.stopTime + 0.25) / 0.6)); if (ms.v > 0.25) mlook = -0.9; }
+  setPerson(MIRA, ms.pos, myaw, { v: ms.v, a: ms.a, ph: ms.ph, t: tc, seed: 1, brow: 0.95, look: mlook, mouth: talking('mira', tc), lean: tc > T.GRAB2 && tc < T.PULL + 0.4 ? -0.18 : 0 });
+  if (ms.phase === 'stand' && tc < T.GRAB2) { handToMouth(MIRA, Math.max(pulse(tc, T.SNAP + 0.25, T.SNAP + 2.4, 0.3, 0.5), pulse(tc, T.KICK + 0.2, T.KICK + 1.8, 0.25, 0.5)), myaw); }
   const HOLD0 = T.GRAB + 0.25, HOLD1 = T.SNAP + 0.1;
   const grabK = smooth((tc - HOLD0) / 0.35) * (1 - smooth((tc - HOLD1) / 0.3));
   const w = smooth(me.v / 0.8), rr = smooth((me.v - 1.6) / 3.2);
@@ -433,10 +456,11 @@ export function applyFrame(t) {
   { let p, y, st = { v: 0, a: 0, ph: 0 };
     if (tc < T.KALLE_ASIDE) { const s = kSim(tc); p = kPath.at(s.s); st = s; y = s.moving ? kSim.yaw(tc) : yawTo(p, G1pos); if (tc < T.RUSH + 0.7) y = lerpAng(yawTo(p, V(-4, 0, -7)), yawTo(p, G1pos), smooth((tc - 2.2) / 0.8)); if (tc > E1 - 0.9) y = lerpAng(y, yawTo(p, camPos), smooth((tc - E1 + 0.9) / 0.6)); }
     else { const ss = stepState(K1, K2, T.KALLE_ASIDE, 1.0, tc); p = ss.pos; st = ss; y = ss.moving ? yawTo(K1, K2) : yawTo(p, tc < T.SNAP + 3 ? (tc > T.SNAP ? PIT : G1pos) : tc < T.GONG2 ? ROCCO.root.position : G2pos); if (tc > T.KALLE_ASIDE + 1.0 && tc < T.KALLE_ASIDE + 1.8) y = lerpAng(yawTo(K1, K2), y, smooth((tc - T.KALLE_ASIDE - 0.8) / 0.6)); }
+    if (tc > VO.kalle3 - 0.3 && tc < VO.kalle3 + 3.0) y = lerpAng(y, yawTo(p, camPos), pulse(tc, VO.kalle3 - 0.3, VO.kalle3 + 2.8, 0.5, 0.5)); if (tc > T.KICK - 0.2 && tc < T.R_TO_MIRA + 1) y = yawTo(p, VS);
     setPerson(KALLE, p, y, { ...st, t: tc, seed: 3, brow: 0.8, mouth: talking('kalle', tc) });
     const armK = smooth((tc - (E1 - 0.6)) / 0.4) * (1 - smooth((tc - T.KALLE_ASIDE - 0.05) / 0.4));
     if (armK > 0.01) { KALLE.root.updateMatrixWorld(true); const sh = wpos(KALLE.arm[1].sh); reachArm(KALLE, 1, sh.clone().add(V(0, -0.6, 0)).lerp(camera.localToWorld(V(0.05, -0.38, -0.62)), armK * 0.85), V(0, -1, 0).addScaledVector(rightOf(y), -0.6).normalize()); }
-    handsToHead(KALLE, pulse(tc, T.SNAP + 0.2, T.SNAP + 2.3, 0.3, 0.6), y);
+    handsToHead(KALLE, Math.max(pulse(tc, T.SNAP + 0.2, T.SNAP + 2.3, 0.3, 0.6), pulse(tc, T.KICK + 0.2, T.KICK + 1.9, 0.3, 0.5)), y);
   }
   // --- Rocco ---
   { let p, y, st;
@@ -444,14 +468,19 @@ export function applyFrame(t) {
       if (tc < 11.0) y = lerpAng(yawTo(p, G1pos), yawTo(p, camPos), pulse(tc, 8.2, 10.3, 0.5, 0.5));
       if (tc > T.SNAP && tc < T.ROCCO_TURN - 0.4) y = yawTo(p, PIT);
       if (tc >= T.ROCCO_TURN - 0.4) y = lerpAng(yawTo(p, PIT), yawTo(p, camPos), smooth((tc - T.ROCCO_TURN + 0.4) / 0.5)); }
-    else if (tc < T.G2_OPEN + 0.4) { const s = r2Sim(tc); p = r2Path.at(s.s); st = s; y = s.moving ? r2Sim.yaw(tc) : yawTo(p, G2pos); }
-    else { const s = r3Sim(tc); p = r3Path.at(s.s); st = s; y = s.moving ? r3Sim.yaw(tc) : lerpAng(r3Sim.yaw(tc), yawTo(p, camPos), smooth((tc - r3Sim.stopTime) / 0.6)); }
-    const grin = (tc > 8.4 && tc < 10.2) || (tc > T.ROCCO_TURN && tc < 27) || tc > 33;
+    else if (tc < T.R_TO_MIRA) { const s = r2Sim(tc); p = r2Path.at(s.s); st = s; y = s.moving ? r2Sim.yaw(tc) : lerpAng(yawTo(p, G2pos), yawTo(p, VS), smooth((tc - (T.KICK - 0.9)) / 0.4)); }
+    else if (tc < T.PULL) { const s = r3Sim(tc); p = r3Path.at(s.s); st = s; y = s.moving ? r3Sim.yaw(tc) : yawTo(p, M_END); }
+    else { const s = r4Sim(tc); p = r4Path.at(s.s); st = s; y = s.moving ? r4Sim.yaw(tc) : lerpAng(r4Sim.yaw(tc), yawTo(p, camPos), smooth((tc - r4Sim.stopTime) / 0.6)); }
+    const grin = (tc > 8.4 && tc < 10.2) || (tc > T.ROCCO_TURN && tc < T.ROCCO_TURN + 3) || (tc > T.KICK + 0.5 && tc < T.R_TO_MIRA + 0.2) || tc > T.PULL + 2.5;
     setPerson(ROCCO, p, y, { ...st, t: tc, seed: 8, brow: grin ? 0.1 : 0.4, mouth: talking('rocco', tc) + (grin ? 0.35 : 0) });
     ROCCO.root.updateMatrixWorld(true); const f = fwdOf(y), r = rightOf(y);
     // Fingerknacken: Hände vor der Brust ineinander
     const kn = pulse(tc, 8.45, 9.9, 0.3, 0.3); if (kn > 0.01) { const c = wpos(ROCCO.spine).add(V(0, 0.2, 0)).addScaledVector(f, 0.3); for (const s of [-1, 1]) reachArm(ROCCO, s, wpos(ROCCO.arm[s].sh).add(V(0, -0.6, 0)).lerp(c.clone().addScaledVector(r, -s * 0.03), kn), V(0, -1, 0).addScaledVector(r, -s).normalize()); }
     // langsames, höhnisches Klatschen
+    // Tritt: Ausholen, Bein nach vorn, zurück
+    const u = tc - T.KICK; if (u > -0.36 && u < 0.62) { const L = ROCCO.leg[-1]; let ang, kn2;
+      if (u < -0.15) { const k = smooth((u + 0.36) / 0.21); ang = 0.4 * k; kn2 = 1.15 * k; } else if (u < 0.03) { const k = smooth((u + 0.15) / 0.18); ang = 0.4 - 1.95 * k; kn2 = 1.15 * (1 - k) + 0.05; } else if (u < 0.2) { ang = -1.55; kn2 = 0.05; } else { const k = smooth((u - 0.2) / 0.42); ang = -1.55 * (1 - k); kn2 = 0.05 * (1 - k); }
+      L.hip.rotation.x = ang; L.kn.rotation.x = kn2; ROCCO.spine.rotation.x += -0.3 * Math.min(1, Math.abs(ang)); for (const sd of [-1, 1]) { ROCCO.arm[sd].sh.rotation.z = sd * 0.5 * Math.min(1, Math.abs(ang)); } }
     const cl = pulse(tc, T.ROCCO_TURN + 0.2, VO.rocco + 2.7, 0.35, 0.35); if (cl > 0.01) { const gap = 0.05 + 0.11 * Math.pow(Math.abs(Math.sin((tc - T.ROCCO_TURN) * 3.4)), 0.7); const c = wpos(ROCCO.spine).add(V(0, 0.24, 0)).addScaledVector(f, 0.4); for (const s of [-1, 1]) reachArm(ROCCO, s, wpos(ROCCO.arm[s].sh).add(V(0, -0.6, 0)).lerp(c.clone().addScaledVector(r, -s * gap), cl), V(0, -0.6, 0).addScaledVector(r, -s).normalize()); }
   }
   // --- Bulle ---
@@ -461,11 +490,22 @@ export function applyFrame(t) {
     else { const s = b3Sim(tc); p = b3Path.at(s.s); st = s; y = s.moving ? b3Sim.yaw(tc) : lerpAng(b3Sim.yaw(tc), yawTo(p, camPos), smooth((tc - b3Sim.stopTime) / 0.6)); }
     setPerson(BULLE, p, y, { ...st, t: tc, seed: 9, brow: 0.2 });
     if (tc > T.RB_GO + 0.25 && tc < T.G2_OPEN + 1.0) crossArms(BULLE, y); }
+  // --- Opfer: rennt zur Tür, wird getreten, stürzt rückwärts in den Abgrund ---
+  { const P = VICTIM; const s = vSim(tc); let p, y, st = { v: s.v, a: s.a, ph: s.ph };
+    if (tc < T.KICK) { p = vPath.at(s.s); y = s.moving ? vSim.yaw(tc) : lerpAng(yawTo(p, V(0, 0, -0.35)), yawTo(p, RK), smooth((tc - (T.KICK - 0.6)) / 0.35)); if (s.s < 0.01 && !s.moving) { y = yawTo(p, G1pos) + noise(tc, 0.5, 4) * 0.3; const jj = jostle({ seed: 4.4 }, tc, 0, 0.05); p = p.clone().add(jj.off); st = { v: jj.v, a: 0, ph: jj.ph }; } }
+    else { const VE = V(2.36, 0, 0.42); const s2 = stepState(VS, VE, T.KICK, 0.42, tc); p = s2.pos; y = yawTo(VS, RK); st = { v: s2.v, a: 0, ph: s2.ph }; }
+    setPerson(P, p, y, { ...st, t: tc, seed: 4, brow: tc > T.KICK - 0.4 ? 1 : 0.5, mouth: tc > T.KICK ? 0.95 : 0 });
+    if (tc > T.KICK) { const f = tc - T.KICK, g = Math.max(0, tc - T.VFALL); P.root.rotation.order = 'YXZ'; P.root.rotation.x = -(0.55 * smooth(f / 0.42) + 1.6 * g + 1.2 * g * g); P.root.position.y = -0.5 * 9.81 * g * g; P.root.position.add(fwdOf(y).multiplyScalar(-1.1 * g));
+      for (const sd of [-1, 1]) { P.arm[sd].sh.rotation.x = -2.3 + 0.4 * Math.sin(tc * 9 + sd); P.arm[sd].sh.rotation.z = sd * 0.6; } P.root.visible = tc < T.VIMPACT - 0.25; }
+  }
+  // --- Rocco hält Mira am Handgelenk (seine rechte, ihre linke Hand) ---
+  { const hk = smooth((tc - T.GRAB2) / 0.3); if (hk > 0.01) { ROCCO.root.updateMatrixWorld(true); MIRA.root.updateMatrixWorld(true); const a1 = wpos(ROCCO.arm[-1].sh), a2 = wpos(MIRA.arm[1].sh); const meet = a1.clone().lerp(a2, 0.55).add(V(0, -0.12, 0));
+    reachArm(ROCCO, -1, a1.clone().add(V(0, -0.55, 0)).lerp(meet, hk), V(0, -1, 0)); reachArm(MIRA, 1, a2.clone().add(V(0, -0.55, 0)).lerp(meet.clone().add(V(0, 0.02, 0)), hk), V(0, -1, 0)); } }
   // --- Oma Ruth ---
   { const s = ruthSim(tc); const p = ruthPath.at(s.s); const y = s.moving ? ruthSim.yaw(tc) : yawTo(p, tc < T.RUTH_GO ? G1pos : camPos);
     setPerson(RUTH, p, y, { v: s.v * 1.5, a: 0, ph: s.ph, t: tc, seed: 11, brow: 1, lean: 0.22, mouth: talking('ruth', tc) });
     if (tc < T.RUTH_GO) handToMouth(RUTH, pulse(tc, T.SNAP + 0.3, T.SNAP + 3.5, 0.3, 0.6), y);
-    reach(RUTH, smooth((tc - VO.ruth) / 0.4), y, camPos.clone().setY(1.3), 1); }
+    reach(RUTH, smooth((tc - VO.ruth2) / 0.4), y, camPos.clone().setY(1.3), 1); }
 
   // --- Statisten ---
   for (const c of crowd) {
@@ -496,9 +536,9 @@ export function applyFrame(t) {
         const jj = jostle(c, tc, c.arrive, c.pusher ? 0.12 : 0.18); p = p.clone().add(jj.off); st = { v: jj.v, a: 0, ph: jj.ph };
         if (c.pusher && tc > T.G1_CLOSE) { const bs = stepState(c.path.at(c.path.L), c.pushBack, T.G1_CLOSE + 0.1, 1.0, tc); p = bs.pos.add(jj.off); if (bs.moving) st = bs; }
         if (tc > T.SNAP + 0.15) { const bs = stepState(V(0, 0, 0), c.back, T.SNAP + 0.15 + (c.seed % 1) * 0.3, 0.75, tc); p.add(bs.pos); if (bs.moving) st = bs; }
-        y = yawTo(p, tc > T.SNAP ? PIT : G1pos) + noise(tc, 0.9, c.seed) * 0.25; if (tc > T.GONG2 + 0.5 + (c.seed % 1)) y = lerpAng(y, yawTo(p, G2pos), 0.8);
-        mouth = tc > T.SNAP && tc < T.SNAP + 1.6 ? 0.8 : (Math.sin(tc * 1.3 + c.seed * 5) > 0.75 ? Math.abs(Math.sin(tc * 12)) * 0.6 : 0);
-        const sh = pulse(tc, T.SNAP + 0.1 + (c.seed % 1) * 0.3, T.SNAP + 2.2 + (c.seed % 1) * 1.5, 0.3, 0.6);
+        y = yawTo(p, tc > T.SNAP ? PIT : G1pos) + noise(tc, 0.9, c.seed) * 0.25; if (tc > T.GONG2 + 0.5 + (c.seed % 1)) y = lerpAng(y, yawTo(p, G2pos), 0.8); if (tc > T.KICK + 0.1 + (c.seed % 1) * 0.3 && tc < T.R_TO_MIRA + 1.5) y = yawTo(p, VS);
+        mouth = (tc > T.SNAP && tc < T.SNAP + 1.6) || (tc > T.KICK && tc < T.KICK + 1.2) ? 0.8 : (Math.sin(tc * 1.3 + c.seed * 5) > 0.75 ? Math.abs(Math.sin(tc * 12)) * 0.6 : 0);
+        const sh = Math.max(pulse(tc, T.SNAP + 0.1 + (c.seed % 1) * 0.3, T.SNAP + 2.2 + (c.seed % 1) * 1.5, 0.3, 0.6), pulse(tc, T.KICK + 0.15 + (c.seed % 1) * 0.3, T.KICK + 2.0 + (c.seed % 1), 0.25, 0.6));
         const kind = Math.floor(c.seed * 3) % 3;
         after = () => { if (kind === 0) handsToHead(P, sh, y); else if (kind === 1) handToMouth(P, sh, y); else point(P, sh * 0.9, y, V(0, -2, 5));
           if (c.pusher && tc < T.G1_CLOSE + 0.2) reach(P, pulse(tc, c.arrive, T.G1_CLOSE, 0.25, 0.2), y, V(c.path.at(c.path.L).x * 0.5, 1.2, DOOR_Z + 0.5), (c.seed % 1) < 0.5 ? -1 : 1);
@@ -518,11 +558,11 @@ window.renderAt = async (t, q = 0.92) => {
   composer.render();
   octx.filter = 'contrast(1.12) saturate(0.88)'; octx.drawImage(renderer.domElement, 0, 0, W, H); octx.filter = 'none';
   const vg = octx.createRadialGradient(W / 2, H * 0.48, H * 0.28, W / 2, H * 0.5, H * 0.75); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,0.55)'); octx.fillStyle = vg; octx.fillRect(0, 0, W, H);
-  if (t < 0.12) { octx.fillStyle = `rgba(0,0,0,${1 - smooth(t / 0.12)})`; octx.fillRect(0, 0, W, H); }
   if (t < T.CARD) { overlay(octx, t); nameTags(octx, t); frozen = null; } else endCard(octx, t);
   return out.toDataURL('image/jpeg', q);
 };
-window.TIMES = { ...T, VO, END, E1, BOARD_LAST: window.BOARD_LAST, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, crowd: crowd.length };
+window.TIMES = { ...T, VO, END, E1, BOARD_LAST: window.BOARD_LAST, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, r4Stop: r4Sim.stopTime, vStop: vSim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, crowd: crowd.length };
 window.traceAt = t => { applyFrame(t); applyFrame(t); const q = camera.quaternion; return [camera.position.x, camera.position.y, camera.position.z, q.x, q.y, q.z, q.w]; };
 window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)}`; };
+window.voicePan = () => { const SPK = { mira: MIRA, kalle: KALLE, rocco: ROCCO, ruth: RUTH }; return window.VOICE_LINES.map(l => { if (l.who === 'ansage') return { k: l.k, pan: 0, dist: 0 }; const m = (l.a + l.b) / 2; window.traceAt(m); const hp = l.who === 'crowd' ? V(3.6, 1.5, -2.3) : wpos(SPK[l.who].head); const q = camera.worldToLocal(hp.clone()); const d = q.length(); return { k: l.k, pan: Math.max(-1, Math.min(1, q.x / Math.max(0.6, Math.hypot(q.x, q.z)))) , behind: q.z > 0, dist: +d.toFixed(2) }; }); };
 window.VIDEO_READY = true;

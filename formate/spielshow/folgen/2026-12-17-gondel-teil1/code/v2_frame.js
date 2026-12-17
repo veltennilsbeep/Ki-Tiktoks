@@ -7,24 +7,31 @@ scene.traverse(o => { if (o.isMesh && o.geometry && o.geometry.type === 'CircleG
 const head = P => { P.root.updateMatrixWorld(true); return new THREE.Vector3().setFromMatrixPosition(P.head.matrixWorld); };
 const gondolaPt = (G, dy = -3.6) => t => G.root.position.clone().add(V(0, dy, 0));
 const fallPt = t => { G1.root.updateMatrixWorld(true); const p = new THREE.Vector3().setFromMatrixPosition(G1.cabin.matrixWorld).add(V(0, 1.2, 0)); p.y = Math.max(p.y, -9); return p; };
-const LOOK = [   // ruhiger Kopf: Mitte → links → ruhig nach rechts → Gondel anvisieren und festhalten
-  [0, 0, () => V(0.3, 1.55, -1.0), 0],
+const victimPt = () => { VICTIM.root.updateMatrixWorld(true); const p = wpos(VICTIM.head); p.y = Math.max(p.y, -6); return p; };
+const LOOK = [   // ruhiger Kopf; von Bild 1 an eine leichte Bewegung nach links
+  [0, 0, t => V(0.3 + 1.5 * t, 1.55, -1.0 - 0.5 * t), 0],
   [0.6, 1.2, () => V(4.6, 1.7, -5.0), 0],
   [2.0, 1.6, () => V(-5.0, 1.6, -4.2), 0],
   [3.7, 1.45, gondolaPt(G1), 0],
-  [7.0, 0.6, () => V(0, 1.1, 0.6), 0],                     // Tür geht auf
-  [7.7, 0.6, () => V(0.8, -0.8, 2.6), 0],                  // Blick in den Abgrund
-  [8.35, 0.6, () => head(ROCCO), 0],                       // Rocco
-  [9.15, 0.55, () => V(0.2, 1.2, -2.2), 0],                // alle rennen los
-  [T.TURN_MIRA, 0.85, () => M0.clone().add(V(0, 1.52, 0)), 0],   // Mira spricht von rechts: schneller hin
+  [7.0, 0.6, () => V(0, 1.1, 0.6), 0],
+  [7.7, 0.6, () => V(0.8, -0.8, 2.6), 0],
+  [8.35, 0.6, () => head(ROCCO), 0],
+  [9.15, 0.55, () => V(0.2, 1.2, -2.2), 0],
+  [T.TURN_MIRA, 0.85, () => M0.clone().add(V(0, 1.52, 0)), 0],
   [T.GRAB - 0.25, 1.4, () => runPath.at(Math.min(runPath.L, 2.6)).add(V(0, 1.55, 0)), 0],
   [T.GO + 0.25, 0.5, t => { const m = mRun(t); return runPath.at(Math.min(runPath.L, m.s + 2.2)).add(V(0, 1.45, 0)); }, 0],
   [E1 - 0.45, 0.8, () => head(KALLE), 0],
   [T.G1_DEP - 0.35, 0.7, gondolaPt(G1, -4.0), 0],
   [T.SNAP + 0.05, 0.35, fallPt, 0],
-  [T.ROCCO_TURN, 1.3, () => head(ROCCO), 0],
-  [T.GONG2, 1.7, gondolaPt(G2), 0],
-  [T.RUTH_TURN, 1.6, () => head(RUTH), 0],               // Ruth ruft von hinten
+  [VO.kalle3 - 0.15, 1.0, () => head(KALLE), 0],             // Kalle: „Oh Gott …“
+  [VO.mira3 - 0.35, 1.35, () => head(MIRA), 0],              // Mira: „Das hätten wir sein können.“
+  [T.ROCCO_TURN - 0.1, 0.9, () => head(ROCCO), 0],           // Rocco klatscht
+  [T.GONG2, 1.6, gondolaPt(G2), 0],
+  [T.KICK - 0.65, 0.6, () => wpos(VICTIM.head).lerp(wpos(ROCCO.head), 0.5), 0],   // Rocco und der Spieler an der Kante
+  [T.KICK + 0.1, 0.8, () => V(2.5, -0.6, 1.0), 0],                       // er fällt
+  [T.R_TO_MIRA + 0.55, 0.9, () => wpos(ROCCO.head).lerp(wpos(MIRA.head), 0.5), 0],   // Rocco packt Mira
+  [T.PULL + 0.4, 0.9, () => head(MIRA), 0],
+  [T.RUTH_TURN, 1.6, () => head(RUTH), 0],                   // Ruth ruft von hinten
   [T.BACK_TURN, 1.5, () => head(MIRA), 0],
 ];
 function glanceAt(t) { return [0, 0]; }

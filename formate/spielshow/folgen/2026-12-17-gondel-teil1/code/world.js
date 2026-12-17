@@ -87,20 +87,18 @@ const concrete = new THREE.MeshStandardMaterial({ color: 0xffffff, map: pitTex, 
 const TUNNEL = { z: 1.75, y: 3.3, w: 3.5, h: 7.9 };
 const wallBack = toon(0xf4efe6);
 // Wand aus Feldern: von (x0,z0) nach (x1,z1), Wandbild von y=yb bis WH, darunter Beton bis -40
-function wall(a, b, yb = 0, skip) {
+function wall(a, b, yb = 0, holes = []) {
   const d = b.clone().sub(a), L = d.length(), n = Math.ceil(L / PW), dir = d.clone().normalize();
   const nrm = new THREE.Vector3(dir.z, 0, -dir.x); // zeigt in die Halle
   for (let i = 0; i < n; i++) {
     const w = L / n, c = a.clone().addScaledVector(dir, (i + 0.5) * w);
     const g = new THREE.Group(); g.position.copy(c); g.rotation.y = Math.atan2(nrm.x, nrm.z); scene.add(g);
-    if (skip && skip(c)) continue;
     const lxDir = new THREE.Vector3(Math.cos(g.rotation.y), 0, -Math.sin(g.rotation.y));
-    const hz = TUNNEL.z, hx = Math.abs(a.x) > 5 && Math.abs(c.x) > 5 ? Math.sign(c.x) * X : null;
-    const hl = hx !== null ? new THREE.Vector3(hx, 0, hz).sub(c).dot(lxDir) : 1e9;
-    const hasHole = Math.abs(hl) < w / 2 - TUNNEL.w / 2 - 0.05;
+    const hole = holes.find(H => Math.abs(H.p.clone().sub(c).dot(lxDir)) < w / 2 - H.w / 2 - 0.05);
+    const hasHole = !!hole; const hl = hole ? hole.p.clone().sub(c).dot(lxDir) : 0; const HW = hole ? hole.w : 0, HT = hole ? hole.top : 0;
     let geo;
     if (hasHole) {   // Wandfeld mit echtem Loch für den Gondel-Tunnel
-      const H0 = yb, H1 = HALL.WH; const x0 = hl - TUNNEL.w / 2, x1 = hl + TUNNEL.w / 2, y0 = H0, y1 = Math.min(TUNNEL.y + TUNNEL.h / 2, H1 - 0.3);
+      const H0 = yb, H1 = HALL.WH; const x0 = hl - HW / 2, x1 = hl + HW / 2, y0 = H0, y1 = Math.min(HT, H1 - 0.3);
       const sh = new THREE.Shape(); sh.moveTo(-w / 2, H0); sh.lineTo(x0, H0); sh.lineTo(x0, y1); sh.lineTo(x1, y1); sh.lineTo(x1, H0); sh.lineTo(w / 2, H0); sh.lineTo(w / 2, H1); sh.lineTo(-w / 2, H1); sh.lineTo(-w / 2, H0);
       geo = new THREE.ShapeGeometry(sh); const pa = geo.attributes.position, uv = geo.attributes.uv; for (let k = 0; k < pa.count; k++) uv.setXY(k, (pa.getX(k) + w / 2) / w, (pa.getY(k) - H0) / (H1 - H0)); uv.needsUpdate = true;
       const pm = new THREE.Mesh(geo, MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]); pm.position.z = 0.02; g.add(pm);
@@ -117,10 +115,11 @@ function wall(a, b, yb = 0, skip) {
 const { X, Z0, EDGE, FAR, Z1, WH } = HALL;
 const V3 = (x, z) => new THREE.Vector3(x, 0, z);
 // Seitenwände über die ganze Länge; im Bereich des Abgrunds geht das Wandbild bis y=0 und darunter dunkler Beton
-wall(V3(-X, Z0), V3(-X, -0.3), 0); wall(V3(-X, -0.3), V3(-X, Z1), 0);
-wall(V3(X, Z1), V3(X, -0.3), 0); wall(V3(X, -0.3), V3(X, Z0), 0);
+const TOP = TUNNEL.y + TUNNEL.h / 2;
+wall(V3(-X, Z0), V3(-X, -0.3), 0); wall(V3(-X, -0.3), V3(-X, Z1), 0, [{ p: V3(-X, TUNNEL.z), w: TUNNEL.w, top: TOP }]);
+wall(V3(X, Z1), V3(X, -0.3), 0, [{ p: V3(X, TUNNEL.z), w: TUNNEL.w, top: TOP }]); wall(V3(X, -0.3), V3(X, Z0), 0);
 wall(V3(X, Z0), V3(-X, Z0), 0);
-wall(V3(-X, Z1), V3(X, Z1), 0);
+wall(V3(-X, Z1), V3(X, Z1), 0, [{ p: V3(0, Z1), w: 2.3, top: 3.3 }]);
 // Sockelleiste auf den Plattformen
 for (const [z0, z1] of [[Z0, EDGE], [FAR, Z1]]) for (const s of [-1, 1]) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.3, z1 - z0), toon(0xffffff)); b.position.set(s * (X - 0.06), 0.15, (z0 + z1) / 2); scene.add(b); }
 // Decke: gemalter Himmel, gedimmt
@@ -164,14 +163,16 @@ for (const zz of [RAIL_Z, FAR - (RAIL_Z - EDGE)]) {
 }
 // Tunnel-Öffnungen in den Seitenwänden (Gondel-Garage)
 for (const s of [-1, 1]) {
-  const tun = new THREE.Mesh(new THREE.BoxGeometry(6, TUNNEL.h, TUNNEL.w), new THREE.MeshStandardMaterial({ color: 0x1b1c22, roughness: 0.9, side: THREE.BackSide })); tun.position.set(s * (X + 3), TUNNEL.y, TUNNEL.z); scene.add(tun);
-  const endw = new THREE.Mesh(new THREE.PlaneGeometry(TUNNEL.w, TUNNEL.h), new THREE.MeshBasicMaterial({ color: 0x000000 })); endw.position.set(s * (X + 5.9), TUNNEL.y, TUNNEL.z); endw.rotation.y = -s * Math.PI / 2; scene.add(endw);
-  const trail = new THREE.Mesh(new THREE.BoxGeometry(6, 0.5, 0.7), toon(0x3a3a40)); trail.position.set(s * (X + 3), CABLE_Y + 0.62, RAIL_Z); scene.add(trail);
-  const tl = new THREE.PointLight(0xffd9a0, 6, 5, 2); tl.position.set(s * (X + 1.6), TUNNEL.y + 1.6, TUNNEL.z); scene.add(tl);
+  // Schacht: 26 m tief, innen dunkler Beton mit Rippen, Schiene läuft weiter, Licht verliert sich nach hinten
+  const tunMat = new THREE.MeshStandardMaterial({ color: 0x15161a, roughness: 0.95, side: THREE.BackSide });
+  const tun = new THREE.Mesh(new THREE.BoxGeometry(26, TUNNEL.h + 0.4, TUNNEL.w + 0.3), tunMat); tun.position.set(s * (X + 13), TUNNEL.y, TUNNEL.z); scene.add(tun);
+  for (let k = 1; k < 13; k++) { const rib = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.25, TUNNEL.w + 0.3), toon(0x202228)); rib.position.set(s * (X + k * 2), TUNNEL.y + TUNNEL.h / 2 + 0.05, TUNNEL.z); scene.add(rib); }
+  const trail = new THREE.Mesh(new THREE.BoxGeometry(26, 0.5, 0.7), toon(0x2c2c32)); trail.position.set(s * (X + 13), CABLE_Y + 0.62, RAIL_Z); scene.add(trail);
+  const tl = new THREE.PointLight(0xffd9a0, 4, 4.5, 2); tl.position.set(s * (X + 1.2), TUNNEL.y + 2.6, TUNNEL.z); scene.add(tl);
   { const tw = TUNNEL.w, top = Math.min(TUNNEL.y + TUNNEL.h / 2, WH - 0.3); for (const [w, h, dz, cy] of [[0.3, top + 0.3, -tw / 2 - 0.15, top / 2], [0.3, top + 0.3, tw / 2 + 0.15, top / 2], [tw + 0.6, 0.35, 0, top + 0.17]]) { const f = new THREE.Mesh(new RoundedBoxGeometry(0.24, h, w, 2, 0.06), s > 0 ? red : blue); f.position.set(s * (X - 0.12), cy, RAIL_Z + dz); scene.add(f); } }
 }
 // Ziel: leuchtende Tür am anderen Ende
-{ const door = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 3.2), new THREE.MeshBasicMaterial({ color: 0xc8ffd8, fog: false })); door.position.set(0, 1.6, Z1 - 0.05); door.rotation.y = Math.PI; scene.add(door);
+{ const room = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3.4, 5), new THREE.MeshStandardMaterial({ color: 0xbfffd0, emissive: 0x4fbf6a, emissiveIntensity: 0.7, roughness: 0.8, side: THREE.BackSide })); room.position.set(0, 1.7, Z1 + 2.5); scene.add(room);
   const gl = new THREE.PointLight(0x9dffb8, 30, 14, 2); gl.position.set(0, 2, Z1 - 1.5); scene.add(gl);
   for (const [w, h, x, y] of [[0.3, 3.5, -1.25, 1.75], [0.3, 3.5, 1.25, 1.75], [2.8, 0.3, 0, 3.4]]) { const f = new THREE.Mesh(new RoundedBoxGeometry(w, h, 0.2, 2, 0.06), toon(0x5cd65c)); f.position.set(x, y, Z1 - 0.15); scene.add(f); } }
 
