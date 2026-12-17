@@ -18,3 +18,18 @@
 - Licht der Halle gefällt Nils sehr.
 
 **v2 (45 s)**: alles oben umgesetzt, 65 Statisten mit eigenem Verhalten, 13 rote Wachen.
+
+**Nils' Feedback zu v2 (17.12. abends):**
+- Notification-Sound am Anfang noch weiter weg und mit mehr Hall (Direktschall gedämpft, langer Hall).
+- **Kamera ruhig.** Kein ständiges Hin- und Herschauen. Intro: Mitte → einmal nach links → ruhig nach rechts → Spielgerät anvisieren und festhalten, solange es fährt. Schnellere Drehungen nur, wenn von der Seite etwas Wichtiges passiert (z. B. jemand spricht von rechts).
+- **Jede Kopfdrehung läuft weich an und bremst weich ab** (wie die Laufbewegung), nie abrupt starten oder stoppen (Smootherstep).
+- Wand-Tunnel: echtes Loch in der Wand mit Tiefe, nicht „aus der Wand fahren“.
+- **Neue Overall-Farbe der Spieler: #298a81** (Petrol-Grün), Akzent #1d6660. Pink ist raus.
+- Gefallen hat: Sound + kurzer Shake beim Absturz.
+
+**Plot-Regeln ab Teil 2 (für jede neue Folge):**
+- **Länge 1 Minute** bei schnellem Pacing, und jede Folge zeigt einmal alle Bausteine: Hook, Lage erklären, Antagonist tut etwas Brutales, Sympathieträger, Dilemma-Frage.
+- **Teil 1 eines Spiels:** Durchsage erklärt. **Teil 2 und 3:** entweder kurze Durchsage, oder direkt eine hektische Szene als Hook, und danach erklärt eine Figur: „Komm schnell, wir müssen X, sonst Y.“
+- **In jeder Folge Antipathie gegen den Antagonisten** durch eine brutale Tat, die man sieht (z. B. Rocco tritt beim Reinrennen jemanden über die Kante, der in den Abgrund fällt). Danach ein Raunen der Menge, evtl. eingesprochen („Oh mein Gott!“) – nur wenn es akustisch passt. Dann schnappt er sich z. B. ein Mädchen und zieht es mit.
+- **In jeder Folge Sympathie** für eingeschränkte Nebenfiguren (z. B. Oma Ruth: „Warte auf mich, ich muss mitkommen!“).
+- **Brutalität in jeder Folge zeigen.** Schüsse dürfen angedeutet werden: Das Wort „schießen“ ist okay, „erschießen“ nicht verwenden.

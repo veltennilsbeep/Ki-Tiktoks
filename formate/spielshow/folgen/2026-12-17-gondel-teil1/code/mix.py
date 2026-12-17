@@ -21,7 +21,9 @@ LOOP = 'aloop=loop=-1:size=2e6,'
 sfx('room_tone', 0, -26, LOOP, DUR, 0.1)
 sfx('people_indoor', 0, -22, LOOP + 'lowpass=f=2500,', 9.8, 0.05, 1.2)
 # Gong (Nils' Notification-Sound) mit Hallen-Hall, auch vor der 2. Durchsage und bei der Karte
-for t in (T['GONG1'], T['GONG2']): sfx('sfx_nachricht', t, 0, 'highpass=f=180,' + HALL, 2.2, 0, 0.8)
+# weit weg in der großen Halle: Direktschall gedämpft, langer Hall (SFX dürfen dumpf sein, Stimmen nicht)
+FAR = 'highpass=f=200,lowpass=f=3200,aecho=0.8:0.88:110|240|390|580|820|1100:0.55|0.42|0.32|0.22|0.14|0.08,'
+for t in (T['GONG1'], T['GONG2']): sfx('sfx_nachricht', t, -1, FAR, 3.0, 0, 1.2)
 sfx('sfx_nachricht', T['CARD'], -2, 'highpass=f=180,', 1.6)
 sfx('rollen', T['G1_IN0'], -16, 'lowpass=f=1400,', T['G1_IN1'] - T['G1_IN0'] + 0.6, 0.8, 0.9)
 sfx('tuer_metall', T['G1_OPEN'], -11, 'lowpass=f=4000,', 1.6)
