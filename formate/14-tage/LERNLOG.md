@@ -47,7 +47,12 @@
 | 10.–11.12. | F1 / F2 / F3 / F4 | TikTok | 1.515.798 / 253.753 / 131.538 / 502.705 | – | – | Stand 16.12. |
 | 10.–13.12. | YouTube Tag 1–8 | YouTube | 47.063 / 49.389 / 161.190 / 247.273 / 107.945 / **368.904** / 245.008 / 140.011 | Ø 17–27 s (≈ 40–45 %) | – | Tag 6 Haut ist der YouTube-Hit |
 | 16.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 7.280 → **7.650 (+370)** |
+| 16.12. | F13 Führerschein (56 s, 10:00) | TikTok | 28.871 | – | – | 1.996 Likes, 98 Komm. nach ~21 h (F11: 33k) |
+| 16.12. | F14 Haltung (57 s, 18:00) | TikTok | 9.870 | – | – | 760 Likes, 49 Komm. nach ~13 h – **Tiefpunkt der Staffel** (F12: 17,6k) |
+| 15.12. | F11 / F12 | TikTok | 41.115 / 29.706 | – | – | Stand 17.12. |
+| 17.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 7.650 → **7.850 (+200)**; Videowerte seit 16.12. nicht aktualisiert |
 
+- 17.12. (Analyse): Abwärtstrend hält an: F13 Führerschein 29k nach 21 h, **F14 Haltung nur 9,9k nach 13 h**. YouTube +200 Abos (7.850). Heute die letzten beiden Folgen: F15 Date-Vorbereitung 10:00 (erstmals mit neuem Intro) und „Das Date“ 18:00 – danach ist für ron.films **nichts eingeplant** (Metricool ab 18.12. leer). Ob das neue Intro den Abfall bremst, sieht man morgen an F15. Staffel 2 ist in der README erwähnt, aber noch nicht angelegt.
 - 16.12. (Analyse): **Jetzt bröckelt es doch:** F11 Ernährung 33k nach 21 h (F9: 74k), F12 Schlaf 17,6k nach 13 h (F10: 54k) – die Folgen ab F11 holen nur noch ein Drittel bis die Hälfte. Wahrscheinlich Serienmüdigkeit + weniger „Glow-up“-Kategorien mit Bildwirkung (Ernährung/Schlaf zeigen wenig Verwandlung). YouTube: Tag 6–8 mit 140–369k sehr stark, Abos +370 (7.650), aber der Zuwachs schrumpft weiter. F13–F16 sind eingeplant (bis 17.12.). **Die Staffel endet morgen – was danach auf ron.films kommt, ist jetzt die wichtigste offene Frage** (Staffel 2 mit neuer Figur/neuem Countdown solange die Reichweite da ist).
 - 15.12. (Analyse): **TikTok hat sich auf ~55–80k pro Folge eingependelt** (F9 Bart 74k nach 21 h, F10 Training 54k nach 13 h – beide auf F7/F8-Niveau, das Abbröckeln stoppt). F1 bei 1,47 Mio. **YouTube-Abos nur noch +820 (7.280)** nach +2.980 am Vortag – die YouTube-Welle flacht ab; ob das lange Video (Endsequenz ab F9) Wiedergabestunden bringt, sieht man erst, wenn Metricool die Videowerte nachliefert.
 

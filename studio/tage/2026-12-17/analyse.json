@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Heute ist Staffelfinale bei 14 Tage (F15 10:00, Das Date 18:00) – danach ist für ron.films nichts eingeplant, und die Kurve fällt weiter (F14 Haltung nur 9,9k nach 13 h). Tier Architekt: Metricool liefert für TikTok keine neuen Zahlen (Ratte fehlt), Rennmaus v2 läuft heute 10:00, morgen Bartagame. Notfall-Alarm: Hallenbad läuft heute, aber für morgen ist noch nichts freigegeben (Achterbahn wartet) – und der YouTube-Abozuwachs ist von +150 auf +20 eingebrochen.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F1 1.534.121 · F4 505.422 · F2 255.569 · F5 140.405 · F3 133.068 · F6 102.460 · F9 89.753 · F8 87.209 · F10 79.503 · F7 78.868 · F11 41.115 · F12 29.706 · F13 Führerschein 28.871 (21 h) · F14 Haltung 9.870 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F13 98 / F14 49 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 6 368.904 · Tag 4 247.273 · Tag 7 245.008 · Tag 3 161.190 · Tag 8 140.011 (Werte von gestern) · Abos 7.650 → 7.850 (+200)",
+     "wiedergabe": "Ø 22–27 s (~40–45 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Der Abfall geht weiter: F14 Haltung holt nach 13 h nur 9,9k (F12: 17,6k, F10: 54k). YouTube wächst noch (+200 Abos), aber langsamer. Heute kommen die letzten zwei Folgen – F15 mit dem neuen Intro.",
+   "aenderung": "Heute nichts zu tun, beide Folgen sind eingeplant. Ab 18.12. ist ron.films leer: Staffel 2 (oder was auch immer als Nächstes kommt) muss jetzt starten, sonst verpufft die Reichweite."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Chinchilla 76.385 · Axolotl 52.264 · Leopardgecko 27.813 · Degu 10.179 · Salamander 7.814 · Ratte noch nicht da (Metricool seit gestern nicht aktualisiert)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Degu 39 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Kaninchen 161.503 · Schildkröte 52.614 · Chinchilla 44.307 · Hamster 35.988 · Katze 30.016 · Axolotl 7.012 · Abos 986 → 998 (+12)",
+     "wiedergabe": "Ø 36 s Axolotl (57 %) · Chinchilla Ø 42 s (54 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Keine neuen TikTok-Zahlen – das Urteil von gestern bleibt: Seit dem Axolotl fällt die Serie, der Hook-Irrtum entscheidet. Ratte und Rennmaus zeigen erst morgen, ob der Fall stoppt. YouTube knapp vor 1.000 Abos.",
+   "aenderung": "Heute 10:00 Rennmaus v2. Produktion für 18.12.: Bartagame – „Deine Bartagame braucht KEINEN Salat“. Neue Abfrage: Kornnatter vs. Frettchen – bitte absegnen oder tauschen."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Schulbus T1 4.009 · Arztpraxis T2 3.976 · Gondel T1 1.691 · Gondel T2 262 · Gondel T3 278 · Kaufhaus T3 712",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Gondel T2 3 / T3 1 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Schulbus T1 404.069 · Arztpraxis T1 218.858 · Schulbus T2 184.940 · Kaufhaus T1 31.753 (Werte vom 15.12.) · Abos 1.830 → 1.850 (+20)",
+     "wiedergabe": "Ø 31–40 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Die Schulbus-Welle ist vorbei (+20 Abos statt +150). Folgeteile bleiben auf TikTok bei ~270. Heute läuft Hallenbad T1/T2 als neuer Story-Start.",
+   "aenderung": "Achterbahn T1+T2 wartet auf deine Freigabe – ohne Freigabe heute ist morgen der dritte leere Tag. Offen: ganze Geschichte in einem Video (75–95 s)?"
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus / Roblox-Storys",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tims Haus T1 266 (11 h) · Fernbedienung 320 · Tacho 266 · T2 Vorgarten heute 13:00",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Tims Haus 2 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 79",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Tims Haus startet auf dem alten Kanal-Niveau (~270). Noch kein Signal, eine Folge sagt wenig.",
+   "aenderung": "Läuft im Chat, keine Routine-Produktion."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Roulette)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Level 37 3.472 · Level Fun T1 248 · T2 99",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 45",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Kein neues Video, nichts Neues.",
+   "aenderung": "Pausiert/Chat."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "datum": "2026-12-17",
+ "stand": "06:05 – Analyse",
+ "zusammenfassung": "Heute ist Staffelfinale bei 14 Tage (F15 10:00, Das Date 18:00) – danach ist für ron.films nichts eingeplant, und die Kurve fällt weiter (F14 Haltung nur 9,9k nach 13 h). Tier Architekt: Metricool liefert für TikTok keine neuen Zahlen (Ratte fehlt), Rennmaus v2 läuft heute 10:00, morgen Bartagame. Notfall-Alarm: Hallenbad läuft heute, aber für morgen ist noch nichts freigegeben (Achterbahn wartet) – und der YouTube-Abozuwachs ist von +150 auf +20 eingebrochen.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F1 1.534.121 · F4 505.422 · F2 255.569 · F5 140.405 · F3 133.068 · F6 102.460 · F9 89.753 · F8 87.209 · F10 79.503 · F7 78.868 · F11 41.115 · F12 29.706 · F13 Führerschein 28.871 (21 h) · F14 Haltung 9.870 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F13 98 / F14 49 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 6 368.904 · Tag 4 247.273 · Tag 7 245.008 · Tag 3 161.190 · Tag 8 140.011 (Werte von gestern) · Abos 7.650 → 7.850 (+200)",
+     "wiedergabe": "Ø 22–27 s (~40–45 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Der Abfall geht weiter: F14 Haltung holt nach 13 h nur 9,9k (F12: 17,6k, F10: 54k). YouTube wächst noch (+200 Abos), aber langsamer. Heute kommen die letzten zwei Folgen – F15 mit dem neuen Intro.",
+   "aenderung": "Heute nichts zu tun, beide Folgen sind eingeplant. Ab 18.12. ist ron.films leer: Staffel 2 (oder was auch immer als Nächstes kommt) muss jetzt starten, sonst verpufft die Reichweite."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Chinchilla 76.385 · Axolotl 52.264 · Leopardgecko 27.813 · Degu 10.179 · Salamander 7.814 · Ratte noch nicht da (Metricool seit gestern nicht aktualisiert)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Degu 39 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Kaninchen 161.503 · Schildkröte 52.614 · Chinchilla 44.307 · Hamster 35.988 · Katze 30.016 · Axolotl 7.012 · Abos 986 → 998 (+12)",
+     "wiedergabe": "Ø 36 s Axolotl (57 %) · Chinchilla Ø 42 s (54 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Keine neuen TikTok-Zahlen – das Urteil von gestern bleibt: Seit dem Axolotl fällt die Serie, der Hook-Irrtum entscheidet. Ratte und Rennmaus zeigen erst morgen, ob der Fall stoppt. YouTube knapp vor 1.000 Abos.",
+   "aenderung": "Heute 10:00 Rennmaus v2. Produktion für 18.12.: Bartagame – „Deine Bartagame braucht KEINEN Salat“. Neue Abfrage: Kornnatter vs. Frettchen – bitte absegnen oder tauschen."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Schulbus T1 4.009 · Arztpraxis T2 3.976 · Gondel T1 1.691 · Gondel T2 262 · Gondel T3 278 · Kaufhaus T3 712",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Gondel T2 3 / T3 1 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Schulbus T1 404.069 · Arztpraxis T1 218.858 · Schulbus T2 184.940 · Kaufhaus T1 31.753 (Werte vom 15.12.) · Abos 1.830 → 1.850 (+20)",
+     "wiedergabe": "Ø 31–40 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Die Schulbus-Welle ist vorbei (+20 Abos statt +150). Folgeteile bleiben auf TikTok bei ~270. Heute läuft Hallenbad T1/T2 als neuer Story-Start.",
+   "aenderung": "Achterbahn T1+T2 wartet auf deine Freigabe – ohne Freigabe heute ist morgen der dritte leere Tag. Offen: ganze Geschichte in einem Video (75–95 s)?"
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus / Roblox-Storys",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tims Haus T1 266 (11 h) · Fernbedienung 320 · Tacho 266 · T2 Vorgarten heute 13:00",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Tims Haus 2 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 79",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Tims Haus startet auf dem alten Kanal-Niveau (~270). Noch kein Signal, eine Folge sagt wenig.",
+   "aenderung": "Läuft im Chat, keine Routine-Produktion."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (Roulette)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Level 37 3.472 · Level Fun T1 248 · T2 99",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 45",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Kein neues Video, nichts Neues.",
+   "aenderung": "Pausiert/Chat."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-14-14tage-daniel-folge9",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 9 (Bart)",
+   "dauer": "57 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Und jetzt das, was knapp verloren hat: Bart 🪒 Auf dem Rücken hat er mehr Haare als auf dem Kopf."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465811745), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-14T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge9.mp4"
+  },
+  {
+   "id": "2026-12-14-14tage-daniel-folge10",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 10 (Training)",
+   "dauer": "56 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Ihr habt kommentiert: Training 💪 Erst eine Liegestütze, dann fünfzig."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465833318), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-14T18:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-14-14tage-daniel-folge10.mp4"
+  },
+  {
+   "id": "2026-12-15-14tage-daniel-folge11",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 11 (Ernährung)",
+   "dauer": "59 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Drei Energydrinks zum Frühstück sind ab heute Geschichte."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465843005), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-15T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge11.mp4"
+  },
+  {
+   "id": "2026-12-15-14tage-daniel-folge12",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 12 (Schlaf)",
+   "dauer": "55 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Um zehn zieht Mama den Stecker, und die Kakerlake zieht beleidigt aus."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465857457), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-15T18:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-15-14tage-daniel-folge12.mp4"
+  },
+  {
+   "id": "2026-12-16-14tage-daniel-folge13",
+   "format": "14 Tage bis sie kommt (ron.films)",
+   "titel": "Daniel – Tag 13 (Führerschein)",
+   "dauer": "56 s",
+   "was_neu": [
+    "Im Chat mit dir in der Nacht zum 13.12. vorproduziert (Abstimmungen von dir vorgegeben)",
+    "Beim ersten Einparken steht er im Blumenbeet."
+   ],
+   "pruefung": [
+    "Analyse-Lauf 13.12.: in Metricool eingeplant gefunden (Post 465870540), Vorschau aus der Upload-Datei erzeugt"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-16T10:00 Europe/Warsaw",
+   "vorschau": "vorschau/2026-12-16-14tage-daniel-folge13.mp4"
+  },
+  {
+   "id": "2026-12-14-backrooms-levelfun-teil1",
+   "format": "Backrooms (Roulette)",
+   "ordner": "formate/backrooms/folgen/2026-12-14-levelfun-teil1",
+   "titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+   "dauer": "64 s",
+   "slot": "18:00",
+   "was_neu": [
+    "Neues Level im Roulette-Format: Level Fun =) mit den Partygoers (Roulette landet auf LEVEL FUN, Entität als dunkle Silhouette mit Lächeln)",
+    "Normale Welt: Kindergeburtstag im Indoorspielplatz (Bällebad, Klettergerüst, Rutsche, Partytisch mit Torte, Kinder) – Tür mit gelbem Smiley hinter dem Bällebad",
+    "Level Fun komplett neu gebaut: endlose Partyräume mit gelber Tapete, Konfetti-Teppich, Ballons, Wimpelketten, gedeckten Tischen, Geschenken",
+    "Regel als Einladung an der Wand („Willkommen zur Party! Iss niemals den Kuchen.“), Partygoer am Ende des Gangs, riesige Torte mit Stuhl und Namensschild „DU“, drei Lächeln im Dunkeln",
+    "Eine Stimme (Daniel, v4) für alles; Musik: For The First Time bis zum Türknall, dann It's just a burning memory vom Songanfang; Frage A Kuchen nehmen / B wegrennen"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter aller Einstellungen in 540er-Vorschau, mehrere Runden): Kameras zu nah/in Figuren, Smiley-Aufkleber unsichtbar, Kind lief durchs Bild, Kuchenraum zu hell → behoben",
+    "Durchgang 2 (finale HQ-Bilder, 1,5× Supersampling, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,2 LUFS, Spitze −1,0 dBFS; Musik 19,0 dB (Normalwelt) bzw. 17,0 dB (Backrooms) unter der Stimme; endet 0,25 s nach dem letzten Wort; 1080×1920, 44 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "14.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+   "metricool_post": 466458382,
+   "vorschau": "vorschau/2026-12-14-backrooms-levelfun-teil1.mp4",
+   "skript": "skripte/roulette-level-fun.md",
+   "upload": {
+    "text": "Level Fun =) – die Partygoers wollen, dass du ein Stück Kuchen isst 🎂 Nimmst du den Kuchen oder rennst du weg? 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+    "youtube_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen? #backrooms #shorts",
+    "tiktok_titel": "Backrooms Roulette: Level Fun =) – Nimmst du den Kuchen?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-backrooms-levelfun-teil1.mp4"
+   }
+  },
+  {
+   "id": "2026-12-15-backrooms-levelfun-teil2",
+   "format": "Backrooms (Roulette)",
+   "ordner": "formate/backrooms/folgen/2026-12-15-levelfun-teil2",
+   "titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+   "dauer": "60 s",
+   "slot": "18:00",
+   "was_neu": [
+    "Teil 2 knüpft direkt an: du schlägst den Kuchen weg und rennst (die spannendere Option)",
+    "Neue Räume: Geschenke-Gang (ein Geschenk wackelt), riesiges Bällebad (du tauchst unter, die Partygoers laufen vorbei, einer schnuppert), Raum voller Luftballons bis unter die Decke, zwei Türen",
+    "Hinweis in der Mitte: Zettel im Bällebad „Ihr Lächeln lügt IMMER.“ → Frage A Ausgang mit Smiley / B graue Tür ins Dunkle (keine Auflösung)",
+    "Musik: It's just a burning memory vom Songanfang direkt nach dem Intro; Länge ~1 min (Pausen etwas länger gelassen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter aller Einstellungen, mehrere Runden): Kameras in Geschenkstapeln/hinter Wänden, Zettel stand auf dem Kopf, Türen zu weit auseinander, Dunkelheit hinter der grauen Tür fehlte → behoben",
+    "Durchgang 2 (finale HQ-Bilder, Kontaktblatt alle 2 s): keine Schwarzbilder; Ton −14,3 LUFS, Spitze −0,9 dBFS; Musik 17,0 dB unter der Stimme; 1080×1920, 47 MB"
+   ],
+   "status": "eingeplant",
+   "geplant_fuer": "15.12. 18:00 (TikTok + YouTube) – stoppen: im Studio auf Stopp oder im Chat Bescheid sagen",
+   "metricool_post": 466458450,
+   "vorschau": "vorschau/2026-12-15-backrooms-levelfun-teil2.mp4",
+   "skript": "skripte/roulette-level-fun.md",
+   "upload": {
+    "text": "Level Fun =) Teil 2 – du bist weggerannt. Ausgang mit Smiley oder die graue Tür? Denk an den Zettel! 👇 Idee: Backrooms Wiki (Level Fun, CC BY-SA 3.0) #backrooms #levelfun #partygoers #horror #fyp",
+    "youtube_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du? #backrooms #shorts",
+    "tiktok_titel": "Backrooms Roulette: Level Fun =) – Welche Tür nimmst du?",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-backrooms-levelfun-teil2.mp4"
+   }
+  },
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Das Schneemobil",
+   "dauer": "47 s",
+   "was_neu": [
+    "Teil 2 nach deinem freigegebenen Skript: Ben flieht mit dem Schneemobil über das Plateau, die Pistenraupe mit dem falschen Skilehrer kommt entgegen, Versteck in der Liftstation, der Fahrer (Funk-Stimme) findet ihn, Regel 7 am Sessellift, Karte „Wem vertraust du?“",
+    "Neue Welt: Plateau mit Pistenraupen-Spur, Bäumen, Schneezaun, Wegweiser „Talabfahrt → Mittelstation“, ferne Bergkette rundherum (kein Weltrand), runde Schneeflocken, Lichter im Tal",
+    "Schneemobil mit Scheinwerfer, Pistenraupe mit Schild und Lichtern, Fahrer joggt gleichmäßig, Türen gehen vor dem Durchgehen auf",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt auf dem Schneemobil, eigene Arme am Lenker)",
+    "89,2 MB, 47,3 s, 1080×1920 bt709, AAC 320k; Ende 0,2 s nach dem letzten Wort",
+    "Stimme −16,2 / Musik −29,1 LUFS → 12,9 dB Abstand; Gesamt −16,7 LUFS",
+    "Blackdetect 0 Schwarzbilder; Nähte zwischen den Render-Hälften sauber; Kontaktblatt aus dem fertigen Video geprüft (Hook, Fahrt, Raupe, Liftstation, Karte)"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "upload": {
+    "text": "Flucht auf dem Schneemobil… und unten wartet sein Kumpel 😳 Wem vertraust du? 👇 #notfallalarm #story #ski #gondel #plottwist",
+    "youtube_titel": "Er flieht mit dem Schneemobil vor dem falschen Skilehrer (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil2.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md",
+   "geplant_fuer": "2026-12-15 10:00",
+   "metricool_post": 468084701
+  },
+  {
+   "id": "2026-12-14-notfall-alarm-gondel-teil3",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 3: Die Webcam (Finale)",
+   "dauer": "40,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript: Ben springt auf den anlaufenden Sessellift, der Fahrer packt seinen Stiefel, die Pistenraupe jagt hinterher; an der Mittelstation warten Polizei und Bergwacht, Videoanruf vom echten Toni, Rückblende über die Webcam (Ende der Serie)",
+    "Sessellift echt simuliert: Sessel werden in der Station langsam, laufen an, pendeln beim Bremsen; Bügel geht nach dem Einsteigen runter und wird von der Bergwacht hochgeklappt",
+    "Neue Mittelstation mit Flutlicht, Polizei (Taschenlampen, Aufschrift), Bergwacht mit Helmlampe; Raupenfahrer und falscher Toni heben die Hände",
+    "Videoanruf im Handy mit echtem Bild aus dem Hotelzimmer, Webcam-Rückblende „LIVE · BERGSTATION 15:58“ in warmem Ton",
+    "Deine Regeln vom 13.12. drin: Untertitel tiefer (unteres Drittel, bei Karte/Handy darüber), Nachrichten werden ohne „Regel X“ vorgelesen (Karte zeigt die Nummer weiter)",
+    "Untertitel Anton, normale Schreibweise, feste Farbe pro Sprecher: Ben gelb, Toni/Funk blau, Fahrer orange, Bergwacht rot, echter Toni türkis; ruhiges Aufploppen",
+    "Render in Höchstqualität (intern 2×, Lanczos, x264 slow crf 15, bt709)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× hintereinander sauber (übrig nur gewollt: Ben sitzt im Sessel, Beine am Sessel, Rückblenden-Kamera, Toni im Bett)",
+    "88,4 MB, 40,3 s, 1080×1920 bt709, AAC 320k; Ende 0,3 s nach dem letzten Wort",
+    "Stimme −16,5 / Musik −29,1 LUFS → 12,6 dB Abstand",
+    "Blackdetect 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft (Lift, Stiefel, Mittelstation, Anruf, Rückblende, Schluss)"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #ski #sessellift #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Skilehrer (Teil 3) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 3 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-notfall-alarm-gondel-teil3.mp4",
+   "skript": "skripte/2026-12-14-gondel-teil2-und-3.md",
+   "geplant_fuer": "2026-12-15 18:00",
+   "metricool_post": 468084867
+  },
+  {
+   "id": "2026-12-14-tier-doku-degu",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-14-degu",
+   "titel": "Dein Degu braucht KEIN Obst",
+   "dauer": "60 s",
+   "was_neu": [
+    "Thema aus der Leopardgecko-Abfrage (Bartagame vs. Degu): Degu = Nagetier mit Gehege wie der Chinchilla-Hit; Halter-Irrtum im ersten „Aber“: Obst (Zucker → Diabetes). Titel ploppt erst bei „Aber dein Degu …“ auf",
+    "Kürzestes Tier-Doku-Video bisher: 59,5 s (220 Wörter) – Einzug in ~1,2 s (Transportbox auf dem Couchtisch, Gittertür klappt auf, Degu hüpft raus, schnuppert am Apfelschnitz, Obstschale rot durchgestrichen)",
+    "Degu-Modell aus der Abfrage verfeinert: Fell-Textur, helle Augenringe, orange Nagezähne, Pfoten mit Fingerchen, Pinselschwanz, Lider; neue Bewegungen: hüpfen, rennen im Rad, buddeln, Männchen, kauen, putzen, im Sand wälzen, traurig (Ohren hängen)",
+    "Komplett neue Welt: Altbau-Wohnzimmer im Hochparterre (3,3 m Decke, Stuck, Rosette, Dielen, hohe Fenster, Sofa, Bücherregal) in einer Gründerzeit-Straße mit Straßenbahn (fährt durch die Außen-Totale), Blockrand rundherum, Hinterhof mit Kastanie, Kirchturm, Fernsehturm",
+    "6 sachliche Bauten, alle Teil für Teil: Gehege 120×75 (Unterbau mit Türen, Glas, Gitteraufsatz; Plastikhaus rot durchgestrichen), Buddelschicht (3 Schichten steigen, Tunnel an der Scheibe, Degu taucht aus dem Loch auf), Laufrad (geschlossene Lauffläche, dreht sich), Sandbad (Tonschale, Sand, er wälzt sich – Sandwolken), Etage + Schlafhaus für zwei (zweiter Degu zieht ein, beide schauen raus), Futterecke (Heuraufe, Äste, Kräuter)",
+    "Abfrage als 3D-Bühne: Bartagame (nickt, Bart) vs. Ratte (schaut aus dem Karton) – beide Tiere waren schon einmal Zweiter",
+    "Untertitel im unteren Drittel (72 % Bildhöhe, Regel 13.12.)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, erste 3 s mit 6 Bildern/s, Flacker-Skript): ganze Zimmeransichten voller schwarzer Streifen → ein Häuserblock stand mitten im Zimmer (Blockrand-Abschnitte falsch ausgerichtet) → Abschnitte neu gelegt; Gehege zu flach für Innenkameras (Degu-Hintern im Vordergrund, Köpfe angeschnitten) → Gehege 75 cm tief, Degus nach hinten, Kamerapositionen neu; Degu beim Abspann und bei „statt Obst“ stand IN der Kräuterschale bzw. im Sandbad → versetzt; Plastikhaus-Einstellung zeigte den Hintern → Seitenansicht; leere Wand bei „großes Gehege“ → Degu auf dem Tisch schaut hin + Label 120×75 cm; Nagezähne sahen aus wie eine Fliege → kleiner, ohne Kontur; Kräuter-Einstellung wurde vom Schnitt verschluckt → fester Schnitt; Fell-Textur flimmerte beim Hüpfen → weicher; Außen-Totale zu nah am Baum → höher über die Straße",
+    "Durchgang 2 (final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Wälzen im Sand, Einstreu-Muster beim Laufen). Ehrlich: Unterbau-/Glas-Einstellungen sind eher karg (nur Möbel vor der Wand), die Kräuter-Einstellung zeigt den Topf erst mit 1–2 Blättern, die Tiere in der Abfrage nehmen nur das untere Drittel ein, Heuraufe wirkt etwas grob",
+    "Ton: Musik 13,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 51 MB, bt709, 30 fps"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-14-tier-doku-degu.mp4",
+   "skript": "skripte/2026-12-14-degu.md",
+   "abfrage": "Bartagame vs. Ratte",
+   "upload": {
+    "text": "Dein Degu braucht KEIN Obst 🐭 Zucker macht ihn krank – wir bauen Gehege, Buddelschicht, Laufrad, Sandbad, Schlafhaus & Futterecke. Welches Tier als nächstes: Bartagame oder Ratte? #tierarchitekt #degu #nagetiere #haustiere #tiertipps #gehege #animation #shorts",
+    "youtube_titel": "Dein Degu braucht KEIN Obst 🐭",
+    "tiktok_titel": "Dein Degu braucht KEIN Obst 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-14-tier-doku-degu.mp4"
+   },
+   "geplant_fuer": "2026-12-15 10:00",
+   "metricool_post": 468084988
+  },
+  {
+   "id": "2026-12-15-tier-doku-ratte",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-15-ratte",
+   "titel": "Halte eine Ratte NIEMALS allein",
+   "dauer": "61 s",
+   "was_neu": [
+    "Thema aus der Degu-Abfrage (laut Plan Ratte statt Bartagame: Fell + Nager + Gruppentier = Chinchilla-Muster). Hook „Halte eine Ratte NIEMALS allein“, Titel ploppt erst beim „Aber“ (~1,3 s) auf; Einzug in ~1 s (Transportbox auf dem Teppich, Gittertür klappt auf)",
+    "Zum ersten Mal zwei Ratten von Anfang an: Agouti + Schwester (weiß mit grauer Kappe) – neues, detailliertes Rattenmodell (Fell-Textur, rosa Ohren/Pfoten/Schwanz, Nagezähne, Lider) mit Klettern, Liegen in der Hängematte, Buddeln, Nagen und eingerollt Schlafen",
+    "Komplett neue Welt: Wohnstube im 1. Stock eines Fachwerkhauses am Marktplatz (Fachwerk + Deckenbalken innen, Kachelofen, Sprossenfenster, Flickenteppich), Altstadt mit Fachwerk-Giebeln im Straßenraster bis zum Horizont, Brunnen, Marktstände, Kirche; Nachmittag → Abend mit warm erleuchteten Fenstern in der Außen-Totale",
+    "Erstes hohes Gehege mit 3 Etagen (1 m × 60 cm × 1,6 m), Kamera bei allem im Gehege innen; 6 Bauten Teil für Teil: Gehege, Hängematten + Kletterseil, Nage-Ecke, Buddelkiste (Futter versinkt in der Erde), Auslauf auf dem Teppich (Rampe aus der Tür, Brücke, Röhre, Tunnel), Kuschelhaus (beide schlafen eingerollt – Blick durch den runden Eingang)",
+    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Rennmaus (neu modelliert, große Augen, Quastenschwanz, schaut aus dem Karton)",
+    "60,9 s – im Zielbereich knapp 1 Minute; Schnitte zwischen zwei harten Schnitten jetzt gleichmäßig geteilt (keine 0,75-s-Einstellungen mehr)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (4 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, Hook mit 6 Bildern/s, Flacker-/Schwarzbild-Skript): Etagen-Bretter, Rampen und Seil hingen vor der Innenkamera → Etagen enden 15 cm vor der Front, Rampen nach hinten, Seil an die rechte Wand; Wannenrand war eine geschlossene Platte (alles blau) → nur noch Rand-Leisten; Regal war ein geschlossener Kasten (Bücher unsichtbar) → offenes Regal; Lücke neben unserem Haus zeigte Himmel → zwei schmale Nachbarhäuser; Z-Fighting Hausfront ↔ Zimmerwand und Dachkante → 1–2 cm versetzt; Tunnel lag als Halbschale seitlich → richtig herum; Hängematten-Bänder schwarz und zu nah vor der Linse → Stoff-Farbe, Matten weiter nach hinten; Kuschelhaus-Bau von Ratten verdeckt → Ratten nach links, Kamera von rechts; Ratte von hinten bei „Schwester“ → Kamera von vorne; Abend-Fenster wirkten blass-lila → eigene Abend-Fassadentextur mit warm leuchtenden Fenstern; Boden der Transportbox flackerte an der Kante → eingerückt; 9 Einstellungen unter 1 s → gleichmäßig geteilt",
+    "Durchgang 2 (Vorschau neu + final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, 0 Schwarzbilder (schwarzbild.py), 0 Einzelbild-Ausreißer, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Gittertür klappt vor dem Gitter auf, Fell beim Laufen). Ehrlich: Einige Innen-Nahaufnahmen sind sehr nah (Ratte füllt das Bild), der Tunnel ist nur kurz zu sehen, Hängematten-Bänder sind in einer Einstellung im Vordergrund, bei „Bodenwanne“ sieht man erst nur das Gestell",
+    "Ton: Musik 13,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,28 s nach „Bewohner!“; 62 MB, bt709, 30 fps"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-15-tier-doku-ratte.mp4",
+   "skript": "skripte/2026-12-15-ratte.md",
+   "abfrage": "Bartagame vs. Rennmaus",
+   "upload": {
+    "text": "Halte eine Ratte NIEMALS allein 🐀 Ratten sind Gruppentiere – wir bauen hohes Gehege, Hängematten, Nage-Ecke, Buddelkiste, Auslauf & Kuschelhaus. Welches Tier als nächstes: Bartagame oder Rennmaus? #tierarchitekt #ratte #ratten #haustiere #tiertipps #gehege #animation #shorts",
+    "youtube_titel": "Halte eine Ratte NIEMALS allein 🐀",
+    "tiktok_titel": "Halte eine Ratte NIEMALS allein 🐀",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-15-tier-doku-ratte.mp4",
+    "metricool_id": 469824514
+   },
+   "geplant_fuer": "2026-12-16 10:00"
+  },
+  {
+   "id": "2026-12-16-tier-doku-rennmaus",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-16-rennmaus",
+   "titel": "Deine Rennmaus braucht KEINEN Käfig",
+   "dauer": "56 s",
+   "was_neu": [
+    "Tier aus der Ratten-Abfrage, laut Plan nach dem stärkeren Hook-Irrtum gewählt: „Deine Rennmaus braucht KEINEN Käfig“ (Gitterkäfig = Standard aus dem Zoohandel). Titel ploppt erst beim „Aber“ (~1,4 s), Einzug in ~1 s (Transportbox auf dem Couchtisch)",
+    "Das Problem wird gezeigt statt nur gesagt: im kleinen Gitterkäfig scharrt sie die Streu durch die Stäbe (Streu fliegt raus und bleibt auf dem Tisch liegen) und nagt an den Stäben – dann verschwindet der Käfig",
+    "Komplett neue Welt: Holz-Chalet in einem verschneiten Bergdorf (Blockbohlen, Schwedenofen, Kuckucksuhr mit schwingendem Pendel, karierte Vorhänge; draußen Chalets mit Schneedächern im Straßenraster, Tannen, Zwiebelturm-Kirche, Schneemann, Berge). Tag → Abend mit Außen-Totale über das Dorf",
+    "6 Bauten: Glasgehege (Unterschrank, Glas nur als Kanten + Glanz, Gitteraufsatz), Buddelschicht 40 cm mit Gang-Querschnitt an der Scheibe (Maus läuft sichtbar durch die Röhre), Sandbad (Maus wälzt sich), Nage-Ecke (Äste + Korkröhre), Futterstelle (Heuraufe, Körner versinken im Heu), Schlafhaus, das die beiden selbst einbuddeln – zum Schluss schlafen sie eingerollt hinter dem runden Eingang",
+    "Zwei neue Rennmaus-Modelle (Agouti + Bruder creme, große Augen, Quastenschwanz, Lider), Gehege 67 cm tief + Kameras auch an der Rückscheibe, damit Innen-Einstellungen nicht mehr so eng sind",
+    "Abfrage als 3D-Bühne: Bartagame (nickt) vs. Frettchen (neu modelliert, Iltis-Maske, schaut aus dem Karton)",
+    "v2 (Chat 16.12. abends, 3 weitere Prüfrunden): Gänge an der Scheibe als echte runde Röhre (dunkle Decke, heller Boden mit Krümeln), Maus im Gang komplett sichtbar; Schlafhaus mit Brettern, Hintereingang und Schindeldach, Hügel deckt es ganz ab, beide schlafen nebeneinander; Kamera-Ausschnitte nachgebessert (Nage-Ecke, Sandbad, Heuraufe, Schluss); Käfig klappt sauber zusammen statt zu flimmern; Render jetzt 2× Supersampling (intern 2160×3840) + CRF 14"
+   ],
+   "pruefung": [
+    "Durchgang 1 (5 Kontaktblätter Standbilder + Vorschau 540×960, 1 Bild/s, Hook mit 6 Bildern/s, Flacker-Skript, Schnitt-Check): Innenkameras zu nah (Gehege nur 55 cm tief) → Gehege 67 cm tief, Schale kleiner, Kameras höher/weiter; Haus-Bau vorne an der Scheibe war von innen nicht filmbar → Kameras an der Rückscheibe; eine Kamera stand in der Heuraufe → versetzt; Sandschale verdeckte die Nage-Ecke → nach hinten; leere Einstellungen bei „Also legst du …“, „Heuraufe“, „Schale“ → Mäuse ins Bild gesetzt; Gang sah wie ein Brett aus → Kamera frontal auf Ganghöhe, Gang dunkler; 5 Einstellungen unter 0,9 s → harte Schnitte zusammengelegt (nur noch die Schluss-Einstellung 0,8 s)",
+    "Durchgang 2 (Vorschau neu + final 1080×1920, 1,5× + SMAA): Kontaktblatt 1 Bild/s ok, erste 4 Bilder ok, 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei Bewegung (Schnurrhaare in Nahaufnahmen, Sandwölkchen). Ehrlich: der Gang-Querschnitt liest sich eher als dunkle Rinne als als runde Röhre, und beim Haus-Bau sieht man von hinten vor allem Holzwände",
+    "Ton: Musik 14,1 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Video endet 0,27 s nach „Bewohner!“; 58 MB, bt709, 30 fps",
+    "v2: 3 Prüfrunden (Kontaktblätter 1 Bild/s + Vorschau + Volle-Größe-Ausschnitte des 2×-Renders); dabei gefunden und behoben: Kopf im Gang verschwand in der Röhrendecke, zwei Köpfe im Schlafhaus überlappten, Hügel verschluckte die Schluss-Kamera, Gitterstäbe flimmerten beim Verschwinden. Danach: 0 Schwarzbilder, 0 Kamerasprünge, Musik 14,1 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort, 64 MB"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-16-tier-doku-rennmaus.mp4",
+   "skript": "skripte/2026-12-16-rennmaus.md",
+   "abfrage": "Bartagame vs. Frettchen",
+   "upload": {
+    "text": "Deine Rennmaus braucht KEINEN Käfig 🐭 Rennmäuse graben Gänge – wir bauen Glasgehege, 40 cm Buddelschicht, Sandbad, Nage-Ecke, Futterstelle & Schlafhaus unter der Erde. Welches Tier als nächstes: Bartagame oder Frettchen? #tierarchitekt #rennmaus #rennmäuse #haustiere #tiertipps #gehege #animation #shorts",
+    "youtube_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
+    "tiktok_titel": "Deine Rennmaus braucht KEINEN Käfig 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-16-tier-doku-rennmaus-v2.mp4",
+    "metricool_id": 471985886
+   },
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516024
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 1: Die Pfeife",
+   "dauer": "56,8 s",
+   "was_neu": [
+    "Neue Geschichte nach deinem freigegebenen Skript: du bist der letzte Gast im Stadtbad, ein falscher Bademeister stürmt mit Pfiff auf dich zu (Hook in Sekunde 0), Duschgang mit Team-Tafel (echter Herr Kaya), dein Video zeigt die Diebe mit dem Tresor, Flucht auf den 3-m-Turm, die „Badleiterin“ stürmt rein, Regel 4: Spring!",
+    "Komplett neue Welt: Halle mit Sportbecken (Bahnleinen, Startblöcke) und Tauchbecken, Sprungturm 1/3/5 m mit Leiter, Unterwasserfenster, Duschgang mit Dampf, Glasfront zur Eingangshalle mit Kasse und Drehkreuzen, verschneite Stadt draußen rundherum",
+    "Handy in wasserdichter Hülle am Band um den Hals (bleibt die ganze Zeit am Körper, auch in Teil 2 unter Wasser)",
+    "Video im Handy wird live gerendert (Selfie am Beckenrand, hinten tragen zwei Männer den Tresor raus, Zoom aufs rote Shirt)",
+    "Ben hat eine neue Stimme (ähnlich, gleicher Stil): die alte ElevenLabs-Stimme wurde vom Besitzer deaktiviert"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Ben greift oben an der Leiter das Geländer, Abbremsen an der Leiter)",
+    "Kontaktblatt geprüft und korrigiert: eine Außenwand stand mitten im Duschgang (entfernt), Bademeister-Szene im Duschgang neu gefilmt, Schriftzug BADEAUFSICHT war abgeschnitten",
+    "Stimme −16,3 / Musik −29,0 LUFS → 12,7 dB Abstand; Ende 0,3 s nach dem letzten Wort",
+    "84,7 MB (crf 17, weil crf 15 107 MB hatte), 56,8 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "upload": {
+    "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Der falsche Bademeister will dein Handy (Teil 1) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516160
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 2: Das Fenster (Finale)",
+   "dauer": "43,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript (Voting B angenommen): die Badleiterin greift nach dir auf dem 3-m-Brett, du springst, unter Wasser klopft der echte Herr Kaya ans Unterwasserfenster, Regel 5 mit dem Code, der falsche Bademeister springt hinterher, Tastenfeld 1-9-5-2, Technikraum, Notverriegelung, Rollgitter fährt runter, Polizei, Rückblende, Auflösung",
+    "Neu gebaut: Unterwasser-Look (blauer Nebel, Blasen, Handy-Hülle schwebt vor der Brust, Wasseroberfläche von unten), Technikraum unter dem Beckenumgang mit Treppe, Pumpen, Filter, Chlorkanistern, 3 Monitoren mit Live-Bild, Warnleuchte und rotem Knopf; Polizeiauto mit Blaulicht vor dem Eingang",
+    "Live-Bild auf dem Monitor: man sieht im Technikraum, wie das Rollgitter die beiden Diebe mit dem Tresor einsperrt; Rückblende in Sepia: Kaya tippt mit gefesselten Händen, auf dem Monitor Ben im Duschgang",
+    "Herr Kaya als neue Figur (grauer Bart, Namensschild, Kabelbinder), zwei Polizisten",
+    "Ben mit der neuen Stimme (alte wurde vom Besitzer deaktiviert)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Sprung/Eintauchen und Kopfsprung des Bademeisters sind schnell, Wasserspritzer)",
+    "Kontaktblätter 3× geprüft und korrigiert (Kamera zu nah an der Badleiterin, Kaya hinterm Glas nicht mittig, Blasen im Technikraum, Rollgitter-Konturen, Kamera lief durch die Stahltür, Diebe am Bildrand)",
+    "Stimme −16,5 / Musik −29,4 LUFS → 12,9 dB Abstand; Unterwasser-Geräusche dumpf, die Stimme nie; Ende 0,3 s nach dem letzten Wort",
+    "92,0 MB (crf 15), 43,3 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Bademeister (Teil 2) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
+   "metricool_id": 471516294
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Finale) für 18.12.",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ]
+}

@@ -30,9 +30,12 @@ Format ab 06.12.2026: **Tage** – siehe `FORMAT-TAGE.md`.
 | 15.12. | Level Fun Teil 2 (63 s, 18:00) | TikTok | 89 | – | – | 3 Likes nach ~13 h |
 | 14.12. / 13.12. | Level Fun T1 / Roulette Level 37 | TikTok | 240 / 3.440 | – | – | Stand 16.12. – L37 wächst kaum noch |
 | 16.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 40 |
+| 17.12. | L37 / Fun T1 / Fun T2 | TikTok | 3.472 / 248 / 99 | – | – | Stand 17.12. |
+| 17.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 45 |
 YouTube-Aufrufe: öffentliche Kanalseite, Stand 06.12. 14:00.
 
 ## Erkenntnisse (06.12., Chat mit Nils)
+- 17.12. (Analyse): Kein neues Video, Zahlen stehen. Pausiert/Chat.
 - 16.12. (Analyse): Level Fun T2 nur 89 Views – Fortsetzungsteil wie bei Notfall-Alarm ohne Reichweite. Bestätigt: ganze Geschichte in einem Video (L37 3.440) statt Teil 1/2. Format läuft im Chat mit Nils, keine Routine-Planung.
 - 15.12. (Analyse): Level 37 Roulette wächst weiter (3.375 / 20 Komm.), aber **Level Fun T1 fällt auf 220** zurück. Unterschied: L37 war Teil 1+2 zusammengeschnitten in einem Video (98 s, Auflösung drin), Level Fun ist wieder ein Teil-1-Cliffhanger. Hinweis für den Chat mit Nils: ganze Geschichte in einem Video schlägt Teile.
 - 14.12. (Analyse): **Roulette-Neustart zündet auf TikTok:** Level 37 (Teil 1+2 zusammengeschnitten, 98 s) 1.877 Views / 7 Kommentare nach ~13 h – sieben Mal so viel wie jede Tage-Folge. Ein Video ist noch kein Trend, aber das erste echte Signal seit Wochen. Heute 18:00 Level Fun T1, morgen 18:00 T2 (beide eingeplant). Format läuft im Chat mit Nils, nicht in der Routine – kein Themen-Plan.

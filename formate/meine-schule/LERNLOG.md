@@ -45,8 +45,11 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 14.12. | Roblox-Story „Der Tacho“ T1 (52 s, 18:00) | TikTok | 232 | – | – | 6 Likes, 0 Komm. nach ~13 h |
 | 13.12. | Fernbedienung T1 | TikTok | 269 | – | – | 19 Likes, 5 Komm. (Stand 15.12.) |
 | 14.12. / 13.12. | Roblox-Story Tacho T1 / Fernbedienung T1 | TikTok | 259 / 286 | – | – | Stand 16.12., 0 / 5 Komm.; 15.12. kein Post · YouTube-Abos 76 |
+| 16.12. | Tims Haus T1 (Party-Chaos, 19:02, Chat) | TikTok | 266 | – | – | 21 Likes, 2 Komm. nach ~11 h – neues Format aus dem Chat; T2 Vorgarten heute 13:00 eingeplant |
+| 17.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 79 |
 
 ## Erkenntnisse
+- 17.12. (Analyse): Ronblox zeigt jetzt „Tims Haus“ (aus dem Chat, Skill tims-haus-14-tage). T1 266 Views nach ~11 h – gleiches Niveau wie die Roblox-Storys (260–320). Noch kein Signal; T2 läuft heute 13:00. Keine Routine-Produktion.
 - 16.12. (Analyse): Kein neues Video seit Tacho T1. Beide Story-Videos bleiben bei ~260–290 – das neue Story-Format hat noch kein Signal gegeben. Läuft im Chat, keine Routine-Produktion.
 - 15.12. (Analyse): Zweites Story-Video (Tacho T1) 232 Views / 0 Kommentare nach ~13 h – das neue Format liegt genau auf dem alten Niveau (230–300). Noch kein Signal; läuft im Chat mit Nils.
 - 14.12. (Analyse): Erstes Video im neuen Roblox-Story-Format (Fernbedienung T1, Chef klaut Idee) startet mit **244 Views / 4 Kommentaren** nach ~12 h – gleiches Niveau wie die letzten Schul-Folgen (230–300), also noch kein Unterschied. Heute 18:00 „Der Tacho“ T1. Format wird mit Nils im Chat gemacht – keine Pläne aus der Routine.
