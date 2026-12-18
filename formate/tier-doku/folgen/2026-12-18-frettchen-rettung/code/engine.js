@@ -18,7 +18,7 @@ export function createEngine({ ss = 2, linePx = 5.0, smaa = true } = {}) {
   scene.background = new THREE.Color('#bfe0f0');
   const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 60);
 
-  const rtColor = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType });
+  const rtColor = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 });
   const nearest = { type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter };
   const rtND = new THREE.WebGLRenderTarget(W, H, nearest);
   const rtID = new THREE.WebGLRenderTarget(W, H, nearest);

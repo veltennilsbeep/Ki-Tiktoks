@@ -269,7 +269,7 @@ export function buildWorld(scene) {
   O.amb = new THREE.AmbientLight('#fff4ea', 0.66 * PI); scene.add(O.amb);
   O.hemi = new THREE.HemisphereLight('#fff6ea', '#e4dccc', 0.16 * PI); scene.add(O.hemi);
   O.sun = new THREE.DirectionalLight('#ffd9a0', 0.5 * PI);
-  O.sun.castShadow = true; O.sun.shadow.mapSize.set(2048, 2048);
+  O.sun.castShadow = true; O.sun.shadow.mapSize.set(4096, 4096);
   O.sun.shadow.radius = 12; O.sun.shadow.blurSamples = 12; O.sun.shadow.bias = -0.0006;
   scene.add(O.sun, O.sun.target);
   mergeStatics(statics);
