@@ -344,3 +344,43 @@ export function poseCornSnake(S, p) {
   u.tongue.scale.set(1, 1, Math.max(0.001, fl)); u.tongue.visible = fl > 0.05; u.tongue.rotation.x = Math.sin(tf * 30) * 0.15;
   const blink = false; u.eyes.forEach(e => e.scale.set(1, 1, 1));
 }
+
+// ---------- Kanarienvogel (Nils-Abfrage 18.12.): sitzt auf einer Sitzstange, Kopf neigt/dreht sich, flattert beim Namen, singt ----------
+export function makeCanary() {
+  const G = { group: 'canary' }, y1 = mat('#ffd83a'), y2 = mat('#f2c22a'), y3 = mat('#ffe680'), beakM = mat('#f2a04a'), eyeM = mat('#141018'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' }), legM = mat('#e8a8a0'), wood = mat('#b07a48'), woodD = mat('#8a5a32');
+  const root = new THREE.Group();
+  // Ständer: Fuß, Pfosten, Sitzstange
+  add(root, new THREE.CylinderGeometry(0.075, 0.085, 0.02, 24).translate(0, 0.01, 0), woodD, [0, 0, 0], [0, 0, 0], 1, { group: 'perchB' });
+  add(root, new THREE.CylinderGeometry(0.008, 0.01, 0.13, 10).translate(0, 0.065, 0), wood, [0, 0.02, 0], [0, 0, 0], 1, { group: 'perchP' });
+  add(root, new THREE.CylinderGeometry(0.008, 0.008, 0.16, 10), wood, [0, 0.152, 0], [0, 0, PI / 2], 1, { group: 'perchS' });
+  const bird = group(root, [0, 0.16, 0]);
+  const body = group(bird, [0, 0.0, 0]);
+  add(body, new THREE.SphereGeometry(1, 24, 16), y1, [0, 0.04, 0], [-0.45, 0, 0], [0.034, 0.036, 0.046], G);
+  add(body, new THREE.SphereGeometry(1, 18, 12), y3, [0, 0.032, 0.014], [-0.45, 0, 0], [0.026, 0.028, 0.032], G);      // helle Brust
+  const wings = [-1, 1].map(sx => { const w = group(body, [sx * 0.03, 0.055, -0.004], [0, 0, 0]);
+    add(w, new THREE.SphereGeometry(1, 16, 10), y2, [0, -0.012, -0.02], [-0.6, 0, 0], [0.009, 0.024, 0.04], G);
+    for (let k = 0; k < 3; k++) add(w, new THREE.BoxGeometry(0.003, 0.004, 0.02), mat('#d8a820'), [sx * 0.008, -0.02 - k * 0.008, -0.04 - k * 0.004], [-0.6, 0, 0], 1, { group: 'canaryW', cast: false });
+    w.userData.sx = sx; return w; });
+  const tail = group(body, [0, 0.022, -0.04], [0.9, 0, 0]);
+  for (const s of [-1, 0, 1]) add(tail, new THREE.BoxGeometry(0.014, 0.003, 0.05), y2, [s * 0.008, 0, -0.024], [0, s * 0.15, 0], 1, G);
+  const neck = group(body, [0, 0.074, 0.012]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(0.027, 22, 16), y1, [0, 0.012, 0.004], [0, 0, 0], 1, G);
+  const beakU = add(head, new THREE.ConeGeometry(0.008, 0.02, 12).rotateX(PI / 2).translate(0, 0, 0.01), beakM, [0, 0.01, 0.026], [0, 0, 0], 1, G);
+  const beakL = group(head, [0, 0.006, 0.024]); add(beakL, new THREE.ConeGeometry(0.006, 0.014, 12).rotateX(PI / 2).translate(0, 0, 0.007), mat('#e08a3a'), [0, 0, 0], [0, 0, 0], 1, G);
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.019, 0.017, 0.014]); add(e, new THREE.SphereGeometry(0.0055, 12, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G);
+    add(e, new THREE.SphereGeometry(0.0018, 8, 6), white, [sx * 0.0018, 0.002, 0.003], [0, 0, 0], 1, { ...G, cast: false }); return e; });
+  for (const sx of [-1, 1]) { add(bird, new THREE.CylinderGeometry(0.002, 0.002, 0.018, 6).translate(0, 0.009, 0), legM, [sx * 0.012, 0.0, 0.004], [0, 0, 0], 1, { group: 'canaryL', cast: false });
+    for (const a of [-0.5, 0, 0.5]) add(bird, new THREE.CylinderGeometry(0.0015, 0.0015, 0.014, 6).rotateX(PI / 2).translate(0, 0, 0.007), legM, [sx * 0.012, 0.0, 0.004], [0, a, 0], 1, { group: 'canaryL', cast: false }); }
+  root.userData = { bird, body, wings, tail, neck, head, beakL, eyes };
+  return root;
+}
+// p: { tf, up (Name genannt: flattert, hüpft), sing }
+export function poseCanary(S, p) {
+  const u = S.userData, tf = p.tf || 0, up = p.up || 0;
+  u.bird.position.y = 0.16 + Math.max(0, Math.sin(tf * 2.3)) ** 12 * 0.02 + up * Math.abs(Math.sin(tf * 9)) * 0.012;
+  u.head.rotation.set(Math.sin(tf * 0.9) * 0.1, Math.sin(tf * 0.7) * 0.6 * (1 - up * 0.6), Math.sin(tf * 1.3 + 0.5) * 0.3);
+  u.wings.forEach(w => { w.rotation.z = w.userData.sx * up * (0.3 + 0.6 * Math.abs(Math.sin(tf * 22))); });
+  u.tail.rotation.x = 0.9 + Math.sin(tf * 3.1) * 0.08;
+  u.beakL.rotation.x = Math.max(p.sing || 0, up * 0.6) * Math.max(0, Math.sin(tf * 16)) * 0.5;
+  const blink = Math.sin(tf * 1.2 + 0.3) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}

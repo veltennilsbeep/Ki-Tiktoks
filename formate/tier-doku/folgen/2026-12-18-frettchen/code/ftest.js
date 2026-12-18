@@ -1,0 +1,10 @@
+import * as THREE from 'three';
+import { createEngine, mat, add } from './engine.js';
+import { makeFerretHQ, poseFerretHQ } from './ferret.js';
+const P = new URLSearchParams(location.search);
+const E = createEngine({ ss: 0.5, linePx: 5 }); const { scene, camera } = E;
+scene.add(new THREE.AmbientLight('#fff', 0.7 * Math.PI)); const sun = new THREE.DirectionalLight('#fff', 0.4 * Math.PI); sun.position.set(2, 4, 3); scene.add(sun);
+add(scene, new THREE.PlaneGeometry(5, 5).rotateX(-Math.PI / 2), mat('#cfd8dc'), [0, 0, 0], [0, 0, 0], 1, { group: 'floor' });
+const F = makeFerretHQ(P.get('k') || 'a'); scene.add(F);
+window.shot = (pose, cam, tgt, fov = 30) => { poseFerretHQ(F, { x: 0, y: 0, z: 0, rot: 0, tf: 1.3, ...pose }); camera.position.set(...cam); camera.fov = fov; camera.near = 0.01; camera.updateProjectionMatrix(); camera.lookAt(...tgt); E.render(0); return E.renderer.domElement.toDataURL('image/jpeg', 0.9); };
+window.ready = true;
