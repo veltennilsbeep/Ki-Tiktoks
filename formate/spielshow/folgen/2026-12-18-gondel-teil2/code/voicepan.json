@@ -1,0 +1,50 @@
+{
+ "mira_halt": {
+  "pan": -0.39,
+  "dist": 1.26
+ },
+ "ansage_ueber": {
+  "pan": 0,
+  "dist": 0
+ },
+ "mira_fuenf": {
+  "pan": 0,
+  "dist": 0.73
+ },
+ "timo_leicht": {
+  "pan": 0,
+  "dist": 1.13
+ },
+ "rocco_neue": {
+  "pan": -0.03,
+  "dist": 1.35
+ },
+ "mira_los": {
+  "pan": 0.99,
+  "dist": 1
+ },
+ "timo_bitte": {
+  "pan": -0.01,
+  "dist": 1.1
+ },
+ "rocco_dann": {
+  "pan": 0,
+  "dist": 1.08
+ },
+ "timo_hoch": {
+  "pan": 0.07,
+  "dist": 1.12
+ },
+ "rocco_lass": {
+  "pan": 0,
+  "dist": 1.08
+ },
+ "mira_seil": {
+  "pan": 0,
+  "dist": 1.03
+ },
+ "ansage_zehn": {
+  "pan": 0,
+  "dist": 0
+ }
+}

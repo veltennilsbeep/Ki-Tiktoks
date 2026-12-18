@@ -59,3 +59,7 @@
 **v5 (55 s):** Tunnel frei und dunkel, alte Kalle-Stimme, zweite Kalle-Zeile raus, ab dem Absturz alles 1,9 s schneller, Arme #298a81, Abstimmung mit Abdunkeln + Klick-Pop.
 
 **Render (18.12.):** v1–v5 wurden noch mit der Vorschau-Kette gerendert (1080×1920 direkt, JPEG-Zwischenbilder, x264 veryfast crf 18) – das war unter der Studio-Regel. Ab jetzt jedes Abgabe-Video mit Maximal-Einstellungen: 2× Supersampling (2160×3840 → Lanczos), PNG-Bilder, 4× MSAA + SMAA, Schatten 4096, x264 veryslow crf 12, tune animation, bt709, AAC 320k (siehe CLAUDE.md Punkt 6b).
+
+**Teil 2 „Übergewicht“ (18.12., 46 s):** Hook = Sprung in die abfahrende Gondel, Julian hängt mit dem Oberkörper auf dem Kabinenboden. Neue Sympathiefigur Timo (133, Stimme „Sam“). Rocco: „Der Neue fliegt“, Bulle drückt Julian an die offene Tür, dann stößt Rocco Timo raus, Timo hängt an der Kante. Durchsage „Noch zehn Sekunden“ als Druck. Frage in einem Satz: „Würdest du Timo hochziehen oder loslassen?“
+- Technik-Lehren: Blickziel-Schlüssel dürfen sich nie überlappen (nächster Start ≥ Start + Dauer des vorigen), sonst springt die Kamera. Figuren in der Kabine über Kabinen-Koordinaten setzen (`cab()`), damit sie mit der Gondel schaukeln. Innenlicht nie auf Kopfhöhe (Gesicht brennt aus). Kamera-Licht in engen Räumen schwächer (1,1 statt 2,6).
+- Erster Render mit Maximal-Qualität: ~11 s/Bild pro Worker bei 2× Supersampling + MSAA.
