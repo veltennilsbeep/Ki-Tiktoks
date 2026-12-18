@@ -28,7 +28,7 @@ const HIDE = (t, o = {}) => K(t, 0, -50, 0, { show: 0, ...o });
 const D = [
   // Einzug: in der Transportbox, Tür klappt auf, läuft heraus
   K(0, BOX.x, FY + 0.017, BOX.z - 0.06, { rot: 0, look: 0.2 }), K(0.55, BOX.x, FY + 0.017, BOX.z - 0.04, { rot: 0, look: -0.2 }),
-  K(0.6, BOX.x, FY + 0.017, BOX.z - 0.03, { rot: 0, walk: 1 }), K(1.05, BOX.x, FY + 0.017, BOX.z + 0.2, { rot: 0, walk: 1 }), K(1.95, BOX.x + 0.02, FY + 0.002, BOX.z + 0.6, { rot: 0.1, walk: 1 }),
+  K(0.6, BOX.x, FY + 0.017, BOX.z - 0.03, { rot: 0, walk: 1 }), K(1.05, BOX.x, FY + 0.017, BOX.z + 0.2, { rot: 0, walk: 1 }), K(1.95, BOX.x + 0.02, FY + 0.002, BOX.z + 0.36, { rot: 0.1, walk: 1 }),
   // Hook: schnuppert am Körnernapf
   K(2.11, 0.69, FY + 0.002, NAPF.z, { tp: true, rot: PI / 2, headX: 0.35, sniff: 1 }), K(4.5, 0.7, FY + 0.002, NAPF.z, { rot: PI / 2, headX: 0.3, look: 0.2 }),
   // Raubtier: gähnt, Zähne
@@ -64,7 +64,7 @@ const D = [
   // Kiste entsteht: schaut zu
   K(41.95, 0.55, TY, 0.35, { tp: true, rot: 1.25, look: 0.1 }), K(46.45, 0.55, TY, 0.35, { rot: 1.1, look: -0.2, lookUp: 0.15 }),
   // Buddelkiste: gräbt in der Erde
-  K(46.51, 1.45, BUDY, 0.95, { tp: true, rot: 0.6, dig: 1, headX: 0.35 }), K(48.25, 1.47, BUDY, 0.97, { rot: 0.7, dig: 1, headX: 0.35 }),
+  K(46.51, 1.47, BUDY, 0.97, { tp: true, rot: -2.0, dig: 1, headX: 0.3 }), K(48.25, 1.47, BUDY, 0.97, { rot: -1.9, dig: 1, headX: 0.3 }),
   // zwanzig Stunden Schlaf: gähnt, rollt sich ein
   K(48.3, 0.1, TY, -0.6, { tp: true, rot: 0.45 }), K(48.8, 0.1, TY, -0.6, { rot: 0.45, yawn: 1, lookUp: 0.3 }), K(49.4, 0.1, TY, -0.6, { rot: 0.45, yawn: 0 }),
   K(49.69, 0.1, TY, -0.6, { tp: true, rot: 0.45, curl: 1, sleep: 1, lie: 1 }), K(56.6, 0.1, TY, -0.6, { rot: 0.45, curl: 1, sleep: 1, lie: 1 }),
@@ -120,7 +120,7 @@ export function focusPos(f, t) {
 const Y = FY;
 const MAIN = [
   // Einzug: Transportbox
-  [0.0, [BOX.x, Y + 0.12, BOX.z + 0.2], [0.6, Y + 0.48, 1.4], 46], [0.8, 'fh', [-0.05, Y + 0.2, 1.35], 40],
+  [0.0, [BOX.x, Y + 0.1, BOX.z + 0.3], [0.62, Y + 0.5, 1.78], 44], [0.8, [0.36, Y + 0.06, 0.72], [0.62, Y + 0.5, 1.78], 44],
   // Hook: am Körnernapf
   [2.11, [0.85, Y + 0.07, NAPF.z], [0.55, Y + 0.34, 1.78], 42], [3.3, 'fh', [1.35, Y + 0.17, 1.5], 36],
   // Raubtier: Gähnen
@@ -128,8 +128,8 @@ const MAIN = [
   // Körner + Nagerfutter
   [7.27, [NAPF.x, Y + 0.05, NAPF.z], [1.25, Y + 0.36, 1.55], 40], [8.45, [0.85, Y + 0.06, NAPF.z], [0.75, Y + 0.5, 1.8], 44],
   // Futterstelle
-  [9.6, [0.4, Y + 0.12, -1.35], [1.65, Y + 1.0, 0.35], 56], [11.57, [0.8, Y + 0.04, FEED.z], [0.75, Y + 0.58, -1.0], 44],
-  [12.63, [0.8, Y + 0.05, FEED.z], [1.2, Y + 0.62, -1.0], 44], [14.01, [0.8, Y + 0.05, FEED.z], [0.8, Y + 0.46, -1.05], 40], [15.0, [BOWLS[0][0], Y + 0.05, FEED.z], [0.4, Y + 0.32, -1.2], 36],
+  [9.6, [0.4, Y + 0.12, -1.35], [1.65, Y + 1.0, 0.35], 56], [11.57, [0.8, Y + 0.04, FEED.z], [0.95, Y + 0.75, -0.75], 48],
+  [12.63, [0.8, Y + 0.05, FEED.z], [0.35, Y + 0.7, -0.85], 46], [14.01, [BOWLS[0][0], Y + 0.05, FEED.z], [0.62, Y + 0.5, -1.2], 40], [15.0, [BOWLS[0][0], Y + 0.05, FEED.z], [0.4, Y + 0.32, -1.2], 36],
   [15.96, [WATER[0] - 0.1, Y + 0.04, WATER[1]], [1.2, Y + 0.45, -1.1], 40],
   // Fleischbar
   [17.15, [0.75, Y + 0.08, -1.6], [0.95, Y + 0.34, -0.95], 42], [17.8, 'fh', [0.3, Y + 0.18, -1.15], 34],
@@ -170,7 +170,7 @@ const MAIN = [
   // Schlafhaus mit Decken
   [54.39, [HOUSE.x, Y + 0.12, HOUSE.z], [-0.15, Y + 0.62, -0.95], 48], [55.24, [HOUSE.x, Y + 0.08, HOUSE.z], [-0.75, Y + 0.78, -1.05], 46], [55.84, [HOUSE.x, Y + 0.14, HOUSE.z], [-1.2, Y + 0.42, -1.1], 44],
   // Schlafecke
-  [56.66, [-0.62, Y + 0.6, -1.78], [-0.9, Y + 0.74, -1.3], 36], [57.32, [-0.7, Y + 0.58, -1.8], [-0.2, Y + 0.85, -1.2], 44],
+  [56.66, [-0.55, Y + 0.56, -1.8], [-0.25, Y + 0.85, -1.3], 38], [57.32, [-0.6, Y + 0.55, -1.8], [-0.05, Y + 0.95, -1.15], 46],
   // allein
   [58.33, 'fh', [0.05, Y + 0.2, 0.3], 36], [59.09, 'f', [1.25, Y + 1.35, 1.5], 56],
   // zweites Frettchen
@@ -178,7 +178,7 @@ const MAIN = [
   // Kletterregal bis unter die Decke
   [62.53, [-0.2, Y + 0.55, 1.2], [0.7, Y + 0.32, -0.4], 58], [63.32, [-0.45, Y + 0.6, 1.77], [0.9, Y + 0.75, -0.35], 56], [64.03, [-0.45, Y + 1.6, 1.77], [0.55, Y + 0.65, -0.25], 60],
   // Spielturm
-  [65.1, [-0.45, Y + 0.95, 1.77], [0.0, Y + 1.05, 0.55], 58], [65.76, 'fh', [-0.75, Y + 1.32, 1.12], 36],
+  [65.1, [-0.45, Y + 1.05, 1.77], [0.9, Y + 1.2, -0.9], 56], [65.76, 'fh', [-0.75, Y + 1.32, 1.12], 36],
   [POLL_T, [0, -100 + 0.16, 0], [0, -100 + 0.36, 1.95], 33],
   // Abspann: Nahaufnahmen auf dem Regal
   [END_T, 'fh', [-0.8, Y + 1.28, 1.3], 34], [72.4, 'gh', [0.0, Y + 0.88, 1.28], 34],
@@ -189,9 +189,9 @@ const toOldT = (x, lo = 0, hi = DURATION) => { for (let q = 0; q < 50; q++) { co
 MAIN.sort((a, b) => a[0] - b[0]);
 const PLAN = planShots(MAIN, HARD, DURATION, toNew, toOldT, { KEY_BONUS: 1.0 });
 // Schlüssel-Einstellung, die im ersten Teil der Einstellung beginnt, übernimmt die Einstellung (sonst fehlen Bauschritte im Bild)
-PLAN.forEach(p => { const lim = toOldT(toNew(p.t0) + 0.6 * (toNew(p.t1) - toNew(p.t0))); let best = -1; MAIN.forEach((m, i) => { if (m[0] > p.t0 + 1e-6 && m[0] <= lim) best = i; }); if (best >= 0) { p.mi = best; p.k = 0; } });
 PLAN[0].t0 = 0;
 PLAN.forEach((p, i) => { for (const h of HARD) { if (Math.abs(toNew(p.t0) - toNew(h)) < 0.06) { p.t0 = h; if (i) PLAN[i - 1].t1 = h; } } });
+PLAN.forEach(p => { if (MAIN.some(m => Math.abs(m[0] - p.t0) < 0.06)) { p.mi = MAIN.findIndex(m => Math.abs(m[0] - p.t0) < 0.06); return; } const lim = toOldT(toNew(p.t0) + 0.6 * (toNew(p.t1) - toNew(p.t0))); let best = -1; MAIN.forEach((m, i) => { if (best < 0 && m[0] > p.t0 + 1e-6 && m[0] <= lim) best = i; }); if (best >= 0) { p.mi = best; p.k = 0; } });
 const RM = { x0: ROOM.x0 + 0.08, x1: ROOM.x1 - 0.12, z0: ROOM.z0 + 0.08, z1: ROOM.z1 - 0.08, y0: FY + 0.06, y1: FY + ROOM.h - 0.22 };
 const inRoom = p => p[0] > ROOM.x0 - 0.5 && p[0] < ROOM.x1 + 0.5 && p[2] > ROOM.z0 - 0.5 && p[2] < ROOM.z1 + 0.5 && p[1] < FY + ROOM.h + 0.5;
 for (const p of PLAN) {

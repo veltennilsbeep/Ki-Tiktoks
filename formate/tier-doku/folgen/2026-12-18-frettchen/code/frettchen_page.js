@@ -65,7 +65,7 @@ export function apply(s) {
   O.balls.forEach((m, k) => { const u = s.balls[k]; m.visible = u > 0.001; const dig = s.digging ? Math.max(0, Math.sin(tf * 7 + k * 1.3)) ** 6 * 0.02 * (k % 3 === 0 ? 1 : 0) : 0;
     m.position.y = m.userData.y0 + (1 - u * u) * 0.4 + (u >= 1 ? 0 : 0) + dig; });
   O.dirt.forEach((m, k) => { if (!s.digging) { m.visible = false; return; } const ph = (tf * 1.6 + k / 10) % 1, a = k * 2.1 + s.f.rot + PI;
-    m.visible = true; m.position.set(s.f.x + Math.sin(a) * 0.05 + Math.sin(s.f.rot + PI) * ph * 0.18, s.f.y + 0.02 + Math.sin(ph * Math.PI) * 0.12, s.f.z + Math.cos(a) * 0.05 + Math.cos(s.f.rot + PI) * ph * 0.18); m.scale.setScalar(0.009 * (1 - ph * 0.3)); });
+    m.visible = true; const bk = 0.1 + ph * 0.3; m.position.set(s.f.x + Math.sin(s.f.rot) * 0.12 + Math.sin(a) * 0.04 + Math.sin(s.f.rot + PI) * bk, s.f.y + 0.06 + Math.sin(ph * Math.PI) * 0.16, s.f.z + Math.cos(s.f.rot) * 0.12 + Math.cos(a) * 0.04 + Math.cos(s.f.rot + PI) * bk); m.scale.setScalar(0.009 * (1 - ph * 0.3)); });
   // Schlafecke
   O.hams.forEach((h, k) => { h.g.visible = s.hamB[k] > 0.02; h.brk.forEach(b => { b.scale.setScalar(pop(s.hamB[k])); });
     h.cloth.visible = s.hamC[k] > 0.02; h.cloth.position.y = 0.03 + (1 - smooth(s.hamC[k])) * 0.25; h.cloth.scale.set(1, Math.max(0.001, pop(s.hamC[k])), 1);

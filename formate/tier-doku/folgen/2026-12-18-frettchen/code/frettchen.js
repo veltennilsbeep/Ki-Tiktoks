@@ -74,7 +74,7 @@ const tileTex = () => { const t = canvasTex(256, 256, (g, w, h) => { g.fillStyle
   for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) { const c = new THREE.Color((x + y) % 2 ? '#f1efe9' : '#e2e6ea'); c.offsetHSL(0, 0, (r() - 0.5) * 0.03); g.fillStyle = '#' + c.getHexString(); g.fillRect(x * 64 + 3, y * 64 + 3, 58, 58); } });
   t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
 // Delfter Kacheln (weiß-blau) für den Fliesenspiegel unten an der Wand
-const delftTex = () => canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#c8ccd4'; g.fillRect(0, 0, w, h);
+const delftTex = () => canvasTex(1024, 1024, (g, w, h) => { g.scale(4, 4); w = 256; h = 256; g.fillStyle = '#c8ccd4'; g.fillRect(0, 0, w, h);
   for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) { const X = x * 64, Y = y * 64; g.fillStyle = '#f6f5f0'; g.fillRect(X + 2, Y + 2, 60, 60); g.strokeStyle = '#3d5fa8'; g.lineWidth = 2.5;
     for (const [cx, cy] of [[X + 2, Y + 2], [X + 62, Y + 2], [X + 2, Y + 62], [X + 62, Y + 62]]) { g.beginPath(); g.arc(cx, cy, 8, 0, 7); g.stroke(); }
     g.lineWidth = 3; g.beginPath(); if ((x + y) % 2) { g.arc(X + 32, Y + 32, 12, 0, 7); g.moveTo(X + 32, Y + 16); g.lineTo(X + 32, Y + 48); } else { g.moveTo(X + 20, Y + 42); g.quadraticCurveTo(X + 32, Y + 14, X + 44, Y + 42); g.moveTo(X + 26, Y + 44); g.lineTo(X + 38, Y + 44); } g.stroke(); } });
@@ -285,7 +285,7 @@ export function buildWorld(scene) {
   { const C = CAGE, cx = (C.x0 + C.x1) / 2, cz = (C.z0 + C.z1) / 2, w = C.x1 - C.x0, d = C.z1 - C.z0;
     O.cage = group(scene, [cx, FY + 0.003, cz]);
     O.cageTray = add(O.cage, boxB(w, 0.12, d), mat('#5aa0d8'), [0, 0, 0], 0, 1, { group: 'cageT' });
-    add(O.cage, boxB(w - 0.04, 0.008, d - 0.04), mat('#efd9a0'), [0, 0.112, 0], 0, 1, { group: 'cageE', cast: false });
+    add(O.cage, boxB(w - 0.04, 0.006, d - 0.04), mat('#efd9a0'), [0, 0.123, 0], 0, 1, { group: 'cageE', cast: false });
     const wm = mat('#f2f2f4'); O.cageBars = [];
     const side = (len, along, pos, rot) => { const g = group(O.cage, pos, [0, rot, 0]); const n = Math.round(len / 0.035);
       for (let k = 0; k <= n; k++) add(g, boxB(0.005, C.h - 0.12, 0.005), wm, [0, 0, -len / 2 + k * len / n], 0, 1, { group: 'cageB', cast: false });
@@ -297,9 +297,9 @@ export function buildWorld(scene) {
 
   // ================= Futterstelle („Fleischbar“) =================
   { O.feed = group(scene, [(FEED.x0 + FEED.x1) / 2, TILE_Y + 0.004, FEED.z]);
-    const bt = canvasTex(256, 96, (g, w, h) => { for (let i = 0; i < 4; i++) { g.fillStyle = ['#c48a52', '#b97f48', '#cc945c', '#be844e'][i]; g.fillRect(0, i * h / 4, w, h / 4); g.fillStyle = 'rgba(90,50,20,0.35)'; g.fillRect(0, i * h / 4, w, 2); } });
-    O.board = add(O.feed, boxB(FEED.x1 - FEED.x0, 0.025, FEED.d), [mat('#a86e3c'), mat('#a86e3c'), mat('#ffffff', { map: bt }), mat('#a86e3c'), mat('#a86e3c'), mat('#a86e3c')], [0, 0, 0], 0, 1, { group: 'board' });
-    O.boardRim = add(O.feed, boxB(FEED.x1 - FEED.x0, 0.05, 0.025), mat('#9a6234'), [0, 0, -FEED.d / 2 + 0.0125], 0, 1, { group: 'boardR' });
+    const bt = canvasTex(256, 96, (g, w, h) => { for (let i = 0; i < 4; i++) { g.fillStyle = ['#f4efe4', '#ece5d6', '#f7f2e8', '#efe8da'][i]; g.fillRect(0, i * h / 4, w, h / 4); g.fillStyle = 'rgba(120,110,90,0.35)'; g.fillRect(0, i * h / 4, w, 2); } });
+    O.board = add(O.feed, boxB(FEED.x1 - FEED.x0, 0.025, FEED.d), [mat('#3d5fa8'), mat('#3d5fa8'), mat('#ffffff', { map: bt }), mat('#3d5fa8'), mat('#3d5fa8'), mat('#3d5fa8')], [0, 0, 0], 0, 1, { group: 'board' });
+    O.boardRim = add(O.feed, boxB(FEED.x1 - FEED.x0, 0.05, 0.025), mat('#2f4f8a'), [0, 0, -FEED.d / 2 + 0.0125], 0, 1, { group: 'boardR' });
     const steel = mat('#c9d0d8'), steelIn = mat('#aeb6c0');
     O.bowls = BOWLS.map(([x, z], k) => { const g = group(scene, [x, TILE_Y + 0.03, z]);
       const pts = []; for (let i = 0; i <= 8; i++) { const u = i / 8; pts.push(new THREE.Vector2(0.075 + 0.025 * u, u * 0.05)); }
@@ -378,7 +378,7 @@ export function buildWorld(scene) {
     const sT = soilTex(); sT.wrapS = sT.wrapT = THREE.RepeatWrapping; sT.repeat.set(2, 2);
     O.soil = add(O.bud, boxB(w - 0.046, 0.2, d - 0.046), [mat('#5a3e28'), mat('#5a3e28'), mat('#ffffff', { map: sT }), mat('#5a3e28'), mat('#5a3e28'), mat('#5a3e28')], [0, 0.02, 0], 0, 1, { group: 'soil', cast: false });
     const bc = ['#e8504a', '#f2c14e', '#4f97d8', '#5fb860', '#f08ac0', '#9b7fd0'], r = rng(29); O.balls = [];
-    for (let k = 0; k < 16; k++) { const x = (r() - 0.5) * (w - 0.14), z = (r() - 0.5) * (d - 0.14), rr = 0.034;
+    for (let k = 0; k < 16; k++) { let x, z, rr = 0.034; do { x = (r() - 0.5) * (w - 0.14); z = (r() - 0.5) * (d - 0.14); } while (Math.hypot(x + 0.02, z) < 0.2 || (x < 0 && z > 0.05));
       const m = add(O.bud, new THREE.SphereGeometry(rr, 16, 12), mat(bc[k % 6]), [x, 0.02 + 0.2 + rr * 0.7, z], 0, 1, { group: 'ball' + k }); m.userData.y0 = m.position.y; O.balls.push(m); }
     O.dirt = []; for (let k = 0; k < 10; k++) O.dirt.push(add(scene, new THREE.SphereGeometry(1, 8, 6), mat(['#5a3e28', '#7a5838'][k % 2]), [0, -5, 0], 0, 0.008, { group: 'dirt' + (k % 2), cast: false })); }
 
@@ -426,8 +426,8 @@ export function buildWorld(scene) {
       for (let r = 1; r < 6; r++) add(g, boxB(0.012, 0.012, 0.12), post, [r * L / 6, 0.015, 0], 0, 1, { group: 'rampS' + k, cast: false });
       g.userData.L = L; return g; });
     // Seil mit Knoten + Glocke, Sisal an Pfosten
-    O.rope = add(O.shelf, new THREE.CylinderGeometry(0.012, 0.012, 0.6, 8).translate(0, -0.3, 0), mat('#d8c08a'), [S.x0 + 0.25, S.lv[4], S.z0 + 0.05], 0, 1, { group: 'rope' });
-    O.bell = add(O.shelf, new THREE.ConeGeometry(0.03, 0.04, 14), mat('#e8c040'), [S.x0 + 0.25, S.lv[4] - 0.62, S.z0 + 0.05], 0, 1, { group: 'bell' }); }
+    O.rope = add(O.shelf, new THREE.CylinderGeometry(0.012, 0.012, 0.6, 8).translate(0, -0.3, 0), mat('#d8c08a'), [S.x1 - 0.12, S.lv[4], S.z0 + 0.05], 0, 1, { group: 'rope' });
+    O.bell = add(O.shelf, new THREE.ConeGeometry(0.03, 0.04, 14), mat('#e8c040'), [S.x1 - 0.12, S.lv[4] - 0.62, S.z0 + 0.05], 0, 1, { group: 'bell' }); }
 
   // ================= Licht =================
   O.amb = new THREE.AmbientLight('#ffffff', 0.62 * PI); scene.add(O.amb);
