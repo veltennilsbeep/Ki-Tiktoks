@@ -23,7 +23,10 @@ else if (mode === 'stills') {
   const [t0, t1] = ts.map(Number); const fps = 30; const tmp = out.replace(/\.mkv$/, '.part.mkv');
   const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','png','-i','-','-vf','scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int','-c:v','libx264rgb','-qp','0','-preset','ultrafast','-r','30', tmp], { stdio: ['pipe','inherit','inherit'] });
   const n = Math.round((t1 - t0) * fps); const s = Date.now();
-  for (let i = 0; i < n; i++) { const b = Buffer.from((await page.evaluate(t => window.renderPNG(t), t0 + i / fps)).split(',')[1], 'base64'); if (!ff.stdin.write(b)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 30 === 0) console.log('frame', i, '/', n, ((Date.now()-s)/(i+1)|0)+'ms/frame'); }
+  let pg = page;
+  const fresh = async () => { try { await pg.close(); } catch (e) {} pg = await browser.newPage({ viewport: { width: 540, height: 960 } }); await pg.goto('http://127.0.0.1:8766/index.html?ss=' + SSQ); await pg.waitForFunction(() => window.VIDEO_READY || window.LOAD_ERR, null, { timeout: 120000 }); };
+  const shot = async t => { for (let k = 0; k < 4; k++) { try { const lost = await pg.evaluate(() => window.__glLost && window.__glLost()); if (lost) throw new Error('context lost'); const d = await pg.evaluate(t => window.renderPNG(t), t); const lost2 = await pg.evaluate(() => window.__glLost && window.__glLost()); if (!lost2) return Buffer.from(d.split(',')[1], 'base64'); throw new Error('context lost after'); } catch (e) { console.log('NEUSTART', t.toFixed(2), e.message); await fresh(); } } throw new Error('frame failed ' + t); };
+  for (let i = 0; i < n; i++) { const b = await shot(t0 + i / fps); if (!ff.stdin.write(b)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 30 === 0) console.log('frame', i, '/', n, ((Date.now()-s)/(i+1)|0)+'ms/frame'); }
   ff.stdin.end(); await new Promise(r => ff.on('close', c => { if (c === 0) fs.renameSync(tmp, out); r(); }));
   console.log('frames', n, ((Date.now()-s)/n|0)+'ms/frame');
 } else {

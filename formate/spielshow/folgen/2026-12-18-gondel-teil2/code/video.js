@@ -497,4 +497,5 @@ window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.t
 window.nearAt = t => [];
 window.voicePan = () => { const SPK = { mira: MIRA, rocco: ROCCO, timo: TIMO }; return window.VOICE_LINES.map(l => { if (l.who === 'ansage') return { k: l.k, pan: 0, dist: 0 }; const m = (l.a + l.b) / 2; window.traceAt(m); const hp = wpos(SPK[l.who].head); const q = camera.worldToLocal(hp.clone()); const d = q.length(); return { k: l.k, pan: Math.max(-1, Math.min(1, q.x / Math.max(0.6, Math.hypot(q.x, q.z)))), behind: q.z > 0, dist: +d.toFixed(2) }; }); };
 window.debugView = (t, p, l) => { window.__tc = Math.min(t, T.CARD); applyFrame(t); applyFrame(t); camera.position.set(...p); camera.lookAt(...l); camera.updateMatrixWorld(true); composer.render(); octx.drawImage(renderer.domElement, 0, 0, W, H); return out.toDataURL('image/jpeg', 0.9); };
+window.__glLost = () => renderer.getContext().isContextLost();
 window.VIDEO_READY = true;
