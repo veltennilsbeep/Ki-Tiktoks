@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-18",
- "stand": "06:10 – Analyse",
+ "stand": "08:58 – Produktion Tier-Doku (Video 1)",
  "zusammenfassung": "Gute Nachricht zuerst: Das neue 14-Tage-Intro wirkt – F15 und F16 holen 2,5× so viel wie F13/F14, und Tims Haus T2 knackt auf Ronblox 24k. Schlecht: ron.films ist ab heute leer (Staffel 1 durch), Notfall-Alarm hat den dritten leeren Tag (Achterbahn nicht freigegeben). Tier Architekt steckt bei ~12k pro Video fest (Rennmaus 12k, Ratte nur 564) – deine Rettungs-Reihe wäre jetzt der richtige Umbau. Heute 10:00 Bartagame.",
  "kanaele": [
   {
@@ -357,6 +357,39 @@
    },
    "geplant_fuer": "2026-12-18T10:00 Europe/Warsaw",
    "metricool_id": 473198183
+  },
+  {
+   "id": "2026-12-18-tier-doku-frettchen",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-18-frettchen",
+   "titel": "Dein Frettchen ist KEIN Nagetier",
+   "dauer": "58 s",
+   "was_neu": [
+    "Tier aus der Bartagame-Abfrage (Kornnatter vs. Frettchen) – erstes Raubtier/Fell-Säuger mit Spieltrieb seit dem Chinchilla. Neuer Hook-Irrtum: „Dein Frettchen ist KEIN Nagetier“ (frisst Fleisch, Körner machen krank) – kein „NIEMALS allein“, kein „KEINEN Käfig“. Titel ploppt erst beim „Aber“ (~1,5 s), Einzug in ~1,5 s",
+    "Erstes Video, in dem ein ganzes Zimmer umgebaut wird statt eines Geheges: Käfig klappt weg, Teppich rollt sich ein, Fliesen fahren streifenweise ein, Türgitter wächst Stab für Stab, Netze vor die Fenster",
+    "Komplett neue Welt: Friesenhaus mit Reetdach an der Dorfstraße eines Nordsee-Dorfs – innen Delfter Kacheln, Holzbalken, weiße Sprossenfenster mit blau-weißen Gardinen; draußen Kopfsteinpflaster, Reetdach-Häuser mit Gauben, Vorgarten mit Rosen, Deich mit Leuchtturm, Windmühle und Kirche (Außen-Totale bei „eigenes Zimmer“)",
+    "6 Bauten mit sichtbarem Aufbau: Fleischbar (Brett, 2 Näpfe, Fleisch fällt hinein, Wasser), Frettchenzimmer, Tunnelbahn (gerade Rohre, Kurven, Ausgang ganz oben – Frettchen schaut oben raus), Buddelkiste (Erde + 16 bunte Bälle, Erde fliegt beim Graben), Schlafecke (2 Hängematten übereinander + Schlafhaus mit Decken), Spielturm bis unter die Decke",
+    "Mehr Charakter-Momente: Frettchen gähnt und zeigt die Fangzähne („Raubtier“), Kriegstanz beim Toben, Kopf im Gummistiefel („kriechen in jedes Loch“), schläft eingerollt in der Hängematte, zweites Frettchen (Champagner) zieht ein – beide tanzen",
+    "Neues Frettchen-Modell (Iltisfarben mit Maske + Champagner), biegsamer Körper (Buckel beim Galopp, Einrollen, Gähnen mit Zähnen)",
+    "Abfrage als 3D-Bühne: Kornnatter (richtet sich auf) vs. Kanarienvogel (neu modelliert, auf der Sitzstange, flattert bei seinem Namen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s): Frettchen-Kopf sah wie ein Hamster aus → schmaler, längere Schnauze, Maske als Band über den Augen, kleinere Ohren, Zähne nur beim Gähnen; Körper wirkte wie eine Raupe (Segmentkanten) → lange, überlappende Segmente, feineres Fell; Startkamera stand in der Kommode → neu; untere Rohrkurve falsch gedreht (Stummel nach oben) → korrigiert; Teppichrolle stand senkrecht → liegt jetzt; Netze vor den Fenstern unsichtbar → dunkler, gröber",
+    "Durchgang 2 (ganzes Video 540×960, 2 Bilder/s): Bauschritte fielen zwischen zwei Schnitte und waren nicht im Bild (Gitter vor der Tür, Brett, Futterstelle) → Schnittplanung nimmt jetzt immer die Einstellung des Bauschritts; Hängematten waren nach hinten offen → hängen jetzt richtig durch; Kopf beim Schlafen verdeckt → Frettchen liegt mit dem Kinn auf dem Rand; Käfig-Streu flackerte (gleich hoch wie die Wanne) → angehoben; Spielturm nur als Nahaufnahme → Totale des ganzen Regals; Glocke stand im Abspann vor dem Gesicht → umgehängt; zwei Einstellungen unter 0,7 s (zweites Frettchen) → zusammengelegt",
+    "Durchgang 3 (am fertigen 2×-Render, volle Größe): Delfter Kacheln pixelig → Textur 4× feiner, neu gerendert; Einzug: Frettchen lief in die Kamera → kürzerer Weg, Kamera weiter weg; Futterbrett verschwand im Dielenboden → weiß gestrichenes Brett mit blauer Kante; Tunnel-Ausstieg nur in der Totalen → Nahaufnahme, wie es oben rausschaut; Buddelkiste: Ball vor dem Gesicht, Frettchen von hinten → dreht sich zur Kamera, Bälle mit Abstand, Erde fliegt nach hinten weg; Schlafecke-Kamera zu flach → neu (jeweils neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Kamerafahrt über den Teppich, laufende Beine); Musik 14,6 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 78 MB"
+   ],
+   "slot": "10:00",
+   "status": "wartet",
+   "vorschau": "vorschau/2026-12-18-tier-doku-frettchen.mp4",
+   "skript": "skripte/2026-12-18-frettchen.md",
+   "abfrage": "Kornnatter vs. Kanarienvogel",
+   "upload": {
+    "text": "Dein Frettchen ist KEIN Nagetier 🦦 Es ist ein kleines Raubtier – wir bauen Fleischbar, ein ganzes Frettchenzimmer, Tunnelbahn, Buddelkiste, Hängematten-Schlafecke & einen Spielturm bis unter die Decke. Welches Tier als nächstes: Kornnatter oder Kanarienvogel? #tierarchitekt #frettchen #haustiere #tiertipps #ferret #animation #shorts",
+    "youtube_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
+    "tiktok_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-18-tier-doku-frettchen.mp4"
+   }
   }
  ],
  "skripte": [
