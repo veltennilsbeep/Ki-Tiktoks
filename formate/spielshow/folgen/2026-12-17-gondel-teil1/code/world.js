@@ -94,16 +94,17 @@ function wall(a, b, yb = 0, holes = []) {
     const w = L / n, c = a.clone().addScaledVector(dir, (i + 0.5) * w);
     const g = new THREE.Group(); g.position.copy(c); g.rotation.y = Math.atan2(nrm.x, nrm.z); scene.add(g);
     const lxDir = new THREE.Vector3(Math.cos(g.rotation.y), 0, -Math.sin(g.rotation.y));
-    const hole = holes.find(H => Math.abs(H.p.clone().sub(c).dot(lxDir)) < w / 2 - H.w / 2 - 0.05);
+    const hole = holes.find(H => Math.abs(H.p.clone().sub(c).dot(lxDir)) < w / 2 + H.w / 2 - 0.01);   // auch Felder, die das Loch nur teilweise schneiden
     const hasHole = !!hole; const hl = hole ? hole.p.clone().sub(c).dot(lxDir) : 0; const HW = hole ? hole.w : 0, HT = hole ? hole.top : 0;
     let geo;
     if (hasHole) {   // Wandfeld mit echtem Loch für den Gondel-Tunnel
-      const H0 = yb, H1 = HALL.WH; const x0 = hl - HW / 2, x1 = hl + HW / 2, y0 = H0, y1 = Math.min(HT, H1 - 0.3);
-      const sh = new THREE.Shape(); sh.moveTo(-w / 2, H0); sh.lineTo(x0, H0); sh.lineTo(x0, y1); sh.lineTo(x1, y1); sh.lineTo(x1, H0); sh.lineTo(w / 2, H0); sh.lineTo(w / 2, H1); sh.lineTo(-w / 2, H1); sh.lineTo(-w / 2, H0);
+      const H0 = yb, H1 = HALL.WH; const x0 = Math.max(hl - HW / 2, -w / 2), x1 = Math.min(hl + HW / 2, w / 2), y0 = H0, y1 = Math.min(HT, H1 - 0.3);
+      const pts = [[-w / 2, H0], [x0, H0], [x0, y1], [x1, y1], [x1, H0], [w / 2, H0], [w / 2, H1], [-w / 2, H1]].filter((p, k, A) => k === 0 || Math.hypot(p[0] - A[k - 1][0], p[1] - A[k - 1][1]) > 1e-4);
+      const sh = new THREE.Shape(); sh.moveTo(...pts[0]); for (const p of pts.slice(1)) sh.lineTo(...p); sh.closePath();
       geo = new THREE.ShapeGeometry(sh); const pa = geo.attributes.position, uv = geo.attributes.uv; for (let k = 0; k < pa.count; k++) uv.setXY(k, (pa.getX(k) + w / 2) / w, (pa.getY(k) - H0) / (H1 - H0)); uv.needsUpdate = true;
       const pm = new THREE.Mesh(geo, MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]); pm.position.z = 0.02; g.add(pm);
       // dicke Wand um das Loch (Laibung), damit man die Wandstärke sieht
-      for (const [bw, bh, bx, by] of [[w, H1 - y1 + 41, 0, (y1 + H1 - 41) / 2 + 20.5], [x0 + w / 2, y1 - y0, (x0 - w / 2) / 2, (y0 + y1) / 2], [w / 2 - x1, y1 - y0, (x1 + w / 2) / 2, (y0 + y1) / 2]]) { const bk = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.5), wallBack); bk.position.set(bx, by, -0.25); g.add(bk); }
+      for (const [bw, bh, bx, by] of [[w, H1 - y1, 0, (y1 + H1) / 2], [w, 41 + H0, 0, (H0 - 41) / 2], [x0 + w / 2, y1 - y0, (x0 - w / 2) / 2, (y0 + y1) / 2], [w / 2 - x1, y1 - y0, (x1 + w / 2) / 2, (y0 + y1) / 2]]) { if (bw < 0.01) continue; const bk = new THREE.Mesh(new THREE.BoxGeometry(bw, bh, 0.5), wallBack); bk.position.set(bx, by, -0.25); g.add(bk); }
     } else {
       const pm = new THREE.Mesh(new THREE.PlaneGeometry(w, HALL.WH - yb), MURALS[(i + Math.abs(Math.round(a.x * 3 + a.z * 7))) % 6]);
       pm.position.set(0, yb + (HALL.WH - yb) / 2, 0.02); g.add(pm);
@@ -164,10 +165,15 @@ for (const zz of [RAIL_Z, FAR - (RAIL_Z - EDGE)]) {
 // Tunnel-Öffnungen in den Seitenwänden (Gondel-Garage)
 for (const s of [-1, 1]) {
   // Schacht: 26 m tief, innen dunkler Beton mit Rippen, Schiene läuft weiter, Licht verliert sich nach hinten
-  const tunMat = new THREE.MeshStandardMaterial({ color: 0x15161a, roughness: 0.95, side: THREE.BackSide });
+  const tunMat = new THREE.MeshBasicMaterial({ color: 0x121317, side: THREE.BackSide, fog: false });   // unbeleuchtet: der Hallen-Spot darf hier nicht hinein
   const tun = new THREE.Mesh(new THREE.BoxGeometry(26, TUNNEL.h + 0.4, TUNNEL.w + 0.3), tunMat); tun.position.set(s * (X + 13), TUNNEL.y, TUNNEL.z); scene.add(tun);
-  for (let k = 1; k < 13; k++) { const rib = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.25, TUNNEL.w + 0.3), toon(0x202228)); rib.position.set(s * (X + k * 2), TUNNEL.y + TUNNEL.h / 2 + 0.05, TUNNEL.z); scene.add(rib); }
-  const trail = new THREE.Mesh(new THREE.BoxGeometry(26, 0.5, 0.7), toon(0x2c2c32)); trail.position.set(s * (X + 13), CABLE_Y + 0.62, RAIL_Z); scene.add(trail);
+  for (let k = 1; k < 13; k++) { const rib = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.25, TUNNEL.w + 0.3), new THREE.MeshBasicMaterial({ color: 0x1d1e24, fog: false })); rib.position.set(s * (X + k * 2), TUNNEL.y + TUNNEL.h / 2 + 0.05, TUNNEL.z); scene.add(rib); }
+  const trail = new THREE.Mesh(new THREE.BoxGeometry(26, 0.5, 0.7), new THREE.MeshBasicMaterial({ color: 0x24252b, fog: false })); trail.position.set(s * (X + 13), CABLE_Y + 0.62, RAIL_Z); scene.add(trail);
+  { const fadeC = document.createElement('canvas'); fadeC.width = 256; fadeC.height = 4; const fx = fadeC.getContext('2d'); const gr = fx.createLinearGradient(0, 0, 256, 0); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(0.35, 'rgba(0,0,0,0.55)'); gr.addColorStop(1, 'rgba(0,0,0,1)'); fx.fillStyle = gr; fx.fillRect(0, 0, 256, 4);
+    const ft = new THREE.CanvasTexture(fadeC); const fm = new THREE.MeshBasicMaterial({ map: ft, transparent: true, depthWrite: false, fog: false, side: THREE.DoubleSide });
+    for (const [ry, py, pz, w, h, rx] of [[0, TUNNEL.y, TUNNEL.z - TUNNEL.w / 2 + 0.02, 26, TUNNEL.h, 0], [Math.PI, TUNNEL.y, TUNNEL.z + TUNNEL.w / 2 - 0.02, 26, TUNNEL.h, 0]]) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(w, h), fm); pl.position.set(s * (X + 13), py, pz); pl.rotation.y = ry; if (s < 0) pl.scale.x = -1; scene.add(pl); }
+    for (const yy of [TUNNEL.y - TUNNEL.h / 2 + 0.02, TUNNEL.y + TUNNEL.h / 2 - 0.02]) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(26, TUNNEL.w), fm); pl.rotation.x = yy > TUNNEL.y ? Math.PI / 2 : -Math.PI / 2; pl.position.set(s * (X + 13), yy, TUNNEL.z); if (s < 0) pl.scale.x = -1; scene.add(pl); }
+    const endP = new THREE.Mesh(new THREE.PlaneGeometry(TUNNEL.w + 0.4, TUNNEL.h + 0.5), new THREE.MeshBasicMaterial({ color: 0x000000, fog: false })); endP.position.set(s * (X + 25.9), TUNNEL.y, TUNNEL.z); endP.rotation.y = -s * Math.PI / 2; scene.add(endP); }
   const tl = new THREE.PointLight(0xffd9a0, 4, 4.5, 2); tl.position.set(s * (X + 1.2), TUNNEL.y + 2.6, TUNNEL.z); scene.add(tl);
   { const tw = TUNNEL.w, top = Math.min(TUNNEL.y + TUNNEL.h / 2, WH - 0.3); for (const [w, h, dz, cy] of [[0.3, top + 0.3, -tw / 2 - 0.15, top / 2], [0.3, top + 0.3, tw / 2 + 0.15, top / 2], [tw + 0.6, 0.35, 0, top + 0.17]]) { const f = new THREE.Mesh(new RoundedBoxGeometry(0.24, h, w, 2, 0.06), s > 0 ? red : blue); f.position.set(s * (X - 0.12), cy, RAIL_Z + dz); scene.add(f); } }
 }

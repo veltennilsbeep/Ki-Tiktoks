@@ -45,3 +45,15 @@
 - Sprech-Linien-Idee: vorerst nicht umsetzen.
 
 **v4 (57 s):** neuer Plot: Rocco tritt einen Spieler in den Abgrund („Oh mein Gott!“), packt Mira am Handgelenk und zieht sie in Gondel 2, gleichzeitig ruft Oma Ruth von hinten „Wartet auf mich, ich muss mitkommen!“. Frage: Mira hinterher oder bei Oma Ruth bleiben.
+
+**Nils' Feedback zu v4 (18.12.) – gilt dauerhaft für das Format:**
+- **Graue Fläche im Tunnel:** Ursache war ein falsch berechnetes Rückwand-Stück über dem Loch (ragte 20 m nach unten vor die Öffnung), dazu waren nur Wandfelder gelocht, die das Loch ganz enthielten. Jetzt bekommt jedes Feld, das ein Loch schneidet, das Loch. **Prüfung bei jeder Öffnung:** freie Debug-Kamera (`window.debugView`) direkt auf die Öffnung richten und ansehen, nicht nur im Video-Blickwinkel.
+- Innenräume hinter Öffnungen **unbeleuchtet** bauen (MeshBasicMaterial dunkel, Verlauf ins Schwarze), sonst leuchtet der Hallen-Spot sie grau aus.
+- **Stimmen müssen zur Figur passen**, nicht nur zum Moment: Kalle bleibt bei seiner ersten Stimme (Daniel, „Warte, Kleiner. Die ist zu voll.“). Bastian passte gar nicht. Eine Figur wechselt nie die Stimme.
+- **Ärmel/Arme von Julian** in der Ich-Ansicht immer in der Spieler-Farbe #298a81 (Akzent #1d6660), nie Altfarbe.
+- **Pacing schneller und hektischer.** Keine Zeile, nach der lange nichts passiert.
+- **Teil 2 und 3: Start mit etwas Hektischem** (Handlung, nicht nur Kamera). Teil 1 mit 10 s Durchsage wird beobachtet – kommt es schlecht an, wird der Einstieg angepasst.
+- **Abstimmung am Ende:** beide Optionen erst abgedunkelt (weniger Helligkeit/Sättigung); sobald die Frage eine Option nennt, Klick-Sound + Pop und die Karte leuchtet auf.
+- **Endfrage höchstens ein kurzer Satz**, nur die zwei Optionen benennen, z. B. „Würdest du mit Mira gehen oder auf Oma Ruth warten? Schreib es in die Kommentare.“ Keine Erklärung der Lage, die kennen die Zuschauer schon. Kartentexte passen wörtlich zur Frage.
+
+**v5 (55 s):** Tunnel frei und dunkel, alte Kalle-Stimme, zweite Kalle-Zeile raus, ab dem Absturz alles 1,9 s schneller, Arme #298a81, Abstimmung mit Abdunkeln + Klick-Pop.

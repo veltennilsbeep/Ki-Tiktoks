@@ -27,8 +27,13 @@ function endCard(ctx, t) {
   cards.forEach(([L, [t1, t2], [c1, c2], ink], i) => {
     const kk = smooth((t - T_CARD - 0.2 - i * 0.15) / 0.35);
     const x = 70 + (1 - kk) * (i ? 300 : -300), y = 720 + i * 300, w = W - 140, h = 240;
+    // erst abgedunkelt; wenn die Frage die Option nennt: Klick + Aufploppen
+    const tp = T_CARD + 0.2 + (i ? (VOTE.popB ?? 3.2) : (VOTE.popA ?? 0.9)); const u = Math.max(0, t - tp), on = t >= tp ? Math.min(1, u / 0.12) : 0;
+    const sc = t >= tp ? 1 - 0.07 * Math.exp(-11 * u) * Math.cos(16 * u) : 0.95;
     ctx.save(); ctx.globalAlpha = k * kk;
-    ctx.shadowColor = c2; ctx.shadowBlur = 44;
+    ctx.translate(x + w / 2, y + h / 2); ctx.scale(sc, sc); ctx.translate(-(x + w / 2), -(y + h / 2));
+    ctx.filter = `brightness(${0.42 + 0.58 * on}) saturate(${0.25 + 0.75 * on})`;
+    ctx.shadowColor = c2; ctx.shadowBlur = 8 + 36 * on;
     const g = ctx.createLinearGradient(x, y, x + w, y + h); g.addColorStop(0, c1); g.addColorStop(1, c2);
     ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(x, y, w, h, 40); ctx.fill(); ctx.shadowBlur = 0;
     const sh = (t * 0.6 + i * 0.5) % 2.2 - 0.6; const gg = ctx.createLinearGradient(x + sh * w - 120, y, x + sh * w + 120, y + h); gg.addColorStop(0, 'rgba(255,255,255,0)'); gg.addColorStop(0.5, 'rgba(255,255,255,0.28)'); gg.addColorStop(1, 'rgba(255,255,255,0)');

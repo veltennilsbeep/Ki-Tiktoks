@@ -22,21 +22,20 @@ const T = {
   GONG1: 0.0, G1_IN0: 0.9, G1_IN1: 6.6, G1_OPEN: 7.1, RUSH: 8.9,
   TURN_MIRA: 9.85, GRAB: 12.7, GO: 13.5,
   G1_CLOSE: 17.9, G1_DEP: 18.6, LURCH: 21.1, SNAP: 22.0,
-  ROCCO_TURN: 30.5, GONG2: 33.2, G2_IN0: 32.7, G2_IN1: 36.8, G2_OPEN: 37.2, RB_GO: 34.6,
-  VRUN: 34.8, KICK: 37.45, R_TO_MIRA: 37.95, GRAB2: 39.5, PULL: 39.95,
-  RUTH_GO: 39.3, RUTH_TURN: 42.2, BACK_TURN: 45.6, STEP: 46.4,
-  CARD: 49.6, KALLE_ASIDE: 18.7,
+  ROCCO_TURN: 28.6, GONG2: 31.3, G2_IN0: 30.8, G2_IN1: 34.9, G2_OPEN: 35.3, RB_GO: 32.7,
+  VRUN: 32.9, KICK: 35.55, R_TO_MIRA: 36.05, GRAB2: 37.6, PULL: 38.05,
+  RUTH_GO: 37.4, RUTH_TURN: 40.3, BACK_TURN: 43.7, STEP: 44.5,
+  CARD: 47.7, KALLE_ASIDE: 18.7,
 };
 T.IMPACT = T.SNAP + 2.6; T.VFALL = T.KICK + 0.42; T.VIMPACT = T.VFALL + 2.3;
-const VO = { ansage1: 0.35, mira1: 10.55, kalle2: 15.85, kalle3: 24.9, mira3: 27.7, rocco: 30.4, ansage2: 33.45, omg: T.KICK + 0.5, rocco2: 38.9, mira4: 39.7, ruth2: 42.3, mira2: 46.9, frage2: T.CARD + 0.2 };
+const VO = { ansage1: 0.35, mira1: 10.55, kalle: 15.85, mira3: 25.3, rocco: 28.5, ansage2: 31.55, omg: T.KICK + 0.5, rocco2: 37.0, mira4: 37.8, ruth2: 40.4, mira2: 45.0, frage2: T.CARD + 0.2 };
 const END = VO.frage2 + 6.64 + 0.3;
 window.DURATION = END;
 // Untertitel: 2–4 Wörter, Zeiten aus den ElevenLabs-Wortzeiten (relativ zur Datei). *Wort* = gelb
 const WORDS = {
   ansage1: [['Spiel eins:', 0.161, 1.201], ['Die *Gondel.*', 1.441, 2.441], ['Jede Gondel bringt euch', 2.801, 3.841], ['auf die andere *Seite.*', 3.921, 5.161], ['Wie viele *Gondeln* kommen,', 5.441, 6.721], ['wissen nur *wir.*', 6.828, 8.001], ['Wer zurückbleibt,', 8.081, 9.121], ['*scheidet aus.*', 9.201, 10.161]],
   mira1: [['*Julian!*', 0.08, 0.68], ['Wir müssen die', 0.88, 1.36], ['*erste Gondel* kriegen!', 1.44, 2.6], ['Wenn keine mehr kommt,', 2.64, 3.48], ["war's das mit *uns!*", 3.52, 4.64]],
-  kalle2: [['Warte, Kleiner!', 0.155, 1.121], ['Die ist *viel zu voll!*', 1.281, 2.721]],
-  kalle3: [['Oh Gott...', 0.08, 1.16], ['die sind *alle weg.*', 1.44, 2.64]],
+  kalle: [['Warte, Kleiner.', 0.16, 1.12], ['Die ist *zu voll.*', 1.36, 2.56]],
   mira3: [['*Julian...*', 0.24, 1.2], ['das hätten wir', 1.52, 2.32], ['*sein können.*', 2.44, 3.2]],
   rocco: [['Danke fürs *Testen.*', 0.96, 2.56]],
   ansage2: [['*Zwölf* Spieler –', 0.161, 1.487], ['*ausgeschieden.*', 1.527, 2.647]],
@@ -46,12 +45,12 @@ const WORDS = {
   ruth2: [['*Schätzchen,*', 0.24, 1.0], ['wartet auf mich!', 1.2, 2.2], ['Ich muss *mitkommen!*', 2.4, 3.76]],
   mira2: [['*Julian,*', 0.16, 0.8], ['jetzt oder *nie!*', 0.96, 2.48]],
 };
-const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', mira3: 'mira', mira4: 'mira', kalle2: 'kalle', kalle3: 'kalle', rocco: 'rocco', rocco2: 'rocco', ruth2: 'ruth', omg: 'crowd' };
+const WHO = { ansage1: 'ansage', ansage2: 'ansage', mira1: 'mira', mira2: 'mira', mira3: 'mira', mira4: 'mira', kalle: 'kalle', rocco: 'rocco', rocco2: 'rocco', ruth2: 'ruth', omg: 'crowd' };
 const CAPS = []; for (const [k, ws] of Object.entries(WORDS)) ws.forEach(([txt, a, b], i) => { const st = VO[k] + a - 0.04; const nx = ws[i + 1] ? VO[k] + ws[i + 1][1] - 0.04 : VO[k] + b + 0.3; CAPS.push([st, Math.min(nx, VO[k] + b + 0.45), WHO[k], txt]); });
 const DL = Object.entries(WORDS).map(([k, ws]) => [VO[k] + ws[0][1], VO[k] + ws[ws.length - 1][2], WHO[k], k]);
 window.VOICE_LINES = DL.map(d => ({ k: d[3], who: d[2], a: d[0], b: d[1] }));
-const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [43.7, 45.5, 'ruth', 'OMA RUTH', '402']];
-window.VOTE = { kicker: 'Deine Entscheidung', title: ['Würdest du', 'eher …'], A: ['Mira hinterher', 'in die Gondel – zu Rocco'], B: ['Bei Oma Ruth bleiben', 'vielleicht kommt keine mehr'] };
+const TAGS = [[8.45, 10.0, 'rocco', 'ROCCO', '017'], [10.9, 12.6, 'mira', 'MIRA', '342'], [16.0, 18.0, 'kalle', 'KALLE', '205'], [41.8, 43.6, 'ruth', 'OMA RUTH', '402']];
+window.VOTE = { kicker: 'Deine Entscheidung', title: ['Würdest du', 'eher …'], A: ['Mira hinterher', 'in die Gondel springen'], B: ['Bei Oma Ruth bleiben', 'auf die nächste warten'], popA: 0.9, popB: 3.26 };
 
 // ================= ORTE =================
 const ME0 = V(-2.6, 0, -8.2), RUN_END = V(-0.45, 0, -2.75), ME2 = V(-0.35, 0, -1.75);
@@ -275,7 +274,6 @@ const LOOK = [   // ruhiger Kopf; von Bild 1 an eine leichte Bewegung nach links
   [E1 - 0.45, 0.8, () => head(KALLE), 0],
   [T.G1_DEP - 0.35, 0.7, gondolaPt(G1, -4.0), 0],
   [T.SNAP + 0.05, 0.35, fallPt, 0],
-  [VO.kalle3 - 0.15, 1.0, () => head(KALLE), 0],             // Kalle: „Oh Gott …“
   [VO.mira3 - 0.35, 1.35, () => head(MIRA), 0],              // Mira: „Das hätten wir sein können.“
   [T.ROCCO_TURN - 0.1, 0.9, () => head(ROCCO), 0],           // Rocco klatscht
   [T.GONG2, 1.6, gondolaPt(G2), 0],
@@ -375,8 +373,13 @@ function endCard(ctx, t) {
   cards.forEach(([L, [t1, t2], [c1, c2], ink], i) => {
     const kk = smooth((t - T_CARD - 0.2 - i * 0.15) / 0.35);
     const x = 70 + (1 - kk) * (i ? 300 : -300), y = 720 + i * 300, w = W - 140, h = 240;
+    // erst abgedunkelt; wenn die Frage die Option nennt: Klick + Aufploppen
+    const tp = T_CARD + 0.2 + (i ? (VOTE.popB ?? 3.2) : (VOTE.popA ?? 0.9)); const u = Math.max(0, t - tp), on = t >= tp ? Math.min(1, u / 0.12) : 0;
+    const sc = t >= tp ? 1 - 0.07 * Math.exp(-11 * u) * Math.cos(16 * u) : 0.95;
     ctx.save(); ctx.globalAlpha = k * kk;
-    ctx.shadowColor = c2; ctx.shadowBlur = 44;
+    ctx.translate(x + w / 2, y + h / 2); ctx.scale(sc, sc); ctx.translate(-(x + w / 2), -(y + h / 2));
+    ctx.filter = `brightness(${0.42 + 0.58 * on}) saturate(${0.25 + 0.75 * on})`;
+    ctx.shadowColor = c2; ctx.shadowBlur = 8 + 36 * on;
     const g = ctx.createLinearGradient(x, y, x + w, y + h); g.addColorStop(0, c1); g.addColorStop(1, c2);
     ctx.fillStyle = g; ctx.beginPath(); ctx.roundRect(x, y, w, h, 40); ctx.fill(); ctx.shadowBlur = 0;
     const sh = (t * 0.6 + i * 0.5) % 2.2 - 0.6; const gg = ctx.createLinearGradient(x + sh * w - 120, y, x + sh * w + 120, y + h); gg.addColorStop(0, 'rgba(255,255,255,0)'); gg.addColorStop(0.5, 'rgba(255,255,255,0.28)'); gg.addColorStop(1, 'rgba(255,255,255,0)');
@@ -456,7 +459,7 @@ export function applyFrame(t) {
   { let p, y, st = { v: 0, a: 0, ph: 0 };
     if (tc < T.KALLE_ASIDE) { const s = kSim(tc); p = kPath.at(s.s); st = s; y = s.moving ? kSim.yaw(tc) : yawTo(p, G1pos); if (tc < T.RUSH + 0.7) y = lerpAng(yawTo(p, V(-4, 0, -7)), yawTo(p, G1pos), smooth((tc - 2.2) / 0.8)); if (tc > E1 - 0.9) y = lerpAng(y, yawTo(p, camPos), smooth((tc - E1 + 0.9) / 0.6)); }
     else { const ss = stepState(K1, K2, T.KALLE_ASIDE, 1.0, tc); p = ss.pos; st = ss; y = ss.moving ? yawTo(K1, K2) : yawTo(p, tc < T.SNAP + 3 ? (tc > T.SNAP ? PIT : G1pos) : tc < T.GONG2 ? ROCCO.root.position : G2pos); if (tc > T.KALLE_ASIDE + 1.0 && tc < T.KALLE_ASIDE + 1.8) y = lerpAng(yawTo(K1, K2), y, smooth((tc - T.KALLE_ASIDE - 0.8) / 0.6)); }
-    if (tc > VO.kalle3 - 0.3 && tc < VO.kalle3 + 3.0) y = lerpAng(y, yawTo(p, camPos), pulse(tc, VO.kalle3 - 0.3, VO.kalle3 + 2.8, 0.5, 0.5)); if (tc > T.KICK - 0.2 && tc < T.R_TO_MIRA + 1) y = yawTo(p, VS);
+    if (tc > T.KICK - 0.2 && tc < T.R_TO_MIRA + 1) y = yawTo(p, VS);
     setPerson(KALLE, p, y, { ...st, t: tc, seed: 3, brow: 0.8, mouth: talking('kalle', tc) });
     const armK = smooth((tc - (E1 - 0.6)) / 0.4) * (1 - smooth((tc - T.KALLE_ASIDE - 0.05) / 0.4));
     if (armK > 0.01) { KALLE.root.updateMatrixWorld(true); const sh = wpos(KALLE.arm[1].sh); reachArm(KALLE, 1, sh.clone().add(V(0, -0.6, 0)).lerp(camera.localToWorld(V(0.05, -0.38, -0.62)), armK * 0.85), V(0, -1, 0).addScaledVector(rightOf(y), -0.6).normalize()); }
@@ -566,3 +569,10 @@ window.traceAt = t => { applyFrame(t); applyFrame(t); const q = camera.quaternio
 window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)}`; };
 window.voicePan = () => { const SPK = { mira: MIRA, kalle: KALLE, rocco: ROCCO, ruth: RUTH }; return window.VOICE_LINES.map(l => { if (l.who === 'ansage') return { k: l.k, pan: 0, dist: 0 }; const m = (l.a + l.b) / 2; window.traceAt(m); const hp = l.who === 'crowd' ? V(3.6, 1.5, -2.3) : wpos(SPK[l.who].head); const q = camera.worldToLocal(hp.clone()); const d = q.length(); return { k: l.k, pan: Math.max(-1, Math.min(1, q.x / Math.max(0.6, Math.hypot(q.x, q.z)))) , behind: q.z > 0, dist: +d.toFixed(2) }; }); };
 window.VIDEO_READY = true;
+window.debugView = (t, p, l, hide) => { applyFrame(t); applyFrame(t); const hid = []; if (hide) { const f = new Function('o', 'return ' + hide); scene.traverse(o => { if (o.isMesh && o.visible && f(o)) { o.visible = false; hid.push(o); } }); } camera.position.set(...p); camera.lookAt(...l); camera.updateMatrixWorld(true); composer.render(); octx.drawImage(renderer.domElement, 0, 0, W, H); hid.forEach(o => o.visible = true); return out.toDataURL('image/jpeg', 0.9); };
+window.debugHit = (t, p, l) => { applyFrame(t); applyFrame(t); const rc = new THREE.Raycaster(new THREE.Vector3(...p), new THREE.Vector3(...l).sub(new THREE.Vector3(...p)).normalize()); return rc.intersectObjects(scene.children, true).slice(0, 6).map(h => [h.object.type, h.object.geometry.type, h.object.material.color ? h.object.material.color.getHexString() : '', h.object.material.opacity, h.distance.toFixed(2), h.object.getWorldPosition(new THREE.Vector3()).toArray().map(x => x.toFixed(1)).join(','), h.object.geometry.parameters ? JSON.stringify(h.object.geometry.parameters).slice(0, 80) : ''].join(' | ')); };
+window.debugFind = (t, p, l, px, py) => { applyFrame(t); applyFrame(t); camera.position.set(...p); camera.lookAt(...l); camera.updateMatrixWorld(true);
+  const gl = renderer.getContext(); const read = () => { renderer.setRenderTarget(null); renderer.render(scene, camera); const b = new Uint8Array(4); gl.readPixels(px, py, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, b); return b[0] + b[1] + b[2]; };
+  renderer.setSize(108, 192, false); const base = read(); const res = [base]; const list = []; scene.traverse(o => { if (o.isMesh && o.visible) list.push(o); });
+  for (const o of list) { o.visible = false; const v = read(); o.visible = true; if (Math.abs(v - base) > 20) res.push([o.geometry.type, o.material.type, o.material.color && o.material.color.getHexString(), o.name, o.parent && o.parent.type, o.getWorldPosition(new THREE.Vector3()).toArray().map(x => x.toFixed(2)).join(','), JSON.stringify(o.geometry.parameters || {}).slice(0, 90), v].join(' | ')); }
+  renderer.setSize(W, H, false); return res; };

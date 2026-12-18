@@ -228,7 +228,7 @@ export function reachArm(P, s, targetW, poleW) {
 // Ego-Arme (am Kameraobjekt): eigener Overall-Ärmel + Hand
 export function makeEgoArms(camera, skinC, num = '271') {
   const arms = {};
-  const suit = toon(0xf4a6c6), suitD = toon(0xd9789f), skin = toon(skinC);
+  const suit = toon(0x298a81), suitD = toon(0x1d6660), skin = toon(skinC);
   for (const s of [-1, 1]) {
     const g = new THREE.Group(); camera.add(g);
     const upper = new THREE.Mesh(cap(0.058, 0.26), suit); g.add(upper); ol(upper, 0.006);

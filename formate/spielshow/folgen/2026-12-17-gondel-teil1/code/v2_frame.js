@@ -23,7 +23,6 @@ const LOOK = [   // ruhiger Kopf; von Bild 1 an eine leichte Bewegung nach links
   [E1 - 0.45, 0.8, () => head(KALLE), 0],
   [T.G1_DEP - 0.35, 0.7, gondolaPt(G1, -4.0), 0],
   [T.SNAP + 0.05, 0.35, fallPt, 0],
-  [VO.kalle3 - 0.15, 1.0, () => head(KALLE), 0],             // Kalle: „Oh Gott …“
   [VO.mira3 - 0.35, 1.35, () => head(MIRA), 0],              // Mira: „Das hätten wir sein können.“
   [T.ROCCO_TURN - 0.1, 0.9, () => head(ROCCO), 0],           // Rocco klatscht
   [T.GONG2, 1.6, gondolaPt(G2), 0],

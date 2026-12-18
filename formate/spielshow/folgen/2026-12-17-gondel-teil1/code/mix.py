@@ -4,10 +4,10 @@ import sys, subprocess, os
 D, OUT = sys.argv[1], sys.argv[2]
 import json
 T = dict(GONG1=0.0, G1_IN0=0.9, G1_IN1=6.6, G1_OPEN=7.1, RUSH=8.9, GO=13.5, E1=15.84, G1_CLOSE=17.9, G1_DEP=18.6, LURCH=21.1, SNAP=22.0,
-         GONG2=33.2, G2_IN0=32.7, G2_IN1=36.8, G2_OPEN=37.2, RB_GO=34.6, VRUN=34.8, KICK=37.45, GRAB2=39.5, PULL=39.95, RUTH_GO=39.3, CARD=49.6)
+         GONG2=31.3, G2_IN0=30.8, G2_IN1=34.9, G2_OPEN=35.3, RB_GO=32.7, VRUN=32.9, KICK=35.55, GRAB2=37.6, PULL=38.05, RUTH_GO=37.4, CARD=47.7)
 T['IMPACT'] = T['SNAP'] + 2.6; T['VFALL'] = T['KICK'] + 0.42; T['VIMPACT'] = T['VFALL'] + 2.3
-VO = {'ansage1': 0.35, 'mira1': 10.55, 'kalle2': 15.85, 'kalle3': 24.9, 'mira3': 27.7, 'rocco': 30.4, 'ansage2': 33.45, 'omg': T['KICK'] + 0.5,
-      'rocco2': 38.9, 'mira4': 39.7, 'ruth2': 42.3, 'mira2': 46.9, 'frage2': T['CARD'] + 0.2}
+VO = {'ansage1': 0.35, 'mira1': 10.55, 'kalle': 15.85, 'mira3': 25.3, 'rocco': 28.5, 'ansage2': 31.55, 'omg': T['KICK'] + 0.5,
+      'rocco2': 37.0, 'mira4': 37.8, 'ruth2': 40.4, 'mira2': 45.0, 'frage2': T['CARD'] + 0.2}
 DUR = round(VO['frage2'] + 6.64 + 0.3, 2)
 # Stimmen kommen aus der Richtung der Figur (aus dem Bild berechnet: voicepan.json, pan -1 links … +1 rechts, dist in m)
 PAN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voicepan.json')))
@@ -81,6 +81,10 @@ sfx('run_indoor', T['RUTH_GO'], -22, '', 3.0, 0.4, 0.8)
 sfx('heartbeat', T['G2_OPEN'], -15, '', T['CARD'] - T['G2_OPEN'], 0.5, 0.4)
 sfx('people_indoor', T['G2_OPEN'] + 3.0, -26, 'lowpass=f=1800,', T['CARD'] - T['G2_OPEN'] - 3.0, 1.0, 0.5)
 sfx('whoosh_impact', T['CARD'], -10, '', 2.0)
+# Abstimmung: Klick + Pop, wenn die Frage die Option nennt (Mira bei 0,9 s, Oma Ruth bei 3,26 s der Frage)
+for dt in (0.9, 3.26):
+    sfx('klick', VO['frage2'] + dt - 0.02, -8, '', 0.35, 0, 0.1)
+    sfx('pop', VO['frage2'] + dt, -13, '', 0.5, 0, 0.1)
 # Musik: Mixkit „Echoes“ (dunkel, baut sich auf), ≥ 10 dB unter der Stimme
 items.append(('musik/musik_echoes.mp3', 0.0, -11, f'atrim=0:{DUR},asetpts=PTS-STARTPTS,afade=t=in:d=0.6,afade=t=out:st={DUR - 0.3}:d=0.3,'))
 if os.environ.get('VOONLY'): items = [x for x in items if x[0].startswith(os.environ['VOONLY'])]
