@@ -8,7 +8,8 @@ export const { toNew, toOld, U, R } = makeWarp(WRAW, WCUT);
 const PI = Math.PI;
 const UD = (t, a, b, c, d) => Math.min(R(t, a, b), 1 - R(t, c, d));
 // ---------- Phasen (Intro + Übergang in SCHNITT-Zeit, Rest in Roh-Zeit) ----------
-export const C = { BOX: 0.0, BURST: 2.4, SW: [2.8, 3.15], LIFT: [3.12, 3.42], DROP: [3.42, 3.68], MAIN: 4.52 };   // Schnitt-Zeit
+const B0 = WCUT[9][1];                       // Knall genau auf „Frettchen“
+export const C = { BOX: 0.0, BURST: B0, SW: [B0 + 0.4, B0 + 0.75], LIFT: [B0 + 0.72, B0 + 1.02], DROP: [B0 + 1.02, B0 + 1.28], MAIN: WCUT[15][1] };   // Schnitt-Zeit
 export const MAIN_T = 4.644;                 // „Doch hier wohnen …“ (roh)
 export const OUTRO_T = 69.334;               // „Das Telefon klingelt erneut“
 export const DURATION = 76.393 + 0.27;
@@ -50,7 +51,7 @@ const F = [
   // Röhren: schaut zu
   K(39.438, 2.15, TY, -1.25, { tp: true, rot: -0.5, lookUp: 0.6 }), K(44.5, 2.15, TY, -1.25, { rot: -0.8, lookUp: 0.9 }),
   // Tunnelbahn: Kopf schaut am Ende raus, über dem Terrarium
-  K(44.651, PLAT.x + 0.2, PLAT.y - 0.03, PLAT.z, { tp: true, rot: -PI / 2, headX: 0.35, look: 0.2 }), K(46.5, PLAT.x + 0.17, PLAT.y - 0.03, PLAT.z, { rot: -PI / 2, headX: 0.45, look: -0.3 }),
+  K(44.651, PLAT.x + 0.04, PLAT.y + 0.03, PLAT.z, { tp: true, rot: -PI / 2, headX: 0.35, look: 0.2 }), K(46.5, PLAT.x + 0.02, PLAT.y + 0.03, PLAT.z, { rot: -PI / 2, headX: 0.45, look: -0.3 }),
   // Fleisch: schnuppert
   K(46.671, 1.95, TY, 0.7, { tp: true, rot: 0.3, sniff: 1, yawn: 0.6 }), K(49.1, 1.95, TY, 0.7, { rot: 0.2, sniff: 1, yawn: 0 }),
   HIDE(49.125),
@@ -125,7 +126,7 @@ const MAIN = [
   [36.687, 'f', [-0.8, 0.5, 0.6], 50], [37.836, [-2.15, 0.1, 1.7], [-1.3, 0.45, 0.8], 50],
   [39.438, [2.5, 0.2, -2.0], [2.2, 0.9, 0.4], 56], [40.24, [2.6, 0.6, -2.2], [2.3, 0.6, 0.6], 56], [41.168, [2.78, 1.1, -2.38], [1.4, 0.9, 0.3], 56],
   [42.039, [1.6, 1.4, -2.38], [1.9, 1.2, -0.2], 54], [42.619, [0.6, 1.35, -2.3], [0.2, 1.0, 0.2], 54], [43.374, 'd', [0.8, 1.0, -0.6], 50],
-  [44.651, [PLAT.x + 0.1, 1.3, PLAT.z], [0.25, 1.0, -1.0], 50], [45.429, [0.2, 1.1, -2.2], [0.9, 1.25, -0.9], 52],
+  [44.651, [PLAT.x + 0.05, 1.42, PLAT.z + 0.02], [0.35, 1.75, -1.15], 48], [45.429, [0.2, 1.1, -2.2], [0.9, 1.25, -0.9], 52],
   [46.671, 'fh', [2.25, 0.3, 1.3], 44], [48.378, 'g', RMIN(-0.15, 0.1), 46], [49.585, 'g', RMIN(0.3, 0.14), 50],
   [50.944, [BOWLS.x, 0.1, BOWLS.z], [1.85, 0.8, 0.2], 50], [51.977, [BOWLS.x, 0.05, BOWLS.z], [2.0, 0.55, 0.4], 46], [52.569, [0.5, 1.0, -0.8], [2.6, 1.6, 2.4], 60],
   [54.322, 'fh', [2.0, 0.4, 1.4], 46], [55.123, 'f', [1.75, 0.65, 1.35], 50],

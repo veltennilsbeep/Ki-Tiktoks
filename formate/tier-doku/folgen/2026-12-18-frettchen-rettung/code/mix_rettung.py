@@ -6,7 +6,7 @@ Keine ElevenLabs-SFX: Trommelwirbel/Knall/Glitzer/Klingel synthetisch (intro-out
 import os, subprocess, sys, json
 VID, OUT = sys.argv[1], sys.argv[2]
 A = '../audio/'; S = A + 'sfx/'
-MUSIC = os.environ.get('MUSIC', '../../../Musik/Better To Wait - mono ausgeglichen (Tier-Doku).mp3'); MVOL = float(os.environ.get('MVOL', '0.75'))
+MUSIC = os.environ.get('MUSIC', '../../../Musik/Better To Wait - mono ausgeglichen (Tier-Doku).mp3'); MVOL = float(os.environ.get('MVOL', '0.9'))
 W1 = json.load(open('words.json')); W2 = json.load(open('words_cut.json'))
 K = sorted([(w[1], W2[i][1]) for i, w in enumerate(W1)] + [(w[2], W2[i][2]) for i, w in enumerate(W1)])
 def N(t):
@@ -15,27 +15,37 @@ def N(t):
     for (a0, b0), (a1, b1) in zip(K, K[1:]):
         if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
 DUR = round(W2[-1][2] + 0.27, 3)
-BURST, SW0, DROP1 = 2.4, 2.8, 3.68
-ow = {w[0].strip('.,!?:'): w[1] for w in W2 if w[1] > 51.8}
-PICK = 53.13 - 0.05; BUB = PICK + 0.3
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Frettchen“
+BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
+io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
+ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
+PICK = W2[io + 4][1] - 0.05; BUB = PICK + 0.3
 
-ev = []  # (datei, zeit_schnitt, lautstärke)
+# Nils 18.12.: alle SFX auf EINEN Pegel – jede Datei wird auf dieselbe max. Momentan-Lautheit gebracht (T LUFS, Stimme liegt bei -16),
+# nur leiser (db < 0) ist erlaubt, nie lauter.
+from sfxlevel import mmax
+T = -31.0
+LV = {}
+def G(f, db=0.0):
+    if f not in LV: LV[f] = mmax(S + f)
+    return round(10 ** ((T + min(0.0, db) - LV[f]) / 20), 4)
+ev = []  # (datei, zeit_schnitt, faktor)
 # Intro: Karton ploppt mit Rauch auf, Kommentare, Trommelwirbel unter der Stimme, Knall
-ev += [('pop.mp3', 0.0, 0.35), ('pop.mp3', 0.26, 0.15)]
-ev += [('pop.mp3', 0.12 + k * 0.28, 0.18) for k in range(3)]
-ev += [('trommelwirbel.wav', N(1.103) - 0.1, 0.42)]
-ev += [('knall.wav', BURST, 0.42), ('pop.mp3', BURST, 0.45), ('glitzer.wav', BURST + 0.08, 0.28)]
-ev += [('whoosh_fast.mp3', SW0 - 0.08, 0.5)]
-ev += [('pop.mp3', 3.12, 0.15), ('pop.mp3', DROP1, 0.3)]          # rausheben, landen
+ev += [('pop.mp3', 0.0, G('pop.mp3'))]
+ev += [('pop.mp3', 0.12 + k * 0.28, G('pop.mp3', -3)) for k in range(3)]
+ev += [('trommelwirbel.wav', N(1.103) - 0.05, G('trommelwirbel.wav', -2))]
+ev += [('knall.wav', BURST, G('knall.wav')), ('glitzer.wav', BURST + 0.12, G('glitzer.wav', -5))]
+ev += [('whoosh_fast.mp3', SW0 - 0.08, G('whoosh_fast.mp3', -2))]
+ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]          # rausheben, landen
 # Bauten (Roh-Zeit)
-P = 0.28
 raw = [10.15, 10.3, 11.2, 12.45, 13.06, 21.55, 30.35, 30.7, 31.05, 31.62] + [31.85 + k * 0.17 for k in range(5)] + [33.45]
 raw += [39.85, 40.3, 41.2, 42.05, 42.55, 43.15, 43.5, 51.6, 51.85, 52.0] + [52.3 + k * 0.06 for k in range(0, 5, 2)] + [52.7]
 raw += [60.05, 60.5, 65.45] + [65.6 + k * 0.08 for k in range(0, 4, 2)] + [66.1 + k * 0.15 for k in range(4)]
-ev += [('pop.mp3', N(t), P if i % 2 == 0 else 0.2) for i, t in enumerate(raw)]
-# Outro: Klingeln (leiser, Nils 18.12.), Abheben, Sprechblase, Optionen, Button
-ev += [('klingel.wav', 51.8, 0.16), ('klingel_kurz.wav', 52.47, 0.1)]
-ev += [('pop.mp3', PICK, 0.2), ('pop.mp3', BUB, 0.3), ('pop.mp3', ow['Kornnatter'], 0.28), ('pop.mp3', ow['oder'], 0.18), ('pop.mp3', ow['Kanarienvogel'], 0.28), ('pop.mp3', ow['Schreib'], 0.3)]
+ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
+# Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button
+ev += [('klingel.wav', O0 - 0.05, G('klingel.wav', -3)), ('klingel_kurz.wav', O0 + 0.62, G('klingel_kurz.wav', -5))]
+ev += [('pop.mp3', PICK, G('pop.mp3', -3)), ('pop.mp3', BUB, G('pop.mp3')), ('pop.mp3', ow['Kornnatter'], G('pop.mp3')), ('pop.mp3', ow['oder'], G('pop.mp3', -3)), ('pop.mp3', ow['Kanarienvogel'], G('pop.mp3')), ('pop.mp3', ow['Schreib'], G('pop.mp3'))]
+print('SFX-Pegel (max. Momentan-Lautheit der Dateien):', {k: round(v, 1) for k, v in LV.items()}, '-> Ziel', T)
 
 inputs = ['-i', VID, '-i', A + 'voiceover_cut.wav', '-i', MUSIC]
 MST = SW0  # Musik ab dem Wechsel ins Zimmer
