@@ -22,7 +22,7 @@
     "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Kamerafahrt über den Teppich, laufende Beine); Musik 14,6 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 78 MB"
    ],
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "vorschau": "vorschau/2026-12-18-tier-doku-frettchen.mp4",
    "skript": "skripte/2026-12-18-frettchen.md",
    "abfrage": "Kornnatter vs. Kanarienvogel",
@@ -31,7 +31,8 @@
     "youtube_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
     "tiktok_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-18-tier-doku-frettchen.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-19 10:00 (TikTok + YouTube, Metricool 474823040)"
   }
  ]
 }
