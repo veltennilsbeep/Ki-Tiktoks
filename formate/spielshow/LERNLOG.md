@@ -57,3 +57,5 @@
 - **Endfrage höchstens ein kurzer Satz**, nur die zwei Optionen benennen, z. B. „Würdest du mit Mira gehen oder auf Oma Ruth warten? Schreib es in die Kommentare.“ Keine Erklärung der Lage, die kennen die Zuschauer schon. Kartentexte passen wörtlich zur Frage.
 
 **v5 (55 s):** Tunnel frei und dunkel, alte Kalle-Stimme, zweite Kalle-Zeile raus, ab dem Absturz alles 1,9 s schneller, Arme #298a81, Abstimmung mit Abdunkeln + Klick-Pop.
+
+**Render (18.12.):** v1–v5 wurden noch mit der Vorschau-Kette gerendert (1080×1920 direkt, JPEG-Zwischenbilder, x264 veryfast crf 18) – das war unter der Studio-Regel. Ab jetzt jedes Abgabe-Video mit Maximal-Einstellungen: 2× Supersampling (2160×3840 → Lanczos), PNG-Bilder, 4× MSAA + SMAA, Schatten 4096, x264 veryslow crf 12, tune animation, bt709, AAC 320k (siehe CLAUDE.md Punkt 6b).
