@@ -47,8 +47,13 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 14.12. / 13.12. | Roblox-Story Tacho T1 / Fernbedienung T1 | TikTok | 259 / 286 | – | – | Stand 16.12., 0 / 5 Komm.; 15.12. kein Post · YouTube-Abos 76 |
 | 16.12. | Tims Haus T1 (Party-Chaos, 19:02, Chat) | TikTok | 266 | – | – | 21 Likes, 2 Komm. nach ~11 h – neues Format aus dem Chat; T2 Vorgarten heute 13:00 eingeplant |
 | 17.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 79 |
+| 17.12. | **Tims Haus T2 Vorgarten (57 s, 12:03)** | TikTok | **24.402** | – | – | 1.042 Likes, 59 Komm., 69 Shares nach ~18 h – **bestes Ronblox-Video überhaupt (80× die Roblox-Storys)** |
+| 17.12. | Tims Haus T3 Wohnzimmer (56 s, 21:02) | TikTok | 6.209 | – | – | 320 Likes, 8 Komm. nach ~9 h |
+| 16.12. | Tims Haus T1 | TikTok | 1.614 | – | – | Stand 18.12. (war 266) |
+| 18.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 79 → **91** (+12) |
 
 ## Erkenntnisse
+- 18.12. (Analyse): **Tims Haus zündet:** T2 (Vorgarten, „Ihr habt entschieden“) 24,4k nach ~18 h, T3 6,2k nach ~9 h, T1 auf 1,6k nachgezogen – nach Wochen bei ~300 der erste echte Treffer auf Ronblox, und zwar mit dem 14-Tage-Prinzip (Countdown + Kommentar-Abstimmung). Weiter im Chat, keine Routine-Produktion; für heute ist in Metricool nichts eingeplant.
 - 17.12. (Analyse): Ronblox zeigt jetzt „Tims Haus“ (aus dem Chat, Skill tims-haus-14-tage). T1 266 Views nach ~11 h – gleiches Niveau wie die Roblox-Storys (260–320). Noch kein Signal; T2 läuft heute 13:00. Keine Routine-Produktion.
 - 16.12. (Analyse): Kein neues Video seit Tacho T1. Beide Story-Videos bleiben bei ~260–290 – das neue Story-Format hat noch kein Signal gegeben. Läuft im Chat, keine Routine-Produktion.
 - 15.12. (Analyse): Zweites Story-Video (Tacho T1) 232 Views / 0 Kommentare nach ~13 h – das neue Format liegt genau auf dem alten Niveau (230–300). Noch kein Signal; läuft im Chat mit Nils.

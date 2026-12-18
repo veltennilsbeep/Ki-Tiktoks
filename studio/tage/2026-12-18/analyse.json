@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Gute Nachricht zuerst: Das neue 14-Tage-Intro wirkt – F15 und F16 holen 2,5× so viel wie F13/F14, und Tims Haus T2 knackt auf Ronblox 24k. Schlecht: ron.films ist ab heute leer (Staffel 1 durch), Notfall-Alarm hat den dritten leeren Tag (Achterbahn nicht freigegeben). Tier Architekt steckt bei ~12k pro Video fest (Rennmaus 12k, Ratte nur 564) – deine Rettungs-Reihe wäre jetzt der richtige Umbau. Heute 10:00 Bartagame.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F15 Date-Vorb. 71.287 (21 h, neues Intro) · F16 Blumen 24.411 (13 h, neues Intro) · F13 37.799 · F14 22.658 · F1 1.539.213 · F4 507.477",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F15 163 / F16 122 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 7 259.035 · Tag 8 193.447 · Tag 9 131.030 · Tag 10 100.351 · Tag 11 74.099 · Tag 12 47.963 · Langes Video 48.307 (Ø 4:52) · Abos 7.850 → 7.980 (+130)",
+     "wiedergabe": "Ø 25–30 s (~45–55 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Das neue Intro bringt 2,5× (F15 71k vs. F13 29k, F16 24k vs. F14 9,9k) – der Abfall lag am immer gleichen Einstieg. Staffel 1 ist durch, ab heute ist nichts eingeplant.",
+   "aenderung": "Staffel 2 jetzt starten, solange die Reichweite wieder da ist – mit dem neuen Intro-Schema ab Folge 1. Braucht deine Vorgabe (Figur/Countdown)."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Rennmaus 11.956 (21 h) · Ratte 564 (45 h!) · Degu 12.040 · Leopardgecko 29.576 · Axolotl 53.295 · Chinchilla 77.782",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Rennmaus 20 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Chinchilla 51.807 · Axolotl 9.966 · Gecko 4.142 · Degu 2.894 · Abos 998 → 1.000 (+2)",
+     "wiedergabe": "Degu Ø 22 s (37 %) · Axolotl Ø 35 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Fall gestoppt, aber Plateau bei ~12k pro Video; Ratte (564) wurde kaum ausgespielt. YouTube erreicht 1.000 Abos, wächst aber kaum. Zeit für den Umbau.",
+   "aenderung": "Heute 10:00 Bartagame. Für 19.12.: Frettchen („Dein Frettchen ist KEIN Nagetier“). Bitte entscheiden: Rettungs-Reihe (Lootbox-Intro + rotes Telefon) ab diesem Video? Neue Abfrage: Kornnatter vs. Kanarienvogel – absegnen oder tauschen."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Hallenbad T1 386 (21 h) · Hallenbad T2 Finale 1.499 (13 h) · Gondel T1 1.704 · T2 275 · T3 295",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T1 5 / T2 3 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Schulbus T1 434.733 · Arztpraxis T1 225.983 · Gondel T1 59.923 · Gondel T2 10.341 · Abos 1.850 → 2.110 (+260)",
+     "wiedergabe": "Ø 28–40 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "YouTube zieht wieder an (+260 Abos, Gondel T1 60k). Auf TikTok läuft zum ersten Mal das Finale 4× besser als der Start – Auflösung zieht. Heute dritter leerer Tag.",
+   "aenderung": "Achterbahn T1+T2 wartet seit 16.12. – ohne Freigabe heute ist auch der 19.12. leer. Alternative: Achterbahn als EIN Video mit Auflösung (~80 s)."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Tims Haus T2 Vorgarten 24.402 (18 h) · T3 Wohnzimmer 6.209 (9 h) · T1 1.614",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T2 59 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 79 → 91",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Erster echter Treffer auf Ronblox (T2 = 80× die alten Storys) – das 14-Tage-Prinzip trägt auch hier.",
+   "aenderung": "Läuft im Chat; für heute ist nichts eingeplant – nächste Folge zügig nachlegen."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Level 37 3.494 · Level Fun T1 253 · T2 106",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "keine Videowerte · Abos 46",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Kein neues Video.",
+   "aenderung": "Pausiert."
+  }
+ ]
+}
