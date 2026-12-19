@@ -381,6 +381,60 @@
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter-rettung.mp4"
    },
    "vorschau": "vorschau/2026-12-20-tier-doku-kornnatter-rettung.mp4"
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil1",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 1",
+   "dauer": "54,8 s",
+   "was_neu": [
+    "Neues Format Spielshow, Staffel 1 Spiel 1: Gondel über dem Abgrund, MAX 4, eine durchgehende Ich-Einstellung",
+    "Rocco tritt einen Spieler in den Abgrund und zieht Mira in Gondel 2, Oma Ruth ruft von hinten",
+    "Musik „Day“, Stimmen aus der Richtung der Figur, Abstimmung mit Klick-Pop"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität (2× Supersampling, PNG, MSAA+SMAA, veryslow crf 12), 0 Schwarzbilder, Übergänge geprüft",
+    "Musik 12,4 dB unter der Stimme"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil1.mp4",
+   "upload": {
+    "text": "Jede Gondel trägt nur 4… aber 12 quetschen sich rein 😳 Würdest du mit Mira gehen oder auf Oma Ruth warten? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Die Gondel trägt nur 4 – aber 12 steigen ein (Teil 1) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil1.mp4",
+   "geplant_fuer": "2026-12-20T10:00 Europe/Berlin",
+   "metricool_id": 476424329
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil2",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Übergewicht",
+   "dauer": "46,1 s",
+   "was_neu": [
+    "Hook: Sprung in die abfahrende Gondel, Julian hängt über dem Abgrund",
+    "Übergewicht: Rocco stößt Timo raus, Timo hängt an der Kante",
+    "Frage: Timo hochziehen oder loslassen?"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität, 0 Schwarzbilder",
+    "Wind-Schleife entfernt, Wusch nur 2× und 8 dB leiser, Musik „Day“ 14 dB unter der Stimme"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil2.mp4",
+   "upload": {
+    "text": "Fünf Leute, Platz für vier… und Rocco entscheidet, wer fliegt 😳 Würdest du Timo hochziehen oder loslassen? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Einer muss raus – sonst stürzen alle ab (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil2.mp4",
+   "geplant_fuer": "2026-12-20T18:00 Europe/Berlin",
+   "metricool_id": 476424349
   }
  ],
  "skripte": [
