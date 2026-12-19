@@ -26,6 +26,31 @@
    "vorschau": "vorschau/2026-12-18-tier-doku-frettchen-rettung.mp4"
   },
   {
+   "id": "2026-12-20-tier-doku-kornnatter-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-20-kornnatter-rettung",
+   "titel": "Das gerettete Tier ist eine Kornnatter (Rettungs-Reihe Folge 2)",
+   "dauer": "65,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-20 10:00 (Metricool 475934175)",
+   "hinweis": "Im Chat auf Nils' Wunsch im Rettungs-Format neu gebaut und eingeplant (ersetzt die alte Kornnatter).",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Schlangenhaus im Tierheim weit weg von den Rennmäusen",
+    "Frettchen schnüffelt am Terrarium → Schloss",
+    "Wärmelampe wie bei der Bartagame, Frostfutter aus dem Gefrierschrank"
+   ],
+   "pruefung": [
+    "1964 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,9 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-tier-doku-kornnatter-rettung.mp4"
+   }
+  },
+  {
    "id": "2026-12-19-tier-doku-kornnatter",
    "format": "Tier-Doku",
    "ordner": "formate/tier-doku/folgen/2026-12-19-kornnatter",
