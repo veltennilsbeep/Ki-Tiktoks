@@ -30,4 +30,18 @@ def bell(L):
         y[i:i + m] += (np.sin(2 * np.pi * fo * tt) + 0.6 * np.sin(2 * np.pi * fo * 2.76 * tt) + 0.35 * np.sin(2 * np.pi * fo * 5.4 * tt) + 0.2 * np.sin(2 * np.pi * fo * 8.9 * tt)) * np.exp(-tt / 0.045)
     tt = np.arange(n) / SR; return y * np.minimum(1, tt / 0.01) * np.minimum(1, (L - tt) / 0.04)
 save('klingel', bell(0.55)); save('klingel_kurz', bell(0.4))
+# --- Lootbox-Paket (Nils 19.12.: „wie bei einer Lootbox, richtig befriedigend“) ---
+# loot_ticks: Glücksrad-Ticken, immer schneller + höher, endet genau nach L s (= auf den Knall legen: Start = Knall - L)
+L = 1.5; n = int(SR * (L + 0.05)); y = np.zeros(n); t = 0.0; k = 0
+while t < L - 0.02:
+    u = t / L; m = int(0.05 * SR); tt = np.arange(m) / SR; f = 620 * 2 ** (1.35 * u ** 1.3)
+    click = bp(rng.standard_normal(m), 2500, 9000) * np.exp(-tt / 0.004) * 0.5
+    blip = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt / 0.022)
+    i = int(t * SR); y[i:i + m] += (click + blip) * (0.45 + 0.55 * u); t += 0.155 * (1 - u) ** 1.25 + 0.034; k += 1
+save('loot_ticks', y)
+# loot_knall: satter Aufplatz-Knall – Sub-Drop 95->38 Hz, Kick-Klick, Luftstoß, kurzes Becken
+n = int(SR * 1.6); tt = np.arange(n) / SR; ph = 2 * np.pi * np.cumsum(38 + 57 * np.exp(-tt / 0.07)) / SR
+y = np.sin(ph) * np.exp(-tt / 0.32) * 1.0 + bp(rng.standard_normal(n), 60, 600) * np.exp(-tt / 0.05) * 0.7
+y += bp(rng.standard_normal(n), 1500, 6000) * np.exp(-tt / 0.012) * 0.5 + bp(rng.standard_normal(n), 4000, 14000) * np.exp(-tt / 0.35) * 0.22
+save('loot_knall', y)
 print('ok')

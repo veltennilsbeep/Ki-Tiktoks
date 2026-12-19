@@ -2,7 +2,7 @@
 """Mix für Tier-Doku Rettungs-Reihe #2 (Kornnatter): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
 usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
 Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
-Keine ElevenLabs-SFX: Trommelwirbel/Knall/Glitzer/Klingel synthetisch (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
+Keine ElevenLabs-SFX: Trommelwirbel/Loot-Ticken/Loot-Knall/Klingel synthetisch, Loot-Riser/-Jingle/-Glitzer/-Erscheinen = Mixkit 869/952/867/2350 (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
 import os, subprocess, sys, json
 VID, OUT = sys.argv[1], sys.argv[2]
 A = '../audio/'; S = A + 'sfx/'
@@ -26,15 +26,21 @@ PICK = W2[io + 4][1] - 0.05; BUB = PICK + 0.3
 from sfxlevel import mmax
 T = -31.0
 LV = {}
-def G(f, db=0.0):
+def G(f, db=0.0, t0=None):
     if f not in LV: LV[f] = mmax(S + f)
-    return round(10 ** ((T + min(0.0, db) - LV[f]) / 20), 4)
+    return round(10 ** (((T if t0 is None else t0) + min(0.0, db) - LV[f]) / 20), 4)
+# Ausnahme Lootbox-Intro (Nils 19.12.): die Loot-Effekte liegen über dem SFX-Einheitspegel (T_LOOT, ~8 dB unter der Stimme),
+# sonst gehen sie unter der Musik (-29 LUFS) unter und der Moment knallt nicht.
+T_LOOT = -24.0
 ev = []  # (datei, zeit_schnitt, faktor)
 # Intro: Karton ploppt mit Rauch auf, Kommentare, Trommelwirbel unter der Stimme, Knall
-ev += [('pop.mp3', 0.0, G('pop.mp3'))]
+# Lootbox-Ton (Nils 19.12.: „wie bei einer Lootbox, richtig befriedigend“): Glitzer-Erscheinen, Glücksrad-Ticken + Glitzer-Riser
+# bis genau auf den Namen, dort satter Knall + Belohnungs-Jingle + Feen-Glitzer. Trommelwirbel bleibt leise als Bett.
+ev += [('pop.mp3', 0.0, G('pop.mp3')), ('loot_erscheinen.mp3', 0.0, G('loot_erscheinen.mp3', -4, T_LOOT), 0.15)]
 ev += [('pop.mp3', 0.12 + k * 0.28, G('pop.mp3', -3)) for k in range(3)]
-ev += [('trommelwirbel.wav', N(W1[3][1]) - 0.05, G('trommelwirbel.wav', -2))]
-ev += [('knall.wav', BURST, G('knall.wav')), ('glitzer.wav', BURST + 0.12, G('glitzer.wav', -5))]
+ev += [('trommelwirbel.wav', N(W1[3][1]) - 0.05, G('trommelwirbel.wav', -9))]
+ev += [('loot_ticks.wav', BURST - 1.5, G('loot_ticks.wav', -3, T_LOOT)), ('loot_riser.mp3', BURST - 1.45, G('loot_riser.mp3', -3, T_LOOT))]
+ev += [('loot_knall.wav', BURST, G('loot_knall.wav', 0, T_LOOT)), ('loot_reward.mp3', BURST + 0.03, G('loot_reward.mp3', -2, T_LOOT)), ('loot_glitter.mp3', BURST + 0.15, G('loot_glitter.mp3', -5, T_LOOT))]
 ev += [('whoosh_fast.mp3', SW0 - 0.08, G('whoosh_fast.mp3', -2))]
 ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]          # rausheben, landen
 # Bauten (Roh-Zeit)
@@ -57,9 +63,10 @@ MST = 0.0  # Musik läuft ab Sekunde 0 (Nils 19.12.), auch unter Trommelwirbel u
 F = ['[1:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3:LRA=11,asplit=2[v][vk]',
      f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR - MST:.3f},volume={MVOL},afade=t=in:d=0.05,afade=t=out:st={DUR - MST - 0.3:.3f}:d=0.3,adelay={int(MST*1000)}|{int(MST*1000)},asplit=2[m][mstem]']
 bus = ['[m]']; i = 3
-for f, t, g in ev:
+for e in ev:
+    f, t, g = e[:3]; off = e[3] if len(e) > 3 else 0.0   # off: Datei erst ab off s abspielen
     inputs += ['-i', S + f]; d = int(max(0, t) * 1000)
-    F.append(f'[{i}:a]aresample=48000,aformat=channel_layouts=stereo,volume={g},adelay={d}|{d}[s{i}]'); bus.append(f'[s{i}]'); i += 1
+    F.append(f'[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=start={off},asetpts=PTS-STARTPTS,volume={g},adelay={d}|{d}[s{i}]'); bus.append(f'[s{i}]'); i += 1
 F.append(''.join(bus) + f'amix=inputs={len(bus)}:normalize=0,apad,atrim=0:{DUR}[bg]')
 F.append('[vk]apad[vkp]')
 F.append('[bg][vkp]sidechaincompress=threshold=0.06:ratio=2:attack=8:release=250[duck]')

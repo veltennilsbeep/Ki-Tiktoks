@@ -41,6 +41,10 @@ Neue Folge = diesen Ordner kopieren und weiterbauen (`code/tierheim.js`, `rettun
 ## 4. Ton
 - **Musik ab Sekunde 0** (auch unter Trommelwirbel und Knall), Better To Wait (`formate/tier-doku/Musik/Better To Wait - mono ausgeglichen (Tier-Doku).mp3`), `MVOL 0.9`, ≥ 10 dB unter der Stimme (gemessen 14,8 dB). Nachmessen: `MUSIK=<datei> python3 studio/werkzeuge/musikpegel.py video.mp4`.
 - **Alle Soundeffekte auf EINEM Pegel** (Nils 18.12.): `mix_rettung.py` bringt jede SFX-Datei auf dieselbe maximale Momentan-Lautheit `T = -31 LUFS` (Stimme −16), über `studio/werkzeuge/sfxlevel.py`. Einzelne Effekte dürfen leiser sein, aber keiner lauter. Beim Knall nur Knall + leises Glitzer, kein zusätzlicher Pop.
+- **Lootbox-Ton im Intro (Nils 19.12.: „wie bei einer Lootbox, richtig befriedigend“)**, fertig im Intro-Block von `folgen/2026-12-20-kornnatter-rettung/code/mix_rettung.py`, für jede neue Folge übernehmen:
+  Erscheinen = Pop + Glitzer-Whoosh (`loot_erscheinen.mp3`, Mixkit 2350, ab 0,15 s); Aufbau = Glücksrad-Ticken immer schneller/höher (`loot_ticks.wav`, endet genau auf dem Knall) + Feen-Glitzer-Riser (`loot_riser.mp3`, Mixkit 869, Höhepunkt auf dem Namen), Trommelwirbel nur noch leise als Bett (−9);
+  auf dem Tiernamen = satter Sub-Knall (`loot_knall.wav`) + Belohnungs-Jingle (`loot_reward.mp3`, Mixkit 952) + Feen-Glitzer (`loot_glitter.mp3`, Mixkit 867).
+  **Ausnahme vom Einheitspegel:** diese Loot-Effekte liegen auf `T_LOOT = −24 LUFS` (statt −31), sonst gehen sie unter der Musik (−29) unter. Die `.wav` macht `intro-outro/code/sfx_synth.py`.
 - SFX nie mit ElevenLabs: Trommelwirbel, Knall, Glitzer, Klingeln liegen synthetisch in `folgen/2026-12-18-frettchen-rettung/audio/sfx/` (`intro-outro/code/sfx_synth.py`), Pop + Whoosh aus der Bibliothek.
 
 ## 5. Technik-Lehren aus Folge 1
