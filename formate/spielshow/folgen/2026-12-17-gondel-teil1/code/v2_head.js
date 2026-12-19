@@ -1,5 +1,5 @@
 // Spiel 1 „Die Gondel“ – Teil 1 (Fassung 2: schnelles Pacing). EINE durchgehende Einstellung aus Julians Sicht.
-import { THREE, scene, camera, renderer, composer, W, H, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip } from './world.js';
+import { THREE, scene, camera, renderer, composer, W, H, SS, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip } from './world.js';
 import { makePerson, reachArm, makeEgoArms, egoArm, SKINS, HAIRC } from './people.js';
 import { smooth, makePath, simulate, poseLoco, egoBob } from './motion.js';
 

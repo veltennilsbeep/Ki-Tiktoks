@@ -6,10 +6,13 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 
 export const W = 1080, H = 1920;
+// Qualität: ?ss=2 → 2160×3840 rendern (Supersampling), 4× MSAA, SMAA, Schatten 4096. Ohne Parameter: Vorschau.
+const QP = new URLSearchParams(location.search); export const SS = +(QP.get('ss') || 1); export const HQ = SS > 1;
 export const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-renderer.setSize(W, H, false);
+renderer.setSize(W * SS, H * SS, false);
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -44,11 +47,11 @@ scene.add(new THREE.HemisphereLight(0x8fa4c4, 0x2a2018, 0.38));
 scene.add(new THREE.AmbientLight(0xffffff, 0.04));
 const key = new THREE.SpotLight(0xffe0b0, 420, 0, 0.62, 0.75, 2);
 key.position.set(1.5, 24, -6); key.target.position.set(0, 0, -2); scene.add(key, key.target);
-key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.camera.near = 10; key.shadow.camera.far = 50; key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; key.shadow.radius = 3;
+key.castShadow = true; key.shadow.mapSize.set(HQ ? 4096 : 2048, HQ ? 4096 : 2048); key.shadow.camera.near = 10; key.shadow.camera.far = 50; key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; key.shadow.radius = 3;
 // Haupt-Spot auf den Einstieg (sichtbarer Kegel)
 const center = new THREE.SpotLight(0xfff0d8, 700, 0, 0.3, 0.45, 2);
 center.position.set(0, 19, -2.2); center.target.position.set(0, 0, -2.2); scene.add(center, center.target);
-center.castShadow = true; center.shadow.mapSize.set(1536, 1536); center.shadow.camera.near = 8; center.shadow.camera.far = 26; center.shadow.bias = -0.0004; center.shadow.normalBias = 0.02; center.shadow.radius = 3;
+center.castShadow = true; center.shadow.mapSize.set(HQ ? 4096 : 1536, HQ ? 4096 : 1536); center.shadow.camera.near = 8; center.shadow.camera.far = 26; center.shadow.bias = -0.0004; center.shadow.normalBias = 0.02; center.shadow.radius = 3;
 { const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 5.0, 18.5, 48, 1, true), new THREE.MeshBasicMaterial({ color: 0xffe6c0, alphaMap: fadeTex, transparent: true, opacity: 0.06, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false })); cone.position.set(0, 9.7, -2.2); scene.add(cone);
   const lampH = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.7, 0.8, 24), new THREE.MeshStandardMaterial({ color: 0x222222, roughness: 0.5 })); lampH.position.set(0, 19.3, -2.2); scene.add(lampH); }
 // schräge Bühnenlichter auf die Wartefläche
@@ -247,10 +250,12 @@ export function makeGondola(colHex, num) {
 export function enableShadows(root) { root.traverse(o => { if (o.isMesh) { const m = o.material; if (m && !Array.isArray(m) && (m.isShaderMaterial || m.isMeshBasicMaterial || m.transparent)) { o.castShadow = false; o.receiveShadow = false; return; } o.castShadow = true; o.receiveShadow = true; } }); }
 
 // ---------- Bloom / Composer ----------
-export const composer = new EffectComposer(renderer);
-composer.setSize(W, H);
+const rtC = new THREE.WebGLRenderTarget(W * SS, H * SS, { type: THREE.HalfFloatType, samples: HQ ? 4 : 0 });
+export const composer = new EffectComposer(renderer, rtC);
+composer.setPixelRatio(1); composer.setSize(W * SS, H * SS);
 composer.addPass(new RenderPass(scene, camera));
-composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.35, 0.5, 0.95));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W * SS / 2, H * SS / 2), 0.35, 0.5 * SS, 0.95));
 composer.addPass(new OutputPass());
+if (HQ) composer.addPass(new SMAAPass(W * SS, H * SS));
 
 export { THREE, RoundedBoxGeometry, envTex };

@@ -42,7 +42,6 @@ sfx('tuer_metall', T['G1_OPEN'], -11, 'lowpass=f=4000,', 1.6)
 sfx('crowd_panic', T['RUSH'] - 0.2, -17, 'lowpass=f=3500,', T['G1_CLOSE'] - T['RUSH'] + 1.5, 0.5, 1.2)
 sfx('run_indoor', T['RUSH'], -18, '', 5.0, 0.3, 1.0)
 sfx('sfx_tension', T['RUSH'], -20, '', 12.0, 0.5, 1.0)
-sfx('whoosh_fast', T['GO'] - 0.1, -16, '', 1.0)
 sfx('run_indoor', T['GO'], -12, '', T['E1'] - T['GO'] + 0.2)
 sfx('sfx_atmen', T['GO'] + 0.3, -15, '', 4.0)
 sfx('tuer_metall', T['G1_CLOSE'], -11, 'lowpass=f=4000,', 1.6)
@@ -55,7 +54,7 @@ sfx('ruck', T['LURCH'], -6, 'lowpass=f=5000,', 2.2)
 sfx('scream_crowd', T['LURCH'] + 0.05, -9, 'lowpass=f=4500,', T['IMPACT'] - T['LURCH'] - 0.02, 0.1, 1.6)
 sfx('riss', T['SNAP'], -4, 'lowpass=f=6000,', 2.4)
 sfx('metall_crash', T['SNAP'] + 0.05, -9, 'lowpass=f=2500,', 2.0)
-sfx('whoosh_air', T['SNAP'] + 0.2, -9, '', 1.6)
+sfx('whoosh_air', T['SNAP'] + 0.2, -17, '', 1.6)   # Wusch nur beim Absturz, 8 dB leiser (Nils, 19.12.)
 sfx('gasp_female', T['SNAP'] + 0.15, -8, '', 1.1)
 sfx('gasp_male', T['SNAP'] + 0.35, -9, '', 1.3)
 # Aufprall tief unten: dumpf, weit weg, mit Hall
@@ -75,18 +74,16 @@ sfx('gasp_female', T['KICK'] + 0.1, -9, '', 1.1)
 sfx('gasp_male', T['KICK'] + 0.25, -10, '', 1.3)
 sfx('crowd_panic', T['KICK'] + 0.2, -19, 'lowpass=f=3000,', 3.0, 0.2, 1.5)
 sfx('bodyfall_heavy', T['VIMPACT'], -14, 'lowpass=f=450,aecho=0.8:0.6:150|300:0.35|0.2,', 2.0)
-sfx('whoosh_fast', T['GRAB2'] - 0.1, -17, '', 0.8)
 sfx('steps_boots', T['PULL'], -15, '', 2.6, 0.1, 0.6)
 sfx('run_indoor', T['RUTH_GO'], -22, '', 3.0, 0.4, 0.8)
 sfx('heartbeat', T['G2_OPEN'], -15, '', T['CARD'] - T['G2_OPEN'], 0.5, 0.4)
 sfx('people_indoor', T['G2_OPEN'] + 3.0, -26, 'lowpass=f=1800,', T['CARD'] - T['G2_OPEN'] - 3.0, 1.0, 0.5)
-sfx('whoosh_impact', T['CARD'], -10, '', 2.0)
 # Abstimmung: Klick + Pop, wenn die Frage die Option nennt (Mira bei 0,9 s, Oma Ruth bei 3,26 s der Frage)
 for dt in (0.9, 3.26):
     sfx('klick', VO['frage2'] + dt - 0.02, -8, '', 0.35, 0, 0.1)
     sfx('pop', VO['frage2'] + dt, -13, '', 0.5, 0, 0.1)
 # Musik: Mixkit „Echoes“ (dunkel, baut sich auf), ≥ 10 dB unter der Stimme
-items.append(('musik/musik_echoes.mp3', 0.0, -11, f'atrim=0:{DUR},asetpts=PTS-STARTPTS,afade=t=in:d=0.6,afade=t=out:st={DUR - 0.3}:d=0.3,'))
+items.append(('musik/musik_day.mp3', 0.0, -15.5, f'atrim=2.1:{DUR + 2.1},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={DUR - 0.3}:d=0.3,'))   # Nils' Track „Day“
 if os.environ.get('VOONLY'): items = [x for x in items if x[0].startswith(os.environ['VOONLY'])]
 inp, fc, labs = [], [], []
 for k, (f, t, g, flt) in enumerate(items):

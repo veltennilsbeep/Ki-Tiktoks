@@ -1,5 +1,5 @@
 // Spiel 1 „Die Gondel“ – Teil 1 (Fassung 2: schnelles Pacing). EINE durchgehende Einstellung aus Julians Sicht.
-import { THREE, scene, camera, renderer, composer, W, H, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip } from './world.js';
+import { THREE, scene, camera, renderer, composer, W, H, SS, DOCK, CABLE_Y, CAB, rnd, enableShadows, makeGondola, cableY, cableWhip } from './world.js';
 import { makePerson, reachArm, makeEgoArms, egoArm, SKINS, HAIRC } from './people.js';
 import { smooth, makePath, simulate, poseLoco, egoBob } from './motion.js';
 
@@ -362,9 +362,9 @@ const VOTE = window.VOTE || { kicker: 'Deine Entscheidung', title: ['Würdest du
 let frozen = null;
 function endCard(ctx, t) {
   const T_CARD = T.CARD; const k = smooth((t - T_CARD) / 0.3);
-  if (!frozen) { frozen = document.createElement('canvas'); frozen.width = W; frozen.height = H; frozen.getContext('2d').drawImage(ctx.canvas, 0, 0); }
+  if (!frozen) { frozen = document.createElement('canvas'); frozen.width = ctx.canvas.width; frozen.height = ctx.canvas.height; frozen.getContext('2d').drawImage(ctx.canvas, 0, 0); }
   ctx.save();
-  ctx.filter = `blur(${10 * k}px) brightness(${1 - 0.55 * k}) saturate(${1 - 0.4 * k})`; ctx.drawImage(frozen, 0, 0); ctx.filter = 'none';
+  ctx.filter = `blur(${10 * SS * k}px) brightness(${1 - 0.55 * k}) saturate(${1 - 0.4 * k})`; ctx.drawImage(frozen, 0, 0, W, H); ctx.filter = 'none';
   ctx.globalAlpha = k; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
   ctx.font = '700 38px Montserrat'; ctx.fillStyle = 'rgba(210,210,215,0.85)'; ctx.fillText(VOTE.kicker, W / 2, 360);
   ctx.font = '900 118px Anton'; ctx.lineWidth = 16; ctx.strokeStyle = '#000';
@@ -555,7 +555,7 @@ export function applyFrame(t) {
   }
 }
 
-const out = document.createElement('canvas'); out.width = W; out.height = H; const octx = out.getContext('2d');
+const out = document.createElement('canvas'); out.width = W * SS; out.height = H * SS; const octx = out.getContext('2d'); octx.setTransform(SS, 0, 0, SS, 0, 0);
 window.renderAt = async (t, q = 0.92) => {
   applyFrame(t); applyFrame(t);   // 2× damit Blickziele die aktuellen Positionen haben
   composer.render();
@@ -564,6 +564,8 @@ window.renderAt = async (t, q = 0.92) => {
   if (t < T.CARD) { overlay(octx, t); nameTags(octx, t); frozen = null; } else endCard(octx, t);
   return out.toDataURL('image/jpeg', q);
 };
+window.renderPNG = async t => { await window.renderAt(t); return out.toDataURL('image/png'); };
+window.__glLost = () => renderer.getContext().isContextLost();
 window.TIMES = { ...T, VO, END, E1, BOARD_LAST: window.BOARD_LAST, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, r4Stop: r4Sim.stopTime, vStop: vSim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, crowd: crowd.length };
 window.traceAt = t => { applyFrame(t); applyFrame(t); const q = camera.quaternion; return [camera.position.x, camera.position.y, camera.position.z, q.x, q.y, q.z, q.w]; };
 window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)}`; };

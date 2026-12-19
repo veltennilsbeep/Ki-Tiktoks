@@ -1,0 +1,46 @@
+{
+ "timo_danke": {
+  "pan": 0,
+  "dist": 0.92
+ },
+ "ansage_geld": {
+  "pan": 0,
+  "dist": 0
+ },
+ "rocco_vier": {
+  "pan": 0.01,
+  "dist": 1.25
+ },
+ "rocco_bulle": {
+  "pan": 0,
+  "dist": 1.27
+ },
+ "mira_raus": {
+  "pan": 0.67,
+  "dist": 0.41
+ },
+ "rocco_suesse": {
+  "pan": 0.2,
+  "dist": 1.53
+ },
+ "kalle_los": {
+  "pan": -0.29,
+  "dist": 3.3
+ },
+ "ruth_hilf": {
+  "pan": -0.07,
+  "dist": 3.53
+ },
+ "rocco_vorbei": {
+  "pan": 0.35,
+  "dist": 1.47
+ },
+ "mira_hilf": {
+  "pan": -0.01,
+  "dist": 2.44
+ },
+ "ansage_fuenf": {
+  "pan": 0,
+  "dist": 0
+ }
+}

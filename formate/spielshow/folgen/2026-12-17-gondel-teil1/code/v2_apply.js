@@ -154,7 +154,7 @@ export function applyFrame(t) {
   }
 }
 
-const out = document.createElement('canvas'); out.width = W; out.height = H; const octx = out.getContext('2d');
+const out = document.createElement('canvas'); out.width = W * SS; out.height = H * SS; const octx = out.getContext('2d'); octx.setTransform(SS, 0, 0, SS, 0, 0);
 window.renderAt = async (t, q = 0.92) => {
   applyFrame(t); applyFrame(t);   // 2× damit Blickziele die aktuellen Positionen haben
   composer.render();
@@ -163,6 +163,8 @@ window.renderAt = async (t, q = 0.92) => {
   if (t < T.CARD) { overlay(octx, t); nameTags(octx, t); frozen = null; } else endCard(octx, t);
   return out.toDataURL('image/jpeg', q);
 };
+window.renderPNG = async t => { await window.renderAt(t); return out.toDataURL('image/png'); };
+window.__glLost = () => renderer.getContext().isContextLost();
 window.TIMES = { ...T, VO, END, E1, BOARD_LAST: window.BOARD_LAST, mira2Stop: mSim2.stopTime, ruthStop: ruthSim.stopTime, r3Stop: r3Sim.stopTime, r4Stop: r4Sim.stopTime, vStop: vSim.stopTime, b3Stop: b3Sim.stopTime, kStop: kSim.stopTime, crowd: crowd.length };
 window.traceAt = t => { applyFrame(t); applyFrame(t); const q = camera.quaternion; return [camera.position.x, camera.position.y, camera.position.z, q.x, q.y, q.z, q.w]; };
 window.dbgAt = t => { window.traceAt(t); const f = v => v.toArray().map(x => x.toFixed(2)).join(','); return `cam ${f(camera.position)} | mira ${f(MIRA.root.position)} | rocco ${f(ROCCO.root.position)} | ruth ${f(RUTH.root.position)}`; };

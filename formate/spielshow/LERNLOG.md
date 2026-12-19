@@ -68,3 +68,8 @@
 **Nils' Feedback zu Teil 2 (19.12.) – gilt dauerhaft für das Format:**
 - **Keine SFX-Schleifen mit kurzen Clips.** Der 3,2-s-Wind lief als Schleife und klang wie ein elektronischer Swoosh, der „die ganze Zeit reingespammt“ ist. Wusch-/Swoosh-Effekte nur einzeln an Stellen, wo wirklich etwas durch die Luft geht (Sprung, Stoß), und ca. 8 dB leiser als bisher (−18 bis −19 dB). Kein Wusch auf der Endkarte (dort nur Klick + Pop).
 - **Musik für das Format: Nils' Track „Day“ (No, I'm Not a Human OST)** wie im Notfall-Format: `musik_day.mp3`, `atrim=2.1:…`, Gain −15,5 dB (≈ 14 dB unter der Stimme). Mixkit „Echoes“ nur noch als Ersatz.
+
+**Teil 3 „Hunderttausend“ (19.12., 42 s, Variante „Timo hochgezogen“):** Hook = Seillitze reißt, Gondel fällt, Julian reißt Timo rein und kippt auf den Boden. Neue Regel „Für jeden Spieler, der fällt: hunderttausend Euro“ (Pill „100.000 € PRO STURZ“). Rocco: „Vier Leute… vierhunderttausend“, „Bulle. Den Neuen.“ Bulle drückt Julian an die Scheibe, Rocco drückt Mira halb aus der Tür („Loslassen, Süße. Ist ganz schnell vorbei.“). Hinter der Tür Gondel 3 mit Kalle und Oma Ruth an der Scheibe („Lass sie nicht los!“ / „Hilf ihr, Junge!“). Ruck, Bulle rutscht weg, Julian steht mit den Händen an Roccos Brust – Rocco mit dem Rücken zum Abgrund. Frage: „Würdest du Rocco rausstoßen oder nur Mira festhalten?“
+- Kalle hat wieder seine erste Stimme (3LE5xU7hhbe7q6eJpyFI), Ruth = nztoarMvjgs3c0c5DINJ.
+- Untertitel zweier Sprecher dürfen sich nie überlappen (Zeilen-Ende + 0,45 s < Start der nächsten Zeile).
+- Teil 1 bekommt Musik „Day“ und wird in Maximal-Qualität neu gerendert (v1–v6 waren noch Vorschau-Qualität).
