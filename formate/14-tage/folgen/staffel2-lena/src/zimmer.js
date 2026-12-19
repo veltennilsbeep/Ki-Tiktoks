@@ -28,6 +28,8 @@ function wallpaperLena() { // gedecktes Altrosa mit kleinen Monden/Sternen, verg
   for (let i = 0; i < 9000; i++) { x.fillStyle = `rgba(0,0,0,${r() * 0.04})`; x.fillRect(r() * 512, r() * 512, 2, 2); }
   const g = x.createLinearGradient(0, 0, 0, 512); g.addColorStop(0, 'rgba(150,130,70,0.12)'); g.addColorStop(1, 'rgba(150,130,70,0.0)'); x.fillStyle = g; x.fillRect(0, 0, 512, 512);
   return ctex(c, 3, 2.5); }
+function fluffTex() { const [c, x] = cv(512, 512); const r = rng(5); x.fillStyle = '#f0c8d8'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 14000; i++) { x.fillStyle = `rgba(${r() < 0.5 ? '255,255,255' : '200,140,170'},${r() * 0.35})`; x.fillRect(r() * 512, r() * 512, 2, 4); }
+  for (let i = 0; i < 18; i++) { const px = r() * 512, py = r() * 512, rr = 15 + r() * 30; const g = x.createRadialGradient(px, py, 0, px, py, rr); g.addColorStop(0, 'rgba(140,110,60,0.45)'); g.addColorStop(1, 'rgba(140,110,60,0)'); x.fillStyle = g; x.fillRect(px - rr, py - rr, rr * 2, rr * 2); } return ctex(c, 1, 1); }
 function border(lena) { const [c, x] = cv(512, 64); x.fillStyle = lena ? '#f0dce4' : '#e8d26a'; x.fillRect(0, 0, 512, 64); x.fillStyle = lena ? '#a86a9a' : '#d8584a'; for (let i = 0; i < 8; i++) { x.beginPath(); x.moveTo(i * 64, 64); x.lineTo(i * 64 + 32, 14); x.lineTo(i * 64 + 64, 64); x.fill(); } x.fillStyle = '#3a6ac0'; x.fillRect(0, 0, 512, 8); return ctex(c, 8, 1); }
 function plaid(a = '#3b5ea8', b = '#b8443a', dirt = 0) { const [c, x] = cv(512, 512); const r = rng(9); x.fillStyle = a; x.fillRect(0, 0, 512, 512);
   x.globalAlpha = 0.55; x.fillStyle = b; for (let i = 0; i < 512; i += 128) { x.fillRect(i, 0, 48, 512); x.fillRect(0, i, 512, 48); } x.globalAlpha = 0.35; x.fillStyle = '#f0e6c0'; for (let i = 0; i < 512; i += 128) { x.fillRect(i + 70, 0, 8, 512); x.fillRect(0, i + 70, 512, 8); } x.globalAlpha = 1;
@@ -107,7 +109,8 @@ export function buildZimmer(E, opt = {}) {
   wall(RD * 2, RH, -RW, RH / 2, 0, Math.PI / 2); wall(RD * 2, RH, RW, RH / 2, 0, -Math.PI / 2); wall(RW * 2, RH, 0, RH / 2, RD, Math.PI);
   // Wandborte + Fußleiste
   const bm = new THREE.MeshStandardMaterial({ map: border(LENA), roughness: 0.8 });
-  for (const [w, x, z, ry] of [[RW * 2, 0, -RD + 0.005, 0], [RD * 2, -RW + 0.005, 0, Math.PI / 2], [RD * 2, RW - 0.005, 0, -Math.PI / 2], [RW * 2, 0, RD - 0.005, Math.PI]]) { const b = new THREE.Mesh(new THREE.PlaneGeometry(w, 0.12), bm); b.position.set(x, 1.32, z); b.rotation.y = ry; root.add(b);
+  // Borte nie über das Fenster (Nils 19.12.): Rückwand in zwei Stücke links/rechts vom Fenster; bei Lena gar keine Borte (Lichterkette statt dessen)
+  for (const [w, x, z, ry, noBorder] of [[WX0 + RW, (-RW + WX0) / 2, -RD + 0.005, 0], [RW - WX1, (WX1 + RW) / 2, -RD + 0.005, 0], [WX1 - WX0, (WX0 + WX1) / 2, -RD + 0.005, 0, true], [RD * 2, -RW + 0.005, 0, Math.PI / 2], [RD * 2, RW - 0.005, 0, -Math.PI / 2], [RW * 2, 0, RD - 0.005, Math.PI]]) { if (!LENA && !noBorder) { const b = new THREE.Mesh(new THREE.PlaneGeometry(w, 0.12), bm); b.position.set(x, 1.32, z); b.rotation.y = ry; root.add(b); }
     const sk = box(ry === 0 || ry === Math.PI ? w : 0.02, 0.08, ry === 0 || ry === Math.PI ? 0.02 : w, M({ color: 0xf4f0e4 }), x, 0.04, z); root.add(sk); }
   // Fenster: Laibung, Rahmen, Glas, Rollladen
   const frameM = M({ color: 0xf6f6f2, roughness: 0.5 });
@@ -133,14 +136,14 @@ export function buildZimmer(E, opt = {}) {
   const mold2 = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.8), moldM); mold2.position.set(-RW + 0.008, 0.95, -RD + 0.35); mold2.rotation.y = Math.PI / 2; root.add(mold2); A.schimmel = new THREE.Vector3(-RW + 0.6, 1.15, -RD + 0.02);
   // Schreibtisch + Setup
   const desk = new THREE.Group(); desk.position.set(1.25, 0, -RD + 0.38); root.add(desk); A.desk = desk;
-  desk.add(box(1.5, 0.04, 0.72, M({ color: 0x2a2a2e, roughness: 0.5 }), 0, 0.74, 0)); for (const sx of [-0.7, 0.7]) desk.add(box(0.05, 0.72, 0.6, M({ color: 0x1a1a1e }), sx, 0.36, 0));
+  desk.add(box(1.5, 0.04, 0.72, M({ color: LENA ? 0xf2eeea : 0x2a2a2e, roughness: 0.5 }), 0, 0.74, 0)); for (const sx of [-0.7, 0.7]) desk.add(box(0.05, 0.72, 0.6, M({ color: LENA ? 0xe8e2dc : 0x1a1a1e }), sx, 0.36, 0));
   const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.88, 0.5), new THREE.MeshBasicMaterial({ map: screenTex(), toneMapped: false })); scr.position.set(-0.05, 1.12, -0.2); desk.add(scr); desk.add(box(0.92, 0.54, 0.04, M({ color: 0x111111 }), -0.05, 1.12, -0.225), box(0.06, 0.3, 0.06, M({ color: 0x111111 }), -0.05, 0.9, -0.24), box(0.3, 0.02, 0.2, M({ color: 0x111111 }), -0.05, 0.765, -0.22));
   const rgbM = new THREE.MeshStandardMaterial({ color: 0xff2ad0, emissive: 0xff2ad0, emissiveIntensity: 2 }); A.rgbM = rgbM;
   desk.add(box(0.5, 0.025, 0.16, M({ color: 0x151515 }), -0.05, 0.775, 0.12)); const kb = box(0.48, 0.006, 0.14, rgbM, -0.05, 0.79, 0.12); desk.add(kb);
   desk.add(box(0.07, 0.03, 0.11, M({ color: 0x151515 }), 0.36, 0.77, 0.12));
   const tower = new THREE.Group(); tower.position.set(0.52, 0, -0.05); desk.add(tower); tower.add(box(0.22, 0.48, 0.46, M({ color: 0x151518, roughness: 0.4 }), 0, 0.26, 0)); tower.add(box(0.005, 0.4, 0.38, new THREE.MeshStandardMaterial({ color: 0x3af0ff, emissive: 0x3af0ff, emissiveIntensity: 1.5 }), -0.111, 0.27, 0));
   // Gaming-Stuhl
-  const chair = new THREE.Group(); chair.position.set(1.0, 0, -0.75); chair.rotation.y = 0.5; root.add(chair); A.chair = chair; const cR = M({ color: 0xc0262a, roughness: 0.5 }), cB = M({ color: 0x18181a, roughness: 0.5 });
+  const chair = new THREE.Group(); chair.position.set(1.0, 0, -0.75); chair.rotation.y = 0.5; root.add(chair); A.chair = chair; const cR = M({ color: LENA ? 0xe86a9a : 0xc0262a, roughness: 0.5 }), cB = M({ color: LENA ? 0xf4f0f2 : 0x18181a, roughness: 0.5 });
   chair.add(box(0.55, 0.1, 0.52, cB, 0, 0.5, 0, 0.04), box(0.52, 0.8, 0.1, cB, 0, 0.95, -0.25, 0.05), box(0.14, 0.7, 0.11, cR, -0.16, 0.95, -0.22, 0.03), box(0.14, 0.7, 0.11, cR, 0.16, 0.95, -0.22, 0.03), cyl(0.03, 0.03, 0.36, M({ color: 0x666666, metalness: 0.8, roughness: 0.3 }), 0, 0.28, 0));
   for (let k = 0; k < 5; k++) { const a = k / 5 * Math.PI * 2; const leg = box(0.3, 0.03, 0.04, cB, Math.cos(a) * 0.15, 0.08, Math.sin(a) * 0.15); leg.rotation.y = -a; chair.add(leg); }
   // Wäscheberg auf dem Stuhl
@@ -164,12 +167,23 @@ export function buildZimmer(E, opt = {}) {
   // Kleiderschrank vorne links
   const ward = new THREE.Group(); ward.position.set(-RW + 0.33, 0, RD - 0.75); root.add(ward); ward.add(box(0.6, 2.0, 1.2, M({ color: 0xe8e0d0, roughness: 0.6 }), 0, 1.0, 0)); ward.add(box(0.01, 1.9, 0.01, M({ color: 0x999999 }), 0.3, 1.0, 0)); for (const z of [-0.08, 0.08]) ward.add(box(0.03, 0.15, 0.02, M({ color: 0xaaaaaa, metalness: 0.7 }), 0.31, 1.05, z));
   // Teppich
-  const rug = new THREE.Mesh(new THREE.CircleGeometry(0.75, 40), new THREE.MeshStandardMaterial({ map: plaid('#5a8a4a', '#2a4a2a', 2), roughness: 1 })); rug.rotation.x = -Math.PI / 2; rug.position.set(0.1, 0.004, 0.2); rug.receiveShadow = true; root.add(rug);
+  const rug = new THREE.Mesh(new THREE.CircleGeometry(0.75, 40), LENA ? new THREE.MeshStandardMaterial({ map: fluffTex(), roughness: 1 }) : new THREE.MeshStandardMaterial({ map: plaid('#5a8a4a', '#2a4a2a', 2), roughness: 1 })); rug.rotation.x = -Math.PI / 2; rug.position.set(0.1, 0.004, 0.2); rug.receiveShadow = true; root.add(rug);
   // Deckenlampe + Leuchtsterne
   root.add(cyl(0.25, 0.32, 0.16, M({ color: 0xf0d870, roughness: 0.6 }), 0, RH - 0.2, 0, 20), cyl(0.006, 0.006, 0.12, M({ color: 0x333333 }), 0, RH - 0.06, 0, 6));
   const starM = new THREE.MeshStandardMaterial({ color: 0xd8ffa0, emissive: 0xb8ff70, emissiveIntensity: 0.0 }); A.starM = starM;
   for (let i = 0; i < 26; i++) { const s = new THREE.Shape(); for (let k = 0; k < 10; k++) { const a = k / 10 * Math.PI * 2, rr = k % 2 ? 0.025 : 0.06; s[k ? 'lineTo' : 'moveTo'](Math.cos(a) * rr, Math.sin(a) * rr); } const m = new THREE.Mesh(new THREE.ShapeGeometry(s), starM); m.rotation.x = Math.PI / 2; m.position.set((r() - 0.5) * 3.8, RH - 0.005, (r() - 0.5) * 3.6); m.rotation.z = r() * 3; root.add(m); }
 
+  if (LENA) { // Lichterkette an Rück- und linker Wand (unter der Decke), Fotowand über dem Bett, Spiegel mit Hoodie drüber
+    const bulbM = new THREE.MeshStandardMaterial({ color: 0xfff0c8, emissive: 0xffd890, emissiveIntensity: 2.2 }); const wireM = M({ color: 0x3a3a2a }); A.bulbM = bulbM;
+    const chain = (a, b, n, sag) => { const pts = []; for (let i = 0; i <= n; i++) { const t = i / n; const p = a.clone().lerp(b, t); p.y -= Math.sin(t * Math.PI * 4) ** 2 * sag; pts.push(p); } root.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), n * 3, 0.004, 4), wireM)); for (let i = 1; i < n; i++) { const b2 = sphere(0.022, bulbM, pts[i].x, pts[i].y - 0.02, pts[i].z, 10); b2.scale.y = 1.3; root.add(b2); } };
+    chain(new THREE.Vector3(-RW + 0.03, RH - 0.12, -RD + 0.03), new THREE.Vector3(RW - 0.03, RH - 0.12, -RD + 0.03), 40, 0.1); chain(new THREE.Vector3(-RW + 0.03, RH - 0.12, -RD + 0.03), new THREE.Vector3(-RW + 0.03, RH - 0.12, RD - 0.03), 36, 0.1);
+    const fairy = new THREE.PointLight(0xffd8a0, 1.2, 4, 1.6); fairy.position.set(-1.2, RH - 0.3, -1.2); root.add(fairy); A.fairy = fairy;
+    const pc = ['#e8a0b8', '#a0c0e8', '#f0d090', '#b0e0b0', '#d0b0f0', '#f0b090', '#a8d8e0'];
+    for (let i = 0; i < 9; i++) { const ph = new THREE.Group(); ph.position.set(-RW + 0.006, 1.45 + Math.floor(i / 3) * 0.24 + (i % 2) * 0.02, -RD + 0.55 + (i % 3) * 0.27); ph.rotation.set(0, Math.PI / 2, (i % 2 ? 0.08 : -0.06)); root.add(ph);
+      ph.add(box(0.17, 0.2, 0.004, M({ color: 0xfafaf4 }), 0, 0, 0)); ph.add(box(0.14, 0.14, 0.005, M({ color: new THREE.Color(pc[i % pc.length]) }), 0, 0.015, 0.001)); ph.add(box(0.06, 0.02, 0.006, M({ color: 0xe8d8a0, roughness: 0.6 }), 0, 0.1, 0.002)); }
+    const mir = new THREE.Group(); mir.position.set(RW - 0.02, 0, -1.25); mir.rotation.y = -Math.PI / 2; root.add(mir);
+    mir.add(box(0.5, 1.5, 0.03, M({ color: 0xf2eeea }), 0, 1.05, 0)); mir.add(box(0.42, 1.4, 0.01, new THREE.MeshStandardMaterial({ color: 0xc8d8e8, metalness: 0.9, roughness: 0.08 }), 0, 1.05, 0.016));
+    const hz = M({ color: 0x5a4a6a, roughness: 0.95 }); const drape = box(0.54, 0.55, 0.06, hz, 0, 1.55, 0.05, 0.03); mir.add(drape); for (const sx of [-1, 1]) { const sl = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.4, 4, 10), hz); sl.position.set(sx * 0.2, 1.2, 0.07); mir.add(sl); } }
   // --- Müll (Regler muell) ---
   const trash = new THREE.Group(); root.add(trash); A.trash = trash; const items = [];
   const addT = (o, w) => { o.userData.w = w; trash.add(o); items.push(o); return o; };

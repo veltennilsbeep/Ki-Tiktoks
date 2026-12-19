@@ -93,7 +93,8 @@ export function buildZimmer(E, opt = {}) {
   wall(RD * 2, RH, -RW, RH / 2, 0, Math.PI / 2); wall(RD * 2, RH, RW, RH / 2, 0, -Math.PI / 2); wall(RW * 2, RH, 0, RH / 2, RD, Math.PI);
   // Wandborte + Fußleiste
   const bm = new THREE.MeshStandardMaterial({ map: border(), roughness: 0.8 });
-  for (const [w, x, z, ry] of [[RW * 2, 0, -RD + 0.005, 0], [RD * 2, -RW + 0.005, 0, Math.PI / 2], [RD * 2, RW - 0.005, 0, -Math.PI / 2], [RW * 2, 0, RD - 0.005, Math.PI]]) { const b = new THREE.Mesh(new THREE.PlaneGeometry(w, 0.12), bm); b.position.set(x, 1.32, z); b.rotation.y = ry; root.add(b);
+  // Borte nie über das Fenster (Nils 19.12.): Rückwand links/rechts vom Fenster getrennt
+  for (const [w, x, z, ry, noBorder] of [[WX0 + RW, (-RW + WX0) / 2, -RD + 0.005, 0], [RW - WX1, (WX1 + RW) / 2, -RD + 0.005, 0], [WX1 - WX0, (WX0 + WX1) / 2, -RD + 0.005, 0, true], [RD * 2, -RW + 0.005, 0, Math.PI / 2], [RD * 2, RW - 0.005, 0, -Math.PI / 2], [RW * 2, 0, RD - 0.005, Math.PI]]) { if (!noBorder) { const b = new THREE.Mesh(new THREE.PlaneGeometry(w, 0.12), bm); b.position.set(x, 1.32, z); b.rotation.y = ry; root.add(b); }
     const sk = box(ry === 0 || ry === Math.PI ? w : 0.02, 0.08, ry === 0 || ry === Math.PI ? 0.02 : w, M({ color: 0xf4f0e4 }), x, 0.04, z); root.add(sk); }
   // Fenster: Laibung, Rahmen, Glas, Rollladen
   const frameM = M({ color: 0xf6f6f2, roughness: 0.5 });

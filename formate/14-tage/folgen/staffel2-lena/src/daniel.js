@@ -90,7 +90,12 @@ function shirtTexture(st, kind) {
     const fl = st.flecken ?? 0;
     const blob = (px, py, rad, col) => { x.fillStyle = col; x.beginPath(); for (let k = 0; k <= 14; k++) { const a = k / 14 * Math.PI * 2, rr = rad * (0.7 + r() * 0.5); x.lineTo(px + Math.cos(a) * rr, py + Math.sin(a) * rr * 0.8); } x.fill(); };
     for (let i = 0; i < 10 * fl; i++) blob((0.4 + r() * 0.2) * W, (0.5 + r() * 0.35) * H, 6 + r() * 14, `rgba(${200 + r() * 30 | 0},${150 + r() * 30 | 0},${40},${0.55})`);   // Chips-Gewürz
-    for (let i = 0; i < 4 * fl; i++) blob((0.42 + r() * 0.16) * W, (0.25 + r() * 0.5) * H, 8 + r() * 10, 'rgba(170,30,25,0.6)');   // Ketchup
+    for (let i = 0; i < 7 * fl; i++) blob((0.38 + r() * 0.24) * W, (0.25 + r() * 0.6) * H, 8 + r() * 12, 'rgba(170,30,25,0.6)');   // Ketchup
+    for (let i = 0; i < 6 * fl; i++) blob((0.35 + r() * 0.3) * W, (0.3 + r() * 0.6) * H, 10 + r() * 16, 'rgba(90,60,30,0.45)');   // Kakao/Soße
+    for (let i = 0; i < 5 * fl; i++) blob((0.4 + r() * 0.2) * W, (0.55 + r() * 0.3) * H, 9 + r() * 10, 'rgba(240,235,200,0.55)'); // Mayo
+    for (const u of [0.25, 0.75]) { const g = x.createRadialGradient(u * W, 0.8 * H, 5, u * W, 0.8 * H, 95); g.addColorStop(0, `rgba(150,130,30,${0.55 * fl})`); g.addColorStop(1, 'rgba(150,130,30,0)'); x.fillStyle = g; x.fillRect(u * W - 95, 0.8 * H - 95, 190, 190); }   // Schweißflecken
+    x.fillStyle = 'rgba(250,250,245,0.85)'; for (let i = 0; i < 260 * fl; i++) { const px = r() * W, py = Math.pow(r(), 2.2) * 0.35 * H; x.fillRect(px, py, 3 + r() * 3, 2 + r() * 2); }   // Schuppen oben/Schultern
+    x.fillStyle = 'rgba(0,0,0,0.25)'; for (let i = 0; i < 40 * fl; i++) x.fillRect(r() * W, r() * H, 2, 2);
     x.strokeStyle = 'rgba(0,0,0,0.05)'; x.lineWidth = 3; for (let j = 0; j < H; j += 7) { x.beginPath(); x.moveTo(0, j); x.lineTo(W, j); x.stroke(); }
   }
   if (kind === 'hemd') { // feine Karos + Knopfleiste
@@ -115,9 +120,11 @@ function rbox(w, h, d, rad, m, x = 0, y = 0, z = 0) { const o = new THREE.Mesh(n
 // Rumpf-Profil (lokal: y = 0 Hüfte/Bund, 0,6 Halsansatz)
 const PROF = [[-0.12, 0.155], [-0.04, 0.168], [0.04, 0.176], [0.14, 0.182], [0.26, 0.184], [0.36, 0.182], [0.44, 0.176], [0.51, 0.16], [0.56, 0.12], [0.59, 0.075], [0.61, 0.05]];
 function profR(y) { for (let i = 1; i < PROF.length; i++) if (y <= PROF[i][0]) { const [y0, r0] = PROF[i - 1], [y1, r1] = PROF[i]; const k = (y - y0) / (y1 - y0); return lerp(r0, r1, (1 - Math.cos(k * Math.PI)) / 2); } return PROF[PROF.length - 1][1]; }
+export function torsoSurface(st, ph, y, off = 0.034) { const r = profR(Math.max(y, -0.12)) + off + st.bauch * 0.045 * bump(y, -0.1, 0.42) + (st.oberteil === 'hoodie' ? 0.25 * Math.max(0, -0.04 - y) : 0); const cf = Math.cos(ph), bb = bump(y, -0.12, 0.4), fr = Math.pow(Math.max(cf, 0), 1.4);
+  return new THREE.Vector3(Math.sin(ph) * r * 1.2, y - st.bauch * 0.035 * bb * fr, (Math.cos(ph) * r + st.bauch * 0.15 * bb * fr) * 0.96); }
 function torsoGeo(st, y0, y1, off, opt = {}) {
-  const pts = []; const N = 40; for (let i = 0; i <= N; i++) { const y = lerp(y0, y1, i / N); pts.push(new THREE.Vector2(profR(y) + off + st.bauch * 0.045 * bump(y, -0.1, 0.42), y)); }
-  const g = new THREE.LatheGeometry(pts, 48, Math.PI, Math.PI * 2); const p = g.attributes.position;
+  const pts = []; const N = 40; for (let i = 0; i <= N; i++) { const y = lerp(y0, y1, i / N); pts.push(new THREE.Vector2(profR(Math.max(y, -0.12)) + off + st.bauch * 0.045 * bump(y, -0.1, 0.42) + (opt.flare ? opt.flare * Math.max(0, -0.04 - y) : 0), y)); }
+  const g = new THREE.LatheGeometry(pts, opt.seg ?? 48, opt.phi0 ?? Math.PI, opt.phiL ?? Math.PI * 2); const p = g.attributes.position;
   for (let i = 0; i < p.count; i++) {
     let x = p.getX(i), y = p.getY(i), z = p.getZ(i); const rr = Math.hypot(x, z) || 1; const cf = z / rr;
     if (opt.lift && i % (N + 1) < 6) { const row = i % (N + 1); y += opt.lift * Math.pow(Math.max(cf, 0), 1.3) * (1 - row / 6); }
@@ -203,7 +210,22 @@ function build(root, st) {
   if (!naked) {
     const sm = std({ map: shirtTexture(st, st.oberteil), roughness: 0.85 });
     const lift = st.oberteil === 'gameshirt' ? 0.07 * st.bauch : 0.0; const hem = st.oberteil === 'gameshirt' ? lerp(0.02, -0.06, 1 - st.bauch) : st.oberteil === 'hoodie' ? -0.13 : -0.07;
-    const sh = new THREE.Mesh(torsoGeo(st, hem, 0.6, 0.012, { lift }), sm); sh.castShadow = sh.receiveShadow = true; P.add(sh); U.shirtMat = sm;
+    const HO = st.oberteil === 'hoodie'; const sh = new THREE.Mesh(torsoGeo(st, hem, 0.6, HO ? 0.026 : 0.012, { lift, flare: HO ? 0.25 : 0 }), sm); sh.castShadow = sh.receiveShadow = true; P.add(sh); U.shirtMat = sm;
+    if (HO) { // Hoodie (Lena, Nils 19.12.: „richtig“): weiter Schnitt, Rippbündchen unten, Kängurutasche der Körperform folgend, Kragen-Wulst am Hals
+      const base = new THREE.Color(st.shirtFarbe || '#8a7a96'); const ribTex = (() => { const [c, x] = cv(256, 64); x.fillStyle = '#' + base.clone().multiplyScalar(0.86).getHexString(); x.fillRect(0, 0, 256, 64); x.fillStyle = 'rgba(0,0,0,0.18)'; for (let i = 0; i < 256; i += 8) x.fillRect(i, 0, 3, 64); const t = tex(c); t.wrapS = THREE.RepeatWrapping; t.repeat.set(8, 1); return t; })();
+      const rib = std({ map: ribTex, roughness: 0.95 }); U.ribMat = rib;
+      const wb = new THREE.Mesh(torsoGeo(st, hem - 0.005, hem + 0.06, 0.03, { flare: 0.2 }), rib); wb.castShadow = true; P.add(wb);
+      const pk = std({ color: base.clone().multiplyScalar(0.93), roughness: 0.95 });
+      const SP = (ph, y, off) => { const r = profR(Math.max(y, -0.12)) + off + st.bauch * 0.045 * bump(y, -0.1, 0.42) + 0.25 * Math.max(0, -0.04 - y); const cf = Math.cos(ph), bb = bump(y, -0.12, 0.4), fr = Math.pow(Math.max(cf, 0), 1.4); return new THREE.Vector3(Math.sin(ph) * r * 1.2, y - st.bauch * 0.035 * bb * fr, (Math.cos(ph) * r + st.bauch * 0.15 * bb * fr) * 0.96); };
+      const PY0 = -0.03, PY1 = 0.15, PW0 = 0.95, PW1 = 0.55; const pw = v => lerp(PW0, PW1, v);
+      const pg = new THREE.PlaneGeometry(1, 1, 18, 10); { const pp = pg.attributes.position; for (let i = 0; i < pp.count; i++) { const u = pp.getX(i) + 0.5, v = pp.getY(i) + 0.5; const q = SP(lerp(-pw(v), pw(v), u), lerp(PY0, PY1, v), 0.034); pp.setXYZ(i, q.x, q.y, q.z); } pg.computeVertexNormals(); }
+      const pocket = new THREE.Mesh(pg, pk); pocket.castShadow = true; P.add(pocket); U.pocket = pocket;
+      const seamM = std({ color: base.clone().multiplyScalar(0.62), roughness: 0.9 });
+      const edge = (phA, yA, phB, yB, rad = 0.0055) => { const pts = []; for (let k = 0; k <= 10; k++) { const t = k / 10; pts.push(SP(lerp(phA, phB, t), lerp(yA, yB, t), 0.036)); } const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 20, rad, 5, false), seamM); P.add(m); };
+      for (const sg of [-1, 1]) edge(sg * PW0, PY0, sg * PW1, PY1, 0.008);   // schräge Eingriffe
+      edge(-PW1, PY1, PW1, PY1); edge(-PW0, PY0, PW0, PY0);
+      const col = new THREE.Mesh(new THREE.TorusGeometry(0.088, 0.032, 10, 32), std({ map: shirtTexture(st, 'hoodie'), roughness: 0.92 })); col.rotation.x = Math.PI / 2 - 0.25; col.scale.set(1.25, 1.1, 1); col.position.set(0, 0.6, 0.0 + st.buckel * 0.02); col.castShadow = true; P.add(col); U.collar = col;
+    }
     if (st.oberteil === 'hemd') { // Kragen + Knöpfe
       const cm = std({ color: 0xf4f7fb, roughness: 0.8 }); for (const s of [-1, 1]) { const k = rbox(0.11, 0.05, 0.02, 0.01, cm, s * 0.045, 0.585, 0.085); k.rotation.set(-0.5, 0, s * 0.6); P.add(k); }
       const bm = std({ color: 0xffffff, roughness: 0.4 }); for (let i = 0; i < 5; i++) { const y = 0.5 - i * 0.1; const z = profR(y) * 0.96 + st.bauch * 0.15 * bump(y, -0.12, 0.4) + 0.015; P.add(ball(0.008, bm, 0, y, z, 1, 1, 0.4, 10)); }

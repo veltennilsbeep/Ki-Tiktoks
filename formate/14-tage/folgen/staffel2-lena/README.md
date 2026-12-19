@@ -29,3 +29,9 @@ Der Ball ist in 14 Tagen, und Jonas hat Lena noch nie ohne Kapuze gesehen. Die C
 ## Produktion
 - Stimme Richard (LDCdGI9VBV7e0FNytPbb, eleven_v4), Wortzeiten direkt aus der ElevenLabs-Antwort → `f<n>/plan/scribe_el.json` → `scripts/el2words.py`.
 - Pipeline wie Staffel 1 (`f1/`: cut_voice, snap_sync, check_sync, mix, export.sh). Musik animal_crossing_6am −27 LUFS.
+
+## Feste Vorgaben von Nils (19.12. abends) – gelten für die ganze Staffel
+- **Lena richtig eklig** (Tag 1): Pickel voll, fettige Haut/Haare, Schuppen (Haare + Schultern), Chip in den Haaren, Ketchup im Mundwinkel, Krümel auf dem Hoodie und am Kinn, Schweißflecken, Ketchup/Soße/Mayo-Flecken, gelbe Zähne mit Lücke, Monobraue, 5 Fliegen, Stinklinien. Kein Bartflaum (sah wie Männerbart aus).
+- **Hoodie „richtig“** (`daniel.js`, `oberteil: 'hoodie'`): weiter Schnitt (Abstand 0,026, unten ausgestellt), Rippbündchen unten, Kängurutasche als Fläche auf der Körperform (`torsoSurface`) mit schrägen Eingriffen und Nähten, Kragenwulst, Ösen + Kordeln aus dem Kragen (folgen der Brust), lange weite Ärmel mit Rippbündchen; Kapuze oben = Schale mit vorne offener Lücke + Mittelnaht, Kapuze unten = Kuppel auf dem Rücken mit Rand + Naht. Nie wieder als einfacher Torso-Überzug bauen.
+- **Zimmer:** keine Wandborte über dem Fenster (bei Lena gar keine Borte; in `zimmer.js` auch für Daniel geteilt). Lenas Zimmer statt dessen mit Lichterkette, Fotowand überm Bett, rosa Flauschteppich, weißer Schreibtisch, rosa-weißer Stuhl, Spiegel mit Hoodie drüber.
+- **Immer mit den besten Einstellungen rendern** (CLAUDE.md 1–6b): 2× Supersampling (2160×3840 → 1080×1920 Lanczos), 4× MSAA + SMAA, Schatten 4096, PNG-Einzelbilder, Export veryslow crf 12. Vorschau nur zum Anschauen, nie als Abgabe. Hier nur **ein** Worker (zwei = Speicher voll, getestet 19.12.), ≈ 15 s/Bild.
