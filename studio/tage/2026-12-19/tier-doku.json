@@ -1,14 +1,38 @@
 {
  "videos": [
   {
+   "id": "2026-12-18-tier-doku-frettchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-18-frettchen-rettung",
+   "titel": "Das gerettete Tier ist ein Frettchen (Rettungs-Reihe Folge 1)",
+   "dauer": "63,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-19 18:00 (Metricool 475792212)",
+   "hinweis": "Im Chat mit Nils fertiggestellt und auf seinen Wunsch eingeplant.",
+   "abfrage": "Kornnatter vs. Kanarienvogel",
+   "was_neu": [
+    "Erste Folge der Rettungs-Reihe: Lootbox-Intro, festes Tierheim, rotes Telefon",
+    "Ruhigere Stimme, Musik ab Sekunde 0, alle SFX auf einem Pegel"
+   ],
+   "pruefung": [
+    "1914 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,8 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-18-tier-doku-frettchen-rettung.mp4"
+   }
+  },
+  {
    "id": "2026-12-19-tier-doku-kornnatter",
    "format": "Tier-Doku",
    "ordner": "formate/tier-doku/folgen/2026-12-19-kornnatter",
    "titel": "Deine Kornnatter braucht KEINE lebenden Mäuse",
    "dauer": "64 s",
    "slot": "10:00",
-   "status": "rendert",
-   "hinweis": "Lauf 1 rendert noch in Hochqualität (fertig ca. 11:45) – Thema Kornnatter ist vergeben, Video 2 = anderes Tier.",
+   "status": "gestoppt",
+   "hinweis": "Nils 19.12. (Chat): NICHT einplanen – die Kornnatter wird im Rettungs-Format neu gebaut (Folge 2 der Rettungs-Reihe, Slot 20.12. 10:00, Chat-Version ersetzt diese).",
    "vorschau": "vorschau/2026-12-19-tier-doku-kornnatter.mp4",
    "skript": "skripte/2026-12-19-kornnatter.md",
    "abfrage": "Kanarienvogel vs. Zwergkaninchen",
