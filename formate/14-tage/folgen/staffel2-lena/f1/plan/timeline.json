@@ -1,0 +1,840 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.213
+},
+{
+"w": "ist",
+"start": 0.213,
+"end": 0.426
+},
+{
+"w": "Lena.",
+"start": 0.426,
+"end": 0.815
+}
+]
+},
+{
+"text": "Und Lena hat gerade aus Versehen ihren Schwarm Jonas zum Abiball eingeladen.",
+"start": 0.925,
+"end": 4.891,
+"words": [
+{
+"w": "Und",
+"start": 0.925,
+"end": 1.083
+},
+{
+"w": "Lena",
+"start": 1.083,
+"end": 1.431
+},
+{
+"w": "hat",
+"start": 1.431,
+"end": 1.587
+},
+{
+"w": "gerade",
+"start": 1.587,
+"end": 2.074
+},
+{
+"w": "aus",
+"start": 2.074,
+"end": 2.266
+},
+{
+"w": "Versehen",
+"start": 2.266,
+"end": 2.698
+},
+{
+"w": "ihren",
+"start": 2.698,
+"end": 2.991
+},
+{
+"w": "Schwarm",
+"start": 2.991,
+"end": 3.221
+},
+{
+"w": "Jonas",
+"start": 3.221,
+"end": 3.63
+},
+{
+"w": "zum",
+"start": 3.63,
+"end": 3.799
+},
+{
+"w": "Abiball",
+"start": 3.799,
+"end": 4.304
+},
+{
+"w": "eingeladen.",
+"start": 4.304,
+"end": 4.891
+}
+]
+},
+{
+"text": "Und er hat Ja gesagt.",
+"start": 4.985,
+"end": 6.292,
+"words": [
+{
+"w": "Und",
+"start": 4.985,
+"end": 5.238
+},
+{
+"w": "er",
+"start": 5.238,
+"end": 5.438
+},
+{
+"w": "hat",
+"start": 5.438,
+"end": 5.656
+},
+{
+"w": "Ja",
+"start": 5.656,
+"end": 5.874
+},
+{
+"w": "gesagt.",
+"start": 5.874,
+"end": 6.292
+}
+]
+},
+{
+"text": "Der Ball ist in vierzehn Tagen.",
+"start": 6.322,
+"end": 7.792,
+"words": [
+{
+"w": "Der",
+"start": 6.322,
+"end": 6.534
+},
+{
+"w": "Ball",
+"start": 6.534,
+"end": 6.718
+},
+{
+"w": "ist",
+"start": 6.718,
+"end": 6.884
+},
+{
+"w": "in",
+"start": 6.884,
+"end": 7.068
+},
+{
+"w": "vierzehn",
+"start": 7.068,
+"end": 7.419
+},
+{
+"w": "Tagen.",
+"start": 7.419,
+"end": 7.792
+}
+]
+},
+{
+"text": "Und Jonas hat Lena noch nie ohne Kapuze gesehen.",
+"start": 7.847,
+"end": 10.427,
+"words": [
+{
+"w": "Und",
+"start": 7.847,
+"end": 8.007
+},
+{
+"w": "Jonas",
+"start": 8.007,
+"end": 8.353
+},
+{
+"w": "hat",
+"start": 8.353,
+"end": 8.526
+},
+{
+"w": "Lena",
+"start": 8.526,
+"end": 8.817
+},
+{
+"w": "noch",
+"start": 8.817,
+"end": 9.046
+},
+{
+"w": "nie",
+"start": 9.046,
+"end": 9.256
+},
+{
+"w": "ohne",
+"start": 9.256,
+"end": 9.547
+},
+{
+"w": "Kapuze",
+"start": 9.547,
+"end": 9.992
+},
+{
+"w": "gesehen.",
+"start": 9.992,
+"end": 10.427
+}
+]
+},
+{
+"text": "Schuld ist Brösel.",
+"start": 10.481,
+"end": 11.38,
+"words": [
+{
+"w": "Schuld",
+"start": 10.481,
+"end": 10.752
+},
+{
+"w": "ist",
+"start": 10.752,
+"end": 10.912
+},
+{
+"w": "Brösel.",
+"start": 10.912,
+"end": 11.38
+}
+]
+},
+{
+"text": "Er wollte nur auf das warme Handy.",
+"start": 11.435,
+"end": 12.845,
+"words": [
+{
+"w": "Er",
+"start": 11.435,
+"end": 11.549
+},
+{
+"w": "wollte",
+"start": 11.549,
+"end": 11.826
+},
+{
+"w": "nur",
+"start": 11.826,
+"end": 11.983
+},
+{
+"w": "auf",
+"start": 11.983,
+"end": 12.127
+},
+{
+"w": "das",
+"start": 12.127,
+"end": 12.272
+},
+{
+"w": "warme",
+"start": 12.272,
+"end": 12.542
+},
+{
+"w": "Handy.",
+"start": 12.542,
+"end": 12.845
+}
+]
+},
+{
+"text": "Lena ist achtzehn und hat gerade ihr Abi bestanden.",
+"start": 12.891,
+"end": 15.445,
+"words": [
+{
+"w": "Lena",
+"start": 12.891,
+"end": 13.213
+},
+{
+"w": "ist",
+"start": 13.213,
+"end": 13.367
+},
+{
+"w": "achtzehn",
+"start": 13.367,
+"end": 13.785
+},
+{
+"w": "und",
+"start": 13.785,
+"end": 13.939
+},
+{
+"w": "hat",
+"start": 13.939,
+"end": 14.093
+},
+{
+"w": "gerade",
+"start": 14.093,
+"end": 14.499
+},
+{
+"w": "ihr",
+"start": 14.499,
+"end": 14.672
+},
+{
+"w": "Abi",
+"start": 14.672,
+"end": 14.961
+},
+{
+"w": "bestanden.",
+"start": 14.961,
+"end": 15.445
+}
+]
+},
+{
+"text": "Seitdem verlässt sie ihr Zimmer nur noch für Chips.",
+"start": 15.5,
+"end": 17.763,
+"words": [
+{
+"w": "Seitdem",
+"start": 15.5,
+"end": 15.915
+},
+{
+"w": "verlässt",
+"start": 15.915,
+"end": 16.27
+},
+{
+"w": "sie",
+"start": 16.27,
+"end": 16.401
+},
+{
+"w": "ihr",
+"start": 16.401,
+"end": 16.588
+},
+{
+"w": "Zimmer",
+"start": 16.588,
+"end": 16.925
+},
+{
+"w": "nur",
+"start": 16.925,
+"end": 17.13
+},
+{
+"w": "noch",
+"start": 17.13,
+"end": 17.299
+},
+{
+"w": "für",
+"start": 17.299,
+"end": 17.448
+},
+{
+"w": "Chips.",
+"start": 17.448,
+"end": 17.763
+}
+]
+},
+{
+"text": "Ihre Haare hat sie seit elf Tagen nicht gewaschen.",
+"start": 17.818,
+"end": 20.012,
+"words": [
+{
+"w": "Ihre",
+"start": 17.818,
+"end": 18.092
+},
+{
+"w": "Haare",
+"start": 18.092,
+"end": 18.434
+},
+{
+"w": "hat",
+"start": 18.434,
+"end": 18.567
+},
+{
+"w": "sie",
+"start": 18.567,
+"end": 18.701
+},
+{
+"w": "seit",
+"start": 18.701,
+"end": 18.925
+},
+{
+"w": "elf",
+"start": 18.925,
+"end": 19.096
+},
+{
+"w": "Tagen",
+"start": 19.096,
+"end": 19.382
+},
+{
+"w": "nicht",
+"start": 19.382,
+"end": 19.59
+},
+{
+"w": "gewaschen.",
+"start": 19.59,
+"end": 20.012
+}
+]
+},
+{
+"text": "Den Hoodie trägt sie seit Ostern.",
+"start": 20.068,
+"end": 21.6,
+"words": [
+{
+"w": "Den",
+"start": 20.068,
+"end": 20.244
+},
+{
+"w": "Hoodie",
+"start": 20.244,
+"end": 20.584
+},
+{
+"w": "trägt",
+"start": 20.584,
+"end": 20.828
+},
+{
+"w": "sie",
+"start": 20.828,
+"end": 20.979
+},
+{
+"w": "seit",
+"start": 20.979,
+"end": 21.168
+},
+{
+"w": "Ostern.",
+"start": 21.168,
+"end": 21.6
+}
+]
+},
+{
+"text": "Unter ihrem Bett liegt eine Pizza aus dem März.",
+"start": 21.656,
+"end": 23.928,
+"words": [
+{
+"w": "Unter",
+"start": 21.656,
+"end": 21.928
+},
+{
+"w": "ihrem",
+"start": 21.928,
+"end": 22.232
+},
+{
+"w": "Bett",
+"start": 22.232,
+"end": 22.431
+},
+{
+"w": "liegt",
+"start": 22.431,
+"end": 22.654
+},
+{
+"w": "eine",
+"start": 22.654,
+"end": 22.915
+},
+{
+"w": "Pizza",
+"start": 22.915,
+"end": 23.275
+},
+{
+"w": "aus",
+"start": 23.275,
+"end": 23.436
+},
+{
+"w": "dem",
+"start": 23.436,
+"end": 23.579
+},
+{
+"w": "März.",
+"start": 23.579,
+"end": 23.928
+}
+]
+},
+{
+"text": "Sie ist inzwischen flauschig.",
+"start": 23.995,
+"end": 25.207,
+"words": [
+{
+"w": "Sie",
+"start": 23.995,
+"end": 24.138
+},
+{
+"w": "ist",
+"start": 24.138,
+"end": 24.296
+},
+{
+"w": "inzwischen",
+"start": 24.296,
+"end": 24.773
+},
+{
+"w": "flauschig.",
+"start": 24.773,
+"end": 25.207
+}
+]
+},
+{
+"text": "Dann schreibt Jonas:",
+"start": 25.263,
+"end": 26.174,
+"words": [
+{
+"w": "Dann",
+"start": 25.263,
+"end": 25.464
+},
+{
+"w": "schreibt",
+"start": 25.464,
+"end": 25.708
+},
+{
+"w": "Jonas:",
+"start": 25.708,
+"end": 26.174
+}
+]
+},
+{
+"text": "Welche Farbe hat dein Kleid?",
+"start": 26.23,
+"end": 27.557,
+"words": [
+{
+"w": "Welche",
+"start": 26.23,
+"end": 26.58
+},
+{
+"w": "Farbe",
+"start": 26.58,
+"end": 26.917
+},
+{
+"w": "hat",
+"start": 26.917,
+"end": 27.074
+},
+{
+"w": "dein",
+"start": 27.074,
+"end": 27.237
+},
+{
+"w": "Kleid?",
+"start": 27.237,
+"end": 27.557
+}
+]
+},
+{
+"text": "Dann pass ich meine Krawatte an.",
+"start": 27.604,
+"end": 28.851,
+"words": [
+{
+"w": "Dann",
+"start": 27.604,
+"end": 27.798
+},
+{
+"w": "pass",
+"start": 27.798,
+"end": 27.96
+},
+{
+"w": "ich",
+"start": 27.96,
+"end": 28.066
+},
+{
+"w": "meine",
+"start": 28.066,
+"end": 28.298
+},
+{
+"w": "Krawatte",
+"start": 28.298,
+"end": 28.691
+},
+{
+"w": "an.",
+"start": 28.691,
+"end": 28.851
+}
+]
+},
+{
+"text": "Lena hat kein Kleid.",
+"start": 28.907,
+"end": 30.07,
+"words": [
+{
+"w": "Lena",
+"start": 28.907,
+"end": 29.289
+},
+{
+"w": "hat",
+"start": 29.289,
+"end": 29.517
+},
+{
+"w": "kein",
+"start": 29.517,
+"end": 29.744
+},
+{
+"w": "Kleid.",
+"start": 29.744,
+"end": 30.07
+}
+]
+},
+{
+"text": "Lena hat sieben Hoodies.",
+"start": 30.126,
+"end": 31.547,
+"words": [
+{
+"w": "Lena",
+"start": 30.126,
+"end": 30.519
+},
+{
+"w": "hat",
+"start": 30.519,
+"end": 30.732
+},
+{
+"w": "sieben",
+"start": 30.732,
+"end": 31.083
+},
+{
+"w": "Hoodies.",
+"start": 31.083,
+"end": 31.547
+}
+]
+},
+{
+"text": "Stand heute:",
+"start": 31.602,
+"end": 32.271,
+"words": [
+{
+"w": "Stand",
+"start": 31.602,
+"end": 31.849
+},
+{
+"w": "heute:",
+"start": 31.849,
+"end": 32.271
+}
+]
+},
+{
+"text": "komplett ballunfähig.",
+"start": 32.295,
+"end": 33.663,
+"words": [
+{
+"w": "komplett",
+"start": 32.295,
+"end": 32.799
+},
+{
+"w": "ballunfähig.",
+"start": 32.799,
+"end": 33.663
+}
+]
+},
+{
+"text": "Lena hat vierzehn Tage.",
+"start": 33.718,
+"end": 35.118,
+"words": [
+{
+"w": "Lena",
+"start": 33.718,
+"end": 34.086
+},
+{
+"w": "hat",
+"start": 34.086,
+"end": 34.297
+},
+{
+"w": "vierzehn",
+"start": 34.297,
+"end": 34.719
+},
+{
+"w": "Tage.",
+"start": 34.719,
+"end": 35.118
+}
+]
+},
+{
+"text": "Und ihr entscheidet, was sie verbessert.",
+"start": 35.173,
+"end": 36.836,
+"words": [
+{
+"w": "Und",
+"start": 35.173,
+"end": 35.351
+},
+{
+"w": "ihr",
+"start": 35.351,
+"end": 35.527
+},
+{
+"w": "entscheidet,",
+"start": 35.527,
+"end": 36.017
+},
+{
+"w": "was",
+"start": 36.017,
+"end": 36.156
+},
+{
+"w": "sie",
+"start": 36.156,
+"end": 36.331
+},
+{
+"w": "verbessert.",
+"start": 36.331,
+"end": 36.836
+}
+]
+},
+{
+"text": "Haare oder Zimmer?",
+"start": 36.866,
+"end": 37.892,
+"words": [
+{
+"w": "Haare",
+"start": 36.866,
+"end": 37.267
+},
+{
+"w": "oder",
+"start": 37.267,
+"end": 37.549
+},
+{
+"w": "Zimmer?",
+"start": 37.549,
+"end": 37.892
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 37.937,
+"end": 39.005,
+"words": [
+{
+"w": "Kommentiert",
+"start": 37.937,
+"end": 38.494
+},
+{
+"w": "ein",
+"start": 38.494,
+"end": 38.712
+},
+{
+"w": "Wort.",
+"start": 38.712,
+"end": 39.005
+}
+]
+}
+],
+"duration": 39.26
+}

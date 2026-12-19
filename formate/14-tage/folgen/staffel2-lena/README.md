@@ -1,0 +1,31 @@
+# 14 Tage bis zum Abiball – Staffel 2: Lena
+
+Gleiches Format wie Staffel 1 (Daniel), neue Figur (Nils, 19.12.): **Lena (18)**, gerade Abi bestanden, lebt im Hoodie mit Kapuze.
+Ihr Kater **Brösel** springt nachts aufs Handy und schickt die Abiball-Einladung an ihren Schwarm **Jonas** ab – er sagt Ja.
+Der Ball ist in 14 Tagen, und Jonas hat Lena noch nie ohne Kapuze gesehen. Die Community stimmt ab, was verbessert wird.
+
+## Hook
+- **Folge 1** (so von Nils abgenommen, mit „Und“): „Das ist Lena. Und Lena hat gerade aus Versehen ihren Schwarm Jonas zum Abiball eingeladen. Und er hat Ja gesagt. Der Ball ist in vierzehn Tagen. Und Jonas hat Lena noch nie ohne Kapuze gesehen.“
+- **Ab Folge 2** (Schema wie Daniel F15b/F16b, Nils 19.12.): „Das ist Lena.“ + die *aktuelle* Lena mitten in einer komischen Handlung aus der aktuellen Phase (tanzt mit Papp-Jonas, schminkt sich und das Make-up sitzt noch schief …) → harter Schnitt: „Und das war Lena vor X Tagen, als sie ihren Schwarm Jonas aus Versehen zum Abiball eingeladen hat.“ (Tag-1-Lena, 03:12, Brösel aufs Handy, „klar 😊“) → „Das Problem: Er hat sie noch nie ohne Kapuze gesehen – und sie hat 14 Tage.“ → weiter mit der Folge. Jede Folge eine andere Eingangs-Handlung.
+
+## Figuren
+- Lena: `src/lena.js` (`LENA_TAG1`, `addLena(d, {hood})`, `d.userData.setHood(bool)`), Basis `src/daniel.js` (neu: `oberteil: 'hoodie'`, `haarFarbe`).
+- Brösel: `makeCat()` (Posen stand/walk/sit/lie). Jonas: bisher nur Chat („jonas 🏀“).
+- Zimmer: `buildZimmer(E, { lena: true })` – Altrosa-Tapete, Wäscheberg statt Flaschen, Tassen, Chipstüten, Poster „Midnight Cats“/„Level 99“, Türschild „außer Brösel“.
+
+## Staffelplan (Nils, 19.12.: Optionen gefallen ihm)
+| Abstimmung (am Ende von) | Option A | Option B |
+|---|---|---|
+| 1 (F1) | Haare (waschen, Friseur, Spliss) | Zimmer (Chips-Höhle, Pizza aus dem März) |
+| 2 | Haut (Pickel, Skincare) | Zähne (Bleaching, Zahnseide-Schock) |
+| 3 | Brille (Kontaktlinsen-Fail) | Augenbrauen (Monobraue weg) |
+| 4 | Das Kleid (Shopping, Brösel liegt drauf) | High Heels (laufen lernen) |
+| 5 | Tanzen (Walzer mit Papp-Jonas) | Schlaf (Gaming-Entzug, Augenringe) |
+| 6 | Make-up (erst Clown-Fail, dann richtig) | Nägel |
+| 7 | Haltung & Selbstbewusstsein (Kapuze ab!) | Ball-Vorbereitung (Frisur, Parfum, Anstecker) |
+- Kein Abnehmen/Training bei Lena. Finale: der Ball (Aula, Jonas sprachlos), letzte Frage „Soll Lena Jonas sagen, dass die Einladung ein Versehen war?“ – Auflösung: Jonas wusste es („Du hast um 3:13 ‚NEIN WARTE‘ hinterhergeschickt“).
+- Regler: HOODIE-GOBLIN ↔ BALLKÖNIGIN (`HUD.chadMeter(…, { links, rechts, emos })`).
+
+## Produktion
+- Stimme Richard (LDCdGI9VBV7e0FNytPbb, eleven_v4), Wortzeiten direkt aus der ElevenLabs-Antwort → `f<n>/plan/scribe_el.json` → `scripts/el2words.py`.
+- Pipeline wie Staffel 1 (`f1/`: cut_voice, snap_sync, check_sync, mix, export.sh). Musik animal_crossing_6am −27 LUFS.

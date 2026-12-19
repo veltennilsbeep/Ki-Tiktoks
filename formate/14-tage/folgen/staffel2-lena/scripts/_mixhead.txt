@@ -1,0 +1,7 @@
+q('fliegen.mp3', S(0), 0.2, length=1.6)
+q('pop_klick.mp3', W('stinkt'), 0.28); q('pop_klick.mp3', W('fliegen'), 0.28)
+q('swoosh_kurz.mp3', S(2) - 0.08, 0.25)
+q('uebergang_swoosh.mp3', S(5) - 0.15, 0.22, length=0.9)
+q('nachricht.mp3', S(6) + 0.15, 0.35)
+q('stempel.mp3', S(8) - 0.05, 0.25)
+q('swoosh_kurz.mp3', S(13) - 0.05, 0.25)
