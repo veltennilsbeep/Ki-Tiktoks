@@ -253,6 +253,8 @@ export function enableShadows(root) { root.traverse(o => { if (o.isMesh) { const
 const rtC = new THREE.WebGLRenderTarget(W * SS, H * SS, { type: THREE.HalfFloatType, samples: HQ ? 4 : 0 });
 export const composer = new EffectComposer(renderer, rtC);
 composer.setPixelRatio(1); composer.setSize(W * SS, H * SS);
+// nur das Ziel des RenderPass braucht MSAA (RenderPass schreibt immer in renderTarget1) → spart Speicher
+if (HQ) { composer.renderTarget2.dispose(); composer.renderTarget2 = new THREE.WebGLRenderTarget(W * SS, H * SS, { type: THREE.HalfFloatType, samples: 0 }); composer.writeBuffer = composer.renderTarget2; }
 composer.addPass(new RenderPass(scene, camera));
 composer.addPass(new UnrealBloomPass(new THREE.Vector2(W * SS / 2, H * SS / 2), 0.35, 0.5 * SS, 0.95));
 composer.addPass(new OutputPass());

@@ -4,7 +4,8 @@ import { spawn } from 'child_process';
 import fs from 'fs';
 const [mode, out, ...ts] = process.argv.slice(2);
 const exe = fs.readdirSync('/opt/pw-browsers').filter(d=>d.startsWith('chromium-'))[0];
-const browser = await chromium.launch({ executablePath: `/opt/pw-browsers/${exe}/chrome-linux64/chrome`, args: ['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] });
+const LAUNCH = { executablePath: `/opt/pw-browsers/${exe}/chrome-linux64/chrome`, args: ['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'] };
+let browser = await chromium.launch(LAUNCH);
 const page = await browser.newPage({ viewport: { width: 540, height: 960 } });
 page.on('console', m => { if (m.type()==='error') console.log('PAGE', m.text()); });
 page.on('pageerror', e => console.log('PAGEERR', e.message));
@@ -24,8 +25,8 @@ else if (mode === 'stills') {
   const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','png','-i','-','-vf','scale=1080:1920:flags=lanczos+accurate_rnd+full_chroma_int','-c:v','libx264rgb','-qp','0','-preset','ultrafast','-r','30', tmp], { stdio: ['pipe','inherit','inherit'] });
   const n = Math.round((t1 - t0) * fps); const s = Date.now();
   let pg = page;
-  const fresh = async () => { try { await pg.close(); } catch (e) {} pg = await browser.newPage({ viewport: { width: 540, height: 960 } }); await pg.goto('http://127.0.0.1:8767/index.html?ss=' + SSQ); await pg.waitForFunction(() => window.VIDEO_READY || window.LOAD_ERR, null, { timeout: 120000 }); };
-  const shot = async t => { for (let k = 0; k < 4; k++) { try { const lost = await pg.evaluate(() => window.__glLost && window.__glLost()); if (lost) throw new Error('context lost'); const d = await pg.evaluate(t => window.renderPNG(t), t); const lost2 = await pg.evaluate(() => window.__glLost && window.__glLost()); if (!lost2) return Buffer.from(d.split(',')[1], 'base64'); throw new Error('context lost after'); } catch (e) { console.log('NEUSTART', t.toFixed(2), e.message); await fresh(); } } throw new Error('frame failed ' + t); };
+  const fresh = async () => { for (let k = 0; k < 20; k++) { try { try { await browser.close(); } catch (e) {} await new Promise(r => setTimeout(r, 5000)); browser = await chromium.launch(LAUNCH); pg = await browser.newPage({ viewport: { width: 540, height: 960 } }); await pg.goto('http://127.0.0.1:8767/index.html?ss=' + SSQ); await pg.waitForFunction(() => window.VIDEO_READY && window.renderPNG, null, { timeout: 180000 }); console.log('BROWSER NEU'); return; } catch (e) { console.log('NEULADEN fehlgeschlagen', e.message.slice(0, 80)); } } throw new Error('Seite lädt nicht'); };
+  const shot = async t => { for (let k = 0; k < 12; k++) { try { const lost = await pg.evaluate(() => window.__glLost && window.__glLost()); if (lost) throw new Error('context lost'); const d = await pg.evaluate(t => window.renderPNG(t), t); const lost2 = await pg.evaluate(() => window.__glLost && window.__glLost()); if (!lost2) return Buffer.from(d.split(',')[1], 'base64'); throw new Error('context lost after'); } catch (e) { console.log('NEUSTART', t.toFixed(2), e.message); await fresh(); } } throw new Error('frame failed ' + t); };
   for (let i = 0; i < n; i++) { const b = await shot(t0 + i / fps); if (!ff.stdin.write(b)) await new Promise(r => ff.stdin.once('drain', r)); if (i % 30 === 0) console.log('frame', i, '/', n, ((Date.now()-s)/(i+1)|0)+'ms/frame'); }
   ff.stdin.end(); await new Promise(r => ff.on('close', c => { if (c === 0) fs.renameSync(tmp, out); r(); }));
   console.log('frames', n, ((Date.now()-s)/n|0)+'ms/frame');
