@@ -35,3 +35,7 @@ Der Ball ist in 14 Tagen, und Jonas hat Lena noch nie ohne Kapuze gesehen. Die C
 - **Hoodie „richtig“** (`daniel.js`, `oberteil: 'hoodie'`): weiter Schnitt (Abstand 0,026, unten ausgestellt), Rippbündchen unten, Kängurutasche als Fläche auf der Körperform (`torsoSurface`) mit schrägen Eingriffen und Nähten, Kragenwulst, Ösen + Kordeln aus dem Kragen (folgen der Brust), lange weite Ärmel mit Rippbündchen; Kapuze oben = Schale mit vorne offener Lücke + Mittelnaht, Kapuze unten = Kuppel auf dem Rücken mit Rand + Naht. Nie wieder als einfacher Torso-Überzug bauen.
 - **Zimmer:** keine Wandborte über dem Fenster (bei Lena gar keine Borte; in `zimmer.js` auch für Daniel geteilt). Lenas Zimmer statt dessen mit Lichterkette, Fotowand überm Bett, rosa Flauschteppich, weißer Schreibtisch, rosa-weißer Stuhl, Spiegel mit Hoodie drüber.
 - **Immer mit den besten Einstellungen rendern** (CLAUDE.md 1–6b): 2× Supersampling (2160×3840 → 1080×1920 Lanczos), 4× MSAA + SMAA, Schatten 4096, PNG-Einzelbilder, Export veryslow crf 12. Vorschau nur zum Anschauen, nie als Abgabe. Hier nur **ein** Worker (zwei = Speicher voll, getestet 19.12.), ≈ 15 s/Bild.
+
+## Abstimmung ab Folge 2 (Nils 19.12. abends, wie bei „Tims Haus“)
+- Abstimmung mit erklärenden Fragen: „Soll Lena …? Oder …? Kommentiert ein Wort.“ Während der Frage zu A leuchtet A auf und B ist abgedunkelt/ausgegraut (leiser Klick), bei der Frage zu B umgekehrt; bei „Kommentiert ein Wort“ beide hell.
+- Folge 1 bleibt so, wie sie hochgeladen ist (19.12. 20:00, Metricool 476188083).

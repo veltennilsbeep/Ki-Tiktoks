@@ -12,5 +12,11 @@
   "slot": "2026-12-20 10:00",
   "metricool_slot": "frei (Brand 8268711 am 20.12. leer)",
   "hinweis": "Staffel 1 endete mit F16 (17.12. 18:00), F17 nur im langen Video; Staffel 2 noch nicht angelegt. Nichts gebaut. Keine neue Nachricht an Nils (am 18.12. schon zweimal Bescheid gegeben)."
+ },
+ "chat_lena_f1": {
+  "zeit": "2026-12-19 19:45",
+  "ergebnis": "Staffel 2 Lena Folge 1 eingeplant 19.12. 20:00 (TikTok + YouTube)",
+  "metricool_id": 476188083,
+  "video": "videos/2026-12-19-14tage-lena-folge1.mp4"
  }
 }
