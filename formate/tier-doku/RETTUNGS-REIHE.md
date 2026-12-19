@@ -27,6 +27,8 @@ Neue Folge = diesen Ordner kopieren und weiterbauen (`code/tierheim.js`, `rettun
 ## 2. Das Tierheim (fester Raum, wächst jede Folge)
 - `code/tierheim.js`: helles, aufgeräumtes Zimmer (salbeigrüne Wand, Eichenboden, Fenster mit Garten und Nachbarhäusern, Vorhänge, Pflanzen, Bilder, Pendelleuchten, Sessel auf Beinen, runder Teppich).
 - **Bewohner (Stand 19.12.):** Rennmäuse (Glasgehege, jetzt oben auf dem Regal mit Gitterdeckel + Schloss), Bartagame (Holz-Terrarium mit Lampe, Röhre läuft darüber), Axolotl (Aquarium links, fester Deckel), **Frettchen** (Revier rechts: Fliesen, Gitter mit Tür, Tunnelbahn mit Plattform, Futterecke, Hängematten, Bällebad).
+- **Folge 2 (Kornnatter, `folgen/2026-12-20-kornnatter-rettung/`):** Schlangenhaus an der linken Wand vorne (`code/terra.js`, Gruppe `O.terra` bei `TOFF`), daneben Mini-Gefrierschrank + Futterbrett. Die Zimmertür ist dafür an die Vorderwand gewandert, der Sessel steht vorne in der Mitte. Ab Folge 3 ist alles davon fertig da (Bau-Werte = 1, Schlange liegt im Terrarium). Nächste Folgen: Kanarienvogel (Verlierer der Abstimmung Kornnatter vs. Kanarienvogel), danach Gewinner aus Zwergkaninchen vs. Degu.
+- Freie Plätze für neue Tiere: Vorderwand rechts neben der Tür ist belegt, frei sind die Fensterseite unter dem Fenster (x ≈ 2,9, z −0,1 … 1,35, nur niedrig) und die Raummitte/Vorderwand links (x −2,2 … 1,0, z ≈ 2,3).
 - Neue Folge: Das Frettchen und alle Bauten der letzten Folge sind von Anfang an fertig da (Bau-Fortschritt = 1, keine Bau-Animation mehr). Das neue Tier bekommt seinen Platz dazu. Die Welt bleibt komplett gebaut (CLAUDE.md).
 - Kamera nie hinter die Raumwände (z-Grenze ±2,6 m), nie durch Gitter/Zaun filmen, sondern innen.
 
