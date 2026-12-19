@@ -384,3 +384,39 @@ export function poseCanary(S, p) {
   u.beakL.rotation.x = Math.max(p.sing || 0, up * 0.6) * Math.max(0, Math.sin(tf * 16)) * 0.5;
   const blink = Math.sin(tf * 1.2 + 0.3) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
 }
+
+// ---------- Zwergkaninchen (Nils-Abfrage 19.12.): schaut aus dem Karton, Pfoten auf dem Rand, Nase zuckt, Ohren drehen sich ----------
+const bunnyFur = (base, dark) => canvasTex(256, 256, (g, W, H) => { g.fillStyle = base; g.fillRect(0, 0, W, H);
+  for (let i = 0; i < 1400; i++) { const x = (i * 97.13) % W, y = (i * 53.71) % H; g.fillStyle = i % 3 ? dark : 'rgba(255,255,255,0.18)'; g.fillRect(x, y, 1.5, 4); } });
+export function makeBunny() {
+  const G = { group: 'bunny' }, furT = bunnyFur('#c89a6a', 'rgba(120,80,45,0.35)'), fur = new THREE.MeshLambertMaterial({ color: '#ffffff', map: furT }), furL = mat('#f3e8da'), pink = mat('#f2a8b2'), eyeM = mat('#1a1214'), white = new THREE.MeshBasicMaterial({ color: '#ffffff' }), earIn = mat('#f0b8b8');
+  const root = new THREE.Group(); const body = group(root, [0, 0, 0]);
+  add(body, new THREE.SphereGeometry(1, 24, 18), fur, [0, 0.05, -0.012], [0.25, 0, 0], [0.05, 0.052, 0.058], G);
+  add(body, new THREE.SphereGeometry(1, 18, 12), furL, [0, 0.042, 0.03], [0.2, 0, 0], [0.032, 0.036, 0.024], G);           // helle Brust
+  const paws = [-1, 1].map(sx => { const p = group(body, [sx * 0.022, 0.03, 0.04]); add(p, new THREE.SphereGeometry(1, 12, 8), furL, [0, 0, 0.008], [0, 0, 0], [0.012, 0.01, 0.018], G); return p; });
+  add(body, new THREE.SphereGeometry(0.016, 12, 10), furL, [0, 0.04, -0.07], [0, 0, 0], 1, G);                              // Stummelschwanz
+  const neck = group(body, [0, 0.085, 0.022]); const head = group(neck, [0, 0, 0]);
+  add(head, new THREE.SphereGeometry(1, 24, 18), fur, [0, 0.022, 0.008], [0, 0, 0], [0.035, 0.032, 0.036], G);
+  add(head, new THREE.SphereGeometry(1, 16, 12), furL, [0, 0.01, 0.034], [0, 0, 0], [0.019, 0.015, 0.014], G);                 // Schnauze
+  const nose = add(head, new THREE.SphereGeometry(1, 12, 8), pink, [0, 0.016, 0.047], [0, 0, 0], [0.0055, 0.004, 0.003], { ...G, cast: false });
+  for (const sx of [-1, 1]) add(head, new THREE.SphereGeometry(1, 12, 8), fur, [sx * 0.022, 0.012, 0.014], [0, 0, 0], [0.016, 0.017, 0.016], G);   // Backen
+  const eyes = [-1, 1].map(sx => { const e = group(head, [sx * 0.024, 0.032, 0.024]); add(e, new THREE.SphereGeometry(0.0075, 14, 10), eyeM, [0, 0, 0], [0, 0, 0], 1, G);
+    add(e, new THREE.SphereGeometry(0.0024, 8, 6), white, [sx * 0.0015, 0.003, 0.0055], [0, 0, 0], 1, { ...G, cast: false }); return e; });
+  const ears = [-1, 1].map(sx => { const e = group(head, [sx * 0.014, 0.048, -0.004], [-0.15, 0, sx * 0.22]);
+    add(e, new THREE.SphereGeometry(1, 16, 12), fur, [0, 0.032, 0], [0, 0, 0], [0.0115, 0.036, 0.0065], { group: 'bunnyE' + sx });
+    add(e, new THREE.SphereGeometry(1, 12, 10), earIn, [0, 0.032, 0.004], [0, 0, 0], [0.007, 0.03, 0.003], { group: 'bunnyE' + sx, cast: false });
+    e.userData.sx = sx; return e; });
+  for (const sx of [-1, 1]) for (const a of [-0.25, 0.05, 0.3]) add(head, new THREE.CylinderGeometry(0.0004, 0.0004, 0.035, 4).rotateZ(PI / 2), mat('#f6f2ea'), [sx * 0.024, 0.012 + a * 0.01, 0.042], [0, sx * 0.3, a], 1, { group: 'bunnyW', cast: false });
+  root.userData = { body, head, neck, ears, eyes, nose, paws };
+  return root;
+}
+// p: { tf, up (Name genannt: Ohren hoch, Kopf hebt sich), peek (0 = im Karton, 1 = schaut heraus) }
+export function poseBunny(S, p) {
+  const u = S.userData, tf = p.tf || 0, up = p.up || 0, pk = p.peek ?? 1;
+  u.body.position.y = -0.09 * (1 - pk) + up * 0.012;
+  u.head.rotation.set(-0.05 - up * 0.15 + Math.sin(tf * 1.1) * 0.05, Math.sin(tf * 0.75) * 0.45 * (1 - up * 0.7), Math.sin(tf * 0.9 + 1) * 0.08);
+  u.ears.forEach((e, k) => { e.rotation.x = -0.15 - up * 0.2 + Math.sin(tf * 2.1 + k * 1.7) * 0.08; e.rotation.y = Math.sin(tf * 1.4 + k) * 0.35; });
+  u.nose.scale.set(0.0055 * (1 + 0.25 * Math.max(0, Math.sin(tf * 18))), 0.004, 0.003);
+  u.paws.forEach((q, k) => { q.position.y = 0.03 + up * 0.01 * Math.abs(Math.sin(tf * 6 + k)); });
+  const blink = Math.sin(tf * 1.0 + 1.3) > 0.985; u.eyes.forEach(e => e.scale.set(1, blink ? 0.15 : 1, 1));
+}
