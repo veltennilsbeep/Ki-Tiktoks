@@ -18,11 +18,11 @@ const plankTex = (c = ['#c99a6a', '#bf905f', '#d3a776', '#c49563'], rep = [3, 3]
   g.strokeStyle = 'rgba(110,70,40,0.12)'; g.lineWidth = 2; for (let k = 0; k < 60; k++) { const y = r() * h, x = r() * w; g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(x + 40, y + 3, x + 80, y - 3, x + 140, y); g.stroke(); } }, rep);
 const soilTex = () => canvasTex(2048, 2048, (g, W, H) => { g.fillStyle = '#6a4a30'; g.fillRect(0, 0, W, H); const r = rng(4);
   for (let i = 0; i < 60000; i++) { g.fillStyle = ['#5a3e28', '#7a5838', '#4e3420', '#86643f', '#9a7a50'][i % 5]; g.beginPath(); g.ellipse(r() * W, r() * H, 2 + r() * 5, 1.5 + r() * 3.5, r() * 3, 0, 7); g.fill(); } }, [2, 2]);
-const mossTex = () => canvasTex(256, 256, (g, W, H) => { g.fillStyle = '#5e8f3e'; g.fillRect(0, 0, W, H); const r = rng(8);
+const mossTex = () => canvasTex(1024, 1024, (g, W, H) => { g.scale(4, 4); W = 256; H = 256; g.fillStyle = '#5e8f3e'; g.fillRect(0, 0, W, H); const r = rng(8);
   for (let i = 0; i < 1600; i++) { g.fillStyle = ['#4e7f32', '#6fa04a', '#7cb050', '#3f6e2a'][i % 4]; g.beginPath(); g.arc(r() * W, r() * H, 2 + r() * 4, 0, 7); g.fill(); } });
-const stoneTex = (base = '#9a948a', seed = 3) => canvasTex(256, 256, (g, W, H) => { g.fillStyle = base; g.fillRect(0, 0, W, H); const r = rng(seed);
-  for (let i = 0; i < 900; i++) { const c = new THREE.Color(base); c.offsetHSL(0, 0, (r() - 0.5) * 0.16); g.fillStyle = '#' + c.getHexString(); g.fillRect(r() * W, r() * H, 3 + r() * 6, 2 + r() * 5); } });
-const corkTex = () => canvasTex(256, 256, (g, W, H) => { g.fillStyle = '#7a5434'; g.fillRect(0, 0, W, H); const r = rng(12);
+const stoneTex = (base = '#9a948a', seed = 3) => canvasTex(1024, 1024, (g, W, H) => { g.scale(4, 4); W = 256; H = 256; g.fillStyle = base; g.fillRect(0, 0, W, H); const r = rng(seed);
+  for (let i = 0; i < 2600; i++) { const c = new THREE.Color(base); c.offsetHSL(0, 0, (r() - 0.5) * 0.14); g.fillStyle = '#' + c.getHexString(); g.beginPath(); g.ellipse(r() * W, r() * H, 1.5 + r() * 4, 1 + r() * 3, r() * 3, 0, 7); g.fill(); } });
+const corkTex = () => canvasTex(1024, 1024, (g, W, H) => { g.scale(4, 4); W = 256; H = 256; g.fillStyle = '#7a5434'; g.fillRect(0, 0, W, H); const r = rng(12);
   for (let i = 0; i < 1400; i++) { g.fillStyle = ['#5e3e24', '#8e6640', '#6a4a2c', '#9a744a'][i % 4]; g.fillRect(r() * W, r() * H, 3 + r() * 8, 1.5 + r() * 3); } });
 function makeMouse(live) {
   const G = { group: live ? 'mouse' : 'fmouse' }, fur = mat(live ? '#f6f2ec' : '#d8d4d2'), pink = mat('#f0a8b0'), eye = mat('#1a1214');
@@ -71,7 +71,7 @@ function buildTerrarium(scene, O) {
   // Rückwand-Struktur (Felsplatten) – innen, damit das Innere schön aussieht
   const sT = stoneTex('#8e8478', 5); sT.wrapS = sT.wrapT = THREE.RepeatWrapping; sT.repeat.set(2, 1.4);
   O.tRock = add(scene, new THREE.PlaneGeometry(d - 0.04, T.h - 0.04).rotateY(PI / 2), mat('#ffffff', { map: sT }), [T.x0 + 0.022, y0 + T.h / 2 + 0.01, cz], 0, 1, { group: 'tRock', cast: false });
-  O.tFront = [add(scene, boxB(0.03, 0.07, d), woodD, [T.x1 - 0.015, y0, cz], 0, 1, { group: 'tFr' }), add(scene, boxB(0.03, 0.05, d), woodD, [T.x1 - 0.015, y0 + T.h - 0.05, cz], 0, 1, { group: 'tFr2' })];
+  O.tFront = [add(scene, boxB(0.036, 0.07, d + 0.008), woodD, [T.x1 - 0.013, y0 - 0.004, cz], 0, 1, { group: 'tFr' }), add(scene, boxB(0.036, 0.05, d + 0.008), woodD, [T.x1 - 0.013, y0 + T.h - 0.046, cz], 0, 1, { group: 'tFr2' })];
   const glassM = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.1, depthWrite: false, side: THREE.DoubleSide });
   O.doors = [-1, 1].map((s, k) => { const g = group(scene, [T.x1 - 0.012 - k * 0.008, y0 + 0.07, cz + s * d / 4]); const gw = d / 2 + 0.02, gh = T.h - 0.12;
     for (const [y, h] of [[0, 0.012], [gh - 0.012, 0.012]]) add(g, boxB(0.006, h, gw), mat('#3a3a40'), [0, y, 0], 0, 1, { group: 'gl' + s, cast: false });

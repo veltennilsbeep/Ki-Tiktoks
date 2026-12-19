@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-19",
- "stand": "13:35 – Produktion Tier-Doku (Lauf 1)",
- "zusammenfassung": "Tims Haus ist der Hit des Studios: T2 jetzt 85,6k, T5–T7 sind eingeplant. Tier-Doku zieht an (Bartagame 18,8k nach 21 h, +57 % zur Rennmaus) – heute 10:00 Frettchen, die Rettungs-Testversion liegt fertig und wartet auf dein Okay. Das Problem sind die leeren Kanäle: ron.films seit 18.12. ohne Folge (F15 fast 100k, Abos stehen), Notfall-Alarm vierter leerer Tag (Achterbahn nicht freigegeben). Tier-Doku: Frettchen-Rettung läuft heute 18:00. Die klassische Kornnatter-Folge ist fertig, aber auf deinen Wunsch gestoppt – die Kornnatter kommt als Rettungs-Folge 2.",
+ "stand": "17:00 – Tier-Doku Kornnatter (Rettungs-Reihe) eingeplant",
+ "zusammenfassung": "Tims Haus ist der Hit des Studios: T2 jetzt 85,6k, T5–T7 sind eingeplant. Tier-Doku zieht an (Bartagame 18,8k nach 21 h, +57 % zur Rennmaus) – heute 10:00 Frettchen, die Rettungs-Testversion liegt fertig und wartet auf dein Okay. Das Problem sind die leeren Kanäle: ron.films seit 18.12. ohne Folge (F15 fast 100k, Abos stehen), Notfall-Alarm vierter leerer Tag (Achterbahn nicht freigegeben). Tier-Doku: Frettchen-Rettung läuft heute 18:00. Die klassische Kornnatter-Folge ist fertig, aber auf deinen Wunsch gestoppt – die Kornnatter ist als Rettungs-Folge 2 für 20.12. 10:00 eingeplant.",
  "kanaele": [
   {
    "name": "Ronblox",
@@ -352,6 +352,35 @@
     "tiktok_titel": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter.mp4"
    }
+  },
+  {
+   "id": "2026-12-20-tier-doku-kornnatter-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-20-kornnatter-rettung",
+   "titel": "Das gerettete Tier ist eine Kornnatter (Rettungs-Reihe Folge 2)",
+   "dauer": "65,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-20 10:00 (TikTok + YouTube, Metricool 476008485)",
+   "hinweis": "Von Nils an den Studio-Chat übergeben (19.12. nachmittags): nachgebessert, in Höchstqualität neu gerendert und im geplanten Post (gleiche Texte, 20.12. 10:00) ausgetauscht.",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Schlangenhaus im Tierheim weit weg von den Rennmäusen",
+    "Frettchen schnüffelt am Terrarium → Schloss",
+    "Wärmelampe wie bei der Bartagame, Frostfutter aus dem Gefrierschrank"
+   ],
+   "pruefung": [
+    "1964 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,9 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort",
+    "Übernahme-Durchgang 1 (ganzes Video, 1 Bild/s): Leiste vorne am Terrarium flackerte (Flächen übereinander) → nach vorne gesetzt; Steinwand und Kork in Nahaufnahmen pixelig → 4× feinere Texturen",
+    "Durchgang 2 (am Hochqualitäts-Render): „Erst taut es …“ zeigte nur die zugeklappte Gefrierschranktür → Kamera von oben auf Gefrierschrank, Brett und Maus im Wasser; „Das ist der Kletterwald“ ohne Schlange (hinter einem Ast) → Kamera von der anderen Seite, Schlange klettert sichtbar (jeweils neu gerendert)",
+    "Durchgang 3 (volle Größe, Abschnitte): 0 Schwarzbilder, Musik 14,9 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort; 2× Supersampling + 4× MSAA + SMAA, Schatten 4096, PNG-Einzelbilder, CRF 12 veryslow, 1080×1920 bt709, 95 MB"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter-rettung.mp4"
+   },
+   "vorschau": "vorschau/2026-12-20-tier-doku-kornnatter-rettung.mp4"
   }
  ],
  "skripte": [
