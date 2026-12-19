@@ -1,0 +1,48 @@
+# Tier-Doku: Rettungs-Reihe „Tiere retten“ (feste Vorgabe von Nils, seit 19.12.2026)
+
+**Gilt für JEDES neue Tier-Doku-Video, auch in den automatischen Morgen-Läufen.** Geht den Skills `tier-doku-skript` und `tier-doku-video` vor:
+Hook „Dein X braucht KEIN …“, eine neue Welt pro Folge und die 3D-Split-Abfrage (`poll3d`-Bühne) gelten **nicht mehr**.
+Was die Skills sonst sagen (Engine, Outline-Look, Bau-Animationen, Schnitt-Zeit, Prüfungen, Render-Qualität), gilt weiter.
+
+**Vorlage = die fertige Folge `formate/tier-doku/folgen/2026-12-18-frettchen-rettung/`** (Nils: „gefällt mir richtig gut“, besonders, wie die anderen Tiere eingebunden sind, z. B. die Röhre über das Terrarium).
+Neue Folge = diesen Ordner kopieren und weiterbauen (`code/tierheim.js`, `rettung_timeline.js`, `page_template.js` → `rettung_page.js`, `mix_rettung.py`).
+
+## 1. Ablauf einer Folge
+1. **Intro (~4,5 s), Lootbox:** Text: „Ihr habt kommentiert, und das gerettete Tier ist ein/eine **X**.“ Der Name fällt im **ersten Satz** (Hook).
+   - Der Karton ploppt mit Rauch auf, fällt ~5 cm, rappelt sofort und bläht sich auf. Die Löcher glühen, oben drüber ploppen Kommentar-Blasen auf (echte Top-Kommentare aus der Abstimmung, sonst kurze, neutrale Platzhalter).
+   - **Trommelwirbel schon unter der Stimme** (ab „und das gerettete Tier ist“). **Knall genau auf dem Tiernamen**: Deckel fliegt, Lichtstrahlen, Konfetti, Name groß in Gold + „GERETTET!“.
+   - Gleich danach rauscht alles außer dem Tier mit **Bewegungsunschärfe nach links** weg, das Tierheim-Zimmer kommt von rechts. Das Tier wird sauber aus dem Karton gehoben, der Karton verschwindet, das Tier fällt ~30 cm auf den Boden (Staubring).
+   - Dazu sagt die Stimme schon „Es zieht in dein Tierheim. Doch …“ – **keine Pause nach „Tierheim“** (Nils: da schalten die Zuschauer ab). Keine Stille einfügen.
+   - Die Zeiten in `rettung_timeline.js` (`C`) hängen an den Wortzeiten (`WCUT[9]` = Tiername, `C.MAIN` = erstes „Doch“) – bei neuem Text die Indizes anpassen.
+2. **Hauptteil: Problem → Lösung**, immer „Doch … Also …“, sachlich gebaut, je Bau ein Name („Das ist die Tunnelbahn.“).
+   - **Das neue Tier muss mit den Tieren leben, die schon im Tierheim sind** (Symbiose). Mindestens 2–3 Probleme entstehen durch die Mitbewohner und werden gelöst (Beispiele Frettchen: Mäuse-Gehege nach oben mit Schloss, weil Frettchen Mäuse jagen; Deckel aufs Axolotl-Aquarium; Röhren über das Bartagamen-Terrarium; Fleischnapf weit weg vom Mäusefutter).
+   - Die Mitbewohner im Bild zeigen und kurz nennen (die beliebtesten zuerst).
+   - Das neue Tier bekommt eine eigene Ecke im Zimmer, die **ab dann fest zum Tierheim gehört**.
+3. **Outro mit rotem Telefon:** „Das Telefon klingelt erneut. Nur ein Tier kann gerettet werden: X oder Y? Schreib es in die Kommentare.“
+   - **Klingeln leise**, kompakt ohne Lücken. Hörer geht hoch, große weiße Sprechblase, links X, rechts Y, beide als 3D-Tier, „oder“ in der Mitte, Knopf „Schreib es in die Kommentare!“. Wort-Untertitel aus, solange der Knopf da ist.
+   - Das gerade gerettete Tier ist **nie** in der eigenen Abfrage.
+   - Abstimmung über 2 Videos: das Gewinner-Tier kommt in die nächste Folge, das Verlierer-Tier in die übernächste („wie andere Kanäle“).
+   - Video endet ≤ 0,3 s nach dem letzten Wort.
+
+## 2. Das Tierheim (fester Raum, wächst jede Folge)
+- `code/tierheim.js`: helles, aufgeräumtes Zimmer (salbeigrüne Wand, Eichenboden, Fenster mit Garten und Nachbarhäusern, Vorhänge, Pflanzen, Bilder, Pendelleuchten, Sessel auf Beinen, runder Teppich).
+- **Bewohner (Stand 19.12.):** Rennmäuse (Glasgehege, jetzt oben auf dem Regal mit Gitterdeckel + Schloss), Bartagame (Holz-Terrarium mit Lampe, Röhre läuft darüber), Axolotl (Aquarium links, fester Deckel), **Frettchen** (Revier rechts: Fliesen, Gitter mit Tür, Tunnelbahn mit Plattform, Futterecke, Hängematten, Bällebad).
+- Neue Folge: Das Frettchen und alle Bauten der letzten Folge sind von Anfang an fertig da (Bau-Fortschritt = 1, keine Bau-Animation mehr). Das neue Tier bekommt seinen Platz dazu. Die Welt bleibt komplett gebaut (CLAUDE.md).
+- Kamera nie hinter die Raumwände (z-Grenze ±2,6 m), nie durch Gitter/Zaun filmen, sondern innen.
+
+## 3. Stimme (Nils 18.12.: „die Stimme damals war perfekt, so ruhig“)
+- Daniel – Corporate Narration (`jdKpAe6rxAe99tFGbsAc`), `eleven_multilingual_v2`, de, **stability 0.55, similarity 0.85, style 0.15, speaker boost, speed 1.1**.
+- **Keine Ausrufezeichen im Text** (machen die Stimme aufgedreht und schrill), Punkt statt „!“.
+- **2 Takes** erzeugen und mit `python3 studio/werkzeuge/stimmcheck.py a.mp3 b.mp3` den ruhigeren nehmen: Tonhöhe (f0-Median) ~105–115 Hz, Streuung ≤ 6 Halbtöne. Die zu energische Version vom 18.12. lag bei 141 Hz / 7 Halbtönen.
+- Pausen eng schneiden wie bisher (`cutvo2.py … 40,30,20 -36`), **keine Stille einfügen**.
+
+## 4. Ton
+- **Musik ab Sekunde 0** (auch unter Trommelwirbel und Knall), Better To Wait (`formate/tier-doku/Musik/Better To Wait - mono ausgeglichen (Tier-Doku).mp3`), `MVOL 0.9`, ≥ 10 dB unter der Stimme (gemessen 14,8 dB). Nachmessen: `MUSIK=<datei> python3 studio/werkzeuge/musikpegel.py video.mp4`.
+- **Alle Soundeffekte auf EINEM Pegel** (Nils 18.12.): `mix_rettung.py` bringt jede SFX-Datei auf dieselbe maximale Momentan-Lautheit `T = -31 LUFS` (Stimme −16), über `studio/werkzeuge/sfxlevel.py`. Einzelne Effekte dürfen leiser sein, aber keiner lauter. Beim Knall nur Knall + leises Glitzer, kein zusätzlicher Pop.
+- SFX nie mit ElevenLabs: Trommelwirbel, Knall, Glitzer, Klingeln liegen synthetisch in `folgen/2026-12-18-frettchen-rettung/audio/sfx/` (`intro-outro/code/sfx_synth.py`), Pop + Whoosh aus der Bibliothek.
+
+## 5. Technik-Lehren aus Folge 1
+- `planShots` verschiebt Einstellungen: Verstecken/Teleport-Keys des Tiers ans **echte** Schnittende legen und danach mit einem Sprung-Check prüfen (Tierposition je Bild innerhalb einer Einstellung).
+- Lauf-Keys nie über eine Pausen-Schnittstelle laufen lassen (im Schnitt sonst 6× zu schnell).
+- Tiere auf Brettern/Plattformen: Füße auf Brett-Oberkante (`y + Dicke`), ganzer Körper auf dem Brett, Kamera von oben/seitlich, nicht von unten durchs Brett.
+- Render: Maximalqualität (CLAUDE.md 6b). Der Render kann hängen, dann kommt kein neues Bild mehr: alle 5–10 min die Bildanzahl prüfen und bei Stillstand `render_hq.mjs`/Chromium beenden, `render_hq.sh` macht dann weiter.

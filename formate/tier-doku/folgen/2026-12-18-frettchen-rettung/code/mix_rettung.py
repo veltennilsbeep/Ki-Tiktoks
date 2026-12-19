@@ -48,9 +48,9 @@ ev += [('pop.mp3', PICK, G('pop.mp3', -3)), ('pop.mp3', BUB, G('pop.mp3')), ('po
 print('SFX-Pegel (max. Momentan-Lautheit der Dateien):', {k: round(v, 1) for k, v in LV.items()}, '-> Ziel', T)
 
 inputs = ['-i', VID, '-i', A + 'voiceover_cut.wav', '-i', MUSIC]
-MST = SW0  # Musik ab dem Wechsel ins Zimmer
+MST = 0.0  # Musik läuft ab Sekunde 0 (Nils 19.12.), auch unter Trommelwirbel und Knall
 F = ['[1:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3:LRA=11,asplit=2[v][vk]',
-     f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR - MST:.3f},volume={MVOL},afade=t=in:d=0.6,afade=t=out:st={DUR - MST - 0.3:.3f}:d=0.3,adelay={int(MST*1000)}|{int(MST*1000)},asplit=2[m][mstem]']
+     f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR - MST:.3f},volume={MVOL},afade=t=in:d=0.05,afade=t=out:st={DUR - MST - 0.3:.3f}:d=0.3,adelay={int(MST*1000)}|{int(MST*1000)},asplit=2[m][mstem]']
 bus = ['[m]']; i = 3
 for f, t, g in ev:
     inputs += ['-i', S + f]; d = int(max(0, t) * 1000)

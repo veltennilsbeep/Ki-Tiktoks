@@ -17,7 +17,7 @@ Nils’ Produktions-Repository für alle Kurzvideo-Formate (TikTok, YouTube Shor
 | backrooms | **pausiert seit 10.12.** (Nils überarbeitet das Format) – Backrooms (Fahrstuhl) | backrooms-skript, backrooms-format, backrooms-fahrstuhl |
 | meine-schule | **pausiert seit 10.12. abends** (Nils überarbeitet das Format, keine automatische Produktion) – „Meine Schule liegt …“ (Roblox, Kanal Ronblox) | roblox-schule-skript, roblox-schule-video |
 | in-dieser-stadt | „In dieser Stadt“ (Roblox, eingestellt 05.12.) | in-dieser-stadt-* |
-| tier-doku | Tier-Doku | tier-doku-skript, tier-doku-video |
+| tier-doku | Tier-Doku – **seit 19.12. nur noch Rettungs-Reihe „Tiere retten“, Pflichtlektüre `formate/tier-doku/RETTUNGS-REIHE.md` (geht den Skills vor)** | tier-doku-skript, tier-doku-video |
 | frutiger-aero | Frutiger Aero / Zukunft | aero-zukunft-skript, aero-zukunft-video |
 | erfindungen | **eingestellt 08.12.** (Kanal ron.films pausiert, wartet auf neues Format von Nils) | – |
 | raum-design | Raum Design | raumdesign-skript, raumdesign-video |
