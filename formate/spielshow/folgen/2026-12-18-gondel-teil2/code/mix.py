@@ -32,9 +32,9 @@ sfx('people_indoor', 0, -29, LOOP + 'lowpass=f=1800,', T['CARD'], 0.05, 0.6)
 # Hook: Sprint, Sprung, Aufprall auf der Kabinenkante, Wind beim Hängen
 sfx('run_indoor', 0, -13, '', T['JUMP'] + 0.05, 0, 0.1)
 sfx('sfx_atmen', 0.0, -15, '', 3.6, 0.05, 0.6)
-sfx('whoosh_fast', T['JUMP'] - 0.05, -11, '', 0.8)
+sfx('whoosh_fast', T['JUMP'] - 0.05, -19, '', 0.8)   # Wusch nur beim Sprung und beim Stoß, 8 dB leiser (Nils, 19.12.)
 sfx('body_hit', T['CATCH'] - 0.02, -7, 'lowpass=f=3200,', 0.7)
-sfx('wind', T['CATCH'], -15, '', 2.0, 0.2, 0.6)
+sfx('wind', T['CATCH'], -23, '', 1.6, 0.2, 0.6)   # einmal kurz beim Hängen, keine Schleife
 sfx('knarzen', T['DEP'], -15, 'asetrate=44100*0.8,aresample=44100,lowpass=f=2600,', 2.0)
 sfx('rollen', T['DEP'], -18, 'lowpass=f=1200,', T['SAG'] - T['DEP'] + 0.2, 0.4, 0.15)
 sfx('tuer_metall', T['DCLOSE'], -12, 'lowpass=f=4000,', 1.4)
@@ -47,18 +47,16 @@ sfx('alarm', T['SAG'] + 0.15, -25, LOOP + 'lowpass=f=3000,', T['CARD'] - T['SAG'
 sfx('sfx_tension', T['SAG'], -21, '', T['CARD'] - T['SAG'], 1.0, 0.4)
 # Rocco reißt den Hebel, Tür auf, Wind rein
 sfx('tuer_metall', T['LEVER'] + 0.3, -10, 'lowpass=f=4000,', 1.4)
-sfx('wind', T['LEVER'] + 0.5, -19, LOOP, T['CARD'] - T['LEVER'] - 0.5, 0.8, 0.3)
 sfx('heartbeat', VO['rocco_neue'], -16, '', T['CARD'] - VO['rocco_neue'], 0.6, 0.3)
 # Bulle packt Julian, drückt ihn an die Tür
 sfx('body_hit', T['BGRAB'] + 0.02, -12, 'lowpass=f=2500,', 0.6)
 sfx('steps_boots', T['BGRAB'] - 0.45, -15, '', 1.2)
-sfx('whoosh_air', T['BPUSH'] + 0.1, -13, '', 1.2)
 sfx('sfx_atmen', T['BPUSH'], -14, '', T['BREL'] - T['BPUSH'] + 0.6, 0.2, 0.5)
 # Rocco stößt Timo raus: Gerangel, Stoß, kurzer Schrei, Hände klatschen auf die Kante, Ruck
 sfx('steps_boots', T['RGO'], -15, '', 1.3)
 sfx('body_hit', T['RGRAB'], -12, 'lowpass=f=2500,', 0.5)
 sfx('steps_boots', T['DRAG'], -14, '', 1.2)
-sfx('whoosh_fast', T['PUSH'] - 0.05, -10, '', 0.7)
+sfx('whoosh_fast', T['PUSH'] - 0.05, -18, '', 0.7)
 sfx('scream_fall', T['PUSH'] + 0.05, -9, 'lowpass=f=4200,', 0.55, 0, 0.12)
 sfx('body_hit', T['HANG'] - 0.02, -8, 'lowpass=f=3500,', 0.6)
 sfx('knarzen', T['PUSH'] + 0.08, -10, 'asetrate=44100*0.7,aresample=44100,lowpass=f=2200,', 1.8)
@@ -71,12 +69,11 @@ sfx('knarzen', T['SLIP'] + 0.03, -8, 'asetrate=44100*0.6,aresample=44100,lowpass
 sfx('scream_fall', T['SLIP'] + 0.06, -10, 'lowpass=f=4200,', 0.7, 0, 0.2)
 sfx('gasp_male', T['SLIP'] + 0.25, -12, '', 1.0)
 # Karte: Wusch, dann Klick + Pop, wenn die Frage die Option nennt (Timo 0,587 s, loslassen 1,8 s)
-sfx('whoosh_impact', T['CARD'], -10, '', 2.0)
 for dt in (0.587, 1.8):
     sfx('klick', VO['frage'] + dt - 0.02, -8, '', 0.35, 0, 0.1)
     sfx('pop', VO['frage'] + dt, -13, '', 0.5, 0, 0.1)
-# Musik: Mixkit „Echoes“, ≥ 10 dB unter der Stimme
-items.append(('musik/musik_echoes.mp3', 0.0, -12, f'atrim=0:{DUR},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={DUR - 0.3}:d=0.3,'))
+# Musik: Nils' Track „Day“ (No, I'm Not a Human OST) wie im Notfall-Format, 2,1 s Stille am Anfang abschneiden, ≥ 10 dB unter der Stimme
+items.append(('musik/musik_day.mp3', 0.0, -15.5, f'atrim=2.1:{DUR + 2.1},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={DUR - 0.3}:d=0.3,'))
 if os.environ.get('VOONLY'): items = [x for x in items if x[0].startswith(os.environ['VOONLY'])]
 inp, fc, labs = [], [], []
 for k, (f, t, g, flt) in enumerate(items):

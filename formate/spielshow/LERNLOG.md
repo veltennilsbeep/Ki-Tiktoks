@@ -64,3 +64,7 @@
 - Technik-Lehren: Blickziel-Schlüssel dürfen sich nie überlappen (nächster Start ≥ Start + Dauer des vorigen), sonst springt die Kamera. Figuren in der Kabine über Kabinen-Koordinaten setzen (`cab()`), damit sie mit der Gondel schaukeln. Innenlicht nie auf Kopfhöhe (Gesicht brennt aus). Kamera-Licht in engen Räumen schwächer (1,1 statt 2,6).
 - Erster Render mit Maximal-Qualität: ~11 s/Bild pro Worker bei 2× Supersampling + MSAA.
 - Render-Lehre (18.12.): Bei 2 parallelen Workern mit 2× Supersampling hat der Speicher einmal nicht gereicht → GPU-Prozess gekillt, ab da nur schwarze Bilder (5,07–11,5 s). render.mjs prüft jetzt vor/nach jedem Bild `isContextLost()` und lädt die Seite neu. Nach jedem Abschnitt `blackdetect` laufen lassen. Abschnitte ≤ 12 s (je ~1 h), damit ein Hintergrund-Job nie über 2 h läuft.
+
+**Nils' Feedback zu Teil 2 (19.12.) – gilt dauerhaft für das Format:**
+- **Keine SFX-Schleifen mit kurzen Clips.** Der 3,2-s-Wind lief als Schleife und klang wie ein elektronischer Swoosh, der „die ganze Zeit reingespammt“ ist. Wusch-/Swoosh-Effekte nur einzeln an Stellen, wo wirklich etwas durch die Luft geht (Sprung, Stoß), und ca. 8 dB leiser als bisher (−18 bis −19 dB). Kein Wusch auf der Endkarte (dort nur Klick + Pop).
+- **Musik für das Format: Nils' Track „Day“ (No, I'm Not a Human OST)** wie im Notfall-Format: `musik_day.mp3`, `atrim=2.1:…`, Gain −15,5 dB (≈ 14 dB unter der Stimme). Mixkit „Echoes“ nur noch als Ersatz.
