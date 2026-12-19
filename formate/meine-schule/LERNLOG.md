@@ -51,8 +51,15 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 17.12. | Tims Haus T3 Wohnzimmer (56 s, 21:02) | TikTok | 6.209 | – | – | 320 Likes, 8 Komm. nach ~9 h |
 | 16.12. | Tims Haus T1 | TikTok | 1.614 | – | – | Stand 18.12. (war 266) |
 | 18.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 79 → **91** (+12) |
+| 17.12. | **Tims Haus T2 Vorgarten** | TikTok | **85.619** | – | – | 3.819 Likes, 90 Komm., 292 Shares (Stand 19.12.) – 3,5× von gestern |
+| 17.12. | Tims Haus T3 Wohnzimmer | TikTok | 22.861 | – | – | 1.111 Likes, 32 Komm. |
+| 18.12. | Tims Haus T4 Klopapier (49 s, 18:04) | TikTok | 7.601 | – | – | 427 Likes, 16 Komm. nach ~12 h |
+| 16.12. | Tims Haus T1 | TikTok / YouTube | 3.743 / 1.414 | – | – | Stand 19.12. |
+| 19.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 91 → **100** |
+| 19.12. | Tims Haus T5 Sofa 13:00 · T6 Fassade 19:00 · 20.12. T7 Dach 13:00 | TikTok + YouTube | eingeplant | – | – | aus dem Chat |
 
 ## Erkenntnisse
+- 19.12. (Analyse): **Tims Haus T2 jetzt 85,6k** (bestes Ronblox-Video mit Abstand), T3 23k, T4 7,6k nach 12 h – jede Folge holt ca. ein Drittel der vorigen, wie bei 14 Tage am Anfang. Folgen T5–T7 sind aus dem Chat eingeplant. Lehre von 14 Tage: wenn der Abfall anhält, das Intro variieren (dort brachte das 2,5×). YouTube erreicht 100 Abos.
 - 18.12. (Analyse): **Tims Haus zündet:** T2 (Vorgarten, „Ihr habt entschieden“) 24,4k nach ~18 h, T3 6,2k nach ~9 h, T1 auf 1,6k nachgezogen – nach Wochen bei ~300 der erste echte Treffer auf Ronblox, und zwar mit dem 14-Tage-Prinzip (Countdown + Kommentar-Abstimmung). Weiter im Chat, keine Routine-Produktion; für heute ist in Metricool nichts eingeplant.
 - 17.12. (Analyse): Ronblox zeigt jetzt „Tims Haus“ (aus dem Chat, Skill tims-haus-14-tage). T1 266 Views nach ~11 h – gleiches Niveau wie die Roblox-Storys (260–320). Noch kein Signal; T2 läuft heute 13:00. Keine Routine-Produktion.
 - 16.12. (Analyse): Kein neues Video seit Tacho T1. Beide Story-Videos bleiben bei ~260–290 – das neue Story-Format hat noch kein Signal gegeben. Läuft im Chat, keine Routine-Produktion.

@@ -1,0 +1,60 @@
+{
+ "zusammenfassung": "Tims Haus ist der Hit des Studios: T2 jetzt 85,6k, T5–T7 sind eingeplant. Tier-Doku zieht an (Bartagame 18,8k nach 21 h, +57 % zur Rennmaus) – heute 10:00 Frettchen, die Rettungs-Testversion liegt fertig und wartet auf dein Okay. Das Problem sind die leeren Kanäle: ron.films seit 18.12. ohne Folge (F15 fast 100k, Abos stehen), Notfall-Alarm vierter leerer Tag (Achterbahn nicht freigegeben).",
+ "kanaele": [
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "T2 Vorgarten 85.619 · T3 Wohnzimmer 22.861 · T4 Klopapier 7.601 (12 h) · T1 3.743", "wiedergabe": "nicht verfügbar", "quote": "T2 90 / T3 32 / T4 16 Komm."},
+    {"p": "YouTube", "views": "T1 1.414 · Abos 91 → 100", "wiedergabe": "T1 Ø 16 s", "quote": "–"}
+   ],
+   "urteil": "Bestes Ronblox-Video aller Zeiten (T2 85k). Jede Folge holt etwa ein Drittel der vorigen – typischer Serienverlauf wie bei 14 Tage.",
+   "aenderung": "Läuft im Chat: heute 13:00 T5 Sofa, 19:00 T6 Fassade, morgen 13:00 T7 Dach. Wenn der Abfall anhält: Intro variieren (bei 14 Tage 2,5×)."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Bartagame 18.770 (21 h) · Rennmaus 26.935 · Ratte 972 · Degu 12.514 · Gecko 30.143 · Axolotl 53.861", "wiedergabe": "nicht verfügbar", "quote": "Bartagame 35 Komm."},
+    {"p": "YouTube", "views": "Videowerte nur bis Degu (2.894) · Abos 1.000 → 1.020", "wiedergabe": "Degu Ø 22 s (37 %)", "quote": "–"}
+   ],
+   "urteil": "Plateau leicht aufgebrochen: Bartagame +57 % zur Rennmaus zur gleichen Zeit, Rennmaus hat sich auf 27k verdoppelt. Ratte bleibt Totalausfall („NIEMALS allein“ ist verbrannt).",
+   "aenderung": "Heute 10:00 Frettchen (Friesenhaus). Für 20.12.: Kornnatter – bitte entscheiden: als 2. Folge der Rettungs-Reihe (Tierheim + Lootbox + Telefon)? Neue Abfrage: Kanarienvogel vs. Zwergkaninchen."
+  },
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "F15 Date-Vorb. 99.991 · F16 Blumen 39.702 · F13 40.162 · F14 25.624", "wiedergabe": "nicht verfügbar", "quote": "F15 183 / F16 210 Komm."},
+    {"p": "YouTube", "views": "Tag 13 49.258 · Tag 14 51.503 · Langes Video 54.704 (Ø 4:43) · Abos 7.980 (±0)", "wiedergabe": "Ø 27–32 s", "quote": "–"}
+   ],
+   "urteil": "Staffel 1 hat stark geendet (F15 fast 100k), aber seit 18.12. ist der Kanal leer und in Metricool steht bis 21.12. nichts. YouTube-Abos stehen still.",
+   "aenderung": "Staffel 2 (oder Daniel & Lea nach dem Date) braucht deine Vorgabe – wichtigste offene Entscheidung im Studio."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Hallenbad T1 400 · T2 Finale 1.549 · Gondel T1 1.708", "wiedergabe": "nicht verfügbar", "quote": "T1 5 / T2 3 Komm."},
+    {"p": "YouTube", "views": "Schulbus T1 434.733 · Arztpraxis T1 225.983 · Gondel T1 59.923 · Abos 2.110 → 2.160 (+50)", "wiedergabe": "Ø 28–40 s", "quote": "–"}
+   ],
+   "urteil": "Vierter leerer Tag – auch heute und morgen nichts eingeplant. Die YouTube-Reichweite ist da, geht aber durch die Lücken verloren.",
+   "aenderung": "Achterbahn wartet seit 16.12.: als 2 Teile freigeben, als EIN Video (~80 s) freigeben oder Kanal pausieren."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Level 37 3.512 · Level Fun T1 259 · T2 118", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "keine Videowerte · Abos 46", "wiedergabe": "–", "quote": "–"}
+   ],
+   "urteil": "Kein neues Video.",
+   "aenderung": "Pausiert."
+  }
+ ]
+}
