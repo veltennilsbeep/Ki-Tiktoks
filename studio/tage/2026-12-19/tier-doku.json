@@ -36,8 +36,19 @@
    "vorschau": "vorschau/2026-12-19-tier-doku-kornnatter.mp4",
    "skript": "skripte/2026-12-19-kornnatter.md",
    "abfrage": "Kanarienvogel vs. Zwergkaninchen",
-   "was_neu": [],
-   "pruefung": [],
+   "was_neu": [
+    "Erstes Video mit einer Schlange als Haupttier: neues, biegsames Kornnatter-Modell (schlängelt auf einer echten Spur, rollt sich ein, richtet sich auf, klettert den Ast hoch, wühlt in der Erde, züngelt, trübe Augen vor der Häutung, abgestreifte Haut) – wiederverwendbar für die Rettungs-Folge (code/snake.js)",
+    "Mehr Handlung: lebende Maus richtet sich auf (rotes X), Gefrierschrank geht auf mit Frostnebel, Frostmaus taut im dampfenden Wasser auf, Pinzette reicht sie, Schlange schnappt zu; quetscht sich unter der Tür durch; Terrarium erst kalt-blau, bis die Wärmelampe angeht",
+    "Neue Welt: Dachzimmer einer Stadtvilla im Advent (Dachschrägen, Gaube mit Adventsstern + Lichterkette, Weihnachtsbaum, Winterabend-Außen-Totale) – passt zum Posting kurz vor Weihnachten",
+    "7 Bauten mit sichtbarem Aufbau, Abfrage Kanarienvogel vs. Zwergkaninchen (Kaninchen neu modelliert)",
+    "Maximale Qualität: 2× Supersampling + 4× MSAA + SMAA, CRF 12 veryslow"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter, ganzes Video 540×960): Schlangenmuster lag auf dem Bauch → UV gedreht; Kopf wirkte wie ein Klumpen → neu geformt (breiter Kiefer, Speerspitzen-Zeichnung, sichtbare Pupillen); Gefrierschrank war massiv → hohl mit Schubladen; Stehlampe stand vor dem Futterbrett → versetzt; Kameras bei Futterstation, Türspalt, Höhlen, Häutung, Kletterwald neu",
+    "Durchgang 2 (jedes 15. Bild): Kamera der Futterstation im Sofa → neu; Außen-Totale stand in einem Nachbarhaus → neu; Geister-Baumkronen mit Umriss → entfernt; „Badebecken“-Totale fiel weg → Schlüsselwort umgelegt; Erde pixelig → 2048er-Textur",
+    "Durchgang 3 (am fertigen Hochqualitäts-Render, volle Größe): Maus-Szene verdeckt → Kamera unter den Deckel; Lichtspalt zwischen Schräge und Giebelwand → Schrägen verlängert; Zickzack an Sparren und Kniestock (Flächen übereinander) → getrennt; Front-Leiste des Terrariums flackerte → nach vorne gesetzt; Unterschrank/Holzwände nicht im Bild → Schnitte neu; Schlange kam nie an der Tür an → schneller; Abspann frontal auf die Schlange in der Wasserschale (jeweils neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge, Musik 14,2 dB unter der Stimme, nur Plopp-SFX bei Bauten, Ende 0,27 s nach „Bewohner“; 1080×1920, bt709, 69 MB"
+   ],
    "upload": {
     "text": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍 Frostfutter statt Lebendfutter – wir bauen Futterstation, ausbruchsicheres Schlangenhaus, Wärmegefälle, Verstecke, Kletterwald, Häutungsbox & Badebecken. Welches Tier als nächstes: Kanarienvogel oder Zwergkaninchen? #tierarchitekt #kornnatter #schlange #reptilien #haustiere #tiertipps #cornsnake #animation #shorts",
     "youtube_titel": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍",

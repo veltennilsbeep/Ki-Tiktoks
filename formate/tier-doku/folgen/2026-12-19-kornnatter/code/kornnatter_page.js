@@ -116,7 +116,7 @@ export function apply(s) {
   camera.position.set(...cp); camera.fov = s.cam.fov;
   camera.near = cd < 0.6 ? 0.004 : cd < 3 ? 0.015 : cd > 12 ? 0.5 : 0.08; camera.far = cd > 12 ? 1500 : 900; camera.updateProjectionMatrix(); camera.lookAt(...s.cam.target);
   camera.updateMatrixWorld();
-  s._redX = s.redX > 0 ? project([O.mbox.position.x, FY + 0.1, O.mbox.position.z]) : null;
+  s._redX = s.redX > 0 ? project([O.mbox.position.x, FY + 0.05, O.mbox.position.z]) : null;
 }
 const FRZ0 = [2.0, -1.15], BOWLW = [O.tray.position.x + 0.1, 0, O.tray.position.z - 0.02];
 
@@ -153,7 +153,7 @@ function redX(g, p, k, r0 = 140) { if (p[2] >= 1) return; const r = r0 * easeOut
   g.save(); g.lineCap = 'round'; for (const [w, c] of [[44, INK], [26, '#ff4b4b']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(p[0] - r, p[1] - r); g.lineTo(p[0] + r, p[1] + r); g.moveTo(p[0] + r, p[1] - r); g.lineTo(p[0] - r, p[1] + r); g.stroke(); } g.restore(); }
 export function drawOverlay(g, s) {
   if (s.poll) drawPoll(g, s);
-  if (s._redX) redX(g, s._redX, s.redX, 130);
+  if (s._redX) redX(g, [s._redX[0], Math.max(s._redX[1], 820), s._redX[2]], s.redX, 110);
   if (s.title > 0) {
     const u = s.titleK ?? 1, k = 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * u);
     g.save(); g.globalAlpha = s.title; g.translate(OUT_W / 2, 380); g.scale(k, k); g.translate(-OUT_W / 2, -380);

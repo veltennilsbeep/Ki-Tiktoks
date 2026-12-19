@@ -183,21 +183,21 @@ export function buildWorld(scene) {
     const pan = paneelTex(); pan.wrapS = pan.wrapT = THREE.RepeatWrapping;
     const panM = (rx, ry) => { const t = pan.clone(); t.needsUpdate = true; t.repeat.set(rx, ry); return mat('#ffffff', { map: t }); };
     // Decke (flach) mit Firstbalken
-    add(scene, new THREE.PlaneGeometry(Rm.x1 - Rm.x0, 2 * Rm.flat + 0.02).rotateX(PI / 2), panM(5, 1.6), [0, FY + Rm.h, 0], 0, 1, { cast: false, group: 'ceil' });
+    add(scene, new THREE.PlaneGeometry(Rm.x1 - Rm.x0 + 0.24, 2 * Rm.flat + 0.06).rotateX(PI / 2), panM(5, 1.6), [0, FY + Rm.h, 0], 0, 1, { cast: false, group: 'ceil' });
     add(scene, boxB(Rm.x1 - Rm.x0 - 0.004, 0.14, 0.16), mat('#8a6040'), [0, FY + Rm.h - 0.14, 0], 0, 1, { group: 'ridge', cast: false });
     // Dachschrägen (Paneele), +z mit Aussparung für die Gaube
     const slope = (zs, x0, x1, key) => { const w = x1 - x0, th = -zs * (PI / 2 - ang); const g = new THREE.PlaneGeometry(w, slopeLen); if (zs > 0) g.rotateY(PI); g.rotateX(th);
       return add(scene, g, panM(w / 1.0, slopeLen / 1.0), [(x0 + x1) / 2, FY + (Rm.h + Rm.knee) / 2, zs * (Rm.flat + 2.0) / 2], 0, 1, { group: key, cast: false }); };
-    slope(-1, Rm.x0, Rm.x1, 'slN');
-    slope(1, Rm.x0, DORM.x0, 'slS1'); slope(1, DORM.x1, Rm.x1, 'slS2');
+    slope(-1, Rm.x0 - 0.12, Rm.x1 + 0.12, 'slN');
+    slope(1, Rm.x0 - 0.12, DORM.x0 - 0.04, 'slS1'); slope(1, DORM.x1 + 0.04, Rm.x1 + 0.12, 'slS2');
     // Sparren (sichtbare Balken auf den Schrägen)
     for (let x = -2.2; x <= 2.21; x += 1.1) for (const zs of [-1, 1]) { if (zs > 0 && x > DORM.x0 - 0.1 && x < DORM.x1 + 0.1) continue;
-      const bm = add(scene, new THREE.BoxGeometry(0.09, slopeLen, 0.09), mat('#9a6e48'), [x, FY + (Rm.h + Rm.knee) / 2 - 0.03, zs * ((Rm.flat + 2.0) / 2 - 0.03)], [0, 0, 0], 1, { group: 'spar' + x + zs, cast: false }); bm.rotation.set(-zs * (PI / 2 - ang), 0, 0); }
+      const bm = add(scene, new THREE.BoxGeometry(0.09, slopeLen, 0.09), mat('#9a6e48'), [x, FY + (Rm.h + Rm.knee) / 2 - 0.034, zs * ((Rm.flat + 2.0) / 2 - 0.045)], [0, 0, 0], 1, { group: 'spar' + x + zs, cast: false }); bm.rotation.set(-zs * (PI / 2 - ang), 0, 0); }
     // Kniestock-Wände (weiß), +z mit Lücke für die Gaube
     const kneeM = mat('#f4f0e6');
     add(scene, boxB(Rm.x1 - Rm.x0, Rm.knee + 0.01, 0.12), kneeM, [0, FY - 0.005, -2.06], 0, 1, { group: 'kneeN' });
-    add(scene, boxB(DORM.x0 - Rm.x0, Rm.knee + 0.01, 0.12), kneeM, [(Rm.x0 + DORM.x0) / 2, FY - 0.005, 2.06], 0, 1, { group: 'kneeS1' });
-    add(scene, boxB(Rm.x1 - DORM.x1, Rm.knee + 0.01, 0.12), kneeM, [(Rm.x1 + DORM.x1) / 2, FY - 0.005, 2.06], 0, 1, { group: 'kneeS2' });
+    add(scene, boxB(DORM.x0 - 0.06 - Rm.x0, Rm.knee + 0.01, 0.12), kneeM, [(Rm.x0 + DORM.x0 - 0.06) / 2, FY - 0.005, 2.06], 0, 1, { group: 'kneeS1' });
+    add(scene, boxB(Rm.x1 - DORM.x1 - 0.06, Rm.knee + 0.01, 0.12), kneeM, [(Rm.x1 + DORM.x1 + 0.06) / 2, FY - 0.005, 2.06], 0, 1, { group: 'kneeS2' });
     // Giebelwände (Tapete): Fünfeck-Form, Ost mit Türloch
     const wp = wallpaperTex(); wp.wrapS = wp.wrapT = THREE.RepeatWrapping;
     const gable = (x, holes, key, flip) => { const s = new THREE.Shape(); s.moveTo(-2.0, 0); s.lineTo(2.0, 0); s.lineTo(2.0, Rm.knee); s.lineTo(Rm.flat, Rm.h); s.lineTo(-Rm.flat, Rm.h); s.lineTo(-2.0, Rm.knee); s.closePath();
@@ -398,7 +398,7 @@ function buildTerrarium(scene, O) {
   // Rückwand-Struktur (Felsplatten) – innen, damit das Innere schön aussieht
   const sT = stoneTex('#8e8478', 5); sT.wrapS = sT.wrapT = THREE.RepeatWrapping; sT.repeat.set(2, 1.4);
   O.tRock = add(scene, new THREE.PlaneGeometry(d - 0.04, T.h - 0.04).rotateY(PI / 2), mat('#ffffff', { map: sT }), [T.x0 + 0.022, y0 + T.h / 2 + 0.01, cz], 0, 1, { group: 'tRock', cast: false });
-  O.tFront = [add(scene, boxB(0.03, 0.07, d), woodD, [T.x1 - 0.015, y0, cz], 0, 1, { group: 'tFr' }), add(scene, boxB(0.03, 0.05, d), woodD, [T.x1 - 0.015, y0 + T.h - 0.05, cz], 0, 1, { group: 'tFr2' })];
+  O.tFront = [add(scene, boxB(0.036, 0.07, d + 0.008), woodD, [T.x1 - 0.013, y0 - 0.004, cz], 0, 1, { group: 'tFr' }), add(scene, boxB(0.036, 0.05, d + 0.008), woodD, [T.x1 - 0.013, y0 + T.h - 0.046, cz], 0, 1, { group: 'tFr2' })];
   const glassM = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.1, depthWrite: false, side: THREE.DoubleSide });
   O.doors = [-1, 1].map((s, k) => { const g = group(scene, [T.x1 - 0.012 - k * 0.008, y0 + 0.07, cz + s * d / 4]); const gw = d / 2 + 0.02, gh = T.h - 0.12;
     for (const [y, h] of [[0, 0.012], [gh - 0.012, 0.012]]) add(g, boxB(0.006, h, gw), mat('#3a3a40'), [0, y, 0], 0, 1, { group: 'gl' + s, cast: false });
