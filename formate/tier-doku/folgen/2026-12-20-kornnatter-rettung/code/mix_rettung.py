@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Mix für Tier-Doku Rettungs-Reihe #2 (Kornnatter): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
+usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
+Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
+Keine ElevenLabs-SFX: Trommelwirbel/Knall/Glitzer/Klingel synthetisch (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
+import os, subprocess, sys, json
+VID, OUT = sys.argv[1], sys.argv[2]
+A = '../audio/'; S = A + 'sfx/'
+MUSIC = os.environ.get('MUSIC', '../../../Musik/Better To Wait - mono ausgeglichen (Tier-Doku).mp3'); MVOL = float(os.environ.get('MVOL', '0.9'))
+W1 = json.load(open('words.json')); W2 = json.load(open('words_cut.json'))
+K = sorted([(w[1], W2[i][1]) for i, w in enumerate(W1)] + [(w[2], W2[i][2]) for i, w in enumerate(W1)])
+def N(t):
+    if t <= K[0][0]: return t
+    if t >= K[-1][0]: return K[-1][1] + (t - K[-1][0])
+    for (a0, b0), (a1, b1) in zip(K, K[1:]):
+        if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
+DUR = round(W2[-1][2] + 0.27, 3)
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Frettchen“
+BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
+io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
+ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
+PICK = W2[io + 4][1] - 0.05; BUB = PICK + 0.3
+
+# Nils 18.12.: alle SFX auf EINEN Pegel – jede Datei wird auf dieselbe max. Momentan-Lautheit gebracht (T LUFS, Stimme liegt bei -16),
+# nur leiser (db < 0) ist erlaubt, nie lauter.
+from sfxlevel import mmax
+T = -31.0
+LV = {}
+def G(f, db=0.0):
+    if f not in LV: LV[f] = mmax(S + f)
+    return round(10 ** ((T + min(0.0, db) - LV[f]) / 20), 4)
+ev = []  # (datei, zeit_schnitt, faktor)
+# Intro: Karton ploppt mit Rauch auf, Kommentare, Trommelwirbel unter der Stimme, Knall
+ev += [('pop.mp3', 0.0, G('pop.mp3'))]
+ev += [('pop.mp3', 0.12 + k * 0.28, G('pop.mp3', -3)) for k in range(3)]
+ev += [('trommelwirbel.wav', N(W1[3][1]) - 0.05, G('trommelwirbel.wav', -2))]
+ev += [('knall.wav', BURST, G('knall.wav')), ('glitzer.wav', BURST + 0.12, G('glitzer.wav', -5))]
+ev += [('whoosh_fast.mp3', SW0 - 0.08, G('whoosh_fast.mp3', -2))]
+ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]          # rausheben, landen
+# Bauten (Roh-Zeit)
+TW = lambda i: W1[i][1]
+a, b, c = TW(38), TW(41), TW(43)
+raw = [a, a + 0.15, a + 0.43, a + 0.6, b, b + 0.2, b + 0.55, b + 0.8, c, c + 0.2, TW(56)]                   # Schlangenhaus + Schloss
+raw += [TW(76), TW(78), TW(88), TW(95)]                                                                      # Lampe, Licht an, Thermometer
+raw += [TW(108), TW(109), TW(109) + 0.2, TW(112), TW(113) + 0.3]                                              # Gefrierschrank, Brett, Schale, Tür, ins Wasser
+raw += [TW(139), TW(140), TW(142), TW(143), TW(144) + 0.2, TW(145), TW(145) + 0.24]                             # Äste, Ranken, Pflanzen
+raw += [TW(160), TW(160) + 0.37, TW(165) - 0.1]                                                             # Höhlen
+raw += [TW(180), TW(182), TW(184)]                                                                          # Häutungsbox, Moos, Deckel
+ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
+# Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button
+ev += [('klingel.wav', O0 - 0.05, G('klingel.wav', -3)), ('klingel_kurz.wav', O0 + 0.62, G('klingel_kurz.wav', -5))]
+ev += [('pop.mp3', PICK, G('pop.mp3', -3)), ('pop.mp3', BUB, G('pop.mp3')), ('pop.mp3', ow['Zwergkaninchen'], G('pop.mp3')), ('pop.mp3', ow['oder'], G('pop.mp3', -3)), ('pop.mp3', ow['Degu'], G('pop.mp3')), ('pop.mp3', ow['Schreib'], G('pop.mp3'))]
+print('SFX-Pegel (max. Momentan-Lautheit der Dateien):', {k: round(v, 1) for k, v in LV.items()}, '-> Ziel', T)
+
+inputs = ['-i', VID, '-i', A + 'voiceover_cut.wav', '-i', MUSIC]
+MST = 0.0  # Musik läuft ab Sekunde 0 (Nils 19.12.), auch unter Trommelwirbel und Knall
+F = ['[1:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-3:LRA=11,asplit=2[v][vk]',
+     f'[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{DUR - MST:.3f},volume={MVOL},afade=t=in:d=0.05,afade=t=out:st={DUR - MST - 0.3:.3f}:d=0.3,adelay={int(MST*1000)}|{int(MST*1000)},asplit=2[m][mstem]']
+bus = ['[m]']; i = 3
+for f, t, g in ev:
+    inputs += ['-i', S + f]; d = int(max(0, t) * 1000)
+    F.append(f'[{i}:a]aresample=48000,aformat=channel_layouts=stereo,volume={g},adelay={d}|{d}[s{i}]'); bus.append(f'[s{i}]'); i += 1
+F.append(''.join(bus) + f'amix=inputs={len(bus)}:normalize=0,apad,atrim=0:{DUR}[bg]')
+F.append('[vk]apad[vkp]')
+F.append('[bg][vkp]sidechaincompress=threshold=0.06:ratio=2:attack=8:release=250[duck]')
+F.append(f'[v]apad,atrim=0:{DUR}[vp]')
+F.append('[vp][duck]amix=inputs=2:normalize=0,alimiter=limit=0.89,loudnorm=I=-14:TP=-1.5[a]')
+F.append(f'[mstem]apad,atrim=0:{DUR}[ms]')
+open('mix_filter.txt', 'w').write(';'.join(F))
+cmd = ['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex_script', 'mix_filter.txt',
+       '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-t', str(DUR), '-movflags', '+faststart', OUT,
+       '-map', '[ms]', '-ar', '48000', '-t', str(DUR), 'musik_stem.wav']
+subprocess.run(cmd, check=True)
+print('ok', len(ev), 'sfx, dur', DUR)
