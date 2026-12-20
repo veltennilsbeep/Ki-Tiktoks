@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Tims Haus fängt sich: T6 Fassade 9,1k nach 12 h liegt über T4 – der Abfall stoppt bei ~15–25k pro Folge, T2 jetzt 114k. ron.films ist mit Staffel 2 zurück (Lena F1 27,9k nach 11 h), aber ab heute ist dort wieder nichts eingeplant. Tier-Doku hatte gestern einen Doppel-Frettchen-Tag (8,6k + 5,3k, beide unter der Bartagame) – der echte Test der Rettungs-Reihe ist heute die Kornnatter. Frutiger Professor startet heute Spielshow, Teil 3 liegt fertig für morgen.",
+ "kanaele": [
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T2 114.385 · T3 28.434 · T4 19.924 · T5 Sofa 16.817 (18 h) · T6 Fassade 9.082 (12 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T5 42 / T6 14 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T1 1.414 · Abos 100 → 114",
+     "wiedergabe": "T1 Ø 16 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Der Abfall stoppt: T6 liegt nach 12 h über T4 (7,6k). Die Serie pendelt sich bei 15–25k pro Folge ein – stabil, kein Grund für Umbau.",
+   "aenderung": "Heute 13:00 T7 Dach. Danach ist nichts eingeplant – nächste Folge (RASEN oder HAUSTÜR) muss aus dem Chat kommen, sonst reißt der Takt."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Frettchen klassisch 8.593 (21 h) · Frettchen-Rettung 5.330 (13 h) · Bartagame 30.531 · Rennmaus 34.343 · Axolotl 54.523",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "31 / 23 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Rennmaus 2.217 · Ratte 2.493 · Abos 1.020 → 1.040",
+     "wiedergabe": "Rennmaus Ø 26 s (47 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Zweimal Frettchen an einem Tag hat sich gegenseitig ausgebremst (klassisch nur halb so stark wie die Bartagame). Über die Rettungs-Reihe sagt das noch nichts.",
+   "aenderung": "Heute 10:00 Kornnatter-Rettung = erster sauberer Test. Morgen Folge 3 Kanarienvogel; neues Telefon-Paar Wellensittich vs. Schildkröte – absegnen oder tauschen. Nie wieder dasselbe Tier zweimal am Tag."
+  },
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Lena F1 27.876 (11 h) · F15 106.673 · F16 50.224",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Lena F1 40 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 13 49.258 · Tag 14 51.503 · Abos 7.980 → 8.030",
+     "wiedergabe": "Ø 27–32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Staffel 2 startet gut – Lena F1 liegt nach 11 h über den letzten Daniel-Folgen. Abos wachsen wieder (+50).",
+   "aenderung": "In Metricool ist 20.–22.12. nichts eingeplant. F2 (HAARE oder ZIMMER) muss schnell raus, sonst verpufft der Start wie nach dem 17.12."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Hallenbad T1 404 · T2 1.560 · Gondel T1 1.711",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Hallenbad T1 192.675 · T2 9.452 · Gondel T1 65.186 · Abos 2.160 → 2.180",
+     "wiedergabe": "Ø 28–33 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "YouTube trägt: Hallenbad T1 193k. Folgeteile fallen aber auf ~5–20 % von Teil 1. Heute startet Spielshow – Leitwert ist YouTube.",
+   "aenderung": "Heute Spielshow Gondel T1 10:00 + T2 18:00. Teil 3 liegt fertig – für 21.12. 10:00 einplanen, sonst ist der Kanal morgen leer."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Abos 46",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ]
+}

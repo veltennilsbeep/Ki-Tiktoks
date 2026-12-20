@@ -132,6 +132,10 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 | 17.12. | Hallenbad T1 / T2 Finale | TikTok | 400 / 1.549 | – | – | Stand 19.12. – beide kaum noch gewachsen |
 | 19.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 2.110 → **2.160 (+50)** |
 | 19.12. | – | TikTok + YouTube | **kein Post** | – | – | Achterbahn weiter nicht freigegeben – vierter leerer Tag (13., 16., 18., 19.12.) |
+| 17.12. | **Hallenbad T1 / T2 Finale** | YouTube | **192.675** / 9.452 | Ø 32 / 28 s | – | erste YouTube-Werte: T1 drittbestes Video des Kanals (nach Schulbus 455k, Arztpraxis 231k) |
+| 14.–15.12. | Gondel T1 / T2 / T3 | YouTube | 65.186 / 14.226 / 3.845 | Ø 33 / 27 / 26 s | – | Stand 20.12. |
+| 19.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 2.160 → **2.180** (+20) |
+| 20.12. | Spielshow Gondel T1 10:00 / T2 18:00 | TikTok + YouTube | eingeplant | – | – | neues Format Spielshow auf dem Kanal (siehe formate/spielshow/LERNLOG.md); 21.12. leer |
 
 ## Erkenntnisse
 - 19.12. (Analyse): Zahlen stehen still (Hallenbad T1 400, T2 1.549), YouTube +50 Abos (2.160), der Rückenwind von gestern verpufft ohne neue Videos. **Heute und morgen nichts eingeplant**, Achterbahn wartet seit 16.12. Das Format hat auf YouTube echte Reichweite (Schulbus 435k, Arztpraxis 226k), verliert sie aber durch die Lücken. Klarer Vorschlag an Nils: Achterbahn als EIN Video (~80 s mit Auflösung) freigeben – oder sagen, dass der Kanal pausiert, dann hört das tägliche Nachfragen auf.

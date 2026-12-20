@@ -1,5 +1,12 @@
 # Spielshow – Lernlog
 
+## Zahlen (Kanal Frutiger Professor, Brand 8578997)
+| Datum | Folge | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
+|---|---|---|---|---|---|---|
+| 20.12. | Gondel T1 (54,8 s, 10:00) / T2 (46,1 s, 18:00) | TikTok + YouTube | eingeplant (Metricool 476424329 / 476424349) | – | – | erste Folgen des Formats; Teil 3 liegt fertig, 21.12. ist noch leer |
+
+- 20.12. (Analyse): Messlatte für den Start: Notfall-Alarm-Teil-1 auf YouTube (Hallenbad 193k, Gondel 65k, Ø 32–33 s) und TikTok (400–1.700). TikTok ist auf dem Kanal seit Wochen tot – Leitwert ist YouTube. Teil 3 (fertig) sollte am 21.12. laufen, damit der Kanal nicht wieder Lücken hat.
+
 ## 17.12. – Staffel 1, Spiel 1 „Die Gondel“, Teil 1
 
 **v1 (54 s)**: Hände + Wächter vorn, dann Gong, Durchsage, Mira, Ansturm, Absturz, Rocco, Gondel 2, Ruth, A/B-Karte.

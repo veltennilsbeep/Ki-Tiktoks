@@ -1,0 +1,396 @@
+{
+ "datum": "2026-12-20",
+ "stand": "06:10 – Analyse",
+ "zusammenfassung": "Tims Haus fängt sich: T6 Fassade 9,1k nach 12 h liegt über T4 – der Abfall stoppt bei ~15–25k pro Folge, T2 jetzt 114k. ron.films ist mit Staffel 2 zurück (Lena F1 27,9k nach 11 h), aber ab heute ist dort wieder nichts eingeplant. Tier-Doku hatte gestern einen Doppel-Frettchen-Tag (8,6k + 5,3k, beide unter der Bartagame) – der echte Test der Rettungs-Reihe ist heute die Kornnatter. Frutiger Professor startet heute Spielshow, Teil 3 liegt fertig für morgen.",
+ "kanaele": [
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T2 114.385 · T3 28.434 · T4 19.924 · T5 Sofa 16.817 (18 h) · T6 Fassade 9.082 (12 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T5 42 / T6 14 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T1 1.414 · Abos 100 → 114",
+     "wiedergabe": "T1 Ø 16 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Der Abfall stoppt: T6 liegt nach 12 h über T4 (7,6k). Die Serie pendelt sich bei 15–25k pro Folge ein – stabil, kein Grund für Umbau.",
+   "aenderung": "Heute 13:00 T7 Dach. Danach ist nichts eingeplant – nächste Folge (RASEN oder HAUSTÜR) muss aus dem Chat kommen, sonst reißt der Takt."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Frettchen klassisch 8.593 (21 h) · Frettchen-Rettung 5.330 (13 h) · Bartagame 30.531 · Rennmaus 34.343 · Axolotl 54.523",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "31 / 23 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Rennmaus 2.217 · Ratte 2.493 · Abos 1.020 → 1.040",
+     "wiedergabe": "Rennmaus Ø 26 s (47 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Zweimal Frettchen an einem Tag hat sich gegenseitig ausgebremst (klassisch nur halb so stark wie die Bartagame). Über die Rettungs-Reihe sagt das noch nichts.",
+   "aenderung": "Heute 10:00 Kornnatter-Rettung = erster sauberer Test. Morgen Folge 3 Kanarienvogel; neues Telefon-Paar Wellensittich vs. Schildkröte – absegnen oder tauschen. Nie wieder dasselbe Tier zweimal am Tag."
+  },
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis sie kommt",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Lena F1 27.876 (11 h) · F15 106.673 · F16 50.224",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Lena F1 40 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 13 49.258 · Tag 14 51.503 · Abos 7.980 → 8.030",
+     "wiedergabe": "Ø 27–32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Staffel 2 startet gut – Lena F1 liegt nach 11 h über den letzten Daniel-Folgen. Abos wachsen wieder (+50).",
+   "aenderung": "In Metricool ist 20.–22.12. nichts eingeplant. F2 (HAARE oder ZIMMER) muss schnell raus, sonst verpufft der Start wie nach dem 17.12."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Hallenbad T1 404 · T2 1.560 · Gondel T1 1.711",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Hallenbad T1 192.675 · T2 9.452 · Gondel T1 65.186 · Abos 2.160 → 2.180",
+     "wiedergabe": "Ø 28–33 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "YouTube trägt: Hallenbad T1 193k. Folgeteile fallen aber auf ~5–20 % von Teil 1. Heute startet Spielshow – Leitwert ist YouTube.",
+   "aenderung": "Heute Spielshow Gondel T1 10:00 + T2 18:00. Teil 3 liegt fertig – für 21.12. 10:00 einplanen, sonst ist der Kanal morgen leer."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "Abos 46",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil1",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 1: Die Pfeife",
+   "dauer": "56,8 s",
+   "was_neu": [
+    "Neue Geschichte nach deinem freigegebenen Skript: du bist der letzte Gast im Stadtbad, ein falscher Bademeister stürmt mit Pfiff auf dich zu (Hook in Sekunde 0), Duschgang mit Team-Tafel (echter Herr Kaya), dein Video zeigt die Diebe mit dem Tresor, Flucht auf den 3-m-Turm, die „Badleiterin“ stürmt rein, Regel 4: Spring!",
+    "Komplett neue Welt: Halle mit Sportbecken (Bahnleinen, Startblöcke) und Tauchbecken, Sprungturm 1/3/5 m mit Leiter, Unterwasserfenster, Duschgang mit Dampf, Glasfront zur Eingangshalle mit Kasse und Drehkreuzen, verschneite Stadt draußen rundherum",
+    "Handy in wasserdichter Hülle am Band um den Hals (bleibt die ganze Zeit am Körper, auch in Teil 2 unter Wasser)",
+    "Video im Handy wird live gerendert (Selfie am Beckenrand, hinten tragen zwei Männer den Tresor raus, Zoom aufs rote Shirt)",
+    "Ben hat eine neue Stimme (ähnlich, gleicher Stil): die alte ElevenLabs-Stimme wurde vom Besitzer deaktiviert"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Ben greift oben an der Leiter das Geländer, Abbremsen an der Leiter)",
+    "Kontaktblatt geprüft und korrigiert: eine Außenwand stand mitten im Duschgang (entfernt), Bademeister-Szene im Duschgang neu gefilmt, Schriftzug BADEAUFSICHT war abgeschnitten",
+    "Stimme −16,3 / Musik −29,0 LUFS → 12,7 dB Abstand; Ende 0,3 s nach dem letzten Wort",
+    "84,7 MB (crf 17, weil crf 15 107 MB hatte), 56,8 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~75 s (57 s), weil die Stimmen knapper sprechen"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "upload": {
+    "text": "Der Bademeister will dein Handy… aber er ist nicht der Bademeister 😳 Wem vertraust du? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Der falsche Bademeister will dein Handy (Teil 1) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil1.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T10:00 Europe/Berlin",
+   "metricool_id": 471516160
+  },
+  {
+   "id": "2026-12-17-notfall-alarm-hallenbad-teil2",
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Das Hallenbad – Teil 2: Das Fenster (Finale)",
+   "dauer": "43,3 s",
+   "was_neu": [
+    "Finale nach deinem freigegebenen Skript (Voting B angenommen): die Badleiterin greift nach dir auf dem 3-m-Brett, du springst, unter Wasser klopft der echte Herr Kaya ans Unterwasserfenster, Regel 5 mit dem Code, der falsche Bademeister springt hinterher, Tastenfeld 1-9-5-2, Technikraum, Notverriegelung, Rollgitter fährt runter, Polizei, Rückblende, Auflösung",
+    "Neu gebaut: Unterwasser-Look (blauer Nebel, Blasen, Handy-Hülle schwebt vor der Brust, Wasseroberfläche von unten), Technikraum unter dem Beckenumgang mit Treppe, Pumpen, Filter, Chlorkanistern, 3 Monitoren mit Live-Bild, Warnleuchte und rotem Knopf; Polizeiauto mit Blaulicht vor dem Eingang",
+    "Live-Bild auf dem Monitor: man sieht im Technikraum, wie das Rollgitter die beiden Diebe mit dem Tresor einsperrt; Rückblende in Sepia: Kaya tippt mit gefesselten Händen, auf dem Monitor Ben im Duschgang",
+    "Herr Kaya als neue Figur (grauer Bart, Namensschild, Kabelbinder), zwei Polizisten",
+    "Ben mit der neuen Stimme (alte wurde vom Besitzer deaktiviert)"
+   ],
+   "pruefung": [
+    "Kontrollgang Bewegung + Kollision 2× sauber (übrig nur gewollt: Sprung/Eintauchen und Kopfsprung des Bademeisters sind schnell, Wasserspritzer)",
+    "Kontaktblätter 3× geprüft und korrigiert (Kamera zu nah an der Badleiterin, Kaya hinterm Glas nicht mittig, Blasen im Technikraum, Rollgitter-Konturen, Kamera lief durch die Stahltür, Diebe am Bildrand)",
+    "Stimme −16,5 / Musik −29,4 LUFS → 12,9 dB Abstand; Unterwasser-Geräusche dumpf, die Stimme nie; Ende 0,3 s nach dem letzten Wort",
+    "92,0 MB (crf 15), 43,3 s, 1080×1920 bt709, AAC 320k; 0 Schwarzbilder; Kontaktblatt aus dem fertigen Video geprüft",
+    "Ehrlich: kürzer als die geplanten ~60 s (43 s)"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "upload": {
+    "text": "Wer hat die ganze Zeit geschrieben? 😳 Hättest du der Nachricht vertraut? 👇 #notfallalarm #story #hallenbad #schwimmbad #plottwist",
+    "youtube_titel": "Die Nachrichten kamen vom echten Bademeister (Teil 2) #shorts",
+    "tiktok_titel": "Das Hallenbad – Teil 2 (Finale)"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-notfall-alarm-hallenbad-teil2.mp4",
+   "skript": "skripte/2026-12-15-hallenbad.md",
+   "geplant_fuer": "2026-12-17T18:00 Europe/Berlin",
+   "metricool_id": 471516294
+  },
+  {
+   "id": "2026-12-17-tier-doku-bartagame",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-17-bartagame",
+   "titel": "Deine Bartagame braucht KEINEN Salat",
+   "dauer": "59 s",
+   "was_neu": [
+    "Tier aus der Rennmaus-Abfrage (Bartagame stand schon dreimal zur Wahl). Hook-Irrtum diesmal beim Futter: „Deine Bartagame braucht KEINEN Salat“ – Eisbergsalat ist fast nur Wasser. Titel ploppt erst beim „Aber“ (~1,4 s), Einzug in ~1,4 s (Transportbox auf dem Couchtisch)",
+    "Das Problem bekommt eine eigene, sichtbare Lösung: Salatschale verschwindet, auf dem Tisch wächst eine Kräuterbox (Bretter, Erde, Löwenzahn, Klee, Wegerich) – die Kräuter kommen am Ende in die Futterstelle zurück",
+    "Komplett neue Welt: Backstein-Loft in einem alten Speicher am Kanal (Speicherstadt-Stil) – Backstein, Stahlträger, Gusseisen-Säule, Stahlsprossenfenster; draußen Kanal mit Kaimauern, Speicher mit Kupferdächern und Windenerkern, Bogenbrücken, Boote, Kräne und Türme am Horizont",
+    "Licht erzählt mit: Außen-Totale über den Winter-Kanal bei „Im Kalten“, dann kaltes graublaues Terrarium mit träger Agame – bis Wärme- und UV-Lampe angehen (warmer Lichtkegel, Lichtfleck auf dem Sonnenstein)",
+    "6 Bauten im Holz-Terrarium 150 × 80: Unterschrank + Holzwände + Glasschiebetüren, Sonnenplatz, Sand-Lehm 10 cm + Wüstenhöhle aus gestapelten Steinen (Agame schaut raus), Felswand mit Stufen + dickem Ast (sie klettert hoch), Futterstelle mit Heimchen in glatter Schale + Kräuter-Teller",
+    "Neues Bartagamen-Modell (Schuppen, Stachelsaum, Bart, Zunge, gespreizte Beine mit Zehen und Krallen, Kopfnicken, flache Sonnen-Pose) + Heimchen",
+    "Abfrage als 3D-Bühne: Kornnatter (neu modelliert, liegt eingerollt, richtet sich bei ihrem Namen auf, züngelt) vs. Frettchen (aus dem Karton)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s + Einzelbilder): Hochkant-Ausschnitt war überall zu eng (Kräuterbox, Maßband, Terrarium-Totale nur halb im Bild) → Kameras 1,3–1,6 m weg; Agame-Beine sahen aus wie Holzpflöcke → neue Beine mit Ellbogen, Hand und Zehen; Höcker auf dem Rücken → flache Zeichnung; Sperrholz-Maserung zu grob → feiner; Außen-Totale stand vor einer Hauswand → Blick über den Kanal; Brückenbogen war eine Kuppel → flacher Bogen; Ast-Zweig steckte im Kopf → entfernt; Kornnatter zu klein, Kopf weg → größer, Kopf zur Kamera",
+    "Durchgang 2: Transportbox-Tür verdeckte den Hook → Box beim Schnitt weg, Agame mittig vor der Salatschale; Agame lief beim Einzug aus dem Bild → Kamera mitgenommen; Pflanze verdeckte die Klebeband-Markierung → entfernt; Sand an der Glasfront hinter der Holzblende unsichtbar → Füllen von innen oben gefilmt; zwei Einstellungen unter 0,7 s (Außen-Totale) → zusammengelegt",
+    "Durchgang 3 (am fertigen 2×-Render, volle Größe): Salatblatt sah wie eine grüne Pfütze aus → gewelltes Blatt mit Adern, Tropfen fallen vom Rand, Agame schnuppert daran (neu gerendert); Agame stand bei „Das ist die Kräuterbox“ unsichtbar hinter der Kiste → stützt sich jetzt auf den Rand; Kopf ragte am Höhlen-Bau ins Bild → versetzt (beides neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Gittertür, laufende Beine); Musik 14,4 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 56 MB"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-17-tier-doku-bartagame.mp4",
+   "skript": "skripte/2026-12-17-bartagame.md",
+   "abfrage": "Kornnatter vs. Frettchen",
+   "upload": {
+    "text": "Deine Bartagame braucht KEINEN Salat 🦎 Eisbergsalat ist fast nur Wasser – wir bauen Kräuterbox, Terrarium 150×80, Sonnenplatz mit 45 °C, Wüstenhöhle, Kletterwand & Futterstelle. Welches Tier als nächstes: Kornnatter oder Frettchen? #tierarchitekt #bartagame #reptilien #terrarium #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
+    "tiktok_titel": "Deine Bartagame braucht KEINEN Salat 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-17-tier-doku-bartagame.mp4"
+   },
+   "geplant_fuer": "2026-12-18T10:00 Europe/Warsaw",
+   "metricool_id": 473198183
+  },
+  {
+   "id": "2026-12-18-tier-doku-frettchen",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-18-frettchen",
+   "titel": "Dein Frettchen ist KEIN Nagetier",
+   "dauer": "58 s",
+   "was_neu": [
+    "Tier aus der Bartagame-Abfrage (Kornnatter vs. Frettchen) – erstes Raubtier/Fell-Säuger mit Spieltrieb seit dem Chinchilla. Neuer Hook-Irrtum: „Dein Frettchen ist KEIN Nagetier“ (frisst Fleisch, Körner machen krank) – kein „NIEMALS allein“, kein „KEINEN Käfig“. Titel ploppt erst beim „Aber“ (~1,5 s), Einzug in ~1,5 s",
+    "Erstes Video, in dem ein ganzes Zimmer umgebaut wird statt eines Geheges: Käfig klappt weg, Teppich rollt sich ein, Fliesen fahren streifenweise ein, Türgitter wächst Stab für Stab, Netze vor die Fenster",
+    "Komplett neue Welt: Friesenhaus mit Reetdach an der Dorfstraße eines Nordsee-Dorfs – innen Delfter Kacheln, Holzbalken, weiße Sprossenfenster mit blau-weißen Gardinen; draußen Kopfsteinpflaster, Reetdach-Häuser mit Gauben, Vorgarten mit Rosen, Deich mit Leuchtturm, Windmühle und Kirche (Außen-Totale bei „eigenes Zimmer“)",
+    "6 Bauten mit sichtbarem Aufbau: Fleischbar (Brett, 2 Näpfe, Fleisch fällt hinein, Wasser), Frettchenzimmer, Tunnelbahn (gerade Rohre, Kurven, Ausgang ganz oben – Frettchen schaut oben raus), Buddelkiste (Erde + 16 bunte Bälle, Erde fliegt beim Graben), Schlafecke (2 Hängematten übereinander + Schlafhaus mit Decken), Spielturm bis unter die Decke",
+    "Mehr Charakter-Momente: Frettchen gähnt und zeigt die Fangzähne („Raubtier“), Kriegstanz beim Toben, Kopf im Gummistiefel („kriechen in jedes Loch“), schläft eingerollt in der Hängematte, zweites Frettchen (Champagner) zieht ein – beide tanzen",
+    "Neues Frettchen-Modell (Iltisfarben mit Maske + Champagner), biegsamer Körper (Buckel beim Galopp, Einrollen, Gähnen mit Zähnen)",
+    "Abfrage als 3D-Bühne: Kornnatter (richtet sich auf) vs. Kanarienvogel (neu modelliert, auf der Sitzstange, flattert bei seinem Namen)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s): Frettchen-Kopf sah wie ein Hamster aus → schmaler, längere Schnauze, Maske als Band über den Augen, kleinere Ohren, Zähne nur beim Gähnen; Körper wirkte wie eine Raupe (Segmentkanten) → lange, überlappende Segmente, feineres Fell; Startkamera stand in der Kommode → neu; untere Rohrkurve falsch gedreht (Stummel nach oben) → korrigiert; Teppichrolle stand senkrecht → liegt jetzt; Netze vor den Fenstern unsichtbar → dunkler, gröber",
+    "Durchgang 2 (ganzes Video 540×960, 2 Bilder/s): Bauschritte fielen zwischen zwei Schnitte und waren nicht im Bild (Gitter vor der Tür, Brett, Futterstelle) → Schnittplanung nimmt jetzt immer die Einstellung des Bauschritts; Hängematten waren nach hinten offen → hängen jetzt richtig durch; Kopf beim Schlafen verdeckt → Frettchen liegt mit dem Kinn auf dem Rand; Käfig-Streu flackerte (gleich hoch wie die Wanne) → angehoben; Spielturm nur als Nahaufnahme → Totale des ganzen Regals; Glocke stand im Abspann vor dem Gesicht → umgehängt; zwei Einstellungen unter 0,7 s (zweites Frettchen) → zusammengelegt",
+    "Durchgang 3 (am fertigen 2×-Render, volle Größe): Delfter Kacheln pixelig → Textur 4× feiner, neu gerendert; Einzug: Frettchen lief in die Kamera → kürzerer Weg, Kamera weiter weg; Futterbrett verschwand im Dielenboden → weiß gestrichenes Brett mit blauer Kante; Tunnel-Ausstieg nur in der Totalen → Nahaufnahme, wie es oben rausschaut; Buddelkiste: Ball vor dem Gesicht, Frettchen von hinten → dreht sich zur Kamera, Bälle mit Abstand, Erde fliegt nach hinten weg; Schlafecke-Kamera zu flach → neu (jeweils neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge (cutcheck), Flacker-Treffer nur bei echter Bewegung (Kamerafahrt über den Teppich, laufende Beine); Musik 14,6 dB unter der Stimme (musikpegel.py), nur Plopp-SFX bei Bauten, Stimme ungefiltert; Ende 0,27 s nach „Bewohner!“; 1080×1920, 2× Supersampling + SMAA, CRF 14, bt709, 78 MB"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-18-tier-doku-frettchen.mp4",
+   "skript": "skripte/2026-12-18-frettchen.md",
+   "abfrage": "Kornnatter vs. Kanarienvogel",
+   "upload": {
+    "text": "Dein Frettchen ist KEIN Nagetier 🦦 Es ist ein kleines Raubtier – wir bauen Fleischbar, ein ganzes Frettchenzimmer, Tunnelbahn, Buddelkiste, Hängematten-Schlafecke & einen Spielturm bis unter die Decke. Welches Tier als nächstes: Kornnatter oder Kanarienvogel? #tierarchitekt #frettchen #haustiere #tiertipps #ferret #animation #shorts",
+    "youtube_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
+    "tiktok_titel": "Dein Frettchen ist KEIN Nagetier 🦦",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-18-tier-doku-frettchen.mp4"
+   },
+   "geplant_fuer": "2026-12-19 10:00 (TikTok + YouTube, Metricool 474823040)"
+  },
+  {
+   "id": "2026-12-18-tier-doku-frettchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-18-frettchen-rettung",
+   "titel": "Das gerettete Tier ist ein Frettchen (Rettungs-Reihe Folge 1)",
+   "dauer": "63,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-19 18:00 (Metricool 475792212)",
+   "hinweis": "Im Chat mit Nils fertiggestellt und auf seinen Wunsch eingeplant.",
+   "abfrage": "Kornnatter vs. Kanarienvogel",
+   "was_neu": [
+    "Erste Folge der Rettungs-Reihe: Lootbox-Intro, festes Tierheim, rotes Telefon",
+    "Ruhigere Stimme, Musik ab Sekunde 0, alle SFX auf einem Pegel"
+   ],
+   "pruefung": [
+    "1914 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,8 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-18-tier-doku-frettchen-rettung.mp4"
+   },
+   "vorschau": "vorschau/2026-12-18-tier-doku-frettchen-rettung.mp4"
+  },
+  {
+   "id": "2026-12-19-tier-doku-kornnatter",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-19-kornnatter",
+   "titel": "Deine Kornnatter braucht KEINE lebenden Mäuse",
+   "dauer": "64 s",
+   "slot": "10:00",
+   "status": "gestoppt",
+   "hinweis": "Nils 19.12. (Chat): NICHT einplanen – die Kornnatter wird im Rettungs-Format neu gebaut (Folge 2 der Rettungs-Reihe, Slot 20.12. 10:00, Chat-Version ersetzt diese).",
+   "vorschau": "vorschau/2026-12-19-tier-doku-kornnatter.mp4",
+   "skript": "skripte/2026-12-19-kornnatter.md",
+   "abfrage": "Kanarienvogel vs. Zwergkaninchen",
+   "was_neu": [
+    "Erstes Video mit einer Schlange als Haupttier: neues, biegsames Kornnatter-Modell (schlängelt auf einer echten Spur, rollt sich ein, richtet sich auf, klettert den Ast hoch, wühlt in der Erde, züngelt, trübe Augen vor der Häutung, abgestreifte Haut) – wiederverwendbar für die Rettungs-Folge (code/snake.js)",
+    "Mehr Handlung: lebende Maus richtet sich auf (rotes X), Gefrierschrank geht auf mit Frostnebel, Frostmaus taut im dampfenden Wasser auf, Pinzette reicht sie, Schlange schnappt zu; quetscht sich unter der Tür durch; Terrarium erst kalt-blau, bis die Wärmelampe angeht",
+    "Neue Welt: Dachzimmer einer Stadtvilla im Advent (Dachschrägen, Gaube mit Adventsstern + Lichterkette, Weihnachtsbaum, Winterabend-Außen-Totale) – passt zum Posting kurz vor Weihnachten",
+    "7 Bauten mit sichtbarem Aufbau, Abfrage Kanarienvogel vs. Zwergkaninchen (Kaninchen neu modelliert)",
+    "Maximale Qualität: 2× Supersampling + 4× MSAA + SMAA, CRF 12 veryslow"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter, ganzes Video 540×960): Schlangenmuster lag auf dem Bauch → UV gedreht; Kopf wirkte wie ein Klumpen → neu geformt (breiter Kiefer, Speerspitzen-Zeichnung, sichtbare Pupillen); Gefrierschrank war massiv → hohl mit Schubladen; Stehlampe stand vor dem Futterbrett → versetzt; Kameras bei Futterstation, Türspalt, Höhlen, Häutung, Kletterwald neu",
+    "Durchgang 2 (jedes 15. Bild): Kamera der Futterstation im Sofa → neu; Außen-Totale stand in einem Nachbarhaus → neu; Geister-Baumkronen mit Umriss → entfernt; „Badebecken“-Totale fiel weg → Schlüsselwort umgelegt; Erde pixelig → 2048er-Textur",
+    "Durchgang 3 (am fertigen Hochqualitäts-Render, volle Größe): Maus-Szene verdeckt → Kamera unter den Deckel; Lichtspalt zwischen Schräge und Giebelwand → Schrägen verlängert; Zickzack an Sparren und Kniestock (Flächen übereinander) → getrennt; Front-Leiste des Terrariums flackerte → nach vorne gesetzt; Unterschrank/Holzwände nicht im Bild → Schnitte neu; Schlange kam nie an der Tür an → schneller; Abspann frontal auf die Schlange in der Wasserschale (jeweils neu gerendert)",
+    "Technik: 0 Schwarzbilder, 0 Kamerasprünge, Musik 14,2 dB unter der Stimme, nur Plopp-SFX bei Bauten, Ende 0,27 s nach „Bewohner“; 1080×1920, bt709, 69 MB"
+   ],
+   "upload": {
+    "text": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍 Frostfutter statt Lebendfutter – wir bauen Futterstation, ausbruchsicheres Schlangenhaus, Wärmegefälle, Verstecke, Kletterwald, Häutungsbox & Badebecken. Welches Tier als nächstes: Kanarienvogel oder Zwergkaninchen? #tierarchitekt #kornnatter #schlange #reptilien #haustiere #tiertipps #cornsnake #animation #shorts",
+    "youtube_titel": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍",
+    "tiktok_titel": "Deine Kornnatter braucht KEINE lebenden Mäuse 🐍",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter.mp4"
+   }
+  },
+  {
+   "id": "2026-12-20-tier-doku-kornnatter-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-20-kornnatter-rettung",
+   "titel": "Das gerettete Tier ist eine Kornnatter (Rettungs-Reihe Folge 2)",
+   "dauer": "65,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-20 10:00 (TikTok + YouTube, Metricool 476008485)",
+   "hinweis": "Von Nils an den Studio-Chat übergeben (19.12. nachmittags): nachgebessert, in Höchstqualität neu gerendert und im geplanten Post (gleiche Texte, 20.12. 10:00) ausgetauscht.",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Schlangenhaus im Tierheim weit weg von den Rennmäusen",
+    "Frettchen schnüffelt am Terrarium → Schloss",
+    "Wärmelampe wie bei der Bartagame, Frostfutter aus dem Gefrierschrank"
+   ],
+   "pruefung": [
+    "1964 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,9 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort",
+    "Übernahme-Durchgang 1 (ganzes Video, 1 Bild/s): Leiste vorne am Terrarium flackerte (Flächen übereinander) → nach vorne gesetzt; Steinwand und Kork in Nahaufnahmen pixelig → 4× feinere Texturen",
+    "Durchgang 2 (am Hochqualitäts-Render): „Erst taut es …“ zeigte nur die zugeklappte Gefrierschranktür → Kamera von oben auf Gefrierschrank, Brett und Maus im Wasser; „Das ist der Kletterwald“ ohne Schlange (hinter einem Ast) → Kamera von der anderen Seite, Schlange klettert sichtbar (jeweils neu gerendert)",
+    "Durchgang 3 (volle Größe, Abschnitte): 0 Schwarzbilder, Musik 14,9 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort; 2× Supersampling + 4× MSAA + SMAA, Schatten 4096, PNG-Einzelbilder, CRF 12 veryslow, 1080×1920 bt709, 95 MB"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter-rettung.mp4"
+   },
+   "vorschau": "vorschau/2026-12-20-tier-doku-kornnatter-rettung.mp4"
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil1",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 1",
+   "dauer": "54,8 s",
+   "was_neu": [
+    "Neues Format Spielshow, Staffel 1 Spiel 1: Gondel über dem Abgrund, MAX 4, eine durchgehende Ich-Einstellung",
+    "Rocco tritt einen Spieler in den Abgrund und zieht Mira in Gondel 2, Oma Ruth ruft von hinten",
+    "Musik „Day“, Stimmen aus der Richtung der Figur, Abstimmung mit Klick-Pop"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität (2× Supersampling, PNG, MSAA+SMAA, veryslow crf 12), 0 Schwarzbilder, Übergänge geprüft",
+    "Musik 12,4 dB unter der Stimme"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil1.mp4",
+   "upload": {
+    "text": "Jede Gondel trägt nur 4… aber 12 quetschen sich rein 😳 Würdest du mit Mira gehen oder auf Oma Ruth warten? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Die Gondel trägt nur 4 – aber 12 steigen ein (Teil 1) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil1.mp4",
+   "geplant_fuer": "2026-12-20T10:00 Europe/Berlin",
+   "metricool_id": 476424329
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil2",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Übergewicht",
+   "dauer": "46,1 s",
+   "was_neu": [
+    "Hook: Sprung in die abfahrende Gondel, Julian hängt über dem Abgrund",
+    "Übergewicht: Rocco stößt Timo raus, Timo hängt an der Kante",
+    "Frage: Timo hochziehen oder loslassen?"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität, 0 Schwarzbilder",
+    "Wind-Schleife entfernt, Wusch nur 2× und 8 dB leiser, Musik „Day“ 14 dB unter der Stimme"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil2.mp4",
+   "upload": {
+    "text": "Fünf Leute, Platz für vier… und Rocco entscheidet, wer fliegt 😳 Würdest du Timo hochziehen oder loslassen? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Einer muss raus – sonst stürzen alle ab (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil2.mp4",
+   "geplant_fuer": "2026-12-20T18:00 Europe/Berlin",
+   "metricool_id": 476424349
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Finale) für 20.12.",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. – auch als EIN Video (~80 s) möglich.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ]
+}

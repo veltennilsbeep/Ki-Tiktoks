@@ -57,8 +57,14 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 16.12. | Tims Haus T1 | TikTok / YouTube | 3.743 / 1.414 | – | – | Stand 19.12. |
 | 19.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 91 → **100** |
 | 19.12. | Tims Haus T5 Sofa 13:00 · T6 Fassade 19:00 · 20.12. T7 Dach 13:00 | TikTok + YouTube | eingeplant | – | – | aus dem Chat |
+| 19.12. | Tims Haus T5 Sofa (45 s, 12:02) | TikTok | 16.817 | – | – | 746 Likes, 42 Komm. nach ~18 h |
+| 19.12. | Tims Haus T6 Fassade (62 s, 18:04) | TikTok | 9.082 | – | – | 520 Likes, 14 Komm. nach ~12 h – **mehr als T4 (7,6k) zur gleichen Zeit** |
+| 16.–18.12. | Tims Haus T1 / T2 / T3 / T4 | TikTok | 5.250 / **114.385** / 28.434 / 19.924 | – | – | Stand 20.12. |
+| 19.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 100 → **114** (+14) |
+| 20.12. | Tims Haus T7 Dach | TikTok + YouTube | eingeplant 13:00 | – | – | danach nichts eingeplant |
 
 ## Erkenntnisse
+- 20.12. (Analyse): **Der Abfall bei Tims Haus stoppt:** T5 Sofa 16,8k nach ~18 h, T6 Fassade 9,1k nach ~12 h – T6 liegt über T4 (7,6k) zur gleichen Zeit. T2 jetzt 114k. Die Serie hat sich bei ~15–25k pro Folge eingependelt (wie 14 Tage F11–F14). Nach T7 Dach (heute 13:00) ist nichts eingeplant – nächste Folge (RASEN oder HAUSTÜR) muss aus dem Chat kommen, sonst reißt der Takt.
 - 19.12. (Analyse): **Tims Haus T2 jetzt 85,6k** (bestes Ronblox-Video mit Abstand), T3 23k, T4 7,6k nach 12 h – jede Folge holt ca. ein Drittel der vorigen, wie bei 14 Tage am Anfang. Folgen T5–T7 sind aus dem Chat eingeplant. Lehre von 14 Tage: wenn der Abfall anhält, das Intro variieren (dort brachte das 2,5×). YouTube erreicht 100 Abos.
 - 18.12. (Analyse): **Tims Haus zündet:** T2 (Vorgarten, „Ihr habt entschieden“) 24,4k nach ~18 h, T3 6,2k nach ~9 h, T1 auf 1,6k nachgezogen – nach Wochen bei ~300 der erste echte Treffer auf Ronblox, und zwar mit dem 14-Tage-Prinzip (Countdown + Kommentar-Abstimmung). Weiter im Chat, keine Routine-Produktion; für heute ist in Metricool nichts eingeplant.
 - 17.12. (Analyse): Ronblox zeigt jetzt „Tims Haus“ (aus dem Chat, Skill tims-haus-14-tage). T1 266 Views nach ~11 h – gleiches Niveau wie die Roblox-Storys (260–320). Noch kein Signal; T2 läuft heute 13:00. Keine Routine-Produktion.
