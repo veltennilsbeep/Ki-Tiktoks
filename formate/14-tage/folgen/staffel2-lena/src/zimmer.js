@@ -183,7 +183,7 @@ export function buildZimmer(E, opt = {}) {
       ph.add(box(0.17, 0.2, 0.004, M({ color: 0xfafaf4 }), 0, 0, 0)); ph.add(box(0.14, 0.14, 0.005, M({ color: new THREE.Color(pc[i % pc.length]) }), 0, 0.015, 0.001)); ph.add(box(0.06, 0.02, 0.006, M({ color: 0xe8d8a0, roughness: 0.6 }), 0, 0.1, 0.002)); }
     const mir = new THREE.Group(); mir.position.set(RW - 0.02, 0, -1.25); mir.rotation.y = -Math.PI / 2; root.add(mir);
     mir.add(box(0.5, 1.5, 0.03, M({ color: 0xf2eeea }), 0, 1.05, 0)); mir.add(box(0.42, 1.4, 0.01, new THREE.MeshStandardMaterial({ color: 0xc8d8e8, metalness: 0.9, roughness: 0.08 }), 0, 1.05, 0.016));
-    const hz = M({ color: 0x5a4a6a, roughness: 0.95 }); const drape = box(0.54, 0.55, 0.06, hz, 0, 1.55, 0.05, 0.03); mir.add(drape); for (const sx of [-1, 1]) { const sl = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.4, 4, 10), hz); sl.position.set(sx * 0.2, 1.2, 0.07); mir.add(sl); } }
+    const hz = M({ color: 0x5a4a6a, roughness: 0.95 }); const dg = new THREE.Group(); mir.add(dg); A.mirDrape = dg; A.mirror = mir; const drape = box(0.54, 0.55, 0.06, hz, 0, 1.55, 0.05, 0.03); dg.add(drape); for (const sx of [-1, 1]) { const sl = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.4, 4, 10), hz); sl.position.set(sx * 0.2, 1.2, 0.07); dg.add(sl); } }
   // --- Müll (Regler muell) ---
   const trash = new THREE.Group(); root.add(trash); A.trash = trash; const items = [];
   const addT = (o, w) => { o.userData.w = w; trash.add(o); items.push(o); return o; };
