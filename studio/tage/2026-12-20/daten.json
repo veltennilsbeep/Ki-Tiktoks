@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-20",
- "stand": "06:10 – Analyse",
+ "stand": "09:55 – Produktion Tier-Doku (Lauf 1)",
  "zusammenfassung": "Tims Haus fängt sich: T6 Fassade 9,1k nach 12 h liegt über T4 – der Abfall stoppt bei ~15–25k pro Folge, T2 jetzt 114k. ron.films ist mit Staffel 2 zurück (Lena F1 27,9k nach 11 h), aber ab heute ist dort wieder nichts eingeplant. Tier-Doku hatte gestern einen Doppel-Frettchen-Tag (8,6k + 5,3k, beide unter der Bartagame) – der echte Test der Rettungs-Reihe ist heute die Kornnatter. Frutiger Professor startet heute Spielshow, Teil 3 liegt fertig für morgen.",
  "kanaele": [
   {
@@ -382,6 +382,37 @@
    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil2.mp4",
    "geplant_fuer": "2026-12-20T18:00 Europe/Berlin",
    "metricool_id": 476424349
+  },
+  {
+   "id": "2026-12-20-tier-doku-kanarienvogel-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-21-kanarienvogel-rettung",
+   "titel": "Das gerettete Tier ist ein Kanarienvogel (Rettungs-Reihe Folge 3)",
+   "dauer": "61,5 s",
+   "slot": "10:00",
+   "status": "wartet",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Erster Vogel in der Rettungs-Reihe: neues Kanarienvogel-Modell (fliegt, hüpft, badet, plustert sich auf, schläft, singt mit Noten)",
+    "Voliere wächst fest ins Tierheim (Vorderwand): Unterschrank, Wanne, Gitter, feines Geflecht + Schloss gegen Frettchen und Kornnatter",
+    "Mehr Mitbewohner-Momente: Frettchen richtet sich an der Voliere auf und frisst die Körnerschalen, Kornnatter schaut hoch, Bartagamen-Lampe als Grund fürs Nachtrollo",
+    "Erste Tag-Nacht-Stimmung im Tierheim: Abendlicht, Sternen-Rollo, drinnen dunkel mit Zzz, morgens Rollo hoch und Vogelgesang",
+    "Etwas kürzer (61,5 s statt 65 s) bei gleichem Ablauf"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter 1 Bild/s (4 Runden) – Kameras neu gesetzt (Totalen zu nah, Vogel hinter Ast, Kamera unter dem Futterhaus-Dach, Frettchen am Schrank verdeckt), Schwanz zeigte nach unten wie Beine → gedreht, Napf/Stangen vor dem Bau sichtbar → erst mit dem Dach, Badehaus hing nachts vor dem Rollo → nach dem Baden abgehängt, Körnerschalen flogen durch den Schrank → Flugbahn über die Wanne",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro mit 6 Bildern/s, Flacker-Check (nur Kamera-Bewegung an Gitterstäben, keine Einzelbild-Ausreißer), Schnittcheck 0 Kamerasprünge, 2 Einstellungen 0,94 s",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 14,5 wegen 95-MB-Grenze): 1844 Bilder, 0 schwarz, 0 Flacker-Spitzen, Standbilder in voller Größe",
+    "Ton: Stimme -16 LUFS, Musik 14,9 dB darunter (musikpegel.py), Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "skript": "skripte/2026-12-20-tier-doku-kanarienvogel-rettung.md",
+   "vorschau": "vorschau/2026-12-20-tier-doku-kanarienvogel-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Kanarienvogel 🐤 Er bekommt eine Voliere mit feinem Gitter (Frettchen & Kornnatter wohnen ja auch hier), Naturäste, ein Badehaus, ein Futterhaus mit Glaswänden und ein Nachtrollo. Wen rettest du als Nächstes: Zwergkaninchen oder Degu? Schreib es in die Kommentare! #tierarchitekt #kanarienvogel #vogel #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
+    "tiktok_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-tier-doku-kanarienvogel-rettung.mp4"
+   }
   }
  ],
  "skripte": [
