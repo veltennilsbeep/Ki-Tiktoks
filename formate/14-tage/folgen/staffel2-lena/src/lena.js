@@ -18,7 +18,7 @@ export function addLena(d, o = {}) {
   // lange Haare hinten (bis zu den Schulterblättern) – verklumpte Strähnen
   const back = new THREE.Group(); H.add(back); U.hairBack = back;
   const bk = new THREE.Mesh(new THREE.CapsuleGeometry(0.15, 0.2, 6, 16), hm); bk.scale.set(1.12, 1.0, 0.42); bk.position.set(0, 0.06, -0.095); bk.castShadow = true; back.add(bk);
-  for (let k = 0; k < 9; k++) { const x0 = (k - 4) * 0.034; const z0 = -0.12 + Math.abs(k - 4) * 0.008; back.add(tube([V(x0 * 0.9, 0.2, z0), V(x0, 0.05, z0 - 0.02), V(x0 * 1.05 + Math.sin(k) * 0.01, -0.1 - (k % 3) * 0.02, z0 - 0.01)], 0.022 - fat * 0.006, hm, 12)); }
+  const NB = st.haarFein ? 72 : 9; for (let k = 0; k < NB; k++) { const x0 = (k - (NB - 1) / 2) * (st.haarFein ? 0.0044 : 0.034); const z0 = -0.12 + Math.abs(x0) * 0.25; back.add(tube([V(x0 * 0.9, 0.2, z0), V(x0, 0.05, z0 - 0.02), V(x0 * 1.05 + Math.sin(k) * 0.008, -0.1 - (k % 3) * 0.015, z0 - 0.01)], st.haarFein ? 0.003 : 0.022 - fat * 0.006, hm, 12)); }
   // Wimpern + feinere Brauen + Lippen
   const lm = M({ color: 0x1a1210, roughness: 0.6 });
   U.eyes.forEach((g, i) => { const s = i ? 1 : -1; for (let k = 0; k < 3; k++) { const a = 0.35 + k * 0.28; const l = box(0.003, 0.016, 0.003, lm, s * (0.012 + k * 0.011), 0.034 - k * 0.004, 0.022 - k * 0.006); l.rotation.z = -s * a; g.add(l); } });
@@ -39,12 +39,12 @@ export function addLena(d, o = {}) {
   { let sd = 11; const rr = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; }; const crm = [M({ color: 0xe8b040, roughness: 0.8 }), M({ color: 0xd88a2a, roughness: 0.8 }), M({ color: 0xf0d080, roughness: 0.8 })];
     const crumbs = new THREE.Group(); T.add(crumbs); U.crumbs = crumbs;
     for (let i = 0; i < 46; i++) { const ph = (rr() - 0.5) * 1.5, y = 0.16 + rr() * 0.3; const q = torsoSurface(st, ph, y, 0.034); const c = box(0.005 + rr() * 0.006, 0.003 + rr() * 0.003, 0.005 + rr() * 0.005, crm[i % 3], q.x, q.y, q.z); c.rotation.set(rr() * 3, rr() * 3, rr() * 3); crumbs.add(c); }
-    const chip = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 6, 0, Math.PI * 2, 0, 0.7), M({ color: 0xe8b848, roughness: 0.6, side: THREE.DoubleSide })); chip.scale.set(1.2, 0.5, 0.8); chip.position.set(0.15, 0.3, 0.03); chip.rotation.set(0.5, 0.3, -0.9); H.add(chip); U.chip = chip;
+    const chip = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 6, 0, Math.PI * 2, 0, 0.7), M({ color: 0xe8b848, roughness: 0.6, side: THREE.DoubleSide })); chip.scale.set(1.2, 0.5, 0.8); chip.position.set(0.15, 0.3, 0.03); chip.rotation.set(0.5, 0.3, -0.9); H.add(chip); U.chip = chip; chip.visible = o.chip !== false;
     const ketch = new THREE.Mesh(new THREE.SphereGeometry(0.012, 10, 8), M({ color: 0xb81e18, roughness: 0.3 })); ketch.scale.set(1.4, 0.8, 0.5); ketch.position.set(0.042, 0.078, 0.148); H.add(ketch);
     for (let i = 0; i < 5; i++) H.add(box(0.006, 0.004, 0.005, crm[i % 3], (rr() - 0.5) * 0.05, 0.02 + rr() * 0.02, 0.155 + rr() * 0.01));
-    const dm = M({ color: 0xf6f6f0, roughness: 0.9 }); const dand = new THREE.Group(); H.add(dand); U.dandruff = dand;
+    const dm = M({ color: 0xf6f6f0, roughness: 0.9 }); const dand = new THREE.Group(); H.add(dand); U.dandruff = dand; dand.visible = o.schuppen !== false;
     for (let i = 0; i < 70; i++) { const a = rr() * Math.PI * 2, th = rr() * 0.75; const r0 = 0.182; dand.add(box(0.005, 0.0025, 0.004, dm, Math.sin(th) * Math.cos(a) * r0, 0.16 + Math.cos(th) * r0 * 1.06, Math.sin(th) * Math.sin(a) * r0)); }
-    const shd = new THREE.Group(); T.add(shd); for (let i = 0; i < 60; i++) { const ph = (rr() - 0.5) * 2.6 + (rr() < 0.5 ? 0 : Math.PI), y = 0.5 + rr() * 0.06; const q = torsoSurface(st, ph, y, 0.03); q.y += 0.012; shd.add(box(0.005, 0.0025, 0.004, dm, q.x, q.y, q.z)); } }
+    const shd = new THREE.Group(); T.add(shd); shd.visible = o.schuppen !== false; U.shoulderFlakes = shd; for (let i = 0; i < 60; i++) { const ph = (rr() - 0.5) * 2.6 + (rr() < 0.5 ? 0 : Math.PI), y = 0.5 + rr() * 0.06; const q = torsoSurface(st, ph, y, 0.03); q.y += 0.012; shd.add(box(0.005, 0.0025, 0.004, dm, q.x, q.y, q.z)); } }
   // Kapuze oben (Schale um den Kopf, vorne offen)
   const hoodUp = new THREE.Group(); H.add(hoodUp); U.hoodUp = hoodUp;
   { const R = 0.228, G = 0.72, TH = Math.PI * 0.74; const hm2 = M({ color: hcol, roughness: 0.95 });

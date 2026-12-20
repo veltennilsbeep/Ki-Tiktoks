@@ -13,5 +13,17 @@
   "video": "videos/2026-12-19-14tage-lena-folge1.mp4",
   "musikabstand_db": 12.0,
   "hinweis": "Nils 19.12.: so schnell wie möglich hochladen -> 20:00"
+ },
+ {
+  "n": 2,
+  "titel": "Haare (waschen, Friseur, föhnen – blond)",
+  "option": "Gewinner Abstimmung 1 – HAARE (Nils 19.12.: Haare zuerst, vor Kommentar-Auswertung)",
+  "abstimmung_ende": [
+   "PICKEL",
+   "ZÄHNE"
+  ],
+  "slot": null,
+  "metricool_id": null,
+  "status": "in Produktion (HQ-Render)"
  }
 ]

@@ -397,10 +397,10 @@ function buildHair(H, st) {
   if (st.frisur === 'lang') {
     cap(Math.PI * 0.42, 0.006, 0.45);
     // Strähnen rundherum (vorne Gesicht frei), fettig = verklumpt + dünn
-    for (let k = 0; k < 110; k++) { const a = (k / 110) * Math.PI * 2 + (r() - 0.5) * 0.04; const front = Math.cos(a); if (front > 0.5) continue; const sx = Math.sin(a), sz = Math.cos(a);
+    const NS = st.haarFein ? 240 : 110; for (let k = 0; k < NS; k++) { const a = (k / NS) * Math.PI * 2 + (r() - 0.5) * 0.04; const front = Math.cos(a); if (front > 0.5) continue; const sx = Math.sin(a), sz = Math.cos(a);
       const R = 0.166; const y0 = 0.25 - 0.03 * Math.max(0, front); const len = 0.2 + r() * 0.1 + (front < -0.3 ? 0.07 : 0); const out = 0.015 + r() * 0.025;
       const p = [new THREE.Vector3(sx * R * 0.75, y0 + 0.07, sz * R * 0.75), new THREE.Vector3(sx * (R + 0.008), y0 - 0.03, sz * (R + 0.008)), new THREE.Vector3(sx * (R + out * 0.7), y0 - len * 0.55, sz * (R + out * 0.6)), new THREE.Vector3(sx * (R + out) + (r() - 0.5) * 0.02, y0 - len, sz * (R + out * 0.8))];
-      H.add(strand(p, 0.0055 + (1 - fat) * 0.005 + r() * 0.003, hm)); }
+      H.add(strand(p, st.haarFein ? 0.0042 + r() * 0.0015 : 0.0055 + (1 - fat) * 0.005 + r() * 0.003, hm)); }
     // fettige Strähnen an den Schläfen (nicht über den Augen)
     for (const s of [-1, 1]) for (let k = 0; k < 4; k++) { const x0 = s * (0.1 + k * 0.012); H.add(strand([new THREE.Vector3(x0 * 0.6, 0.31, 0.1), new THREE.Vector3(x0, 0.27, 0.135), new THREE.Vector3(x0 * 1.18, 0.2, 0.135), new THREE.Vector3(x0 * 1.28, 0.12 - k * 0.012, 0.12)], 0.0065, hm)); }
     for (let k = 0; k < 5; k++) { const x0 = (k - 2) * 0.025; H.add(strand([new THREE.Vector3(x0 * 0.5, 0.33, 0.07), new THREE.Vector3(x0, 0.31, 0.13), new THREE.Vector3(x0 * 1.1, 0.285, 0.158)], 0.007, hm)); }

@@ -51,7 +51,7 @@ function chair(col = 0xb0242a) { const g = new THREE.Group(); const chrome = M({
   g.add(box(0.56, 0.12, 0.52, leather, 0, 0.46, 0, 0.04)); g.add(box(0.52, 0.66, 0.12, leather, 0, 0.84, -0.24, 0.05)); g.add(box(0.3, 0.14, 0.08, leather, 0, 1.25, -0.27, 0.035));
   for (const s of [-1, 1]) { g.add(box(0.07, 0.06, 0.44, leather, s * 0.31, 0.68, 0.0, 0.025)); g.add(box(0.03, 0.18, 0.03, chrome, s * 0.31, 0.58, 0.18)); g.add(box(0.03, 0.18, 0.03, chrome, s * 0.31, 0.58, -0.16)); }
   g.add(box(0.36, 0.03, 0.16, chrome, 0, 0.16, 0.4)); g.add(box(0.03, 0.3, 0.03, chrome, 0, 0.28, 0.32)); g.add(box(0.08, 0.04, 0.08, blk, 0.18, 0.12, 0.12));
-  g.userData.w = w; g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }
+  g.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; }); return g; }
 export function bottle(col, h = 0.16, r = 0.03) { const g = new THREE.Group(); const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.15, clearcoat: 1, transparent: true, opacity: 0.85 }); g.add(cyl(r, r, h, m, 0, h / 2, 0, 14), cyl(r * 0.5, r * 0.5, 0.03, M({ color: 0x222222 }), 0, h + 0.015, 0, 10)); return g; }
 export function plant(s = 1) { const g = new THREE.Group(); g.add(cyl(0.14 * s, 0.11 * s, 0.26 * s, M({ color: 0xc86a3a, roughness: 0.8 }), 0, 0.13 * s, 0, 18)); const lm = M({ map: T.leaves(0x3f8a3a), roughness: 0.7 }); const r = rng(7);
   for (let i = 0; i < 9; i++) { const l = sphere(0.12 * s, lm, (r() - 0.5) * 0.22 * s, 0.42 * s + r() * 0.35 * s, (r() - 0.5) * 0.22 * s, 10); l.scale.set(0.8, 1.3, 0.8); g.add(l); } return g; }

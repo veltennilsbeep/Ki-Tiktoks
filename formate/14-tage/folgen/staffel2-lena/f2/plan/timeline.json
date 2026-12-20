@@ -1,0 +1,877 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.906,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.28
+},
+{
+"w": "ist",
+"start": 0.28,
+"end": 0.467
+},
+{
+"w": "Lena.",
+"start": 0.467,
+"end": 0.906
+}
+]
+},
+{
+"text": "Sie dreht gerade ihre erste Shampoo-Werbung.",
+"start": 1.0,
+"end": 3.078,
+"words": [
+{
+"w": "Sie",
+"start": 1.0,
+"end": 1.187
+},
+{
+"w": "dreht",
+"start": 1.187,
+"end": 1.393
+},
+{
+"w": "gerade",
+"start": 1.393,
+"end": 1.759
+},
+{
+"w": "ihre",
+"start": 1.759,
+"end": 2.062
+},
+{
+"w": "erste",
+"start": 2.062,
+"end": 2.366
+},
+{
+"w": "Shampoo-Werbung.",
+"start": 2.366,
+"end": 3.078
+}
+]
+},
+{
+"text": "Und das war Lena gestern, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 3.133,
+"end": 8.29,
+"words": [
+{
+"w": "Und",
+"start": 3.133,
+"end": 3.364
+},
+{
+"w": "das",
+"start": 3.364,
+"end": 3.564
+},
+{
+"w": "war",
+"start": 3.564,
+"end": 3.709
+},
+{
+"w": "Lena",
+"start": 3.709,
+"end": 4.016
+},
+{
+"w": "gestern,",
+"start": 4.016,
+"end": 4.527
+},
+{
+"w": "als",
+"start": 4.527,
+"end": 4.672
+},
+{
+"w": "ihr",
+"start": 4.672,
+"end": 4.835
+},
+{
+"w": "Kater",
+"start": 4.835,
+"end": 5.179
+},
+{
+"w": "aus",
+"start": 5.179,
+"end": 5.416
+},
+{
+"w": "Versehen",
+"start": 5.416,
+"end": 5.85
+},
+{
+"w": "ihren",
+"start": 5.85,
+"end": 6.157
+},
+{
+"w": "Schwarm",
+"start": 6.157,
+"end": 6.394
+},
+{
+"w": "Jonas",
+"start": 6.394,
+"end": 6.776
+},
+{
+"w": "zum",
+"start": 6.776,
+"end": 6.994
+},
+{
+"w": "Abiball",
+"start": 6.994,
+"end": 7.483
+},
+{
+"w": "eingeladen",
+"start": 7.483,
+"end": 8.116
+},
+{
+"w": "hat.",
+"start": 8.116,
+"end": 8.29
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 8.375,
+"end": 8.973,
+"words": [
+{
+"w": "Das",
+"start": 8.375,
+"end": 8.57
+},
+{
+"w": "Problem:",
+"start": 8.57,
+"end": 8.973
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in dreizehn Tagen.",
+"start": 9.068,
+"end": 12.929,
+"words": [
+{
+"w": "Jonas",
+"start": 9.068,
+"end": 9.437
+},
+{
+"w": "hat",
+"start": 9.437,
+"end": 9.595
+},
+{
+"w": "sie",
+"start": 9.595,
+"end": 9.753
+},
+{
+"w": "noch",
+"start": 9.753,
+"end": 9.948
+},
+{
+"w": "nie",
+"start": 9.948,
+"end": 10.143
+},
+{
+"w": "ohne",
+"start": 10.143,
+"end": 10.422
+},
+{
+"w": "Kapuze",
+"start": 10.422,
+"end": 10.896
+},
+{
+"w": "gesehen,",
+"start": 10.896,
+"end": 11.368
+},
+{
+"w": "und",
+"start": 11.368,
+"end": 11.523
+},
+{
+"w": "der",
+"start": 11.523,
+"end": 11.681
+},
+{
+"w": "Ball",
+"start": 11.681,
+"end": 11.876
+},
+{
+"w": "ist",
+"start": 11.876,
+"end": 12.034
+},
+{
+"w": "in",
+"start": 12.034,
+"end": 12.192
+},
+{
+"w": "dreizehn",
+"start": 12.192,
+"end": 12.545
+},
+{
+"w": "Tagen.",
+"start": 12.545,
+"end": 12.929
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 12.984,
+"end": 13.987,
+"words": [
+{
+"w": "Ihr",
+"start": 12.984,
+"end": 13.179
+},
+{
+"w": "habt",
+"start": 13.179,
+"end": 13.353
+},
+{
+"w": "kommentiert:",
+"start": 13.353,
+"end": 13.987
+}
+]
+},
+{
+"text": "Haare.",
+"start": 14.107,
+"end": 14.615,
+"words": [
+{
+"w": "Haare.",
+"start": 14.107,
+"end": 14.615
+}
+]
+},
+{
+"text": "Elf Tage nicht gewaschen, Spliss bis zu den Schultern und ein Chip von letzter Woche.",
+"start": 14.67,
+"end": 18.795,
+"words": [
+{
+"w": "Elf",
+"start": 14.67,
+"end": 14.88
+},
+{
+"w": "Tage",
+"start": 14.88,
+"end": 15.188
+},
+{
+"w": "nicht",
+"start": 15.188,
+"end": 15.379
+},
+{
+"w": "gewaschen,",
+"start": 15.379,
+"end": 16.007
+},
+{
+"w": "Spliss",
+"start": 16.007,
+"end": 16.29
+},
+{
+"w": "bis",
+"start": 16.29,
+"end": 16.462
+},
+{
+"w": "zu",
+"start": 16.462,
+"end": 16.635
+},
+{
+"w": "den",
+"start": 16.635,
+"end": 16.807
+},
+{
+"w": "Schultern",
+"start": 16.807,
+"end": 17.267
+},
+{
+"w": "und",
+"start": 17.267,
+"end": 17.476
+},
+{
+"w": "ein",
+"start": 17.476,
+"end": 17.686
+},
+{
+"w": "Chip",
+"start": 17.686,
+"end": 17.895
+},
+{
+"w": "von",
+"start": 17.895,
+"end": 18.067
+},
+{
+"w": "letzter",
+"start": 18.067,
+"end": 18.412
+},
+{
+"w": "Woche.",
+"start": 18.412,
+"end": 18.795
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 18.85,
+"end": 20.056,
+"words": [
+{
+"w": "Verbesserung",
+"start": 18.85,
+"end": 19.447
+},
+{
+"w": "Nummer",
+"start": 19.447,
+"end": 19.731
+},
+{
+"w": "eins:",
+"start": 19.731,
+"end": 20.056
+}
+]
+},
+{
+"text": "waschen.",
+"start": 20.112,
+"end": 20.58,
+"words": [
+{
+"w": "waschen.",
+"start": 20.112,
+"end": 20.58
+}
+]
+},
+{
+"text": "Nach der ersten Runde ist das Wasser braun.",
+"start": 20.636,
+"end": 22.622,
+"words": [
+{
+"w": "Nach",
+"start": 20.636,
+"end": 20.825
+},
+{
+"w": "der",
+"start": 20.825,
+"end": 20.971
+},
+{
+"w": "ersten",
+"start": 20.971,
+"end": 21.318
+},
+{
+"w": "Runde",
+"start": 21.318,
+"end": 21.647
+},
+{
+"w": "ist",
+"start": 21.647,
+"end": 21.811
+},
+{
+"w": "das",
+"start": 21.811,
+"end": 21.976
+},
+{
+"w": "Wasser",
+"start": 21.976,
+"end": 22.323
+},
+{
+"w": "braun.",
+"start": 22.323,
+"end": 22.622
+}
+]
+},
+{
+"text": "Nach der dritten Flasche Shampoo quietschen die Haare.",
+"start": 22.678,
+"end": 24.936,
+"words": [
+{
+"w": "Nach",
+"start": 22.678,
+"end": 22.839
+},
+{
+"w": "der",
+"start": 22.839,
+"end": 22.982
+},
+{
+"w": "dritten",
+"start": 22.982,
+"end": 23.304
+},
+{
+"w": "Flasche",
+"start": 23.304,
+"end": 23.625
+},
+{
+"w": "Shampoo",
+"start": 23.625,
+"end": 24.021
+},
+{
+"w": "quietschen",
+"start": 24.021,
+"end": 24.417
+},
+{
+"w": "die",
+"start": 24.417,
+"end": 24.578
+},
+{
+"w": "Haare.",
+"start": 24.578,
+"end": 24.936
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 24.991,
+"end": 26.077,
+"words": [
+{
+"w": "Verbesserung",
+"start": 24.991,
+"end": 25.548
+},
+{
+"w": "Nummer",
+"start": 25.548,
+"end": 25.814
+},
+{
+"w": "zwei:",
+"start": 25.814,
+"end": 26.077
+}
+]
+},
+{
+"text": "Friseur.",
+"start": 26.255,
+"end": 26.716,
+"words": [
+{
+"w": "Friseur.",
+"start": 26.255,
+"end": 26.716
+}
+]
+},
+{
+"text": "Die Friseurin findet einen Haargummi von zweitausendneunzehn und Brösels Spielzeugmaus.",
+"start": 26.771,
+"end": 31.161,
+"words": [
+{
+"w": "Die",
+"start": 26.771,
+"end": 26.919
+},
+{
+"w": "Friseurin",
+"start": 26.919,
+"end": 27.502
+},
+{
+"w": "findet",
+"start": 27.502,
+"end": 27.841
+},
+{
+"w": "einen",
+"start": 27.841,
+"end": 28.143
+},
+{
+"w": "Haargummi",
+"start": 28.143,
+"end": 28.652
+},
+{
+"w": "von",
+"start": 28.652,
+"end": 28.84
+},
+{
+"w": "zweitausendneunzehn",
+"start": 28.84,
+"end": 29.82
+},
+{
+"w": "und",
+"start": 29.82,
+"end": 30.025
+},
+{
+"w": "Brösels",
+"start": 30.025,
+"end": 30.435
+},
+{
+"w": "Spielzeugmaus.",
+"start": 30.435,
+"end": 31.161
+}
+]
+},
+{
+"text": "Fünfzehn Zentimeter müssen ab.",
+"start": 31.265,
+"end": 32.717,
+"words": [
+{
+"w": "Fünfzehn",
+"start": 31.265,
+"end": 31.686
+},
+{
+"w": "Zentimeter",
+"start": 31.686,
+"end": 32.26
+},
+{
+"w": "müssen",
+"start": 32.26,
+"end": 32.528
+},
+{
+"w": "ab.",
+"start": 32.528,
+"end": 32.717
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 32.772,
+"end": 33.921,
+"words": [
+{
+"w": "Verbesserung",
+"start": 32.772,
+"end": 33.365
+},
+{
+"w": "Nummer",
+"start": 33.365,
+"end": 33.64
+},
+{
+"w": "drei:",
+"start": 33.64,
+"end": 33.921
+}
+]
+},
+{
+"text": "föhnen.",
+"start": 34.06,
+"end": 34.469,
+"words": [
+{
+"w": "föhnen.",
+"start": 34.06,
+"end": 34.469
+}
+]
+},
+{
+"text": "Und plötzlich merkt Lena:",
+"start": 34.55,
+"end": 35.773,
+"words": [
+{
+"w": "Und",
+"start": 34.55,
+"end": 34.745
+},
+{
+"w": "plötzlich",
+"start": 34.745,
+"end": 35.171
+},
+{
+"w": "merkt",
+"start": 35.171,
+"end": 35.403
+},
+{
+"w": "Lena:",
+"start": 35.403,
+"end": 35.773
+}
+]
+},
+{
+"text": "Sie ist eigentlich blond.",
+"start": 35.974,
+"end": 37.045,
+"words": [
+{
+"w": "Sie",
+"start": 35.974,
+"end": 36.135
+},
+{
+"w": "ist",
+"start": 36.135,
+"end": 36.279
+},
+{
+"w": "eigentlich",
+"start": 36.279,
+"end": 36.731
+},
+{
+"w": "blond.",
+"start": 36.731,
+"end": 37.045
+}
+]
+},
+{
+"text": "Vorher Frittierfett, nachher Shampoo-Werbung.",
+"start": 37.155,
+"end": 39.42,
+"words": [
+{
+"w": "Vorher",
+"start": 37.155,
+"end": 37.545
+},
+{
+"w": "Frittierfett,",
+"start": 37.545,
+"end": 38.243
+},
+{
+"w": "nachher",
+"start": 38.243,
+"end": 38.648
+},
+{
+"w": "Shampoo-Werbung.",
+"start": 38.648,
+"end": 39.42
+}
+]
+},
+{
+"text": "Nur leider sieht man ohne Haare im Gesicht jetzt alles andere.",
+"start": 39.476,
+"end": 42.357,
+"words": [
+{
+"w": "Nur",
+"start": 39.476,
+"end": 39.628
+},
+{
+"w": "leider",
+"start": 39.628,
+"end": 39.937
+},
+{
+"w": "sieht",
+"start": 39.937,
+"end": 40.146
+},
+{
+"w": "man",
+"start": 40.146,
+"end": 40.301
+},
+{
+"w": "ohne",
+"start": 40.301,
+"end": 40.59
+},
+{
+"w": "Haare",
+"start": 40.59,
+"end": 40.898
+},
+{
+"w": "im",
+"start": 40.898,
+"end": 41.034
+},
+{
+"w": "Gesicht",
+"start": 41.034,
+"end": 41.398
+},
+{
+"w": "jetzt",
+"start": 41.398,
+"end": 41.584
+},
+{
+"w": "alles",
+"start": 41.584,
+"end": 41.893
+},
+{
+"w": "andere.",
+"start": 41.893,
+"end": 42.357
+}
+]
+},
+{
+"text": "Soll Lena ihre Pickel loswerden?",
+"start": 42.413,
+"end": 43.94,
+"words": [
+{
+"w": "Soll",
+"start": 42.413,
+"end": 42.591
+},
+{
+"w": "Lena",
+"start": 42.591,
+"end": 42.874
+},
+{
+"w": "ihre",
+"start": 42.874,
+"end": 43.138
+},
+{
+"w": "Pickel",
+"start": 43.138,
+"end": 43.42
+},
+{
+"w": "loswerden?",
+"start": 43.42,
+"end": 43.94
+}
+]
+},
+{
+"text": "Oder ihre gelben Zähne?",
+"start": 43.996,
+"end": 45.189,
+"words": [
+{
+"w": "Oder",
+"start": 43.996,
+"end": 44.298
+},
+{
+"w": "ihre",
+"start": 44.298,
+"end": 44.558
+},
+{
+"w": "gelben",
+"start": 44.558,
+"end": 44.856
+},
+{
+"w": "Zähne?",
+"start": 44.856,
+"end": 45.189
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 45.215,
+"end": 46.409,
+"words": [
+{
+"w": "Kommentiert",
+"start": 45.215,
+"end": 45.856
+},
+{
+"w": "ein",
+"start": 45.856,
+"end": 46.09
+},
+{
+"w": "Wort.",
+"start": 46.09,
+"end": 46.409
+}
+]
+}
+],
+"duration": 46.66
+}
