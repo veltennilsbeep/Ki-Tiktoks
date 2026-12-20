@@ -38,7 +38,9 @@
   ],
   "slot": "2026-12-21 10:00",
   "metricool_id": null,
-  "status": "HQ-Render"
+  "status": "HQ-Render (neu: Intro Handy-Suche, 64,2 s)",
+  "dauer_s": 64.24,
+  "musikabstand_db": 12.2
  },
  {
   "n": 4,
@@ -50,6 +52,8 @@
   ],
   "slot": "2026-12-21 18:00",
   "metricool_id": null,
-  "status": "gebaut, Render nach F3"
+  "status": "gebaut (neu: Intro Pflaster, 63,3 s), Render startet automatisch nach F3 (scripts/kette_f3_f4.sh)",
+  "dauer_s": 63.31,
+  "musikabstand_db": 12.2
  }
 ]
