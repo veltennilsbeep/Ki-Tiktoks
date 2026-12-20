@@ -22,8 +22,34 @@
    "PICKEL",
    "ZÄHNE"
   ],
-  "slot": null,
+  "slot": "2026-12-20 19:30",
+  "metricool_id": 477304210,
+  "status": "eingeplant",
+  "video": "videos/2026-12-20-14tage-lena-folge2.mp4",
+  "musikabstand_db": 12.2
+ },
+ {
+  "n": 3,
+  "titel": "Zimmer (Verlierer Abstimmung 1)",
+  "option": "Verlierer – ZIMMER",
+  "abstimmung_ende": [
+   "PICKEL",
+   "ZÄHNE"
+  ],
+  "slot": "2026-12-21 10:00",
   "metricool_id": null,
-  "status": "in Produktion (HQ-Render)"
+  "status": "HQ-Render"
+ },
+ {
+  "n": 4,
+  "titel": "Haut/Pickel (Gewinner Abstimmung 2, gewählt ohne Kommentar-Auswertung)",
+  "option": "Gewinner – PICKEL",
+  "abstimmung_ende": [
+   "BRILLE",
+   "MONOBRAUE"
+  ],
+  "slot": "2026-12-21 18:00",
+  "metricool_id": null,
+  "status": "gebaut, Render nach F3"
  }
 ]
