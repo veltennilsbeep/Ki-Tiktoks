@@ -39,3 +39,7 @@ Der Ball ist in 14 Tagen, und Jonas hat Lena noch nie ohne Kapuze gesehen. Die C
 ## Abstimmung ab Folge 2 (Nils 19.12. abends, wie bei „Tims Haus“)
 - Abstimmung mit erklärenden Fragen: „Soll Lena …? Oder …? Kommentiert ein Wort.“ Während der Frage zu A leuchtet A auf und B ist abgedunkelt/ausgegraut (leiser Klick), bei der Frage zu B umgekehrt; bei „Kommentiert ein Wort“ beide hell.
 - Folge 1 bleibt so, wie sie hochgeladen ist (19.12. 20:00, Metricool 476188083).
+
+## Feste Vorgaben von Nils (20.12. abends) – gelten ab Folge 3
+- **Intro zeigt das Problem VORHER**, nicht das Ergebnis: „Das ist Lena. Sie …“ + Lena im Zustand vor der Verbesserung dieser Folge, wie etwas daran scheitert (Haare: Kamm bleibt stecken; Zimmer: sucht ihr Handy mit der Handy-Taschenlampe im Wäscheberg; Pickel: Pflaster gehen aus; Brille: winkt einem Kissen statt Brösel; Monobraue: „sie hat leider nur eine“; Kleid: Hoodie mit Gürtel; Heels: zwei Meter in drei Minuten). Danach „Und das war Lena vor X Tagen …“.
+- **Jede Folge über 1 Minute** (nach dem kompakten Schnitt, `cut_voice.py`). Erst Stimme erzeugen und schneiden, Länge messen; unter 60 s → Satz ergänzen, neu erzeugen, wieder messen; erst dann Szenen bauen und rendern.
