@@ -4,832 +4,1219 @@
 "sentences": [
 {
 "text": "Das ist Lena.",
-"start": 0.0,
+"start": 0.045,
 "end": 0.963,
 "words": [
 {
 "w": "Das",
-"start": 0.0,
-"end": 0.269
+"start": 0.045,
+"end": 0.301
 },
 {
 "w": "ist",
-"start": 0.269,
-"end": 0.5
+"start": 0.301,
+"end": 0.522
 },
 {
 "w": "Lena.",
-"start": 0.5,
+"start": 0.522,
 "end": 0.963
 }
 ]
 },
 {
-"text": "Sie trägt gerade eine grüne Maske, und Brösel hält sie für einen Frosch.",
-"start": 1.057,
-"end": 4.531,
+"text": "Sie versucht gerade, ihre Pickel mit Pflastern abzudecken.",
+"start": 1.055,
+"end": 3.699,
 "words": [
 {
 "w": "Sie",
-"start": 1.057,
-"end": 1.251
+"start": 1.055,
+"end": 1.195
 },
 {
-"w": "trägt",
-"start": 1.251,
-"end": 1.449
+"w": "versucht",
+"start": 1.195,
+"end": 1.555
 },
 {
-"w": "gerade",
-"start": 1.449,
-"end": 1.863
+"w": "gerade,",
+"start": 1.555,
+"end": 1.973
 },
 {
-"w": "eine",
-"start": 1.863,
-"end": 2.124
+"w": "ihre",
+"start": 1.973,
+"end": 2.258
 },
 {
-"w": "grüne",
-"start": 2.124,
-"end": 2.446
+"w": "Pickel",
+"start": 2.258,
+"end": 2.562
 },
 {
-"w": "Maske,",
-"start": 2.446,
-"end": 2.855
+"w": "mit",
+"start": 2.562,
+"end": 2.714
 },
 {
-"w": "und",
-"start": 2.855,
-"end": 3.053
+"w": "Pflastern",
+"start": 2.714,
+"end": 3.091
 },
 {
-"w": "Brösel",
-"start": 3.053,
-"end": 3.449
+"w": "abzudecken.",
+"start": 3.091,
+"end": 3.699
+}
+]
 },
 {
-"w": "hält",
-"start": 3.449,
-"end": 3.646
+"text": "Nach Pickel Nummer zwanzig sind ihr die Pflaster ausgegangen.",
+"start": 3.771,
+"end": 6.388,
+"words": [
+{
+"w": "Nach",
+"start": 3.771,
+"end": 3.946
 },
 {
-"w": "sie",
-"start": 3.646,
-"end": 3.789
+"w": "Pickel",
+"start": 3.946,
+"end": 4.221
 },
 {
-"w": "für",
-"start": 3.789,
-"end": 3.913
+"w": "Nummer",
+"start": 4.221,
+"end": 4.533
 },
 {
-"w": "einen",
-"start": 3.913,
-"end": 4.216
+"w": "zwanzig",
+"start": 4.533,
+"end": 4.956
 },
 {
-"w": "Frosch.",
-"start": 4.216,
-"end": 4.531
+"w": "sind",
+"start": 4.956,
+"end": 5.124
+},
+{
+"w": "ihr",
+"start": 5.124,
+"end": 5.249
+},
+{
+"w": "die",
+"start": 5.249,
+"end": 5.386
+},
+{
+"w": "Pflaster",
+"start": 5.386,
+"end": 5.791
+},
+{
+"w": "ausgegangen.",
+"start": 5.791,
+"end": 6.388
 }
 ]
 },
 {
 "text": "Und das war Lena vor drei Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
-"start": 4.555,
-"end": 10.206,
+"start": 6.444,
+"end": 12.065,
 "words": [
 {
 "w": "Und",
-"start": 4.555,
-"end": 4.772
+"start": 6.444,
+"end": 6.659
 },
 {
 "w": "das",
-"start": 4.772,
-"end": 4.956
+"start": 6.659,
+"end": 6.842
 },
 {
 "w": "war",
-"start": 4.956,
-"end": 5.103
+"start": 6.842,
+"end": 6.988
 },
 {
 "w": "Lena",
-"start": 5.103,
-"end": 5.453
+"start": 6.988,
+"end": 7.336
 },
 {
 "w": "vor",
-"start": 5.453,
-"end": 5.6
+"start": 7.336,
+"end": 7.482
 },
 {
 "w": "drei",
-"start": 5.6,
-"end": 5.822
+"start": 7.482,
+"end": 7.703
 },
 {
 "w": "Tagen,",
-"start": 5.822,
-"end": 6.302
+"start": 7.703,
+"end": 8.18
 },
 {
 "w": "als",
-"start": 6.302,
-"end": 6.448
+"start": 8.18,
+"end": 8.332
 },
 {
 "w": "ihr",
-"start": 6.448,
-"end": 6.614
+"start": 8.332,
+"end": 8.491
 },
 {
 "w": "Kater",
-"start": 6.614,
-"end": 7.001
+"start": 8.491,
+"end": 8.876
 },
 {
 "w": "aus",
-"start": 7.001,
-"end": 7.223
+"start": 8.876,
+"end": 9.115
 },
 {
 "w": "Versehen",
-"start": 7.223,
-"end": 7.682
+"start": 9.115,
+"end": 9.591
 },
 {
 "w": "ihren",
-"start": 7.682,
-"end": 7.995
+"start": 9.591,
+"end": 9.902
 },
 {
 "w": "Schwarm",
-"start": 7.995,
-"end": 8.291
+"start": 9.902,
+"end": 10.196
 },
 {
 "w": "Jonas",
-"start": 8.291,
-"end": 8.679
+"start": 10.196,
+"end": 10.562
 },
 {
 "w": "zum",
-"start": 8.679,
-"end": 8.881
+"start": 10.562,
+"end": 10.746
 },
 {
 "w": "Abiball",
-"start": 8.881,
-"end": 9.378
+"start": 10.746,
+"end": 11.24
 },
 {
 "w": "eingeladen",
-"start": 9.378,
-"end": 10.022
+"start": 11.24,
+"end": 11.88
 },
 {
 "w": "hat.",
-"start": 10.022,
-"end": 10.206
+"start": 11.88,
+"end": 12.065
 }
 ]
 },
 {
 "text": "Das Problem:",
-"start": 10.261,
-"end": 10.85,
+"start": 12.12,
+"end": 12.775,
 "words": [
 {
 "w": "Das",
-"start": 10.261,
-"end": 10.432
+"start": 12.12,
+"end": 12.289
 },
 {
 "w": "Problem:",
-"start": 10.432,
-"end": 10.85
+"start": 12.289,
+"end": 12.775
 }
 ]
 },
 {
 "text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in elf Tagen.",
-"start": 10.998,
-"end": 14.826,
+"start": 12.831,
+"end": 16.584,
 "words": [
 {
 "w": "Jonas",
-"start": 10.998,
-"end": 11.401
+"start": 12.831,
+"end": 13.194
 },
 {
 "w": "hat",
-"start": 11.401,
-"end": 11.562
+"start": 13.194,
+"end": 13.335
 },
 {
 "w": "sie",
-"start": 11.562,
-"end": 11.723
+"start": 13.335,
+"end": 13.494
 },
 {
 "w": "noch",
-"start": 11.723,
-"end": 11.921
+"start": 13.494,
+"end": 13.672
 },
 {
 "w": "nie",
-"start": 11.921,
-"end": 12.119
+"start": 13.672,
+"end": 13.869
 },
 {
 "w": "ohne",
-"start": 12.119,
-"end": 12.404
+"start": 13.869,
+"end": 14.15
 },
 {
 "w": "Kapuze",
-"start": 12.404,
-"end": 12.869
+"start": 14.15,
+"end": 14.628
 },
 {
 "w": "gesehen,",
-"start": 12.869,
-"end": 13.356
+"start": 14.628,
+"end": 15.102
 },
 {
 "w": "und",
-"start": 13.356,
-"end": 13.498
+"start": 15.102,
+"end": 15.243
 },
 {
 "w": "der",
-"start": 13.498,
-"end": 13.641
+"start": 15.243,
+"end": 15.402
 },
 {
 "w": "Ball",
-"start": 13.641,
-"end": 13.876
+"start": 15.402,
+"end": 15.673
 },
 {
 "w": "ist",
-"start": 13.876,
-"end": 14.037
+"start": 15.673,
+"end": 15.832
 },
 {
 "w": "in",
-"start": 14.037,
-"end": 14.254
+"start": 15.832,
+"end": 16.025
 },
 {
 "w": "elf",
-"start": 14.254,
-"end": 14.433
+"start": 16.025,
+"end": 16.203
 },
 {
 "w": "Tagen.",
-"start": 14.433,
-"end": 14.826
+"start": 16.203,
+"end": 16.584
 }
 ]
 },
 {
 "text": "Ihr habt kommentiert:",
-"start": 14.882,
-"end": 15.838,
+"start": 16.639,
+"end": 17.647,
 "words": [
 {
 "w": "Ihr",
-"start": 14.882,
-"end": 15.048
+"start": 16.639,
+"end": 16.837
 },
 {
 "w": "habt",
-"start": 15.048,
-"end": 15.255
+"start": 16.837,
+"end": 17.03
 },
 {
 "w": "kommentiert:",
-"start": 15.255,
-"end": 15.838
+"start": 17.03,
+"end": 17.647
 }
 ]
 },
 {
 "text": "Pickel.",
-"start": 15.968,
-"end": 16.402,
+"start": 17.79,
+"end": 18.225,
 "words": [
 {
 "w": "Pickel.",
-"start": 15.968,
-"end": 16.402
+"start": 17.79,
+"end": 18.225
 }
 ]
 },
 {
 "text": "Siebenundvierzig Stück, die meisten davon Stammgäste.",
-"start": 16.432,
-"end": 18.962,
+"start": 18.255,
+"end": 20.753,
 "words": [
 {
 "w": "Siebenundvierzig",
-"start": 16.432,
-"end": 17.268
+"start": 18.255,
+"end": 19.082
 },
 {
 "w": "Stück,",
-"start": 17.268,
-"end": 17.545
+"start": 19.082,
+"end": 19.354
 },
 {
 "w": "die",
-"start": 17.545,
-"end": 17.691
+"start": 19.354,
+"end": 19.499
 },
 {
 "w": "meisten",
-"start": 17.691,
-"end": 18.02
+"start": 19.499,
+"end": 19.844
 },
 {
 "w": "davon",
-"start": 18.02,
-"end": 18.368
+"start": 19.844,
+"end": 20.171
 },
 {
 "w": "Stammgäste.",
-"start": 18.368,
-"end": 18.962
+"start": 20.171,
+"end": 20.753
+}
+]
+},
+{
+"text": "Der größte hat sogar einen Namen:",
+"start": 20.82,
+"end": 22.385,
+"words": [
+{
+"w": "Der",
+"start": 20.82,
+"end": 21.001
+},
+{
+"w": "größte",
+"start": 21.001,
+"end": 21.374
+},
+{
+"w": "hat",
+"start": 21.374,
+"end": 21.507
+},
+{
+"w": "sogar",
+"start": 21.507,
+"end": 21.79
+},
+{
+"w": "einen",
+"start": 21.79,
+"end": 22.036
+},
+{
+"w": "Namen:",
+"start": 22.036,
+"end": 22.385
+}
+]
+},
+{
+"text": "Gustav.",
+"start": 22.441,
+"end": 22.952,
+"words": [
+{
+"w": "Gustav.",
+"start": 22.441,
+"end": 22.952
+}
+]
+},
+{
+"text": "Gustav ist so groß, dass er im Licht einen Schatten wirft.",
+"start": 23.01,
+"end": 25.85,
+"words": [
+{
+"w": "Gustav",
+"start": 23.01,
+"end": 23.395
+},
+{
+"w": "ist",
+"start": 23.395,
+"end": 23.609
+},
+{
+"w": "so",
+"start": 23.609,
+"end": 23.823
+},
+{
+"w": "groß,",
+"start": 23.823,
+"end": 24.131
+},
+{
+"w": "dass",
+"start": 24.131,
+"end": 24.307
+},
+{
+"w": "er",
+"start": 24.307,
+"end": 24.465
+},
+{
+"w": "im",
+"start": 24.465,
+"end": 24.641
+},
+{
+"w": "Licht",
+"start": 24.641,
+"end": 24.892
+},
+{
+"w": "einen",
+"start": 24.892,
+"end": 25.208
+},
+{
+"w": "Schatten",
+"start": 25.208,
+"end": 25.56
+},
+{
+"w": "wirft.",
+"start": 25.56,
+"end": 25.85
 }
 ]
 },
 {
 "text": "Verbesserung Nummer eins:",
-"start": 19.018,
-"end": 20.198,
+"start": 25.97,
+"end": 27.162,
 "words": [
 {
 "w": "Verbesserung",
-"start": 19.018,
-"end": 19.611
+"start": 25.97,
+"end": 26.573
 },
 {
 "w": "Nummer",
-"start": 19.611,
-"end": 19.928
+"start": 26.573,
+"end": 26.891
 },
 {
 "w": "eins:",
-"start": 19.928,
-"end": 20.198
+"start": 26.891,
+"end": 27.162
 }
 ]
 },
 {
 "text": "Hautärztin.",
-"start": 20.303,
-"end": 21.054,
+"start": 27.295,
+"end": 28.077,
 "words": [
 {
 "w": "Hautärztin.",
-"start": 20.303,
-"end": 21.054
+"start": 27.295,
+"end": 28.077
 }
 ]
 },
 {
 "text": "Die Ärztin zählt nach und braucht einen Taschenrechner.",
-"start": 21.109,
-"end": 23.581,
+"start": 28.133,
+"end": 30.658,
 "words": [
 {
 "w": "Die",
-"start": 21.109,
-"end": 21.25
+"start": 28.133,
+"end": 28.287
 },
 {
 "w": "Ärztin",
-"start": 21.25,
-"end": 21.644
+"start": 28.287,
+"end": 28.685
 },
 {
 "w": "zählt",
-"start": 21.644,
-"end": 21.887
+"start": 28.685,
+"end": 28.93
 },
 {
 "w": "nach",
-"start": 21.887,
-"end": 22.168
+"start": 28.93,
+"end": 29.194
 },
 {
 "w": "und",
-"start": 22.168,
-"end": 22.337
+"start": 29.194,
+"end": 29.365
 },
 {
 "w": "braucht",
-"start": 22.337,
-"end": 22.58
+"start": 29.365,
+"end": 29.592
 },
 {
 "w": "einen",
-"start": 22.58,
-"end": 22.863
+"start": 29.592,
+"end": 29.898
 },
 {
 "w": "Taschenrechner.",
-"start": 22.863,
-"end": 23.581
+"start": 29.898,
+"end": 30.658
+}
+]
+},
+{
+"text": "Dann verschreibt sie eine Creme und sagt:",
+"start": 30.76,
+"end": 32.499,
+"words": [
+{
+"w": "Dann",
+"start": 30.76,
+"end": 30.956
+},
+{
+"w": "verschreibt",
+"start": 30.956,
+"end": 31.316
+},
+{
+"w": "sie",
+"start": 31.316,
+"end": 31.464
+},
+{
+"w": "eine",
+"start": 31.464,
+"end": 31.725
+},
+{
+"w": "Creme",
+"start": 31.725,
+"end": 32.084
+},
+{
+"w": "und",
+"start": 32.084,
+"end": 32.226
+},
+{
+"w": "sagt:",
+"start": 32.226,
+"end": 32.499
+}
+]
+},
+{
+"text": "Finger weg.",
+"start": 32.605,
+"end": 33.136,
+"words": [
+{
+"w": "Finger",
+"start": 32.605,
+"end": 32.962
+},
+{
+"w": "weg.",
+"start": 32.962,
+"end": 33.136
 }
 ]
 },
 {
 "text": "Verbesserung Nummer zwei:",
-"start": 23.683,
-"end": 24.823,
+"start": 33.307,
+"end": 34.422,
 "words": [
 {
 "w": "Verbesserung",
-"start": 23.683,
-"end": 24.245
+"start": 33.307,
+"end": 33.887
 },
 {
 "w": "Nummer",
-"start": 24.245,
-"end": 24.556
+"start": 33.887,
+"end": 34.194
 },
 {
 "w": "zwei:",
-"start": 24.556,
-"end": 24.823
+"start": 34.194,
+"end": 34.422
 }
 ]
 },
 {
 "text": "keine Chips mehr.",
-"start": 24.915,
-"end": 25.814,
+"start": 34.571,
+"end": 35.565,
 "words": [
 {
 "w": "keine",
-"start": 24.915,
-"end": 25.336
+"start": 34.571,
+"end": 35.024
 },
 {
 "w": "Chips",
-"start": 25.336,
-"end": 25.578
+"start": 35.024,
+"end": 35.297
 },
 {
 "w": "mehr.",
-"start": 25.578,
-"end": 25.814
+"start": 35.297,
+"end": 35.565
+}
+]
+},
+{
+"text": "Lena hat kurz geweint.",
+"start": 35.62,
+"end": 36.907,
+"words": [
+{
+"w": "Lena",
+"start": 35.62,
+"end": 36.016
+},
+{
+"w": "hat",
+"start": 36.016,
+"end": 36.197
+},
+{
+"w": "kurz",
+"start": 36.197,
+"end": 36.452
+},
+{
+"w": "geweint.",
+"start": 36.452,
+"end": 36.907
 }
 ]
 },
 {
 "text": "Brösel bekommt die letzte Tüte.",
-"start": 25.844,
-"end": 27.388,
+"start": 36.962,
+"end": 38.495,
 "words": [
 {
 "w": "Brösel",
-"start": 25.844,
-"end": 26.237
+"start": 36.962,
+"end": 37.35
 },
 {
 "w": "bekommt",
-"start": 26.237,
-"end": 26.538
+"start": 37.35,
+"end": 37.668
 },
 {
 "w": "die",
-"start": 26.538,
-"end": 26.68
+"start": 37.668,
+"end": 37.828
 },
 {
 "w": "letzte",
-"start": 26.68,
-"end": 27.037
+"start": 37.828,
+"end": 38.146
 },
 {
 "w": "Tüte.",
-"start": 27.037,
-"end": 27.388
+"start": 38.146,
+"end": 38.495
 }
 ]
 },
 {
 "text": "Er ist begeistert.",
-"start": 27.444,
-"end": 28.375,
+"start": 38.551,
+"end": 39.451,
 "words": [
 {
 "w": "Er",
-"start": 27.444,
-"end": 27.608
+"start": 38.551,
+"end": 38.721
 },
 {
 "w": "ist",
-"start": 27.608,
-"end": 27.775
+"start": 38.721,
+"end": 38.885
 },
 {
 "w": "begeistert.",
-"start": 27.775,
-"end": 28.375
+"start": 38.885,
+"end": 39.451
 }
 ]
 },
 {
 "text": "Verbesserung Nummer drei:",
-"start": 28.43,
-"end": 29.615,
+"start": 39.56,
+"end": 40.621,
 "words": [
 {
 "w": "Verbesserung",
-"start": 28.43,
-"end": 29.047
+"start": 39.56,
+"end": 40.125
 },
 {
 "w": "Nummer",
-"start": 29.047,
-"end": 29.328
+"start": 40.125,
+"end": 40.402
 },
 {
 "w": "drei:",
-"start": 29.328,
-"end": 29.615
+"start": 40.402,
+"end": 40.621
 }
 ]
 },
 {
 "text": "die grüne Maske.",
-"start": 29.671,
-"end": 30.544,
+"start": 40.766,
+"end": 41.717,
 "words": [
 {
 "w": "die",
-"start": 29.671,
-"end": 29.824
+"start": 40.766,
+"end": 40.933
 },
 {
 "w": "grüne",
-"start": 29.824,
-"end": 30.147
+"start": 40.933,
+"end": 41.308
 },
 {
 "w": "Maske.",
-"start": 30.147,
-"end": 30.544
+"start": 41.308,
+"end": 41.717
 }
 ]
 },
 {
 "text": "Jeden Abend, zehn Minuten.",
-"start": 30.626,
-"end": 32.112,
+"start": 41.773,
+"end": 43.275,
 "words": [
 {
 "w": "Jeden",
-"start": 30.626,
-"end": 31.006
+"start": 41.773,
+"end": 42.151
 },
 {
 "w": "Abend,",
-"start": 31.006,
-"end": 31.419
+"start": 42.151,
+"end": 42.578
 },
 {
 "w": "zehn",
-"start": 31.419,
-"end": 31.586
+"start": 42.578,
+"end": 42.745
 },
 {
 "w": "Minuten.",
-"start": 31.586,
-"end": 32.112
+"start": 42.745,
+"end": 43.275
+}
+]
+},
+{
+"text": "Brösel hält sie für einen Frosch und wartet, ob sie quakt.",
+"start": 43.305,
+"end": 46.029,
+"words": [
+{
+"w": "Brösel",
+"start": 43.305,
+"end": 43.758
+},
+{
+"w": "hält",
+"start": 43.758,
+"end": 43.93
+},
+{
+"w": "sie",
+"start": 43.93,
+"end": 44.083
+},
+{
+"w": "für",
+"start": 44.083,
+"end": 44.236
+},
+{
+"w": "einen",
+"start": 44.236,
+"end": 44.541
+},
+{
+"w": "Frosch",
+"start": 44.541,
+"end": 44.824
+},
+{
+"w": "und",
+"start": 44.824,
+"end": 44.995
+},
+{
+"w": "wartet,",
+"start": 44.995,
+"end": 45.387
+},
+{
+"w": "ob",
+"start": 45.387,
+"end": 45.546
+},
+{
+"w": "sie",
+"start": 45.546,
+"end": 45.699
+},
+{
+"w": "quakt.",
+"start": 45.699,
+"end": 46.029
+}
+]
+},
+{
+"text": "Nach drei Tagen ist Gustav weg.",
+"start": 46.085,
+"end": 47.862,
+"words": [
+{
+"w": "Nach",
+"start": 46.085,
+"end": 46.294
+},
+{
+"w": "drei",
+"start": 46.294,
+"end": 46.492
+},
+{
+"w": "Tagen",
+"start": 46.492,
+"end": 46.936
+},
+{
+"w": "ist",
+"start": 46.936,
+"end": 47.159
+},
+{
+"w": "Gustav",
+"start": 47.159,
+"end": 47.566
+},
+{
+"w": "weg.",
+"start": 47.566,
+"end": 47.862
+}
+]
+},
+{
+"text": "Lena hält eine kleine Trauerfeier.",
+"start": 47.964,
+"end": 49.711,
+"words": [
+{
+"w": "Lena",
+"start": 47.964,
+"end": 48.352
+},
+{
+"w": "hält",
+"start": 48.352,
+"end": 48.547
+},
+{
+"w": "eine",
+"start": 48.547,
+"end": 48.828
+},
+{
+"w": "kleine",
+"start": 48.828,
+"end": 49.17
+},
+{
+"w": "Trauerfeier.",
+"start": 49.17,
+"end": 49.711
+}
+]
+},
+{
+"text": "Brösel hat ihn nie gemocht.",
+"start": 49.766,
+"end": 51.025,
+"words": [
+{
+"w": "Brösel",
+"start": 49.766,
+"end": 50.138
+},
+{
+"w": "hat",
+"start": 50.138,
+"end": 50.302
+},
+{
+"w": "ihn",
+"start": 50.302,
+"end": 50.466
+},
+{
+"w": "nie",
+"start": 50.466,
+"end": 50.648
+},
+{
+"w": "gemocht.",
+"start": 50.648,
+"end": 51.025
 }
 ]
 },
 {
 "text": "Vorher Streuselkuchen, nachher glatte Haut.",
-"start": 32.215,
-"end": 34.344,
+"start": 51.135,
+"end": 53.613,
 "words": [
 {
 "w": "Vorher",
-"start": 32.215,
-"end": 32.557
+"start": 51.135,
+"end": 51.545
 },
 {
 "w": "Streuselkuchen,",
-"start": 32.557,
-"end": 33.344
+"start": 51.545,
+"end": 52.454
 },
 {
 "w": "nachher",
-"start": 33.344,
-"end": 33.719
+"start": 52.454,
+"end": 52.897
 },
 {
 "w": "glatte",
-"start": 33.719,
-"end": 34.075
+"start": 52.897,
+"end": 53.285
 },
 {
 "w": "Haut.",
-"start": 34.075,
-"end": 34.344
+"start": 53.285,
+"end": 53.613
 }
 ]
 },
 {
 "text": "Nur leider schaut Jonas jetzt bestimmt zuerst in ihre Augen.",
-"start": 34.415,
-"end": 37.119,
+"start": 53.655,
+"end": 56.565,
 "words": [
 {
 "w": "Nur",
-"start": 34.415,
-"end": 34.583
+"start": 53.655,
+"end": 53.828
 },
 {
 "w": "leider",
-"start": 34.583,
-"end": 34.913
+"start": 53.828,
+"end": 54.209
 },
 {
 "w": "schaut",
-"start": 34.913,
-"end": 35.116
+"start": 54.209,
+"end": 54.418
 },
 {
 "w": "Jonas",
-"start": 35.116,
-"end": 35.483
+"start": 54.418,
+"end": 54.78
 },
 {
 "w": "jetzt",
-"start": 35.483,
-"end": 35.705
+"start": 54.78,
+"end": 54.971
 },
 {
 "w": "bestimmt",
-"start": 35.705,
-"end": 36.035
+"start": 54.971,
+"end": 55.371
 },
 {
 "w": "zuerst",
-"start": 36.035,
-"end": 36.331
+"start": 55.371,
+"end": 55.674
 },
 {
 "w": "in",
-"start": 36.331,
-"end": 36.477
+"start": 55.674,
+"end": 55.865
 },
 {
 "w": "ihre",
-"start": 36.477,
-"end": 36.751
+"start": 55.865,
+"end": 56.189
 },
 {
 "w": "Augen.",
-"start": 36.751,
-"end": 37.119
+"start": 56.189,
+"end": 56.565
 }
 ]
 },
 {
 "text": "Und die Brille ist von zweitausendsiebzehn.",
-"start": 37.209,
-"end": 39.074,
+"start": 56.621,
+"end": 58.58,
 "words": [
 {
 "w": "Und",
-"start": 37.209,
-"end": 37.344
+"start": 56.621,
+"end": 56.764
 },
 {
 "w": "die",
-"start": 37.344,
-"end": 37.484
+"start": 56.764,
+"end": 56.908
 },
 {
 "w": "Brille",
-"start": 37.484,
-"end": 37.839
+"start": 56.908,
+"end": 57.308
 },
 {
 "w": "ist",
-"start": 37.839,
-"end": 37.998
+"start": 57.308,
+"end": 57.49
 },
 {
 "w": "von",
-"start": 37.998,
-"end": 38.156
+"start": 57.49,
+"end": 57.635
 },
 {
 "w": "zweitausendsiebzehn.",
-"start": 38.156,
-"end": 39.074
+"start": 57.635,
+"end": 58.58
 }
 ]
 },
 {
 "text": "Soll Lena eine neue Brille bekommen?",
-"start": 39.124,
-"end": 40.708,
+"start": 58.625,
+"end": 60.312,
 "words": [
 {
 "w": "Soll",
-"start": 39.124,
-"end": 39.301
+"start": 58.625,
+"end": 58.809
 },
 {
 "w": "Lena",
-"start": 39.301,
-"end": 39.599
+"start": 58.809,
+"end": 59.11
 },
 {
 "w": "eine",
-"start": 39.599,
-"end": 39.83
+"start": 59.11,
+"end": 59.375
 },
 {
 "w": "neue",
-"start": 39.83,
-"end": 40.013
+"start": 59.375,
+"end": 59.581
 },
 {
 "w": "Brille",
-"start": 40.013,
-"end": 40.305
+"start": 59.581,
+"end": 59.901
 },
 {
 "w": "bekommen?",
-"start": 40.305,
-"end": 40.708
+"start": 59.901,
+"end": 60.312
 }
 ]
 },
 {
 "text": "Oder ihre Monobraue loswerden?",
-"start": 40.73,
-"end": 42.308,
+"start": 60.367,
+"end": 61.909,
 "words": [
 {
 "w": "Oder",
-"start": 40.73,
-"end": 41.033
+"start": 60.367,
+"end": 60.622
 },
 {
 "w": "ihre",
-"start": 41.033,
-"end": 41.304
+"start": 60.622,
+"end": 60.906
 },
 {
 "w": "Monobraue",
-"start": 41.304,
-"end": 41.806
+"start": 60.906,
+"end": 61.396
 },
 {
 "w": "loswerden?",
-"start": 41.806,
-"end": 42.308
+"start": 61.396,
+"end": 61.909
 }
 ]
 },
 {
 "text": "Kommentiert ein Wort.",
-"start": 42.33,
-"end": 43.536,
+"start": 61.93,
+"end": 63.057,
 "words": [
 {
 "w": "Kommentiert",
-"start": 42.33,
-"end": 42.975
+"start": 61.93,
+"end": 62.54
 },
 {
 "w": "ein",
-"start": 42.975,
-"end": 43.21
+"start": 62.54,
+"end": 62.768
 },
 {
 "w": "Wort.",
-"start": 43.21,
-"end": 43.536
+"start": 62.768,
+"end": 63.057
 }
 ]
 }
 ],
-"duration": 43.79
+"duration": 63.31
 }

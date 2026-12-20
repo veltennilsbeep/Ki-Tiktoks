@@ -4,922 +4,1260 @@
 "sentences": [
 {
 "text": "Das ist Lena.",
-"start": 0.045,
+"start": 0.0,
 "end": 0.889,
 "words": [
 {
 "w": "Das",
-"start": 0.045,
-"end": 0.291
+"start": 0.0,
+"end": 0.259
 },
 {
 "w": "ist",
-"start": 0.291,
-"end": 0.502
+"start": 0.259,
+"end": 0.481
 },
 {
 "w": "Lena.",
-"start": 0.502,
+"start": 0.481,
 "end": 0.889
 }
 ]
 },
 {
-"text": "Sie macht gerade Schneeengel auf ihrem Teppich, weil sie ihn zum ersten Mal sieht.",
-"start": 1.02,
-"end": 4.449,
+"text": "Sie sucht gerade ihr Handy.",
+"start": 1.015,
+"end": 2.268,
 "words": [
 {
 "w": "Sie",
-"start": 1.02,
-"end": 1.203
+"start": 1.015,
+"end": 1.164
 },
 {
-"w": "macht",
-"start": 1.203,
-"end": 1.392
+"w": "sucht",
+"start": 1.164,
+"end": 1.39
 },
 {
 "w": "gerade",
-"start": 1.392,
-"end": 1.777
+"start": 1.39,
+"end": 1.755
 },
 {
-"w": "Schneeengel",
-"start": 1.777,
-"end": 2.222
+"w": "ihr",
+"start": 1.755,
+"end": 1.926
 },
 {
-"w": "auf",
-"start": 2.222,
-"end": 2.362
+"w": "Handy.",
+"start": 1.926,
+"end": 2.268
+}
+]
+},
+{
+"text": "Mit der Taschenlampe von ihrem Handy.",
+"start": 2.361,
+"end": 3.923,
+"words": [
+{
+"w": "Mit",
+"start": 2.361,
+"end": 2.509
+},
+{
+"w": "der",
+"start": 2.509,
+"end": 2.654
+},
+{
+"w": "Taschenlampe",
+"start": 2.654,
+"end": 3.235
+},
+{
+"w": "von",
+"start": 3.235,
+"end": 3.38
 },
 {
 "w": "ihrem",
-"start": 2.362,
-"end": 2.644
+"start": 3.38,
+"end": 3.633
 },
 {
-"w": "Teppich,",
-"start": 2.644,
-"end": 3.015
-},
-{
-"w": "weil",
-"start": 3.015,
-"end": 3.174
-},
-{
-"w": "sie",
-"start": 3.174,
-"end": 3.315
-},
-{
-"w": "ihn",
-"start": 3.315,
-"end": 3.455
-},
-{
-"w": "zum",
-"start": 3.455,
-"end": 3.668
-},
-{
-"w": "ersten",
-"start": 3.668,
-"end": 4.023
-},
-{
-"w": "Mal",
-"start": 4.023,
-"end": 4.218
-},
-{
-"w": "sieht.",
-"start": 4.218,
-"end": 4.449
+"w": "Handy.",
+"start": 3.633,
+"end": 3.923
 }
 ]
 },
 {
 "text": "Und das war Lena vor zwei Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
-"start": 4.556,
-"end": 9.954,
+"start": 4.021,
+"end": 9.691,
 "words": [
 {
 "w": "Und",
-"start": 4.556,
-"end": 4.767
+"start": 4.021,
+"end": 4.204
 },
 {
 "w": "das",
-"start": 4.767,
-"end": 4.946
+"start": 4.204,
+"end": 4.407
 },
 {
 "w": "war",
-"start": 4.946,
-"end": 5.089
+"start": 4.407,
+"end": 4.554
 },
 {
 "w": "Lena",
-"start": 5.089,
-"end": 5.393
+"start": 4.554,
+"end": 4.903
 },
 {
 "w": "vor",
-"start": 5.393,
-"end": 5.591
+"start": 4.903,
+"end": 5.069
 },
 {
 "w": "zwei",
-"start": 5.591,
-"end": 5.789
+"start": 5.069,
+"end": 5.271
 },
 {
 "w": "Tagen,",
-"start": 5.789,
-"end": 6.223
+"start": 5.271,
+"end": 5.75
 },
 {
 "w": "als",
-"start": 6.223,
-"end": 6.372
+"start": 5.75,
+"end": 5.897
 },
 {
 "w": "ihr",
-"start": 6.372,
-"end": 6.527
+"start": 5.897,
+"end": 6.082
 },
 {
 "w": "Kater",
-"start": 6.527,
-"end": 6.868
+"start": 6.082,
+"end": 6.45
 },
 {
 "w": "aus",
-"start": 6.868,
-"end": 7.066
+"start": 6.45,
+"end": 6.708
 },
 {
 "w": "Versehen",
-"start": 7.066,
-"end": 7.531
+"start": 6.708,
+"end": 7.186
 },
 {
 "w": "ihren",
-"start": 7.531,
-"end": 7.835
+"start": 7.186,
+"end": 7.48
 },
 {
 "w": "Schwarm",
-"start": 7.835,
-"end": 8.125
+"start": 7.48,
+"end": 7.756
 },
 {
 "w": "Jonas",
-"start": 8.125,
-"end": 8.485
+"start": 7.756,
+"end": 8.161
 },
 {
 "w": "zum",
-"start": 8.485,
-"end": 8.664
+"start": 8.161,
+"end": 8.364
 },
 {
 "w": "Abiball",
-"start": 8.664,
-"end": 9.185
+"start": 8.364,
+"end": 8.879
 },
 {
 "w": "eingeladen",
-"start": 9.185,
-"end": 9.755
+"start": 8.879,
+"end": 9.504
 },
 {
 "w": "hat.",
-"start": 9.755,
-"end": 9.954
+"start": 9.504,
+"end": 9.691
 }
 ]
 },
 {
 "text": "Das Problem:",
-"start": 10.072,
-"end": 10.72,
+"start": 9.746,
+"end": 10.371,
 "words": [
 {
 "w": "Das",
-"start": 10.072,
-"end": 10.348
+"start": 9.746,
+"end": 9.94
 },
 {
 "w": "Problem:",
-"start": 10.348,
-"end": 10.72
+"start": 9.94,
+"end": 10.371
 }
 ]
 },
 {
 "text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in zwölf Tagen.",
-"start": 10.776,
-"end": 14.314,
+"start": 10.523,
+"end": 14.363,
 "words": [
 {
 "w": "Jonas",
-"start": 10.776,
-"end": 11.143
+"start": 10.523,
+"end": 10.93
 },
 {
 "w": "hat",
-"start": 11.143,
-"end": 11.279
+"start": 10.93,
+"end": 11.091
 },
 {
 "w": "sie",
-"start": 11.279,
-"end": 11.415
+"start": 11.091,
+"end": 11.252
 },
 {
 "w": "noch",
-"start": 11.415,
-"end": 11.607
+"start": 11.252,
+"end": 11.451
 },
 {
 "w": "nie",
-"start": 11.607,
-"end": 11.798
+"start": 11.451,
+"end": 11.649
 },
 {
 "w": "ohne",
-"start": 11.798,
-"end": 12.052
+"start": 11.649,
+"end": 11.935
 },
 {
 "w": "Kapuze",
-"start": 12.052,
-"end": 12.515
+"start": 11.935,
+"end": 12.419
 },
 {
 "w": "gesehen,",
-"start": 12.515,
-"end": 12.967
+"start": 12.419,
+"end": 12.892
 },
 {
 "w": "und",
-"start": 12.967,
-"end": 13.103
+"start": 12.892,
+"end": 13.053
 },
 {
 "w": "der",
-"start": 13.103,
-"end": 13.239
+"start": 13.053,
+"end": 13.215
 },
 {
 "w": "Ball",
-"start": 13.239,
-"end": 13.43
+"start": 13.215,
+"end": 13.413
 },
 {
 "w": "ist",
-"start": 13.43,
-"end": 13.585
+"start": 13.413,
+"end": 13.574
 },
 {
 "w": "in",
-"start": 13.585,
-"end": 13.739
+"start": 13.574,
+"end": 13.736
 },
 {
 "w": "zwölf",
-"start": 13.739,
-"end": 13.968
+"start": 13.736,
+"end": 14.008
 },
 {
 "w": "Tagen.",
-"start": 13.968,
-"end": 14.314
+"start": 14.008,
+"end": 14.363
 }
 ]
 },
 {
 "text": "Und jetzt das, was knapp verloren hat:",
-"start": 14.381,
-"end": 16.129,
+"start": 14.419,
+"end": 16.193,
 "words": [
 {
 "w": "Und",
-"start": 14.381,
-"end": 14.537
+"start": 14.419,
+"end": 14.59
 },
 {
 "w": "jetzt",
-"start": 14.537,
-"end": 14.745
+"start": 14.59,
+"end": 14.855
 },
 {
 "w": "das,",
-"start": 14.745,
-"end": 14.991
+"start": 14.855,
+"end": 15.083
 },
 {
 "w": "was",
-"start": 14.991,
-"end": 15.199
+"start": 15.083,
+"end": 15.256
 },
 {
 "w": "knapp",
-"start": 15.199,
-"end": 15.407
+"start": 15.256,
+"end": 15.503
 },
 {
 "w": "verloren",
-"start": 15.407,
-"end": 15.939
+"start": 15.503,
+"end": 15.984
 },
 {
 "w": "hat:",
-"start": 15.939,
-"end": 16.129
+"start": 15.984,
+"end": 16.193
 }
 ]
 },
 {
 "text": "das Zimmer.",
-"start": 16.235,
-"end": 16.83,
+"start": 16.33,
+"end": 16.967,
 "words": [
 {
 "w": "das",
-"start": 16.235,
-"end": 16.446
+"start": 16.33,
+"end": 16.579
 },
 {
 "w": "Zimmer.",
-"start": 16.446,
-"end": 16.83
+"start": 16.579,
+"end": 16.967
 }
 ]
 },
 {
 "text": "Ein Wäscheberg bis zum Fenster, vierzehn Tassen mit Eigenleben und die Pizza aus dem März.",
-"start": 16.913,
-"end": 21.341,
+"start": 17.022,
+"end": 21.775,
 "words": [
 {
 "w": "Ein",
-"start": 16.913,
-"end": 17.085
+"start": 17.022,
+"end": 17.24
 },
 {
 "w": "Wäscheberg",
-"start": 17.085,
-"end": 17.593
+"start": 17.24,
+"end": 17.833
 },
 {
 "w": "bis",
-"start": 17.593,
-"end": 17.797
+"start": 17.833,
+"end": 18.006
 },
 {
 "w": "zum",
-"start": 17.797,
-"end": 17.963
+"start": 18.006,
+"end": 18.179
 },
 {
 "w": "Fenster,",
-"start": 17.963,
-"end": 18.454
+"start": 18.179,
+"end": 18.669
 },
 {
 "w": "vierzehn",
-"start": 18.454,
-"end": 18.823
+"start": 18.669,
+"end": 19.089
 },
 {
 "w": "Tassen",
-"start": 18.823,
-"end": 19.193
+"start": 19.089,
+"end": 19.472
 },
 {
 "w": "mit",
-"start": 19.193,
-"end": 19.396
+"start": 19.472,
+"end": 19.645
 },
 {
 "w": "Eigenleben",
-"start": 19.396,
-"end": 20.037
+"start": 19.645,
+"end": 20.385
 },
 {
 "w": "und",
-"start": 20.037,
-"end": 20.232
+"start": 20.385,
+"end": 20.593
 },
 {
 "w": "die",
-"start": 20.232,
-"end": 20.399
+"start": 20.593,
+"end": 20.766
 },
 {
 "w": "Pizza",
-"start": 20.399,
-"end": 20.731
+"start": 20.766,
+"end": 21.113
 },
 {
 "w": "aus",
-"start": 20.731,
-"end": 20.898
+"start": 21.113,
+"end": 21.286
 },
 {
 "w": "dem",
-"start": 20.898,
-"end": 21.064
+"start": 21.286,
+"end": 21.459
 },
 {
 "w": "März.",
-"start": 21.064,
-"end": 21.341
+"start": 21.459,
+"end": 21.775
+}
+]
+},
+{
+"text": "In einer Tasse wächst inzwischen ein eigener Pilz.",
+"start": 21.831,
+"end": 24.178,
+"words": [
+{
+"w": "In",
+"start": 21.831,
+"end": 22.014
+},
+{
+"w": "einer",
+"start": 22.014,
+"end": 22.33
+},
+{
+"w": "Tasse",
+"start": 22.33,
+"end": 22.627
+},
+{
+"w": "wächst",
+"start": 22.627,
+"end": 22.841
+},
+{
+"w": "inzwischen",
+"start": 22.841,
+"end": 23.278
+},
+{
+"w": "ein",
+"start": 23.278,
+"end": 23.436
+},
+{
+"w": "eigener",
+"start": 23.436,
+"end": 23.872
+},
+{
+"w": "Pilz.",
+"start": 23.872,
+"end": 24.178
 }
 ]
 },
 {
 "text": "Verbesserung Nummer eins:",
-"start": 21.436,
-"end": 22.545,
+"start": 24.305,
+"end": 25.428,
 "words": [
 {
 "w": "Verbesserung",
-"start": 21.436,
-"end": 22.011
+"start": 24.305,
+"end": 24.863
 },
 {
 "w": "Nummer",
-"start": 22.011,
-"end": 22.281
+"start": 24.863,
+"end": 25.132
 },
 {
 "w": "eins:",
-"start": 22.281,
-"end": 22.545
+"start": 25.132,
+"end": 25.428
 }
 ]
 },
 {
 "text": "der Wäscheberg.",
-"start": 22.665,
-"end": 23.367,
+"start": 25.543,
+"end": 26.341,
 "words": [
 {
 "w": "der",
-"start": 22.665,
-"end": 22.823
+"start": 25.543,
+"end": 25.712
 },
 {
 "w": "Wäscheberg.",
-"start": 22.823,
-"end": 23.367
+"start": 25.712,
+"end": 26.341
+}
+]
+},
+{
+"text": "Drei Maschinen, und danach macht die Waschmaschine Geräusche, die sie vorher nicht gemacht hat.",
+"start": 26.397,
+"end": 30.465,
+"words": [
+{
+"w": "Drei",
+"start": 26.397,
+"end": 26.625
+},
+{
+"w": "Maschinen,",
+"start": 26.625,
+"end": 27.176
+},
+{
+"w": "und",
+"start": 27.176,
+"end": 27.334
+},
+{
+"w": "danach",
+"start": 27.334,
+"end": 27.652
+},
+{
+"w": "macht",
+"start": 27.652,
+"end": 27.811
+},
+{
+"w": "die",
+"start": 27.811,
+"end": 27.97
+},
+{
+"w": "Waschmaschine",
+"start": 27.97,
+"end": 28.587
+},
+{
+"w": "Geräusche,",
+"start": 28.587,
+"end": 29.1
+},
+{
+"w": "die",
+"start": 29.1,
+"end": 29.24
+},
+{
+"w": "sie",
+"start": 29.24,
+"end": 29.399
+},
+{
+"w": "vorher",
+"start": 29.399,
+"end": 29.754
+},
+{
+"w": "nicht",
+"start": 29.754,
+"end": 29.95
+},
+{
+"w": "gemacht",
+"start": 29.95,
+"end": 30.268
+},
+{
+"w": "hat.",
+"start": 30.268,
+"end": 30.465
 }
 ]
 },
 {
 "text": "Ganz unten findet Lena drei Socken, einen Controller und Brösel.",
-"start": 23.469,
-"end": 26.866,
+"start": 30.485,
+"end": 33.973,
 "words": [
 {
 "w": "Ganz",
-"start": 23.469,
-"end": 23.709
+"start": 30.485,
+"end": 30.728
 },
 {
 "w": "unten",
-"start": 23.709,
-"end": 24.046
+"start": 30.728,
+"end": 31.072
 },
 {
 "w": "findet",
-"start": 24.046,
-"end": 24.364
+"start": 31.072,
+"end": 31.397
 },
 {
 "w": "Lena",
-"start": 24.364,
-"end": 24.719
+"start": 31.397,
+"end": 31.741
 },
 {
 "w": "drei",
-"start": 24.719,
-"end": 24.925
+"start": 31.741,
+"end": 31.968
 },
 {
 "w": "Socken,",
-"start": 24.925,
-"end": 25.373
+"start": 31.968,
+"end": 32.411
 },
 {
 "w": "einen",
-"start": 25.373,
-"end": 25.648
+"start": 32.411,
+"end": 32.698
 },
 {
 "w": "Controller",
-"start": 25.648,
-"end": 26.231
+"start": 32.698,
+"end": 33.334
 },
 {
 "w": "und",
-"start": 26.231,
-"end": 26.427
+"start": 33.334,
+"end": 33.518
 },
 {
 "w": "Brösel.",
-"start": 26.427,
-"end": 26.866
+"start": 33.518,
+"end": 33.973
+}
+]
+},
+{
+"text": "Brösel war seit Donnerstag vermisst.",
+"start": 34.029,
+"end": 35.733,
+"words": [
+{
+"w": "Brösel",
+"start": 34.029,
+"end": 34.434
+},
+{
+"w": "war",
+"start": 34.434,
+"end": 34.585
+},
+{
+"w": "seit",
+"start": 34.585,
+"end": 34.809
+},
+{
+"w": "Donnerstag",
+"start": 34.809,
+"end": 35.315
+},
+{
+"w": "vermisst.",
+"start": 35.315,
+"end": 35.733
 }
 ]
 },
 {
 "text": "Verbesserung Nummer zwei:",
-"start": 26.922,
-"end": 28.072,
+"start": 35.789,
+"end": 36.871,
 "words": [
 {
 "w": "Verbesserung",
-"start": 26.922,
-"end": 27.49
+"start": 35.789,
+"end": 36.343
 },
 {
 "w": "Nummer",
-"start": 27.49,
-"end": 27.802
+"start": 36.343,
+"end": 36.646
 },
 {
 "w": "zwei:",
-"start": 27.802,
-"end": 28.072
+"start": 36.646,
+"end": 36.871
 }
 ]
 },
 {
 "text": "die Pizza.",
-"start": 28.109,
-"end": 28.658,
+"start": 37.019,
+"end": 37.608,
 "words": [
 {
 "w": "die",
-"start": 28.109,
-"end": 28.256
+"start": 37.019,
+"end": 37.187
 },
 {
 "w": "Pizza.",
-"start": 28.256,
-"end": 28.658
+"start": 37.187,
+"end": 37.608
 }
 ]
 },
 {
 "text": "Mama trägt sie mit Gummihandschuhen raus.",
-"start": 28.714,
-"end": 30.508,
+"start": 37.663,
+"end": 39.558,
 "words": [
 {
 "w": "Mama",
-"start": 28.714,
-"end": 29.028
+"start": 37.663,
+"end": 37.997
 },
 {
 "w": "trägt",
-"start": 29.028,
-"end": 29.239
+"start": 37.997,
+"end": 38.212
 },
 {
 "w": "sie",
-"start": 29.239,
-"end": 29.376
+"start": 38.212,
+"end": 38.354
 },
 {
 "w": "mit",
-"start": 29.376,
-"end": 29.532
+"start": 38.354,
+"end": 38.514
 },
 {
 "w": "Gummihandschuhen",
-"start": 29.532,
-"end": 30.236
+"start": 38.514,
+"end": 39.278
 },
 {
 "w": "raus.",
-"start": 30.236,
-"end": 30.508
+"start": 39.278,
+"end": 39.558
 }
 ]
 },
 {
 "text": "Und mit Grillzange.",
-"start": 30.53,
-"end": 31.646,
+"start": 39.614,
+"end": 40.679,
 "words": [
 {
 "w": "Und",
-"start": 30.53,
-"end": 30.785
+"start": 39.614,
+"end": 39.851
 },
 {
 "w": "mit",
-"start": 30.785,
-"end": 30.972
+"start": 39.851,
+"end": 40.031
 },
 {
 "w": "Grillzange.",
-"start": 30.972,
-"end": 31.646
+"start": 40.031,
+"end": 40.679
+}
+]
+},
+{
+"text": "Die Grillzange wird danach auch entsorgt.",
+"start": 40.735,
+"end": 42.532,
+"words": [
+{
+"w": "Die",
+"start": 40.735,
+"end": 40.882
+},
+{
+"w": "Grillzange",
+"start": 40.882,
+"end": 41.392
+},
+{
+"w": "wird",
+"start": 41.392,
+"end": 41.593
+},
+{
+"w": "danach",
+"start": 41.593,
+"end": 41.908
+},
+{
+"w": "auch",
+"start": 41.908,
+"end": 42.103
+},
+{
+"w": "entsorgt.",
+"start": 42.103,
+"end": 42.532
+}
+]
+},
+{
+"text": "Mama muss kurz an die frische Luft.",
+"start": 42.587,
+"end": 44.076,
+"words": [
+{
+"w": "Mama",
+"start": 42.587,
+"end": 42.904
+},
+{
+"w": "muss",
+"start": 42.904,
+"end": 43.098
+},
+{
+"w": "kurz",
+"start": 43.098,
+"end": 43.292
+},
+{
+"w": "an",
+"start": 43.292,
+"end": 43.43
+},
+{
+"w": "die",
+"start": 43.43,
+"end": 43.55
+},
+{
+"w": "frische",
+"start": 43.55,
+"end": 43.845
+},
+{
+"w": "Luft.",
+"start": 43.845,
+"end": 44.076
 }
 ]
 },
 {
 "text": "Verbesserung Nummer drei:",
-"start": 31.701,
-"end": 32.773,
+"start": 44.156,
+"end": 45.236,
 "words": [
 {
 "w": "Verbesserung",
-"start": 31.701,
-"end": 32.266
+"start": 44.156,
+"end": 44.727
 },
 {
 "w": "Nummer",
-"start": 32.266,
-"end": 32.549
+"start": 44.727,
+"end": 45.011
 },
 {
 "w": "drei:",
-"start": 32.549,
-"end": 32.773
+"start": 45.011,
+"end": 45.236
 }
 ]
 },
 {
 "text": "Rollladen hoch.",
-"start": 32.883,
-"end": 33.667,
+"start": 45.362,
+"end": 46.215,
 "words": [
 {
 "w": "Rollladen",
-"start": 32.883,
-"end": 33.421
+"start": 45.362,
+"end": 45.946
 },
 {
 "w": "hoch.",
-"start": 33.421,
-"end": 33.667
+"start": 45.946,
+"end": 46.215
 }
 ]
 },
 {
 "text": "Zum ersten Mal seit Ostern scheint die Sonne rein.",
-"start": 33.744,
-"end": 36.116,
+"start": 46.27,
+"end": 48.65,
 "words": [
 {
 "w": "Zum",
-"start": 33.744,
-"end": 33.967
+"start": 46.27,
+"end": 46.496
 },
 {
 "w": "ersten",
-"start": 33.967,
-"end": 34.349
+"start": 46.496,
+"end": 46.88
 },
 {
 "w": "Mal",
-"start": 34.349,
-"end": 34.541
+"start": 46.88,
+"end": 47.09
 },
 {
 "w": "seit",
-"start": 34.541,
-"end": 34.769
+"start": 47.09,
+"end": 47.3
 },
 {
 "w": "Ostern",
-"start": 34.769,
-"end": 35.165
+"start": 47.3,
+"end": 47.696
 },
 {
 "w": "scheint",
-"start": 35.165,
-"end": 35.381
+"start": 47.696,
+"end": 47.912
 },
 {
 "w": "die",
-"start": 35.381,
-"end": 35.535
+"start": 47.912,
+"end": 48.067
 },
 {
 "w": "Sonne",
-"start": 35.535,
-"end": 35.862
+"start": 48.067,
+"end": 48.414
 },
 {
 "w": "rein.",
-"start": 35.862,
-"end": 36.116
+"start": 48.414,
+"end": 48.65
 }
 ]
 },
 {
 "text": "Brösel faucht sie an.",
-"start": 36.164,
-"end": 37.214,
+"start": 48.706,
+"end": 49.792,
 "words": [
 {
 "w": "Brösel",
-"start": 36.164,
-"end": 36.591
+"start": 48.706,
+"end": 49.143
 },
 {
 "w": "faucht",
-"start": 36.591,
-"end": 36.825
+"start": 49.143,
+"end": 49.4
 },
 {
 "w": "sie",
-"start": 36.825,
-"end": 37.023
+"start": 49.4,
+"end": 49.601
 },
 {
 "w": "an.",
-"start": 37.023,
-"end": 37.214
+"start": 49.601,
+"end": 49.792
+}
+]
+},
+{
+"text": "Lena auch.",
+"start": 49.847,
+"end": 50.505,
+"words": [
+{
+"w": "Lena",
+"start": 49.847,
+"end": 50.225
+},
+{
+"w": "auch.",
+"start": 50.225,
+"end": 50.505
 }
 ]
 },
 {
 "text": "Vorher Chips-Höhle, nachher ein richtiges Zimmer.",
-"start": 37.295,
-"end": 39.908,
+"start": 50.615,
+"end": 53.375,
 "words": [
 {
 "w": "Vorher",
-"start": 37.295,
-"end": 37.709
+"start": 50.615,
+"end": 51.057
 },
 {
 "w": "Chips-Höhle,",
-"start": 37.709,
-"end": 38.383
+"start": 51.057,
+"end": 51.766
 },
 {
 "w": "nachher",
-"start": 38.383,
-"end": 38.819
+"start": 51.766,
+"end": 52.196
 },
 {
 "w": "ein",
-"start": 38.819,
-"end": 38.993
+"start": 52.196,
+"end": 52.412
 },
 {
 "w": "richtiges",
-"start": 38.993,
-"end": 39.549
+"start": 52.412,
+"end": 52.985
 },
 {
 "w": "Zimmer.",
-"start": 39.549,
-"end": 39.908
+"start": 52.985,
+"end": 53.375
+}
+]
+},
+{
+"text": "Sogar der Teppich ist eigentlich rosa.",
+"start": 53.43,
+"end": 55.309,
+"words": [
+{
+"w": "Sogar",
+"start": 53.43,
+"end": 53.741
+},
+{
+"w": "der",
+"start": 53.741,
+"end": 53.882
+},
+{
+"w": "Teppich",
+"start": 53.882,
+"end": 54.238
+},
+{
+"w": "ist",
+"start": 54.238,
+"end": 54.435
+},
+{
+"w": "eigentlich",
+"start": 54.435,
+"end": 54.913
+},
+{
+"w": "rosa.",
+"start": 54.913,
+"end": 55.309
+}
+]
+},
+{
+"text": "Brösel legt sich sofort drauf und haart ihn wieder voll.",
+"start": 55.37,
+"end": 57.979,
+"words": [
+{
+"w": "Brösel",
+"start": 55.37,
+"end": 55.791
+},
+{
+"w": "legt",
+"start": 55.791,
+"end": 55.989
+},
+{
+"w": "sich",
+"start": 55.989,
+"end": 56.192
+},
+{
+"w": "sofort",
+"start": 56.192,
+"end": 56.594
+},
+{
+"w": "drauf",
+"start": 56.594,
+"end": 56.878
+},
+{
+"w": "und",
+"start": 56.878,
+"end": 57.051
+},
+{
+"w": "haart",
+"start": 57.051,
+"end": 57.262
+},
+{
+"w": "ihn",
+"start": 57.262,
+"end": 57.435
+},
+{
+"w": "wieder",
+"start": 57.435,
+"end": 57.727
+},
+{
+"w": "voll.",
+"start": 57.727,
+"end": 57.979
 }
 ]
 },
 {
 "text": "Nur leider ist der Spiegel jetzt auch sauber.",
-"start": 39.964,
-"end": 41.816,
+"start": 58.0,
+"end": 60.109,
 "words": [
 {
 "w": "Nur",
-"start": 39.964,
-"end": 40.121
+"start": 58.0,
+"end": 58.207
 },
 {
 "w": "leider",
-"start": 40.121,
-"end": 40.419
+"start": 58.207,
+"end": 58.55
 },
 {
 "w": "ist",
-"start": 40.419,
-"end": 40.559
+"start": 58.55,
+"end": 58.702
 },
 {
 "w": "der",
-"start": 40.559,
-"end": 40.717
+"start": 58.702,
+"end": 58.854
 },
 {
 "w": "Spiegel",
-"start": 40.717,
-"end": 41.071
+"start": 58.854,
+"end": 59.234
 },
 {
 "w": "jetzt",
-"start": 41.071,
-"end": 41.247
+"start": 59.234,
+"end": 59.462
 },
 {
 "w": "auch",
-"start": 41.247,
-"end": 41.443
+"start": 59.462,
+"end": 59.689
 },
 {
 "w": "sauber.",
-"start": 41.443,
-"end": 41.816
+"start": 59.689,
+"end": 60.109
 }
 ]
 },
 {
 "text": "Soll Lena ihre Pickel loswerden?",
-"start": 41.868,
-"end": 43.313,
+"start": 60.139,
+"end": 61.7,
 "words": [
 {
 "w": "Soll",
-"start": 41.868,
-"end": 42.063
+"start": 60.139,
+"end": 60.321
 },
 {
 "w": "Lena",
-"start": 42.063,
-"end": 42.3
+"start": 60.321,
+"end": 60.607
 },
 {
 "w": "ihre",
-"start": 42.3,
-"end": 42.574
+"start": 60.607,
+"end": 60.893
 },
 {
 "w": "Pickel",
-"start": 42.574,
-"end": 42.829
+"start": 60.893,
+"end": 61.179
 },
 {
 "w": "loswerden?",
-"start": 42.829,
-"end": 43.313
+"start": 61.179,
+"end": 61.7
 }
 ]
 },
 {
 "text": "Oder ihre gelben Zähne?",
-"start": 43.33,
-"end": 44.414,
+"start": 61.7,
+"end": 62.807,
 "words": [
 {
 "w": "Oder",
-"start": 43.33,
-"end": 43.553
+"start": 61.7,
+"end": 61.929
 },
 {
 "w": "ihre",
-"start": 43.553,
-"end": 43.803
+"start": 61.929,
+"end": 62.182
 },
 {
 "w": "gelben",
-"start": 43.803,
-"end": 44.092
+"start": 62.182,
+"end": 62.455
 },
 {
 "w": "Zähne?",
-"start": 44.092,
-"end": 44.414
+"start": 62.455,
+"end": 62.807
 }
 ]
 },
 {
 "text": "Kommentiert ein Wort.",
-"start": 44.469,
-"end": 45.56,
+"start": 62.83,
+"end": 63.993,
 "words": [
 {
 "w": "Kommentiert",
-"start": 44.469,
-"end": 45.075
+"start": 62.83,
+"end": 63.49
 },
 {
 "w": "ein",
-"start": 45.075,
-"end": 45.258
+"start": 63.49,
+"end": 63.701
 },
 {
 "w": "Wort.",
-"start": 45.258,
-"end": 45.56
+"start": 63.701,
+"end": 63.993
 }
 ]
 }
 ],
-"duration": 45.81
+"duration": 64.24
 }

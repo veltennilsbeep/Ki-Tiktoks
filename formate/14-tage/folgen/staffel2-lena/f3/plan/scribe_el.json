@@ -21,86 +21,68 @@
     {
       "text": "Sie",
       "type": "word",
-      "start": 1.28,
+      "start": 1.36,
       "end": 1.44
     },
     {
-      "text": "macht",
+      "text": "sucht",
       "type": "word",
-      "start": 1.493,
-      "end": 1.6
+      "start": 1.52,
+      "end": 1.76
     },
     {
       "text": "gerade",
       "type": "word",
-      "start": 1.72,
-      "end": 1.92
+      "start": 1.84,
+      "end": 2.08
     },
     {
-      "text": "Schneeengel",
+      "text": "ihr",
       "type": "word",
-      "start": 2,
-      "end": 2.56
+      "start": 2.12,
+      "end": 2.24
     },
     {
-      "text": "auf",
+      "text": "Handy.",
       "type": "word",
-      "start": 2.6,
-      "end": 2.64
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "text": "Mit",
+      "type": "word",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 3.44,
+      "end": 3.52
+    },
+    {
+      "text": "Taschenlampe",
+      "type": "word",
+      "start": 3.6,
+      "end": 4.16
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 4.24,
+      "end": 4.32
     },
     {
       "text": "ihrem",
       "type": "word",
-      "start": 2.72,
-      "end": 2.88
+      "start": 4.4,
+      "end": 4.56
     },
     {
-      "text": "Teppich,",
+      "text": "Handy.",
       "type": "word",
-      "start": 2.96,
-      "end": 3.36
-    },
-    {
-      "text": "weil",
-      "type": "word",
-      "start": 3.4,
-      "end": 3.52
-    },
-    {
-      "text": "sie",
-      "type": "word",
-      "start": 3.56,
-      "end": 3.6
-    },
-    {
-      "text": "ihn",
-      "type": "word",
-      "start": 3.68,
-      "end": 3.76
-    },
-    {
-      "text": "zum",
-      "type": "word",
-      "start": 3.8,
-      "end": 4
-    },
-    {
-      "text": "ersten",
-      "type": "word",
-      "start": 4.08,
-      "end": 4.4
-    },
-    {
-      "text": "Mal",
-      "type": "word",
-      "start": 4.48,
-      "end": 4.64
-    },
-    {
-      "text": "sieht.",
-      "type": "word",
-      "start": 4.72,
-      "end": 5.04
+      "start": 4.64,
+      "end": 4.96
     },
     {
       "text": "Und",
@@ -111,7 +93,7 @@
     {
       "text": "das",
       "type": "word",
-      "start": 5.8,
+      "start": 5.76,
       "end": 5.92
     },
     {
@@ -124,12 +106,12 @@
       "text": "Lena",
       "type": "word",
       "start": 6.12,
-      "end": 6.32
+      "end": 6.4
     },
     {
       "text": "vor",
       "type": "word",
-      "start": 6.4,
+      "start": 6.48,
       "end": 6.56
     },
     {
@@ -153,752 +135,1100 @@
     {
       "text": "ihr",
       "type": "word",
-      "start": 7.653,
+      "start": 7.64,
       "end": 7.76
     },
     {
       "text": "Kater",
       "type": "word",
-      "start": 7.8,
-      "end": 8.08
+      "start": 7.84,
+      "end": 8.16
     },
     {
       "text": "aus",
       "type": "word",
-      "start": 8.16,
-      "end": 8.32
+      "start": 8.24,
+      "end": 8.48
     },
     {
       "text": "Versehen",
       "type": "word",
-      "start": 8.4,
-      "end": 8.8
+      "start": 8.6,
+      "end": 8.96
     },
     {
       "text": "ihren",
       "type": "word",
-      "start": 8.84,
-      "end": 9.04
+      "start": 9.04,
+      "end": 9.2
     },
     {
       "text": "Schwarm",
       "type": "word",
-      "start": 9.12,
-      "end": 9.44
+      "start": 9.28,
+      "end": 9.6
     },
     {
       "text": "Jonas",
       "type": "word",
-      "start": 9.56,
-      "end": 9.92
+      "start": 9.68,
+      "end": 10.08
     },
     {
       "text": "zum",
       "type": "word",
-      "start": 9.96,
-      "end": 10.08
+      "start": 10.16,
+      "end": 10.24
     },
     {
       "text": "Abiball",
       "type": "word",
-      "start": 10.16,
-      "end": 10.64
+      "start": 10.4,
+      "end": 10.8
     },
     {
       "text": "eingeladen",
       "type": "word",
-      "start": 10.72,
-      "end": 11.12
+      "start": 10.92,
+      "end": 11.36
     },
     {
       "text": "hat.",
       "type": "word",
-      "start": 11.2,
-      "end": 11.44
+      "start": 11.48,
+      "end": 11.84
     },
     {
       "text": "Das",
       "type": "word",
-      "start": 11.76,
-      "end": 11.92
+      "start": 12.08,
+      "end": 12.24
     },
     {
       "text": "Problem:",
       "type": "word",
-      "start": 12.16,
-      "end": 12.6
+      "start": 12.32,
+      "end": 12.8
     },
     {
       "text": "Jonas",
       "type": "word",
-      "start": 12.8,
-      "end": 13.12
+      "start": 13.2,
+      "end": 13.6
     },
     {
       "text": "hat",
       "type": "word",
-      "start": 13.2,
-      "end": 13.28
+      "start": 13.68,
+      "end": 13.76
     },
     {
       "text": "sie",
       "type": "word",
-      "start": 13.32,
-      "end": 13.36
+      "start": 13.84,
+      "end": 13.92
     },
     {
       "text": "noch",
       "type": "word",
-      "start": 13.44,
-      "end": 13.6
+      "start": 14,
+      "end": 14.08
     },
     {
       "text": "nie",
       "type": "word",
-      "start": 13.68,
-      "end": 13.84
+      "start": 14.24,
+      "end": 14.4
     },
     {
       "text": "ohne",
       "type": "word",
-      "start": 13.92,
-      "end": 14.08
+      "start": 14.48,
+      "end": 14.64
     },
     {
       "text": "Kapuze",
       "type": "word",
-      "start": 14.12,
-      "end": 14.56
+      "start": 14.72,
+      "end": 15.12
     },
     {
       "text": "gesehen,",
       "type": "word",
-      "start": 14.6,
-      "end": 15.28
-    },
-    {
-      "text": "und",
-      "type": "word",
-      "start": 15.36,
-      "end": 15.44
-    },
-    {
-      "text": "der",
-      "type": "word",
-      "start": 15.48,
-      "end": 15.52
-    },
-    {
-      "text": "Ball",
-      "type": "word",
-      "start": 15.6,
-      "end": 15.76
-    },
-    {
-      "text": "ist",
-      "type": "word",
-      "start": 15.84,
+      "start": 15.2,
       "end": 15.92
     },
     {
-      "text": "in",
+      "text": "und",
       "type": "word",
       "start": 16,
       "end": 16.08
     },
     {
-      "text": "zwölf",
+      "text": "der",
       "type": "word",
       "start": 16.16,
-      "end": 16.4
+      "end": 16.24
+    },
+    {
+      "text": "Ball",
+      "type": "word",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 16.56,
+      "end": 16.64
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 16.72,
+      "end": 16.8
+    },
+    {
+      "text": "zwölf",
+      "type": "word",
+      "start": 16.88,
+      "end": 17.12
     },
     {
       "text": "Tagen.",
       "type": "word",
-      "start": 16.48,
-      "end": 16.88
+      "start": 17.28,
+      "end": 17.92
     },
     {
       "text": "Und",
       "type": "word",
-      "start": 17.36,
-      "end": 17.44
+      "start": 18.24,
+      "end": 18.32
     },
     {
       "text": "jetzt",
       "type": "word",
-      "start": 17.52,
-      "end": 17.68
+      "start": 18.4,
+      "end": 18.64
     },
     {
       "text": "das,",
       "type": "word",
-      "start": 17.76,
-      "end": 18.04
+      "start": 18.76,
+      "end": 18.96
     },
     {
       "text": "was",
       "type": "word",
-      "start": 18.08,
-      "end": 18.24
+      "start": 19.04,
+      "end": 19.12
     },
     {
       "text": "knapp",
       "type": "word",
-      "start": 18.32,
-      "end": 18.48
+      "start": 19.2,
+      "end": 19.44
     },
     {
       "text": "verloren",
       "type": "word",
-      "start": 18.56,
-      "end": 18.96
+      "start": 19.52,
+      "end": 19.84
     },
     {
       "text": "hat:",
       "type": "word",
-      "start": 19.08,
-      "end": 19.28
+      "start": 19.92,
+      "end": 20.16
     },
     {
       "text": "das",
       "type": "word",
-      "start": 19.6,
-      "end": 19.76
+      "start": 20.56,
+      "end": 20.72
     },
     {
       "text": "Zimmer.",
       "type": "word",
-      "start": 19.84,
-      "end": 20.24
+      "start": 20.88,
+      "end": 21.44
     },
     {
       "text": "Ein",
       "type": "word",
-      "start": 20.56,
-      "end": 20.64
+      "start": 21.68,
+      "end": 21.84
     },
     {
       "text": "Wäscheberg",
       "type": "word",
-      "start": 20.72,
-      "end": 21.2
+      "start": 21.92,
+      "end": 22.48
     },
     {
       "text": "bis",
       "type": "word",
-      "start": 21.28,
-      "end": 21.44
+      "start": 22.56,
+      "end": 22.64
     },
     {
       "text": "zum",
       "type": "word",
-      "start": 21.52,
-      "end": 21.6
+      "start": 22.72,
+      "end": 22.8
     },
     {
       "text": "Fenster,",
       "type": "word",
-      "start": 21.68,
-      "end": 22.4
+      "start": 22.88,
+      "end": 23.6
     },
     {
       "text": "vierzehn",
       "type": "word",
-      "start": 22.48,
-      "end": 22.84
+      "start": 23.68,
+      "end": 24.08
     },
     {
       "text": "Tassen",
       "type": "word",
-      "start": 22.88,
-      "end": 23.2
+      "start": 24.16,
+      "end": 24.48
     },
     {
       "text": "mit",
       "type": "word",
-      "start": 23.28,
-      "end": 23.36
+      "start": 24.56,
+      "end": 24.64
     },
     {
       "text": "Eigenleben",
       "type": "word",
-      "start": 23.52,
-      "end": 23.92
+      "start": 24.72,
+      "end": 25.28
     },
     {
       "text": "und",
       "type": "word",
-      "start": 24.24,
-      "end": 24.4
+      "start": 25.6,
+      "end": 25.76
     },
     {
       "text": "die",
       "type": "word",
-      "start": 24.48,
-      "end": 24.56
+      "start": 25.84,
+      "end": 25.92
     },
     {
       "text": "Pizza",
       "type": "word",
-      "start": 24.64,
-      "end": 24.88
+      "start": 26,
+      "end": 26.24
     },
     {
       "text": "aus",
       "type": "word",
-      "start": 24.96,
-      "end": 25.04
+      "start": 26.32,
+      "end": 26.4
     },
     {
       "text": "dem",
       "type": "word",
-      "start": 25.12,
-      "end": 25.2
+      "start": 26.48,
+      "end": 26.56
     },
     {
       "text": "März.",
       "type": "word",
-      "start": 25.28,
-      "end": 25.68
+      "start": 26.64,
+      "end": 27.24
+    },
+    {
+      "text": "In",
+      "type": "word",
+      "start": 27.44,
+      "end": 27.52
+    },
+    {
+      "text": "einer",
+      "type": "word",
+      "start": 27.68,
+      "end": 27.84
+    },
+    {
+      "text": "Tasse",
+      "type": "word",
+      "start": 28,
+      "end": 28.24
+    },
+    {
+      "text": "wächst",
+      "type": "word",
+      "start": 28.28,
+      "end": 28.48
+    },
+    {
+      "text": "inzwischen",
+      "type": "word",
+      "start": 28.56,
+      "end": 28.88
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 28.96,
+      "end": 29.04
+    },
+    {
+      "text": "eigener",
+      "type": "word",
+      "start": 29.12,
+      "end": 29.44
+    },
+    {
+      "text": "Pilz.",
+      "type": "word",
+      "start": 29.52,
+      "end": 30
     },
     {
       "text": "Verbesserung",
       "type": "word",
-      "start": 26.24,
-      "end": 26.72
+      "start": 30.56,
+      "end": 31.04
     },
     {
       "text": "Nummer",
       "type": "word",
-      "start": 26.8,
-      "end": 26.96
+      "start": 31.12,
+      "end": 31.28
     },
     {
       "text": "eins:",
       "type": "word",
-      "start": 27.04,
-      "end": 27.44
+      "start": 31.36,
+      "end": 31.84
     },
     {
       "text": "der",
       "type": "word",
-      "start": 27.68,
-      "end": 27.76
+      "start": 32.08,
+      "end": 32.16
     },
     {
       "text": "Wäscheberg.",
       "type": "word",
-      "start": 27.84,
-      "end": 28.48
+      "start": 32.24,
+      "end": 33.08
     },
     {
-      "text": "Ganz",
+      "text": "Drei",
       "type": "word",
-      "start": 28.8,
-      "end": 29.04
+      "start": 33.28,
+      "end": 33.52
     },
     {
-      "text": "unten",
+      "text": "Maschinen,",
       "type": "word",
-      "start": 29.12,
-      "end": 29.36
-    },
-    {
-      "text": "findet",
-      "type": "word",
-      "start": 29.44,
-      "end": 29.68
-    },
-    {
-      "text": "Lena",
-      "type": "word",
-      "start": 29.72,
-      "end": 30
-    },
-    {
-      "text": "drei",
-      "type": "word",
-      "start": 30.08,
-      "end": 30.24
-    },
-    {
-      "text": "Socken,",
-      "type": "word",
-      "start": 30.32,
-      "end": 30.88
-    },
-    {
-      "text": "einen",
-      "type": "word",
-      "start": 30.933,
-      "end": 31.04
-    },
-    {
-      "text": "Controller",
-      "type": "word",
-      "start": 31.12,
-      "end": 31.68
+      "start": 33.6,
+      "end": 34.16
     },
     {
       "text": "und",
       "type": "word",
-      "start": 31.84,
-      "end": 32
+      "start": 34.24,
+      "end": 34.32
     },
     {
-      "text": "Brösel.",
+      "text": "danach",
       "type": "word",
-      "start": 32.08,
-      "end": 32.84
-    },
-    {
-      "text": "Verbesserung",
-      "type": "word",
-      "start": 33.12,
-      "end": 33.6
-    },
-    {
-      "text": "Nummer",
-      "type": "word",
-      "start": 33.68,
-      "end": 33.84
-    },
-    {
-      "text": "zwei:",
-      "type": "word",
-      "start": 34,
+      "start": 34.4,
       "end": 34.64
+    },
+    {
+      "text": "macht",
+      "type": "word",
+      "start": 34.72,
+      "end": 34.8
     },
     {
       "text": "die",
       "type": "word",
-      "start": 34.68,
-      "end": 34.72
+      "start": 34.88,
+      "end": 34.96
     },
     {
-      "text": "Pizza.",
+      "text": "Waschmaschine",
       "type": "word",
-      "start": 34.8,
-      "end": 35.4
+      "start": 35.04,
+      "end": 35.52
     },
     {
-      "text": "Mama",
+      "text": "Geräusche,",
       "type": "word",
-      "start": 35.6,
-      "end": 35.84
-    },
-    {
-      "text": "trägt",
-      "type": "word",
-      "start": 35.92,
+      "start": 35.64,
       "end": 36.16
     },
     {
-      "text": "sie",
+      "text": "die",
       "type": "word",
       "start": 36.2,
       "end": 36.24
     },
     {
-      "text": "mit",
+      "text": "sie",
       "type": "word",
       "start": 36.32,
       "end": 36.4
     },
     {
-      "text": "Gummihandschuhen",
+      "text": "vorher",
       "type": "word",
       "start": 36.48,
+      "end": 36.8
+    },
+    {
+      "text": "nicht",
+      "type": "word",
+      "start": 36.88,
       "end": 37.04
     },
     {
-      "text": "raus.",
+      "text": "gemacht",
       "type": "word",
       "start": 37.12,
-      "end": 37.6
+      "end": 37.36
     },
     {
-      "text": "Und",
+      "text": "hat.",
       "type": "word",
-      "start": 37.76,
-      "end": 38
+      "start": 37.44,
+      "end": 37.8
     },
     {
-      "text": "mit",
+      "text": "Ganz",
       "type": "word",
-      "start": 38.08,
-      "end": 38.16
+      "start": 38,
+      "end": 38.24
     },
     {
-      "text": "Grillzange.",
+      "text": "unten",
       "type": "word",
-      "start": 38.24,
-      "end": 39.16
+      "start": 38.32,
+      "end": 38.56
     },
     {
-      "text": "Verbesserung",
+      "text": "findet",
       "type": "word",
-      "start": 39.44,
-      "end": 40
+      "start": 38.64,
+      "end": 38.88
     },
     {
-      "text": "Nummer",
+      "text": "Lena",
       "type": "word",
-      "start": 40.04,
-      "end": 40.16
+      "start": 38.92,
+      "end": 39.2
     },
     {
-      "text": "drei:",
+      "text": "drei",
+      "type": "word",
+      "start": 39.24,
+      "end": 39.44
+    },
+    {
+      "text": "Socken,",
+      "type": "word",
+      "start": 39.52,
+      "end": 40.08
+    },
+    {
+      "text": "einen",
+      "type": "word",
+      "start": 40.12,
+      "end": 40.24
+    },
+    {
+      "text": "Controller",
       "type": "word",
       "start": 40.32,
-      "end": 40.64
+      "end": 40.96
     },
     {
-      "text": "Rollladen",
+      "text": "und",
       "type": "word",
-      "start": 41.04,
-      "end": 41.44
+      "start": 41.12,
+      "end": 41.2
     },
     {
-      "text": "hoch.",
+      "text": "Brösel.",
       "type": "word",
-      "start": 41.52,
-      "end": 41.84
-    },
-    {
-      "text": "Zum",
-      "type": "word",
-      "start": 42.16,
-      "end": 42.4
-    },
-    {
-      "text": "ersten",
-      "type": "word",
-      "start": 42.48,
-      "end": 42.8
-    },
-    {
-      "text": "Mal",
-      "type": "word",
-      "start": 42.88,
-      "end": 43.04
-    },
-    {
-      "text": "seit",
-      "type": "word",
-      "start": 43.08,
-      "end": 43.28
-    },
-    {
-      "text": "Ostern",
-      "type": "word",
-      "start": 43.36,
-      "end": 43.76
-    },
-    {
-      "text": "scheint",
-      "type": "word",
-      "start": 43.787,
-      "end": 44
-    },
-    {
-      "text": "die",
-      "type": "word",
-      "start": 44.04,
-      "end": 44.08
-    },
-    {
-      "text": "Sonne",
-      "type": "word",
-      "start": 44.16,
-      "end": 44.4
-    },
-    {
-      "text": "rein.",
-      "type": "word",
-      "start": 44.44,
-      "end": 45.04
+      "start": 41.36,
+      "end": 42.08
     },
     {
       "text": "Brösel",
       "type": "word",
-      "start": 45.12,
-      "end": 45.52
+      "start": 42.32,
+      "end": 42.72
     },
     {
-      "text": "faucht",
+      "text": "war",
       "type": "word",
-      "start": 45.56,
-      "end": 45.76
+      "start": 42.8,
+      "end": 42.88
+    },
+    {
+      "text": "seit",
+      "type": "word",
+      "start": 42.92,
+      "end": 43.12
+    },
+    {
+      "text": "Donnerstag",
+      "type": "word",
+      "start": 43.2,
+      "end": 43.6
+    },
+    {
+      "text": "vermisst.",
+      "type": "word",
+      "start": 43.68,
+      "end": 44.4
+    },
+    {
+      "text": "Verbesserung",
+      "type": "word",
+      "start": 44.72,
+      "end": 45.2
+    },
+    {
+      "text": "Nummer",
+      "type": "word",
+      "start": 45.28,
+      "end": 45.44
+    },
+    {
+      "text": "zwei:",
+      "type": "word",
+      "start": 45.6,
+      "end": 45.92
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 46.24,
+      "end": 46.32
+    },
+    {
+      "text": "Pizza.",
+      "type": "word",
+      "start": 46.4,
+      "end": 47.04
+    },
+    {
+      "text": "Mama",
+      "type": "word",
+      "start": 47.28,
+      "end": 47.52
+    },
+    {
+      "text": "trägt",
+      "type": "word",
+      "start": 47.6,
+      "end": 47.84
     },
     {
       "text": "sie",
       "type": "word",
-      "start": 45.84,
-      "end": 45.92
-    },
-    {
-      "text": "an.",
-      "type": "word",
-      "start": 46.04,
-      "end": 46.48
-    },
-    {
-      "text": "Vorher",
-      "type": "word",
-      "start": 46.56,
-      "end": 46.88
-    },
-    {
-      "text": "Chips-Höhle,",
-      "type": "word",
-      "start": 46.96,
-      "end": 47.84
-    },
-    {
-      "text": "nachher",
-      "type": "word",
       "start": 47.88,
-      "end": 48.32
+      "end": 47.92
     },
     {
-      "text": "ein",
+      "text": "mit",
       "type": "word",
-      "start": 48.4,
-      "end": 48.48
+      "start": 48,
+      "end": 48.08
     },
     {
-      "text": "richtiges",
+      "text": "Gummihandschuhen",
       "type": "word",
-      "start": 48.56,
-      "end": 49.04
+      "start": 48.16,
+      "end": 48.8
     },
     {
-      "text": "Zimmer.",
+      "text": "raus.",
       "type": "word",
-      "start": 49.12,
+      "start": 48.88,
+      "end": 49.36
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 49.52,
       "end": 49.76
     },
     {
-      "text": "Nur",
+      "text": "mit",
       "type": "word",
       "start": 49.84,
       "end": 49.92
     },
     {
-      "text": "leider",
+      "text": "Grillzange.",
       "type": "word",
       "start": 50,
-      "end": 50.24
+      "end": 50.84
     },
     {
-      "text": "ist",
+      "text": "Die",
       "type": "word",
-      "start": 50.28,
-      "end": 50.32
-    },
-    {
-      "text": "der",
-      "type": "word",
-      "start": 50.4,
-      "end": 50.48
-    },
-    {
-      "text": "Spiegel",
-      "type": "word",
-      "start": 50.56,
-      "end": 50.88
-    },
-    {
-      "text": "jetzt",
-      "type": "word",
-      "start": 50.96,
+      "start": 51.04,
       "end": 51.12
+    },
+    {
+      "text": "Grillzange",
+      "type": "word",
+      "start": 51.16,
+      "end": 51.6
+    },
+    {
+      "text": "wird",
+      "type": "word",
+      "start": 51.68,
+      "end": 51.84
+    },
+    {
+      "text": "danach",
+      "type": "word",
+      "start": 51.92,
+      "end": 52.16
     },
     {
       "text": "auch",
       "type": "word",
-      "start": 51.16,
-      "end": 51.36
+      "start": 52.213,
+      "end": 52.32
     },
     {
-      "text": "sauber.",
+      "text": "entsorgt.",
       "type": "word",
-      "start": 51.4,
-      "end": 52.16
+      "start": 52.44,
+      "end": 53.08
     },
     {
-      "text": "Soll",
+      "text": "Mama",
       "type": "word",
-      "start": 52.24,
-      "end": 52.4
+      "start": 53.28,
+      "end": 53.52
+    },
+    {
+      "text": "muss",
+      "type": "word",
+      "start": 53.6,
+      "end": 53.76
+    },
+    {
+      "text": "kurz",
+      "type": "word",
+      "start": 53.84,
+      "end": 54
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 54.08,
+      "end": 54.16
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 54.2,
+      "end": 54.24
+    },
+    {
+      "text": "frische",
+      "type": "word",
+      "start": 54.28,
+      "end": 54.48
+    },
+    {
+      "text": "Luft.",
+      "type": "word",
+      "start": 54.56,
+      "end": 54.88
+    },
+    {
+      "text": "Verbesserung",
+      "type": "word",
+      "start": 55.44,
+      "end": 56
+    },
+    {
+      "text": "Nummer",
+      "type": "word",
+      "start": 56.04,
+      "end": 56.16
+    },
+    {
+      "text": "drei:",
+      "type": "word",
+      "start": 56.32,
+      "end": 56.64
+    },
+    {
+      "text": "Rollladen",
+      "type": "word",
+      "start": 57.04,
+      "end": 57.52
+    },
+    {
+      "text": "hoch.",
+      "type": "word",
+      "start": 57.56,
+      "end": 58.04
+    },
+    {
+      "text": "Zum",
+      "type": "word",
+      "start": 58.24,
+      "end": 58.48
+    },
+    {
+      "text": "ersten",
+      "type": "word",
+      "start": 58.56,
+      "end": 58.88
+    },
+    {
+      "text": "Mal",
+      "type": "word",
+      "start": 58.96,
+      "end": 59.12
+    },
+    {
+      "text": "seit",
+      "type": "word",
+      "start": 59.2,
+      "end": 59.36
+    },
+    {
+      "text": "Ostern",
+      "type": "word",
+      "start": 59.44,
+      "end": 59.84
+    },
+    {
+      "text": "scheint",
+      "type": "word",
+      "start": 59.867,
+      "end": 60.08
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 60.12,
+      "end": 60.16
+    },
+    {
+      "text": "Sonne",
+      "type": "word",
+      "start": 60.24,
+      "end": 60.48
+    },
+    {
+      "text": "rein.",
+      "type": "word",
+      "start": 60.56,
+      "end": 61
+    },
+    {
+      "text": "Brösel",
+      "type": "word",
+      "start": 61.2,
+      "end": 61.6
+    },
+    {
+      "text": "faucht",
+      "type": "word",
+      "start": 61.68,
+      "end": 61.92
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 62,
+      "end": 62.08
+    },
+    {
+      "text": "an.",
+      "type": "word",
+      "start": 62.2,
+      "end": 62.52
     },
     {
       "text": "Lena",
       "type": "word",
-      "start": 52.48,
-      "end": 52.64
+      "start": 62.72,
+      "end": 62.96
     },
     {
-      "text": "ihre",
+      "text": "auch.",
       "type": "word",
-      "start": 52.68,
-      "end": 52.88
+      "start": 63.04,
+      "end": 63.6
     },
     {
-      "text": "Pickel",
+      "text": "Vorher",
       "type": "word",
-      "start": 52.96,
-      "end": 53.12
+      "start": 63.84,
+      "end": 64.24
     },
     {
-      "text": "loswerden?",
+      "text": "Chips-Höhle,",
       "type": "word",
-      "start": 53.2,
-      "end": 54
+      "start": 64.32,
+      "end": 65.2
     },
     {
-      "text": "Oder",
+      "text": "nachher",
       "type": "word",
-      "start": 54.04,
-      "end": 54.16
-    },
-    {
-      "text": "ihre",
-      "type": "word",
-      "start": 54.24,
-      "end": 54.4
-    },
-    {
-      "text": "gelben",
-      "type": "word",
-      "start": 54.48,
-      "end": 54.64
-    },
-    {
-      "text": "Zähne?",
-      "type": "word",
-      "start": 54.8,
-      "end": 55.32
-    },
-    {
-      "text": "Kommentiert",
-      "type": "word",
-      "start": 55.52,
-      "end": 56.08
+      "start": 65.28,
+      "end": 65.68
     },
     {
       "text": "ein",
       "type": "word",
-      "start": 56.16,
-      "end": 56.24
+      "start": 65.76,
+      "end": 65.92
+    },
+    {
+      "text": "richtiges",
+      "type": "word",
+      "start": 66,
+      "end": 66.48
+    },
+    {
+      "text": "Zimmer.",
+      "type": "word",
+      "start": 66.56,
+      "end": 67.08
+    },
+    {
+      "text": "Sogar",
+      "type": "word",
+      "start": 67.28,
+      "end": 67.52
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 67.56,
+      "end": 67.6
+    },
+    {
+      "text": "Teppich",
+      "type": "word",
+      "start": 67.68,
+      "end": 68
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 68.08,
+      "end": 68.24
+    },
+    {
+      "text": "eigentlich",
+      "type": "word",
+      "start": 68.32,
+      "end": 68.72
+    },
+    {
+      "text": "rosa.",
+      "type": "word",
+      "start": 68.8,
+      "end": 69.4
+    },
+    {
+      "text": "Brösel",
+      "type": "word",
+      "start": 69.6,
+      "end": 70
+    },
+    {
+      "text": "legt",
+      "type": "word",
+      "start": 70.08,
+      "end": 70.24
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 70.293,
+      "end": 70.4
+    },
+    {
+      "text": "sofort",
+      "type": "word",
+      "start": 70.52,
+      "end": 70.88
+    },
+    {
+      "text": "drauf",
+      "type": "word",
+      "start": 70.96,
+      "end": 71.28
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 71.36,
+      "end": 71.44
+    },
+    {
+      "text": "haart",
+      "type": "word",
+      "start": 71.52,
+      "end": 71.68
+    },
+    {
+      "text": "ihn",
+      "type": "word",
+      "start": 71.76,
+      "end": 71.84
+    },
+    {
+      "text": "wieder",
+      "type": "word",
+      "start": 71.92,
+      "end": 72.08
+    },
+    {
+      "text": "voll.",
+      "type": "word",
+      "start": 72.12,
+      "end": 72.72
+    },
+    {
+      "text": "Nur",
+      "type": "word",
+      "start": 72.8,
+      "end": 72.96
+    },
+    {
+      "text": "leider",
+      "type": "word",
+      "start": 73.04,
+      "end": 73.28
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 73.36,
+      "end": 73.44
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 73.48,
+      "end": 73.52
+    },
+    {
+      "text": "Spiegel",
+      "type": "word",
+      "start": 73.6,
+      "end": 73.92
+    },
+    {
+      "text": "jetzt",
+      "type": "word",
+      "start": 74,
+      "end": 74.24
+    },
+    {
+      "text": "auch",
+      "type": "word",
+      "start": 74.28,
+      "end": 74.48
+    },
+    {
+      "text": "sauber.",
+      "type": "word",
+      "start": 74.56,
+      "end": 75.36
+    },
+    {
+      "text": "Soll",
+      "type": "word",
+      "start": 75.4,
+      "end": 75.52
+    },
+    {
+      "text": "Lena",
+      "type": "word",
+      "start": 75.6,
+      "end": 75.84
+    },
+    {
+      "text": "ihre",
+      "type": "word",
+      "start": 75.88,
+      "end": 76.08
+    },
+    {
+      "text": "Pickel",
+      "type": "word",
+      "start": 76.16,
+      "end": 76.4
+    },
+    {
+      "text": "loswerden?",
+      "type": "word",
+      "start": 76.44,
+      "end": 77.36
+    },
+    {
+      "text": "Oder",
+      "type": "word",
+      "start": 77.4,
+      "end": 77.52
+    },
+    {
+      "text": "ihre",
+      "type": "word",
+      "start": 77.56,
+      "end": 77.76
+    },
+    {
+      "text": "gelben",
+      "type": "word",
+      "start": 77.8,
+      "end": 78
+    },
+    {
+      "text": "Zähne?",
+      "type": "word",
+      "start": 78.08,
+      "end": 78.68
+    },
+    {
+      "text": "Kommentiert",
+      "type": "word",
+      "start": 78.88,
+      "end": 79.44
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 79.56,
+      "end": 79.68
     },
     {
       "text": "Wort.",
       "type": "word",
-      "start": 56.32,
-      "end": 56.88
+      "start": 79.76,
+      "end": 80.24
     }
   ]
 }

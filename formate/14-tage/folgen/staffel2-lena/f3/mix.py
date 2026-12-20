@@ -32,22 +32,27 @@ def src(f):
 cues = []   # (Datei, Start, Gain, Optionen)
 def q(f, t, g, **o): cues.append((f, t, g, o))
 def at(i, k, j=0, n=1): a, b = shot(i, j, n); return a + (b - a) * k
-# --- Staffel 2 Lena, Folge 3 (Zimmer) ---
-b0, b1 = shot(2, 1, 3); c0, c1 = shot(2, 2, 3); LAND = b0 + (b1 - b0) * 0.62
-q('glitzer.mp3', 0.1, 0.16, lp=6000); q('pop_klick.mp3', W('teppich'), 0.22)
-q('uebergang_swoosh.mp3', S(2) - 0.2, 0.25, length=1.2); q('swoosh_kurz.mp3', b0 + 0.15, 0.2); q('pop_whoosh.mp3', LAND - 0.03, 0.28); q('miau_cartoon.mp3', LAND + 0.08, 0.2, lp=6000)
+# --- Staffel 2 Lena, Folge 3 (Zimmer, 64 s; Intro: Suche mit Handy-Taschenlampe) ---
+b0, b1 = shot(3, 1, 3); c0, c1 = shot(3, 2, 3); LAND = b0 + (b1 - b0) * 0.62
+for tt in [0.35, 1.3, 2.25, 3.2, 4.15]: q('swoosh_kurz.mp3', tt, 0.12, lp=4000)     # Klamotten fliegen
+q('knipser_klick.mp3', W('taschenlampe') - 0.1, 0.2); q('pop_klick.mp3', W('handy', 1) - 0.05, 0.22); q('pop_klick.mp3', S(1) + 0.15, 0.18)
+q('uebergang_swoosh.mp3', S(3) - 0.2, 0.25, length=1.2); q('swoosh_kurz.mp3', b0 + 0.15, 0.2); q('pop_whoosh.mp3', LAND - 0.03, 0.28); q('miau_cartoon.mp3', LAND + 0.08, 0.2, lp=6000)
 q('nachricht.mp3', c0 + 0.05, 0.3); q('pop_klick.mp3', W('kapuze'), 0.22); q('popup_karte.mp3', W('ball') - 0.05, 0.22); q('uhr_tick.mp3', W('ball') + 0.2, 0.1, length=1.2)
-q('swoosh_kurz.mp3', S(5) - 0.05, 0.22); q('popup_karte.mp3', S(5) + 0.2, 0.22); q('fliegen.mp3', S(6), 0.1, length=1.5)
+q('swoosh_kurz.mp3', S(6) - 0.05, 0.22); q('popup_karte.mp3', S(6) + 0.2, 0.22); q('fliegen.mp3', S(7), 0.1, length=1.5)
 q('pop_klick.mp3', W('wäscheberg') - 0.1, 0.24); q('pop_klick.mp3', W('tassen') - 0.1, 0.24); q('pop_klick.mp3', W('märz') - 0.1, 0.24)
-q('swoosh_kurz.mp3', S(8) - 0.05, 0.22); q('popup_karte.mp3', S(9), 0.2)
-q('pop_klick.mp3', W('socken') - 0.1, 0.24); q('pop_klick.mp3', W('controller') - 0.1, 0.24); q('miau.mp3', W('brösel') - 0.05, 0.24, lp=6000); q('stempel.mp3', W('brösel') + 0.7, 0.32)
-q('swoosh_kurz.mp3', S(11) - 0.05, 0.22); q('blubb.mp3', S(12), 0.16, lp=3000); q('tuer_knarzt.mp3', S(13) - 0.1, 0.14, lp=5000)
-q('pop_klick.mp3', W('gummihandschuhen') - 0.1, 0.24); q('pop_klick.mp3', W('grillzange') - 0.1, 0.24); q('stempel.mp3', W('grillzange') + 0.55, 0.32)
-q('swoosh_kurz.mp3', S(15) - 0.05, 0.22); q('uebergang_swoosh.mp3', S(16) - 0.1, 0.22, length=1.1); q('glitzer.mp3', W('sonne') - 0.15, 0.22, lp=6000); q('voegel.mp3', W('sonne'), 0.12, length=2.0, lp=6000)
-q('miau.mp3', W('faucht') - 0.05, 0.22, lp=5000); q('stempel.mp3', W('an') + 0.1, 0.32)
-q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); q('pop_cluster.mp3', S(19) + (S(20) - S(19)) * 0.55, 0.16)
+q('blubb.mp3', S(9), 0.14, lp=3000); q('pop_klick.mp3', W('pilz') - 0.1, 0.24)
+q('swoosh_kurz.mp3', S(10) - 0.05, 0.22); q('popup_karte.mp3', S(12), 0.2); q('wasser.mp3', S(12), 0.1, length=2.0, lp=3000); q('platte_kratzer.mp3', W('geräusche') - 0.1, 0.16, lp=3000); q('fehler_summer.mp3', W('geräusche') + 0.3, 0.08, length=0.8, lp=2500)
+q('pop_klick.mp3', W('socken') - 0.1, 0.24); q('pop_klick.mp3', W('controller') - 0.1, 0.24); q('miau.mp3', W('brösel') - 0.05, 0.24, lp=6000)
+q('popup_karte.mp3', S(14), 0.22); q('stempel.mp3', S(14) + 1.05, 0.32)
+q('swoosh_kurz.mp3', S(15) - 0.05, 0.22); q('pop_klick.mp3', W('gummihandschuhen') - 0.1, 0.24); q('pop_klick.mp3', W('grillzange') - 0.1, 0.24)
+q('swoosh_kurz.mp3', W('entsorgt') - 0.35, 0.18); q('schnipp.mp3', W('entsorgt') + 0.08, 0.22, lp=5000); q('stempel.mp3', W('entsorgt') + 0.55, 0.32)
+q('luft_cartoon.mp3', W('luft') - 0.15, 0.2, lp=5000)
+q('swoosh_kurz.mp3', S(21) - 0.05, 0.22); q('uebergang_swoosh.mp3', S(22) - 0.1, 0.22, length=1.1); q('glitzer.mp3', W('sonne') - 0.15, 0.22, lp=6000); q('voegel.mp3', W('sonne'), 0.12, length=2.0, lp=6000)
+q('stempel.mp3', S(24) - 0.85, 0.32); q('miau.mp3', W('faucht') - 0.05, 0.22, lp=5000); q('luft_cartoon.mp3', S(25) + 0.1, 0.16, lp=4000)
+q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); q('pop_cluster.mp3', S(26) + (S(27) - S(26)) * 0.55, 0.16)
+q('pop_klick.mp3', W('teppich') - 0.1, 0.22); q('pop_klick.mp3', W('haart') - 0.1, 0.22); q('miau_cartoon.mp3', S(28) + 0.4, 0.14, lp=6000)
 q('fail_ton.mp3', W('sauber') - 0.1, 0.14); q('pop_klick.mp3', W('sauber'), 0.2)
-q('uebergang_swoosh.mp3', S(21) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(21) - 0.02, 0.16); q('pop_klick.mp3', S(22) - 0.02, 0.16); q('pop_cluster.mp3', S(23) + 0.05, 0.16)
+q('uebergang_swoosh.mp3', S(30) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(30) - 0.02, 0.16); q('pop_klick.mp3', S(31) - 0.02, 0.16); q('pop_cluster.mp3', S(32) + 0.05, 0.16)
 
 # Musik: animal_crossing_6am (Nils 09.12.), ab Videostart
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]
