@@ -7,7 +7,7 @@
    "titel": "Das gerettete Tier ist ein Kanarienvogel (Rettungs-Reihe Folge 3)",
    "dauer": "61,5 s",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "abfrage": "Zwergkaninchen vs. Degu",
    "was_neu": [
     "Erster Vogel in der Rettungs-Reihe: neues Kanarienvogel-Modell (fliegt, hüpft, badet, plustert sich auf, schläft, singt mit Noten)",
@@ -29,7 +29,9 @@
     "youtube_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
     "tiktok_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-tier-doku-kanarienvogel-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 477246095)",
+   "metricool_id": 477246095
   }
  ]
 }
