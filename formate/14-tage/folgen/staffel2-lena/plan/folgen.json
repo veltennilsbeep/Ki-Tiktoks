@@ -52,7 +52,7 @@
   ],
   "slot": "2026-12-21 18:00",
   "metricool_id": null,
-  "status": "gebaut (neu: Intro Pflaster, 63,3 s), Render startet automatisch nach F3 (scripts/kette_f3_f4.sh)",
+  "status": "gebaut (Intro Pflaster, 63,3 s) – HQ-Render + Upload macht der Einzel-Lauf „Lena F4 rendern“ (20.12. abends)",
   "dauer_s": 63.31,
   "musikabstand_db": 12.2
  }
