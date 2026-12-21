@@ -80,10 +80,11 @@
    "HEELS"
   ],
   "slot": "2026-12-22 18:00",
-  "metricool_id": null,
-  "status": "HQ-Render (gebaut, 3 Prüfrunden)",
-  "dauer_s": 65.21,
+  "metricool_id": 478685460,
+  "status": "eingeplant",
+  "dauer_s": 65.2,
   "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js",
-  "musikabstand_db": 12.3
+  "musikabstand_db": 15.1,
+  "video": "videos/2026-12-22-14tage-lena-folge6.mp4"
  }
 ]
