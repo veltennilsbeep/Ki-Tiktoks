@@ -51,11 +51,13 @@
    "BRILLE",
    "MONOBRAUE"
   ],
-  "slot": "2026-12-21 18:00",
-  "metricool_id": null,
-  "status": "HQ-Render läuft im Chat (seit 08:10, Ziel 21.12. 18:00)",
+  "slot": "2026-12-21 19:30",
+  "metricool_id": 479039937,
+  "status": "eingeplant",
   "dauer_s": 63.31,
-  "musikabstand_db": 12.2
+  "musikabstand_db": 12.2,
+  "video": "videos/2026-12-21-14tage-lena-folge4.mp4",
+  "hinweis": "Render dauerte bis 18:40 (1 Worker, ~21 s/Bild) – statt 18:00 um 19:30 eingeplant"
  },
  {
   "n": 5,
