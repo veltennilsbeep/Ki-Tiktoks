@@ -69,5 +69,19 @@
   "status": "skript",
   "dauer_s": 64.72,
   "lena_stand_nach": "LENA_WEISS = LENA_GLATT + zaehne 0 (weiß, Lücke gefüllt), fliegen 0, stink 0.15 (src/video_f5.js)"
+ },
+ {
+  "n": 6,
+  "titel": "Brille (Gewinner Abstimmung 3) – Intro: sagt dem Kissen gute Nacht statt Brösel; Optiker (Sehtest/Garderobenständer), Kontaktlinsen-Fail (Augenklappe), Probe-Gestelle, neue goldene runde Brille",
+  "option": "Gewinner – BRILLE (Vorlauf, Abstimmung 3 noch nicht gelaufen → Option A)",
+  "abstimmung_ende": [
+   "KLEID",
+   "HEELS"
+  ],
+  "slot": "2026-12-22 18:00",
+  "metricool_id": null,
+  "status": "skript",
+  "dauer_s": 65.21,
+  "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js"
  }
 ]

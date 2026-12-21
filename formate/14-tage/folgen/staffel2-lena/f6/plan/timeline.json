@@ -1,0 +1,1235 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.222
+},
+{
+"w": "ist",
+"start": 0.222,
+"end": 0.444
+},
+{
+"w": "Lena.",
+"start": 0.444,
+"end": 0.889
+}
+]
+},
+{
+"text": "Sie sagt gerade ihrem Kater Brösel gute Nacht.",
+"start": 1.045,
+"end": 3.527,
+"words": [
+{
+"w": "Sie",
+"start": 1.045,
+"end": 1.214
+},
+{
+"w": "sagt",
+"start": 1.214,
+"end": 1.41
+},
+{
+"w": "gerade",
+"start": 1.41,
+"end": 1.855
+},
+{
+"w": "ihrem",
+"start": 1.855,
+"end": 2.177
+},
+{
+"w": "Kater",
+"start": 2.177,
+"end": 2.533
+},
+{
+"w": "Brösel",
+"start": 2.533,
+"end": 2.943
+},
+{
+"w": "gute",
+"start": 2.943,
+"end": 3.246
+},
+{
+"w": "Nacht.",
+"start": 3.246,
+"end": 3.527
+}
+]
+},
+{
+"text": "Leider ist das ein Kissen.",
+"start": 3.582,
+"end": 4.795,
+"words": [
+{
+"w": "Leider",
+"start": 3.582,
+"end": 3.927
+},
+{
+"w": "ist",
+"start": 3.927,
+"end": 4.088
+},
+{
+"w": "das",
+"start": 4.088,
+"end": 4.248
+},
+{
+"w": "ein",
+"start": 4.248,
+"end": 4.409
+},
+{
+"w": "Kissen.",
+"start": 4.409,
+"end": 4.795
+}
+]
+},
+{
+"text": "Der echte Brösel sitzt daneben und ist beleidigt.",
+"start": 4.865,
+"end": 7.426,
+"words": [
+{
+"w": "Der",
+"start": 4.865,
+"end": 5.055
+},
+{
+"w": "echte",
+"start": 5.055,
+"end": 5.383
+},
+{
+"w": "Brösel",
+"start": 5.383,
+"end": 5.809
+},
+{
+"w": "sitzt",
+"start": 5.809,
+"end": 6.035
+},
+{
+"w": "daneben",
+"start": 6.035,
+"end": 6.515
+},
+{
+"w": "und",
+"start": 6.515,
+"end": 6.716
+},
+{
+"w": "ist",
+"start": 6.716,
+"end": 6.857
+},
+{
+"w": "beleidigt.",
+"start": 6.857,
+"end": 7.426
+}
+]
+},
+{
+"text": "Und das war Lena vor fünf Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 7.481,
+"end": 13.157,
+"words": [
+{
+"w": "Und",
+"start": 7.481,
+"end": 7.629
+},
+{
+"w": "das",
+"start": 7.629,
+"end": 7.831
+},
+{
+"w": "war",
+"start": 7.831,
+"end": 7.978
+},
+{
+"w": "Lena",
+"start": 7.978,
+"end": 8.328
+},
+{
+"w": "vor",
+"start": 8.328,
+"end": 8.512
+},
+{
+"w": "fünf",
+"start": 8.512,
+"end": 8.733
+},
+{
+"w": "Tagen,",
+"start": 8.733,
+"end": 9.213
+},
+{
+"w": "als",
+"start": 9.213,
+"end": 9.36
+},
+{
+"w": "ihr",
+"start": 9.36,
+"end": 9.525
+},
+{
+"w": "Kater",
+"start": 9.525,
+"end": 9.912
+},
+{
+"w": "aus",
+"start": 9.912,
+"end": 10.133
+},
+{
+"w": "Versehen",
+"start": 10.133,
+"end": 10.612
+},
+{
+"w": "ihren",
+"start": 10.612,
+"end": 10.906
+},
+{
+"w": "Schwarm",
+"start": 10.906,
+"end": 11.183
+},
+{
+"w": "Jonas",
+"start": 11.183,
+"end": 11.606
+},
+{
+"w": "zum",
+"start": 11.606,
+"end": 11.79
+},
+{
+"w": "Abiball",
+"start": 11.79,
+"end": 12.343
+},
+{
+"w": "eingeladen",
+"start": 12.343,
+"end": 12.968
+},
+{
+"w": "hat.",
+"start": 12.968,
+"end": 13.157
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 13.212,
+"end": 13.864,
+"words": [
+{
+"w": "Das",
+"start": 13.212,
+"end": 13.486
+},
+{
+"w": "Problem:",
+"start": 13.486,
+"end": 13.864
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in neun Tagen.",
+"start": 13.92,
+"end": 17.986,
+"words": [
+{
+"w": "Jonas",
+"start": 13.92,
+"end": 14.34
+},
+{
+"w": "hat",
+"start": 14.34,
+"end": 14.488
+},
+{
+"w": "sie",
+"start": 14.488,
+"end": 14.636
+},
+{
+"w": "noch",
+"start": 14.636,
+"end": 14.84
+},
+{
+"w": "nie",
+"start": 14.84,
+"end": 15.08
+},
+{
+"w": "ohne",
+"start": 15.08,
+"end": 15.376
+},
+{
+"w": "Kapuze",
+"start": 15.376,
+"end": 15.876
+},
+{
+"w": "gesehen,",
+"start": 15.876,
+"end": 16.447
+},
+{
+"w": "und",
+"start": 16.447,
+"end": 16.595
+},
+{
+"w": "der",
+"start": 16.595,
+"end": 16.78
+},
+{
+"w": "Ball",
+"start": 16.78,
+"end": 17.02
+},
+{
+"w": "ist",
+"start": 17.02,
+"end": 17.224
+},
+{
+"w": "in",
+"start": 17.224,
+"end": 17.39
+},
+{
+"w": "neun",
+"start": 17.39,
+"end": 17.594
+},
+{
+"w": "Tagen.",
+"start": 17.594,
+"end": 17.986
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 18.016,
+"end": 19.053,
+"words": [
+{
+"w": "Ihr",
+"start": 18.016,
+"end": 18.231
+},
+{
+"w": "habt",
+"start": 18.231,
+"end": 18.445
+},
+{
+"w": "kommentiert:",
+"start": 18.445,
+"end": 19.053
+}
+]
+},
+{
+"text": "Brille.",
+"start": 19.173,
+"end": 19.602,
+"words": [
+{
+"w": "Brille.",
+"start": 19.173,
+"end": 19.602
+}
+]
+},
+{
+"text": "Lenas Brille ist von zweitausendsiebzehn.",
+"start": 19.658,
+"end": 21.722,
+"words": [
+{
+"w": "Lenas",
+"start": 19.658,
+"end": 20.018
+},
+{
+"w": "Brille",
+"start": 20.018,
+"end": 20.353
+},
+{
+"w": "ist",
+"start": 20.353,
+"end": 20.558
+},
+{
+"w": "von",
+"start": 20.558,
+"end": 20.726
+},
+{
+"w": "zweitausendsiebzehn.",
+"start": 20.726,
+"end": 21.722
+}
+]
+},
+{
+"text": "Die Gläser sind so dick wie Flaschenböden.",
+"start": 21.777,
+"end": 23.775,
+"words": [
+{
+"w": "Die",
+"start": 21.777,
+"end": 21.91
+},
+{
+"w": "Gläser",
+"start": 21.91,
+"end": 22.314
+},
+{
+"w": "sind",
+"start": 22.314,
+"end": 22.498
+},
+{
+"w": "so",
+"start": 22.498,
+"end": 22.681
+},
+{
+"w": "dick",
+"start": 22.681,
+"end": 22.883
+},
+{
+"w": "wie",
+"start": 22.883,
+"end": 23.048
+},
+{
+"w": "Flaschenböden.",
+"start": 23.048,
+"end": 23.775
+}
+]
+},
+{
+"text": "Und ein Bügel hält nur noch mit Klebeband.",
+"start": 23.83,
+"end": 25.921,
+"words": [
+{
+"w": "Und",
+"start": 23.83,
+"end": 24.002
+},
+{
+"w": "ein",
+"start": 24.002,
+"end": 24.172
+},
+{
+"w": "Bügel",
+"start": 24.172,
+"end": 24.584
+},
+{
+"w": "hält",
+"start": 24.584,
+"end": 24.809
+},
+{
+"w": "nur",
+"start": 24.809,
+"end": 24.996
+},
+{
+"w": "noch",
+"start": 24.996,
+"end": 25.165
+},
+{
+"w": "mit",
+"start": 25.165,
+"end": 25.316
+},
+{
+"w": "Klebeband.",
+"start": 25.316,
+"end": 25.921
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 26.01,
+"end": 27.157,
+"words": [
+{
+"w": "Verbesserung",
+"start": 26.01,
+"end": 26.588
+},
+{
+"w": "Nummer",
+"start": 26.588,
+"end": 26.896
+},
+{
+"w": "eins:",
+"start": 26.896,
+"end": 27.157
+}
+]
+},
+{
+"text": "Sehtest beim Optiker.",
+"start": 27.272,
+"end": 28.442,
+"words": [
+{
+"w": "Sehtest",
+"start": 27.272,
+"end": 27.719
+},
+{
+"w": "beim",
+"start": 27.719,
+"end": 27.927
+},
+{
+"w": "Optiker.",
+"start": 27.927,
+"end": 28.442
+}
+]
+},
+{
+"text": "Lena soll die Buchstaben vorlesen.",
+"start": 28.538,
+"end": 30.247,
+"words": [
+{
+"w": "Lena",
+"start": 28.538,
+"end": 28.88
+},
+{
+"w": "soll",
+"start": 28.88,
+"end": 29.04
+},
+{
+"w": "die",
+"start": 29.04,
+"end": 29.199
+},
+{
+"w": "Buchstaben",
+"start": 29.199,
+"end": 29.715
+},
+{
+"w": "vorlesen.",
+"start": 29.715,
+"end": 30.247
+}
+]
+},
+{
+"text": "Sie redet dabei mit dem Garderobenständer.",
+"start": 30.36,
+"end": 32.165,
+"words": [
+{
+"w": "Sie",
+"start": 30.36,
+"end": 30.536
+},
+{
+"w": "redet",
+"start": 30.536,
+"end": 30.828
+},
+{
+"w": "dabei",
+"start": 30.828,
+"end": 31.097
+},
+{
+"w": "mit",
+"start": 31.097,
+"end": 31.219
+},
+{
+"w": "dem",
+"start": 31.219,
+"end": 31.342
+},
+{
+"w": "Garderobenständer.",
+"start": 31.342,
+"end": 32.165
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 32.265,
+"end": 33.38,
+"words": [
+{
+"w": "Verbesserung",
+"start": 32.265,
+"end": 32.862
+},
+{
+"w": "Nummer",
+"start": 32.862,
+"end": 33.162
+},
+{
+"w": "zwei:",
+"start": 33.162,
+"end": 33.38
+}
+]
+},
+{
+"text": "Kontaktlinsen.",
+"start": 33.485,
+"end": 34.365,
+"words": [
+{
+"w": "Kontaktlinsen.",
+"start": 33.485,
+"end": 34.365
+}
+]
+},
+{
+"text": "Zwanzig Minuten lang.",
+"start": 34.42,
+"end": 35.724,
+"words": [
+{
+"w": "Zwanzig",
+"start": 34.42,
+"end": 34.956
+},
+{
+"w": "Minuten",
+"start": 34.956,
+"end": 35.504
+},
+{
+"w": "lang.",
+"start": 35.504,
+"end": 35.724
+}
+]
+},
+{
+"text": "Die Linse landet auf der Nase, auf der Wange und am Ende im Auge der Optikerin.",
+"start": 35.796,
+"end": 40.059,
+"words": [
+{
+"w": "Die",
+"start": 35.796,
+"end": 35.937
+},
+{
+"w": "Linse",
+"start": 35.937,
+"end": 36.293
+},
+{
+"w": "landet",
+"start": 36.293,
+"end": 36.593
+},
+{
+"w": "auf",
+"start": 36.593,
+"end": 36.734
+},
+{
+"w": "der",
+"start": 36.734,
+"end": 36.875
+},
+{
+"w": "Nase,",
+"start": 36.875,
+"end": 37.36
+},
+{
+"w": "auf",
+"start": 37.36,
+"end": 37.501
+},
+{
+"w": "der",
+"start": 37.501,
+"end": 37.642
+},
+{
+"w": "Wange",
+"start": 37.642,
+"end": 38.07
+},
+{
+"w": "und",
+"start": 38.07,
+"end": 38.245
+},
+{
+"w": "am",
+"start": 38.245,
+"end": 38.423
+},
+{
+"w": "Ende",
+"start": 38.423,
+"end": 38.76
+},
+{
+"w": "im",
+"start": 38.76,
+"end": 38.957
+},
+{
+"w": "Auge",
+"start": 38.957,
+"end": 39.238
+},
+{
+"w": "der",
+"start": 39.238,
+"end": 39.398
+},
+{
+"w": "Optikerin.",
+"start": 39.398,
+"end": 40.059
+}
+]
+},
+{
+"text": "Die trägt jetzt eine Augenklappe.",
+"start": 40.114,
+"end": 41.619,
+"words": [
+{
+"w": "Die",
+"start": 40.114,
+"end": 40.298
+},
+{
+"w": "trägt",
+"start": 40.298,
+"end": 40.53
+},
+{
+"w": "jetzt",
+"start": 40.53,
+"end": 40.725
+},
+{
+"w": "eine",
+"start": 40.725,
+"end": 41.003
+},
+{
+"w": "Augenklappe.",
+"start": 41.003,
+"end": 41.619
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 41.715,
+"end": 42.76,
+"words": [
+{
+"w": "Verbesserung",
+"start": 41.715,
+"end": 42.293
+},
+{
+"w": "Nummer",
+"start": 42.293,
+"end": 42.546
+},
+{
+"w": "drei:",
+"start": 42.546,
+"end": 42.76
+}
+]
+},
+{
+"text": "eine neue Brille.",
+"start": 42.914,
+"end": 43.854,
+"words": [
+{
+"w": "eine",
+"start": 42.914,
+"end": 43.239
+},
+{
+"w": "neue",
+"start": 43.239,
+"end": 43.481
+},
+{
+"w": "Brille.",
+"start": 43.481,
+"end": 43.854
+}
+]
+},
+{
+"text": "Lena probiert Sternchen, Ski und Monokel.",
+"start": 43.936,
+"end": 46.476,
+"words": [
+{
+"w": "Lena",
+"start": 43.936,
+"end": 44.314
+},
+{
+"w": "probiert",
+"start": 44.314,
+"end": 44.749
+},
+{
+"w": "Sternchen,",
+"start": 44.749,
+"end": 45.369
+},
+{
+"w": "Ski",
+"start": 45.369,
+"end": 45.681
+},
+{
+"w": "und",
+"start": 45.681,
+"end": 45.87
+},
+{
+"w": "Monokel.",
+"start": 45.87,
+"end": 46.476
+}
+]
+},
+{
+"text": "Dann die richtige:",
+"start": 46.562,
+"end": 47.37,
+"words": [
+{
+"w": "Dann",
+"start": 46.562,
+"end": 46.75
+},
+{
+"w": "die",
+"start": 46.75,
+"end": 46.905
+},
+{
+"w": "richtige:",
+"start": 46.905,
+"end": 47.37
+}
+]
+},
+{
+"text": "dünn, rund und golden.",
+"start": 47.473,
+"end": 48.8,
+"words": [
+{
+"w": "dünn,",
+"start": 47.473,
+"end": 47.788
+},
+{
+"w": "rund",
+"start": 47.788,
+"end": 48.107
+},
+{
+"w": "und",
+"start": 48.107,
+"end": 48.314
+},
+{
+"w": "golden.",
+"start": 48.314,
+"end": 48.8
+}
+]
+},
+{
+"text": "Zu Hause sagt Lena wieder gute Nacht.",
+"start": 48.855,
+"end": 50.732,
+"words": [
+{
+"w": "Zu",
+"start": 48.855,
+"end": 49.024
+},
+{
+"w": "Hause",
+"start": 49.024,
+"end": 49.343
+},
+{
+"w": "sagt",
+"start": 49.343,
+"end": 49.558
+},
+{
+"w": "Lena",
+"start": 49.558,
+"end": 49.858
+},
+{
+"w": "wieder",
+"start": 49.858,
+"end": 50.158
+},
+{
+"w": "gute",
+"start": 50.158,
+"end": 50.459
+},
+{
+"w": "Nacht.",
+"start": 50.459,
+"end": 50.732
+}
+]
+},
+{
+"text": "Diesmal zum echten Brösel.",
+"start": 50.788,
+"end": 52.248,
+"words": [
+{
+"w": "Diesmal",
+"start": 50.788,
+"end": 51.235
+},
+{
+"w": "zum",
+"start": 51.235,
+"end": 51.426
+},
+{
+"w": "echten",
+"start": 51.426,
+"end": 51.82
+},
+{
+"w": "Brösel.",
+"start": 51.82,
+"end": 52.248
+}
+]
+},
+{
+"text": "Vorher Flaschenböden, nachher Bücherwurm mit Stil.",
+"start": 52.365,
+"end": 55.229,
+"words": [
+{
+"w": "Vorher",
+"start": 52.365,
+"end": 52.774
+},
+{
+"w": "Flaschenböden,",
+"start": 52.774,
+"end": 53.626
+},
+{
+"w": "nachher",
+"start": 53.626,
+"end": 54.1
+},
+{
+"w": "Bücherwurm",
+"start": 54.1,
+"end": 54.721
+},
+{
+"w": "mit",
+"start": 54.721,
+"end": 54.94
+},
+{
+"w": "Stil.",
+"start": 54.94,
+"end": 55.229
+}
+]
+},
+{
+"text": "Nur sieht Lena jetzt zum ersten Mal scharf, was in ihrem Schrank hängt:",
+"start": 55.25,
+"end": 58.388,
+"words": [
+{
+"w": "Nur",
+"start": 55.25,
+"end": 55.422
+},
+{
+"w": "sieht",
+"start": 55.422,
+"end": 55.614
+},
+{
+"w": "Lena",
+"start": 55.614,
+"end": 55.942
+},
+{
+"w": "jetzt",
+"start": 55.942,
+"end": 56.17
+},
+{
+"w": "zum",
+"start": 56.17,
+"end": 56.381
+},
+{
+"w": "ersten",
+"start": 56.381,
+"end": 56.746
+},
+{
+"w": "Mal",
+"start": 56.746,
+"end": 56.956
+},
+{
+"w": "scharf,",
+"start": 56.956,
+"end": 57.254
+},
+{
+"w": "was",
+"start": 57.254,
+"end": 57.396
+},
+{
+"w": "in",
+"start": 57.396,
+"end": 57.531
+},
+{
+"w": "ihrem",
+"start": 57.531,
+"end": 57.858
+},
+{
+"w": "Schrank",
+"start": 57.858,
+"end": 58.107
+},
+{
+"w": "hängt:",
+"start": 58.107,
+"end": 58.388
+}
+]
+},
+{
+"text": "sieben Hoodies und kein einziges Kleid.",
+"start": 58.418,
+"end": 60.61,
+"words": [
+{
+"w": "sieben",
+"start": 58.418,
+"end": 58.837
+},
+{
+"w": "Hoodies",
+"start": 58.837,
+"end": 59.313
+},
+{
+"w": "und",
+"start": 59.313,
+"end": 59.496
+},
+{
+"w": "kein",
+"start": 59.496,
+"end": 59.731
+},
+{
+"w": "einziges",
+"start": 59.731,
+"end": 60.282
+},
+{
+"w": "Kleid.",
+"start": 60.282,
+"end": 60.61
+}
+]
+},
+{
+"text": "Soll Lena ein Kleid kaufen?",
+"start": 60.666,
+"end": 61.991,
+"words": [
+{
+"w": "Soll",
+"start": 60.666,
+"end": 60.845
+},
+{
+"w": "Lena",
+"start": 60.845,
+"end": 61.182
+},
+{
+"w": "ein",
+"start": 61.182,
+"end": 61.332
+},
+{
+"w": "Kleid",
+"start": 61.332,
+"end": 61.612
+},
+{
+"w": "kaufen?",
+"start": 61.612,
+"end": 61.991
+}
+]
+},
+{
+"text": "Oder in High Heels laufen lernen?",
+"start": 62.015,
+"end": 63.66,
+"words": [
+{
+"w": "Oder",
+"start": 62.015,
+"end": 62.341
+},
+{
+"w": "in",
+"start": 62.341,
+"end": 62.546
+},
+{
+"w": "High",
+"start": 62.546,
+"end": 62.75
+},
+{
+"w": "Heels",
+"start": 62.75,
+"end": 62.975
+},
+{
+"w": "laufen",
+"start": 62.975,
+"end": 63.364
+},
+{
+"w": "lernen?",
+"start": 63.364,
+"end": 63.66
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 63.68,
+"end": 64.957,
+"words": [
+{
+"w": "Kommentiert",
+"start": 63.68,
+"end": 64.388
+},
+{
+"w": "ein",
+"start": 64.388,
+"end": 64.63
+},
+{
+"w": "Wort.",
+"start": 64.63,
+"end": 64.957
+}
+]
+}
+],
+"duration": 65.21
+}
