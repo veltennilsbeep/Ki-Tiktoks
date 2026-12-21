@@ -4,7 +4,11 @@
 | Datum | Folge | Plattform | Views | Ø Wiedergabe | Ganz/Weiter | Notiz |
 |---|---|---|---|---|---|---|
 | 20.12. | Gondel T1 (54,8 s, 10:00) / T2 (46,1 s, 18:00) | TikTok + YouTube | eingeplant (Metricool 476424329 / 476424349) | – | – | erste Folgen des Formats; Teil 3 liegt fertig, 21.12. ist noch leer |
+| 20.12. | Gondel T1 / T2 | TikTok | 1.016 / 778 | – | – | 29 / 6 Likes, 13 / 1 Komm. nach ~21 / ~13 h – TikTok wie gewohnt tot |
+| 20.12. | Gondel T1 / T2 | YouTube | noch nicht da | – | – | Metricool-Videowerte hängen bis 17.12. |
+| 21.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (21.–23.12.) | – | – | Teil 3 „Hunderttausend“ liegt seit 19.12. fertig, nicht eingeplant |
 
+- 21.12. (Analyse): TikTok-Start wie erwartet schwach (T1 1.016, T2 778 – auf Notfall-Alarm-Niveau). Das echte Urteil kommt erst mit den YouTube-Werten (Notfall-Teil-1 holte dort 65–193k). Teil 3 ist immer noch nicht eingeplant, der Kanal ist ab heute leer – Teil 3 sollte heute 18:00 raus, sonst kühlt die Gondel-Geschichte ab, bevor sie aufgelöst ist.
 - 20.12. (Analyse): Messlatte für den Start: Notfall-Alarm-Teil-1 auf YouTube (Hallenbad 193k, Gondel 65k, Ø 32–33 s) und TikTok (400–1.700). TikTok ist auf dem Kanal seit Wochen tot – Leitwert ist YouTube. Teil 3 (fertig) sollte am 21.12. laufen, damit der Kanal nicht wieder Lücken hat.
 
 ## 17.12. – Staffel 1, Spiel 1 „Die Gondel“, Teil 1

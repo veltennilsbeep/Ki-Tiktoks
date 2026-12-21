@@ -1,0 +1,39 @@
+{
+ "zusammenfassung": "Die Tier-Rettungs-Reihe zündet: Kornnatter-Rettung 27,8k nach 21 h mit 215 Kommentaren – bester Tier-Doku-Start seit dem Chinchilla. Lena F2 auf ron.films holt 46,8k nach 11 h (1,7× F1), Tims Haus bleibt bei 20–30k pro Folge. Großes Problem heute: Außer dem Kanarienvogel (10:00) ist auf keinem Kanal etwas eingeplant – Lena F3/F4 stecken im Render, Tier-Doku Folge 4 wurde nicht gebaut, Spielshow Teil 3 liegt fertig, und Tims Haus hat keine neue Folge.",
+ "kanaele": [
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "Kornnatter-Rettung 27.827 (21 h) · Frettchen 10.003 / Rettung 6.556 · Bartagame 31.942 · Rennmaus 35.530", "wiedergabe": "nicht verfügbar", "quote": "Kornnatter 215 Komm."},
+    {"p": "YouTube", "views": "Rennmaus 2.217 · Ratte 2.493 (Werte bis 17.12.) · Abos ~1.040", "wiedergabe": "Rennmaus Ø 26 s (47 %)", "quote": "–"}
+   ],
+   "urteil": "Die Rettungs-Reihe trägt: +48 % gegenüber der Bartagame zur gleichen Zeit und 7× so viele Kommentare. Das Telefon-Ende macht genau, wofür es gebaut ist.",
+   "aenderung": "Heute 10:00 Kanarienvogel, 18:00 leer (Folge 4 fehlt). Heute bauen: Folge 4 Zwergkaninchen (22.12. 10:00) + Folge 5 Degu (18:00). Neues Telefon-Paar Schildkröte vs. Hamster – absegnen oder tauschen."},
+  {"name": "ron.films", "format": "14 Tage bis zum Abiball (Lena)", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Lena F2 46.849 (11 h) · F1 59.398 · F15 120.478 · F16 69.332", "wiedergabe": "nicht verfügbar", "quote": "F2 58 / F1 87 Komm."},
+    {"p": "YouTube", "views": "Werte bis 16.12. · Abos ~8.030", "wiedergabe": "Ø 27–32 s", "quote": "–"}
+   ],
+   "urteil": "Inhaltlich grün: F2 holt 1,7× F1 zur gleichen Zeit, Staffel 2 wächst. Gelb nur wegen des Takts.",
+   "aenderung": "Für heute 10:00 + 18:00 ist in Metricool nichts eingeplant – F3 Zimmer steckt im HQ-Render, F4 Pickel ist ungerendert. Ohne die beiden ist der Tag nach dem starken F2 leer."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T2 125.349 · T3 30.647 · T6 Fassade 28.856 · T7 Dach 13.115 (18 h)", "wiedergabe": "nicht verfügbar", "quote": "T7 35 Komm."},
+    {"p": "YouTube", "views": "T1 3.016 · T2 3.944 · T4 1.447 · Abos ~114", "wiedergabe": "Ø 16–26 s", "quote": "–"}
+   ],
+   "urteil": "Stabil bei 20–30k pro Folge (T6 hat sich über Nacht verdreifacht). Kein Grund für Umbau.",
+   "aenderung": "Ab heute nichts eingeplant – T8 (RASEN oder HAUSTÜR) muss aus dem Chat kommen, sonst reißt der Takt."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.016 · T2 778", "wiedergabe": "nicht verfügbar", "quote": "13 / 1 Komm."},
+    {"p": "YouTube", "views": "Spielshow noch nicht da · Hallenbad T1 192.675 · Abos ~2.180", "wiedergabe": "Ø 28–33 s", "quote": "–"}
+   ],
+   "urteil": "TikTok wie immer schwach, YouTube-Zahlen zur Spielshow fehlen noch – kein Urteil möglich.",
+   "aenderung": "Kanal ab heute leer. Spielshow Teil 3 liegt seit 19.12. fertig – heute 18:00 einplanen (dein Okay)."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "Abos 46", "wiedergabe": "–", "quote": "–"}
+   ],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}
