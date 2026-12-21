@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-21",
- "stand": "06:10 – Analyse",
+ "stand": "09:55 – Tier-Doku Lauf 1 (Zwergkaninchen fertig)",
  "zusammenfassung": "Die Tier-Rettungs-Reihe zündet: Kornnatter-Rettung 27,8k nach 21 h mit 215 Kommentaren – bester Tier-Doku-Start seit dem Chinchilla. Lena F2 auf ron.films holt 46,8k nach 11 h (1,7× F1), Tims Haus bleibt bei 20–30k pro Folge. Großes Problem heute: Außer dem Kanarienvogel (10:00) ist auf keinem Kanal etwas eingeplant – Lena F3/F4 stecken im Render, Tier-Doku Folge 4 wurde nicht gebaut, Spielshow Teil 3 liegt fertig, und Tims Haus hat keine neue Folge.",
  "kanaele": [
   {
@@ -316,6 +316,37 @@
    },
    "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 477246095)",
    "metricool_id": 477246095
+  },
+  {
+   "id": "2026-12-21-tier-doku-zwergkaninchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-22-zwergkaninchen-rettung",
+   "titel": "Das gerettete Tier ist ein Zwergkaninchen (Rettungs-Reihe Folge 4)",
+   "slot": "10:00",
+   "status": "wartet",
+   "abfrage": "Schildkröte vs. Hamster",
+   "skript": "skripte/2026-12-21-tier-doku-zwergkaninchen-rettung.md",
+   "dauer": "60,2 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 4: erstes großes Bodengehege mitten im Zimmer – bleibt fest im Tierheim (Etage mit Rampe, Gitterdeckel, Schloss, Heuraufe, Buddelkiste, Versteck, Kühlplatte)",
+    "Neues Zwergkaninchen-Modell: hoppelt, schlägt Haken, buddelt, kaut Heu (Zähne werden sichtbar länger und wieder kürzer), Schreck-Sprung, legt sich lang auf die kühle Platte",
+    "Drei Mitbewohner-Konflikte: Frettchen klettert am Gitter hoch, Kanarienvogel singt laut (Gesang + Noten), Bartagamen-Lampe heizt das Zimmer",
+    "Neues Telefon-Paar: Schildkröte vs. Hamster (beide als 3D-Tier in der Sprechblase)",
+    "Kameras im Gehege immer innen und vor dem Gesicht des Kaninchens – nie durchs Gitter"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter je Einstellung (3 Runden Standbilder) – Kamera stand im Intro in der Voliere (grau), mehrere Einstellungen von hinten/durchs Gitter, Kamera im Versteck bzw. über der Buddelkiste, Frettchen-Kopf ragte ins Gehege, Heuraufe zu nah → alles umgestellt",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro + Ende, Schnittcheck 0 Kamerasprünge (2 Einstellungen 0,9 s), Sprung-Check Kaninchen/Frettchen ohne Treffer",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 14): 1807 Bilder, 0 schwarz, Flacker-Check nur echte Bewegung (Hoppeln, Telefon-Wackeln), Kontaktblatt 1 Bild/s; Versteck-Einstellung (Label über dem Auge) nachgerendert",
+    "Ton: Stimme −16 LUFS, Musik 14,9 dB darunter (musikpegel.py), Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Zwergkaninchen 🐰 Es bekommt ein Gehege mitten im Zimmer mit Gitterdeckel (das Frettchen wohnt ja auch hier), eine Heuraufe, eine Buddelkiste, ein Versteck mit zwei Ausgängen und eine kühle Steinplatte. Wen rettest du als Nächstes: Schildkröte oder Hamster? Schreib es in die Kommentare! #tierarchitekt #zwergkaninchen #kaninchen #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "tiktok_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4"
+   }
   }
  ],
  "skripte": [
