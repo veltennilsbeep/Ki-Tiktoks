@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-21",
- "stand": "09:55 – Tier-Doku Lauf 1 (Zwergkaninchen fertig)",
+ "stand": "15:55 – 14 Tage Lauf B (Lena F6 Brille eingeplant 22.12. 18:00)",
  "zusammenfassung": "Die Tier-Rettungs-Reihe zündet: Kornnatter-Rettung 27,8k nach 21 h mit 215 Kommentaren – bester Tier-Doku-Start seit dem Chinchilla. Lena F2 auf ron.films holt 46,8k nach 11 h (1,7× F1), Tims Haus bleibt bei 20–30k pro Folge. Großes Problem heute: Außer dem Kanarienvogel (10:00) ist auf keinem Kanal etwas eingeplant – Lena F3/F4 stecken im Render, Tier-Doku Folge 4 wurde nicht gebaut, Spielshow Teil 3 liegt fertig, und Tims Haus hat keine neue Folge.",
  "kanaele": [
   {
@@ -346,6 +346,46 @@
     "youtube_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
     "tiktok_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4"
+   }
+  },
+  {
+   "id": "2026-12-21-14tage-lena-folge3",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 3: Zimmer (Intro: Handy-Suche mit der Handy-Taschenlampe)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 478013165)",
+   "metricool_id": 478013165,
+   "pruefung": [
+    "3 Prüfrunden Stills/Kontaktblatt",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 12,2 dB unter der Stimme",
+    "Dunkle Einzelbilder bei 2,3 s (Arm vor der Kamera) gefunden und neu gerendert"
+   ]
+  },
+  {
+   "id": "2026-12-22-14tage-lena-folge6",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 6: Brille (Intro: sagt dem Kissen gute Nacht statt Brösel)",
+   "dauer": "65,2 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-22 18:00 (TikTok + YouTube, Metricool 478685460)",
+   "metricool_id": 478685460,
+   "vorschau": "vorschau/2026-12-22-14tage-lena-folge6.mp4",
+   "skript": "skripte/14tage-lena-f6.md",
+   "was_neu": [
+    "Gewinner Abstimmung 3 (Vorlauf → Option A: Brille), Ende Abstimmung 4 KLEID/HEELS",
+    "Intro Problem vorher: Kissen statt Brösel, unscharfe Lena-Sicht",
+    "Optiker-Welt aus Staffel 1, Kontaktlinsen-Fail mit Augenklappe, goldene runde Brille"
+   ],
+   "pruefung": [
+    "3 Prüfrunden Stills + Kontaktblatt 1 Bild/s, alles selbst behoben (Intro-Kamera, Brillengläser, Optikerin-Kittel, Augenklappe, Zwei-Personen-Shots)",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 15,1 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 78,7 MB"
+   ],
+   "upload": {
+    "text": "Lena sagt dem Kissen gute Nacht statt Brösel 😭 … Kleid oder High Heels? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 6 #shorts"
    }
   }
  ],
