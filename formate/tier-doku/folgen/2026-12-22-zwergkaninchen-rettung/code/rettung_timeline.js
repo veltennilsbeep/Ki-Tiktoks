@@ -54,7 +54,7 @@ const RA = [
   // Landung im Zimmer → hoppelt los, schlägt Haken
   K(0, S0.x, 0, S0.z, { rot: 0.3 }), K(T(17), S0.x + 0.02, 0, S0.z + 0.02, { rot: 0.5, alert: 0.4 }),
   K(T(18), S0.x + 0.06, 0, S0.z + 0.05, { rot: 0.7, hop: 1 }), K(T(20), 0.75, 0, 1.4, { rot: 0.7, hop: 1 }),
-  K(T(21), 0.8, 0, 1.42, { rot: -0.9, hop: 1 }), K(T(22) + 0.2, 0.95, 0, 0.75, { rot: -0.3, hop: 1 }), K(TE(22), 0.97, 0, 0.7, { rot: 0.6, hop: 0, alert: 0.3 }),
+  K(T(21), 0.8, 0, 1.42, { rot: -0.9, hop: 1 }), K(T(22) + 0.2, 0.92, 0, 1.0, { rot: -0.3, hop: 1 }), K(TE(22), 0.93, 0, 0.96, { rot: 0.6, hop: 0, alert: 0.3 }),
   // im kleinen Käfig: sitzt, Ohren stoßen oben an, will hoppeln, geht nicht
   K(T(23), SC.x, SC.y, SC.z, { tp: true, rot: 0.4, look: 0.3 }), K(T(28), SC.x + 0.01, SC.y, SC.z, { rot: 0.5, look: -0.3, alert: 0.6 }),
   K(T(29), SC.x + 0.03, SC.y, SC.z + 0.01, { rot: 0.6, startle: 0.25, earsBack: 0.5 }), K(T(31), SC.x + 0.04, SC.y, SC.z + 0.01, { rot: 0.7, earsBack: 0.7, squint: 0.3 }),
@@ -72,8 +72,8 @@ const RA = [
   // Heuraufe wird gebaut: schaut zu (dreht sich zur Rückwand)
   K(T(77), -0.98, FY, 0.78, { tp: true, rot: PI - 0.6, teeth: 1, lookUp: 0.3 }), K(T(86) - 0.01, -0.98, FY, 0.76, { rot: PI - 0.7, teeth: 1, lookUp: 0.4, sniff: 1 }),
   // frisst Heu: Zähne schleifen sich ab
-  K(T(86), HAY.x + 0.02, FY, KG.z0 + 0.25, { tp: true, rot: PI, chew: 1, hay: 1, teeth: 1, lookUp: 0.35 }), K(T(91), HAY.x + 0.02, FY, KG.z0 + 0.25, { rot: PI - 0.1, chew: 1, hay: 1, teeth: 0.3, lookUp: 0.35 }),
-  K(T(93), HAY.x + 0.03, FY, KG.z0 + 0.26, { rot: PI - 0.2, chew: 1, hay: 1, teeth: 0, lookUp: 0.3 }), K(T(97) - 0.01, HAY.x + 0.03, FY, KG.z0 + 0.26, { rot: PI - 0.25, chew: 1, hay: 1, lookUp: 0.3 }),
+  K(T(86), HAY.x - 0.1, FY, KG.z0 + 0.3, { tp: true, rot: 2.5, chew: 1, hay: 1, teeth: 1, lookUp: 0.2 }), K(T(91), HAY.x - 0.1, FY, KG.z0 + 0.3, { rot: 2.45, chew: 1, hay: 1, teeth: 0.3, lookUp: 0.2 }),
+  K(T(93), HAY.x - 0.1, FY, KG.z0 + 0.3, { rot: 2.4, chew: 1, hay: 1, teeth: 0, lookUp: 0.2 }), K(T(97) - 0.01, HAY.x - 0.1, FY, KG.z0 + 0.3, { rot: 2.35, chew: 1, hay: 1, lookUp: 0.2 }),
   // buddelt im Einstreu
   K(T(97), -1.4, FY, 0.98, { tp: true, rot: PX - 0.5, dig: 1 }), K(T(106) - 0.01, -1.38, FY, 0.98, { rot: PX - 0.4, dig: 1 }),
   // Buddelkiste wird gebaut: schaut zu
@@ -93,7 +93,7 @@ const RA = [
   // Kühlplatte: legt sich lang aus
   K(T(169), -0.42, FY, 0.98, { tp: true, rot: 0.15, pant: 1, earsBack: 0.6, flat: 0.2 }), K(T(174) - 0.01, -0.42, FY, 0.98, { rot: 0.2, pant: 1, earsBack: 0.6, flat: 0.2, look: 0.4 }),
   K(T(174), COOL.x + 0.02, FY, 0.98, { rot: 0.2, hop: 0.7 }), K(T(176), COOL.x + 0.02, FY + COOL.t + 0.002, COOL.z - 0.01, { rot: 0.0, hop: 0.7 }),
-  K(T(177), COOL.x + 0.03, FY + COOL.t + 0.002, COOL.z, { rot: MX + 0.4, pant: 0.5 }), K(T(178) + 0.2, COOL.x + 0.06, FY + COOL.t + 0.002, COOL.z, { rot: MX + 0.4, flat: 1, squint: 0.5 }), K(OUTRO_T, COOL.x + 0.06, FY + COOL.t + 0.002, COOL.z, { rot: MX + 0.4, flat: 1, squint: 0.8 }),
+  K(T(177), COOL.x + 0.03, FY + COOL.t + 0.002, COOL.z, { rot: MX - 0.3, pant: 0.5 }), K(T(178) + 0.2, COOL.x + 0.07, FY + COOL.t + 0.002, COOL.z + 0.01, { rot: MX - 0.3, flat: 1, squint: 0.5 }), K(OUTRO_T, COOL.x + 0.07, FY + COOL.t + 0.002, COOL.z + 0.01, { rot: MX - 0.3, flat: 1, squint: 0.8 }),
 ];
 export const kanAt = t => animAt(RA, t, RN, RD, 0.4);
 export function kanHead(c) { const f = 0.1 + (c.flat || 0) * 0.06; return [c.x + Math.sin(c.rot) * f, c.y + 0.15 - (c.flat || 0) * 0.07 + Math.sin(PI * Math.min(1, c.startle || 0)) * 0.12, c.z + Math.cos(c.rot) * f]; }
@@ -145,20 +145,20 @@ const MAIN = [
   [T(62), [KG.x1, 0.4, KDOOR.z1], [0.35, 0.62, 1.55], 44], [T(65), [KG.x1 + 0.03, FY + KG.wh * 0.6, KDOOR.z1], [0.12, 0.6, 1.45], 40],
   [T(67), [KC.x, 0.2, KC.z], [0.75, 1.35, 1.85], 56],
   [T(71), 'kh', FACE(0.36, 0.0, 0.35), 46], [T(74), 'kh', FACE(0.3, -0.02, -0.3), 42],
-  [T(77), [HAY.x, 0.3, KG.z0], [-0.45, 0.5, 1.05], 52], [T(81), [HAY.x, 0.3, KG.z0], [-0.62, 0.45, 0.95], 50], [T(83), [HAY.x, 0.32, KG.z0], [-0.4, 0.5, 0.85], 46],
-  [T(86), 'kh', [-0.28, 0.3, 0.64], 50], [T(89), 'kh', [-0.9, 0.24, 0.5], 46], [T(93), [HAY.x, 0.24, KG.z0 + 0.15], [-0.3, 0.5, 1.15], 52],
+  [T(77), [HAY.x, 0.3, KG.z0], [-0.45, 0.5, 1.05], 52], [T(81), [HAY.x, 0.28, KG.z0 + 0.05], [-0.6, 0.54, 1.2], 52], [T(83), [HAY.x, 0.28, KG.z0 + 0.05], [-0.38, 0.52, 1.05], 50],
+  [T(86), 'kh', [-0.36, 0.24, 0.5], 48], [T(89), 'kh', [-0.42, 0.2, 0.82], 46], [T(93), [HAY.x, 0.24, KG.z0 + 0.15], [-0.3, 0.5, 1.15], 52],
   [T(97), 'k', FACE(0.45, 0.15, 0.6), 48], [T(101), 'kh', FACE(0.42, 0.08, -0.5), 46],
   [T(106), [(DIG.x0 + DIG.x1) / 2, 0.1, (DIG.z0 + DIG.z1) / 2], [-0.95, 0.5, 1.15], 50], [T(110), [(DIG.x0 + DIG.x1) / 2, 0.12, (DIG.z0 + DIG.z1) / 2], [-0.85, 0.48, 1.5], 50],
   [T(115), 'k', FACE(0.45, 0.2, 0.5), 48], [T(119), 'kh', FACE(0.48, 0.12, -0.4), 50], [T(123), [(DIG.x0 + DIG.x1) / 2, 0.12, (DIG.z0 + DIG.z1) / 2], [-0.85, 0.5, 1.0], 54],
-  [T(127), 'ch', [0.98, 1.42, 2.02], 50], [T(130), 'ch', [1.28, 1.35, 2.0], 50], [T(132), 'ch', [0.15, 1.2, 2.02], 46],
+  [T(127), 'ch', [0.98, 1.42, 2.02], 50], [T(130), 'ch', [1.28, 1.35, 2.0], 50], [T(132), 'ch', [0.3, 1.48, 2.38], 46],
   [T(134), 'k', [-0.28, 0.3, 0.7], 50], [T(136), 'kh', [-0.3, 0.25, 1.25], 46],
   [T(138), [(HIDE.x0 + HIDE.x1) / 2, 0.12, HZ], [-0.4, 0.5, 1.45], 52], [T(142), [(HIDE.x0 + HIDE.x1) / 2, 0.12, HZ], [-0.35, 0.48, 0.45], 50], [T(144), [(HIDE.x0 + HIDE.x1) / 2, 0.14, HZ], [-1.5, 0.5, 1.45], 50],
-  [T(145), 'k', [-1.2, 0.33, 1.42], 50], [T(150), [HIDE.x1, 0.12, HZ], [-0.36, 0.2, 1.08], 44], [T(152), [(HIDE.x0 + HIDE.x1) / 2, 0.14, HZ], [-0.32, 0.5, 0.5], 50],
+  [T(145), 'k', [-1.2, 0.45, 1.52], 50], [T(150), [HIDE.x1, 0.12, HZ], [-0.36, 0.2, 1.08], 44], [T(152), [(HIDE.x0 + HIDE.x1) / 2, 0.14, HZ], [-0.32, 0.5, 0.5], 50],
   [T(155), [BT.x1 - 0.35, BT.cab + 0.4, (BT.z0 + BT.z1) / 2], [1.05, 1.25, -0.85], 50], [T(159), [BT.x1 - 0.35, BT.cab + 0.5, (BT.z0 + BT.z1) / 2], [0.2, 1.35, -1.0], 48],
   [T(164), 'kh', FACE(0.36, 0.06, 0.3), 46], [T(167), 'k', FACE(0.45, 0.2, -0.6), 48],
-  [T(169), [COOL.x + 0.02, 0.1, COOL.z - 0.15], [-1.0, 0.45, 1.45], 48], [T(172), [COOL.x, 0.08, COOL.z], [-0.95, 0.42, 1.1], 46],
-  [T(174), 'k', [-1.0, 0.4, 1.3], 48], [T(177), 'kh', FACE(0.36, 0.06, 0.4), 46], [T(180), 'k', [-0.95, 0.36, 1.08], 48],
-  [T(182), 'k', [-0.92, 0.44, 1.62 - 0.06], 52],
+  [T(169), [-0.45, 0.1, 1.12], [-1.0, 0.46, 1.48], 50], [T(172), [COOL.x, 0.08, COOL.z], [-0.95, 0.42, 1.1], 46],
+  [T(174), 'k', [-1.0, 0.4, 1.3], 48], [T(177), 'kh', [-0.92, 0.3, 1.3], 48], [T(180), 'k', [-0.95, 0.36, 1.08], 48],
+  [T(182), 'k', [-1.02, 0.42, 1.3], 50],
 ];
 export const SHOTS = [];
 const TPS = RA.filter(k => k.tp && k.t > MAIN_T).map(k => k.t);

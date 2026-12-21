@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mix für Tier-Doku Rettungs-Reihe #3 (Kanarienvogel): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
+"""Mix für Tier-Doku Rettungs-Reihe #4 (Zwergkaninchen): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
 usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
 Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
 Keine ElevenLabs-SFX: Trommelwirbel/Loot-Ticken/Loot-Knall/Klingel synthetisch, Loot-Riser/-Jingle/-Glitzer/-Erscheinen = Mixkit 869/952/867/2350 (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
@@ -15,7 +15,7 @@ def N(t):
     for (a0, b0), (a1, b1) in zip(K, K[1:]):
         if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
 DUR = round(W2[-1][2] + 0.27, 3)
-# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Frettchen“
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Zwergkaninchen“
 BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
 io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
 ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
@@ -45,20 +45,20 @@ ev += [('whoosh_fast.mp3', SW0 - 0.08, G('whoosh_fast.mp3', -2))]
 ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]          # rausheben, landen
 # Bauten (Roh-Zeit), genau wie in rettung_timeline.js (stateAt)
 TW = lambda i: W1[i][1]
-b, c = TW(43), TW(46)
-raw = [TW(22)]                                                                                             # kleiner Käfig
-raw += [TW(38), TW(40)] + [b - 0.15 + k * 0.08 for k in range(4)] + [b + 0.1 + k * 0.12 for k in range(4)] + [c - 0.1, c + 0.1, c + 0.2]   # Voliere
-raw += [TW(59), TW(66)]                                                                                    # feines Gitter, Schloss
-raw += [TW(79)] + [TW(80) + k * 0.35 for k in range(3)]                                                    # Stangen raus, Äste
-raw += [TW(96), TW(99), TW(99) + 0.25] + [TW(102) - 0.3 + k * 0.1 for k in range(3)] + [TW(102) + 0.15]   # Tür auf, Badehaus
-raw += [TW(132)] + [TW(132) + 0.2 + k * 0.1 for k in range(4)] + [TW(134) - 0.05, TW(143)]               # Futterhaus, Keimfutter
-raw += [TW(165)]                                                                                           # Rollenkasten
+raw = [TW(26)]                                                                                             # kleiner Käfig
+raw += [TW(42), TW(45) - 0.2, TW(45), TW(45) + 0.2, TW(46) - 0.1, TW(46) + 0.1, TW(46) + 0.3, TW(46) + 0.45]   # Boden, Pfosten, Wände, Tür
+raw += [TW(48), TW(49) + 0.5, TW(50) + 0.2, TW(50) + 0.4]                                                 # Etage, Rampe, Napf
+raw += [TW(60) - 0.05, TW(65) + 0.1]                                                                       # Gitterdeckel, Schloss
+raw += [TW(80), TW(80) + 0.3, TW(81) + 0.2, TW(82) + 0.2, TW(83)]                                         # Heuraufe
+raw += [TW(108), TW(109), TW(109) + 0.25, TW(110) + 0.3]                                                  # Buddelkiste
+raw += [TW(141), TW(142) + 0.15, TW(142) + 0.4, TW(144) - 0.05]                                           # Versteck
+raw += [TW(173) - 0.05]                                                                                    # Kühlplatte
 ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
-# er singt: kurzer Vogelgesang (Bibliothek: meine-schule/Wald/sfx/voegel_morgen.mp3 ab 3,3 s), auf SFX-Pegel
-ev += [('gesang.mp3', N(TW(180)) + 0.05, G('gesang.mp3', -2), 0.0, round(O0 - N(TW(180)) - 0.1, 3))]
+# Kanarienvogel singt laut (Bibliothek: meine-schule/Wald/sfx/voegel_morgen.mp3 ab 3,3 s), auf SFX-Pegel
+ev += [('gesang.mp3', N(TW(129)) + 0.02, G('gesang.mp3', 0), 0.0, round(N(TW(134)) - N(TW(129)), 3))]
 # Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button
 ev += [('klingel.wav', O0 - 0.05, G('klingel.wav', -3)), ('klingel_kurz.wav', O0 + 0.62, G('klingel_kurz.wav', -5))]
-ev += [('pop.mp3', PICK, G('pop.mp3', -3)), ('pop.mp3', BUB, G('pop.mp3')), ('pop.mp3', ow['Zwergkaninchen'], G('pop.mp3')), ('pop.mp3', ow['oder'], G('pop.mp3', -3)), ('pop.mp3', ow['Degu'], G('pop.mp3')), ('pop.mp3', ow['Schreib'], G('pop.mp3'))]
+ev += [('pop.mp3', PICK, G('pop.mp3', -3)), ('pop.mp3', BUB, G('pop.mp3')), ('pop.mp3', ow['Schildkröte'], G('pop.mp3')), ('pop.mp3', ow['oder'], G('pop.mp3', -3)), ('pop.mp3', ow['Hamster'], G('pop.mp3')), ('pop.mp3', ow['Schreib'], G('pop.mp3'))]
 print('SFX-Pegel (max. Momentan-Lautheit der Dateien):', {k: round(v, 1) for k, v in LV.items()}, '-> Ziel', T)
 
 inputs = ['-i', VID, '-i', A + 'voiceover_cut.wav', '-i', MUSIC]
