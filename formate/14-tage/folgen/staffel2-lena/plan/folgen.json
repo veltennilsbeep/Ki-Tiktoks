@@ -66,10 +66,12 @@
    "MONOBRAUE"
   ],
   "slot": "2026-12-22 10:00",
-  "metricool_id": null,
-  "status": "skript",
-  "dauer_s": 64.72,
-  "lena_stand_nach": "LENA_WEISS = LENA_GLATT + zaehne 0 (weiß, Lücke gefüllt), fliegen 0, stink 0.15 (src/video_f5.js)"
+  "metricool_id": 478870971,
+  "status": "eingeplant",
+  "dauer_s": 64.73,
+  "lena_stand_nach": "LENA_WEISS = LENA_GLATT + zaehne 0 (weiß, Lücke gefüllt), fliegen 0, stink 0.15 (src/video_f5.js)",
+  "video": "videos/2026-12-22-14tage-lena-folge5.mp4",
+  "musikabstand_db": 15.4
  },
  {
   "n": 6,
