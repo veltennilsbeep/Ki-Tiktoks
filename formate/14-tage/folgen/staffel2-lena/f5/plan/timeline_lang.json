@@ -1,0 +1,1265 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.96,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.2
+},
+{
+"w": "ist",
+"start": 0.24,
+"end": 0.427
+},
+{
+"w": "Lena.",
+"start": 0.48,
+"end": 0.96
+}
+]
+},
+{
+"text": "Sie übt gerade ihr schönstes Lächeln für Jonas.",
+"start": 1.36,
+"end": 4.12,
+"words": [
+{
+"w": "Sie",
+"start": 1.36,
+"end": 1.52
+},
+{
+"w": "übt",
+"start": 1.56,
+"end": 1.76
+},
+{
+"w": "gerade",
+"start": 1.84,
+"end": 2.08
+},
+{
+"w": "ihr",
+"start": 2.12,
+"end": 2.32
+},
+{
+"w": "schönstes",
+"start": 2.36,
+"end": 2.88
+},
+{
+"w": "Lächeln",
+"start": 2.92,
+"end": 3.2
+},
+{
+"w": "für",
+"start": 3.28,
+"end": 3.36
+},
+{
+"w": "Jonas.",
+"start": 3.44,
+"end": 4.12
+}
+]
+},
+{
+"text": "Beim ersten Versuch ist Brösel aus dem Zimmer geflüchtet.",
+"start": 4.32,
+"end": 7.04,
+"words": [
+{
+"w": "Beim",
+"start": 4.32,
+"end": 4.48
+},
+{
+"w": "ersten",
+"start": 4.56,
+"end": 4.8
+},
+{
+"w": "Versuch",
+"start": 4.88,
+"end": 5.2
+},
+{
+"w": "ist",
+"start": 5.28,
+"end": 5.44
+},
+{
+"w": "Brösel",
+"start": 5.52,
+"end": 5.84
+},
+{
+"w": "aus",
+"start": 5.92,
+"end": 6.0
+},
+{
+"w": "dem",
+"start": 6.08,
+"end": 6.16
+},
+{
+"w": "Zimmer",
+"start": 6.24,
+"end": 6.4
+},
+{
+"w": "geflüchtet.",
+"start": 6.48,
+"end": 7.04
+}
+]
+},
+{
+"text": "Und das war Lena vor vier Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 7.6,
+"end": 13.96,
+"words": [
+{
+"w": "Und",
+"start": 7.6,
+"end": 7.76
+},
+{
+"w": "das",
+"start": 7.84,
+"end": 8.08
+},
+{
+"w": "war",
+"start": 8.16,
+"end": 8.24
+},
+{
+"w": "Lena",
+"start": 8.28,
+"end": 8.56
+},
+{
+"w": "vor",
+"start": 8.68,
+"end": 8.8
+},
+{
+"w": "vier",
+"start": 8.92,
+"end": 9.04
+},
+{
+"w": "Tagen,",
+"start": 9.2,
+"end": 9.6
+},
+{
+"w": "als",
+"start": 9.68,
+"end": 9.76
+},
+{
+"w": "ihr",
+"start": 9.8,
+"end": 9.92
+},
+{
+"w": "Kater",
+"start": 9.96,
+"end": 10.32
+},
+{
+"w": "aus",
+"start": 10.4,
+"end": 10.64
+},
+{
+"w": "Versehen",
+"start": 10.76,
+"end": 11.2
+},
+{
+"w": "ihren",
+"start": 11.24,
+"end": 11.44
+},
+{
+"w": "Schwarm",
+"start": 11.52,
+"end": 11.76
+},
+{
+"w": "Jonas",
+"start": 11.84,
+"end": 12.32
+},
+{
+"w": "zum",
+"start": 12.36,
+"end": 12.48
+},
+{
+"w": "Abiball",
+"start": 12.56,
+"end": 12.96
+},
+{
+"w": "eingeladen",
+"start": 13.04,
+"end": 13.52
+},
+{
+"w": "hat.",
+"start": 13.64,
+"end": 13.96
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 14.16,
+"end": 14.88,
+"words": [
+{
+"w": "Das",
+"start": 14.16,
+"end": 14.32
+},
+{
+"w": "Problem:",
+"start": 14.56,
+"end": 14.88
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in zehn Tagen.",
+"start": 15.28,
+"end": 19.36,
+"words": [
+{
+"w": "Jonas",
+"start": 15.28,
+"end": 15.68
+},
+{
+"w": "hat",
+"start": 15.76,
+"end": 15.84
+},
+{
+"w": "sie",
+"start": 15.88,
+"end": 15.92
+},
+{
+"w": "noch",
+"start": 16.0,
+"end": 16.16
+},
+{
+"w": "nie",
+"start": 16.24,
+"end": 16.48
+},
+{
+"w": "ohne",
+"start": 16.52,
+"end": 16.72
+},
+{
+"w": "Kapuze",
+"start": 16.76,
+"end": 17.2
+},
+{
+"w": "gesehen,",
+"start": 17.24,
+"end": 17.84
+},
+{
+"w": "und",
+"start": 17.92,
+"end": 18.0
+},
+{
+"w": "der",
+"start": 18.04,
+"end": 18.08
+},
+{
+"w": "Ball",
+"start": 18.16,
+"end": 18.32
+},
+{
+"w": "ist",
+"start": 18.4,
+"end": 18.48
+},
+{
+"w": "in",
+"start": 18.56,
+"end": 18.64
+},
+{
+"w": "zehn",
+"start": 18.68,
+"end": 18.88
+},
+{
+"w": "Tagen.",
+"start": 18.96,
+"end": 19.36
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 19.92,
+"end": 22.0,
+"words": [
+{
+"w": "Und",
+"start": 19.92,
+"end": 20.08
+},
+{
+"w": "jetzt",
+"start": 20.16,
+"end": 20.32
+},
+{
+"w": "das,",
+"start": 20.4,
+"end": 20.72
+},
+{
+"w": "was",
+"start": 20.84,
+"end": 20.96
+},
+{
+"w": "knapp",
+"start": 21.04,
+"end": 21.2
+},
+{
+"w": "verloren",
+"start": 21.28,
+"end": 21.68
+},
+{
+"w": "hat:",
+"start": 21.76,
+"end": 22.0
+}
+]
+},
+{
+"text": "Zähne.",
+"start": 22.48,
+"end": 22.96,
+"words": [
+{
+"w": "Zähne.",
+"start": 22.48,
+"end": 22.96
+}
+]
+},
+{
+"text": "Lenas Zähne sind so gelb wie ihre Paprika-Chips.",
+"start": 23.44,
+"end": 26.36,
+"words": [
+{
+"w": "Lenas",
+"start": 23.44,
+"end": 23.84
+},
+{
+"w": "Zähne",
+"start": 23.92,
+"end": 24.24
+},
+{
+"w": "sind",
+"start": 24.28,
+"end": 24.48
+},
+{
+"w": "so",
+"start": 24.52,
+"end": 24.56
+},
+{
+"w": "gelb",
+"start": 24.72,
+"end": 24.96
+},
+{
+"w": "wie",
+"start": 25.0,
+"end": 25.04
+},
+{
+"w": "ihre",
+"start": 25.12,
+"end": 25.28
+},
+{
+"w": "Paprika-Chips.",
+"start": 25.36,
+"end": 26.36
+}
+]
+},
+{
+"text": "Vorne ist eine Lücke.",
+"start": 26.56,
+"end": 27.68,
+"words": [
+{
+"w": "Vorne",
+"start": 26.56,
+"end": 26.88
+},
+{
+"w": "ist",
+"start": 26.96,
+"end": 27.04
+},
+{
+"w": "eine",
+"start": 27.12,
+"end": 27.28
+},
+{
+"w": "Lücke.",
+"start": 27.32,
+"end": 27.68
+}
+]
+},
+{
+"text": "Und wenn sie gähnt, fallen die Fliegen um.",
+"start": 28.0,
+"end": 30.08,
+"words": [
+{
+"w": "Und",
+"start": 28.0,
+"end": 28.08
+},
+{
+"w": "wenn",
+"start": 28.16,
+"end": 28.24
+},
+{
+"w": "sie",
+"start": 28.32,
+"end": 28.4
+},
+{
+"w": "gähnt,",
+"start": 28.44,
+"end": 29.04
+},
+{
+"w": "fallen",
+"start": 29.12,
+"end": 29.28
+},
+{
+"w": "die",
+"start": 29.32,
+"end": 29.36
+},
+{
+"w": "Fliegen",
+"start": 29.44,
+"end": 29.76
+},
+{
+"w": "um.",
+"start": 29.84,
+"end": 30.08
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 30.56,
+"end": 31.92,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.56,
+"end": 31.12
+},
+{
+"w": "Nummer",
+"start": 31.2,
+"end": 31.36
+},
+{
+"w": "eins:",
+"start": 31.52,
+"end": 31.92
+}
+]
+},
+{
+"text": "Zahnarzt.",
+"start": 32.32,
+"end": 33.16,
+"words": [
+{
+"w": "Zahnarzt.",
+"start": 32.32,
+"end": 33.16
+}
+]
+},
+{
+"text": "Die Zahnärztin schaut einmal rein und holt sich eine Gasmaske.",
+"start": 33.36,
+"end": 36.64,
+"words": [
+{
+"w": "Die",
+"start": 33.36,
+"end": 33.52
+},
+{
+"w": "Zahnärztin",
+"start": 33.6,
+"end": 34.24
+},
+{
+"w": "schaut",
+"start": 34.32,
+"end": 34.48
+},
+{
+"w": "einmal",
+"start": 34.56,
+"end": 34.72
+},
+{
+"w": "rein",
+"start": 34.8,
+"end": 35.12
+},
+{
+"w": "und",
+"start": 35.2,
+"end": 35.36
+},
+{
+"w": "holt",
+"start": 35.4,
+"end": 35.52
+},
+{
+"w": "sich",
+"start": 35.6,
+"end": 35.68
+},
+{
+"w": "eine",
+"start": 35.76,
+"end": 35.92
+},
+{
+"w": "Gasmaske.",
+"start": 36.08,
+"end": 36.64
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 37.2,
+"end": 38.8,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.2,
+"end": 37.68
+},
+{
+"w": "Nummer",
+"start": 37.76,
+"end": 37.92
+},
+{
+"w": "zwei:",
+"start": 38.08,
+"end": 38.8
+}
+]
+},
+{
+"text": "Zahnseide.",
+"start": 38.88,
+"end": 39.6,
+"words": [
+{
+"w": "Zahnseide.",
+"start": 38.88,
+"end": 39.6
+}
+]
+},
+{
+"text": "Zum allerersten Mal.",
+"start": 39.92,
+"end": 41.28,
+"words": [
+{
+"w": "Zum",
+"start": 39.92,
+"end": 40.08
+},
+{
+"w": "allerersten",
+"start": 40.24,
+"end": 40.88
+},
+{
+"w": "Mal.",
+"start": 40.96,
+"end": 41.28
+}
+]
+},
+{
+"text": "Zwischen den Zähnen steckt noch ein Chip von Ostern.",
+"start": 41.68,
+"end": 44.16,
+"words": [
+{
+"w": "Zwischen",
+"start": 41.68,
+"end": 41.92
+},
+{
+"w": "den",
+"start": 42.0,
+"end": 42.08
+},
+{
+"w": "Zähnen",
+"start": 42.16,
+"end": 42.56
+},
+{
+"w": "steckt",
+"start": 42.64,
+"end": 42.88
+},
+{
+"w": "noch",
+"start": 42.96,
+"end": 43.04
+},
+{
+"w": "ein",
+"start": 43.08,
+"end": 43.12
+},
+{
+"w": "Chip",
+"start": 43.2,
+"end": 43.36
+},
+{
+"w": "von",
+"start": 43.44,
+"end": 43.6
+},
+{
+"w": "Ostern.",
+"start": 43.68,
+"end": 44.16
+}
+]
+},
+{
+"text": "Die Ärztin hebt ihn fürs Museum auf.",
+"start": 44.48,
+"end": 46.76,
+"words": [
+{
+"w": "Die",
+"start": 44.48,
+"end": 44.56
+},
+{
+"w": "Ärztin",
+"start": 44.64,
+"end": 45.04
+},
+{
+"w": "hebt",
+"start": 45.12,
+"end": 45.36
+},
+{
+"w": "ihn",
+"start": 45.4,
+"end": 45.44
+},
+{
+"w": "fürs",
+"start": 45.52,
+"end": 45.72
+},
+{
+"w": "Museum",
+"start": 45.76,
+"end": 46.16
+},
+{
+"w": "auf.",
+"start": 46.24,
+"end": 46.76
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 47.04,
+"end": 48.32,
+"words": [
+{
+"w": "Verbesserung",
+"start": 47.04,
+"end": 47.6
+},
+{
+"w": "Nummer",
+"start": 47.68,
+"end": 47.84
+},
+{
+"w": "drei:",
+"start": 47.92,
+"end": 48.32
+}
+]
+},
+{
+"text": "Bleaching.",
+"start": 48.64,
+"end": 49.4,
+"words": [
+{
+"w": "Bleaching.",
+"start": 48.64,
+"end": 49.4
+}
+]
+},
+{
+"text": "Die blaue Lampe geht an.",
+"start": 49.6,
+"end": 50.8,
+"words": [
+{
+"w": "Die",
+"start": 49.6,
+"end": 49.68
+},
+{
+"w": "blaue",
+"start": 49.76,
+"end": 50.0
+},
+{
+"w": "Lampe",
+"start": 50.08,
+"end": 50.32
+},
+{
+"w": "geht",
+"start": 50.4,
+"end": 50.48
+},
+{
+"w": "an.",
+"start": 50.56,
+"end": 50.8
+}
+]
+},
+{
+"text": "Zehn Minuten später:",
+"start": 51.28,
+"end": 52.32,
+"words": [
+{
+"w": "Zehn",
+"start": 51.28,
+"end": 51.413
+},
+{
+"w": "Minuten",
+"start": 51.44,
+"end": 51.76
+},
+{
+"w": "später:",
+"start": 51.84,
+"end": 52.32
+}
+]
+},
+{
+"text": "Die Zähne sind so weiß, dass die Ärztin eine Sonnenbrille braucht.",
+"start": 52.64,
+"end": 56.12,
+"words": [
+{
+"w": "Die",
+"start": 52.64,
+"end": 52.72
+},
+{
+"w": "Zähne",
+"start": 52.8,
+"end": 53.12
+},
+{
+"w": "sind",
+"start": 53.2,
+"end": 53.36
+},
+{
+"w": "so",
+"start": 53.44,
+"end": 53.6
+},
+{
+"w": "weiß,",
+"start": 53.68,
+"end": 54.08
+},
+{
+"w": "dass",
+"start": 54.133,
+"end": 54.24
+},
+{
+"w": "die",
+"start": 54.28,
+"end": 54.32
+},
+{
+"w": "Ärztin",
+"start": 54.4,
+"end": 54.8
+},
+{
+"w": "eine",
+"start": 54.853,
+"end": 54.96
+},
+{
+"w": "Sonnenbrille",
+"start": 55.04,
+"end": 55.52
+},
+{
+"w": "braucht.",
+"start": 55.6,
+"end": 56.12
+}
+]
+},
+{
+"text": "Und die Lücke wird gefüllt.",
+"start": 56.32,
+"end": 58.04,
+"words": [
+{
+"w": "Und",
+"start": 56.32,
+"end": 56.48
+},
+{
+"w": "die",
+"start": 56.52,
+"end": 56.56
+},
+{
+"w": "Lücke",
+"start": 56.64,
+"end": 56.88
+},
+{
+"w": "wird",
+"start": 57.04,
+"end": 57.2
+},
+{
+"w": "gefüllt.",
+"start": 57.28,
+"end": 58.04
+}
+]
+},
+{
+"text": "Zu Hause lächelt Lena wieder für Jonas.",
+"start": 58.32,
+"end": 60.48,
+"words": [
+{
+"w": "Zu",
+"start": 58.32,
+"end": 58.4
+},
+{
+"w": "Hause",
+"start": 58.48,
+"end": 58.8
+},
+{
+"w": "lächelt",
+"start": 58.88,
+"end": 59.2
+},
+{
+"w": "Lena",
+"start": 59.24,
+"end": 59.52
+},
+{
+"w": "wieder",
+"start": 59.56,
+"end": 59.76
+},
+{
+"w": "für",
+"start": 59.84,
+"end": 59.92
+},
+{
+"w": "Jonas.",
+"start": 60.0,
+"end": 60.48
+}
+]
+},
+{
+"text": "Diesmal bleibt Brösel.",
+"start": 60.8,
+"end": 62.36,
+"words": [
+{
+"w": "Diesmal",
+"start": 60.8,
+"end": 61.28
+},
+{
+"w": "bleibt",
+"start": 61.44,
+"end": 61.68
+},
+{
+"w": "Brösel.",
+"start": 61.76,
+"end": 62.36
+}
+]
+},
+{
+"text": "Er trägt jetzt aber auch eine Sonnenbrille.",
+"start": 62.56,
+"end": 64.52,
+"words": [
+{
+"w": "Er",
+"start": 62.56,
+"end": 62.64
+},
+{
+"w": "trägt",
+"start": 62.72,
+"end": 62.88
+},
+{
+"w": "jetzt",
+"start": 62.96,
+"end": 63.12
+},
+{
+"w": "aber",
+"start": 63.2,
+"end": 63.28
+},
+{
+"w": "auch",
+"start": 63.36,
+"end": 63.52
+},
+{
+"w": "eine",
+"start": 63.573,
+"end": 63.68
+},
+{
+"w": "Sonnenbrille.",
+"start": 63.76,
+"end": 64.52
+}
+]
+},
+{
+"text": "Vorher Käsezähne, nachher Zahnpasta-Werbung.",
+"start": 64.8,
+"end": 68.16,
+"words": [
+{
+"w": "Vorher",
+"start": 64.8,
+"end": 65.12
+},
+{
+"w": "Käsezähne,",
+"start": 65.28,
+"end": 66.24
+},
+{
+"w": "nachher",
+"start": 66.32,
+"end": 66.72
+},
+{
+"w": "Zahnpasta-Werbung.",
+"start": 66.8,
+"end": 68.16
+}
+]
+},
+{
+"text": "Nur leider fällt neben dem strahlenden Lächeln jetzt die Monobraue noch mehr auf.",
+"start": 68.24,
+"end": 72.72,
+"words": [
+{
+"w": "Nur",
+"start": 68.24,
+"end": 68.32
+},
+{
+"w": "leider",
+"start": 68.4,
+"end": 68.72
+},
+{
+"w": "fällt",
+"start": 68.8,
+"end": 69.04
+},
+{
+"w": "neben",
+"start": 69.12,
+"end": 69.28
+},
+{
+"w": "dem",
+"start": 69.36,
+"end": 69.44
+},
+{
+"w": "strahlenden",
+"start": 69.52,
+"end": 70.0
+},
+{
+"w": "Lächeln",
+"start": 70.08,
+"end": 70.48
+},
+{
+"w": "jetzt",
+"start": 70.56,
+"end": 70.72
+},
+{
+"w": "die",
+"start": 70.8,
+"end": 70.88
+},
+{
+"w": "Monobraue",
+"start": 70.96,
+"end": 71.52
+},
+{
+"w": "noch",
+"start": 71.6,
+"end": 71.76
+},
+{
+"w": "mehr",
+"start": 71.84,
+"end": 72.0
+},
+{
+"w": "auf.",
+"start": 72.16,
+"end": 72.72
+}
+]
+},
+{
+"text": "Und die Brille ist immer noch von zweitausendsiebzehn.",
+"start": 72.8,
+"end": 75.76,
+"words": [
+{
+"w": "Und",
+"start": 72.8,
+"end": 72.88
+},
+{
+"w": "die",
+"start": 72.92,
+"end": 72.96
+},
+{
+"w": "Brille",
+"start": 73.04,
+"end": 73.36
+},
+{
+"w": "ist",
+"start": 73.52,
+"end": 73.76
+},
+{
+"w": "immer",
+"start": 73.88,
+"end": 74.0
+},
+{
+"w": "noch",
+"start": 74.08,
+"end": 74.16
+},
+{
+"w": "von",
+"start": 74.24,
+"end": 74.32
+},
+{
+"w": "zweitausendsiebzehn.",
+"start": 74.36,
+"end": 75.76
+}
+]
+},
+{
+"text": "Soll Lena eine neue Brille bekommen?",
+"start": 75.8,
+"end": 77.84,
+"words": [
+{
+"w": "Soll",
+"start": 75.8,
+"end": 76.0
+},
+{
+"w": "Lena",
+"start": 76.04,
+"end": 76.32
+},
+{
+"w": "eine",
+"start": 76.36,
+"end": 76.56
+},
+{
+"w": "neue",
+"start": 76.6,
+"end": 76.8
+},
+{
+"w": "Brille",
+"start": 76.88,
+"end": 77.04
+},
+{
+"w": "bekommen?",
+"start": 77.12,
+"end": 77.84
+}
+]
+},
+{
+"text": "Oder ihre Monobraue loswerden?",
+"start": 77.88,
+"end": 79.92,
+"words": [
+{
+"w": "Oder",
+"start": 77.88,
+"end": 78.08
+},
+{
+"w": "ihre",
+"start": 78.24,
+"end": 78.4
+},
+{
+"w": "Monobraue",
+"start": 78.48,
+"end": 78.96
+},
+{
+"w": "loswerden?",
+"start": 79.04,
+"end": 79.92
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 80.0,
+"end": 81.28,
+"words": [
+{
+"w": "Kommentiert",
+"start": 80.0,
+"end": 80.48
+},
+{
+"w": "ein",
+"start": 80.56,
+"end": 80.72
+},
+{
+"w": "Wort.",
+"start": 80.8,
+"end": 81.28
+}
+]
+}
+],
+"duration": 81.53
+}
