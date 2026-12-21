@@ -1,0 +1,19 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-21-14tage-lena-folge3",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 3: Zimmer (Intro: Handy-Suche mit der Handy-Taschenlampe)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 478013165)",
+   "metricool_id": 478013165,
+   "pruefung": [
+    "3 Prüfrunden Stills/Kontaktblatt",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 12,2 dB unter der Stimme",
+    "Dunkle Einzelbilder bei 2,3 s (Arm vor der Kamera) gefunden und neu gerendert"
+   ]
+  }
+ ]
+}

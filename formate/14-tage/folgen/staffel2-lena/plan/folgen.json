@@ -37,10 +37,11 @@
    "ZÄHNE"
   ],
   "slot": "2026-12-21 10:00",
-  "metricool_id": null,
-  "status": "HQ-Render (neu: Intro Handy-Suche, 64,2 s)",
+  "metricool_id": 478013165,
+  "status": "eingeplant",
   "dauer_s": 64.24,
-  "musikabstand_db": 12.2
+  "musikabstand_db": 12.2,
+  "video": "videos/2026-12-21-14tage-lena-folge3.mp4"
  },
  {
   "n": 4,
@@ -52,7 +53,7 @@
   ],
   "slot": "2026-12-21 18:00",
   "metricool_id": null,
-  "status": "gebaut (Intro Pflaster, 63,3 s) – HQ-Render + Upload macht der Einzel-Lauf „Lena F4 rendern“ (20.12. abends)",
+  "status": "HQ-Render läuft im Chat (seit 08:10, Ziel 21.12. 18:00)",
   "dauer_s": 63.31,
   "musikabstand_db": 12.2
  },

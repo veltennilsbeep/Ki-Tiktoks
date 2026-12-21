@@ -241,7 +241,7 @@ const ROOMSTAND = [0.15, 0, 0.35];
 SH[0] = [(k, t) => { search(t); return { c: cam([-1.0, 1.65, 1.7], [-0.9, 1.62, 1.5], [0.0, 0.75, -1.3], [0.0, 0.75, -1.3], k, 58, 5), mode: DARK }; }];
 SH[1] = [(k, t) => { const d = search(t); const h = head(d); return { c: cam([h.x - 1.1, h.y + 0.05, h.z + 1.15], [h.x - 1.0, h.y + 0.03, h.z + 1.0], [h.x - 0.1, h.y - 0.2, h.z], [h.x - 0.1, h.y - 0.2, h.z], k, 50, 4), mode: DARK,
     draw: x => bigLabel(x, 'WO IST MEIN HANDY?! 📱', [540, 430], since(t, Wt('handy') - 0.1, 0.25), '#ffd43b') }; }];
-SH[2] = [(k, t) => { const d = search(t, 'neutral'); const hp = phone.position.clone(); return { c: cam([hp.x + 0.35, hp.y + 0.22, hp.z + 0.6], [hp.x + 0.3, hp.y + 0.2, hp.z + 0.5], [hp.x - 0.05, hp.y - 0.05, hp.z], [hp.x - 0.05, hp.y - 0.05, hp.z], k, 44, 3), mode: DARK,
+SH[2] = [(k, t) => { const d = search(t, 'neutral'); d.userData.arms[0].rotation.set(-0.7 + 0.15 * Math.sin(t * 10), 0, 0.45); d.updateMatrixWorld(true); const hp = phone.position.clone(); return { c: cam([hp.x + 0.35, hp.y + 0.22, hp.z + 0.6], [hp.x + 0.3, hp.y + 0.2, hp.z + 0.5], [hp.x - 0.05, hp.y - 0.05, hp.z], [hp.x - 0.05, hp.y - 0.05, hp.z], k, 44, 3), mode: DARK,
     draw: x => HUD.arrowLabel(x, s, 'DAS HANDY 🔦', proj(hp), [700, 480], since(t, Wt('taschenlampe') - 0.1, 0.25)) }; }];
 // 3–5 Rückblende + Problem
 SH[3] = [(k, t) => { R(); const d = sitBed(t, 'smug'); phoneInHand(d); const h = head(d); return { c: cam([h.x + 1.6, h.y + 0.08, h.z + 0.7], [h.x + 1.3, h.y + 0.05, h.z + 0.55], [h.x, h.y - 0.22, h.z], [h.x, h.y - 0.2, h.z], k, 46, 4), mode: NIGHT, draw: flashback2(t) }; },
