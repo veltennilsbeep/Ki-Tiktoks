@@ -16,7 +16,7 @@ export function addLena(d, o = {}) {
   const fat = st.haarFett ?? 0; const hc = new THREE.Color(st.haarFarbe).lerp(new THREE.Color(st.haarFarbeFett), fat);
   const hm = M({ color: hc, roughness: 0.75 - 0.5 * fat, envMapIntensity: 0.4 + 0.8 * fat });
   // lange Haare hinten (bis zu den Schulterblättern) – verklumpte Strähnen
-  const back = new THREE.Group(); H.add(back); U.hairBack = back;
+  const back = new THREE.Group(); H.add(back); U.hairBack = back; back.visible = o.haare !== false;
   const bk = new THREE.Mesh(new THREE.CapsuleGeometry(0.15, 0.2, 6, 16), hm); bk.scale.set(1.12, 1.0, 0.42); bk.position.set(0, 0.06, -0.095); bk.castShadow = true; back.add(bk);
   const NB = st.haarFein ? 72 : 9; for (let k = 0; k < NB; k++) { const x0 = (k - (NB - 1) / 2) * (st.haarFein ? 0.0044 : 0.034); const z0 = -0.12 + Math.abs(x0) * 0.25; back.add(tube([V(x0 * 0.9, 0.2, z0), V(x0, 0.05, z0 - 0.02), V(x0 * 1.05 + Math.sin(k) * 0.008, -0.1 - (k % 3) * 0.015, z0 - 0.01)], st.haarFein ? 0.003 : 0.022 - fat * 0.006, hm, 12)); }
   // Wimpern + feinere Brauen + Lippen
