@@ -80,8 +80,9 @@
   ],
   "slot": "2026-12-22 18:00",
   "metricool_id": null,
-  "status": "skript",
+  "status": "HQ-Render (gebaut, 3 Prüfrunden)",
   "dauer_s": 65.21,
-  "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js"
+  "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js",
+  "musikabstand_db": 12.3
  }
 ]
