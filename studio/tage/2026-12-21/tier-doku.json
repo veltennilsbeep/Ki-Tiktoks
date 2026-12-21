@@ -1,5 +1,5 @@
 {
- "stand": "code",
+ "stand": "fertig",
  "videos": [
   {
    "id": "2026-12-21-tier-doku-zwergkaninchen-rettung",
@@ -7,11 +7,32 @@
    "ordner": "formate/tier-doku/folgen/2026-12-22-zwergkaninchen-rettung",
    "titel": "Das gerettete Tier ist ein Zwergkaninchen (Rettungs-Reihe Folge 4)",
    "slot": "10:00",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "abfrage": "Schildkröte vs. Hamster",
-   "hinweis_lauf2": "Folge 5 (Degu) baut auf diesem Stand auf: Gehege fertig (code/gehege.js, alle Bau-Werte = 1, applyGehege mit fin=true), Kaninchen-Modell code/kanin.js (poseRabbitHQ). Telefon-Paar Schildkröte vs. Hamster (code/outro_tiere.js).",
-   "skript": "skripte/2026-12-21-tier-doku-zwergkaninchen-rettung.md"
+   "skript": "skripte/2026-12-21-tier-doku-zwergkaninchen-rettung.md",
+   "dauer": "60,2 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 4: erstes großes Bodengehege mitten im Zimmer – bleibt fest im Tierheim (Etage mit Rampe, Gitterdeckel, Schloss, Heuraufe, Buddelkiste, Versteck, Kühlplatte)",
+    "Neues Zwergkaninchen-Modell: hoppelt, schlägt Haken, buddelt, kaut Heu (Zähne werden sichtbar länger und wieder kürzer), Schreck-Sprung, legt sich lang auf die kühle Platte",
+    "Drei Mitbewohner-Konflikte: Frettchen klettert am Gitter hoch, Kanarienvogel singt laut (Gesang + Noten), Bartagamen-Lampe heizt das Zimmer",
+    "Neues Telefon-Paar: Schildkröte vs. Hamster (beide als 3D-Tier in der Sprechblase)",
+    "Kameras im Gehege immer innen und vor dem Gesicht des Kaninchens – nie durchs Gitter"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter je Einstellung (3 Runden Standbilder) – Kamera stand im Intro in der Voliere (grau), mehrere Einstellungen von hinten/durchs Gitter, Kamera im Versteck bzw. über der Buddelkiste, Frettchen-Kopf ragte ins Gehege, Heuraufe zu nah → alles umgestellt",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro + Ende, Schnittcheck 0 Kamerasprünge (2 Einstellungen 0,9 s), Sprung-Check Kaninchen/Frettchen ohne Treffer",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 14): 1807 Bilder, 0 schwarz, Flacker-Check nur echte Bewegung (Hoppeln, Telefon-Wackeln), Kontaktblatt 1 Bild/s; Versteck-Einstellung (Label über dem Auge) nachgerendert",
+    "Ton: Stimme −16 LUFS, Musik 14,9 dB darunter (musikpegel.py), Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Zwergkaninchen 🐰 Es bekommt ein Gehege mitten im Zimmer mit Gitterdeckel (das Frettchen wohnt ja auch hier), eine Heuraufe, eine Buddelkiste, ein Versteck mit zwei Ausgängen und eine kühle Steinplatte. Wen rettest du als Nächstes: Schildkröte oder Hamster? Schreib es in die Kommentare! #tierarchitekt #zwergkaninchen #kaninchen #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "tiktok_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4"
+   },
+   "hinweis_lauf2": "Folge 5 (Degu) baut auf diesem Stand auf: Gehege fertig (code/gehege.js, applyGehege mit fin=true), Kaninchen code/kanin.js, Telefon-Paar Schildkröte vs. Hamster (code/outro_tiere.js)."
   }
  ]
 }
