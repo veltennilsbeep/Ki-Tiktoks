@@ -133,11 +133,11 @@ const catSG = sunglasses(); catSG.scale.setScalar(0.6); onHide.push(() => { catS
 // Chip mit Zahnabdruck (zwischen den Zähnen) + Museumsglas
 const chipM = M({ color: 0xe8a838, roughness: 0.6, side: THREE.DoubleSide });
 const mkChip = (r = 0.012) => { const c = new THREE.Mesh(new THREE.SphereGeometry(r, 12, 6, 0, Math.PI * 2, 0, 0.8), chipM); c.scale.set(1.2, 0.45, 0.9); c.castShadow = true; return c; };
-const chipT = mkChip(0.011);
+const chipT = mkChip(0.02);
 function jarTex() { const c = document.createElement('canvas'); c.width = 256; c.height = 128; const x = c.getContext('2d'); x.fillStyle = '#fbf6e6'; x.fillRect(0, 0, 256, 128); x.strokeStyle = '#8a6a3a'; x.lineWidth = 6; x.strokeRect(6, 6, 244, 116); x.fillStyle = '#3a2a1a'; x.textAlign = 'center'; x.font = 'bold 34px Poppins'; x.fillText('FUNDSTÜCK', 128, 54); x.font = 'bold 26px Poppins'; x.fillText('Chip · Ostern 2026', 128, 96); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
-const jar = prop((() => { const g = new THREE.Group(); const gl = new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.22, roughness: 0.05, depthWrite: false });
+const jar = prop((() => { const g = new THREE.Group(); const gl = new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, roughness: 0.05, depthWrite: false });
   g.add(cyl(0.045, 0.045, 0.11, gl, 0, 0, 0, 24)); g.add(cyl(0.048, 0.048, 0.022, M({ color: 0xd0a040, metalness: 0.6, roughness: 0.3 }), 0, 0.066, 0, 24)); g.add(cyl(0.044, 0.044, 0.006, M({ color: 0x3a2a4a, roughness: 0.6 }), 0, -0.052, 0, 24));
-  const c = mkChip(0.022); c.position.set(0, -0.03, 0); c.rotation.set(0.3, 0.5, 0.2); g.add(c); const lab = new THREE.Mesh(new THREE.PlaneGeometry(0.075, 0.038), new THREE.MeshStandardMaterial({ map: jarTex(), roughness: 0.7 })); lab.position.set(0, 0.005, 0.0462); g.add(lab); return g; })());
+  const c = mkChip(0.03); c.position.set(0, -0.03, 0); c.rotation.set(0.3, 0.5, 0.2); g.add(c); const lab = new THREE.Mesh(new THREE.PlaneGeometry(0.075, 0.038), new THREE.MeshStandardMaterial({ map: jarTex(), roughness: 0.7 })); lab.position.set(0, 0.005, 0.0462); g.add(lab); return g; })());
 
 // ---------- Zahnarztpraxis „Lächeln“ ----------
 const P = buildZahnarzt(E); const PA = P.A;
@@ -151,8 +151,8 @@ const fl = floss(), uv = uvLamp(); prop(fl); prop(uv); prop(chipT);
 onHide.push(() => { mm.visible = gm.visible = sg.visible = false; P.uv(false); uv.userData.glow.emissiveIntensity = 0; PA.lampLight.emissiveIntensity = 1.6; if (CLOCK) CLOCK.rotation.z = 0; });
 const CLOCK = P.root.children.find(o => o.geometry && o.geometry.type === 'CircleGeometry');
 const camP = (p0, p1, t0, t1, k, fov = 46, shadow = 5) => cam([ZX + p0[0], p0[1], p0[2]], [ZX + p1[0], p1[1], p1[2]], [ZX + t0[0], t0[1], t0[2]], [ZX + t1[0], t1[1], t1[2]], k, fov, shadow);
-const SEAT = [ZX + 0.02, 0, 0];
-function chairPose(d, face, t, open = 0) { place(d, SEAT, Math.PI / 2, { sit: true, seatH: 0.58, lean: -0.92 }, face, t); d.userData.head.rotation.x = -0.25; d.userData.arms.forEach((a, i) => { a.rotation.set(-0.2, 0, (i ? -1 : 1) * 0.35); d.userData.elbows[i].rotation.set(-0.9, 0, 0); }); if (open) d.userData.setMouthOpen(open); d.updateMatrixWorld(true); PA.spot.target.position.copy(head(d, 0.1)); return d; }
+const DSEAT = [ZX + 0.02, 0, 0];
+function chairPose(d, face, t, open = 0) { place(d, DSEAT, Math.PI / 2, { sit: true, seatH: 0.58, lean: -0.92 }, face, t); d.userData.head.rotation.x = -0.25; d.userData.arms.forEach((a, i) => { a.rotation.set(-0.2, 0, (i ? -1 : 1) * 0.35); d.userData.elbows[i].rotation.set(-0.9, 0, 0); }); if (open) d.userData.setMouthOpen(open); d.updateMatrixWorld(true); PA.spot.target.position.copy(head(d, 0.1)); return d; }
 function docAt(p, ry, face, t, ps = { hold: true }) { return place(doc, [ZX + p[0], 0, p[2]], ry, ps, face, t); }
 function reach(k = 1) { const a = doc.userData.arms[0]; a.rotation.set(-1.45 * k - 0.1, 0, 0.25); doc.userData.elbows[0].rotation.set(-0.35, 0, 0); doc.updateMatrixWorld(true); }
 const docSide = [-0.48, 0, 0.62];
@@ -166,13 +166,13 @@ const VOPTS4 = [{ wort: 'BRILLE', zeile: 'Modell 2017. Gläser wie Flaschenböde
 // ---------- Shots (34 Sätze) ----------
 const SH = [];
 // 0–2 Intro (vorher): Lächeln üben – Brösel flüchtet
-SH[0] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.0, {}, 'smug', t); const h = head(d); return { c: cam([h.x + 0.55, h.y - 0.2, h.z + 2.2], [h.x + 0.45, h.y - 0.15, h.z + 1.9], [h.x, h.y - 0.4, h.z], [h.x, h.y - 0.3, h.z], k, 48, 4), mode: DAY }; }];
+SH[0] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.45 + 0.3 * Math.sin(Math.min(1, k * 1.5) * Math.PI / 2)); const h = head(d); return { c: cam([h.x + 0.55, h.y - 0.2, h.z + 2.2], [h.x + 0.45, h.y - 0.15, h.z + 1.9], [h.x, h.y - 0.4, h.z], [h.x, h.y - 0.3, h.z], k, 48, 4), mode: DAY }; }];
 SH[1] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.3 + 0.5 * ease(clamp(k * 2))); const h = head(d); const m = mouthP(d);
   return { c: cam([h.x + 0.15, h.y - 0.05, h.z + 1.0], [h.x + 0.12, h.y - 0.06, h.z + 0.82], [h.x, h.y - 0.08, h.z], [h.x, h.y - 0.08, h.z], k, 42, 2.5), mode: DAY,
     draw: x => HUD.arrowLabel(x, s, 'FÜR JONAS 💘', proj(m), [780, 1560], since(t, Wt('lächeln') - 0.1, 0.25)) }; }];
-SH[2] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.25, {}, 'grin', t); smile(d, 0.85); const run = clamp((k - 0.12) / 0.6); cat.visible = true; cat.scale.setScalar(1);
-  cat.position.set(0.55 + 1.45 * ease(run), 0, 0.75 + 0.4 * run); cat.rotation.set(0, Math.PI / 2 - 0.25, 0); cat.userData.pose(run > 0 && run < 1 ? 'walk' : 'stand', t * 2.2); if (run >= 1) cat.visible = false;
-  return { c: cam([-0.75, 1.35, 3.1], [-0.6, 1.32, 2.95], [0.85, 0.7, 0.8], [0.95, 0.68, 0.8], k, 54, 5), mode: DAY,
+SH[2] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.25, {}, 'grin', t); smile(d, 0.85); const run = clamp((k - 0.1) / 0.75); cat.visible = true; cat.scale.setScalar(1);
+  const run2 = clamp((k - 0.1) / 0.75); cat.position.set(0.45 + 0.75 * run2, 0, 0.7 + 1.0 * run2); cat.rotation.set(0, Math.atan2(0.75, 1.0), 0); cat.userData.pose(run > 0 && run < 1 ? 'walk' : 'stand', t * 2.2); if (run >= 1) cat.visible = false;
+  return { c: cam([-0.35, 1.05, 2.95], [-0.3, 1.03, 2.85], [0.65, 0.55, 1.0], [0.67, 0.55, 1.0], k, 70, 5), mode: DAY,
     draw: x => { if (run > 0.05 && run < 1) HUD.arrowLabel(x, s, 'FLUCHT 💨', proj(wpos(cat.userData.head)), [800, 470], 1); bubble(x, '😁', [330, 470], since(t, S(2), 0.2) * (k < 0.25 ? 1 : 0), 70); } }; }];
 // 3–5 Rückblende + Problem
 SH[3] = [(k, t) => { R(); const d = sitBed(t, 'smug'); phoneInHand(d); const h = head(d); return { c: cam([h.x + 1.6, h.y + 0.08, h.z + 0.7], [h.x + 1.3, h.y + 0.05, h.z + 0.55], [h.x, h.y - 0.22, h.z], [h.x, h.y - 0.2, h.z], k, 46, 4), mode: NIGHT, draw: flashback4(t) }; },
@@ -190,53 +190,54 @@ const kommShot = (k, t) => { CLEANR(); pizzaG.visible = false; place(le5, ROOMST
 SH[6] = [kommShot];
 SH[7] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.8); return { c: mouthCam(d, k, 0.75, 0.6, 0.0, 0.02, 40), mode: DAY, draw: x => { tag5(t, S(6))(x); bigLabel(x, '🦷 ZÄHNE', [540, 430], since(t, S(7) - 0.05, 0.25), '#ffd43b'); } }; }];
 // 8–10 gelb wie Paprika-Chips, Lücke, Gähnen
-SH[8] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.15, {}, 'grin', t); holdUp(d, bag1, [0, -0.14, 0.06], [0, 0, 0]); smile(d, 0.8); const m = mouthP(d); const bp = wpos(bag1); const mid = m.clone().lerp(bp, 0.5);
-  return { c: cam([mid.x + 0.1, mid.y + 0.02, mid.z + 1.0], [mid.x + 0.08, mid.y + 0.02, mid.z + 0.88], [mid.x, mid.y, mid.z], [mid.x, mid.y, mid.z], k, 44, 3), mode: DAY,
-    draw: x => { HUD.arrowLabel(x, s, 'ZÄHNE', proj(m), [300, 470], since(t, Wt('gelb') - 0.1, 0.25)); HUD.arrowLabel(x, s, 'PAPRIKA', proj(bp), [790, 1560], since(t, Wt('paprika-chips') - 0.1, 0.25)); bigLabel(x, '= GLEICHE FARBE', [540, 300], since(t, Wt('paprika-chips') + 0.35, 0.25), '#ffd43b'); } }; }];
+SH[8] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.15, {}, 'grin', t); holdUp(d, bag1, [0, -0.14, 0.06], [0, Math.PI, Math.PI]); smile(d, 0.8); const m = mouthP(d); const bp = wpos(bag1); const mid = m.clone().lerp(bp, 0.5);
+  return { c: cam([mid.x + 0.12, mid.y + 0.02, mid.z + 1.5], [mid.x + 0.1, mid.y + 0.02, mid.z + 1.32], [mid.x, mid.y, mid.z], [mid.x, mid.y, mid.z], k, 44, 3), mode: DAY,
+    draw: x => { HUD.arrowLabel(x, s, 'ZÄHNE', proj(m), [190, 1060], since(t, Wt('gelb') - 0.1, 0.25)); HUD.arrowLabel(x, s, 'PAPRIKA', proj(bp), [790, 1560], since(t, Wt('paprika-chips') - 0.1, 0.25)); bigLabel(x, '= GLEICHE FARBE', [540, 300], since(t, Wt('paprika-chips') + 0.35, 0.25), '#ffd43b'); } }; }];
 SH[9] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(le5, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.85); const gp = wpos(d.userData.mouthG, [0.012, 0.007, 0.024]);
-  return { c: mouthCam(d, k, 0.5, 0.4, 0.0, 0.02, 40), mode: DAY, draw: x => HUD.arrowLabel(x, s, 'LÜCKE', proj(gp), [760, 470], since(t, Wt('lücke') - 0.1, 0.25)) }; }];
+  return { c: mouthCam(d, k, 0.78, 0.66, 0.0, 0.03, 40), mode: DAY, draw: x => HUD.arrowLabel(x, s, 'LÜCKE', proj(gp), [760, 470], since(t, Wt('lücke') - 0.1, 0.25)) }; }];
 SH[10] = [(k, t) => { CLEANR(); pizzaG.visible = false; const t0 = Wt('gähnt') - 0.1; const yk = since(t, t0, 0.35); const d = place(le5, ROOMSTAND, 0.0, {}, yk > 0 ? 'shock' : 'neutral', t); d.userData.setMouthOpen(yk); d.userData.head.rotation.x = -0.2 * yk;
   const U = d.userData; if (yk > 0) { U.arms.forEach((a, i) => { a.rotation.set(-0.6 * yk, 0, (i ? -1 : 1) * (0.2 + 2.3 * yk)); U.elbows[i].rotation.set(-0.6 * yk, 0, 0); }); } d.updateMatrixWorld(true); fliesFall(d, t, Wt('fliegen') - 0.05); const h = head(d);
   return { c: cam([h.x + 0.35, h.y - 0.25, h.z + 1.75], [h.x + 0.3, h.y - 0.25, h.z + 1.6], [h.x, h.y - 0.55, h.z], [h.x, h.y - 0.6, h.z], k, 50, 4), mode: DAY,
-    draw: x => { bubble(x, '*GÄÄÄHN*', [540, 420], since(t, t0, 0.25), 60); HUD.arrowLabel(x, s, 'K.O. 💀', proj(V(h.x + 0.22, 0.03, h.z + 0.32)), [800, 1560], since(t, Wt('um') - 0.1, 0.25)); } }; }];
+    draw: x => { bubble(x, '*GÄÄÄHN*', [540, 1580], since(t, t0, 0.25), 60); HUD.arrowLabel(x, s, 'K.O. 💀', proj(V(h.x + 0.22, 0.03, h.z + 0.32)), [820, 1060], since(t, Wt('um') - 0.1, 0.25)); } }; }];
 // 11–13 Verbesserung Nummer eins: Zahnarzt – Gasmaske
 SH[11] = [(k, t) => { hideAll(); place(le5, [ZX + 2.6 + 1.5 * k, 0.12, 3.6 - 0.4 * k], Math.PI / 2 - 0.5 * k, { walk: t * 7, amp: 0.4 }, 'smug', t); return { c: camP([2.2, 1.5, 8.6], [2.6, 1.55, 8.2], [3.6, 2.5, 2.4], [4.0, 2.5, 2.4], k, 56, 7), mode: STREET }; }];
 SH[12] = [(k, t) => { hideAll(); const d = chairPose(le5, 'angst', t); mm.visible = true; docAt(docSide, Math.PI, 'neutral', t); reach(0.6); return { c: camP([0.9, 1.8, 1.7], [0.8, 1.75, 1.55], [-0.45, 1.15, 0.3], [-0.45, 1.15, 0.3], k, 50, 4), mode: PRAXIS }; }];
 SH[13] = [(k, t) => { hideAll(); const d = chairPose(le5, 'shock', t, 1); mm.visible = true; docAt(docSide, Math.PI, 'neutral', t); reach(0.75); return { c: mouthCam(d, k, 0.9, 0.75, 0.25, 0.12, 44), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'EINMAL REINGESCHAUT', proj(mouthP(d)), [540, 470], since(t, Wt('rein') - 0.15, 0.25)) }; },
   (k, t) => { hideAll(); chairPose(le5, 'shock', t, 1); gm.visible = since(t, Wt('gasmaske') - 0.15, 0.1) > 0; mm.visible = !gm.visible; const b = docAt([-1.0, 0, 0.9], 0.6, 'shock', t); const h = head(b, 0.14);
-    return { c: cam([h.x + 0.48, h.y + 0.02, h.z + 0.78], [h.x + 0.4, h.y + 0.02, h.z + 0.66], [h.x, h.y - 0.03, h.z], [h.x, h.y - 0.03, h.z], k, 46, 3), mode: PRAXIS, draw: x => HUD.fixStamp(x, s, W, H, 'ZAHNARZT', clamp((t - Wt('gasmaske') - 0.35) / 1.0)) }; }];
+    return { c: cam([h.x + 0.75, h.y + 0.0, h.z + 1.2], [h.x + 0.66, h.y + 0.0, h.z + 1.05], [h.x, h.y - 0.08, h.z], [h.x, h.y - 0.08, h.z], k, 46, 3), mode: PRAXIS, draw: x => HUD.fixStamp(x, s, W, H, 'ZAHNARZT', clamp((t - Wt('gasmaske') - 0.35) / 1.0)) }; }];
 // 14–18 Zahnseide, Chip von Ostern, Museum
 SH[14] = [(k, t) => { hideAll(); chairPose(le5, 'angst', t, 0.8); gm.visible = true; onHead(fl, le5, [0, 0.09, 0.19]); docAt(docSide, Math.PI, 'neutral', t); reach(0.75); return { c: camP([1.9, 1.7, 2.05], [1.75, 1.65, 1.9], [-0.3, 0.95, 0.1], [-0.3, 0.95, 0.1], k, 54, 6), mode: PRAXIS }; }];
 SH[15] = [(k, t) => { hideAll(); const d = chairPose(le5, 'shock', t, 1); gm.visible = true; onHead(fl, d, [0, 0.09 + 0.004 * Math.sin(t * 30), 0.19]); docAt(docSide, Math.PI, 'neutral', t); reach(0.75);
   return { c: mouthCam(d, k, 0.62, 0.5, 0.12, 0.04, 40), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'ZAHNSEIDE', proj(wpos(fl, [0.12, 0, 0])), [760, 470], since(t, S(15), 0.25)) }; }];
 SH[16] = [(k, t) => { hideAll(); const d = chairPose(le5, 'angst', t, 0.8); gm.visible = true; onHead(fl, d, [0, 0.09 + 0.004 * Math.sin(t * 30), 0.19]); docAt(docSide, Math.PI, 'neutral', t); reach(0.75); const sk = shake(t, S(16) + 0.1, 0.012); const c = mouthCam(d, k, 0.85, 0.7, -0.1, 0.1, 42); c.pos.add(sk); c.target = head(d, 0.14);
   return { c, mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, '1. MAL 😱', proj(head(d, 0.4)), [540, 470], since(t, Wt('allerersten'), 0.25)) }; }];
-SH[17] = [(k, t) => { hideAll(); const d = chairPose(le5, 'shock', t, 1); gm.visible = true; const pull = ease(clamp(k * 1.6)); onHead(fl, d, [0, 0.09, 0.19 + 0.08 * pull]); onHead(chipT, d, [-0.02, 0.08, 0.19 + 0.08 * pull], [1.2, 0.4, 0.2 + Math.sin(t * 3) * 0.2]);
+SH[17] = [(k, t) => { hideAll(); const d = chairPose(le5, 'shock', t, 1); gm.visible = true; const pull = ease(clamp(k * 1.6)); onHead(fl, d, [0, 0.09, 0.19 + 0.08 * pull]); onHead(chipT, d, [-0.025, 0.08, 0.2 + 0.08 * pull], [1.35, 0.3, 0.2 + Math.sin(t * 3) * 0.2]);
   docAt(docSide, Math.PI, 'neutral', t); reach(0.75); const fp = wpos(chipT);
-  return { c: mouthCam(d, k, 0.55, 0.45, -0.06, 0.02, 40), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'OSTERN 🐣', proj(fp), [300, 470], since(t, Wt('chip') - 0.1, 0.25)) }; }];
-SH[18] = [(k, t) => { hideAll(); chairPose(le5, 'neutral', t); const b = docAt([-1.0, 0, 0.9], 0.6, 'grin', t, {}); gm.visible = true; jar.scale.setScalar(1.7); holdUp(b, jar, [0, -0.12, 0.07], [0, 0.2, 0]); const jp = wpos(jar); const h = head(b, 0.1); const fd = V(Math.sin(0.6), 0, Math.cos(0.6)); const mid = jp.clone().lerp(h, 0.45);
-  return { c: { pos: mid.clone().addScaledVector(fd, 1.35 - 0.12 * ease(k)).add(V(0.1, 0.03, -0.08)), target: mid, fov: 46, shadow: 3 }, mode: PRAXIS,
-    draw: x => { HUD.arrowLabel(x, s, 'FÜRS MUSEUM 🏛️', proj(jp), [760, 470], since(t, Wt('museum') - 0.15, 0.25)); stamp(t, 'ZAHNSEIDE', Wt('museum') + 0.3)(x); } }; }];
+  return { c: mouthCam(d, k, 0.8, 0.68, -0.06, 0.03, 40), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'OSTERN 🐣', proj(fp), [300, 470], since(t, Wt('chip') - 0.1, 0.25)) }; }];
+SH[18] = [(k, t) => { hideAll(); chairPose(le5, 'neutral', t); const b = docAt([-1.0, 0, 0.9], 0.6, 'grin', t); const fd = V(Math.sin(0.6), 0, Math.cos(0.6)); const h = head(b, 0.1);
+  E.scene.add(jar); jar.scale.setScalar(1.8); b.userData.arms[0].rotation.set(-1.75, 0, 0.35); b.userData.elbows[0].rotation.set(-0.9, 0, 0); b.updateMatrixWorld(true); jar.position.copy(wpos(b.userData.hands[0])).add(V(0, 0.13, 0)); jar.rotation.set(0, 0.6 + 0.15 * Math.sin(t * 2), 0); jar.visible = true; const jp = wpos(jar); const mid = jp.clone().lerp(h, 0.5);
+  return { c: { pos: mid.clone().addScaledVector(fd, 1.25 - 0.1 * ease(k)).add(V(0.12, 0.02, -0.08)), target: mid, fov: 46, shadow: 3 }, mode: PRAXIS,
+    draw: x => { HUD.arrowLabel(x, s, 'FÜRS MUSEUM 🏛️', proj(jp), [760, 1560], since(t, Wt('museum') - 0.15, 0.25)); stamp(t, 'ZAHNSEIDE', Wt('museum') + 0.3)(x); } }; }];
 // 19–24 Bleaching, blaue Lampe, Uhr, Sonnenbrille, Lücke
 SH[19] = [(k, t) => { hideAll(); const d = chairPose(le5, 'angst', t); mm.visible = true; onHead(uv, d, [0, 0.09, 0.3], [0, Math.PI, Math.PI]); uv.scale.setScalar(0.75); docAt(docSide, Math.PI - 0.2, 'grin', t); reach(0.7); return { c: camP([0.9, 1.65, 1.95], [0.8, 1.6, 1.75], [-0.4, 1.05, 0.15], [-0.4, 1.05, 0.15], k, 50, 5), mode: PRAXIS }; }];
 SH[20] = [(k, t) => { hideAll(); const d = chairPose(le5, 'grin', t, 0.9); mm.visible = true; onHead(uv, d, [0, 0.07, 0.3 - 0.05 * ease(k)], [0, Math.PI, Math.PI]); uv.scale.setScalar(0.75); docAt(docSide, Math.PI, 'neutral', t); reach(0.75); return { c: mouthCam(d, k, 0.85, 0.7, 0.3, 0.1, 42), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'BLEACHING', proj(wpos(uv)), [760, 470], since(t, S(20) + 0.05, 0.25)) }; }];
 SH[21] = [(k, t) => { hideAll(); const d = chairPose(le5, 'grin', t, 0.9); mm.visible = true; onHead(uv, d, [0, 0.07, 0.25], [0, Math.PI, Math.PI]); uv.scale.setScalar(0.75); docAt(docSide, Math.PI, 'neutral', t); reach(0.75); const on = since(t, Wt('an') - 0.1, 0.08) > 0; P.uv(on); uv.userData.glow.emissiveIntensity = on ? 3.5 : 0;
   return { c: mouthCam(d, k, 0.95, 0.8, 0.45, 0.15, 44), mode: on ? UV : PRAXIS }; }];
-SH[22] = [(k, t) => { hideAll(); chairPose(le5, 'grin', t, 0.9); if (CLOCK) CLOCK.rotation.z = -k * 4; return { c: camP([-1.2, 2.3, -1.3], [-1.2, 2.3, -1.45], [-1.2, 2.3, -2.1], [-1.2, 2.3, -2.1], k, 40, 3), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, '+10 MIN', proj(V(ZX - 1.2, 2.1, -2.0)), [540, 1560], since(t, S(22), 0.25)) }; }];
+SH[22] = [(k, t) => { hideAll(); chairPose(le5, 'grin', t, 0.9); if (CLOCK) CLOCK.rotation.z = -k * 4; return { c: camP([-1.05, 1.95, 0.1], [-1.1, 2.0, -0.15], [-1.2, 2.2, -2.1], [-1.2, 2.25, -2.1], k, 40, 3), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, '+10 MIN', proj(V(ZX - 1.2, 2.3, -2.0)), [540, 560], since(t, S(22), 0.25)) }; }];
 SH[23] = [(k, t) => { hideAll(); const d = chairPose(leL, 'grin', t, 0.9); K.glitter(d, t, 0.06); return { c: mouthCam(d, k, 0.7, 0.55, 0.05, 0.03, 40), mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'WEISS ✨', proj(mouthP(d)), [300, 470], since(t, Wt('weiß') - 0.1, 0.25)) }; },
   (k, t) => { hideAll(); chairPose(leL, 'grin', t, 0.9); mm.visible = true; sg.visible = since(t, Wt('sonnenbrille') - 0.1, 0.1) > 0; const b = docAt([-1.0, 0, 0.9], 0.6, sg.visible ? 'smug' : 'shock', t, {}); const h = head(b, 0.17);
-    return { c: cam([h.x + 0.45, h.y + 0.02, h.z + 0.72], [h.x + 0.38, h.y + 0.02, h.z + 0.6], [h.x, h.y - 0.02, h.z], [h.x, h.y - 0.02, h.z], k, 44, 3), mode: PRAXIS }; }];
+    return { c: cam([h.x + 0.7, h.y - 0.02, h.z + 1.15], [h.x + 0.62, h.y - 0.02, h.z + 1.0], [h.x, h.y - 0.08, h.z], [h.x, h.y - 0.08, h.z], k, 44, 3), mode: PRAXIS }; }];
 SH[24] = [(k, t) => { hideAll(); const fill = since(t, Wt('gefüllt') - 0.05, 0.1) > 0; const d = chairPose(fill ? leW : leL, 'grin', t, 0.95); const gp = wpos(d.userData.mouthG, [0.012, 0.007, 0.024]); if (fill) K.glitter(d, t, 0.06);
   return { c: mouthCam(d, k, 0.62, 0.5, 0.0, 0.03, 40), mode: PRAXIS, draw: x => { HUD.arrowLabel(x, s, fill ? 'LÜCKE ZU ✓' : 'LÜCKE', proj(gp), [760, 470], since(t, Wt('lücke', 1) - 0.1, 0.25)); stamp(t, 'BLEACHING', Wt('gefüllt') + 0.3)(x); } }; }];
 // 25–27 Zu Hause: Lächeln, Brösel bleibt – mit Sonnenbrille
 SH[25] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.75); K.glitter(d, t, 0.06); const h = head(d); return { c: cam([h.x + 0.15, h.y - 0.05, h.z + 1.2], [h.x + 0.12, h.y - 0.06, h.z + 0.95], [h.x, h.y - 0.08, h.z], [h.x, h.y - 0.08, h.z], k, 42, 3), mode: DAY,
   draw: x => HUD.arrowLabel(x, s, 'VERSUCH 2 😁', proj(mouthP(d)), [780, 1560], since(t, Wt('lächelt') - 0.1, 0.25)) }; }];
-function catStay(t) { cat.visible = true; cat.scale.setScalar(1); cat.position.set(0.75, 0, 0.95); cat.rotation.set(0, -2.4, 0); cat.userData.pose('sit', t); cat.userData.head.rotation.z = 0.08 * Math.sin(t * 2); cat.updateMatrixWorld(true); }
-SH[26] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.5, {}, 'grin', t); smile(d, 0.7); catStay(t); const h = head(d); return { c: cam([h.x + 1.3, h.y - 0.35, h.z + 1.6], [h.x + 1.15, h.y - 0.35, h.z + 1.4], [h.x + 0.2, h.y - 0.6, h.z + 0.2], [h.x + 0.2, h.y - 0.55, h.z + 0.2], k, 50, 4), mode: DAY,
+function catStay(t) { cat.visible = true; cat.scale.setScalar(1); cat.position.set(0.5, 0, 1.0); cat.rotation.set(0, -2.4, 0); cat.userData.pose('sit', t); cat.userData.head.rotation.z = 0.08 * Math.sin(t * 2); cat.updateMatrixWorld(true); }
+SH[26] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.5, {}, 'grin', t); smile(d, 0.7); catStay(t); const h = head(d); return { c: cam([-0.6, 1.25, 3.05], [-0.55, 1.22, 2.92], [0.45, 0.8, 0.7], [0.45, 0.82, 0.7], k, 56, 4), mode: DAY,
   draw: x => HUD.arrowLabel(x, s, 'BLEIBT ✓', proj(wpos(cat.userData.head)), [800, 1560], since(t, Wt('bleibt') - 0.1, 0.25)) }; }];
-SH[27] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.5, {}, 'grin', t); smile(d, 0.7); K.glitter(d, t, 0.06); catStay(t); const on = since(t, Wt('sonnenbrille') - 0.15, 0.1) > 0; if (on) onHead(catSG, cat, [0, -0.096, -0.021]); const hp = wpos(cat.userData.head); const h = head(d);
-  return { c: cam([hp.x + 0.3, hp.y + 0.12, hp.z + 0.6], [hp.x + 0.26, hp.y + 0.12, hp.z + 0.53], [hp.x - 0.05, hp.y + 0.02, hp.z], [hp.x - 0.05, hp.y + 0.02, hp.z], k, 50, 3), mode: DAY,
-    draw: x => { if (on) bubble(x, 'ZU HELL. 😎', [540, 430], since(t, Wt('sonnenbrille') + 0.1, 0.25)); stamp(t, 'ZÄHNE', Wt('sonnenbrille') + 0.6)(x); } }; }];
+SH[27] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.5, {}, 'grin', t); smile(d, 0.7); K.glitter(d, t, 0.06); catStay(t); const on = since(t, Wt('sonnenbrille', 1) - 0.15, 0.1) > 0; if (on) onHead(catSG, cat, [0, -0.1, 0.0]); const hp = wpos(cat.userData.head); const cf = V(Math.sin(-2.4), 0, Math.cos(-2.4)); const p0 = hp.clone().addScaledVector(cf, 0.75).add(V(0.12, 0.12, 0)), p1 = hp.clone().addScaledVector(cf, 0.6).add(V(0.1, 0.1, 0));
+  return { c: { pos: p0.lerp(p1, ease(k)), target: hp.clone().add(V(0, 0.05, 0)), fov: 46, shadow: 3 }, mode: DAY,
+    draw: x => { if (on) bubble(x, 'ZU HELL. 😎', [540, 430], since(t, Wt('sonnenbrille', 1) + 0.1, 0.25)); stamp(t, 'ZÄHNE', Wt('sonnenbrille', 1) + 0.6)(x); } }; }];
 // 28 Vorher Käsezähne, nachher Zahnpasta-Werbung – Wisch + Regler 34 → 45
 let vnA = null, vnB = null, VNC = null;
 function vnShots() { if (vnA) return; CLEANR(); pizzaG.visible = false; const d0 = place(le5, ROOMSTAND, 0, {}, 'grin', 0); smile(d0, 0.8); const h = head(d0); VNC = { pos: V(h.x + 0.05, h.y - 0.08, h.z + 0.95), target: V(h.x, h.y - 0.12, h.z), fov: 40, shadow: 3 }; vnA = K.shot(VNC, DAY); hideAll();
@@ -246,7 +247,7 @@ SH[28] = [(k, t) => { vnShots(); CLEANR(); pizzaG.visible = false; const d = pla
   (k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, -0.12, {}, 'grin', t); smile(d, 0.6); K.glitter(d, t, 0.1); return { c: cam([-0.05, 1.3, 3.3], [-0.05, 1.3, 3.1], [0.1, 1.3, 0.3], [0.1, 1.3, 0.3], k, 50, 5), mode: DAY, draw: x => HUD.chadMeter(x, s, 34, 45, clamp(k * 1.1), { y: 330, titel: 'STAND NACH TAG 5', links: 'HOODIE-GOBLIN', rechts: 'BALLKÖNIGIN', emos: ['🧌', '😬', '🙂', '👑'] }) }; }];
 // 29 + 30 Monobraue / Brille von 2017
 SH[29] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.0, {}, 'grin', t); smile(d, 0.6); const h = head(d); return { c: cam([h.x, h.y + 0.02, h.z + 1.4], [h.x, h.y + 0.04, h.z + 1.1], [h.x, h.y - 0.02, h.z], [h.x, h.y, h.z], k, 40, 2), mode: DAY,
-  draw: x => HUD.arrowLabel(x, s, 'MONOBRAUE', proj(wpos(d.userData.head, [0, 0.235, 0.15])), [760, 470], since(t, Wt('monobraue') - 0.1, 0.25)) }; }];
+  draw: x => { HUD.arrowLabel(x, s, 'STRAHLT ✨', proj(mouthP(d)), [800, 1560], since(t, Wt('strahlenden') - 0.1, 0.25) * (t < Wt('monobraue') - 0.15 ? 1 : 0)); HUD.arrowLabel(x, s, 'MONOBRAUE', proj(wpos(d.userData.head, [0, 0.235, 0.15])), [760, 470], since(t, Wt('monobraue') - 0.1, 0.25)); } }; }];
 SH[30] = [(k, t) => { CLEANR(); pizzaG.visible = false; const d = place(leW, ROOMSTAND, 0.25, {}, 'angst', t); const h = head(d); return { c: cam([h.x + 0.35, h.y + 0.02, h.z + 1.25], [h.x + 0.3, h.y + 0.02, h.z + 1.1], [h.x, h.y - 0.02, h.z], [h.x, h.y - 0.02, h.z], k, 40, 2), mode: DAY,
   draw: x => { HUD.arrowLabel(x, s, 'MODELL 2017', proj(wpos(d.userData.head, [-0.06, 0.2, 0.17])), [280, 470], since(t, Wt('brille') - 0.1, 0.25)); HUD.arrowLabel(x, s, 'MONOBRAUE', proj(wpos(d.userData.head, [0, 0.235, 0.15])), [800, 1560], 1); } }; }];
 // 31–33 Abstimmung BRILLE / MONOBRAUE mit Hervorhebung

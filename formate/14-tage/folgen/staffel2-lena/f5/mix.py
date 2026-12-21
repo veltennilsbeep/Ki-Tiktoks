@@ -32,26 +32,27 @@ def src(f):
 cues = []   # (Datei, Start, Gain, Optionen)
 def q(f, t, g, **o): cues.append((f, t, g, o))
 def at(i, k, j=0, n=1): a, b = shot(i, j, n); return a + (b - a) * k
-# --- Staffel 2 Lena, Folge 4 (Pickel, 63 s; Intro: Pflaster auf den Pickeln) ---
+# --- Staffel 2 Lena, Folge 5 (Zähne, 64,7 s; Intro: Lächeln üben, Brösel flüchtet) ---
 b0, b1 = shot(3, 1, 3); c0, c1 = shot(3, 2, 3); LAND = b0 + (b1 - b0) * 0.62
-for tt in [0.45, 1.25, 2.05, 2.85]: q('knipser_klick.mp3', tt, 0.1, lp=4000)       # Pflaster kleben
-q('pop_klick.mp3', W('pflastern') - 0.1, 0.22); q('popup_karte.mp3', W('zwanzig') - 0.1, 0.2); q('fail_ton.mp3', W('ausgegangen') - 0.1, 0.16)
+q('pop_klick.mp3', W('lächeln') - 0.1, 0.2); q('glitzer.mp3', W('lächeln'), 0.08, lp=5000)
+q('miau_cartoon.mp3', S(2) + 0.25, 0.22, lp=6000); q('swoosh_kurz.mp3', S(2) + 0.45, 0.22); q('pop_klick.mp3', W('geflüchtet') - 0.1, 0.18)
 q('uebergang_swoosh.mp3', S(3) - 0.2, 0.25, length=1.2); q('swoosh_kurz.mp3', b0 + 0.15, 0.2); q('pop_whoosh.mp3', LAND - 0.03, 0.28); q('miau_cartoon.mp3', LAND + 0.08, 0.2, lp=6000)
 q('nachricht.mp3', c0 + 0.05, 0.3); q('pop_klick.mp3', W('kapuze'), 0.22); q('popup_karte.mp3', W('ball') - 0.05, 0.22); q('uhr_tick.mp3', W('ball') + 0.2, 0.1, length=1.2)
-q('swoosh_kurz.mp3', S(6) - 0.05, 0.22); q('popup_karte.mp3', S(6) + 0.2, 0.22)
-q('popup_karte.mp3', S(8), 0.2); q('uhr_tick.mp3', S(8) + 0.1, 0.12, length=0.9); q('pop_klick.mp3', W('stammgäste') - 0.1, 0.22)
-q('swoosh_kurz.mp3', S(9) - 0.05, 0.2); q('pop_klick.mp3', W('größte') - 0.1, 0.22); q('ding.mp3', S(10) - 0.05, 0.18); q('swoosh_kurz.mp3', S(11) - 0.05, 0.18); q('pop_klick.mp3', W('schatten') - 0.1, 0.22)
-q('tuerglocke.mp3', S(12) + 0.3, 0.14, lp=5000); q('swoosh_kurz.mp3', S(13) - 0.05, 0.2)
-q('uhr_tick.mp3', W('zählt'), 0.12, length=1.0); q('fehler_summer.mp3', W('taschenrechner') - 0.05, 0.14, lp=4000)
-q('pop_klick.mp3', W('creme') - 0.1, 0.22); q('pop_whoosh.mp3', S(16) - 0.05, 0.22); q('stempel.mp3', S(16) + 0.4, 0.32)
-q('swoosh_kurz.mp3', S(17) - 0.05, 0.22); q('fail_ton.mp3', W('keine'), 0.14); q('wasser.mp3', S(19) + 0.1, 0.06, length=1.2, lp=2500); q('pop_klick.mp3', W('tüte') - 0.1, 0.22)
-q('miau_cartoon.mp3', W('begeistert') - 0.15, 0.24, lp=6000); q('stempel.mp3', W('begeistert') + 0.3, 0.32)
-q('swoosh_kurz.mp3', S(22) - 0.05, 0.22); q('blubb.mp3', S(23) + 0.1, 0.16, lp=3000); q('popup_karte.mp3', S(24), 0.2); q('uhr_tick.mp3', S(24) + 0.1, 0.12, length=1.1)
-q('miau.mp3', W('frosch') - 0.2, 0.2, lp=6000); q('pop_klick.mp3', W('quakt') - 0.15, 0.2); q('stempel.mp3', W('quakt') + 0.35, 0.32)
-q('popup_karte.mp3', S(26), 0.2); q('pop_klick.mp3', W('weg', 1) - 0.1, 0.2); q('glitzer.mp3', S(27), 0.1, lp=5000); q('pop_klick.mp3', W('trauerfeier') - 0.15, 0.2); q('miau.mp3', W('gemocht') - 0.25, 0.18, lp=5000)
-q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); q('glitzer.mp3', W('glatte') - 0.1, 0.2, lp=6000); q('pop_cluster.mp3', S(29) + (S(30) - S(29)) * 0.55, 0.16)
-q('pop_klick.mp3', W('augen') - 0.1, 0.22); q('pop_klick.mp3', W('brille') - 0.1, 0.22); q('pop_klick.mp3', W('zweitausendsiebzehn'), 0.2)
-q('uebergang_swoosh.mp3', S(32) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(32) - 0.02, 0.16); q('pop_klick.mp3', S(33) - 0.02, 0.16); q('pop_cluster.mp3', S(34) + 0.05, 0.16)
+q('swoosh_kurz.mp3', S(6) - 0.05, 0.22); q('popup_karte.mp3', S(6) + 0.2, 0.22); q('pop_whoosh.mp3', S(7) - 0.05, 0.2)
+q('pop_klick.mp3', W('gelb') - 0.1, 0.2); q('popup_karte.mp3', W('paprikachips') + 0.3, 0.2); q('pop_klick.mp3', W('lücke') - 0.1, 0.22)
+q('luft_cartoon.mp3', W('gähnt') - 0.1, 0.14, lp=3000); q('fliegen.mp3', S(10), 0.06, length=1.0, lp=3000); q('fail_ton.mp3', W('um') - 0.05, 0.14)
+q('swoosh_kurz.mp3', S(11) - 0.05, 0.22); q('tuerglocke.mp3', S(11) + 0.3, 0.14, lp=5000); q('swoosh_kurz.mp3', S(12) - 0.05, 0.2)
+q('pop_klick.mp3', W('rein') - 0.1, 0.2); q('gasp_female.mp3', W('gasmaske') - 0.3, 0.16, lp=5000); q('stempel.mp3', W('gasmaske') + 0.35, 0.32)
+q('swoosh_kurz.mp3', S(14) - 0.05, 0.22); q('schnipp.mp3', S(15) + 0.05, 0.16); q('pop_klick.mp3', W('allerersten'), 0.2)
+q('wachs_riss.mp3', W('chip') - 0.2, 0.12, lp=4000); q('pop_klick.mp3', W('ostern') - 0.1, 0.2); q('ding.mp3', W('museum') - 0.15, 0.16); q('stempel.mp3', W('museum') + 0.3, 0.32)
+q('swoosh_kurz.mp3', S(19) - 0.05, 0.22); q('pop_klick.mp3', S(20) + 0.05, 0.2); q('schnipp.mp3', W('an') - 0.1, 0.18); q('glitzer.mp3', W('an'), 0.1, lp=5000)
+q('uhr_tick.mp3', S(22), 0.14, length=1.0); q('glitzer.mp3', W('weiß') - 0.1, 0.2, lp=6000); q('pop_whoosh.mp3', W('sonnenbrille') - 0.1, 0.2)
+q('pop_klick.mp3', W('gefüllt') - 0.1, 0.2); q('stempel.mp3', W('gefüllt') + 0.3, 0.32)
+q('uebergang_swoosh.mp3', S(25) - 0.2, 0.2, length=1.0); q('glitzer.mp3', W('lächelt') - 0.1, 0.12, lp=5000); q('miau.mp3', W('bleibt') - 0.1, 0.18, lp=5000)
+q('pop_whoosh.mp3', W('sonnenbrille', 1) - 0.15, 0.2); q('stempel.mp3', W('sonnenbrille', 1) + 0.6, 0.3)
+q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); q('glitzer.mp3', W('zahnpastawerbung') - 0.1, 0.2, lp=6000); q('pop_cluster.mp3', S(28) + (S(29) - S(28)) * 0.55, 0.16)
+q('pop_klick.mp3', W('monobraue') - 0.1, 0.22); q('pop_klick.mp3', W('brille') - 0.1, 0.22); q('pop_klick.mp3', W('zweitausendsiebzehn'), 0.2)
+q('uebergang_swoosh.mp3', S(31) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(31) - 0.02, 0.16); q('pop_klick.mp3', S(32) - 0.02, 0.16); q('pop_cluster.mp3', S(33) + 0.05, 0.16)
 
 # Musik: animal_crossing_6am (Nils 09.12.), ab Videostart
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]
