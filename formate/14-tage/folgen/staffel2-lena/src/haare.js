@@ -122,7 +122,7 @@ export function addHaare(d, o = {}) {
         pts.push(ax.add(V(Math.cos(a2) * r2 * sx, 0, Math.sin(a2) * r2))); }
       const cur = new THREE.CatmullRomCurve3(pts); const tg = new THREE.TubeGeometry(cur, 280, 1, 10, false); const pa = tg.attributes.position;
       for (let i = 0; i < pa.count; i++) { const seg = Math.floor(i / 11) / 280; const c = cur.getPoint(seg); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); const rr = 0.0085 * (1 - 0.5 * seg); v.sub(c).multiplyScalar(rr).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
-      tg.computeVertexNormals(); const lm = add(tg, new THREE.MeshStandardMaterial({ color: new THREE.Color(col).multiplyScalar(0.97), roughness: 0.42 })); lm.userData.vorne = true; }
+      const uvL = tg.attributes.uv; for (let i = 0; i < uvL.count; i++) uvL.setXY(i, uvL.getY(i) * 0.35, uvL.getX(i) * 6); tg.computeVertexNormals(); const lm = add(tg, hairMat(col, { glanz: true, seed: 23 + (sx > 0 ? 1 : 0) })); lm.userData.vorne = true; }   // Strähnen-Textur läuft entlang der Locke (Nils 23.12.)
   }
   // Kapuze auf: alles außer den Gesichtssträhnen ausblenden (sonst sticht das Haar durch die Kapuze)
   if (U.setHood && !U._setHoodAlt) { U._setHoodAlt = U.setHood; U.setHood = up => { U._setHoodAlt(up); G.children.forEach(m => { m.visible = !up || !!m.userData.vorne; }); };
