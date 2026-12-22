@@ -1,0 +1,25 @@
+// Prüfseite für F9–F15-Bausteine: Läden innen/außen, Lena mit Heels, Make-up Clown/schön, Requisiten
+import { initSerie, L } from './serie.js';
+import { LENA_TAG1, addLena } from './lena.js';
+import { addHaare } from './haare.js';
+import { browsOf, cleanUp } from './lena_look.js';
+import { buildLaden, LX, vacuum, carton, phoneJail, catBed, sprayCan, flacon, rosePin, uvLamp, makeupBag } from './laeden.js';
+import { addHeels, addMakeup } from './lena_outfit.js';
+const K = await initSerie(7, { lena: true });
+const { E, V, hideAll, place, person, head, room, prop } = K;
+const ONLY = window.SHOP || null; const SH = {}; for (const k of Object.keys(LX)) if (!ONLY || ONLY === k) SH[k] = buildLaden(E, k, LX[k]);
+const LN = { ...LENA_TAG1, haarFett: 0.15, haarFein: true, haarFarbe: 0xd6a24a, haarFarbeFett: 0xc8923e, fliegen: 0, stink: 0, pickel: 0, fettHaut: 0.15, blass: 0.35, augenringe: 0.75, zaehne: 0, brille: 'keine', frisur: 'ohne', monobraue: 0, flecken: 0.25, schuhe: 'barfuss', naegel: 0 };
+const mk = () => { const d = addLena(person(LN), { hood: false, chip: false, schuppen: false, haare: false }); addHaare(d, { stil: 'offen', farbe: 0xd6a24a }); browsOf(d, 'neu'); cleanUp(d); return d; };
+const lh = addHeels(mk()); const lc = mk(); addMakeup(lc); lc.userData.makeupSet('clown'); const ls = mk(); addMakeup(ls); ls.userData.makeupSet('schoen'); ls.userData.slim(true);
+const P = [0.15, 0, 0.35]; const DAY = { ...L.DAYROOM, exp: 1.04 }; const SHOP = { ...L.SHOP }; const STREET = { ...L.STREET, exp: 0.9 };
+const views = [];
+for (const k of Object.keys(LX).filter(k => !ONLY || k === ONLY)) views.push(['innen_' + k, () => { hideAll(); const X = LX[k]; return { c: { pos: V(X + 0.2, 1.6, 2.1), target: V(X - 0.3, 1.1, -1.5), fov: 60, shadow: 5 }, mode: SHOP }; }]);
+if (ONLY) views.push(['aussen_' + ONLY, () => { hideAll(); const X = LX[ONLY]; return { c: { pos: V(X + 0.5, 1.6, 10), target: V(X + 0.3, 2.4, 2.4), fov: 58, shadow: 7 }, mode: STREET }; }]);
+views.push(['heels_ganz', () => { hideAll(); room({ muell: 0, schimmel: 0, bettAlt: 0, rollladen: 1, licht: 'tag', kakerlake: false }); place(lh, [P[0], lh.userData.heelLift, P[2]], 0.3, {}, 'grin', 0); return { c: { pos: V(0.3, 0.9, 2.6), target: V(0.15, 0.8, 0.35), fov: 46, shadow: 4 }, mode: DAY }; }]);
+views.push(['heels_fuss', () => { hideAll(); room({ muell: 0, schimmel: 0, bettAlt: 0, rollladen: 1, licht: 'tag', kakerlake: false }); const d = place(lh, [P[0], lh.userData.heelLift, P[2]], 0.6, {}, 'grin', 0); return { c: { pos: V(0.6, 0.35, 1.3), target: V(0.15, 0.1, 0.35), fov: 40, shadow: 2 }, mode: DAY }; }]);
+for (const [n, d] of [['clown', lc], ['schoen', ls]]) views.push(['mk_' + n, () => { hideAll(); room({ muell: 0, schimmel: 0, bettAlt: 0, rollladen: 1, licht: 'tag', kakerlake: false }); const x = place(d, P, 0, {}, 'grin', 0); const h = head(x, 0.16); return { c: { pos: V(h.x, h.y, h.z + 0.95), target: V(h.x, h.y - 0.02, h.z), fov: 36, shadow: 2 }, mode: DAY }; }]);
+const props = [vacuum(), carton(), phoneJail(), catBed(), sprayCan(), flacon(), rosePin(), uvLamp(), makeupBag()]; props.forEach((p, i) => { p.position.set(-0.6 + (i % 5) * 0.4, 0, 1.0 + Math.floor(i / 5) * 0.5); E.scene.add(p); p.visible = false; });
+views.push(['requisiten', () => { hideAll(); room({ muell: 0, schimmel: 0, bettAlt: 0, rollladen: 1, licht: 'tag', kakerlake: false }); props.forEach(p => { p.visible = true; }); return { c: { pos: V(0.2, 1.2, 3.2), target: V(0.2, 0.25, 1.2), fov: 50, shadow: 3 }, mode: DAY }; }]);
+window.VIEWS = views.map(([n]) => ({ name: n }));
+window.renderView = async (q) => { props.forEach(p => { p.visible = false; }); const r = views[q][1](); const m = E.setMode('inside', r.mode); E.render(r.c, m); K.ox.clearRect(0, 0, K.W, K.H); K.ox.drawImage(E.renderer.domElement, 0, 0); };
+window.ready = true;
