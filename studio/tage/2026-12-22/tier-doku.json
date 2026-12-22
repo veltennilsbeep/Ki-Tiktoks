@@ -1,5 +1,5 @@
 {
- "stand": "code",
+ "stand": "fertig",
  "videos": [
   {
    "id": "2026-12-22-tier-doku-degu-rettung",
@@ -7,10 +7,32 @@
    "ordner": "formate/tier-doku/folgen/2026-12-23-degu-rettung",
    "titel": "Das gerettete Tier ist ein Degu (Rettungs-Reihe Folge 5)",
    "slot": "10:00",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "abfrage": "Schildkröte vs. Hamster",
-   "hinweis_lauf2": "Folge 6 baut auf diesem Stand auf: Glasgehege fertig (code/glas.js, buildGlas in tierheim.js; in rettung_page.js applyGlas mit allen Werten = 1 bzw. stateAt-Ausgabe für t >= OUTRO_T), Degu code/degu.js (makeDegu/poseDegu, O.degu). Holz-/Plastikhäuschen vom Anfang (D.hut/D.plast) ausblenden. Kaninchen liegt im Gehege auf der Kühlplatte. Telefon-Paar Folge 6 neu (Plan: Chinchilla vs. Meerschweinchen)."
+   "hinweis_lauf2": "Folge 6 baut auf diesem Stand auf: Glasgehege fertig (code/glas.js, buildGlas in tierheim.js; in rettung_page.js applyGlas mit allen Werten = 1 bzw. stateAt-Ausgabe für t >= OUTRO_T), Degu code/degu.js (makeDegu/poseDegu, O.degu). Holz-/Plastikhäuschen vom Anfang (D.hut/D.plast) ausblenden. Kaninchen liegt im Gehege auf der Kühlplatte. Telefon-Paar Folge 6 neu (Plan: Chinchilla vs. Meerschweinchen).",
+   "skript": "skripte/2026-12-22-tier-doku-degu-rettung.md",
+   "dauer": "63,1 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 5: erstes Glasgehege im Tierheim (Metall-Unterschrank, Glaswände, Schiebetüren mit Schloss, Gitterdach) – Kameras filmen durch die Scheibe statt durchs Gitter",
+    "Echte Tunnel hinter der Frontscheibe: Erde steigt 22 cm, der Degu gräbt sich sichtbar durch, mit Nestkammer – man sieht ihn im Tunnel laufen",
+    "Neues Degu-Modell (orange Nagezähne, große runde Ohren, Pinselschwanz): nagt Holz- und Plastikhaus an (Kerben wachsen, Späne fliegen), wälzt sich im Sandbad (Staubwolken, Fell wird von dunkel-fettig wieder hell), frisst Kräuter, rennt im Laufrad",
+    "Mitbewohner: Kornnatter hebt den Kopf und züngelt, Kamera-Schwenk vom Schlangenhaus quer durchs Zimmer zum Gehege („weit weg“); Kaninchen kaut eine Möhre",
+    "Telefon-Paar wie Folge 4: Schildkröte vs. Hamster"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter je Einstellung (5 Runden Standbilder) – Nage-Szene am Holzhaus 4× umgebaut (Kopf steckte in der Wand bzw. nur Rücken zu sehen → jetzt Profil mit Kerben), Gehege-Totalen zu nah, Mittelpfosten + Türrahmen vor dem Gesicht (Pfosten entfernt, Szenen weg von der Türmitte), Raufe hinter dem Schloss (verschoben), Tunnel-Füllstücke ragten aus der Erde (Clipping), „weit weg“ als Schwenk statt Totale",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro mit 6 Bildern/s, Schnittcheck 0 Kamerasprünge (kürzeste Einstellung 0,94 s), Schwanz-Haltung korrigiert, Fell-fettig deutlicher, Glitzer bei „sauber“",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 13, 88 MB): 1892 Bilder, 0 schwarz, Flacker-Check nur echte Bewegung (Schwenk, Laufrad, Klingeln), Kontaktblatt 1 Bild/s",
+    "Ton: Stimme −16 LUFS, Musik 14,1 dB darunter (musikpegel.py), Video endet 0,29 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-22-tier-doku-degu-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Degu 🐭 Holz und Plastik nagt er kaputt, also bekommt er ein Glasgehege weit weg von der Kornnatter: tiefe Erde mit Tunneln hinter der Scheibe, ein Sandbad, eine eigene Kräuterraufe ohne Zucker und ein Laufrad mit geschlossener Lauffläche. Wen rettest du als Nächstes: Schildkröte oder Hamster? Schreib es in die Kommentare! #tierarchitekt #degu #nager #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Degu 🐭",
+    "tiktok_titel": "Das gerettete Tier ist ein Degu 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-22-tier-doku-degu-rettung.mp4"
+   }
   }
  ]
 }
