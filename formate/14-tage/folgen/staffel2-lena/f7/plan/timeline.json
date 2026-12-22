@@ -1,0 +1,1338 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.06,
+"end": 0.977,
+"words": [
+{
+"w": "Das",
+"start": 0.06,
+"end": 0.313
+},
+{
+"w": "ist",
+"start": 0.313,
+"end": 0.532
+},
+{
+"w": "Lena.",
+"start": 0.532,
+"end": 0.977
+}
+]
+},
+{
+"text": "Sie will sich gerade die Augenbrauen zupfen.",
+"start": 1.032,
+"end": 2.936,
+"words": [
+{
+"w": "Sie",
+"start": 1.032,
+"end": 1.174
+},
+{
+"w": "will",
+"start": 1.174,
+"end": 1.315
+},
+{
+"w": "sich",
+"start": 1.315,
+"end": 1.5
+},
+{
+"w": "gerade",
+"start": 1.5,
+"end": 1.886
+},
+{
+"w": "die",
+"start": 1.886,
+"end": 2.021
+},
+{
+"w": "Augenbrauen",
+"start": 2.021,
+"end": 2.555
+},
+{
+"w": "zupfen.",
+"start": 2.555,
+"end": 2.936
+}
+]
+},
+{
+"text": "Leider hat sie nur eine.",
+"start": 2.992,
+"end": 4.119,
+"words": [
+{
+"w": "Leider",
+"start": 2.992,
+"end": 3.344
+},
+{
+"w": "hat",
+"start": 3.344,
+"end": 3.498
+},
+{
+"w": "sie",
+"start": 3.498,
+"end": 3.641
+},
+{
+"w": "nur",
+"start": 3.641,
+"end": 3.789
+},
+{
+"w": "eine.",
+"start": 3.789,
+"end": 4.119
+}
+]
+},
+{
+"text": "Und das war Lena vor sechs Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 4.174,
+"end": 9.785,
+"words": [
+{
+"w": "Und",
+"start": 4.174,
+"end": 4.385
+},
+{
+"w": "das",
+"start": 4.385,
+"end": 4.568
+},
+{
+"w": "war",
+"start": 4.568,
+"end": 4.714
+},
+{
+"w": "Lena",
+"start": 4.714,
+"end": 5.062
+},
+{
+"w": "vor",
+"start": 5.062,
+"end": 5.245
+},
+{
+"w": "sechs",
+"start": 5.245,
+"end": 5.465
+},
+{
+"w": "Tagen,",
+"start": 5.465,
+"end": 5.943
+},
+{
+"w": "als",
+"start": 5.943,
+"end": 6.089
+},
+{
+"w": "ihr",
+"start": 6.089,
+"end": 6.272
+},
+{
+"w": "Kater",
+"start": 6.272,
+"end": 6.638
+},
+{
+"w": "aus",
+"start": 6.638,
+"end": 6.877
+},
+{
+"w": "Versehen",
+"start": 6.877,
+"end": 7.352
+},
+{
+"w": "ihren",
+"start": 7.352,
+"end": 7.662
+},
+{
+"w": "Schwarm",
+"start": 7.662,
+"end": 7.901
+},
+{
+"w": "Jonas",
+"start": 7.901,
+"end": 8.304
+},
+{
+"w": "zum",
+"start": 8.304,
+"end": 8.506
+},
+{
+"w": "Abiball",
+"start": 8.506,
+"end": 9.0
+},
+{
+"w": "eingeladen",
+"start": 9.0,
+"end": 9.584
+},
+{
+"w": "hat.",
+"start": 9.584,
+"end": 9.785
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 9.885,
+"end": 10.556,
+"words": [
+{
+"w": "Das",
+"start": 9.885,
+"end": 10.172
+},
+{
+"w": "Problem:",
+"start": 10.172,
+"end": 10.556
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in acht Tagen.",
+"start": 10.58,
+"end": 14.369,
+"words": [
+{
+"w": "Jonas",
+"start": 10.58,
+"end": 11.001
+},
+{
+"w": "hat",
+"start": 11.001,
+"end": 11.161
+},
+{
+"w": "sie",
+"start": 11.161,
+"end": 11.322
+},
+{
+"w": "noch",
+"start": 11.322,
+"end": 11.52
+},
+{
+"w": "nie",
+"start": 11.52,
+"end": 11.719
+},
+{
+"w": "ohne",
+"start": 11.719,
+"end": 12.003
+},
+{
+"w": "Kapuze",
+"start": 12.003,
+"end": 12.485
+},
+{
+"w": "gesehen,",
+"start": 12.485,
+"end": 12.97
+},
+{
+"w": "und",
+"start": 12.97,
+"end": 13.112
+},
+{
+"w": "der",
+"start": 13.112,
+"end": 13.255
+},
+{
+"w": "Ball",
+"start": 13.255,
+"end": 13.491
+},
+{
+"w": "ist",
+"start": 13.491,
+"end": 13.651
+},
+{
+"w": "in",
+"start": 13.651,
+"end": 13.83
+},
+{
+"w": "acht",
+"start": 13.83,
+"end": 14.01
+},
+{
+"w": "Tagen.",
+"start": 14.01,
+"end": 14.369
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 14.445,
+"end": 16.352,
+"words": [
+{
+"w": "Und",
+"start": 14.445,
+"end": 14.66
+},
+{
+"w": "jetzt",
+"start": 14.66,
+"end": 14.875
+},
+{
+"w": "das,",
+"start": 14.875,
+"end": 15.127
+},
+{
+"w": "was",
+"start": 15.127,
+"end": 15.342
+},
+{
+"w": "knapp",
+"start": 15.342,
+"end": 15.593
+},
+{
+"w": "verloren",
+"start": 15.593,
+"end": 16.093
+},
+{
+"w": "hat:",
+"start": 16.093,
+"end": 16.352
+}
+]
+},
+{
+"text": "Monobraue.",
+"start": 16.382,
+"end": 17.169,
+"words": [
+{
+"w": "Monobraue.",
+"start": 16.382,
+"end": 17.169
+}
+]
+},
+{
+"text": "Lenas Augenbraue geht einmal quer über die ganze Stirn.",
+"start": 17.23,
+"end": 20.24,
+"words": [
+{
+"w": "Lenas",
+"start": 17.23,
+"end": 17.598
+},
+{
+"w": "Augenbraue",
+"start": 17.598,
+"end": 18.199
+},
+{
+"w": "geht",
+"start": 18.199,
+"end": 18.468
+},
+{
+"w": "einmal",
+"start": 18.468,
+"end": 18.838
+},
+{
+"w": "quer",
+"start": 18.838,
+"end": 19.125
+},
+{
+"w": "über",
+"start": 19.125,
+"end": 19.401
+},
+{
+"w": "die",
+"start": 19.401,
+"end": 19.576
+},
+{
+"w": "ganze",
+"start": 19.576,
+"end": 19.926
+},
+{
+"w": "Stirn.",
+"start": 19.926,
+"end": 20.24
+}
+]
+},
+{
+"text": "Mit der neuen Brille sieht das aus wie ein Balken mit Gläsern.",
+"start": 20.27,
+"end": 22.925,
+"words": [
+{
+"w": "Mit",
+"start": 20.27,
+"end": 20.418
+},
+{
+"w": "der",
+"start": 20.418,
+"end": 20.543
+},
+{
+"w": "neuen",
+"start": 20.543,
+"end": 20.743
+},
+{
+"w": "Brille",
+"start": 20.743,
+"end": 21.105
+},
+{
+"w": "sieht",
+"start": 21.105,
+"end": 21.267
+},
+{
+"w": "das",
+"start": 21.267,
+"end": 21.486
+},
+{
+"w": "aus",
+"start": 21.486,
+"end": 21.648
+},
+{
+"w": "wie",
+"start": 21.648,
+"end": 21.792
+},
+{
+"w": "ein",
+"start": 21.792,
+"end": 21.955
+},
+{
+"w": "Balken",
+"start": 21.955,
+"end": 22.317
+},
+{
+"w": "mit",
+"start": 22.317,
+"end": 22.48
+},
+{
+"w": "Gläsern.",
+"start": 22.48,
+"end": 22.925
+}
+]
+},
+{
+"text": "Und Brösel hält sie für eine Raupe und will mit ihr spielen.",
+"start": 22.95,
+"end": 25.657,
+"words": [
+{
+"w": "Und",
+"start": 22.95,
+"end": 23.113
+},
+{
+"w": "Brösel",
+"start": 23.113,
+"end": 23.544
+},
+{
+"w": "hält",
+"start": 23.544,
+"end": 23.704
+},
+{
+"w": "sie",
+"start": 23.704,
+"end": 23.844
+},
+{
+"w": "für",
+"start": 23.844,
+"end": 23.967
+},
+{
+"w": "eine",
+"start": 23.967,
+"end": 24.267
+},
+{
+"w": "Raupe",
+"start": 24.267,
+"end": 24.661
+},
+{
+"w": "und",
+"start": 24.661,
+"end": 24.82
+},
+{
+"w": "will",
+"start": 24.82,
+"end": 24.961
+},
+{
+"w": "mit",
+"start": 24.961,
+"end": 25.083
+},
+{
+"w": "ihr",
+"start": 25.083,
+"end": 25.281
+},
+{
+"w": "spielen.",
+"start": 25.281,
+"end": 25.657
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 25.755,
+"end": 26.991,
+"words": [
+{
+"w": "Verbesserung",
+"start": 25.755,
+"end": 26.378
+},
+{
+"w": "Nummer",
+"start": 26.378,
+"end": 26.662
+},
+{
+"w": "eins:",
+"start": 26.662,
+"end": 26.991
+}
+]
+},
+{
+"text": "Kosmetikstudio.",
+"start": 27.021,
+"end": 27.964,
+"words": [
+{
+"w": "Kosmetikstudio.",
+"start": 27.021,
+"end": 27.964
+}
+]
+},
+{
+"text": "Die Kosmetikerin schaut durch ihre Lupe.",
+"start": 28.054,
+"end": 29.875,
+"words": [
+{
+"w": "Die",
+"start": 28.054,
+"end": 28.186
+},
+{
+"w": "Kosmetikerin",
+"start": 28.186,
+"end": 28.899
+},
+{
+"w": "schaut",
+"start": 28.899,
+"end": 29.111
+},
+{
+"w": "durch",
+"start": 29.111,
+"end": 29.255
+},
+{
+"w": "ihre",
+"start": 29.255,
+"end": 29.536
+},
+{
+"w": "Lupe.",
+"start": 29.536,
+"end": 29.875
+}
+]
+},
+{
+"text": "Dann holt sie eine größere Lupe.",
+"start": 29.93,
+"end": 31.522,
+"words": [
+{
+"w": "Dann",
+"start": 29.93,
+"end": 30.176
+},
+{
+"w": "holt",
+"start": 30.176,
+"end": 30.367
+},
+{
+"w": "sie",
+"start": 30.367,
+"end": 30.508
+},
+{
+"w": "eine",
+"start": 30.508,
+"end": 30.754
+},
+{
+"w": "größere",
+"start": 30.754,
+"end": 31.215
+},
+{
+"w": "Lupe.",
+"start": 31.215,
+"end": 31.522
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 31.624,
+"end": 32.867,
+"words": [
+{
+"w": "Verbesserung",
+"start": 31.624,
+"end": 32.261
+},
+{
+"w": "Nummer",
+"start": 32.261,
+"end": 32.587
+},
+{
+"w": "zwei:",
+"start": 32.587,
+"end": 32.867
+}
+]
+},
+{
+"text": "Wachs.",
+"start": 32.914,
+"end": 33.463,
+"words": [
+{
+"w": "Wachs.",
+"start": 32.914,
+"end": 33.463
+}
+]
+},
+{
+"text": "Das warme Wachs kommt drauf, und Lena krallt sich am Stuhl fest.",
+"start": 33.519,
+"end": 36.933,
+"words": [
+{
+"w": "Das",
+"start": 33.519,
+"end": 33.742
+},
+{
+"w": "warme",
+"start": 33.742,
+"end": 34.171
+},
+{
+"w": "Wachs",
+"start": 34.171,
+"end": 34.441
+},
+{
+"w": "kommt",
+"start": 34.441,
+"end": 34.693
+},
+{
+"w": "drauf,",
+"start": 34.693,
+"end": 35.055
+},
+{
+"w": "und",
+"start": 35.055,
+"end": 35.251
+},
+{
+"w": "Lena",
+"start": 35.251,
+"end": 35.68
+},
+{
+"w": "krallt",
+"start": 35.68,
+"end": 35.951
+},
+{
+"w": "sich",
+"start": 35.951,
+"end": 36.165
+},
+{
+"w": "am",
+"start": 36.165,
+"end": 36.343
+},
+{
+"w": "Stuhl",
+"start": 36.343,
+"end": 36.613
+},
+{
+"w": "fest.",
+"start": 36.613,
+"end": 36.933
+}
+]
+},
+{
+"text": "Drei, zwei, eins.",
+"start": 36.976,
+"end": 38.494,
+"words": [
+{
+"w": "Drei,",
+"start": 36.976,
+"end": 37.501
+},
+{
+"w": "zwei,",
+"start": 37.501,
+"end": 38.04
+},
+{
+"w": "eins.",
+"start": 38.04,
+"end": 38.494
+}
+]
+},
+{
+"text": "Ratsch!",
+"start": 38.52,
+"end": 39.171,
+"words": [
+{
+"w": "Ratsch!",
+"start": 38.52,
+"end": 39.171
+}
+]
+},
+{
+"text": "Auf dem Streifen klebt jetzt eine komplette Raupe.",
+"start": 39.282,
+"end": 41.916,
+"words": [
+{
+"w": "Auf",
+"start": 39.282,
+"end": 39.479
+},
+{
+"w": "dem",
+"start": 39.479,
+"end": 39.654
+},
+{
+"w": "Streifen",
+"start": 39.654,
+"end": 40.116
+},
+{
+"w": "klebt",
+"start": 40.116,
+"end": 40.365
+},
+{
+"w": "jetzt",
+"start": 40.365,
+"end": 40.559
+},
+{
+"w": "eine",
+"start": 40.559,
+"end": 40.91
+},
+{
+"w": "komplette",
+"start": 40.91,
+"end": 41.492
+},
+{
+"w": "Raupe.",
+"start": 41.492,
+"end": 41.916
+}
+]
+},
+{
+"text": "Die Kosmetikerin hängt ihn an die Wand, neben die anderen Rekorde.",
+"start": 41.94,
+"end": 44.917,
+"words": [
+{
+"w": "Die",
+"start": 41.94,
+"end": 42.05
+},
+{
+"w": "Kosmetikerin",
+"start": 42.05,
+"end": 42.778
+},
+{
+"w": "hängt",
+"start": 42.778,
+"end": 42.965
+},
+{
+"w": "ihn",
+"start": 42.965,
+"end": 43.095
+},
+{
+"w": "an",
+"start": 43.095,
+"end": 43.226
+},
+{
+"w": "die",
+"start": 43.226,
+"end": 43.338
+},
+{
+"w": "Wand,",
+"start": 43.338,
+"end": 43.654
+},
+{
+"w": "neben",
+"start": 43.654,
+"end": 43.916
+},
+{
+"w": "die",
+"start": 43.916,
+"end": 44.084
+},
+{
+"w": "anderen",
+"start": 44.084,
+"end": 44.438
+},
+{
+"w": "Rekorde.",
+"start": 44.438,
+"end": 44.917
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 45.005,
+"end": 46.189,
+"words": [
+{
+"w": "Verbesserung",
+"start": 45.005,
+"end": 45.611
+},
+{
+"w": "Nummer",
+"start": 45.611,
+"end": 45.888
+},
+{
+"w": "drei:",
+"start": 45.888,
+"end": 46.189
+}
+]
+},
+{
+"text": "zupfen und formen.",
+"start": 46.219,
+"end": 47.378,
+"words": [
+{
+"w": "zupfen",
+"start": 46.219,
+"end": 46.713
+},
+{
+"w": "und",
+"start": 46.713,
+"end": 46.94
+},
+{
+"w": "formen.",
+"start": 46.94,
+"end": 47.378
+}
+]
+},
+{
+"text": "Zwei Brauen, sauber geschwungen, und dazwischen endlich wieder Stirn.",
+"start": 47.434,
+"end": 51.135,
+"words": [
+{
+"w": "Zwei",
+"start": 47.434,
+"end": 47.744
+},
+{
+"w": "Brauen,",
+"start": 47.744,
+"end": 48.157
+},
+{
+"w": "sauber",
+"start": 48.157,
+"end": 48.537
+},
+{
+"w": "geschwungen,",
+"start": 48.537,
+"end": 49.198
+},
+{
+"w": "und",
+"start": 49.198,
+"end": 49.369
+},
+{
+"w": "dazwischen",
+"start": 49.369,
+"end": 50.005
+},
+{
+"w": "endlich",
+"start": 50.005,
+"end": 50.459
+},
+{
+"w": "wieder",
+"start": 50.459,
+"end": 50.838
+},
+{
+"w": "Stirn.",
+"start": 50.838,
+"end": 51.135
+}
+]
+},
+{
+"text": "Zu Hause sucht Brösel überall nach seiner Raupe.",
+"start": 51.19,
+"end": 53.607,
+"words": [
+{
+"w": "Zu",
+"start": 51.19,
+"end": 51.364
+},
+{
+"w": "Hause",
+"start": 51.364,
+"end": 51.722
+},
+{
+"w": "sucht",
+"start": 51.722,
+"end": 51.892
+},
+{
+"w": "Brösel",
+"start": 51.892,
+"end": 52.287
+},
+{
+"w": "überall",
+"start": 52.287,
+"end": 52.786
+},
+{
+"w": "nach",
+"start": 52.786,
+"end": 52.947
+},
+{
+"w": "seiner",
+"start": 52.947,
+"end": 53.249
+},
+{
+"w": "Raupe.",
+"start": 53.249,
+"end": 53.607
+}
+]
+},
+{
+"text": "Unter dem Bett, im Wäscheberg und sogar in Lenas Kapuze.",
+"start": 53.716,
+"end": 57.061,
+"words": [
+{
+"w": "Unter",
+"start": 53.716,
+"end": 54.024
+},
+{
+"w": "dem",
+"start": 54.024,
+"end": 54.177
+},
+{
+"w": "Bett,",
+"start": 54.177,
+"end": 54.509
+},
+{
+"w": "im",
+"start": 54.509,
+"end": 54.663
+},
+{
+"w": "Wäscheberg",
+"start": 54.663,
+"end": 55.362
+},
+{
+"w": "und",
+"start": 55.362,
+"end": 55.564
+},
+{
+"w": "sogar",
+"start": 55.564,
+"end": 55.946
+},
+{
+"w": "in",
+"start": 55.946,
+"end": 56.137
+},
+{
+"w": "Lenas",
+"start": 56.137,
+"end": 56.464
+},
+{
+"w": "Kapuze.",
+"start": 56.464,
+"end": 57.061
+}
+]
+},
+{
+"text": "Vorher Monobraue, nachher zwei Augenbrauen mit Abstand.",
+"start": 57.17,
+"end": 60.613,
+"words": [
+{
+"w": "Vorher",
+"start": 57.17,
+"end": 57.651
+},
+{
+"w": "Monobraue,",
+"start": 57.651,
+"end": 58.418
+},
+{
+"w": "nachher",
+"start": 58.418,
+"end": 58.92
+},
+{
+"w": "zwei",
+"start": 58.92,
+"end": 59.225
+},
+{
+"w": "Augenbrauen",
+"start": 59.225,
+"end": 59.885
+},
+{
+"w": "mit",
+"start": 59.885,
+"end": 60.099
+},
+{
+"w": "Abstand.",
+"start": 60.099,
+"end": 60.613
+}
+]
+},
+{
+"text": "Nur passt zu diesem Gesicht jetzt der Hoodie überhaupt nicht mehr.",
+"start": 60.643,
+"end": 63.384,
+"words": [
+{
+"w": "Nur",
+"start": 60.643,
+"end": 60.878
+},
+{
+"w": "passt",
+"start": 60.878,
+"end": 61.112
+},
+{
+"w": "zu",
+"start": 61.112,
+"end": 61.259
+},
+{
+"w": "diesem",
+"start": 61.259,
+"end": 61.536
+},
+{
+"w": "Gesicht",
+"start": 61.536,
+"end": 61.911
+},
+{
+"w": "jetzt",
+"start": 61.911,
+"end": 62.07
+},
+{
+"w": "der",
+"start": 62.07,
+"end": 62.23
+},
+{
+"w": "Hoodie",
+"start": 62.23,
+"end": 62.549
+},
+{
+"w": "überhaupt",
+"start": 62.549,
+"end": 62.991
+},
+{
+"w": "nicht",
+"start": 62.991,
+"end": 63.163
+},
+{
+"w": "mehr.",
+"start": 63.163,
+"end": 63.384
+}
+]
+},
+{
+"text": "Und ihre einzigen Schuhe sind Turnschuhe mit Loch.",
+"start": 63.445,
+"end": 65.927,
+"words": [
+{
+"w": "Und",
+"start": 63.445,
+"end": 63.623
+},
+{
+"w": "ihre",
+"start": 63.623,
+"end": 63.891
+},
+{
+"w": "einzigen",
+"start": 63.891,
+"end": 64.376
+},
+{
+"w": "Schuhe",
+"start": 64.376,
+"end": 64.737
+},
+{
+"w": "sind",
+"start": 64.737,
+"end": 65.008
+},
+{
+"w": "Turnschuhe",
+"start": 65.008,
+"end": 65.493
+},
+{
+"w": "mit",
+"start": 65.493,
+"end": 65.655
+},
+{
+"w": "Loch.",
+"start": 65.655,
+"end": 65.927
+}
+]
+},
+{
+"text": "Soll Lena ein Kleid kaufen?",
+"start": 66.01,
+"end": 67.388,
+"words": [
+{
+"w": "Soll",
+"start": 66.01,
+"end": 66.212
+},
+{
+"w": "Lena",
+"start": 66.212,
+"end": 66.538
+},
+{
+"w": "ein",
+"start": 66.538,
+"end": 66.711
+},
+{
+"w": "Kleid",
+"start": 66.711,
+"end": 66.957
+},
+{
+"w": "kaufen?",
+"start": 66.957,
+"end": 67.388
+}
+]
+},
+{
+"text": "Oder in High Heels laufen lernen?",
+"start": 67.443,
+"end": 69.022,
+"words": [
+{
+"w": "Oder",
+"start": 67.443,
+"end": 67.776
+},
+{
+"w": "in",
+"start": 67.776,
+"end": 67.938
+},
+{
+"w": "High",
+"start": 67.938,
+"end": 68.137
+},
+{
+"w": "Heels",
+"start": 68.137,
+"end": 68.354
+},
+{
+"w": "laufen",
+"start": 68.354,
+"end": 68.733
+},
+{
+"w": "lernen?",
+"start": 68.733,
+"end": 69.022
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 69.077,
+"end": 70.277,
+"words": [
+{
+"w": "Kommentiert",
+"start": 69.077,
+"end": 69.751
+},
+{
+"w": "ein",
+"start": 69.751,
+"end": 69.964
+},
+{
+"w": "Wort.",
+"start": 69.964,
+"end": 70.277
+}
+]
+}
+],
+"duration": 70.53
+}

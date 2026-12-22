@@ -90,5 +90,19 @@
   "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js",
   "musikabstand_db": 15.1,
   "video": "videos/2026-12-22-14tage-lena-folge6.mp4"
+ },
+ {
+  "n": 7,
+  "titel": "Monobraue (Verlierer Abstimmung 3) – Intro: will Augenbrauen zupfen, hat nur eine; Kosmetikstudio (Lupe, größere Lupe), Wachs (Raupe gerahmt an der Wand), zupfen + formen; Brösel sucht seine Raupe",
+  "option": "Verlierer – MONOBRAUE",
+  "abstimmung_ende": [
+   "KLEID",
+   "HEELS"
+  ],
+  "slot": "2026-12-23 10:00",
+  "status": "skript",
+  "dauer_s": 70.53,
+  "lena_stand_nach": "LENA_BRAUEN = Stand nach F6 (goldene runde Brille) + monobraue 0, zwei geschwungene Brauen, neue Haare addHaare stil 'offen' (src/video_f7.js)",
+  "hinweis": "Lauf A 22.12. ab 05:45 – Stimme fertig, Szenen im Bau, HQ-Render folgt in dieser Sitzung"
  }
 ]
