@@ -104,5 +104,19 @@
   "dauer_s": 70.53,
   "lena_stand_nach": "LENA_BRAUEN = Stand nach F6 (goldene runde Brille) + monobraue 0, zwei geschwungene Brauen, neue Haare addHaare stil 'offen' (src/video_f7.js)",
   "hinweis": "Lauf A 22.12.: HQ-Render (2x, 1 Worker) läuft in dieser Sitzung seit 06:11, 2116 Bilder – nicht parallel nachrendern"
+ },
+ {
+  "n": 8,
+  "titel": "Kleid (Gewinner Abstimmung 4) – Intro: Ball-Outfit = Hoodie mit Gürtel; Einschulungskleid mit Dino, Boutique Glanzstück (Hoodie XXL), enges Hüpf-Kleid, Tüll passt nicht durch die Tür, dunkelblaues Ballkleid mit Glitzersteinen, Brösel legt sich drauf (Katzenhaare)",
+  "option": "Gewinner – KLEID (Vorlauf, Abstimmung 4 noch nicht gelaufen → Option A)",
+  "abstimmung_ende": [
+   "TANZEN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-23 18:00",
+  "status": "szenen",
+  "dauer_s": 62.54,
+  "lena_stand_nach": "LENA_KLEID = Stand nach F7 + Ballkleid dunkelblau (addKleid art 'ball', src/kleid.js); Alltag weiter Hoodie, stink 0 (src/video_f8.js)",
+  "hinweis": "Lauf B 22.12.: Szenen in Arbeit, HQ-Render folgt in dieser Sitzung"
  }
 ]
