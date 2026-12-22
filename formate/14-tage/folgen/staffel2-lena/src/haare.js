@@ -91,20 +91,38 @@ export function addHaare(d, o = {}) {
     const part = new THREE.Mesh(lockGeo([onSkull(-0.08, 1.28, 0.0085), onSkull(-0.1, 1.05, 0.0085), onSkull(-0.12, 0.92, 0.0085)], () => 0.004, () => 0.0005, { bulge: 0 }), new THREE.MeshStandardMaterial({ color: new THREE.Color(col).multiplyScalar(0.55), roughness: 0.8 }));
     G.add(part);
   } else if (stil === 'dutt') {
-    // glatt nach hinten gekämmt: Kappe bis in den Nacken und hinter die Ohren, Strähnen-Textur läuft sternförmig zum Dutt
-    const BUN = V(0, 0.285, -0.155); const pole = BUN.clone().sub(C0).normalize();
+    // Nils 23.12.: Dutt richtig 3D – einzelne gekämmte Strähnen als Geometrie (Rillen + Schatten), Dutt weiter oben, pinke Schleife, dicke Korkenzieher-Locken vorne
+    const BUN = V(0, 0.335, -0.075); const pole = BUN.clone().sub(C0).normalize();
     const line = th => { const f = Math.cos(th); return -0.05 + 0.85 * smooth(0.3, 0.95, f) - 0.45 * smooth(0.1, -0.5, f) - 0.3 * smooth(-0.4, -1, f); };
-    add(capGeo(0.0065, line, pole, 0.02), hairMat(col, { glanz: false, seed: 5 }));
-    // Dutt: Kern + drei Windungen + Haargummi
-    const bunG = new THREE.Group(); bunG.position.copy(BUN); bunG.rotation.x = -0.55; G.add(bunG);
-    const core = new THREE.Mesh(new THREE.SphereGeometry(0.058, 32, 20), mat); core.scale.set(1, 0.82, 1); core.position.z = -0.03; core.castShadow = true; bunG.add(core);
-    for (let i = 0; i < 3; i++) { const tr = new THREE.Mesh(new THREE.TorusGeometry(0.046 - i * 0.012, 0.02 - i * 0.003, 14, 40), mat); tr.position.z = -0.022 - i * 0.017; tr.rotation.z = i * 0.9; tr.scale.set(1, 1, 0.9); tr.castShadow = true; bunG.add(tr); }
-    const el = new THREE.Mesh(new THREE.TorusGeometry(0.05, 0.0055, 8, 32), new THREE.MeshStandardMaterial({ color: o.gummi ?? 0x2a1a2a, roughness: 0.5 })); el.position.z = -0.004; bunG.add(el);
-    // zwei lockere Strähnen vorne an den Schläfen (wellig, zur Spitze dünner)
-    for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 10; i++) { const t = i / 10; const p = onSkull(sx * (0.97 + 0.04 * t), 0.5 - 0.85 * t, 0.012 + 0.012 * t); p.x += sx * 0.005 * Math.sin(t * 6); p.z += 0.003 * Math.cos(t * 6); pts.push(p); }
-      const cur = new THREE.CatmullRomCurve3(pts); const tg = new THREE.TubeGeometry(cur, 40, 0.0032, 8, false); const pa = tg.attributes.position;
-      for (let i = 0; i < pa.count; i++) { const seg = Math.floor(i / 9) / 40; const c = cur.getPoint(seg); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); const f = 1 - 0.6 * seg; v.sub(c).multiplyScalar(f).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
-      tg.computeVertexNormals(); add(tg, new THREE.MeshStandardMaterial({ color: new THREE.Color(col).multiplyScalar(0.95), roughness: 0.5 })).userData.vorne = true; }
+    add(capGeo(0.0055, line, pole, 0.018), hairMat(new THREE.Color(col).multiplyScalar(0.78).getHex(), { glanz: false, seed: 5 }));   // dunklere Grundschicht = Schatten zwischen den Strähnen
+    const dirToSkull = (dir, gap) => { const th = Math.atan2(dir.x, dir.z), el = Math.asin(Math.max(-1, Math.min(1, dir.y))); return onSkull(th, el, gap + 0.018 * smooth(0.2, -0.45, el)); };
+    const slerpDir = (a2, b2, t) => { const om = Math.acos(Math.max(-1, Math.min(1, a2.dot(b2)))); if (om < 1e-4) return a2.clone(); return a2.clone().multiplyScalar(Math.sin((1 - t) * om) / Math.sin(om)).addScaledVector(b2, Math.sin(t * om) / Math.sin(om)).normalize(); };
+    const NK = 34; const matS = hairMat(col, { glanz: true, seed: 11 });
+    for (let k = 0; k < NK; k++) { const th = k / NK * Math.PI * 2 + 0.05; const e0 = line(th) + 0.09; const d0 = V(Math.sin(th) * Math.cos(e0), Math.sin(e0), Math.cos(th) * Math.cos(e0)).normalize();
+      const pts = []; const stop = 0.82 - 0.04 * (k % 3); for (let i = 0; i <= 12; i++) { const t = i / 12 * stop; const dir = slerpDir(d0, pole, t); pts.push(dirToSkull(dir, 0.004 + 0.006 * smooth(0, 0.25, t / stop) + 0.002 * Math.sin(t * Math.PI) + (k % 2) * 0.002)); }
+      const back = -Math.cos(th);
+      add(lockGeo(pts, s2 => (0.034 + 0.006 * back) * (0.55 + 0.45 * smooth(0, 0.18, s2)) * (1 - 0.55 * smooth(0.55, 1, s2)), s2 => 0.0055 * smooth(0, 0.2, s2) * (1 - 0.4 * smooth(0.7, 1, s2)) + 0.001, { normal: p2 => p2.clone().sub(C0).normalize(), bulge: 0.003, u0: k * 0.23, uw: 0.22, ns: 24, nw: 6 }), matS); }
+    // Dutt: Kern + spiralförmig gewickelte Strähne (echte Windungen mit Rillen) + Haargummi
+    const bunG = new THREE.Group(); bunG.position.copy(BUN); bunG.lookAt(BUN.clone().add(pole)); G.add(bunG);   // lokale +z = vom Kopf weg
+    const core = new THREE.Mesh(new THREE.SphereGeometry(0.052, 32, 20), mat); core.scale.set(1, 1, 0.8); core.position.z = 0.03; core.castShadow = true; bunG.add(core);
+    { const sp = []; const TURNS = 3.2; for (let i = 0; i <= 160; i++) { const t = i / 160; const a2 = t * TURNS * Math.PI * 2; const r2 = 0.056 - 0.04 * t; sp.push(V(Math.cos(a2) * r2, Math.sin(a2) * r2, 0.012 + 0.058 * t * (1 - 0.35 * t))); }
+      const cur = new THREE.CatmullRomCurve3(sp); const tg = new THREE.TubeGeometry(cur, 320, 1, 12, false); const pa = tg.attributes.position;
+      for (let i = 0; i < pa.count; i++) { const seg = Math.floor(i / 13) / 320; const c = cur.getPoint(seg); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); const rr = 0.019 - 0.009 * seg; v.sub(c).multiplyScalar(rr).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
+      const uvA = tg.attributes.uv; for (let i = 0; i < uvA.count; i++) uvA.setXY(i, uvA.getY(i) * 0.5, uvA.getX(i) * 18); tg.computeVertexNormals(); const tm = new THREE.Mesh(tg, hairMat(col, { glanz: true, seed: 17 })); tm.castShadow = true; tm.receiveShadow = true; bunG.add(tm); }
+    const el = new THREE.Mesh(new THREE.TorusGeometry(0.052, 0.006, 8, 36), new THREE.MeshStandardMaterial({ color: o.gummi ?? 0xe8508a, roughness: 0.45 })); el.position.z = 0.006; bunG.add(el);
+    // pinke Schleife am Dutt (unten/hinten): zwei Schlaufen, Knoten, zwei Bänder
+    { const pm = new THREE.MeshPhysicalMaterial({ color: o.schleife ?? 0xf0649a, roughness: 0.35, sheen: 1, sheenColor: new THREE.Color(0xffc0d8), sheenRoughness: 0.4 });
+      const bow = new THREE.Group(); bunG.add(bow); bow.position.set(0, -0.058, 0.018); bow.rotation.x = 0.35;
+      for (const sx of [-1, 1]) { const lp = new THREE.Mesh(new THREE.TorusGeometry(0.026, 0.0085, 12, 32), pm); lp.scale.set(1.25, 0.75, 0.55); lp.position.set(sx * 0.03, 0, 0); lp.rotation.z = sx * 0.25; lp.castShadow = true; bow.add(lp);
+        const tail = new THREE.Mesh(new THREE.BoxGeometry(0.014, 0.05, 0.004), pm); tail.position.set(sx * 0.012, -0.03, 0.002); tail.rotation.z = sx * 0.35; tail.castShadow = true; bow.add(tail); }
+      const kn = new THREE.Mesh(new THREE.SphereGeometry(0.012, 16, 12), pm); kn.scale.set(1, 1.15, 0.8); bow.add(kn); }
+    // zwei dicke Korkenzieher-Locken an den Schläfen (Spirale um eine leicht geschwungene Achse, zur Spitze dünner)
+    for (const sx of [-1, 1]) { const top = onSkull(sx * 1.02, 0.42, 0.014), bot = V(sx * 0.175, -0.035, 0.07); const pts = [];
+      const N = 140, TURNS = 4.5; for (let i = 0; i <= N; i++) { const t = i / N; const ax = top.clone().lerp(bot, t); ax.x += sx * 0.012 * Math.sin(t * Math.PI); const r2 = 0.004 + 0.012 * smooth(0, 0.2, t) * (1 - 0.3 * t); const a2 = t * TURNS * Math.PI * 2;
+        pts.push(ax.add(V(Math.cos(a2) * r2 * sx, 0, Math.sin(a2) * r2))); }
+      const cur = new THREE.CatmullRomCurve3(pts); const tg = new THREE.TubeGeometry(cur, 280, 1, 10, false); const pa = tg.attributes.position;
+      for (let i = 0; i < pa.count; i++) { const seg = Math.floor(i / 11) / 280; const c = cur.getPoint(seg); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); const rr = 0.0085 * (1 - 0.5 * seg); v.sub(c).multiplyScalar(rr).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
+      tg.computeVertexNormals(); const lm = add(tg, new THREE.MeshStandardMaterial({ color: new THREE.Color(col).multiplyScalar(0.97), roughness: 0.42 })); lm.userData.vorne = true; }
   }
   // Kapuze auf: alles außer den Gesichtssträhnen ausblenden (sonst sticht das Haar durch die Kapuze)
   if (U.setHood && !U._setHoodAlt) { U._setHoodAlt = U.setHood; U.setHood = up => { U._setHoodAlt(up); G.children.forEach(m => { m.visible = !up || !!m.userData.vorne; }); };
