@@ -1,0 +1,16 @@
+{
+ "stand": "code",
+ "videos": [
+  {
+   "id": "2026-12-22-tier-doku-degu-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-23-degu-rettung",
+   "titel": "Das gerettete Tier ist ein Degu (Rettungs-Reihe Folge 5)",
+   "slot": "10:00",
+   "status": "in_arbeit",
+   "stand": "code",
+   "abfrage": "Schildkröte vs. Hamster",
+   "hinweis_lauf2": "Folge 6 baut auf diesem Stand auf: Glasgehege fertig (code/glas.js, buildGlas in tierheim.js; in rettung_page.js applyGlas mit allen Werten = 1 bzw. stateAt-Ausgabe für t >= OUTRO_T), Degu code/degu.js (makeDegu/poseDegu, O.degu). Holz-/Plastikhäuschen vom Anfang (D.hut/D.plast) ausblenden. Kaninchen liegt im Gehege auf der Kühlplatte. Telefon-Paar Folge 6 neu (Plan: Chinchilla vs. Meerschweinchen)."
+  }
+ ]
+}
