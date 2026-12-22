@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-22",
- "stand": "17:55 – Produktion 14 Tage (Lena F7 Monobraue eingeplant)",
- "zusammenfassung": "ron.films explodiert: Lena F2 Haare steht bei 197k (×4 über Nacht), F4 Pickel holt 43k nach 11 h, YouTube +1.050 Abos in zwei Tagen (9.080). Tier-Doku: Kanarienvogel-Rettung nur 13,7k nach 21 h – halb so viel wie die Kornnatter, aber 155 Kommentare; heute 18:00 ist leer, weil Folge 5 Degu nicht gebaut wurde. Frutiger Professor und Tims Haus sind seit zwei Tagen leer – beide warten auf dich (Spielshow Teil 3 einplanen, Achterbahn freigeben, Tims Haus T8).",
+ "stand": "18:15 – Upload (Degu eingeplant 23.12. 10:00)",
+ "zusammenfassung": "ron.films explodiert: Lena F2 Haare steht bei 197k (×4 über Nacht), F4 Pickel holt 43k nach 11 h, YouTube +1.050 Abos in zwei Tagen (9.080). Tier-Doku: Kanarienvogel-Rettung nur 13,7k nach 21 h – halb so viel wie die Kornnatter, aber 155 Kommentare; heute 18:00 ist leer, weil Folge 5 Degu nicht gebaut wurde. Frutiger Professor und Tims Haus sind seit zwei Tagen leer – beide warten auf dich (Spielshow Teil 3 einplanen, Achterbahn freigeben, Tims Haus T8). Upload 18:15: Tier-Doku Folge 5 Degu für morgen 10:00 eingeplant (TikTok + YouTube). Tier-Doku 18:00 morgen bleibt leer – Folge 6 wurde heute nicht gebaut.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -365,7 +365,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-23-degu-rettung",
    "titel": "Das gerettete Tier ist ein Degu (Rettungs-Reihe Folge 5)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "abfrage": "Schildkröte vs. Hamster",
    "hinweis_lauf2": "Folge 6 baut auf diesem Stand auf: Glasgehege fertig (code/glas.js, buildGlas in tierheim.js; in rettung_page.js applyGlas mit allen Werten = 1 bzw. stateAt-Ausgabe für t >= OUTRO_T), Degu code/degu.js (makeDegu/poseDegu, O.degu). Holz-/Plastikhäuschen vom Anfang (D.hut/D.plast) ausblenden. Kaninchen liegt im Gehege auf der Kühlplatte. Telefon-Paar Folge 6 neu (Plan: Chinchilla vs. Meerschweinchen).",
@@ -390,7 +390,8 @@
     "youtube_titel": "Das gerettete Tier ist ein Degu 🐭",
     "tiktok_titel": "Das gerettete Tier ist ein Degu 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-22-tier-doku-degu-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-23 10:00 (TikTok + YouTube, Metricool 480881527)"
   },
   {
    "id": "2026-12-23-14tage-lena-folge7",
