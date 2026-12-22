@@ -100,9 +100,9 @@
    "HEELS"
   ],
   "slot": "2026-12-23 10:00",
-  "status": "skript",
+  "status": "rendert",
   "dauer_s": 70.53,
   "lena_stand_nach": "LENA_BRAUEN = Stand nach F6 (goldene runde Brille) + monobraue 0, zwei geschwungene Brauen, neue Haare addHaare stil 'offen' (src/video_f7.js)",
-  "hinweis": "Lauf A 22.12. ab 05:45 – Stimme fertig, Szenen im Bau, HQ-Render folgt in dieser Sitzung"
+  "hinweis": "Lauf A 22.12.: HQ-Render (2x, 1 Worker) läuft in dieser Sitzung seit 06:11, 2116 Bilder – nicht parallel nachrendern"
  }
 ]
