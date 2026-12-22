@@ -7,7 +7,11 @@
 | 20.12. | Gondel T1 / T2 | TikTok | 1.016 / 778 | – | – | 29 / 6 Likes, 13 / 1 Komm. nach ~21 / ~13 h – TikTok wie gewohnt tot |
 | 20.12. | Gondel T1 / T2 | YouTube | noch nicht da | – | – | Metricool-Videowerte hängen bis 17.12. |
 | 21.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (21.–23.12.) | – | – | Teil 3 „Hunderttausend“ liegt seit 19.12. fertig, nicht eingeplant |
+| 20.12. | Gondel T1 / T2 | TikTok | 1.021 / 788 | – | – | Stand 22.12. – kaum Wachstum |
+| 20.12. | Gondel T1 / T2 | YouTube | noch nicht da | – | – | Metricool-Videowerte auf dem Kanal weiter nur bis 17.12. |
+| 22.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (22.–24.12.) | – | – | Kanal seit 21.12. leer; Teil 3 „Hunderttausend“ liegt weiter fertig. Abos 2.180 → 2.210 |
 
+- 22.12. (Analyse): Unverändert ohne YouTube-Zahlen zur Spielshow – Metricool hängt auf dem Kanal bei 17.12. fest. TikTok T1/T2 ~1k/0,8k. Zweiter leerer Tag; Teil 3 ist fertig und wartet nur aufs Einplanen (Nils/Chat).
 - 21.12. (Analyse): TikTok-Start wie erwartet schwach (T1 1.016, T2 778 – auf Notfall-Alarm-Niveau). Das echte Urteil kommt erst mit den YouTube-Werten (Notfall-Teil-1 holte dort 65–193k). Teil 3 ist immer noch nicht eingeplant, der Kanal ist ab heute leer – Teil 3 sollte heute 18:00 raus, sonst kühlt die Gondel-Geschichte ab, bevor sie aufgelöst ist.
 - 20.12. (Analyse): Messlatte für den Start: Notfall-Alarm-Teil-1 auf YouTube (Hallenbad 193k, Gondel 65k, Ø 32–33 s) und TikTok (400–1.700). TikTok ist auf dem Kanal seit Wochen tot – Leitwert ist YouTube. Teil 3 (fertig) sollte am 21.12. laufen, damit der Kanal nicht wieder Lücken hat.
 

@@ -1,0 +1,39 @@
+{
+ "zusammenfassung": "ron.films explodiert: Lena F2 Haare steht bei 197k (×4 über Nacht), F4 Pickel holt 43k nach 11 h, YouTube +1.050 Abos in zwei Tagen (9.080). Tier-Doku: Kanarienvogel-Rettung nur 13,7k nach 21 h – halb so viel wie die Kornnatter, aber 155 Kommentare; heute 18:00 ist leer, weil Folge 5 Degu nicht gebaut wurde. Frutiger Professor und Tims Haus sind seit zwei Tagen leer – beide warten auf dich (Spielshow Teil 3 einplanen, Achterbahn freigeben, Tims Haus T8).",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage bis zum Abiball (Lena)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "F2 Haare 197.295 · F4 Pickel 43.151 (11 h) · F3 Zimmer 32.757 (20 h) · F1 75.711", "wiedergabe": "nicht verfügbar", "quote": "F2 234 / F4 99 Komm."},
+    {"p": "YouTube", "views": "Lena F1 19.531 (Werte bis 19.12.) · Abos 9.080 (+1.050 in 2 Tagen)", "wiedergabe": "F1 Ø 17 s (44 %)", "quote": "–"}
+   ],
+   "urteil": "Staffel 2 ist der stärkste Lauf des Kanals seit Daniels Start. Einzige Schwäche: F3 (10 Uhr) zieht spürbar weniger als die Abendfolgen.",
+   "aenderung": "Takt steht (heute F5 10:00 + F6 18:00, F7 in Arbeit). F5 vs. F6 zeigt, ob 10 Uhr auf ron.films wirklich schwächer ist."},
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "Kanarienvogel-Rettung 13.655 (21 h) · Kornnatter-Rettung 40.898 · Frettchen 10.815 / Rettung 7.437", "wiedergabe": "nicht verfügbar", "quote": "Kanari 155 / Kornnatter 306 Komm."},
+    {"p": "YouTube", "views": "Frettchen-Rettung 199 · Frettchen 781 · Bartagame 3.663 (Werte bis 19.12.) · Abos 1.070", "wiedergabe": "Rettung Ø 20 s (32 %)", "quote": "–"}
+   ],
+   "urteil": "Abstimmung trägt (Kommentare 5× klassisch), aber der Vogel halbiert den Start – Vögel ziehen hier schwach. YouTube-Wert der ersten Rettung ist mau, noch früh.",
+   "aenderung": "Heute 18:00 leer. Heute bauen: Folge 5 Degu (23.12. 10:00) + Folge 6 Schildkröte (18:00). Neues Telefon-Paar Chinchilla vs. Meerschweinchen – absegnen oder tauschen."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T2 127.026 · T3 30.998 · T6 29.634 · T7 Dach 15.251 (42 h)", "wiedergabe": "nicht verfügbar", "quote": "T7 39 Komm."},
+    {"p": "YouTube", "views": "T2 3.944 · T1 3.016 · T4 1.447 · Abos 187 (+73)", "wiedergabe": "Ø 16–26 s", "quote": "–"}
+   ],
+   "urteil": "Inhaltlich stabil (20–30k pro Folge), aber seit 20.12. kommt nichts – T7 wächst kaum noch.",
+   "aenderung": "T8 (RASEN oder HAUSTÜR) muss aus dem Chat kommen – Kanal den zweiten Tag leer."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.021 · T2 788", "wiedergabe": "nicht verfügbar", "quote": "13 / 2 Komm."},
+    {"p": "YouTube", "views": "Spielshow noch nicht da · Hallenbad T1 205.584 · Abos 2.210", "wiedergabe": "Ø 28–32 s", "quote": "–"}
+   ],
+   "urteil": "Weiter kein Urteil zur Spielshow möglich (YouTube-Werte hängen bei 17.12.). Der Kanal ist seit 21.12. leer.",
+   "aenderung": "Spielshow Teil 3 liegt fertig – Okay zum Einplanen nötig. Achterbahn (Notfall-Alarm) wartet seit 17.12. auf Freigabe."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "–", "wiedergabe": "–", "quote": "–"}
+   ],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}
