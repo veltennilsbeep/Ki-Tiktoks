@@ -62,11 +62,14 @@ function browsOf(d, mode) { const U = d.userData, Hd = U.head; U.brows.forEach(b
     const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.104 + i * 0.208 / 14; const y = 0.236 - 0.004 * Math.exp(-((x / 0.03) ** 2)) + 0.003 * Math.cos(x * 30); pts.push(V(x, y, SK(x, y) + 0.011)); }
     const bar = taperTube(pts, 0.0105, u => 0.55 + 0.45 * Math.sin(Math.PI * Math.min(1, u * 1.15 + 0.02)), 60); bar.scale.set(1, 1, 1); g.add(bar);
     for (let i = 0; i < 140; i++) { const x = -0.1 + r() * 0.2; const y = 0.236 + (r() - 0.5) * 0.016; const h = box(0.0016, 0.011 + r() * 0.008, 0.0016, BM, x, y, SK(x, y) + 0.016 + r() * 0.004); h.rotation.set((r() - 0.5) * 0.8, 0, (r() - 0.5) * 1.6 + (x > 0 ? -0.3 : 0.3)); h.castShadow = false; g.add(h); }
-  } else if (mode === 'kahl') { // direkt nach dem Wachs: keine Braue, gerötete Haut
-    const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.1 + i * 0.2 / 14; pts.push(V(x, 0.236, SK(x, 0.236) + 0.004)); } const red = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.013, 10, false), new THREE.MeshStandardMaterial({ color: 0xf07a7a, roughness: 0.6, transparent: true, opacity: 0.55 })); red.scale.set(1, 1, 1); g.add(red);
+  } else if (mode === 'kahl') { // direkt nach dem Wachs (nur die Mitte): zwei buschige Hälften bleiben, Mitte gerötet
+    for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 8; i++) { const x = sx * (0.04 + i * 0.064 / 8); const y = 0.236 + 0.003 * Math.cos(x * 30); pts.push(V(x, y, SK(x, y) + 0.011)); }
+      g.add(taperTube(pts, 0.0105, u => 0.7 + 0.3 * Math.sin(Math.PI * Math.min(1, u * 0.9 + 0.1)), 40));
+      for (let i = 0; i < 55; i++) { const x = sx * (0.042 + r() * 0.06); const y = 0.236 + (r() - 0.5) * 0.016; const h = box(0.0016, 0.011 + r() * 0.008, 0.0016, BM, x, y, SK(x, y) + 0.016 + r() * 0.004); h.rotation.set((r() - 0.5) * 0.8, 0, (r() - 0.5) * 1.6 - sx * 0.3); h.castShadow = false; g.add(h); } }
+    const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.036 + i * 0.072 / 14; pts.push(V(x, 0.236, SK(x, 0.236) + 0.004)); } const red = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.013, 10, false), new THREE.MeshStandardMaterial({ color: 0xf07a7a, roughness: 0.6, transparent: true, opacity: 0.55 })); red.scale.set(1, 1, 1); g.add(red);
   } else { // zwei sauber geschwungene Brauen, innen etwas kräftiger, außen spitz
-    for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 10; i++) { const u = i / 10; const x = sx * (0.024 + u * 0.082); const y = 0.229 + 0.014 * Math.sin(Math.min(1, u / 0.72) * Math.PI / 2) - 0.012 * Math.max(0, (u - 0.72) / 0.28) ** 1.5; pts.push(V(x, y, SK(x, y) + 0.01)); }
-      const b = taperTube(pts, 0.0088, u => (0.75 + 0.25 * Math.sin(Math.min(1, u * 2.2) * Math.PI / 2)) * (1 - 0.8 * Math.max(0, (u - 0.6) / 0.4) ** 1.3), 40); b.scale.set(1, 0.8, 1); g.add(b); } }
+    for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 10; i++) { const u = i / 10; const x = sx * (0.024 + u * 0.082); const y = 0.226 + 0.014 * Math.sin(Math.min(1, u / 0.72) * Math.PI / 2) - 0.012 * Math.max(0, (u - 0.72) / 0.28) ** 1.5; pts.push(V(x, y, SK(x, y) + 0.016)); }
+      const b = taperTube(pts, 0.0076, u => (0.75 + 0.25 * Math.sin(Math.min(1, u * 2.2) * Math.PI / 2)) * (1 - 0.8 * Math.max(0, (u - 0.6) / 0.4) ** 1.3), 40); b.scale.set(1, 0.85, 1); g.add(b); } }
   U.myBrows = g; return g; }
 // Ketchup im Mundwinkel + Krümel (aus addLena, Tag-1-Ekel) bei der gepflegten Lena ausblenden
 function cleanUp(d) { const U = d.userData; U.crumbs && (U.crumbs.visible = false); U.head.children.forEach(c => { if (!c.isMesh) return; const p = c.position; if ((Math.abs(p.x - 0.042) < 0.001 && Math.abs(p.y - 0.078) < 0.001) || (p.z > 0.15 && p.y > 0.015 && p.y < 0.045 && c.geometry?.parameters?.width < 0.01)) c.visible = false; }); }
@@ -100,15 +103,15 @@ const waxPot = prop((() => { const g = new THREE.Group(); g.add(cyl(0.07, 0.065,
   const sp = box(0.018, 0.18, 0.004, M({ color: 0xd8b888, roughness: 0.6 }), 0.02, 0.15, 0); sp.rotation.z = -0.3; g.add(sp); g.add(sphere(0.012, new THREE.MeshPhysicalMaterial({ color: 0xe8a838, roughness: 0.15, clearcoat: 1 }), 0.042, 0.075, 0, 10)); return g; })());
 // Wachs auf der Stirn (folgt der Braue) + Stoffstreifen
 const WAXM = new THREE.MeshPhysicalMaterial({ color: 0xe0a030, roughness: 0.12, clearcoat: 1, transparent: true, opacity: 0.88, emissive: 0x3a2000, emissiveIntensity: 0.25 });
-function waxOn(d) { const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.11 + i * 0.22 / 14; const y = 0.236; pts.push(V(x, y, SK(x, y) + 0.012)); } const w = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 50, 0.016, 12, false), WAXM); w.scale.y = 1; d.userData.head.add(w);
-  const cloth = new THREE.Group(); d.userData.head.add(cloth); const cm = M({ color: 0xf6f2ea, roughness: 0.9 }); for (let i = 0; i < 12; i++) { const x = -0.112 + (i + 0.5) * 0.224 / 12; const y = 0.237; const z = SK(x, y) + 0.03; const b = box(0.0205, 0.046, 0.002, cm, x, y, z); b.rotation.y = Math.atan2(x, z) * 0.95; cloth.add(b); }
-  cloth.add(box(0.03, 0.05, 0.003, M({ color: 0x6ac0f0, roughness: 0.5 }), 0.128, 0.237, SK(0.11, 0.237) + 0.026)); cloth.children.at(-1).rotation.y = 0.95;
+function waxOn(d) { const pts = []; for (let i = 0; i <= 8; i++) { const x = -0.042 + i * 0.084 / 8; const y = 0.236; pts.push(V(x, y, SK(x, y) + 0.012)); } const w = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 30, 0.016, 12, false), WAXM); w.scale.y = 1; d.userData.head.add(w);
+  const cloth = new THREE.Group(); d.userData.head.add(cloth); const cm = M({ color: 0xf6f2ea, roughness: 0.9 }); for (let i = 0; i < 5; i++) { const x = -0.05 + (i + 0.5) * 0.1 / 5; const y = 0.237; const z = SK(x, y) + 0.03; const b = box(0.0205, 0.046, 0.002, cm, x, y, z); b.rotation.y = Math.atan2(x, z) * 0.95; cloth.add(b); }
+  cloth.add(box(0.03, 0.05, 0.003, M({ color: 0x6ac0f0, roughness: 0.5 }), 0.064, 0.237, SK(0.06, 0.237) + 0.032)); cloth.children.at(-1).rotation.y = 0.45;
   return { w, cloth }; }
 const WX = waxOn(leMK); onHide.push(() => { WX.w.visible = false; WX.cloth.visible = false; });
 // abgezogener Streifen mit der kompletten „Raupe“
-function stripWithBrow() { const g = new THREE.Group(); g.add(box(0.25, 0.06, 0.003, M({ color: 0xf6f2ea, roughness: 0.9 }), 0, 0, 0)); g.add(box(0.23, 0.028, 0.002, WAXM, 0, 0, 0.002));
-  const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.104 + i * 0.208 / 14; pts.push(V(x, -0.004 * Math.exp(-((x / 0.03) ** 2)) + 0.003 * Math.cos(x * 30), 0.006)); } g.add(taperTube(pts, 0.0105, u => 0.55 + 0.45 * Math.sin(Math.PI * Math.min(1, u * 1.15 + 0.02)), 60));
-  let sd = 5; const r = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; }; for (let i = 0; i < 110; i++) { const h = box(0.0016, 0.012 + r() * 0.008, 0.0016, BM, -0.1 + r() * 0.2, (r() - 0.5) * 0.016, 0.01); h.rotation.set(0, 0, (r() - 0.5) * 1.6); g.add(h); }
+function stripWithBrow() { const g = new THREE.Group(); g.add(box(0.13, 0.06, 0.003, M({ color: 0xf6f2ea, roughness: 0.9 }), 0, 0, 0)); g.add(box(0.11, 0.03, 0.002, WAXM, 0, 0, 0.002));
+  const pts = []; for (let i = 0; i <= 10; i++) { const x = -0.045 + i * 0.09 / 10; pts.push(V(x, -0.004 * Math.exp(-((x / 0.03) ** 2)) + 0.003 * Math.cos(x * 30), 0.006)); } g.add(taperTube(pts, 0.0105, u => 0.55 + 0.45 * Math.sin(Math.PI * Math.min(1, u * 1.15 + 0.02)), 60));
+  let sd = 5; const r = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; }; for (let i = 0; i < 70; i++) { const h = box(0.0016, 0.012 + r() * 0.008, 0.0016, BM, -0.045 + r() * 0.09, (r() - 0.5) * 0.016, 0.01); h.rotation.set(0, 0, (r() - 0.5) * 1.6); g.add(h); }
   return g; }
 const strip = prop(stripWithBrow());
 // Kosmetikerin: rosa Kittel-Shirt, dunkler Dutt
@@ -157,7 +160,7 @@ function frameTex(name, cm, gold) { const c = document.createElement('canvas'); 
 const WALLF = []; { const RWk = 2.6; const fr = [['Herr Kaiser', '14 cm', -1.95, 1.95, false], ['Oma Gerda', '12 cm', -1.45, 1.6, false], ['B. (2019)', '15 cm', -1.95, 1.45, false]];
   for (const [n, cm, z, y, g] of fr) { const f = new THREE.Group(); f.position.set(ZX - RWk + 0.03, y, z); f.rotation.y = Math.PI / 2; E.scene.add(f); f.add(box(0.36, 0.27, 0.025, M({ color: 0x3a2a1a, roughness: 0.5 }), 0, 0, 0)); const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.32, 0.225), new THREE.MeshStandardMaterial({ map: frameTex(n, cm, false), roughness: 0.7 })); pl.position.z = 0.014; f.add(pl); }
   const f = new THREE.Group(); f.position.set(ZX - RWk + 0.03, 1.72, -1.15); f.rotation.y = Math.PI / 2; E.scene.add(f); f.visible = false; WALLF.push(f); onHide.push(() => { f.visible = false; });
-  f.add(box(0.5, 0.37, 0.035, M({ color: 0xd4a84a, metalness: 0.8, roughness: 0.3 }), 0, 0, 0)); const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.44, 0.31), new THREE.MeshStandardMaterial({ map: frameTex('LENA', '21 cm', true), roughness: 0.7 })); pl.position.z = 0.019; f.add(pl); }
+  f.add(box(0.5, 0.37, 0.035, M({ color: 0xd4a84a, metalness: 0.8, roughness: 0.3 }), 0, 0, 0)); const pl = new THREE.Mesh(new THREE.PlaneGeometry(0.44, 0.31), new THREE.MeshStandardMaterial({ map: frameTex('LENA', 'dickste Mitte', true), roughness: 0.7 })); pl.position.z = 0.019; f.add(pl); }
 const LENAF = WALLF[0];
 
 // ---------- Abstimmung 4: KLEID vs HEELS (wie F6) ----------
@@ -239,17 +242,17 @@ SH[19] = [(k, t) => { hideAll(); const d = chairPose(leBK, 'shock', t, 1); const
   return { c: { pos: b.clone().add(V(0.7, 0.5, -0.8)).add(sk), target: b.clone().add(V(-0.05, 0.12, 0.2)), fov: 50, shadow: 3 }, mode: PRAXIS, draw: x => { bigLabel(x, 'RATSCH! 💥', [540, 430], since(t, S(19) - 0.02, 0.2), '#ff4d4d', 'rgba(255,255,255,0.92)', 78); } }; }];
 SH[20] = [(k, t) => { hideAll(); const o = kosAt([0.1, 0, 0.2], 0, 'shock', t); o.userData.arms[0].rotation.set(-1.45, 0, 0.25); o.userData.elbows[0].rotation.set(-0.3, 0, 0); o.updateMatrixWorld(true); const hp = wpos(o.userData.hands[0]);
   E.scene.add(strip); strip.position.copy(hp).add(V(0.0, 0.08, 0.08)); strip.rotation.set(0, 0, -0.08 + 0.03 * Math.sin(t * 5)); strip.visible = true; const sp = strip.position.clone();
-  return { c: { pos: sp.clone().add(V(0.06, 0.08, 0.85 - 0.1 * ease(k))), target: sp.clone().add(V(0, 0.02, 0)), fov: 40, shadow: 2 }, mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'KOMPLETTE RAUPE 🐛', proj(sp), [540, 1560], since(t, Wt('raupe', 1) - 0.15, 0.25)) }; }];
+  return { c: { pos: sp.clone().add(V(0.06, 0.08, 0.85 - 0.1 * ease(k))), target: sp.clone().add(V(0, 0.02, 0)), fov: 40, shadow: 2 }, mode: PRAXIS, draw: x => HUD.arrowLabel(x, s, 'RAUPEN-MITTE 🐛', proj(sp), [540, 1560], since(t, Wt('raupe', 1) - 0.15, 0.25)) }; }];
 SH[21] = [(k, t) => { hideAll(); const lf = LENAF; lf.visible = true; const hang = ease(clamp((t - S(21)) / 0.9)); lf.position.y = 1.72 + 0.2 * (1 - hang); const o = kosAt([-1.95, 0, -0.75], -Math.PI / 2 + 0.25, 'smug', t); o.userData.arms[0].rotation.set(-1.9 * (1 - hang * 0.7), 0, 0.3); o.updateMatrixWorld(true); const fp = wpos(lf);
   return { c: camP([-0.6, 1.62, -1.25], [-0.72, 1.63, -1.32], [-2.6, 1.6, -1.25], [-2.6, 1.62, -1.28], k, 52, 4), mode: PRAXIS,
     draw: x => { HUD.arrowLabel(x, s, 'NEUER REKORD 🏆', proj(fp), [540, 470], since(t, Wt('wand') - 0.2, 0.25)); stamp(t, 'WACHS', Wt('rekorde') + 0.25)(x); } }; }];
 // 22–24 Zupfen + formen, Ergebnis
 SH[22] = [(k, t) => { hideAll(); const o = kosAt([0.35, 0, 0.55], -0.4, 'smug', t); holdUp(o, twK, [0, -0.08, 0.04], [0, 0, 0.3], [-1.6, 0, 0.35], -1.0); const tp = wpos(twK);
   return { c: { pos: tp.clone().add(V(-0.25, 0.12, 0.85 - 0.08 * ease(k))), target: tp.clone().add(V(0, -0.04, 0)), fov: 44, shadow: 3 }, mode: PRAXIS, draw: x => K.glint(x, proj(tp.clone().add(V(0, 0.04, 0))), 0.4 + t * 0.4, 36) }; }];
-SH[23] = [(k, t) => { hideAll(); const d = chairPose(leNK, 'neutral', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'neutral', t); const b = wpos(d.userData.head, [0.07, 0.24, 0.15]); holdUp(o, twK, [0, -0.08, 0.04], [0, 0, 0.3], [-1.7, 0, 0.4], -1.1);
+SH[23] = [(k, t) => { hideAll(); const d = chairPose(k < 0.55 ? leBK : leNK, 'neutral', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'neutral', t); const b = wpos(d.userData.head, [0.07, 0.24, 0.15]); holdUp(o, twK, [0, -0.08, 0.04], [0, 0, 0.3], [-1.7, 0, 0.4], -1.1);
   twK.parent.remove(twK); E.scene.add(twK); twK.position.copy(b).add(V(0.02, 0.06 + 0.01 * Math.sin(t * 14), 0.04)); twK.rotation.set(0.5, 0.2, 1.2); twK.visible = true;
   return { c: faceCam(d, k, 0.95, 0.85, 0.22, 0.0, 40, 0.18), mode: PRAXIS, draw: x => { HUD.arrowLabel(x, s, 'ZUPF ✓', proj(b), [760, 470], since(t, Wt('zupfen', 1) - 0.1, 0.25)); HUD.arrowLabel(x, s, 'FORM ✓', proj(wpos(d.userData.head, [-0.07, 0.24, 0.15])), [300, 1560], since(t, Wt('formen') - 0.1, 0.25)); } }; }];
-SH[24] = [(k, t) => { hideAll(); const d = chairPose(leNK, 'grin', t); d.userData.head.rotation.x = 0.05; d.updateMatrixWorld(true); const L1 = wpos(d.userData.head, [-0.065, 0.232, SK(0.065, 0.232) + 0.01]), R1 = wpos(d.userData.head, [0.065, 0.232, SK(0.065, 0.232) + 0.01]), M1 = wpos(d.userData.head, [0, 0.232, SK(0, 0.232) + 0.01]);
+SH[24] = [(k, t) => { hideAll(); const d = chairPose(leNK, 'grin', t); d.userData.head.rotation.x = 0.05; d.updateMatrixWorld(true); const L1 = wpos(d.userData.head, [-0.065, 0.226, SK(0.065, 0.226) + 0.016]), R1 = wpos(d.userData.head, [0.065, 0.226, SK(0.065, 0.226) + 0.016]), M1 = wpos(d.userData.head, [0, 0.232, SK(0, 0.232) + 0.01]);
   return { c: faceCam(d, k, 0.92, 0.82, 0.0, 0.0, 40, 0.18), mode: PRAXIS, draw: x => { HUD.arrowLabel(x, s, 'ZWEI ✓', proj(L1), [300, 430], since(t, Wt('zwei', 2) - 0.1, 0.2)); HUD.arrowLabel(x, s, 'GESCHWUNGEN ✓', proj(R1), [780, 560], since(t, Wt('geschwungen') - 0.1, 0.2));
     HUD.arrowLabel(x, s, 'STIRN ✓', proj(M1), [540, 1560], since(t, Wt('stirn', 1) - 0.1, 0.2)); stamp(t, 'BRAUEN', Wt('stirn', 1) + 0.35)(x); } }; }];
 // 25–26 Zu Hause: Brösel sucht seine Raupe (unter dem Bett, im Wäscheberg, in der Kapuze)
