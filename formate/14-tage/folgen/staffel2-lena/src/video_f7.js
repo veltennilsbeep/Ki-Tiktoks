@@ -62,6 +62,8 @@ function browsOf(d, mode) { const U = d.userData, Hd = U.head; U.brows.forEach(b
     const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.104 + i * 0.208 / 14; const y = 0.236 - 0.004 * Math.exp(-((x / 0.03) ** 2)) + 0.003 * Math.cos(x * 30); pts.push(V(x, y, SK(x, y) + 0.011)); }
     const bar = taperTube(pts, 0.0105, u => 0.55 + 0.45 * Math.sin(Math.PI * Math.min(1, u * 1.15 + 0.02)), 60); bar.scale.set(1, 1, 1); g.add(bar);
     for (let i = 0; i < 140; i++) { const x = -0.1 + r() * 0.2; const y = 0.236 + (r() - 0.5) * 0.016; const h = box(0.0016, 0.011 + r() * 0.008, 0.0016, BM, x, y, SK(x, y) + 0.016 + r() * 0.004); h.rotation.set((r() - 0.5) * 0.8, 0, (r() - 0.5) * 1.6 + (x > 0 ? -0.3 : 0.3)); h.castShadow = false; g.add(h); }
+  } else if (mode === 'kahl') { // direkt nach dem Wachs: keine Braue, gerötete Haut
+    const pts = []; for (let i = 0; i <= 14; i++) { const x = -0.1 + i * 0.2 / 14; pts.push(V(x, 0.236, SK(x, 0.236) + 0.004)); } const red = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.013, 10, false), new THREE.MeshStandardMaterial({ color: 0xf07a7a, roughness: 0.6, transparent: true, opacity: 0.55 })); red.scale.set(1, 1, 1); g.add(red);
   } else { // zwei sauber geschwungene Brauen, innen etwas kräftiger, außen spitz
     for (const sx of [-1, 1]) { const pts = []; for (let i = 0; i <= 10; i++) { const u = i / 10; const x = sx * (0.024 + u * 0.082); const y = 0.229 + 0.014 * Math.sin(Math.min(1, u / 0.72) * Math.PI / 2) - 0.012 * Math.max(0, (u - 0.72) / 0.28) ** 1.5; pts.push(V(x, y, SK(x, y) + 0.01)); }
       const b = taperTube(pts, 0.0088, u => (0.75 + 0.25 * Math.sin(Math.min(1, u * 2.2) * Math.PI / 2)) * (1 - 0.8 * Math.max(0, (u - 0.6) / 0.4) ** 1.3), 40); b.scale.set(1, 0.8, 1); g.add(b); } }
@@ -78,7 +80,8 @@ export const LENA_BRAUEN = { ...LENA_BRILLE, schuhe: 'sneaker' };               
 function mkLena(st, brow, gl) { const d = addLena(person(st), { hood: false, chip: false, schuppen: false, haare: false }); addHaare(d, { stil: 'offen', farbe: 0xd6a24a }); browsOf(d, brow); cleanUp(d); if (gl) d.userData.head.add(goldGlasses()); return d; }
 const leM = mkLena(LENA_BRILLE, 'mono', true);      // vorher (zu Hause, mit Brille)
 const leMK = mkLena(LENA_BRILLE, 'mono', false);    // im Studio (Brille ab)
-const leNK = mkLena(LENA_BRILLE, 'neu', false);     // im Studio nach dem Zupfen
+const leNK = mkLena(LENA_BRILLE, 'neu', false);
+const leBK = mkLena(LENA_BRILLE, 'kahl', false);   // direkt nach dem Ratsch     // im Studio nach dem Zupfen
 const leN = mkLena(LENA_BRAUEN, 'neu', true);       // nachher
 // Loch im linken Turnschuh (großer Zeh mit Socke schaut raus)
 { const f = leN.userData.feet[0]; const hole = new THREE.Mesh(new THREE.CircleGeometry(0.03, 20), M({ color: 0x141414, roughness: 0.9 })); hole.position.set(0.028, 0.035, 0.15); hole.rotation.x = -0.9; f.add(hole);
@@ -210,10 +213,10 @@ SH[11] = [(k, t) => { hideAll(); place(leM, [ZX - 5.2 + 1.8 * k, 0.12, 3.7], Mat
 SH[12] = [(k, t) => { hideAll(); place(leM, [ZX - 0.6 + 1.3 * k, 0.12, 3.5], Math.PI / 2 - 0.3, { walk: t * 7, amp: 0.4 }, 'smug', t); return { c: camP([0.4, 1.55, 9.0], [0.7, 1.6, 8.6], [0.3, 2.5, 2.4], [0.5, 2.5, 2.4], k, 58, 7), mode: STREET,
   draw: x => HUD.arrowLabel(x, s, 'KOSMETIKSTUDIO 💅', proj(V(ZX + 0.0, 3.15, 2.6)), [540, 470], since(t, Wt('kosmetikstudio') - 0.1, 0.25)) }; }];
 // 13–14 Lupe, größere Lupe
-SH[13] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'neutral', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'neutral', t); const b = BROW(d); holdUp(o, lupeS, [0, -0.07, 0.04], [0, 0, 0], [-1.55, 0, 0.35], -1.1); lupeS.position.set(0, -0.1, 0.06);
+SH[13] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'neutral', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'neutral', t); const b = BROW(d); holdUp(o, lupeS, [0, -0.07, 0.04], [0, 0, 0], [-1.55, 0, 0.35], -1.1); lupeS.position.set(0, -0.06 - 0.045 * 2.3, 0.03); lupeS.rotation.set(0, 0, Math.PI);
     const lp = wpos(lupeS); return { c: { pos: b.clone().lerp(lp, 0.5).add(V(0.45, 0.42, 0.62 - 0.08 * ease(k))), target: b.clone().lerp(lp, 0.5), fov: 44, shadow: 3 }, mode: PRAXIS,
       draw: x => HUD.arrowLabel(x, s, 'LUPE 🔍', proj(lp), [760, 470], since(t, Wt('lupe') - 0.2, 0.25)) }; }];
-SH[14] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'angst', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'smug', t); holdUp(o, lupeXL, [0, -0.07, 0.04], [0, 0, 0], [-1.65, 0, 0.3], -0.6); lupeXL.position.set(0, -0.3, 0.1); const lp = wpos(lupeXL); const b = BROW(d);
+SH[14] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'angst', t); const o = kosAt(KSIDE, Math.PI * 0.82, 'smug', t); holdUp(o, lupeXL, [0, -0.07, 0.04], [0, 0, 0], [-1.65, 0, 0.3], -0.6); lupeXL.position.set(0, -0.06 - 0.2 * 2.3, 0.04); lupeXL.rotation.set(0, 0, Math.PI); const lp = wpos(lupeXL); const b = BROW(d);
     return { c: { pos: lp.clone().lerp(b, 0.4).add(V(0.85, 0.5, 1.25 - 0.12 * ease(k))), target: lp.clone().lerp(b, 0.4).add(V(0, -0.05, 0)), fov: 46, shadow: 3 }, mode: PRAXIS,
       draw: x => HUD.arrowLabel(x, s, 'XXL 🔍', proj(lp), [300, 470], since(t, Wt('größere') - 0.15, 0.25)) }; }];
 // 15–21 Wachs: drauf, festkrallen, 3-2-1, Ratsch, Raupe, Rekord-Wand
@@ -232,7 +235,7 @@ function countN(x, n, k) { if (k <= 0) return; const e = clamp(k / 0.15); x.save
 SH[18] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'angst', t, 1); WX.w.visible = true; WX.cloth.visible = true; kosAt(KSIDE, Math.PI * 0.82, 'smug', t);
   bigEyes(d, 1.0 + 0.15 * clamp((t - S(18)) / 1.2));
   return { c: faceCam(d, k, 0.95, 0.78, 0.12, 0.0, 40, 0.17), mode: PRAXIS, draw: x => { const w3 = Wt('drei', 0), w2 = Wt('zwei', 1), w1 = Wt('eins', 1); const n = t >= w1 - 0.05 ? '1' : t >= w2 - 0.05 ? '2' : '3'; const t0 = n === '1' ? w1 : n === '2' ? w2 : w3; countN(x, n, since(t, t0 - 0.05, 0.6)); } }; }];
-SH[19] = [(k, t) => { hideAll(); const d = chairPose(leMK, 'shock', t, 1); const o = kosAt(KSIDE, Math.PI * 0.82, 'grin', t); holdUp(o, strip, [0, -0.08, 0.06], [0.2, 0.3, 0.2], [-2.2, 0, 0.5], -0.4); const sk = shake(t, S(19), 0.03); const b = BROW(d);
+SH[19] = [(k, t) => { hideAll(); const d = chairPose(leBK, 'shock', t, 1); const o = kosAt(KSIDE, Math.PI * 0.82, 'grin', t); holdUp(o, strip, [0, -0.08, 0.06], [0.2, 0.3, 0.2], [-2.2, 0, 0.5], -0.4); const sk = shake(t, S(19), 0.03); const b = BROW(d);
   return { c: { pos: b.clone().add(V(0.7, 0.5, -0.8)).add(sk), target: b.clone().add(V(-0.05, 0.12, 0.2)), fov: 50, shadow: 3 }, mode: PRAXIS, draw: x => { bigLabel(x, 'RATSCH! 💥', [540, 430], since(t, S(19) - 0.02, 0.2), '#ff4d4d', 'rgba(255,255,255,0.92)', 78); } }; }];
 SH[20] = [(k, t) => { hideAll(); const o = kosAt([0.1, 0, 0.2], 0, 'shock', t); o.userData.arms[0].rotation.set(-1.45, 0, 0.25); o.userData.elbows[0].rotation.set(-0.3, 0, 0); o.updateMatrixWorld(true); const hp = wpos(o.userData.hands[0]);
   E.scene.add(strip); strip.position.copy(hp).add(V(0.0, 0.08, 0.08)); strip.rotation.set(0, 0, -0.08 + 0.03 * Math.sin(t * 5)); strip.visible = true; const sp = strip.position.clone();
