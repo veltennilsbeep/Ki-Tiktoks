@@ -114,9 +114,12 @@
    "SCHLAF"
   ],
   "slot": "2026-12-23 18:00",
-  "status": "rendert",
-  "dauer_s": 62.54,
+  "status": "eingeplant",
+  "dauer_s": 62.53,
   "lena_stand_nach": "LENA_KLEID = Stand nach F7 + Ballkleid dunkelblau (addKleid art 'ball', src/kleid.js); Alltag weiter Hoodie, stink 0 (src/video_f8.js)",
-  "hinweis": "Lauf B 22.12.: HQ-Render (2x, 1 Worker) läuft in dieser Sitzung seit 07:40, 1876 Bilder – nicht parallel nachrendern"
+  "hinweis": "Lauf B 22.12.: HQ-Render 2x, 1 Worker, 07:14–16:31 (1876 Bilder, ~17 s/Bild); eingeplant 23.12. 18:00",
+  "metricool_id": 480724266,
+  "musikabstand_db": 15.1,
+  "video": "videos/2026-12-23-14tage-lena-folge8.mp4"
  }
 ]
