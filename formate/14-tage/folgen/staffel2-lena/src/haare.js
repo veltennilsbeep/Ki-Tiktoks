@@ -54,10 +54,10 @@ function lockGeo(pts, width, thick, o = {}) {
 const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 
 // ---------- Kappe (Oberkopf) ----------
-function capGeo(gap, hair, pole = null) { // hair(theta) = Höhe (elev) der Haarlinie; pole = Richtung, von der die Strähnen ausgehen (Dutt)
+function capGeo(gap, hair, pole = null, lowGap = 0) { // hair(theta) = Höhe (elev) der Haarlinie; pole = Richtung, von der die Strähnen ausgehen (Dutt)
   const NU = 72, NV = 22, pos = [], uv = [], idx = [];
   for (let i = 0; i <= NU; i++) { const th = i / NU * Math.PI * 2; const e0 = hair(th);
-    for (let j = 0; j <= NV; j++) { const v = j / NV; const elev = Math.PI / 2 - (Math.PI / 2 - e0) * v; const p = onSkull(th, elev, gap * (0.6 + 0.4 * Math.sin(v * Math.PI / 2 + 0.6)));
+    for (let j = 0; j <= NV; j++) { const v = j / NV; const elev = Math.PI / 2 - (Math.PI / 2 - e0) * v; const p = onSkull(th, elev, gap * (0.6 + 0.4 * Math.sin(v * Math.PI / 2 + 0.6)) + lowGap * smooth(0.2, -0.45, elev));
       pos.push(p.x, p.y, p.z);
       if (pole) { const dir = p.clone().sub(C0).normalize(); const ang = Math.acos(Math.max(-1, Math.min(1, dir.dot(pole)))); const ref = V(0, -1, 0).sub(pole.clone().multiplyScalar(-pole.y)).normalize(), ref2 = V().crossVectors(pole, ref);
         const pr = dir.clone().sub(pole.clone().multiplyScalar(dir.dot(pole))); const az = Math.atan2(pr.dot(ref2), pr.dot(ref)); uv.push((az / Math.PI + 1) * 3, Math.min(1, ang / 2.2)); }
@@ -93,8 +93,8 @@ export function addHaare(d, o = {}) {
   } else if (stil === 'dutt') {
     // glatt nach hinten gekämmt: Kappe bis in den Nacken und hinter die Ohren, Strähnen-Textur läuft sternförmig zum Dutt
     const BUN = V(0, 0.285, -0.155); const pole = BUN.clone().sub(C0).normalize();
-    const line = th => { const f = Math.cos(th); return -0.05 + 0.85 * smooth(0.3, 0.95, f) - 0.72 * smooth(-0.1, -1, f); };
-    add(capGeo(0.0065, line, pole), hairMat(col, { glanz: false, seed: 5 }));
+    const line = th => { const f = Math.cos(th); return -0.05 + 0.85 * smooth(0.3, 0.95, f) - 0.45 * smooth(0.1, -0.5, f) - 0.3 * smooth(-0.4, -1, f); };
+    add(capGeo(0.0065, line, pole, 0.02), hairMat(col, { glanz: false, seed: 5 }));
     // Dutt: Kern + drei Windungen + Haargummi
     const bunG = new THREE.Group(); bunG.position.copy(BUN); bunG.rotation.x = -0.55; G.add(bunG);
     const core = new THREE.Mesh(new THREE.SphereGeometry(0.058, 32, 20), mat); core.scale.set(1, 0.82, 1); core.position.z = -0.03; core.castShadow = true; bunG.add(core);
