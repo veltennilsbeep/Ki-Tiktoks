@@ -55,14 +55,14 @@ const DN = ['walk', 'run', 'sniff', 'chew', 'herb', 'dig', 'rear', 'alert', 'rol
 const DD = { show: 1, sniff: 0.6 };
 const MX = -PI / 2, PX = PI / 2;                       // Blick -x (zur Kamera vor der Scheibe) / +x
 const IN = { x0: DG.x0 + 0.08, x1: DG.x1 - 0.08 };     // Innenraum (Laufbereich)
-const HF = { x: HUT.x - 0.14 - 0.085, z: HUT.z + 0.075 }; // vor der Holzhaus-Front
+const HF = { x: HUT.x - 0.09, z: HUT.z + 0.1 + 0.105 }; // vor der Holzhaus-Front
 const PL = { x: HUT.x + 0.26, z: HUT.z + 0.04 + 0.155 };  // vor dem Plastikhaus
 const SY = DG.fy;                                     // Glasboden (vor der Erde)
 const WY = WHEEL.r;
 const DA = [
   // Landung → nagt am Holzhäuschen, dann am Plastikhaus
   K(0, S0.x, 0, S0.z, { rot: 0.3 }),
-  K(T(15), HF.x, 0, HF.z, { tp: true, rot: PX + 0.05, chew: 1, sniff: 1 }), K(T(23) - 0.01, HF.x + 0.003, 0, HF.z + 0.005, { rot: PX, chew: 1 }),
+  K(T(15), HF.x, 0, HF.z, { tp: true, rot: PI, chew: 1, sniff: 1 }), K(T(23) - 0.01, HF.x + 0.003, 0, HF.z, { rot: PI - 0.05, chew: 1 }),
   K(T(23), PL.x, 0, PL.z, { tp: true, rot: PI, chew: 1 }), K(T(29) - 0.01, PL.x, 0, PL.z - 0.005, { rot: PI + 0.05, chew: 1, look: 0.2 }),
   // Gehege wird gebaut: Degu sitzt davor auf dem Boden und schaut zu (macht Männchen)
   K(T(29), DG.x0 - 0.3, 0, DG.cz + 0.2, { tp: true, rot: PX - 0.5, alert: 0.4, sniff: 1 }), K(T(41), DG.x0 - 0.3, 0, DG.cz + 0.2, { rot: PX - 0.4, rear: 1, alert: 1 }),
@@ -96,9 +96,9 @@ const DA = [
   // frisst Kräuter (Männchen an der Raufe)
   K(T(156), RAUFE.x - 0.17, SY, RAUFE.z - 0.02, { tp: true, rot: PX, rear: 0.85, chew: 1, herb: 1, soil: 1 }), K(T(160) - 0.01, RAUFE.x - 0.17, SY, RAUFE.z - 0.02, { rot: PX - 0.05, rear: 0.85, chew: 1, herb: 1, soil: 1 }),
   // den ganzen Tag wach: flitzt hin und her, macht Männchen
-  K(T(160), DG.x0 + 0.12, SY, DG.z0 + 0.42, { tp: true, rot: 0.1, walk: 1, soil: 1 }), K(T(165), DG.x0 + 0.14, SY, DG.cz + 0.25, { rot: 0.1, walk: 1, soil: 1 }),
-  K(T(165) + 0.25, DG.x0 + 0.15, SY, DG.cz + 0.27, { rot: MX + 0.6, rear: 1, alert: 1, soil: 1 }), K(T(168) - 0.01, DG.x0 + 0.15, SY, DG.cz + 0.27, { rot: MX + 0.5, rear: 1, alert: 1, soil: 1 }),
-  K(T(168), DG.cx, SY, DG.cz - 0.3, { tp: true, rot: PI - 0.1, walk: 1, soil: 1 }), K(T(171) - 0.01, DG.cx + 0.02, SY, DG.z0 + 0.42, { rot: PI - 0.05, walk: 1, soil: 1 }),
+  K(T(160), DG.x0 + 0.12, SY, DG.z0 + 0.42, { tp: true, rot: 0.1, walk: 1, soil: 1 }), K(T(165), DG.x0 + 0.14, SY, DG.cz + 0.34, { rot: 0.1, walk: 1, soil: 1 }),
+  K(T(165) + 0.25, DG.x0 + 0.15, SY, DG.cz + 0.36, { rot: MX + 0.6, rear: 1, alert: 1, soil: 1 }), K(T(168) - 0.01, DG.x0 + 0.15, SY, DG.cz + 0.36, { rot: MX + 0.5, rear: 1, alert: 1, soil: 1 }),
+  K(T(168), DG.x0 + 0.15, SY, DG.cz + 0.34, { rot: PI - 0.1, walk: 1, soil: 1 }), K(T(171) - 0.01, DG.x0 + 0.17, SY, DG.cz - 0.12, { rot: PI - 0.05, walk: 1, soil: 1 }),
   // Laufrad kommt: schaut zu
   K(T(171), WHEEL.x - 0.12, SY, WHEEL.z - 0.3, { tp: true, rot: 0.2, alert: 0.7, soil: 1 }), K(T(179) - 0.01, WHEEL.x - 0.12, SY, WHEEL.z - 0.3, { rot: 0.3, alert: 0.7, sniff: 1, soil: 1 }),
   // rennt im Rad
@@ -149,29 +149,29 @@ const SNK = [TOFF.x - 2.2, TY + 0.2, TOFF.z - 0.05];         // Schlangenkopf-Ge
 const FRONT = (z, y = 0.82, x = 0.42) => [x, y, z];          // Kamera vor der Frontscheibe
 const SLY = (y) => [DG.x0 + 0.1, y, DG.cz];
 const MAIN = [
-  [MAIN_T, 'dh', [HF.x - 0.06, 0.13, HF.z + 0.44], 42], [T(19), [HUT.x - 0.12, 0.1, HUT.z + 0.02], [HUT.x - 0.5, 0.26, HUT.z + 0.45], 46], [T(21), 'dh', [HF.x + 0.06, 0.09, HF.z - 0.32], 40],
-  [T(23), 'dh', [PL.x + 0.42, 0.11, PL.z - 0.1], 42], [T(25), [PL.x, 0.07, PL.z - 0.05], [PL.x - 0.28, 0.15, PL.z - 0.02], 42], [T(27), [HUT.x + 0.13, 0.08, HUT.z + 0.05], [HUT.x - 0.1, 0.42, HUT.z + 0.75], 48],
+  [MAIN_T, 'dh', [HUT.x - 0.5, 0.13, HUT.z + 0.17], 46], [T(19), [HUT.x - 0.06, 0.08, HUT.z + 0.12], [HUT.x - 0.55, 0.22, HUT.z + 0.32], 46], [T(21), 'dh', [HUT.x - 0.44, 0.1, HUT.z + 0.15], 42],
+  [T(23), 'dh', [PL.x + 0.42, 0.16, PL.z - 0.02], 50], [T(25), [PL.x, 0.07, PL.z - 0.05], [PL.x - 0.34, 0.18, PL.z + 0.1], 48], [T(27), [HUT.x + 0.13, 0.08, HUT.z + 0.05], [HUT.x - 0.1, 0.42, HUT.z + 0.75], 48],
   [T(29), GL, [0.05, 1.4, 0.95], 52], [T(33), 'dh', [DG.x0 - 0.75, 0.22, DG.cz + 0.5], 46], [T(36), GL, [-0.25, 1.2, 0.5], 52],
   [T(39), [DG.cx, 0.53, DG.cz], [0.1, 1.45, 0.9], 50], [T(42), [DG.cx, 0.7, DG.cz], [-0.3, 1.35, 0.3], 52], [T(44), [DG.x0, 0.8, DG.cz], [0.15, 1.2, 0.75], 50],
   [T(46), [DG.cx, 0.85, DG.cz], [-0.35, 1.55, 0.4], 52], [T(48), [DG.cx, 1.0, DG.cz], [0.1, 1.5, 0.85], 50],
   [T(50), 's', [TOFF.x - 1.55, 1.05, TOFF.z + 0.45], 44], [T(52), 's', [TOFF.x - 1.6, 1.0, TOFF.z - 0.25], 40], [T(55), 'dh', FRONT(DG.cz + 0.1, 0.72, 0.3), 44],
   [T(57), 'dh', FRONT(DG.cz - 0.4, 0.68, 0.32), 42], [T(59), 'dh', FRONT(DG.cz + 0.2, 0.66, 0.36), 40],
   [T(61), 'PAN', [-1.15, 1.45, 2.42], 56], [T(68), GL, [-0.25, 1.25, 0.6], 52],
-  [T(70), [DG.x0, DG.fy + DG.low + 0.18, DG.cz], [0.25, 0.95, -0.35], 44], [T(73), [DG.x0 - 0.016, DG.fy + DG.low + 0.17, DG.cz], [0.4, 0.88, -0.5], 38],
+  [T(70), [DG.x0, 0.86, DG.cz], [0.3, 0.98, DG.cz + 0.3], 46], [T(73), [DG.x0 - 0.016, DG.fy + DG.low + 0.17, DG.cz], [0.4, 0.88, -0.5], 38],
   [T(75), GL, [-0.2, 1.25, 0.6], 50], [T(77), 'd', FRONT(DG.cz + 0.2, 0.72, 0.25), 46],
   [T(79), 'dh', FRONT(DG.cz - 0.15, 0.7, 0.32), 44], [T(82), 'd', [DG.x0 + 0.08, 0.9, DG.z1 - 0.1], 50], [T(85), 'dh', FRONT(DG.cz + 0.4, 0.7, 0.32), 42],
   [T(88), [DG.cx, 0.62, DG.cz], [0.0, 1.0, 0.15], 50], [T(91), [DG.cx, 0.62, DG.cz], [0.05, 0.8, 0.55], 50], [T(93), 'dh', FRONT(DG.cz + 0.35, 0.92, 0.3), 44],
-  [T(95), 'd', REL(-0.5, 0.06, 0.1), 46], [T(97), 'd', REL(-0.48, 0.04, -0.12), 44], [T(99), 'd', REL(-0.5, 0.05, 0.12), 46], [T(101), [DG.x0, DG.fy + 0.12, DG.cz], [-0.05, 0.7, DG.cz + 0.15], 52],
+  [T(95), 'd', REL(-0.62, 0.06, 0.06), 54], [T(97), 'd', REL(-0.6, 0.05, -0.06), 52], [T(99), 'd', REL(-0.62, 0.06, 0.06), 54], [T(101), [DG.x0, DG.fy + 0.12, DG.cz], [-0.05, 0.7, DG.cz + 0.15], 52],
   [T(102), 'dh', FRONT(-0.2, 0.86, 0.38), 42], [T(104), [DG.x0, 0.66, DG.cz], [-0.05, 0.78, DG.cz - 0.35], 52],
   [T(106), 'dh', FACE(0.42, 0.02, 0.4), 42], [T(109), 'dh', FACE(0.4, 0.0, -0.4), 40], [T(112), 'dh', FACE(0.42, 0.03, 0.3), 42], [T(114), 'd', FACE(0.52, 0.1, -0.3), 46],
   [T(116), [SAND.x, DG.sy + 0.05, SAND.z], [DG.x0 - 0.45, 1.05, SAND.z + 0.4], 46], [T(118), [SAND.x, DG.sy + 0.05, SAND.z], [DG.x0 - 0.35, 0.95, SAND.z - 0.05], 42],
-  [T(121), 'd', [DG.x0 + 0.06, 0.98, SAND.z + 0.34], 48], [T(124), 'd', FRONT(SAND.z + 0.05, 0.9, 0.38), 42], [T(127), 'dh', [DG.x0 + 0.08, 0.95, SAND.z + 0.3], 44], [T(129), 'dh', FRONT(SAND.z - 0.05, 0.9, 0.4), 40],
+  [T(121), 'd', [DG.x0 + 0.04, 1.0, SAND.z + 0.42], 48], [T(124), 'd', FRONT(SAND.z + 0.05, 0.9, 0.38), 42], [T(127), 'dh', [DG.x0 + 0.08, 0.95, SAND.z + 0.3], 44], [T(129), 'dh', FRONT(SAND.z - 0.05, 0.9, 0.4), 40],
   [T(131), [SAND.x, DG.sy + 0.05, SAND.z], [DG.x0 - 0.4, 1.05, SAND.z + 0.38], 46],
   [T(135), 'kh', [-0.24, 0.38, 0.66], 48], [T(137), 'kh', [-0.24, 0.3, 1.2], 46], [T(141), 'dh', FRONT(DG.cz + 0.25, 0.86, 0.3), 44], [T(143), [-0.55, 0.3, 0.95], [0.6, 0.95, -0.5], 50],
   [T(145), [RAUFE.x, DG.sy + 0.14, RAUFE.z], [DG.x0 - 0.3, 1.02, RAUFE.z - 0.3], 46], [T(149), [RAUFE.x, DG.sy + 0.14, RAUFE.z], FRONT(RAUFE.z - 0.2, 0.95, 0.35), 42],
   [T(152), [RAUFE.x, DG.sy + 0.15, RAUFE.z], [DG.x0 + 0.08, 0.98, RAUFE.z - 0.3], 48], [T(154), [RAUFE.x - 0.04, DG.sy + 0.18, RAUFE.z], FRONT(RAUFE.z - 0.1, 0.98, 0.42), 40],
-  [T(156), 'dh', FACE(0.4, 0.02, 0.3), 42], [T(158), [RAUFE.x - 0.06, DG.sy + 0.12, RAUFE.z], FRONT(RAUFE.z - 0.25, 0.95, 0.25), 46],
-  [T(160), 'd', REL(-0.5, 0.15, 0.1), 46], [T(163), 'd', REL(-0.48, 0.12, -0.2), 46], [T(165), 'dh', FACE(0.42, 0.0, 0.2), 42], [T(168), 'd', REL(-0.52, 0.16, 0.15), 46],
+  [T(156), 'dh', [RAUFE.x - 0.24, DG.sy + 0.12, RAUFE.z - 0.42], 46], [T(158), 'dh', [RAUFE.x - 0.22, DG.sy + 0.14, RAUFE.z + 0.36], 46],
+  [T(160), 'd', REL(-0.5, 0.15, 0.1), 46], [T(163), 'd', REL(-0.48, 0.12, -0.2), 46], [T(165), 'dh', FRONT(DG.cz + 0.42, 0.86, 0.36), 44], [T(168), 'd', REL(-0.52, 0.16, 0.15), 46],
   [T(171), [WHEEL.x - 0.08, DG.sy + 0.1, WHEEL.z - 0.15], [DG.x0 - 0.5, 1.02, WHEEL.z - 0.35], 46], [T(174), [WHEEL.x, DG.sy + 0.18, WHEEL.z], FRONT(WHEEL.z + 0.05, 0.95, 0.32), 46],
   [T(177), [WHEEL.x - 0.03, DG.sy + 0.18, WHEEL.z], FRONT(WHEEL.z - 0.08, 0.92, 0.45), 40], [T(179), 'd', FRONT(WHEEL.z + 0.1, 0.88, 0.4), 42],
   [T(182), [WHEEL.x, DG.sy + 0.05, WHEEL.z], [WHEEL.x - 0.24, 0.84, WHEEL.z - 0.3], 42], [T(184), 'd', FRONT(WHEEL.z - 0.15, 0.9, 0.38), 44], [T(186), [WHEEL.x, DG.sy + 0.15, WHEEL.z], [DG.x0 - 0.55, 1.1, WHEEL.z - 0.45], 48],

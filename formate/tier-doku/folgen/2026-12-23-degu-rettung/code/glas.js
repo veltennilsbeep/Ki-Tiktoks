@@ -176,7 +176,7 @@ export function buildGlas(R, O) {
     for (const s of [-1, 1]) add(D.hut, boxB(th, hh, hd - 2 * th), hm, [s * (hw / 2 - th / 2), 0.004, 0], 0, 1, { group: 'hutS' + s });
     for (const s of [-1, 1]) add(D.hut, boxB(Math.hypot(hw / 2, 0.06) + 0.02, 0.012, hd + 0.03), mat('#ffffff', { map: woodTex('#b98a55', 12) }), [s * hw / 4, 0.004 + hh + 0.03, 0], [0, 0, -s * Math.atan2(0.06, hw / 2)], 1, { group: 'hutR' + s });
     // Nagespuren: dunkle Kerben, wachsen
-    D.bites = [[0.03, 0.06, 0.0, 0.03], [0.055, 0.11, 0.4, 0.024], [0.0, 0.025, 0.8, 0.022]].map(([z, y, rr, s], k) => add(D.hut, new THREE.CircleGeometry(s, 7), mat('#8a6238'), [-hw / 2 - 0.0015, 0.004 + y, z], [0, -PI / 2, rr], 1, { group: 'hutBite' + k, cast: false }));
+    D.bites = [[-0.04, 0.06, 0.0, 0.028], [-0.075, 0.1, 0.4, 0.022], [-0.02, 0.025, 0.8, 0.02]].map(([x, y, rr, s], k) => add(D.hut, new THREE.CircleGeometry(s, 7), mat('#8a6238'), [x, 0.004 + y, hd / 2 + 0.0015], [0, 0, rr], 1, { group: 'hutBite' + k, cast: false }));
     // Plastik-Häuschen daneben (rot), mit Nagerand
     D.plast = group(R, [HUT.x + 0.26, 0, HUT.z + 0.04]);
     add(D.plast, new THREE.SphereGeometry(0.085, 28, 14, 0, PI * 2, 0, PI / 2).scale(1, 1, 0.9), new THREE.MeshLambertMaterial({ color: '#4fb0e8', side: THREE.DoubleSide }), [0, 0.004, 0], 0, 1, { group: 'plast' });

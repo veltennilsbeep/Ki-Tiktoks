@@ -24,7 +24,7 @@ export function makeDegu() {
   add(torso, E(20, 14), belly, [0, -0.018, 0.01], 0, [0.03, 0.022, 0.05], { ...G, cast: false });
   for (const sx of [-1, 1]) add(torso, E(20, 14), furM, [sx * 0.024, -0.01, -0.03], 0, [0.022, 0.03, 0.036], G);   // Keulen
   // Schwanz: Segmentkette, Pinselspitze
-  const tail = group(torso, [0, -0.005, -0.066], [0.35, 0, 0]); const segs = [];
+  const tail = group(torso, [0, -0.005, -0.066], [0.12, 0, 0]); const segs = [];
   { let p = tail; for (let k = 0; k < 6; k++) { const s = group(p, [0, 0, k ? -0.018 : 0]); add(s, new THREE.CylinderGeometry(0.0042 - k * 0.0004, 0.0048 - k * 0.0004, 0.02, 8).rotateX(PI / 2), tailM, [0, 0, -0.009], 0, 1, { group: 'deguT', cast: k < 3 }); segs.push(s); p = s; }
     add(p, E(12, 8), tuft, [0, 0, -0.03], 0, [0.007, 0.007, 0.018], { group: 'deguT' }); }
   const chest = group(torso, [0, 0.0, 0.05]);
@@ -88,7 +88,7 @@ export function poseDegu(S, p) {
     l.rotation.set(gait + dg - dig * 0.3 - rear * 0.6 + (p.groom || 0) * -1.2 + chew * (p.herb ? -0.9 : 0) + roll * Math.sin(tf * 6 + sx) * 0.8, 0, sx * roll * 0.4); });
   u.hinds.forEach(l => { const sx = l.userData.sx; l.rotation.set(walk * Math.sin(PI * ph * 2 + (sx > 0 ? PI : 0)) * 0.9 + rear * 0.9 + flat * 0.8 - roll * Math.sin(tf * 6 + sx) * 0.7, 0, 0); });
   // Schwanz: wedelt leicht, beim Männchen liegt er am Boden, beim Laufrad gerade nach hinten
-  u.segs.forEach((s, k) => { s.rotation.set((k ? 0.12 : 0) + rear * (k ? -0.05 : 0.8) - run * (k ? 0.08 : 0.25) + (k ? 0.03 : 0) * Math.sin(tf * 2 + k), Math.sin(tf * 2.2 + k * 0.6 + sd) * 0.12 * (1 - run) + (p.shake || 0) * Math.sin(tf * 30 + k) * 0.2, 0); });
+  u.segs.forEach((s, k) => { s.rotation.set((k ? -0.07 : 0) + rear * (k ? 0.02 : 0.5) - run * (k ? 0.0 : 0.1) + (k ? 0.03 : 0) * Math.sin(tf * 2 + k), Math.sin(tf * 2.2 + k * 0.6 + sd) * 0.12 * (1 - run) + (p.shake || 0) * Math.sin(tf * 30 + k) * 0.2, 0); });
   const shut = Math.max(p.sleep || 0, Math.sin(tf * 0.9 + sd + 2) > 0.988 ? 1 : 0, p.squint || 0, roll * 0.7);
   u.eyes.forEach(({ lid }) => { lid.visible = shut > 0.05; lid.rotation.x = -PI / 2 + shut * PI / 2 * 0.98; });
 }

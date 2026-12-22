@@ -472,10 +472,10 @@ function applyGlas(s, outro) {
   // Holz- und Plastikhäuschen vom Anfang
   D.hut.visible = D.plast.visible = !!s.hut;
   D.bites.forEach((m, k) => { const u = g.bites[k]; m.visible = u > 0.02; m.scale.setScalar(Math.max(0.001, u)); }); D.pBite.visible = g.pBite > 0.02; D.pBite.scale.setScalar(Math.max(0.001, g.pBite));
-  D.chips.forEach((m, k) => { const d = m.userData; if (g.chipT < 0 || !s.deg) { m.visible = false; return; } const ph = (g.chipT * 1.8 + d.d) % 1; m.visible = true; const c = s.deg, h = degHead(c);
+  D.chips.forEach((m, k) => { const d = m.userData; if (g.chipT < 0 || !s.deg || ((k % 4 === 3) !== (g.pBite > 0) && k % 2)) { m.visible = false; return; } const ph = (g.chipT * 1.8 + d.d) % 1; m.visible = true; const c = s.deg, h = degHead(c);
     const a = c.rot + PI + d.a * 0.9, r = ph * 0.16 * d.v; m.position.set(h[0] + Math.sin(c.rot) * 0.03 + Math.sin(a) * r, Math.max(0.004, h[1] - 0.04 + Math.sin(ph * PI) * 0.07 * d.v - ph * 0.06), h[2] + Math.cos(c.rot) * 0.03 + Math.cos(a) * r); m.rotation.set(d.s + ph * 8, d.s * 2, ph * 5); });
   // Fell fettig (dunkler, speckig) bzw. nach dem Sandbad sauber
-  const gr = outro ? 0 : g.grease; DEGM_U.forEach(m => m.color.setRGB(1 - 0.28 * gr, 1 - 0.3 * gr, 1 - 0.34 * gr));
+  const gr = outro ? 0 : g.grease; DEGM_U.forEach(m => m.color.setRGB(1 - 0.36 * gr, 1 - 0.4 * gr, 1 - 0.46 * gr));
 }
 function apply(s) {
   const tc = s.tc;
@@ -547,6 +547,9 @@ function drawOverlay(g, s) {
   // Noten, wenn er singt
   if (!intro && !outro && s.notes >= 0) { const [hx, hy] = proj(canHead(s.can)), nd = hx > 600 ? -1 : 1; for (let k = 0; k < 4; k++) { const ph = (s.notes * 0.8 + k * 0.25) % 1; const x = hx + nd * (110 + ph * 150) + Math.sin(ph * 6 + k) * 30, y = hy - 110 - ph * 240;
       g.save(); g.globalAlpha = Math.min(1, ph * 5) * (1 - ph); g.translate(x, y); g.rotate(Math.sin(ph * 5 + k) * 0.25); outlined(g, k % 2 ? '♫' : '♪', 0, 0, 84, ['#ffd23a', '#ff8fab', '#7fd0ff', '#a6e06a'][k]); g.restore(); } }
+  // Glitzer, wenn das Fell wieder sauber ist
+  if (!intro && !outro && s.dg && s.dg.shine > 0 && s.deg) { const [hx, hy] = proj([s.deg.x, s.deg.y + 0.07, s.deg.z]); for (let k = 0; k < 5; k++) { const ph = (s.tf * 0.9 + k / 5) % 1, a = k * 1.9;
+      g.save(); g.globalAlpha = s.dg.shine * Math.sin(ph * PI); star(g, hx + Math.cos(a) * (90 + 40 * ph), hy + Math.sin(a) * (70 + 30 * ph) - 30, 18 + 14 * Math.sin(ph * PI), ph * 3); g.restore(); } }
   // Zzz, wenn er schläft
   if (!intro && !outro && s.can && s.can.sleep > 0.5 && s.dusk > 0.5 && (s._cam?.inV || s.cloth < 0.3)) { const [hx, hy] = proj(canHead(s.can)); for (let k = 0; k < 3; k++) { const ph = (s.tf * 0.5 + k / 3) % 1;
       g.save(); g.globalAlpha = Math.min(1, ph * 4) * (1 - ph) * Math.min(1, (s.can.sleep - 0.5) * 4); g.translate(hx + 70 + ph * 110, hy - 70 - ph * 220); outlined(g, 'z', 0, 0, 56 + ph * 40, '#e9eefc'); g.restore(); } }
