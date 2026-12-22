@@ -81,6 +81,7 @@ function mkLena(st, brow, gl) { const d = addLena(person(st), { hood: false, chi
 function mkDress(art) { const d = mkLena(LENA_KLEID, 'neu', true); addKleid(d, { art }); return d; }
 const leH = mkLena({ ...LENA_BRAUEN, stink: 0 }, 'neu', true); const BELT = addGuertel(leH);      // Alltag (Hoodie), Gürtel nur im Intro + Vorher
 const leE = mkDress('eng'), leT = mkDress('tuell'), leK = mkDress('ball');
+{ const rm = new THREE.MeshStandardMaterial({ color: 0x4a2a5a, transparent: true, opacity: 0.6, roughness: 0.9, depthWrite: false }); for (const sx of [-1, 1]) { const c = new THREE.Mesh(new THREE.TorusGeometry(0.026, 0.007, 6, 20, Math.PI), rm); c.position.set(sx * 0.06, 0.142, 0.178); c.rotation.set(0.45, 0, Math.PI); c.scale.set(1.15, 0.7, 0.5); leK.userData.head.add(c); } }
 const bigEyes = (d, g) => d.userData.eyes.forEach(e => e.scale.setScalar(g));
 onHide.push(() => { BELT.visible = true; leK.userData.katzenhaare.visible = false; leT.userData.rock.scale.set(1, 1, 1); });
 
@@ -153,7 +154,7 @@ const VOPTS = [{ wort: 'TANZEN', zeile: 'Walzer üben mit Papp-Jonas.' }, { wort
 const SH = [];
 // 0–2 Intro (vorher): Ball-Outfit = Hoodie mit Gürtel
 SH[0] = [(k, t) => { CLEANR(); const d = place(leH, ROOMSTAND, -0.1, {}, 'smug', t); hipsHands(d); return { c: cam([0.05, 1.38, 3.1], [0.08, 1.34, 2.7], [0.15, 1.05, 0.35], [0.15, 1.08, 0.35], k, 48, 5), mode: DAY, draw: tag8(t) }; }];
-SH[1] = [(k, t) => { CLEANR(); const ry = -0.6 + 1.1 * ease(k); const d = place(leH, ROOMSTAND, ry, {}, 'grin', t); hipsHands(d); d.position.y = 0.02 * Math.abs(Math.sin(t * 6)); d.updateMatrixWorld(true);
+SH[1] = [(k, t) => { CLEANR(); const ry = -0.25 + 0.7 * ease(k); const d = place(leH, ROOMSTAND, ry, {}, 'grin', t); hipsHands(d); d.position.y = 0.02 * Math.abs(Math.sin(t * 6)); d.updateMatrixWorld(true);
   return { c: cam([1.25, 1.3, 3.1], [1.1, 1.28, 2.85], [0.15, 1.0, 0.35], [0.15, 1.02, 0.35], k, 48, 4), mode: DAY, draw: x => { tag8(t)(x); HUD.arrowLabel(x, s, 'BALL-OUTFIT ✨', proj(head(d, 0.32)), [540, 470], since(t, Wt('outfit') - 0.15, 0.25)); } }; }];
 SH[2] = [(k, t) => { CLEANR(); const d = place(leH, ROOMSTAND, 0.15, {}, 'smug', t); hipsHands(d); catAt([-1.25, 0.62, 0.2], 1.35, 'sit', t, true); cat.userData.head.rotation.y = 0.3; cat.updateMatrixWorld(true);
   const bp = wpos(d.userData.torso, [0, 0.19, 0.22]); const hp = wpos(d.userData.torso, [0, 0.4, 0.22]);
@@ -179,7 +180,7 @@ SH[8] = [(k, t) => { hideAll(); return { c: PHOTOC, mode: L.PHOTO, draw: x => { 
 SH[9] = [(k, t) => { hideAll(); return { c: PHOTOC, mode: L.PHOTO, draw: x => { K.karo(x); x.save(); const z = 1 + 0.12 * ease(k); x.translate(W / 2, 800 * s); x.scale(z, z); x.translate(-W / 2, -800 * s); HUD.polaroid(x, s, W, H, kidSnap, 'lena, 1. klasse 🎒', 1, { y: 800, rot: -0.03 }); x.restore();
   HUD.arrowLabel(x, s, 'DINO 🦖', [W * 0.5, 905 * s], [780, 330], since(t, Wt('dino') - 0.15, 0.25)); } }; }];
 // 10–14 Verbesserung 1: ein richtiger Laden, Größe? Hoodie XXL
-SH[10] = [(k, t) => { hideAll(); const d = place(leH, [ZX - 5.2 + 1.8 * k, 0.12, 3.7], Math.PI / 2 - 0.25, { walk: t * 7, amp: 0.45 }, 'neutral', t); BELT.visible = false; return { c: camP([-4.4, 1.45, 7.6], [-2.8, 1.45, 7.3], [-4.6, 1.9, 2.8], [-3.0, 1.9, 2.8], k, 52, 8), mode: STREET }; }];
+SH[10] = [(k, t) => { hideAll(); const d = place(leH, [ZX - 4.6 + 1.6 * k, 0.12, 3.7], Math.PI / 2 - 0.1, { walk: t * 7, amp: 0.45 }, 'neutral', t); BELT.visible = false; const lp = d.position; return { c: { pos: AT(0.5, 1.45, 4.45), target: V(lp.x, 1.2, lp.z), fov: 46, shadow: 6 }, mode: STREET }; }];
 SH[11] = [(k, t) => { hideAll(); place(leH, [ZX + 1.2 + 1.0 * k, 0.12, 3.4], Math.PI / 2 - 0.15, { walk: t * 7, amp: 0.4 }, 'smug', t); BELT.visible = false; return { c: camP([4.0, 1.5, 6.4], [3.7, 1.55, 6.2], [0.6, 2.3, 2.4], [0.8, 2.3, 2.4], k, 58, 7), mode: STREET,
   draw: x => HUD.arrowLabel(x, s, 'GLANZSTÜCK 👗', proj(AT(-0.3, 3.15, 2.6)), [540, 470], since(t, Wt('laden') - 0.1, 0.25)) }; }];
 const LP = [0.45, 0, 0.15], VP = [-0.15, 0, 0.5];
@@ -203,7 +204,7 @@ const hop = (t) => Math.abs(Math.sin(Math.PI * (t * 2.4))) * 0.13;
 SH[17] = [(k, t) => { hideAll(); curtain(1); const d = place(leE, [ZX + CABX - 0.1, 0, CABZ], -Math.PI / 2, {}, 'angst', t); const U = d.userData; U.arms.forEach((a, i) => { a.rotation.set(0, 0, (i ? -1 : 1) * 0.05); }); d.updateMatrixWorld(true);
     return { c: camP([2.85, 1.25, -0.55], [3.0, 1.24, -0.65], [5.15, 0.9, -1.6], [5.15, 0.92, -1.6], k, 46, 4), mode: LADEN, draw: x => HUD.arrowLabel(x, s, 'ENG 😬', proj(wpos(U.hips, [0, -0.15, 0.2])), [760, 470], since(t, Wt('eng') - 0.15, 0.25)) }; },
   (k, t) => { hideAll(); curtain(1); const p = AT(4.5 - 1.1 * k, 0, -1.45 + 0.6 * k); const d = place(leE, [p.x, hop(t), p.z], -Math.PI / 2 + 0.55, {}, 'angst', t); const U = d.userData; U.arms.forEach((a, i) => { a.rotation.set(-0.3, 0, (i ? -1 : 1) * (0.5 + 0.3 * hop(t) / 0.13)); U.elbows[i].rotation.set(-0.3, 0, 0); }); U.legs.forEach(l => { l.rotation.z = 0; }); d.updateMatrixWorld(true);
-    const hp = head(d, -0.2); return { c: { pos: hp.clone().add(V(-1.9, 0.2, 1.7)), target: hp.clone().add(V(0, -0.35, 0)), fov: 50, shadow: 4 }, mode: LADEN,
+    const hp = head(d, -0.2); return { c: { pos: AT(2.8, 1.3, 1.05), target: hp.clone().add(V(0, -0.4, 0)), fov: 58, shadow: 4 }, mode: LADEN,
       draw: x => { const n = Math.floor(t * 2.4); bubble(x, n % 2 ? 'HÜPF! 🐰' : 'HÜPF!', [760 - (n % 2) * 380, 470], clamp((t * 2.4 - n) * 3), 58); } }; }];
 SH[18] = [(k, t) => { hideAll(); curtain(1); const d = place(leT, [ZX + CABX - 0.35, 0, CABZ], -Math.PI / 2, {}, 'grin', t); hipsHands(d); const puff = 1 + 0.06 * Math.max(0, 1 - k * 3) * Math.sin(k * 40); d.userData.rock.scale.set(puff, 1, puff); d.updateMatrixWorld(true);
     return { c: camP([2.75, 1.3, 0.2], [2.85, 1.28, 0.05], [4.9, 0.85, -1.5], [4.9, 0.87, -1.5], k, 52, 5), mode: LADEN, draw: x => HUD.arrowLabel(x, s, 'TÜLL × 1000 ☁️', proj(wpos(d.userData.hips, [0, -0.3, 0.6])), [760, 470], since(t, Wt('tüll') - 0.15, 0.25)) }; },
@@ -213,7 +214,7 @@ SH[18] = [(k, t) => { hideAll(); curtain(1); const d = place(leT, [ZX + CABX - 0
 SH[19] = [(k, t) => { hideAll(); curtain(0); CUR.rotation.y = 0.02 * Math.sin(t * 8); CAB.updateMatrixWorld(true); const o = verAt([3.95, 0, -0.15], 2.1, 'neutral', t); o.userData.arms.forEach((a, i) => { a.rotation.set(-0.5, 0, (i ? -1 : 1) * 0.3); o.userData.elbows[i].rotation.set(-1.6, 0, 0); }); o.updateMatrixWorld(true);
   return { c: camP([2.85, 1.45, -1.0], [2.95, 1.45, -1.05], [4.8, 1.2, -1.55], [4.8, 1.2, -1.55], k, 50, 5), mode: LADEN, draw: x => K.glint(x, proj(AT(4.8, 1.2 + 0.4 * Math.sin(t * 3), -1.6 + 0.3 * Math.cos(t * 2))), 0.4 + t * 0.4, 50) }; }];
 SH[20] = [(k, t) => { hideAll(); curtain(clamp(k * 2.5)); const d = place(leK, [ZX + CABX - 0.25, 0, CABZ], -Math.PI / 2, {}, 'grin', t); K.glitter(d, t, -0.1); const hp = head(d, -0.25);
-  return { c: { pos: AT(2.7 + 0.2 * ease(k), 1.2, -1.35), target: hp.clone().add(V(0, -0.5, 0)), fov: 60, shadow: 4 }, mode: LADEN, draw: x => K.glint(x, proj(wpos(d.userData.torso, [0.05, 0.4, 0.2])), 0.3 + t * 0.5, 46) }; }];
+  return { c: { pos: AT(2.7 + 0.2 * ease(k), 1.2, -1.35), target: hp.clone().add(V(0, -0.38, 0)), fov: 62, shadow: 4 }, mode: LADEN, draw: x => K.glint(x, proj(wpos(d.userData.torso, [0.05, 0.4, 0.2])), 0.3 + t * 0.5, 46) }; }];
 const KSTAND = [4.25, 0, -1.2];
 function kleidStand(t, face = 'grin', ry = -1.15) { const d = place(leK, [ZX + KSTAND[0], 0, KSTAND[2]], ry, {}, face, t); d.userData.arms.forEach((a, i) => { a.rotation.set(0.05, 0, (i ? -1 : 1) * 0.28); }); d.updateMatrixWorld(true); return d; }
 const T21 = [
@@ -221,7 +222,7 @@ const T21 = [
   (k, t) => { hideAll(); curtain(1); const d = kleidStand(t, 'grin', -1.15 + 0.4 * Math.sin(k * 3)); const c = wpos(d.userData.hips, [0, 0.1, 0.25]); return { c: { pos: c.clone().add(V(-1.4, 0.2, 0.9)), target: c.clone().add(V(0, 0.05, 0)), fov: 46, shadow: 4 }, mode: LADEN, draw: x => HUD.arrowLabel(x, s, 'DUNKELBLAU ✓', proj(c), [300, 470], 1) }; },
   (k, t) => { hideAll(); curtain(1); const d = kleidStand(t); const c = wpos(d.userData.torso, [0, 0.3, 0.2]); const N = [[0.05, 0.35], [-0.08, 0.22], [0.1, 0.12], [-0.03, 0.42]];
     return { c: { pos: c.clone().add(V(-0.55 + 0.06 * ease(k), 0.05, 0.3)), target: c.clone(), fov: 40, shadow: 2 }, mode: LADEN, draw: x => { N.forEach(([a, b], i) => K.glint(x, proj(wpos(d.userData.torso, [a, b, 0.2])), 0.3 + t * 0.6 + i * 0.4, 34)); HUD.arrowLabel(x, s, 'GLITZER ✓', proj(c), [760, 470], 1); } }; }];
-SH[21] = [(k, t) => { const b1 = Wt('dunkelblau') - 0.12, b2 = Wt('mit', 2) - 0.12, a = S(21) - 0.04, e = S(22) - 0.04; const j = t < b1 ? 0 : t < b2 ? 1 : 2; const [sa, sb] = [[a, b1], [b1, b2], [b2, e]][j]; return T21[j](clamp((t - sa) / (sb - sa)), t); }];
+SH[21] = [(k, t) => { const b1 = Wt('dunkelblau') + 0.3, b2 = Wt('mit', 2) - 0.12, a = S(21) - 0.04, e = S(22) - 0.04; const j = t < b1 ? 0 : t < b2 ? 1 : 2; const [sa, sb] = [[a, b1], [b1, b2], [b2, e]][j]; return T21[j](clamp((t - sa) / (sb - sa)), t); }];
 SH[22] = [(k, t) => { hideAll(); curtain(1); const o = verAt([3.45, 0, -0.2], 0.55, 'sad', t); cry(t, true); holdUp(o, tissue, [0, -0.09, 0.05], [0, 0, 0], [-2.1 + 0.08 * Math.sin(t * 7), 0, 0.3], -1.6); kleidStand(t, 'grin');
   return { c: faceCam(o, k, 1.25, 1.05, -0.15, 0.0, 40, 0.05), mode: LADEN, draw: x => { bubble(x, 'SO SCHÖÖN 😭', [760, 470], since(t, Wt('weinen') - 0.2, 0.25), 58); stamp(t, 'KLEID', Wt('weinen') + 0.3)(x); } }; }];
 // 23–25 Zu Hause: Kleid an den Schrank, Brösel liegt drauf, Katzenhaare
@@ -238,7 +239,7 @@ SH[25] = [(k, t) => { CLEANR(); E.scene.add(flatK); flatK.visible = true; flatK.
     draw: x => { HUD.arrowLabel(x, s, 'KATZENHAARE 🧡', proj(c2), [300, 470], since(t, Wt('katzenhaaren') - 0.2, 0.25)); K.counter(x, 'HAARE', '∞', since(t, Wt('orangen') - 0.1, 0.2), 1560); } }; }];
 // 26 Vorher/Nachher-Wisch + Regler 63 → 71
 let vnA = null, vnB = null, VNC = null;
-function vnShots() { if (vnA) return; CLEANR(); const d0 = place(leH, ROOMSTAND, 0, {}, 'neutral', 0); hipsHands(d0); VNC = { pos: V(0.15, 1.15, 2.6), target: V(0.15, 0.98, 0.35), fov: 44, shadow: 4 }; vnA = K.shot(VNC, DAY); hideAll();
+function vnShots() { if (vnA) return; CLEANR(); const d0 = place(leH, ROOMSTAND, 0, {}, 'neutral', 0); hipsHands(d0); VNC = { pos: V(0.15, 1.2, 3.05), target: V(0.15, 1.0, 0.35), fov: 44, shadow: 4 }; vnA = K.shot(VNC, DAY); hideAll();
   CLEANR(); place(leK, ROOMSTAND, 0, {}, 'grin', 0); vnB = K.shot(VNC, DAY); hideAll(); }
 SH[26] = [(k, t) => { vnShots(); CLEANR(); place(leK, ROOMSTAND, 0, {}, 'grin', t); const wk = clamp((t - Wt('nachher') + 0.15) / 0.35);
     return { c: VNC, mode: DAY, draw: x => { x.drawImage(vnA, 0, 0); if (wk > 0) { x.save(); x.beginPath(); x.rect(W * (1 - wk), 0, W * wk, H); x.clip(); x.drawImage(vnB, 0, 0); x.restore(); x.fillStyle = '#fff'; x.fillRect(W * (1 - wk) - 6 * s, 0, 12 * s, H); } HUD.badge(x, s, wk < 0.5 ? 'VORHER' : 'NACHHER', 1, wk < 0.5 ? HUD.COL.rot : HUD.COL.gruen); } }; },
@@ -247,7 +248,7 @@ SH[26] = [(k, t) => { vnShots(); CLEANR(); place(leK, ROOMSTAND, 0, {}, 'grin', 
 SH[27] = [(k, t) => { CLEANR(); const d = place(leK, ROOMSTAND, 0.0, {}, 'shock', t); handsUp(d); d.userData.head.rotation.x = 0.22; d.updateMatrixWorld(true); phoneInHand(d); const h = head(d);
   return { c: cam([h.x + 0.35, h.y - 0.1, h.z + 1.3], [h.x + 0.3, h.y - 0.1, h.z + 1.15], [h.x, h.y - 0.3, h.z], [h.x, h.y - 0.3, h.z], k, 44, 3), mode: DAY,
     draw: x => { dim(0.4)(x); phoneUI(x, since(t, S(27) - 0.04, 1), { uhr: '18:42', msgs: [{ me: true, text: 'kleid gekauft 👗✨', status: '✓✓ gesehen' }, { text: 'nice!! du kannst doch walzer oder? 💃', k: clamp((t - Wt('walzer') + 0.6) * 2.5) }] }); } }; }];
-SH[28] = [(k, t) => { CLEANR(); const d = place(leK, ROOMSTAND, 0.1, {}, 'sad', t); const eL = wpos(d.userData.head, [-0.06, 0.15, 0.18]), eR = wpos(d.userData.head, [0.06, 0.15, 0.18]);
+SH[28] = [(k, t) => { CLEANR(); const d = place(leK, ROOMSTAND, 0.1, {}, 'sad', t); const eL = wpos(d.userData.head, [-0.06, 0.138, 0.19]), eR = wpos(d.userData.head, [0.06, 0.138, 0.19]);
   return { c: faceCam(d, k, 0.85, 0.75, 0.05, 0.0, 40, 0.17), mode: DAY, draw: x => { HUD.arrowLabel(x, s, 'AUGENRINGE 🌑', proj(eR), [760, 470], since(t, Wt('augenringe') - 0.15, 0.25)); HUD.arrowLabel(x, s, 'DUNKLER ALS 👗', proj(eL), [300, 1560], since(t, Wt('dunkler') - 0.1, 0.25)); } }; }];
 // 29–31 Abstimmung TANZEN / SCHLAF mit Hervorhebung
 const VSD = (side, a) => x => { if (a <= 0) return; x.save(); x.fillStyle = `rgba(12,12,18,${0.58 * a})`; x.fillRect(side ? W / 2 : 0, 0, W / 2, H); x.restore(); };

@@ -114,9 +114,9 @@
    "SCHLAF"
   ],
   "slot": "2026-12-23 18:00",
-  "status": "szenen",
+  "status": "rendert",
   "dauer_s": 62.54,
   "lena_stand_nach": "LENA_KLEID = Stand nach F7 + Ballkleid dunkelblau (addKleid art 'ball', src/kleid.js); Alltag weiter Hoodie, stink 0 (src/video_f8.js)",
-  "hinweis": "Lauf B 22.12.: Szenen in Arbeit, HQ-Render folgt in dieser Sitzung"
+  "hinweis": "Lauf B 22.12.: HQ-Render (2x, 1 Worker) läuft in dieser Sitzung seit 07:40, 1876 Bilder – nicht parallel nachrendern"
  }
 ]
