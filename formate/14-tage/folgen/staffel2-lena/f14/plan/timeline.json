@@ -1,0 +1,1184 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.035,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.035,
+"end": 0.284
+},
+{
+"w": "ist",
+"start": 0.284,
+"end": 0.497
+},
+{
+"w": "Lena.",
+"start": 0.497,
+"end": 0.889
+}
+]
+},
+{
+"text": "Sie hat gerade versucht, sich eine Hochsteckfrisur zu machen.",
+"start": 1.03,
+"end": 3.62,
+"words": [
+{
+"w": "Sie",
+"start": 1.03,
+"end": 1.214
+},
+{
+"w": "hat",
+"start": 1.214,
+"end": 1.362
+},
+{
+"w": "gerade",
+"start": 1.362,
+"end": 1.734
+},
+{
+"w": "versucht,",
+"start": 1.734,
+"end": 2.102
+},
+{
+"w": "sich",
+"start": 2.102,
+"end": 2.231
+},
+{
+"w": "eine",
+"start": 2.231,
+"end": 2.51
+},
+{
+"w": "Hochsteckfrisur",
+"start": 2.51,
+"end": 3.173
+},
+{
+"w": "zu",
+"start": 3.173,
+"end": 3.322
+},
+{
+"w": "machen.",
+"start": 3.322,
+"end": 3.62
+}
+]
+},
+{
+"text": "Jetzt stecken achtzehn Haarklammern in ihren Haaren.",
+"start": 3.676,
+"end": 6.143,
+"words": [
+{
+"w": "Jetzt",
+"start": 3.676,
+"end": 3.921
+},
+{
+"w": "stecken",
+"start": 3.921,
+"end": 4.303
+},
+{
+"w": "achtzehn",
+"start": 4.303,
+"end": 4.752
+},
+{
+"w": "Haarklammern",
+"start": 4.752,
+"end": 5.296
+},
+{
+"w": "in",
+"start": 5.296,
+"end": 5.446
+},
+{
+"w": "ihren",
+"start": 5.446,
+"end": 5.766
+},
+{
+"w": "Haaren.",
+"start": 5.766,
+"end": 6.143
+}
+]
+},
+{
+"text": "Und eine in Brösel.",
+"start": 6.189,
+"end": 7.566,
+"words": [
+{
+"w": "Und",
+"start": 6.189,
+"end": 6.466
+},
+{
+"w": "eine",
+"start": 6.466,
+"end": 6.844
+},
+{
+"w": "in",
+"start": 6.844,
+"end": 7.032
+},
+{
+"w": "Brösel.",
+"start": 7.032,
+"end": 7.566
+}
+]
+},
+{
+"text": "Und das war Lena vor dreizehn Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 7.621,
+"end": 13.436,
+"words": [
+{
+"w": "Und",
+"start": 7.621,
+"end": 7.83
+},
+{
+"w": "das",
+"start": 7.83,
+"end": 8.014
+},
+{
+"w": "war",
+"start": 8.014,
+"end": 8.179
+},
+{
+"w": "Lena",
+"start": 8.179,
+"end": 8.508
+},
+{
+"w": "vor",
+"start": 8.508,
+"end": 8.673
+},
+{
+"w": "dreizehn",
+"start": 8.673,
+"end": 9.077
+},
+{
+"w": "Tagen,",
+"start": 9.077,
+"end": 9.555
+},
+{
+"w": "als",
+"start": 9.555,
+"end": 9.702
+},
+{
+"w": "ihr",
+"start": 9.702,
+"end": 9.885
+},
+{
+"w": "Kater",
+"start": 9.885,
+"end": 10.252
+},
+{
+"w": "aus",
+"start": 10.252,
+"end": 10.51
+},
+{
+"w": "Versehen",
+"start": 10.51,
+"end": 10.967
+},
+{
+"w": "ihren",
+"start": 10.967,
+"end": 11.279
+},
+{
+"w": "Schwarm",
+"start": 11.279,
+"end": 11.573
+},
+{
+"w": "Jonas",
+"start": 11.573,
+"end": 11.946
+},
+{
+"w": "zum",
+"start": 11.946,
+"end": 12.124
+},
+{
+"w": "Abiball",
+"start": 12.124,
+"end": 12.618
+},
+{
+"w": "eingeladen",
+"start": 12.618,
+"end": 13.26
+},
+{
+"w": "hat.",
+"start": 13.26,
+"end": 13.436
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 13.46,
+"end": 14.145,
+"words": [
+{
+"w": "Das",
+"start": 13.46,
+"end": 13.659
+},
+{
+"w": "Problem:",
+"start": 13.659,
+"end": 14.145
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist morgen.",
+"start": 14.201,
+"end": 17.564,
+"words": [
+{
+"w": "Jonas",
+"start": 14.201,
+"end": 14.585
+},
+{
+"w": "hat",
+"start": 14.585,
+"end": 14.743
+},
+{
+"w": "sie",
+"start": 14.743,
+"end": 14.92
+},
+{
+"w": "noch",
+"start": 14.92,
+"end": 15.096
+},
+{
+"w": "nie",
+"start": 15.096,
+"end": 15.31
+},
+{
+"w": "ohne",
+"start": 15.31,
+"end": 15.589
+},
+{
+"w": "Kapuze",
+"start": 15.589,
+"end": 16.064
+},
+{
+"w": "gesehen,",
+"start": 16.064,
+"end": 16.519
+},
+{
+"w": "und",
+"start": 16.519,
+"end": 16.659
+},
+{
+"w": "der",
+"start": 16.659,
+"end": 16.798
+},
+{
+"w": "Ball",
+"start": 16.798,
+"end": 17.012
+},
+{
+"w": "ist",
+"start": 17.012,
+"end": 17.189
+},
+{
+"w": "morgen.",
+"start": 17.189,
+"end": 17.564
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 17.619,
+"end": 18.649,
+"words": [
+{
+"w": "Ihr",
+"start": 17.619,
+"end": 17.802
+},
+{
+"w": "habt",
+"start": 17.802,
+"end": 18.016
+},
+{
+"w": "kommentiert:",
+"start": 18.016,
+"end": 18.649
+}
+]
+},
+{
+"text": "Frisur.",
+"start": 18.76,
+"end": 19.269,
+"words": [
+{
+"w": "Frisur.",
+"start": 18.76,
+"end": 19.269
+}
+]
+},
+{
+"text": "Lenas Haare sind seit dem Friseur offen, und beim Tanzen fliegen sie ihr ins Gesicht.",
+"start": 19.311,
+"end": 23.149,
+"words": [
+{
+"w": "Lenas",
+"start": 19.311,
+"end": 19.668
+},
+{
+"w": "Haare",
+"start": 19.668,
+"end": 19.991
+},
+{
+"w": "sind",
+"start": 19.991,
+"end": 20.171
+},
+{
+"w": "seit",
+"start": 20.171,
+"end": 20.35
+},
+{
+"w": "dem",
+"start": 20.35,
+"end": 20.493
+},
+{
+"w": "Friseur",
+"start": 20.493,
+"end": 20.89
+},
+{
+"w": "offen,",
+"start": 20.89,
+"end": 21.227
+},
+{
+"w": "und",
+"start": 21.227,
+"end": 21.37
+},
+{
+"w": "beim",
+"start": 21.37,
+"end": 21.587
+},
+{
+"w": "Tanzen",
+"start": 21.587,
+"end": 21.965
+},
+{
+"w": "fliegen",
+"start": 21.965,
+"end": 22.288
+},
+{
+"w": "sie",
+"start": 22.288,
+"end": 22.425
+},
+{
+"w": "ihr",
+"start": 22.425,
+"end": 22.573
+},
+{
+"w": "ins",
+"start": 22.573,
+"end": 22.753
+},
+{
+"w": "Gesicht.",
+"start": 22.753,
+"end": 23.149
+}
+]
+},
+{
+"text": "Und die Brille rutscht bei jeder Drehung von der Nase.",
+"start": 23.201,
+"end": 25.619,
+"words": [
+{
+"w": "Und",
+"start": 23.201,
+"end": 23.354
+},
+{
+"w": "die",
+"start": 23.354,
+"end": 23.496
+},
+{
+"w": "Brille",
+"start": 23.496,
+"end": 23.854
+},
+{
+"w": "rutscht",
+"start": 23.854,
+"end": 24.107
+},
+{
+"w": "bei",
+"start": 24.107,
+"end": 24.267
+},
+{
+"w": "jeder",
+"start": 24.267,
+"end": 24.57
+},
+{
+"w": "Drehung",
+"start": 24.57,
+"end": 24.946
+},
+{
+"w": "von",
+"start": 24.946,
+"end": 25.088
+},
+{
+"w": "der",
+"start": 25.088,
+"end": 25.248
+},
+{
+"w": "Nase.",
+"start": 25.248,
+"end": 25.619
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 25.672,
+"end": 26.939,
+"words": [
+{
+"w": "Verbesserung",
+"start": 25.672,
+"end": 26.304
+},
+{
+"w": "Nummer",
+"start": 26.304,
+"end": 26.596
+},
+{
+"w": "eins:",
+"start": 26.596,
+"end": 26.939
+}
+]
+},
+{
+"text": "Kontaktlinsen.",
+"start": 26.969,
+"end": 27.744,
+"words": [
+{
+"w": "Kontaktlinsen.",
+"start": 26.969,
+"end": 27.744
+}
+]
+},
+{
+"text": "Die Optikerin setzt sie in zwei Sekunden ein.",
+"start": 27.799,
+"end": 30.063,
+"words": [
+{
+"w": "Die",
+"start": 27.799,
+"end": 27.962
+},
+{
+"w": "Optikerin",
+"start": 27.962,
+"end": 28.57
+},
+{
+"w": "setzt",
+"start": 28.57,
+"end": 28.805
+},
+{
+"w": "sie",
+"start": 28.805,
+"end": 28.966
+},
+{
+"w": "in",
+"start": 28.966,
+"end": 29.127
+},
+{
+"w": "zwei",
+"start": 29.127,
+"end": 29.325
+},
+{
+"w": "Sekunden",
+"start": 29.325,
+"end": 29.883
+},
+{
+"w": "ein.",
+"start": 29.883,
+"end": 30.063
+}
+]
+},
+{
+"text": "Lena blinzelt und sieht zum ersten Mal ohne Brille scharf.",
+"start": 30.118,
+"end": 33.278,
+"words": [
+{
+"w": "Lena",
+"start": 30.118,
+"end": 30.481
+},
+{
+"w": "blinzelt",
+"start": 30.481,
+"end": 30.988
+},
+{
+"w": "und",
+"start": 30.988,
+"end": 31.186
+},
+{
+"w": "sieht",
+"start": 31.186,
+"end": 31.366
+},
+{
+"w": "zum",
+"start": 31.366,
+"end": 31.579
+},
+{
+"w": "ersten",
+"start": 31.579,
+"end": 31.975
+},
+{
+"w": "Mal",
+"start": 31.975,
+"end": 32.239
+},
+{
+"w": "ohne",
+"start": 32.239,
+"end": 32.598
+},
+{
+"w": "Brille",
+"start": 32.598,
+"end": 32.957
+},
+{
+"w": "scharf.",
+"start": 32.957,
+"end": 33.278
+}
+]
+},
+{
+"text": "Die goldene Brille kommt in die Schublade.",
+"start": 33.333,
+"end": 35.196,
+"words": [
+{
+"w": "Die",
+"start": 33.333,
+"end": 33.508
+},
+{
+"w": "goldene",
+"start": 33.508,
+"end": 33.87
+},
+{
+"w": "Brille",
+"start": 33.87,
+"end": 34.248
+},
+{
+"w": "kommt",
+"start": 34.248,
+"end": 34.436
+},
+{
+"w": "in",
+"start": 34.436,
+"end": 34.57
+},
+{
+"w": "die",
+"start": 34.57,
+"end": 34.703
+},
+{
+"w": "Schublade.",
+"start": 34.703,
+"end": 35.196
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 35.252,
+"end": 36.429,
+"words": [
+{
+"w": "Verbesserung",
+"start": 35.252,
+"end": 35.871
+},
+{
+"w": "Nummer",
+"start": 35.871,
+"end": 36.15
+},
+{
+"w": "zwei:",
+"start": 36.15,
+"end": 36.429
+}
+]
+},
+{
+"text": "der Dutt.",
+"start": 36.483,
+"end": 36.948,
+"words": [
+{
+"w": "der",
+"start": 36.483,
+"end": 36.684
+},
+{
+"w": "Dutt.",
+"start": 36.684,
+"end": 36.948
+}
+]
+},
+{
+"text": "Glatt nach hinten gekämmt und zu einem runden Knoten gedreht.",
+"start": 37.039,
+"end": 39.955,
+"words": [
+{
+"w": "Glatt",
+"start": 37.039,
+"end": 37.27
+},
+{
+"w": "nach",
+"start": 37.27,
+"end": 37.466
+},
+{
+"w": "hinten",
+"start": 37.466,
+"end": 37.758
+},
+{
+"w": "gekämmt",
+"start": 37.758,
+"end": 38.163
+},
+{
+"w": "und",
+"start": 38.163,
+"end": 38.347
+},
+{
+"w": "zu",
+"start": 38.347,
+"end": 38.475
+},
+{
+"w": "einem",
+"start": 38.475,
+"end": 38.787
+},
+{
+"w": "runden",
+"start": 38.787,
+"end": 39.154
+},
+{
+"w": "Knoten",
+"start": 39.154,
+"end": 39.521
+},
+{
+"w": "gedreht.",
+"start": 39.521,
+"end": 39.955
+}
+]
+},
+{
+"text": "Vorne bleiben zwei lockere Strähnen.",
+"start": 40.055,
+"end": 41.86,
+"words": [
+{
+"w": "Vorne",
+"start": 40.055,
+"end": 40.437
+},
+{
+"w": "bleiben",
+"start": 40.437,
+"end": 40.778
+},
+{
+"w": "zwei",
+"start": 40.778,
+"end": 40.993
+},
+{
+"w": "lockere",
+"start": 40.993,
+"end": 41.442
+},
+{
+"w": "Strähnen.",
+"start": 41.442,
+"end": 41.86
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 41.916,
+"end": 43.004,
+"words": [
+{
+"w": "Verbesserung",
+"start": 41.916,
+"end": 42.511
+},
+{
+"w": "Nummer",
+"start": 42.511,
+"end": 42.778
+},
+{
+"w": "drei:",
+"start": 42.778,
+"end": 43.004
+}
+]
+},
+{
+"text": "Haarspray.",
+"start": 43.123,
+"end": 43.709,
+"words": [
+{
+"w": "Haarspray.",
+"start": 43.123,
+"end": 43.709
+}
+]
+},
+{
+"text": "So viel, dass Brösel dreimal niest.",
+"start": 43.765,
+"end": 45.918,
+"words": [
+{
+"w": "So",
+"start": 43.765,
+"end": 44.029
+},
+{
+"w": "viel,",
+"start": 44.029,
+"end": 44.33
+},
+{
+"w": "dass",
+"start": 44.33,
+"end": 44.557
+},
+{
+"w": "Brösel",
+"start": 44.557,
+"end": 45.011
+},
+{
+"w": "dreimal",
+"start": 45.011,
+"end": 45.577
+},
+{
+"w": "niest.",
+"start": 45.577,
+"end": 45.918
+}
+]
+},
+{
+"text": "Jetzt hält der Dutt sogar eine Walzer-Drehung aus.",
+"start": 45.973,
+"end": 48.27,
+"words": [
+{
+"w": "Jetzt",
+"start": 45.973,
+"end": 46.217
+},
+{
+"w": "hält",
+"start": 46.217,
+"end": 46.398
+},
+{
+"w": "der",
+"start": 46.398,
+"end": 46.542
+},
+{
+"w": "Dutt",
+"start": 46.542,
+"end": 46.723
+},
+{
+"w": "sogar",
+"start": 46.723,
+"end": 47.029
+},
+{
+"w": "eine",
+"start": 47.029,
+"end": 47.317
+},
+{
+"w": "Walzer-Drehung",
+"start": 47.317,
+"end": 48.004
+},
+{
+"w": "aus.",
+"start": 48.004,
+"end": 48.27
+}
+]
+},
+{
+"text": "Lena testet es sicherheitshalber zehnmal.",
+"start": 48.326,
+"end": 50.435,
+"words": [
+{
+"w": "Lena",
+"start": 48.326,
+"end": 48.658
+},
+{
+"w": "testet",
+"start": 48.658,
+"end": 49.019
+},
+{
+"w": "es",
+"start": 49.019,
+"end": 49.181
+},
+{
+"w": "sicherheitshalber",
+"start": 49.181,
+"end": 49.953
+},
+{
+"w": "zehnmal.",
+"start": 49.953,
+"end": 50.435
+}
+]
+},
+{
+"text": "Vorher Haarklammer-Chaos, nachher Ballfrisur.",
+"start": 50.465,
+"end": 53.283,
+"words": [
+{
+"w": "Vorher",
+"start": 50.465,
+"end": 51.005
+},
+{
+"w": "Haarklammer-Chaos,",
+"start": 51.005,
+"end": 52.08
+},
+{
+"w": "nachher",
+"start": 52.08,
+"end": 52.565
+},
+{
+"w": "Ballfrisur.",
+"start": 52.565,
+"end": 53.283
+}
+]
+},
+{
+"text": "Morgen ist der Ball.",
+"start": 53.338,
+"end": 54.471,
+"words": [
+{
+"w": "Morgen",
+"start": 53.338,
+"end": 53.792
+},
+{
+"w": "ist",
+"start": 53.792,
+"end": 53.979
+},
+{
+"w": "der",
+"start": 53.979,
+"end": 54.166
+},
+{
+"w": "Ball.",
+"start": 54.166,
+"end": 54.471
+}
+]
+},
+{
+"text": "Und Lena hat noch eine letzte Frage an euch:",
+"start": 54.512,
+"end": 56.595,
+"words": [
+{
+"w": "Und",
+"start": 54.512,
+"end": 54.664
+},
+{
+"w": "Lena",
+"start": 54.664,
+"end": 54.991
+},
+{
+"w": "hat",
+"start": 54.991,
+"end": 55.145
+},
+{
+"w": "noch",
+"start": 55.145,
+"end": 55.287
+},
+{
+"w": "eine",
+"start": 55.287,
+"end": 55.534
+},
+{
+"w": "letzte",
+"start": 55.534,
+"end": 55.879
+},
+{
+"w": "Frage",
+"start": 55.879,
+"end": 56.188
+},
+{
+"w": "an",
+"start": 56.188,
+"end": 56.342
+},
+{
+"w": "euch:",
+"start": 56.342,
+"end": 56.595
+}
+]
+},
+{
+"text": "Soll sie Jonas sagen, dass die Einladung eigentlich ein Versehen war?",
+"start": 56.625,
+"end": 59.78,
+"words": [
+{
+"w": "Soll",
+"start": 56.625,
+"end": 56.809
+},
+{
+"w": "sie",
+"start": 56.809,
+"end": 56.966
+},
+{
+"w": "Jonas",
+"start": 56.966,
+"end": 57.299
+},
+{
+"w": "sagen,",
+"start": 57.299,
+"end": 57.631
+},
+{
+"w": "dass",
+"start": 57.631,
+"end": 57.788
+},
+{
+"w": "die",
+"start": 57.788,
+"end": 57.945
+},
+{
+"w": "Einladung",
+"start": 57.945,
+"end": 58.456
+},
+{
+"w": "eigentlich",
+"start": 58.456,
+"end": 58.946
+},
+{
+"w": "ein",
+"start": 58.946,
+"end": 59.084
+},
+{
+"w": "Versehen",
+"start": 59.084,
+"end": 59.555
+},
+{
+"w": "war?",
+"start": 59.555,
+"end": 59.78
+}
+]
+},
+{
+"text": "Ja oder nein?",
+"start": 59.81,
+"end": 60.647,
+"words": [
+{
+"w": "Ja",
+"start": 59.81,
+"end": 60.082
+},
+{
+"w": "oder",
+"start": 60.082,
+"end": 60.402
+},
+{
+"w": "nein?",
+"start": 60.402,
+"end": 60.647
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 60.693,
+"end": 61.749,
+"words": [
+{
+"w": "Kommentiert",
+"start": 60.693,
+"end": 61.283
+},
+{
+"w": "ein",
+"start": 61.283,
+"end": 61.463
+},
+{
+"w": "Wort.",
+"start": 61.463,
+"end": 61.749
+}
+]
+}
+],
+"duration": 62.0
+}

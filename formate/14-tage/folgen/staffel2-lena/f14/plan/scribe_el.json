@@ -1,0 +1,1156 @@
+{
+  "words": [
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 0,
+      "end": 0.24
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.48
+    },
+    {
+      "text": "Lena.",
+      "type": "word",
+      "start": 0.56,
+      "end": 0.96
+    },
+    {
+      "text": "Sie",
+      "type": "word",
+      "start": 1.28,
+      "end": 1.44
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "text": "gerade",
+      "type": "word",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "versucht,",
+      "type": "word",
+      "start": 2,
+      "end": 2.44
+    },
+    {
+      "text": "sich",
+      "type": "word",
+      "start": 2.48,
+      "end": 2.56
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 2.6,
+      "end": 2.8
+    },
+    {
+      "text": "Hochsteckfrisur",
+      "type": "word",
+      "start": 2.88,
+      "end": 3.6
+    },
+    {
+      "text": "zu",
+      "type": "word",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "text": "machen.",
+      "type": "word",
+      "start": 3.84,
+      "end": 4.4
+    },
+    {
+      "text": "Jetzt",
+      "type": "word",
+      "start": 4.48,
+      "end": 4.72
+    },
+    {
+      "text": "stecken",
+      "type": "word",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "text": "achtzehn",
+      "type": "word",
+      "start": 5.28,
+      "end": 5.76
+    },
+    {
+      "text": "Haarklammern",
+      "type": "word",
+      "start": 5.84,
+      "end": 6.32
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "ihren",
+      "type": "word",
+      "start": 6.52,
+      "end": 6.72
+    },
+    {
+      "text": "Haaren.",
+      "type": "word",
+      "start": 6.8,
+      "end": 7.44
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 7.56,
+      "end": 7.68
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "text": "Brösel.",
+      "type": "word",
+      "start": 8.32,
+      "end": 9.12
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 9.36,
+      "end": 9.52
+    },
+    {
+      "text": "das",
+      "type": "word",
+      "start": 9.64,
+      "end": 9.76
+    },
+    {
+      "text": "war",
+      "type": "word",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "text": "Lena",
+      "type": "word",
+      "start": 10,
+      "end": 10.24
+    },
+    {
+      "text": "vor",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.4
+    },
+    {
+      "text": "dreizehn",
+      "type": "word",
+      "start": 10.48,
+      "end": 10.88
+    },
+    {
+      "text": "Tagen,",
+      "type": "word",
+      "start": 10.96,
+      "end": 11.52
+    },
+    {
+      "text": "als",
+      "type": "word",
+      "start": 11.6,
+      "end": 11.68
+    },
+    {
+      "text": "ihr",
+      "type": "word",
+      "start": 11.72,
+      "end": 11.84
+    },
+    {
+      "text": "Kater",
+      "type": "word",
+      "start": 11.92,
+      "end": 12.24
+    },
+    {
+      "text": "aus",
+      "type": "word",
+      "start": 12.32,
+      "end": 12.56
+    },
+    {
+      "text": "Versehen",
+      "type": "word",
+      "start": 12.68,
+      "end": 13.04
+    },
+    {
+      "text": "ihren",
+      "type": "word",
+      "start": 13.08,
+      "end": 13.28
+    },
+    {
+      "text": "Schwarm",
+      "type": "word",
+      "start": 13.36,
+      "end": 13.68
+    },
+    {
+      "text": "Jonas",
+      "type": "word",
+      "start": 13.8,
+      "end": 14.16
+    },
+    {
+      "text": "zum",
+      "type": "word",
+      "start": 14.213,
+      "end": 14.32
+    },
+    {
+      "text": "Abiball",
+      "type": "word",
+      "start": 14.4,
+      "end": 14.8
+    },
+    {
+      "text": "eingeladen",
+      "type": "word",
+      "start": 14.88,
+      "end": 15.36
+    },
+    {
+      "text": "hat.",
+      "type": "word",
+      "start": 15.48,
+      "end": 15.92
+    },
+    {
+      "text": "Das",
+      "type": "word",
+      "start": 16,
+      "end": 16.08
+    },
+    {
+      "text": "Problem:",
+      "type": "word",
+      "start": 16.16,
+      "end": 16.76
+    },
+    {
+      "text": "Jonas",
+      "type": "word",
+      "start": 16.96,
+      "end": 17.36
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 17.44,
+      "end": 17.52
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 17.6,
+      "end": 17.68
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 17.8,
+      "end": 17.92
+    },
+    {
+      "text": "nie",
+      "type": "word",
+      "start": 18,
+      "end": 18.24
+    },
+    {
+      "text": "ohne",
+      "type": "word",
+      "start": 18.28,
+      "end": 18.48
+    },
+    {
+      "text": "Kapuze",
+      "type": "word",
+      "start": 18.52,
+      "end": 18.96
+    },
+    {
+      "text": "gesehen,",
+      "type": "word",
+      "start": 19,
+      "end": 19.68
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 19.76,
+      "end": 19.84
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 19.88,
+      "end": 19.92
+    },
+    {
+      "text": "Ball",
+      "type": "word",
+      "start": 20,
+      "end": 20.16
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 20.28,
+      "end": 20.4
+    },
+    {
+      "text": "morgen.",
+      "type": "word",
+      "start": 20.48,
+      "end": 21.36
+    },
+    {
+      "text": "Ihr",
+      "type": "word",
+      "start": 21.4,
+      "end": 21.52
+    },
+    {
+      "text": "habt",
+      "type": "word",
+      "start": 21.6,
+      "end": 21.76
+    },
+    {
+      "text": "kommentiert:",
+      "type": "word",
+      "start": 21.84,
+      "end": 22.6
+    },
+    {
+      "text": "Frisur.",
+      "type": "word",
+      "start": 22.8,
+      "end": 23.76
+    },
+    {
+      "text": "Lenas",
+      "type": "word",
+      "start": 23.88,
+      "end": 24.16
+    },
+    {
+      "text": "Haare",
+      "type": "word",
+      "start": 24.2,
+      "end": 24.48
+    },
+    {
+      "text": "sind",
+      "type": "word",
+      "start": 24.52,
+      "end": 24.64
+    },
+    {
+      "text": "seit",
+      "type": "word",
+      "start": 24.72,
+      "end": 24.88
+    },
+    {
+      "text": "dem",
+      "type": "word",
+      "start": 24.92,
+      "end": 24.96
+    },
+    {
+      "text": "Friseur",
+      "type": "word",
+      "start": 25.04,
+      "end": 25.44
+    },
+    {
+      "text": "offen,",
+      "type": "word",
+      "start": 25.52,
+      "end": 26
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.08
+    },
+    {
+      "text": "beim",
+      "type": "word",
+      "start": 26.16,
+      "end": 26.32
+    },
+    {
+      "text": "Tanzen",
+      "type": "word",
+      "start": 26.44,
+      "end": 26.8
+    },
+    {
+      "text": "fliegen",
+      "type": "word",
+      "start": 26.88,
+      "end": 27.12
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 27.2,
+      "end": 27.28
+    },
+    {
+      "text": "ihr",
+      "type": "word",
+      "start": 27.307,
+      "end": 27.36
+    },
+    {
+      "text": "ins",
+      "type": "word",
+      "start": 27.44,
+      "end": 27.6
+    },
+    {
+      "text": "Gesicht.",
+      "type": "word",
+      "start": 27.64,
+      "end": 28.32
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 28.4,
+      "end": 28.48
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 28.52,
+      "end": 28.56
+    },
+    {
+      "text": "Brille",
+      "type": "word",
+      "start": 28.64,
+      "end": 28.96
+    },
+    {
+      "text": "rutscht",
+      "type": "word",
+      "start": 29.04,
+      "end": 29.28
+    },
+    {
+      "text": "bei",
+      "type": "word",
+      "start": 29.4,
+      "end": 29.52
+    },
+    {
+      "text": "jeder",
+      "type": "word",
+      "start": 29.56,
+      "end": 29.76
+    },
+    {
+      "text": "Drehung",
+      "type": "word",
+      "start": 29.84,
+      "end": 30.24
+    },
+    {
+      "text": "von",
+      "type": "word",
+      "start": 30.28,
+      "end": 30.32
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 30.4,
+      "end": 30.48
+    },
+    {
+      "text": "Nase.",
+      "type": "word",
+      "start": 30.56,
+      "end": 31.36
+    },
+    {
+      "text": "Verbesserung",
+      "type": "word",
+      "start": 31.48,
+      "end": 31.92
+    },
+    {
+      "text": "Nummer",
+      "type": "word",
+      "start": 32,
+      "end": 32.16
+    },
+    {
+      "text": "eins:",
+      "type": "word",
+      "start": 32.24,
+      "end": 32.96
+    },
+    {
+      "text": "Kontaktlinsen.",
+      "type": "word",
+      "start": 33.04,
+      "end": 34.08
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 34.16,
+      "end": 34.24
+    },
+    {
+      "text": "Optikerin",
+      "type": "word",
+      "start": 34.32,
+      "end": 34.8
+    },
+    {
+      "text": "setzt",
+      "type": "word",
+      "start": 34.88,
+      "end": 35.12
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 35.2,
+      "end": 35.28
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 35.36,
+      "end": 35.44
+    },
+    {
+      "text": "zwei",
+      "type": "word",
+      "start": 35.52,
+      "end": 35.68
+    },
+    {
+      "text": "Sekunden",
+      "type": "word",
+      "start": 35.76,
+      "end": 36.24
+    },
+    {
+      "text": "ein.",
+      "type": "word",
+      "start": 36.4,
+      "end": 36.88
+    },
+    {
+      "text": "Lena",
+      "type": "word",
+      "start": 36.96,
+      "end": 37.2
+    },
+    {
+      "text": "blinzelt",
+      "type": "word",
+      "start": 37.28,
+      "end": 37.84
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 37.92,
+      "end": 38.08
+    },
+    {
+      "text": "sieht",
+      "type": "word",
+      "start": 38.12,
+      "end": 38.24
+    },
+    {
+      "text": "zum",
+      "type": "word",
+      "start": 38.28,
+      "end": 38.48
+    },
+    {
+      "text": "ersten",
+      "type": "word",
+      "start": 38.56,
+      "end": 38.88
+    },
+    {
+      "text": "Mal",
+      "type": "word",
+      "start": 38.96,
+      "end": 39.2
+    },
+    {
+      "text": "ohne",
+      "type": "word",
+      "start": 39.36,
+      "end": 39.6
+    },
+    {
+      "text": "Brille",
+      "type": "word",
+      "start": 39.68,
+      "end": 39.92
+    },
+    {
+      "text": "scharf.",
+      "type": "word",
+      "start": 40,
+      "end": 40.72
+    },
+    {
+      "text": "Die",
+      "type": "word",
+      "start": 40.8,
+      "end": 40.88
+    },
+    {
+      "text": "goldene",
+      "type": "word",
+      "start": 41,
+      "end": 41.2
+    },
+    {
+      "text": "Brille",
+      "type": "word",
+      "start": 41.28,
+      "end": 41.6
+    },
+    {
+      "text": "kommt",
+      "type": "word",
+      "start": 41.76,
+      "end": 41.92
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 42,
+      "end": 42.08
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 42.12,
+      "end": 42.16
+    },
+    {
+      "text": "Schublade.",
+      "type": "word",
+      "start": 42.24,
+      "end": 42.96
+    },
+    {
+      "text": "Verbesserung",
+      "type": "word",
+      "start": 43.2,
+      "end": 43.76
+    },
+    {
+      "text": "Nummer",
+      "type": "word",
+      "start": 43.84,
+      "end": 44
+    },
+    {
+      "text": "zwei:",
+      "type": "word",
+      "start": 44.08,
+      "end": 44.72
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 44.8,
+      "end": 44.88
+    },
+    {
+      "text": "Dutt.",
+      "type": "word",
+      "start": 44.96,
+      "end": 45.28
+    },
+    {
+      "text": "Glatt",
+      "type": "word",
+      "start": 45.6,
+      "end": 45.92
+    },
+    {
+      "text": "nach",
+      "type": "word",
+      "start": 45.973,
+      "end": 46.08
+    },
+    {
+      "text": "hinten",
+      "type": "word",
+      "start": 46.2,
+      "end": 46.4
+    },
+    {
+      "text": "gekämmt",
+      "type": "word",
+      "start": 46.48,
+      "end": 46.88
+    },
+    {
+      "text": "und",
+      "type": "word",
+      "start": 46.96,
+      "end": 47.12
+    },
+    {
+      "text": "zu",
+      "type": "word",
+      "start": 47.16,
+      "end": 47.2
+    },
+    {
+      "text": "einem",
+      "type": "word",
+      "start": 47.24,
+      "end": 47.44
+    },
+    {
+      "text": "runden",
+      "type": "word",
+      "start": 47.52,
+      "end": 47.84
+    },
+    {
+      "text": "Knoten",
+      "type": "word",
+      "start": 47.92,
+      "end": 48.28
+    },
+    {
+      "text": "gedreht.",
+      "type": "word",
+      "start": 48.32,
+      "end": 49.04
+    },
+    {
+      "text": "Vorne",
+      "type": "word",
+      "start": 49.12,
+      "end": 49.44
+    },
+    {
+      "text": "bleiben",
+      "type": "word",
+      "start": 49.52,
+      "end": 49.84
+    },
+    {
+      "text": "zwei",
+      "type": "word",
+      "start": 49.88,
+      "end": 50.08
+    },
+    {
+      "text": "lockere",
+      "type": "word",
+      "start": 50.16,
+      "end": 50.48
+    },
+    {
+      "text": "Strähnen.",
+      "type": "word",
+      "start": 50.56,
+      "end": 51.28
+    },
+    {
+      "text": "Verbesserung",
+      "type": "word",
+      "start": 51.52,
+      "end": 52.08
+    },
+    {
+      "text": "Nummer",
+      "type": "word",
+      "start": 52.16,
+      "end": 52.32
+    },
+    {
+      "text": "drei:",
+      "type": "word",
+      "start": 52.4,
+      "end": 52.72
+    },
+    {
+      "text": "Haarspray.",
+      "type": "word",
+      "start": 53.04,
+      "end": 53.8
+    },
+    {
+      "text": "So",
+      "type": "word",
+      "start": 54,
+      "end": 54.16
+    },
+    {
+      "text": "viel,",
+      "type": "word",
+      "start": 54.24,
+      "end": 54.56
+    },
+    {
+      "text": "dass",
+      "type": "word",
+      "start": 54.6,
+      "end": 54.72
+    },
+    {
+      "text": "Brösel",
+      "type": "word",
+      "start": 54.8,
+      "end": 55.12
+    },
+    {
+      "text": "dreimal",
+      "type": "word",
+      "start": 55.2,
+      "end": 55.76
+    },
+    {
+      "text": "niest.",
+      "type": "word",
+      "start": 55.84,
+      "end": 56.48
+    },
+    {
+      "text": "Jetzt",
+      "type": "word",
+      "start": 56.56,
+      "end": 56.8
+    },
+    {
+      "text": "hält",
+      "type": "word",
+      "start": 56.88,
+      "end": 57.04
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 57.08,
+      "end": 57.12
+    },
+    {
+      "text": "Dutt",
+      "type": "word",
+      "start": 57.2,
+      "end": 57.36
+    },
+    {
+      "text": "sogar",
+      "type": "word",
+      "start": 57.4,
+      "end": 57.6
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 57.68,
+      "end": 57.84
+    },
+    {
+      "text": "Walzer-Drehung",
+      "type": "word",
+      "start": 57.92,
+      "end": 58.56
+    },
+    {
+      "text": "aus.",
+      "type": "word",
+      "start": 58.64,
+      "end": 59.28
+    },
+    {
+      "text": "Lena",
+      "type": "word",
+      "start": 59.36,
+      "end": 59.6
+    },
+    {
+      "text": "testet",
+      "type": "word",
+      "start": 59.68,
+      "end": 60
+    },
+    {
+      "text": "es",
+      "type": "word",
+      "start": 60.08,
+      "end": 60.16
+    },
+    {
+      "text": "sicherheitshalber",
+      "type": "word",
+      "start": 60.24,
+      "end": 60.88
+    },
+    {
+      "text": "zehnmal.",
+      "type": "word",
+      "start": 60.96,
+      "end": 61.84
+    },
+    {
+      "text": "Vorher",
+      "type": "word",
+      "start": 61.92,
+      "end": 62.32
+    },
+    {
+      "text": "Haarklammer-Chaos,",
+      "type": "word",
+      "start": 62.48,
+      "end": 63.76
+    },
+    {
+      "text": "nachher",
+      "type": "word",
+      "start": 63.84,
+      "end": 64.24
+    },
+    {
+      "text": "Ballfrisur.",
+      "type": "word",
+      "start": 64.4,
+      "end": 65.24
+    },
+    {
+      "text": "Morgen",
+      "type": "word",
+      "start": 65.44,
+      "end": 65.84
+    },
+    {
+      "text": "ist",
+      "type": "word",
+      "start": 65.92,
+      "end": 66
+    },
+    {
+      "text": "der",
+      "type": "word",
+      "start": 66.08,
+      "end": 66.16
+    },
+    {
+      "text": "Ball.",
+      "type": "word",
+      "start": 66.24,
+      "end": 66.88
+    },
+    {
+      "text": "Und",
+      "type": "word",
+      "start": 66.96,
+      "end": 67.04
+    },
+    {
+      "text": "Lena",
+      "type": "word",
+      "start": 67.08,
+      "end": 67.36
+    },
+    {
+      "text": "hat",
+      "type": "word",
+      "start": 67.44,
+      "end": 67.52
+    },
+    {
+      "text": "noch",
+      "type": "word",
+      "start": 67.6,
+      "end": 67.68
+    },
+    {
+      "text": "eine",
+      "type": "word",
+      "start": 67.733,
+      "end": 67.84
+    },
+    {
+      "text": "letzte",
+      "type": "word",
+      "start": 67.92,
+      "end": 68.24
+    },
+    {
+      "text": "Frage",
+      "type": "word",
+      "start": 68.32,
+      "end": 68.56
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 68.64,
+      "end": 68.72
+    },
+    {
+      "text": "euch:",
+      "type": "word",
+      "start": 68.8,
+      "end": 69.44
+    },
+    {
+      "text": "Soll",
+      "type": "word",
+      "start": 69.48,
+      "end": 69.6
+    },
+    {
+      "text": "sie",
+      "type": "word",
+      "start": 69.68,
+      "end": 69.76
+    },
+    {
+      "text": "Jonas",
+      "type": "word",
+      "start": 69.84,
+      "end": 70.16
+    },
+    {
+      "text": "sagen,",
+      "type": "word",
+      "start": 70.2,
+      "end": 70.52
+    },
+    {
+      "text": "dass",
+      "type": "word",
+      "start": 70.56,
+      "end": 70.64
+    },
+    {
+      "text": "die",
+      "type": "word",
+      "start": 70.72,
+      "end": 70.8
+    },
+    {
+      "text": "Einladung",
+      "type": "word",
+      "start": 70.88,
+      "end": 71.44
+    },
+    {
+      "text": "eigentlich",
+      "type": "word",
+      "start": 71.52,
+      "end": 72
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 72.04,
+      "end": 72.08
+    },
+    {
+      "text": "Versehen",
+      "type": "word",
+      "start": 72.16,
+      "end": 72.56
+    },
+    {
+      "text": "war?",
+      "type": "word",
+      "start": 72.64,
+      "end": 73.2
+    },
+    {
+      "text": "Ja",
+      "type": "word",
+      "start": 73.32,
+      "end": 73.44
+    },
+    {
+      "text": "oder",
+      "type": "word",
+      "start": 73.68,
+      "end": 73.84
+    },
+    {
+      "text": "nein?",
+      "type": "word",
+      "start": 73.92,
+      "end": 74.48
+    },
+    {
+      "text": "Kommentiert",
+      "type": "word",
+      "start": 74.56,
+      "end": 75.04
+    },
+    {
+      "text": "ein",
+      "type": "word",
+      "start": 75.12,
+      "end": 75.2
+    },
+    {
+      "text": "Wort.",
+      "type": "word",
+      "start": 75.28,
+      "end": 75.84
+    }
+  ]
+}

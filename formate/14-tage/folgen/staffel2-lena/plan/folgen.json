@@ -189,8 +189,9 @@
    "NEIN"
   ],
   "slot": "2026-12-26 18:00",
-  "status": "in arbeit",
-  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN)"
+  "status": "skript",
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN)",
+  "dauer_s": 62.0
  },
  {
   "n": 15,
