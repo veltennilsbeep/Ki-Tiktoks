@@ -247,8 +247,9 @@
   "titel": "Das Finale (Staffelende) – Gewinner aus F16 (GEHEN, Nils' Plan): Lena weint vor der Aula, Nachricht von Noah, „Und ja.“, Walzer, Jonas lässt sein zweites Glas fallen, Schluss Brösel + Mieze",
   "option": "Gewinner – GEHEN (Vorlauf, Nils' Plan)",
   "slot": "2026-12-28 18:00",
-  "status": "stimme",
-  "hinweis": "Lauf 'Lena F17' 23.12. 16:30 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp); Stimme 16:32 (1 Take, 76,3 s roh), Schnitt TEMPO 1,03 statt 1,08 (Text freigegeben, unverändert) → 61,83 s; wartet auf src/aula.js von F16",
-  "dauer_s": 61.83
+  "status": "rendert",
+  "hinweis": "Lauf 'Lena F17' 23.12. 16:30 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp); Stimme 16:32 (1 Take, 76,3 s roh), Schnitt TEMPO 1,03 statt 1,08 (Text freigegeben, unverändert) → 61,83 s; Szenen fertig (src/video_f17.js, f17_teile.js), 3 Prüfrunden; Musik Cry → Animal Crossing ab „Und ja.“ (Nils 23.12.), Noah größer als Lena (Nils); HQ-Render 2x, 1 Worker seit 23.12. ~18:00 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp), out/frames17",
+  "dauer_s": 61.83,
+  "musikabstand_db": 11.2
  }
 ]

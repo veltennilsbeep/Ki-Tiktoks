@@ -32,7 +32,7 @@ export function addNoahHaare(d, col = 0x4a2c18) { const H = d.userData.head; con
   // Nacken/Seiten kurz
   for (let i = 0; i < 40; i++) { const a = Math.PI * (0.35 + r() * 1.3) * (r() > 0.5 ? 1 : -1); const p = onHead(new THREE.Vector3(Math.sin(a), 0.15 + r() * 0.3, Math.cos(a)), 0.005); strand(g, [p, onHead(new THREE.Vector3(Math.sin(a), -0.15, Math.cos(a)), 0.012)], 0.011, ms[1], 0.3); }
   return g; }
-function freckles(d) { const H = d.userData.head; const m = new THREE.MeshStandardMaterial({ color: 0x9a5a38, roughness: 0.8 }); const r = rng(5);
+export function freckles(d) { const H = d.userData.head; const m = new THREE.MeshStandardMaterial({ color: 0x9a5a38, roughness: 0.8 }); const r = rng(5);
   for (const s of [-1, 1]) for (let i = 0; i < 9; i++) { const x = s * (0.035 + r() * 0.055), y = 0.13 + r() * 0.04; const z = 0.16 * Math.sqrt(Math.max(0.05, 1 - (x / 0.16) ** 2 - ((y - 0.16) / 0.17) ** 2)) + 0.0015; const f = new THREE.Mesh(new THREE.SphereGeometry(0.0032 + r() * 0.0018, 8, 6), m); f.position.set(x, y, z); f.scale.z = 0.3; f.lookAt(f.position.clone().multiplyScalar(2)); H.add(f); } }
 export function makeNoah(person) { const d = person(NOAH); addNoahHaare(d); freckles(d); addSmoking(d, false, { jacket: '#1c2744', lapel: [30, 42, 72], sleeve: 0x1e2946, pants: 0x1c2540, krawatte: 0x1a1a22 }); d.userData.isNoah = true; return d; }
 
