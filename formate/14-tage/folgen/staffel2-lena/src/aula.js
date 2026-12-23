@@ -66,11 +66,17 @@ export function makeFahrrad(o = {}) { const g = new THREE.Group(); const col = o
   // Pedale + Kette
   const crank = new THREE.Group(); crank.position.set(...BB); g.add(crank); crank.add(cyl(0.07, 0.07, 0.01, steel, 0, 0, 0.05, 20)).children.at(-1).rotation.x = Math.PI / 2; for (const s of [-1, 1]) { const arm = box(0.02, 0.17, 0.015, steel, 0, s * 0.085, s * 0.07); crank.add(arm); crank.add(box(0.1, 0.02, 0.06, blk, 0, s * 0.17, s * 0.11)); } g.userData.crank = crank;
   tube([BB[0], BB[1], 0.05], [-WB / 2, R, 0.05], 0.006, blk);
-  // Korb vorne (Weide)
-  const korb = new THREE.Group(); korb.position.set(0.62, 0.86, 0); g.add(korb); const wm = M({ map: T.planks ? T.planks(0xc8964a, 6, 3, 9) : null, color: 0xc8964a, roughness: 0.9 });
-  korb.add(box(0.36, 0.02, 0.34, wm, 0, 0, 0)); for (const [x, z, w, d] of [[0, -0.17, 0.36, 0.02], [0, 0.17, 0.36, 0.02], [-0.18, 0, 0.02, 0.34], [0.18, 0, 0.02, 0.34]]) korb.add(box(w, 0.24, d, wm, x, 0.12, z, 0.005));
-  for (let i = 0; i < 5; i++) korb.add(box(0.37, 0.012, 0.35, M({ color: 0xa8763a, roughness: 0.9 }), 0, 0.03 + i * 0.05, 0)).children.at(-1).scale.set(1, 1, 1);
-  korb.add(box(0.02, 0.2, 0.02, steel, -0.16, -0.1, 0)); g.userData.korb = korb; g.userData.KORB = new THREE.Vector3(0.62, 0.88, 0);   // Katze sitzt bei KORB (lokal)
+  // Korb vorne (Weide): offen – Boden, vier Flechtwände (innen + außen sichtbar), Rand, Stäbe; Brösel sitzt im Korb auf dem Boden (Nils 23.12.)
+  const korb = new THREE.Group(); korb.position.set(0.62, 0.86, 0); g.add(korb);
+  const weave = (() => { const [c, x] = cv(256, 128); x.fillStyle = '#b07a3a'; x.fillRect(0, 0, 256, 128); for (let j = 0; j < 8; j++) for (let i = 0; i < 16; i++) { const o = (i + j) % 2; const gg = x.createLinearGradient(0, j * 16, 0, j * 16 + 16); gg.addColorStop(0, o ? '#8a5a26' : '#d8a45a'); gg.addColorStop(0.5, o ? '#a8743a' : '#e8bc72'); gg.addColorStop(1, o ? '#6a4218' : '#b07a3a'); x.fillStyle = gg; x.fillRect(i * 16, j * 16, 16, 15); } for (let i = 0; i <= 16; i++) { x.fillStyle = 'rgba(70,40,12,0.8)'; x.fillRect(i * 16 - 1, 0, 3, 128); } return ctex(c, 2, 1); })();
+  const wm = new THREE.MeshStandardMaterial({ map: weave, roughness: 0.85, side: THREE.DoubleSide }); const rimM = M({ color: 0x9a6430, roughness: 0.7 });
+  const KW = 0.38, KD = 0.32, KH = 0.2, TH = 0.012;
+  korb.add(box(KW, TH, KD, wm, 0, TH / 2, 0));   // Boden
+  for (const z of [-KD / 2, KD / 2]) korb.add(box(KW, KH, TH, wm, 0, KH / 2, z)); for (const x of [-KW / 2, KW / 2]) korb.add(box(TH, KH, KD, wm, x, KH / 2, 0));
+  for (const z of [-KD / 2, KD / 2]) { const r = cyl(0.012, 0.012, KW + 0.02, rimM, 0, KH, z, 8); r.rotation.z = Math.PI / 2; korb.add(r); } for (const x of [-KW / 2, KW / 2]) { const r = cyl(0.012, 0.012, KD + 0.02, rimM, x, KH, 0, 8); r.rotation.x = Math.PI / 2; korb.add(r); }
+  for (const [x, z] of [[-KW / 2, -KD / 2], [KW / 2, -KD / 2], [-KW / 2, KD / 2], [KW / 2, KD / 2]]) korb.add(cyl(0.01, 0.01, KH, rimM, x, KH / 2, z, 6));
+  const hdl = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.009, 6, 20, Math.PI), rimM); hdl.position.set(0, KH, 0); korb.add(hdl);
+  korb.add(box(0.02, 0.2, 0.02, steel, -0.16, -0.1, 0)); g.userData.korb = korb; g.userData.KORB = new THREE.Vector3(0.62, 0.86 + 0.012, 0);   // Katze sitzt bei KORB (lokal)
   g.userData.SATTEL = new THREE.Vector3(-0.24, 0.96, 0); g.userData.LENKER = new THREE.Vector3(0.31, 1.03, 0); g.userData.wheels = [wb, wf];
   g.userData.roll = (dist) => { const a = -dist / R; wb.rotation.z = a; wf.rotation.z = a; crank.rotation.z = a * 0.55; };
   g.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g; }
@@ -83,9 +89,9 @@ export function sparschwein(o = {}) { const g = new THREE.Group(); const pm = ne
 export function scherben() { const g = new THREE.Group(); const pm = new THREE.MeshPhysicalMaterial({ color: 0xf49ab8, roughness: 0.22, clearcoat: 1, side: THREE.DoubleSide }); const r = rng(8);
   for (let i = 0; i < 9; i++) { const sh = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8, r() * 6, 0.5 + r() * 0.6, r() * 2, 0.5 + r() * 0.6), pm); sh.castShadow = true; const a = i / 9 * Math.PI * 2; sh.userData.dir = new THREE.Vector3(Math.cos(a), 0.6 + r() * 0.8, Math.sin(a)); sh.userData.spin = (r() - 0.5) * 8; g.add(sh); }
   return g; }
-export function muenze5() { const g = new THREE.Group(); const c = cyl(0.03, 0.03, 0.004, new THREE.MeshStandardMaterial({ color: 0xc87a3a, metalness: 0.9, roughness: 0.25 }), 0, 0, 0, 32); c.rotation.x = Math.PI / 2; g.add(c);
+export function muenze5() { const g = new THREE.Group(); const c = cyl(0.03, 0.03, 0.004, new THREE.MeshStandardMaterial({ color: 0xd8884a, metalness: 0.45, roughness: 0.35 }), 0, 0, 0, 32); c.rotation.x = Math.PI / 2; g.add(c);
   const [cv5, x] = cv(128, 128); x.fillStyle = '#c87a3a'; x.fillRect(0, 0, 128, 128); x.fillStyle = '#7a4418'; x.font = 'bold 64px Poppins'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('5', 64, 58); x.font = 'bold 18px Poppins'; x.fillText('EURO CENT', 64, 100); const t = ctex(cv5);
-  const f = new THREE.Mesh(new THREE.CircleGeometry(0.029, 32), new THREE.MeshStandardMaterial({ map: t, metalness: 0.7, roughness: 0.3 })); f.position.z = 0.0025; g.add(f); return g; }
+  const f = new THREE.Mesh(new THREE.CircleGeometry(0.029, 32), new THREE.MeshStandardMaterial({ map: t, metalness: 0.4, roughness: 0.35 })); f.position.z = 0.0025; g.add(f); const f2 = f.clone(); f2.rotation.y = Math.PI; f2.position.z = -0.0025; g.add(f2); return g; }
 export function knopf() { const g = new THREE.Group(); const m = M({ color: 0x2a5ad0, roughness: 0.35 }); const c = cyl(0.026, 0.026, 0.008, m, 0, 0, 0, 28); c.rotation.x = Math.PI / 2; g.add(c); const rim = new THREE.Mesh(new THREE.TorusGeometry(0.023, 0.004, 6, 28), m); rim.position.z = 0.004; g.add(rim);
   for (const [x, y] of [[-0.007, -0.007], [0.007, -0.007], [-0.007, 0.007], [0.007, 0.007]]) g.add(cyl(0.003, 0.003, 0.012, M({ color: 0x0a1a40 }), x, y, 0, 8)).children.at(-1).rotation.x = Math.PI / 2; return g; }
 export function hammer() { const g = new THREE.Group(); g.add(cyl(0.014, 0.016, 0.3, M({ color: 0xc8964a, roughness: 0.6 }), 0, 0, 0, 10)); g.add(box(0.12, 0.045, 0.045, M({ color: 0x5a5e66, metalness: 0.85, roughness: 0.3 }), 0, 0.16, 0, 0.006)); g.traverse(m => { if (m.isMesh) m.castShadow = true; }); return g; }
@@ -246,8 +252,8 @@ export function buildAula(E) {
     xo += w + 0.05; k++; }
   for (let i = -8; i <= 8; i++) { const l = laterne(i * 8 + 2, 33.0); }
   const carCols = [0xd8342a, 0x2a6ad0, 0xf0f0f0, 0x2a2a2a, 0x3a8a3a, 0xf0c02a, 0x8a8a90];
-  for (let i = -7; i <= 7; i++) { if (i === 0) continue; const c = auto(carCols[(i + 14) % carCols.length]); c.position.set(i * 6.8 + 1, 0, 26.2); add(c); }
-  for (let i = -5; i <= 5; i++) { const c = auto(carCols[(i + 20) % carCols.length]); c.rotation.y = Math.PI; c.position.set(i * 7.9 - 2.5, 0, 31.0); add(c); }
+  for (let i = 1; i <= 7; i++) { const c = auto(carCols[(i + 14) % carCols.length]); c.position.set(i * 6.8 + 1, 0, 26.2); add(c); }
+  for (let i = -5; i <= 5; i++) { if (i === -2) continue; const c = auto(carCols[(i + 20) % carCols.length]); c.rotation.y = Math.PI; c.position.set(i * 7.9 - 2.5, 0, 31.0); add(c); }
   // Nachbarhäuser seitlich (Front zum Schulhof, entlang x ±34 … ±60) und hinter der Schule
   for (let i = 0; i < 6; i++) for (const s of [-1, 1]) { const w = 6 + r() * 2, h = 9 + r() * 5; const fr = facade(w, h, hcols[(i + 2) % hcols.length], r, null); fr.position.set(s * (36 + i * 7.5), 0, 20.5); fr.rotation.y = Math.PI; add(fr); }
   for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { const w = 7, h = 9 + r() * 4; const fr = facade(w, h, hcols[(i + 4) % hcols.length], r, null); fr.rotation.y = s * Math.PI / 2 * -1; fr.position.set(s * 34.5, 0, 14 - i * 8); add(fr); }
