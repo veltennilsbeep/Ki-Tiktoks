@@ -7,8 +7,8 @@
    "dauer": "70,5 s",
    "slot": "10:00",
    "status": "eingeplant",
-   "geplant_fuer": "2026-12-23 10:00 (TikTok + YouTube, Metricool 480838463)",
-   "metricool_id": 480838463,
+   "geplant_fuer": "2026-12-23 10:00 (TikTok + YouTube, Metricool 481736217, v2)",
+   "metricool_id": 481736217,
    "vorschau": "vorschau/2026-12-23-14tage-lena-folge7.mp4",
    "skript": "skripte/14tage-lena-f7.md",
    "was_neu": [
@@ -16,7 +16,8 @@
     "Erstmals Lenas neue Haare (haare.js, offen) + eigene Brauen: buschige Monobraue / kahl nach dem Wachs / zwei geschwungene Brauen",
     "Kosmetikstudio „Glanzpunkt“ (Hautarzt-Gebäude umgebaut): Lupe → XXL-Lupe, Wachs, 3-2-1-Ratsch, Streifen mit kompletter Raupe, Rekordwand (LENA 21 cm)",
     "Brösel hält die Braue für eine Raupe und sucht sie später unterm Bett, im Wäscheberg und in Lenas Kapuze",
-    "Überleitung: Hoodie passt nicht mehr zum Gesicht, Turnschuhe mit Loch"
+    "Überleitung: Hoodie passt nicht mehr zum Gesicht, Turnschuhe mit Loch",
+    "v2 (Nils): Wachs nur in der Mitte, nach dem Ratsch zwei buschige Hälften, am Ende zwei dünne geschwungene Brauen"
    ],
    "pruefung": [
     "3 Prüfrunden Stills/Kontaktblatt, selbst behoben: Kamera im Spiegel-Hoodie, Behandlungslampe im Bild (ausgeblendet), Ketchup/Krümel an der gepflegten Lena, zu nahe Gesichtskameras, Kapuzen-Shot von vorn, Lupe schwebte über der Hand, Monobraue nach dem Ratsch noch da (neu gerendert)",
@@ -25,7 +26,8 @@
    "upload": {
     "text": "Lenas Monobraue geht einmal quer über die Stirn – Brösel hält sie für eine Raupe 🐛 Lupe, XXL-Lupe, Wachs… RATSCH! Kleid oder High Heels? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
     "youtube_titel": "14 Tage bis zum Abiball – Tag 7 #shorts"
-   }
+   },
+   "video": "videos/2026-12-23-14tage-lena-folge7-v2.mp4"
   },
   {
    "id": "2026-12-23-14tage-lena-folge8",

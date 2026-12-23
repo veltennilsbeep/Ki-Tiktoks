@@ -5,11 +5,13 @@ import { heelShoe } from './laeden.js';
 import { SK } from './lena_look.js';
 const V = (...a) => new THREE.Vector3(...a);
 
-// High Heels: Schuhe aus dem Fuß ausblenden, roten Heel anziehen, Fuß gestreckt (Ferse hoch). Lena steht dann ~8 cm höher → place(..., y + U.heelLift).
-export function addHeels(d, col = 0xc81e2a) { const U = d.userData; U.heels = [];
-  U.feet.forEach((f, i) => { f.children.forEach(c => { if (c.isMesh) c.visible = false; }); const sh = heelShoe(col); sh.position.set(0, -0.11, -0.02); sh.scale.setScalar(1.05); f.add(sh); U.heels.push(sh);
-    const skin = new THREE.Mesh(new THREE.SphereGeometry(0.04, 16, 12), new THREE.MeshStandardMaterial({ color: 0xf0c8a8, roughness: 0.6 })); skin.scale.set(0.9, 0.6, 1.6); skin.position.set(0, -0.02, 0.0); f.add(skin); });   // Fußrücken
-  U.heelLift = 0.075; return d; }
+// High Heels: Figur mit schuhe 'barfuss' anlegen. Fuß wird gestreckt (Zehen nach unten, U.heelTilt), der Schuh bleibt aufrecht und sitzt unter dem Fuß.
+// Lena steht dann um U.heelLift höher → place(d, [x, U.heelLift, z], …). Die Neigung wird nach jedem place()/update() neu gesetzt.
+export function addHeels(d, col = 0xc81e2a) { const U = d.userData; U.heels = []; const TILT = 0.45; U.heelTilt = TILT;
+  const c = Math.cos(-TILT), s2 = Math.sin(-TILT); const off = [0, -0.15, 0.05]; const py = off[1] * c - off[2] * s2, pz = off[1] * s2 + off[2] * c;   // Ankle→Schuh (welt-aufrecht) in Fuß-Koordinaten
+  U.feet.forEach(f => { const sh = heelShoe(col); sh.position.set(0, py, pz); sh.rotation.x = -TILT; f.add(sh); U.heels.push(sh); });
+  const up = U.update; U.update = (t) => { up(t); U.feet.forEach(f => { f.rotation.x = U.heelTilt; }); };
+  U.heelLift = 0.1; return d; }
 
 // Make-up. stil: 'clown' (zu viel Rouge, blauer Lidschatten bis zu den Brauen, Lippenstift über den Rand) | 'schoen' (Kontur, Highlight, Wimperntusche, Lippenstift) | null (aus)
 export function addMakeup(d) { const U = d.userData, H = U.head; const G = new THREE.Group(); H.add(G); U.makeup = G;
