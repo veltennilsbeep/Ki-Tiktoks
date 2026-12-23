@@ -1,0 +1,1082 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.764,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.176
+},
+{
+"w": "ist",
+"start": 0.196,
+"end": 0.372
+},
+{
+"w": "Lena.",
+"start": 0.392,
+"end": 0.764
+}
+]
+},
+{
+"text": "Sie tanzt gerade Walzer.",
+"start": 0.904,
+"end": 2.256,
+"words": [
+{
+"w": "Sie",
+"start": 0.904,
+"end": 1.08
+},
+{
+"w": "tanzt",
+"start": 1.1,
+"end": 1.276
+},
+{
+"w": "gerade",
+"start": 1.296,
+"end": 1.864
+},
+{
+"w": "Walzer.",
+"start": 1.884,
+"end": 2.256
+}
+]
+},
+{
+"text": "Mit ihrem Staubsauger.",
+"start": 2.396,
+"end": 3.552,
+"words": [
+{
+"w": "Mit",
+"start": 2.396,
+"end": 2.572
+},
+{
+"w": "ihrem",
+"start": 2.592,
+"end": 2.964
+},
+{
+"w": "Staubsauger.",
+"start": 2.984,
+"end": 3.552
+}
+]
+},
+{
+"text": "Und der Staubsauger führt.",
+"start": 3.692,
+"end": 4.848,
+"words": [
+{
+"w": "Und",
+"start": 3.692,
+"end": 3.868
+},
+{
+"w": "der",
+"start": 3.888,
+"end": 4.064
+},
+{
+"w": "Staubsauger",
+"start": 4.084,
+"end": 4.652
+},
+{
+"w": "führt.",
+"start": 4.672,
+"end": 4.848
+}
+]
+},
+{
+"text": "Und das war Lena vor neun Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 4.988,
+"end": 11.104,
+"words": [
+{
+"w": "Und",
+"start": 4.988,
+"end": 5.164
+},
+{
+"w": "das",
+"start": 5.184,
+"end": 5.36
+},
+{
+"w": "war",
+"start": 5.38,
+"end": 5.556
+},
+{
+"w": "Lena",
+"start": 5.576,
+"end": 5.948
+},
+{
+"w": "vor",
+"start": 5.968,
+"end": 6.144
+},
+{
+"w": "neun",
+"start": 6.164,
+"end": 6.34
+},
+{
+"w": "Tagen,",
+"start": 6.36,
+"end": 6.792
+},
+{
+"w": "als",
+"start": 6.812,
+"end": 6.988
+},
+{
+"w": "ihr",
+"start": 7.008,
+"end": 7.184
+},
+{
+"w": "Kater",
+"start": 7.204,
+"end": 7.576
+},
+{
+"w": "aus",
+"start": 7.596,
+"end": 7.772
+},
+{
+"w": "Versehen",
+"start": 7.792,
+"end": 8.36
+},
+{
+"w": "ihren",
+"start": 8.38,
+"end": 8.752
+},
+{
+"w": "Schwarm",
+"start": 8.772,
+"end": 8.948
+},
+{
+"w": "Jonas",
+"start": 8.968,
+"end": 9.34
+},
+{
+"w": "zum",
+"start": 9.36,
+"end": 9.536
+},
+{
+"w": "Abiball",
+"start": 9.556,
+"end": 10.124
+},
+{
+"w": "eingeladen",
+"start": 10.144,
+"end": 10.908
+},
+{
+"w": "hat.",
+"start": 10.928,
+"end": 11.104
+}
+]
+},
+{
+"text": "Das Problem: Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in fünf Tagen.",
+"start": 11.244,
+"end": 16.184,
+"words": [
+{
+"w": "Das",
+"start": 11.244,
+"end": 11.42
+},
+{
+"w": "Problem:",
+"start": 11.44,
+"end": 11.812
+},
+{
+"w": "Jonas",
+"start": 11.832,
+"end": 12.204
+},
+{
+"w": "hat",
+"start": 12.224,
+"end": 12.4
+},
+{
+"w": "sie",
+"start": 12.42,
+"end": 12.596
+},
+{
+"w": "noch",
+"start": 12.616,
+"end": 12.792
+},
+{
+"w": "nie",
+"start": 12.812,
+"end": 12.988
+},
+{
+"w": "ohne",
+"start": 13.008,
+"end": 13.38
+},
+{
+"w": "Kapuze",
+"start": 13.4,
+"end": 13.968
+},
+{
+"w": "gesehen,",
+"start": 13.988,
+"end": 14.616
+},
+{
+"w": "und",
+"start": 14.636,
+"end": 14.812
+},
+{
+"w": "der",
+"start": 14.832,
+"end": 15.008
+},
+{
+"w": "Ball",
+"start": 15.028,
+"end": 15.204
+},
+{
+"w": "ist",
+"start": 15.224,
+"end": 15.4
+},
+{
+"w": "in",
+"start": 15.42,
+"end": 15.596
+},
+{
+"w": "fünf",
+"start": 15.616,
+"end": 15.792
+},
+{
+"w": "Tagen.",
+"start": 15.812,
+"end": 16.184
+}
+]
+},
+{
+"text": "Ihr habt kommentiert: Tanzen.",
+"start": 16.324,
+"end": 17.676,
+"words": [
+{
+"w": "Ihr",
+"start": 16.324,
+"end": 16.5
+},
+{
+"w": "habt",
+"start": 16.52,
+"end": 16.696
+},
+{
+"w": "kommentiert:",
+"start": 16.716,
+"end": 17.284
+},
+{
+"w": "Tanzen.",
+"start": 17.304,
+"end": 17.676
+}
+]
+},
+{
+"text": "Lenas einziger Tanz ist der Siegestanz aus ihrem Lieblingsspiel.",
+"start": 17.816,
+"end": 21.128,
+"words": [
+{
+"w": "Lenas",
+"start": 17.816,
+"end": 18.188
+},
+{
+"w": "einziger",
+"start": 18.208,
+"end": 18.776
+},
+{
+"w": "Tanz",
+"start": 18.796,
+"end": 18.972
+},
+{
+"w": "ist",
+"start": 18.992,
+"end": 19.168
+},
+{
+"w": "der",
+"start": 19.188,
+"end": 19.364
+},
+{
+"w": "Siegestanz",
+"start": 19.384,
+"end": 19.952
+},
+{
+"w": "aus",
+"start": 19.972,
+"end": 20.148
+},
+{
+"w": "ihrem",
+"start": 20.168,
+"end": 20.54
+},
+{
+"w": "Lieblingsspiel.",
+"start": 20.56,
+"end": 21.128
+}
+]
+},
+{
+"text": "Und den macht sie nur, wenn keiner guckt.",
+"start": 21.268,
+"end": 23.072,
+"words": [
+{
+"w": "Und",
+"start": 21.268,
+"end": 21.444
+},
+{
+"w": "den",
+"start": 21.464,
+"end": 21.64
+},
+{
+"w": "macht",
+"start": 21.66,
+"end": 21.836
+},
+{
+"w": "sie",
+"start": 21.856,
+"end": 22.032
+},
+{
+"w": "nur,",
+"start": 22.052,
+"end": 22.288
+},
+{
+"w": "wenn",
+"start": 22.308,
+"end": 22.484
+},
+{
+"w": "keiner",
+"start": 22.504,
+"end": 22.876
+},
+{
+"w": "guckt.",
+"start": 22.896,
+"end": 23.072
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins: ein Tanzpartner.",
+"start": 23.212,
+"end": 25.348,
+"words": [
+{
+"w": "Verbesserung",
+"start": 23.212,
+"end": 23.976
+},
+{
+"w": "Nummer",
+"start": 23.996,
+"end": 24.368
+},
+{
+"w": "eins:",
+"start": 24.388,
+"end": 24.564
+},
+{
+"w": "ein",
+"start": 24.584,
+"end": 24.76
+},
+{
+"w": "Tanzpartner.",
+"start": 24.78,
+"end": 25.348
+}
+]
+},
+{
+"text": "Lena bastelt Papp-Jonas, aus einem Foto und einem Umzugskarton.",
+"start": 25.488,
+"end": 29.252,
+"words": [
+{
+"w": "Lena",
+"start": 25.488,
+"end": 25.86
+},
+{
+"w": "bastelt",
+"start": 25.88,
+"end": 26.252
+},
+{
+"w": "Papp-Jonas,",
+"start": 26.272,
+"end": 26.9
+},
+{
+"w": "aus",
+"start": 26.92,
+"end": 27.096
+},
+{
+"w": "einem",
+"start": 27.116,
+"end": 27.488
+},
+{
+"w": "Foto",
+"start": 27.508,
+"end": 27.88
+},
+{
+"w": "und",
+"start": 27.9,
+"end": 28.076
+},
+{
+"w": "einem",
+"start": 28.096,
+"end": 28.468
+},
+{
+"w": "Umzugskarton.",
+"start": 28.488,
+"end": 29.252
+}
+]
+},
+{
+"text": "Er ist ein bisschen steif.",
+"start": 29.392,
+"end": 30.548,
+"words": [
+{
+"w": "Er",
+"start": 29.392,
+"end": 29.568
+},
+{
+"w": "ist",
+"start": 29.588,
+"end": 29.764
+},
+{
+"w": "ein",
+"start": 29.784,
+"end": 29.96
+},
+{
+"w": "bisschen",
+"start": 29.98,
+"end": 30.352
+},
+{
+"w": "steif.",
+"start": 30.372,
+"end": 30.548
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei: die Tanzschule.",
+"start": 30.688,
+"end": 32.824,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.688,
+"end": 31.452
+},
+{
+"w": "Nummer",
+"start": 31.472,
+"end": 31.844
+},
+{
+"w": "zwei:",
+"start": 31.864,
+"end": 32.04
+},
+{
+"w": "die",
+"start": 32.06,
+"end": 32.236
+},
+{
+"w": "Tanzschule.",
+"start": 32.256,
+"end": 32.824
+}
+]
+},
+{
+"text": "Der Tanzlehrer zählt: eins, zwei, drei.",
+"start": 32.964,
+"end": 34.632,
+"words": [
+{
+"w": "Der",
+"start": 32.964,
+"end": 33.14
+},
+{
+"w": "Tanzlehrer",
+"start": 33.16,
+"end": 33.728
+},
+{
+"w": "zählt:",
+"start": 33.748,
+"end": 33.924
+},
+{
+"w": "eins,",
+"start": 33.944,
+"end": 34.18
+},
+{
+"w": "zwei,",
+"start": 34.2,
+"end": 34.436
+},
+{
+"w": "drei.",
+"start": 34.456,
+"end": 34.632
+}
+]
+},
+{
+"text": "Lena zählt: eins, zwei, autsch.",
+"start": 34.772,
+"end": 36.048,
+"words": [
+{
+"w": "Lena",
+"start": 34.772,
+"end": 35.144
+},
+{
+"w": "zählt:",
+"start": 35.164,
+"end": 35.34
+},
+{
+"w": "eins,",
+"start": 35.36,
+"end": 35.596
+},
+{
+"w": "zwei,",
+"start": 35.616,
+"end": 35.852
+},
+{
+"w": "autsch.",
+"start": 35.872,
+"end": 36.048
+}
+]
+},
+{
+"text": "Sie tritt ihm sieben Mal auf den Fuß.",
+"start": 36.188,
+"end": 37.932,
+"words": [
+{
+"w": "Sie",
+"start": 36.188,
+"end": 36.364
+},
+{
+"w": "tritt",
+"start": 36.384,
+"end": 36.56
+},
+{
+"w": "ihm",
+"start": 36.58,
+"end": 36.756
+},
+{
+"w": "sieben",
+"start": 36.776,
+"end": 37.148
+},
+{
+"w": "Mal",
+"start": 37.168,
+"end": 37.344
+},
+{
+"w": "auf",
+"start": 37.364,
+"end": 37.54
+},
+{
+"w": "den",
+"start": 37.56,
+"end": 37.736
+},
+{
+"w": "Fuß.",
+"start": 37.756,
+"end": 37.932
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei: üben, bis es sitzt.",
+"start": 38.072,
+"end": 40.464,
+"words": [
+{
+"w": "Verbesserung",
+"start": 38.072,
+"end": 38.836
+},
+{
+"w": "Nummer",
+"start": 38.856,
+"end": 39.228
+},
+{
+"w": "drei:",
+"start": 39.248,
+"end": 39.424
+},
+{
+"w": "üben,",
+"start": 39.444,
+"end": 39.876
+},
+{
+"w": "bis",
+"start": 39.896,
+"end": 40.072
+},
+{
+"w": "es",
+"start": 40.092,
+"end": 40.268
+},
+{
+"w": "sitzt.",
+"start": 40.288,
+"end": 40.464
+}
+]
+},
+{
+"text": "Eine ganze Nacht im Wohnzimmer, mit Musik und Papp-Jonas.",
+"start": 40.604,
+"end": 43.78,
+"words": [
+{
+"w": "Eine",
+"start": 40.604,
+"end": 40.976
+},
+{
+"w": "ganze",
+"start": 40.996,
+"end": 41.368
+},
+{
+"w": "Nacht",
+"start": 41.388,
+"end": 41.564
+},
+{
+"w": "im",
+"start": 41.584,
+"end": 41.76
+},
+{
+"w": "Wohnzimmer,",
+"start": 41.78,
+"end": 42.408
+},
+{
+"w": "mit",
+"start": 42.428,
+"end": 42.604
+},
+{
+"w": "Musik",
+"start": 42.624,
+"end": 42.996
+},
+{
+"w": "und",
+"start": 43.016,
+"end": 43.192
+},
+{
+"w": "Papp-Jonas.",
+"start": 43.212,
+"end": 43.78
+}
+]
+},
+{
+"text": "Am Morgen dreht sie sich, ohne umzufallen.",
+"start": 43.92,
+"end": 46.312,
+"words": [
+{
+"w": "Am",
+"start": 43.92,
+"end": 44.096
+},
+{
+"w": "Morgen",
+"start": 44.116,
+"end": 44.488
+},
+{
+"w": "dreht",
+"start": 44.508,
+"end": 44.684
+},
+{
+"w": "sie",
+"start": 44.704,
+"end": 44.88
+},
+{
+"w": "sich,",
+"start": 44.9,
+"end": 45.136
+},
+{
+"w": "ohne",
+"start": 45.156,
+"end": 45.528
+},
+{
+"w": "umzufallen.",
+"start": 45.548,
+"end": 46.312
+}
+]
+},
+{
+"text": "Und Brösel dreht sich vor Begeisterung um seinen eigenen Schwanz.",
+"start": 46.452,
+"end": 49.764,
+"words": [
+{
+"w": "Und",
+"start": 46.452,
+"end": 46.628
+},
+{
+"w": "Brösel",
+"start": 46.648,
+"end": 47.02
+},
+{
+"w": "dreht",
+"start": 47.04,
+"end": 47.216
+},
+{
+"w": "sich",
+"start": 47.236,
+"end": 47.412
+},
+{
+"w": "vor",
+"start": 47.432,
+"end": 47.608
+},
+{
+"w": "Begeisterung",
+"start": 47.628,
+"end": 48.392
+},
+{
+"w": "um",
+"start": 48.412,
+"end": 48.588
+},
+{
+"w": "seinen",
+"start": 48.608,
+"end": 48.98
+},
+{
+"w": "eigenen",
+"start": 49.0,
+"end": 49.568
+},
+{
+"w": "Schwanz.",
+"start": 49.588,
+"end": 49.764
+}
+]
+},
+{
+"text": "Vorher Staubsauger-Walzer, nachher Tanzfläche.",
+"start": 49.904,
+"end": 52.296,
+"words": [
+{
+"w": "Vorher",
+"start": 49.904,
+"end": 50.276
+},
+{
+"w": "Staubsauger-Walzer,",
+"start": 50.296,
+"end": 51.316
+},
+{
+"w": "nachher",
+"start": 51.336,
+"end": 51.708
+},
+{
+"w": "Tanzfläche.",
+"start": 51.728,
+"end": 52.296
+}
+]
+},
+{
+"text": "Nur sieht Lena beim Drehen im Spiegel: Ihr Gesicht ist blass, und ihre Wimpern sind unsichtbar.",
+"start": 52.436,
+"end": 57.18,
+"words": [
+{
+"w": "Nur",
+"start": 52.436,
+"end": 52.612
+},
+{
+"w": "sieht",
+"start": 52.632,
+"end": 52.808
+},
+{
+"w": "Lena",
+"start": 52.828,
+"end": 53.2
+},
+{
+"w": "beim",
+"start": 53.22,
+"end": 53.396
+},
+{
+"w": "Drehen",
+"start": 53.416,
+"end": 53.788
+},
+{
+"w": "im",
+"start": 53.808,
+"end": 53.984
+},
+{
+"w": "Spiegel:",
+"start": 54.004,
+"end": 54.376
+},
+{
+"w": "Ihr",
+"start": 54.396,
+"end": 54.572
+},
+{
+"w": "Gesicht",
+"start": 54.592,
+"end": 54.964
+},
+{
+"w": "ist",
+"start": 54.984,
+"end": 55.16
+},
+{
+"w": "blass,",
+"start": 55.18,
+"end": 55.416
+},
+{
+"w": "und",
+"start": 55.436,
+"end": 55.612
+},
+{
+"w": "ihre",
+"start": 55.632,
+"end": 56.004
+},
+{
+"w": "Wimpern",
+"start": 56.024,
+"end": 56.396
+},
+{
+"w": "sind",
+"start": 56.416,
+"end": 56.592
+},
+{
+"w": "unsichtbar.",
+"start": 56.612,
+"end": 57.18
+}
+]
+},
+{
+"text": "Soll Lena Make-up lernen?",
+"start": 57.32,
+"end": 58.868,
+"words": [
+{
+"w": "Soll",
+"start": 57.32,
+"end": 57.496
+},
+{
+"w": "Lena",
+"start": 57.516,
+"end": 57.888
+},
+{
+"w": "Make-up",
+"start": 57.908,
+"end": 58.476
+},
+{
+"w": "lernen?",
+"start": 58.496,
+"end": 58.868
+}
+]
+},
+{
+"text": "Oder sich die Nägel machen lassen?",
+"start": 59.008,
+"end": 60.948,
+"words": [
+{
+"w": "Oder",
+"start": 59.008,
+"end": 59.38
+},
+{
+"w": "sich",
+"start": 59.4,
+"end": 59.576
+},
+{
+"w": "die",
+"start": 59.596,
+"end": 59.772
+},
+{
+"w": "Nägel",
+"start": 59.792,
+"end": 60.164
+},
+{
+"w": "machen",
+"start": 60.184,
+"end": 60.556
+},
+{
+"w": "lassen?",
+"start": 60.576,
+"end": 60.948
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 61.088,
+"end": 62.048,
+"words": [
+{
+"w": "Kommentiert",
+"start": 61.088,
+"end": 61.656
+},
+{
+"w": "ein",
+"start": 61.676,
+"end": 61.852
+},
+{
+"w": "Wort.",
+"start": 61.872,
+"end": 62.048
+}
+]
+}
+],
+"duration": 62.3
+}
