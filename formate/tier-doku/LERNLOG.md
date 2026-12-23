@@ -212,3 +212,5 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - Nils wollte, dass das Lootbox-Intro „richtig befriedigend und geil“ klingt. Neu: Glitzer-Erscheinen, Glücksrad-Ticken + Glitzer-Riser bis auf den Namen, dort Sub-Knall + Belohnungs-Jingle + Feen-Glitzer (Details RETTUNGS-REIHE.md §4).
 - Wichtig: Auf dem alten Einheitspegel (−31 LUFS) lagen die Intro-Effekte unter der Musik (−29) – der Knall war kaum zu hören. Loot-Effekte deshalb auf −24 LUFS (ca. 8–11 dB unter der Stimme), Musikabstand weiter 14,9 dB.
 - Nur Ton neu gemischt (Bild identisch, `-c:v copy`), Metricool-Post für 20.12. 10:00 auf v2 umgestellt (476071212).
+
+- **23.12. (Lauf 1):** Folge 6 Schildkröte für 24.12. 10:00 nur vorgebaut – ElevenLabs-Abo `past_due` („failed or incomplete payment“), 2 Takes abgelehnt. Skript, Schildkröten-Modell (Voronoi-Panzer mit eingedrückten Fugen) und Schildkrötentisch + Kühlschrank fertig. Plan-Vorschlag „Lootbox kürzen, Tier in Not als erstes Bild“ NICHT umgesetzt, weil RETTUNGS-REIHE.md das Lootbox-Intro als Nils’ feste Vorgabe führt → Nils fragen.

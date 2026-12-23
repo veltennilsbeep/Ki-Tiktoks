@@ -1,0 +1,20 @@
+{
+ "stand": "code",
+ "hinweis": "Lauf 1 (23.12.): Folge 6 Schildkröte nur VORGEBAUT – ElevenLabs lehnt jede Stimme ab (Abo past_due, 'failed or incomplete payment'). Kein Video, nichts einplanen.",
+ "videos": [],
+ "vorbau": [
+  {
+   "id": "2026-12-23-tier-doku-schildkroete-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
+   "titel": "Das gerettete Tier ist eine Schildkröte (Rettungs-Reihe Folge 6)",
+   "slot": "10:00",
+   "fuer": "2026-12-24",
+   "stand": "code",
+   "status": "wartet_auf_stimme",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "hinweis_lauf2": "Folge 7 (Hamster) baut auf diesem Stand auf: Schildkrötentisch code/tisch.js (buildTisch in tierheim.js, applyTisch(O, TB_FERTIG, tf) in rettung_page.js), Schildkröte code/turtle.js (makeTurtle/poseTurtle, O.turt, fertig z. B. bask auf SUN oder sleep in CAVE). Kühlschrank FR links daneben. Freie Fläche: Raummitte vorne zwischen Kaninchen-Gehege (x bis −0,18) und Voliere ist eng – Hamster-Gehege eher an die linke Wand zwischen Aquarium und Schlangenhaus prüfen oder auf ein Regal. Timeline/Wortzeiten in rettung_timeline.js sind noch die vom Degu.",
+   "skript": "skripte/2026-12-23-tier-doku-schildkroete-rettung.md"
+  }
+ ]
+}
