@@ -1,265 +1,266 @@
 [
-  {
-    "n": 1,
-    "titel": "Vorstellung (Brösel schickt die Einladung ab)",
-    "option": null,
-    "abstimmung_ende": [
-      "HAARE",
-      "ZIMMER"
-    ],
-    "slot": "2026-12-19 20:00",
-    "metricool_id": 476188083,
-    "status": "eingeplant",
-    "video": "videos/2026-12-19-14tage-lena-folge1.mp4",
-    "musikabstand_db": 12.0,
-    "hinweis": "Nils 19.12.: so schnell wie möglich hochladen -> 20:00"
-  },
-  {
-    "n": 2,
-    "titel": "Haare (waschen, Friseur, föhnen – blond)",
-    "option": "Gewinner Abstimmung 1 – HAARE (Nils 19.12.: Haare zuerst, vor Kommentar-Auswertung)",
-    "abstimmung_ende": [
-      "PICKEL",
-      "ZÄHNE"
-    ],
-    "slot": "2026-12-20 19:30",
-    "metricool_id": 477304210,
-    "status": "eingeplant",
-    "video": "videos/2026-12-20-14tage-lena-folge2.mp4",
-    "musikabstand_db": 12.2
-  },
-  {
-    "n": 3,
-    "titel": "Zimmer (Verlierer Abstimmung 1)",
-    "option": "Verlierer – ZIMMER",
-    "abstimmung_ende": [
-      "PICKEL",
-      "ZÄHNE"
-    ],
-    "slot": "2026-12-21 10:00",
-    "metricool_id": 478013165,
-    "status": "eingeplant",
-    "dauer_s": 64.24,
-    "musikabstand_db": 12.2,
-    "video": "videos/2026-12-21-14tage-lena-folge3.mp4"
-  },
-  {
-    "n": 4,
-    "titel": "Haut/Pickel (Gewinner Abstimmung 2, gewählt ohne Kommentar-Auswertung)",
-    "option": "Gewinner – PICKEL",
-    "abstimmung_ende": [
-      "BRILLE",
-      "MONOBRAUE"
-    ],
-    "slot": "2026-12-21 19:30",
-    "metricool_id": 479039937,
-    "status": "eingeplant",
-    "dauer_s": 63.31,
-    "musikabstand_db": 12.2,
-    "video": "videos/2026-12-21-14tage-lena-folge4.mp4",
-    "hinweis": "Render dauerte bis 18:40 (1 Worker, ~21 s/Bild) – statt 18:00 um 19:30 eingeplant"
-  },
-  {
-    "n": 5,
-    "titel": "Zähne (Verlierer Abstimmung 2) – Intro Lächeln üben, Brösel flüchtet; Zahnärztin, Gasmaske, Zahnseide (Chip von Ostern), Bleaching",
-    "option": "Verlierer – ZÄHNE",
-    "abstimmung_ende": [
-      "BRILLE",
-      "MONOBRAUE"
-    ],
-    "slot": "2026-12-22 10:00",
-    "metricool_id": 478870971,
-    "status": "eingeplant",
-    "dauer_s": 64.73,
-    "lena_stand_nach": "LENA_WEISS = LENA_GLATT + zaehne 0 (weiß, Lücke gefüllt), fliegen 0, stink 0.15 (src/video_f5.js)",
-    "video": "videos/2026-12-22-14tage-lena-folge5.mp4",
-    "musikabstand_db": 15.4
-  },
-  {
-    "n": 6,
-    "titel": "Brille (Gewinner Abstimmung 3) – Intro: sagt dem Kissen gute Nacht statt Brösel; Optiker (Sehtest/Garderobenständer), Kontaktlinsen-Fail (Augenklappe), Probe-Gestelle, neue goldene runde Brille",
-    "option": "Gewinner – BRILLE (Vorlauf, Abstimmung 3 noch nicht gelaufen → Option A)",
-    "abstimmung_ende": [
-      "KLEID",
-      "HEELS"
-    ],
-    "slot": "2026-12-22 18:00",
-    "metricool_id": 478685460,
-    "status": "eingeplant",
-    "dauer_s": 65.2,
-    "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js",
-    "musikabstand_db": 15.1,
-    "video": "videos/2026-12-22-14tage-lena-folge6.mp4"
-  },
-  {
-    "n": 7,
-    "titel": "Monobraue (Verlierer Abstimmung 3) – Intro: will Augenbrauen zupfen, hat nur eine; Kosmetikstudio (Lupe, größere Lupe), Wachs (Raupe gerahmt an der Wand), zupfen + formen; Brösel sucht seine Raupe",
-    "option": "Verlierer – MONOBRAUE",
-    "abstimmung_ende": [
-      "KLEID",
-      "HEELS"
-    ],
-    "slot": "2026-12-23 10:00",
-    "status": "eingeplant",
-    "dauer_s": 70.53,
-    "lena_stand_nach": "LENA_BRAUEN = Stand nach F6 (goldene runde Brille) + monobraue 0, zwei geschwungene Brauen, neue Haare addHaare stil 'offen' (src/video_f7.js)",
-    "metricool_id": 481736217,
-    "musikabstand_db": 15.6,
-    "video": "videos/2026-12-23-14tage-lena-folge7-v2.mp4",
-    "hinweis": "v2 nach Nils (22.12. abends): Wachs nur Mitte, am Ende zwei dünne Brauen; Metricool-Post auf v2 umgestellt 23.12. 05:35"
-  },
-  {
-    "n": 8,
-    "titel": "Kleid (Gewinner Abstimmung 4) – Intro: Ball-Outfit = Hoodie mit Gürtel; Einschulungskleid mit Dino, Boutique Glanzstück (Hoodie XXL), enges Hüpf-Kleid, Tüll passt nicht durch die Tür, dunkelblaues Ballkleid mit Glitzersteinen, Brösel legt sich drauf (Katzenhaare)",
-    "option": "Gewinner – KLEID (Vorlauf, Abstimmung 4 noch nicht gelaufen → Option A)",
-    "abstimmung_ende": [
-      "TANZEN",
-      "SCHLAF"
-    ],
-    "slot": "2026-12-23 18:00",
-    "status": "eingeplant",
-    "dauer_s": 62.53,
-    "lena_stand_nach": "LENA_KLEID = Stand nach F7 + Ballkleid dunkelblau (addKleid art 'ball', src/kleid.js); Alltag weiter Hoodie, stink 0 (src/video_f8.js)",
-    "hinweis": "Lauf B 22.12.: HQ-Render 2x, 1 Worker, 07:14–16:31 (1876 Bilder, ~17 s/Bild); eingeplant 23.12. 18:00",
-    "metricool_id": 480724266,
-    "musikabstand_db": 15.1,
-    "video": "videos/2026-12-23-14tage-lena-folge8.mp4"
-  },
-  {
-    "n": 9,
-    "titel": "High Heels (Verlierer Abstimmung 4) – Intro: zwei Meter in drei Minuten; Turnschuhe mit Loch, stolpert über Brösel; Schuhladen Absatzliebe (rote Heels 10 cm, „Stelzen?“), Gleichgewicht im Flur (Brösel läuft weg), Kreppband-Laufsteg mit Drehung, Brösel macht's nach",
-    "option": "Verlierer – HEELS",
-    "abstimmung_ende": [
-      "TANZEN",
-      "SCHLAF"
-    ],
-    "slot": "2026-12-24 10:00",
-    "status": "rendert",
-    "dauer_s": 63.35,
-    "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
-    "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut; HQ-Render 2x, 1 Worker, Lauf A seit 23.12. 15:00 (Sitzung session_01GKkCBTKoVVZ1GFSgxpS5YU)",
-    "schnell_video": "videos/2026-12-23-14tage-lena-folge9-schnell.mp4"
-  },
-  {
-    "n": 10,
-    "titel": "Tanzen (Gewinner Abstimmung 5, Vorlauf → wie im Restplan)",
-    "option": "Gewinner – TANZEN",
-    "abstimmung_ende": [
-      "MAKE-UP",
-      "NÄGEL"
-    ],
-    "slot": "2026-12-24 18:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12.: Stimme 15:10, HQ-Render 2x, 1 Worker seit 23.12. ~16:05 (Sitzung session_01GKkCBVnAJjCcFoRD3EJoZh), 1823 Bilder",
-    "dauer_s": 60.76,
-    "lena_stand_nach": "LENA_HEELS (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare, rote Heels) + kann Walzer (src/video_f10.js)",
-    "schnell_video": "videos/2026-12-23-14tage-lena-folge10-schnell.mp4"
-  },
-  {
-    "n": 11,
-    "titel": "Selbstbewusstsein: Schlaf + Haltung (Verlierer Abstimmung 5, Vorlauf → wie im Restplan) – Handy-Gefängnis, Kissen + Körbchen (Brösel schläft im Karton), Zettel am Spiegel, Banane → Ballkönigin-Haltung",
-    "option": "Verlierer – SCHLAF",
-    "abstimmung_ende": [
-      "MAKE-UP",
-      "NÄGEL"
-    ],
-    "slot": "2026-12-25 10:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x, 1 Worker, Start ~16:00",
-    "dauer_s": 62.97,
-    "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel",
-    "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4"
-  },
-  {
-    "n": 12,
-    "titel": "Make-up (Gewinner Abstimmung 6, Vorlauf → wie im Restplan) – erst Clown-Fail, dann richtig schön",
-    "option": "Gewinner – MAKE-UP",
-    "slot": "2026-12-25 18:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); Stimme v2 geschnitten 61,09 s (v1 59,35 s → Satz „Das Tuch sieht danach aus wie ein Regenbogen.“ ergänzt); HQ-Render 2x, 1 Worker, seit 23.12. ~15:45 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW)",
-    "dauer_s": 61.09,
-    "abstimmung_ende": [
-      "FRISUR",
-      "PARFUM"
-    ],
-    "schnell_video": "videos/2026-12-23-14tage-lena-folge12-schnell.mp4"
-  },
-  {
-    "n": 13,
-    "titel": "Nägel (Verlierer Abstimmung 6, Vorlauf → wie im Restplan) – Intro: will Nägel zeigen, keine mehr da (beim Zocken abgekaut); selber schneiden (Knack, Brösel flüchtet), selber lackieren pink (halb auf den Fingern), UV-Lampe, Brösel springt drauf (pinke Pfoten), Nagelstudio Glitzerhand: Gelnägel rosé mit Glitzer + Herz, tippt wie ein Specht",
-    "option": "Verlierer – NÄGEL",
-    "slot": "2026-12-26 10:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43): Stimme 15:13, HQ-Render 2x, 1 Worker, seit 23.12. ~17:05 (1961 Bilder); Regler 91 → 94 (F11/F12 laufen parallel, Werte geschätzt)",
-    "abstimmung_ende": [
-      "FRISUR",
-      "PARFUM"
-    ],
-    "dauer_s": 65.37,
-    "musikabstand_db": 12.1,
-    "lena_stand_nach": "LENA_NAEGEL = Stand nach F12 (Make-up 'schoen' + slim, goldene Brille, Brauen neu, offene Haare, Hoodie) + Gelnägel (naegel.js 'gel'), src/video_f13.js",
-    "schnell_video": "videos/2026-12-23-14tage-lena-folge13-schnell.mp4"
-  },
-  {
-    "n": 14,
-    "titel": "Frisur: Kontaktlinsen + Dutt (Gewinner Abstimmung 7, Vorlauf → wie im Restplan) – Haarklammer-Chaos, Optikerin, Dutt, Haarspray (Brösel niest), Walzer-Drehung; Ende: Frage fürs Finale",
-    "option": "Gewinner – FRISUR (Vorlauf, Abstimmung 7 noch nicht gelaufen → Option A)",
-    "abstimmung_ende": [
-      "JA",
-      "NEIN"
-    ],
-    "slot": "2026-12-26 18:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN); HQ-Render 2x, 1 Worker, seit 15:32 (1860 Bilder)",
-    "dauer_s": 62.0,
-    "v2": {
-      "status": "rendert",
-      "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F14 v2' 23.12. 16:30 (Sitzung session_01GKkCBX4qSLiRHcisSDnAub), Ausgabe out/frames14v2, f14v2/, src/video_f14v2.js; Stimme 60,45 s, Mix 12,4 dB; HQ-Render 2x, 1 Worker seit 17:05 (1814 Bilder)",
-      "schnell_video": "videos/2026-12-23-14tage-lena-folge14-v2-schnell.mp4"
-    }
-  },
-  {
-    "n": 15,
-    "titel": "Parfum + Anstecker + Generalprobe (Verlierer Abstimmung 7, Vorlauf → wie im Restplan) – Intro: Raumspray statt Parfum (Frühlingswiese); Parfümerie Duftzauber (Duftstreifen, 12 Proben, Kaffeebohnen, Vanille), weiße Rose für Jonas an Brösel geübt, Generalprobe vor dem Spiegel, Brösel fällt vom Bett; Ende: Frage fürs Finale JA/NEIN",
-    "slot": "2026-12-27 10:00",
-    "status": "rendert",
-    "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x, 1 Worker seit 15:42 (1904 Bilder, Jonas-Bilder 1080–1170 zuletzt nach git pull)",
-    "dauer_s": 63.47,
-    "option": "Verlierer – PARFUM (Vorlauf, Abstimmung 7 noch nicht auswertbar → Restplan)",
-    "abstimmung_ende": [
-      "JA",
-      "NEIN"
-    ],
-    "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose",
-    "v2": {
-      "status": "rendert",
-      "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F15 v2' (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t): Stimme 64,2 s, Mix 12,2 dB, HQ-Render 2x 1 Worker seit 16:55 (1926 Bilder, out/frames15v2)",
-      "dauer_s": 64.21,
-      "schnell_video": "videos/2026-12-23-14tage-lena-folge15-v2-schnell.mp4"
-    }
-  },
-  {
-    "n": 16,
-    "slot": "27.12. 18:00",
-    "status": "rendert",
-    "titel": "Der Abiball (Finale 1) – Ankunft mit Fahrrad, Jonas sagt Wow, Wette hinter der Säule",
-    "abstimmung_ende": [
-      "TANZEN",
-      "GEHEN"
-    ],
-    "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBUSJgkgBCNPAZj8JmV): Stimme 61,36 s, aula.js, HQ-Render 2x, 1 Worker seit ~17:05 (1841 Bilder, ~18,5 s/Bild); Musik Animal Crossing → Plattenkratzer → Cry (Nils 23.12.)",
-    "dauer_s": 61.36,
-    "musikabstand_db": 12.0,
-    "option": "Gewinner – LIMOUSINE (Vorlauf → Plan: Sparschwein reicht nicht → Fahrrad)"
-  },
-  {
-    "n": 17,
-    "titel": "Das Finale (Staffelende) – Gewinner aus F16 (GEHEN, Nils' Plan): Lena weint vor der Aula, Nachricht von Noah, „Und ja.“, Walzer, Jonas lässt sein zweites Glas fallen, Schluss Brösel + Mieze",
-    "option": "Gewinner – GEHEN (Vorlauf, Nils' Plan)",
-    "slot": "2026-12-28 18:00",
-    "status": "rendert",
-    "hinweis": "Lauf 'Lena F17' 23.12. 16:30 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp); Stimme 16:32 (1 Take, 76,3 s roh), Schnitt TEMPO 1,03 statt 1,08 (Text freigegeben, unverändert) → 61,83 s; Szenen fertig (src/video_f17.js, f17_teile.js), 3 Prüfrunden; Musik Cry → Animal Crossing ab „Und ja.“ (Nils 23.12.), Noah größer als Lena (Nils); HQ-Render 2x, 1 Worker seit 23.12. ~18:00 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp), out/frames17",
-    "dauer_s": 61.83,
-    "musikabstand_db": 11.2
+ {
+  "n": 1,
+  "titel": "Vorstellung (Brösel schickt die Einladung ab)",
+  "option": null,
+  "abstimmung_ende": [
+   "HAARE",
+   "ZIMMER"
+  ],
+  "slot": "2026-12-19 20:00",
+  "metricool_id": 476188083,
+  "status": "eingeplant",
+  "video": "videos/2026-12-19-14tage-lena-folge1.mp4",
+  "musikabstand_db": 12.0,
+  "hinweis": "Nils 19.12.: so schnell wie möglich hochladen -> 20:00"
+ },
+ {
+  "n": 2,
+  "titel": "Haare (waschen, Friseur, föhnen – blond)",
+  "option": "Gewinner Abstimmung 1 – HAARE (Nils 19.12.: Haare zuerst, vor Kommentar-Auswertung)",
+  "abstimmung_ende": [
+   "PICKEL",
+   "ZÄHNE"
+  ],
+  "slot": "2026-12-20 19:30",
+  "metricool_id": 477304210,
+  "status": "eingeplant",
+  "video": "videos/2026-12-20-14tage-lena-folge2.mp4",
+  "musikabstand_db": 12.2
+ },
+ {
+  "n": 3,
+  "titel": "Zimmer (Verlierer Abstimmung 1)",
+  "option": "Verlierer – ZIMMER",
+  "abstimmung_ende": [
+   "PICKEL",
+   "ZÄHNE"
+  ],
+  "slot": "2026-12-21 10:00",
+  "metricool_id": 478013165,
+  "status": "eingeplant",
+  "dauer_s": 64.24,
+  "musikabstand_db": 12.2,
+  "video": "videos/2026-12-21-14tage-lena-folge3.mp4"
+ },
+ {
+  "n": 4,
+  "titel": "Haut/Pickel (Gewinner Abstimmung 2, gewählt ohne Kommentar-Auswertung)",
+  "option": "Gewinner – PICKEL",
+  "abstimmung_ende": [
+   "BRILLE",
+   "MONOBRAUE"
+  ],
+  "slot": "2026-12-21 19:30",
+  "metricool_id": 479039937,
+  "status": "eingeplant",
+  "dauer_s": 63.31,
+  "musikabstand_db": 12.2,
+  "video": "videos/2026-12-21-14tage-lena-folge4.mp4",
+  "hinweis": "Render dauerte bis 18:40 (1 Worker, ~21 s/Bild) – statt 18:00 um 19:30 eingeplant"
+ },
+ {
+  "n": 5,
+  "titel": "Zähne (Verlierer Abstimmung 2) – Intro Lächeln üben, Brösel flüchtet; Zahnärztin, Gasmaske, Zahnseide (Chip von Ostern), Bleaching",
+  "option": "Verlierer – ZÄHNE",
+  "abstimmung_ende": [
+   "BRILLE",
+   "MONOBRAUE"
+  ],
+  "slot": "2026-12-22 10:00",
+  "metricool_id": 478870971,
+  "status": "eingeplant",
+  "dauer_s": 64.73,
+  "lena_stand_nach": "LENA_WEISS = LENA_GLATT + zaehne 0 (weiß, Lücke gefüllt), fliegen 0, stink 0.15 (src/video_f5.js)",
+  "video": "videos/2026-12-22-14tage-lena-folge5.mp4",
+  "musikabstand_db": 15.4
+ },
+ {
+  "n": 6,
+  "titel": "Brille (Gewinner Abstimmung 3) – Intro: sagt dem Kissen gute Nacht statt Brösel; Optiker (Sehtest/Garderobenständer), Kontaktlinsen-Fail (Augenklappe), Probe-Gestelle, neue goldene runde Brille",
+  "option": "Gewinner – BRILLE (Vorlauf, Abstimmung 3 noch nicht gelaufen → Option A)",
+  "abstimmung_ende": [
+   "KLEID",
+   "HEELS"
+  ],
+  "slot": "2026-12-22 18:00",
+  "metricool_id": 478685460,
+  "status": "eingeplant",
+  "dauer_s": 65.2,
+  "lena_stand_nach": "LENA_BRILLE = LENA_WEISS + brille 'keine' + goldene runde Brille (glasses('rund', gold) am Kopf), src/video_f6.js",
+  "musikabstand_db": 15.1,
+  "video": "videos/2026-12-22-14tage-lena-folge6.mp4"
+ },
+ {
+  "n": 7,
+  "titel": "Monobraue (Verlierer Abstimmung 3) – Intro: will Augenbrauen zupfen, hat nur eine; Kosmetikstudio (Lupe, größere Lupe), Wachs (Raupe gerahmt an der Wand), zupfen + formen; Brösel sucht seine Raupe",
+  "option": "Verlierer – MONOBRAUE",
+  "abstimmung_ende": [
+   "KLEID",
+   "HEELS"
+  ],
+  "slot": "2026-12-23 10:00",
+  "status": "eingeplant",
+  "dauer_s": 70.53,
+  "lena_stand_nach": "LENA_BRAUEN = Stand nach F6 (goldene runde Brille) + monobraue 0, zwei geschwungene Brauen, neue Haare addHaare stil 'offen' (src/video_f7.js)",
+  "metricool_id": 481736217,
+  "musikabstand_db": 15.6,
+  "video": "videos/2026-12-23-14tage-lena-folge7-v2.mp4",
+  "hinweis": "v2 nach Nils (22.12. abends): Wachs nur Mitte, am Ende zwei dünne Brauen; Metricool-Post auf v2 umgestellt 23.12. 05:35"
+ },
+ {
+  "n": 8,
+  "titel": "Kleid (Gewinner Abstimmung 4) – Intro: Ball-Outfit = Hoodie mit Gürtel; Einschulungskleid mit Dino, Boutique Glanzstück (Hoodie XXL), enges Hüpf-Kleid, Tüll passt nicht durch die Tür, dunkelblaues Ballkleid mit Glitzersteinen, Brösel legt sich drauf (Katzenhaare)",
+  "option": "Gewinner – KLEID (Vorlauf, Abstimmung 4 noch nicht gelaufen → Option A)",
+  "abstimmung_ende": [
+   "TANZEN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-23 18:00",
+  "status": "eingeplant",
+  "dauer_s": 62.53,
+  "lena_stand_nach": "LENA_KLEID = Stand nach F7 + Ballkleid dunkelblau (addKleid art 'ball', src/kleid.js); Alltag weiter Hoodie, stink 0 (src/video_f8.js)",
+  "hinweis": "Lauf B 22.12.: HQ-Render 2x, 1 Worker, 07:14–16:31 (1876 Bilder, ~17 s/Bild); eingeplant 23.12. 18:00",
+  "metricool_id": 480724266,
+  "musikabstand_db": 15.1,
+  "video": "videos/2026-12-23-14tage-lena-folge8.mp4"
+ },
+ {
+  "n": 9,
+  "titel": "High Heels (Verlierer Abstimmung 4) – Intro: zwei Meter in drei Minuten; Turnschuhe mit Loch, stolpert über Brösel; Schuhladen Absatzliebe (rote Heels 10 cm, „Stelzen?“), Gleichgewicht im Flur (Brösel läuft weg), Kreppband-Laufsteg mit Drehung, Brösel macht's nach",
+  "option": "Verlierer – HEELS",
+  "abstimmung_ende": [
+   "TANZEN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-24 10:00",
+  "status": "rendert",
+  "dauer_s": 63.35,
+  "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
+  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut; HQ-Render 2x, 1 Worker, Lauf A seit 23.12. 15:00 (Sitzung session_01GKkCBTKoVVZ1GFSgxpS5YU)",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge9-schnell.mp4"
+ },
+ {
+  "n": 10,
+  "titel": "Tanzen (Gewinner Abstimmung 5, Vorlauf → wie im Restplan)",
+  "option": "Gewinner – TANZEN",
+  "abstimmung_ende": [
+   "MAKE-UP",
+   "NÄGEL"
+  ],
+  "slot": "2026-12-24 18:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12.: Stimme 15:10, HQ-Render 2x, 1 Worker seit 23.12. ~16:05 (Sitzung session_01GKkCBVnAJjCcFoRD3EJoZh), 1823 Bilder",
+  "dauer_s": 60.76,
+  "lena_stand_nach": "LENA_HEELS (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare, rote Heels) + kann Walzer (src/video_f10.js)",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge10-schnell.mp4"
+ },
+ {
+  "n": 11,
+  "titel": "Selbstbewusstsein: Schlaf + Haltung (Verlierer Abstimmung 5, Vorlauf → wie im Restplan) – Handy-Gefängnis, Kissen + Körbchen (Brösel schläft im Karton), Zettel am Spiegel, Banane → Ballkönigin-Haltung",
+  "option": "Verlierer – SCHLAF",
+  "abstimmung_ende": [
+   "MAKE-UP",
+   "NÄGEL"
+  ],
+  "slot": "2026-12-25 10:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x, 1 Worker, Start ~16:00",
+  "dauer_s": 62.97,
+  "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4"
+ },
+ {
+  "n": 12,
+  "titel": "Make-up (Gewinner Abstimmung 6, Vorlauf → wie im Restplan) – erst Clown-Fail, dann richtig schön",
+  "option": "Gewinner – MAKE-UP",
+  "slot": "2026-12-25 18:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); Stimme v2 geschnitten 61,09 s (v1 59,35 s → Satz „Das Tuch sieht danach aus wie ein Regenbogen.“ ergänzt); HQ-Render 2x, 1 Worker, seit 23.12. ~15:45 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW)",
+  "dauer_s": 61.09,
+  "abstimmung_ende": [
+   "FRISUR",
+   "PARFUM"
+  ],
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge12-schnell.mp4"
+ },
+ {
+  "n": 13,
+  "titel": "Nägel (Verlierer Abstimmung 6, Vorlauf → wie im Restplan) – Intro: will Nägel zeigen, keine mehr da (beim Zocken abgekaut); selber schneiden (Knack, Brösel flüchtet), selber lackieren pink (halb auf den Fingern), UV-Lampe, Brösel springt drauf (pinke Pfoten), Nagelstudio Glitzerhand: Gelnägel rosé mit Glitzer + Herz, tippt wie ein Specht",
+  "option": "Verlierer – NÄGEL",
+  "slot": "2026-12-26 10:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43): Stimme 15:13, HQ-Render 2x, 1 Worker, seit 23.12. ~17:05 (1961 Bilder); Regler 91 → 94 (F11/F12 laufen parallel, Werte geschätzt)",
+  "abstimmung_ende": [
+   "FRISUR",
+   "PARFUM"
+  ],
+  "dauer_s": 65.37,
+  "musikabstand_db": 12.1,
+  "lena_stand_nach": "LENA_NAEGEL = Stand nach F12 (Make-up 'schoen' + slim, goldene Brille, Brauen neu, offene Haare, Hoodie) + Gelnägel (naegel.js 'gel'), src/video_f13.js",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge13-schnell.mp4"
+ },
+ {
+  "n": 14,
+  "titel": "Frisur: Kontaktlinsen + Dutt (Gewinner Abstimmung 7, Vorlauf → wie im Restplan) – Haarklammer-Chaos, Optikerin, Dutt, Haarspray (Brösel niest), Walzer-Drehung; Ende: Frage fürs Finale",
+  "option": "Gewinner – FRISUR (Vorlauf, Abstimmung 7 noch nicht gelaufen → Option A)",
+  "abstimmung_ende": [
+   "JA",
+   "NEIN"
+  ],
+  "slot": "2026-12-26 18:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN); HQ-Render 2x, 1 Worker, seit 15:32 (1860 Bilder)",
+  "dauer_s": 62.0,
+  "v2": {
+   "status": "rendert",
+   "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F14 v2' 23.12. 16:30 (Sitzung session_01GKkCBX4qSLiRHcisSDnAub), Ausgabe out/frames14v2, f14v2/, src/video_f14v2.js; Stimme 60,45 s, Mix 12,4 dB; HQ-Render 2x, 1 Worker seit 17:05 (1814 Bilder)",
+   "schnell_video": "videos/2026-12-23-14tage-lena-folge14-v2-schnell.mp4"
   }
+ },
+ {
+  "n": 15,
+  "titel": "Parfum + Anstecker + Generalprobe (Verlierer Abstimmung 7, Vorlauf → wie im Restplan) – Intro: Raumspray statt Parfum (Frühlingswiese); Parfümerie Duftzauber (Duftstreifen, 12 Proben, Kaffeebohnen, Vanille), weiße Rose für Jonas an Brösel geübt, Generalprobe vor dem Spiegel, Brösel fällt vom Bett; Ende: Frage fürs Finale JA/NEIN",
+  "slot": "2026-12-27 10:00",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x, 1 Worker seit 15:42 (1904 Bilder, Jonas-Bilder 1080–1170 zuletzt nach git pull)",
+  "dauer_s": 63.47,
+  "option": "Verlierer – PARFUM (Vorlauf, Abstimmung 7 noch nicht auswertbar → Restplan)",
+  "abstimmung_ende": [
+   "JA",
+   "NEIN"
+  ],
+  "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose",
+  "v2": {
+   "status": "rendert",
+   "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F15 v2' (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t): Stimme 64,2 s, Mix 12,2 dB, HQ-Render 2x 1 Worker seit 16:55 (1926 Bilder, out/frames15v2)",
+   "dauer_s": 64.21,
+   "schnell_video": "videos/2026-12-23-14tage-lena-folge15-v2-schnell.mp4"
+  }
+ },
+ {
+  "n": 16,
+  "slot": "27.12. 18:00",
+  "status": "rendert",
+  "titel": "Der Abiball (Finale 1) – Ankunft mit Fahrrad, Jonas sagt Wow, Wette hinter der Säule",
+  "abstimmung_ende": [
+   "TANZEN",
+   "GEHEN"
+  ],
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBUSJgkgBCNPAZj8JmV): Stimme 61,36 s, aula.js, HQ-Render 2x, 1 Worker seit ~17:05 (1841 Bilder, ~18,5 s/Bild); Musik Animal Crossing → Plattenkratzer → Cry (Nils 23.12.)",
+  "dauer_s": 61.36,
+  "musikabstand_db": 12.0,
+  "option": "Gewinner – LIMOUSINE (Vorlauf → Plan: Sparschwein reicht nicht → Fahrrad)",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge16-schnell.mp4"
+ },
+ {
+  "n": 17,
+  "titel": "Das Finale (Staffelende) – Gewinner aus F16 (GEHEN, Nils' Plan): Lena weint vor der Aula, Nachricht von Noah, „Und ja.“, Walzer, Jonas lässt sein zweites Glas fallen, Schluss Brösel + Mieze",
+  "option": "Gewinner – GEHEN (Vorlauf, Nils' Plan)",
+  "slot": "2026-12-28 18:00",
+  "status": "rendert",
+  "hinweis": "Lauf 'Lena F17' 23.12. 16:30 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp); Stimme 16:32 (1 Take, 76,3 s roh), Schnitt TEMPO 1,03 statt 1,08 (Text freigegeben, unverändert) → 61,83 s; Szenen fertig (src/video_f17.js, f17_teile.js), 3 Prüfrunden; Musik Cry → Animal Crossing ab „Und ja.“ (Nils 23.12.), Noah größer als Lena (Nils); HQ-Render 2x, 1 Worker seit 23.12. ~18:00 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp), out/frames17",
+  "dauer_s": 61.83,
+  "musikabstand_db": 11.2
+ }
 ]
