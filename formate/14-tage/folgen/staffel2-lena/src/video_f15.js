@@ -99,7 +99,7 @@ function holdUp(d, o, p = [0, -0.07, 0.04], r = [0, 0, 0], arm = [-1.7, 0, 0.45]
 function holdPose(d, arm = [-1.3, 0, 0.35], elb = -1.2, hand = 0) { d.userData.arms[hand].rotation.set(arm[0], arm[1], hand ? -arm[2] : arm[2]); d.userData.elbows[hand].rotation.set(elb, 0, 0); d.updateMatrixWorld(true); }
 function freeAt(o, d, hand = 0, up = 0.03, fwd = 0.03, ry = 0) { d.updateMatrixWorld(true); const hp = wpos(d.userData.hands[hand], [0, -0.05, 0]); const a = d.rotation.y; E.scene.add(o); o.visible = true; o.position.copy(hp).add(V(Math.sin(a) * fwd, up, Math.cos(a) * fwd)); o.rotation.set(0, a + ry, 0); o.updateMatrixWorld(true); return o; }
 // Sprühen an den Hals: rechte Hand mit Dose/Flakon neben dem Hals
-const sprayArm = (d, o, sq = 0) => holdUp(d, o, [0, -0.1, 0.03], [0.2, 0, 0], [-2.2, 0.35, 0.55], -1.75 + 0.05 * sq);
+const sprayArm = (d, o, sq = 0) => { holdPose(d, [-2.2, 0.35, 0.55], -1.75 + 0.05 * sq); return freeAt(o, d, 0, -0.04, 0.05, -0.6); };   // Dose frei an der Faust, Sprühkopf Richtung Hals
 // Sprühnebel: kleine weiße Kugeln vom Sprühkopf Richtung Hals
 const mistM = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.45, depthWrite: false });
 const mist = prop((() => { const g = new THREE.Group(); for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.012 + (i % 5) * 0.004, 8, 6), mistM); m.userData.o = [Math.cos(i * 2.4), Math.sin(i * 1.7), i / 26]; g.add(m); } return g; })());
@@ -194,7 +194,7 @@ SH[12] = [(k, t) => { hideAll(); place(leH, [ZX - 0.2 + 0.7 * k, 0.12, 3.7], Mat
   draw: x => HUD.arrowLabel(x, s, 'DUFTZAUBER 🌸', proj(AT(0.0, 3.2, 2.5)), [540, 470], since(t, S(12) - 0.05, 0.25)) }; }];
 // Arm mit Duftstreifen am linken Unterarm (elbows[1]), Arm vor dem Körper angewinkelt
 function stripArm(d, n = 12) { const U = d.userData; U.arms[1].rotation.set(-1.0, 0, -0.35); U.elbows[1].rotation.set(-1.2, 0.4, 0); U.elbows[1].add(stripsArm); stripsArm.visible = true; stripsArm.position.set(0, -0.06, 0); stripsArm.rotation.set(0, -0.3, 0); stripsArm.children.forEach((c, i) => { c.visible = i < n; }); d.updateMatrixWorld(true); }
-SH[13] = [(k, t) => { hideAll(); const d = place(leH, [ZX + 0.2, 0, 0.4], 0.35, {}, 'grin', t); holdUp(d, probe, [0, -0.08, 0.05], [0, 0, 0], [-1.45, 0, 0.3], -1.0); holdUp(d, stripHand, [0, -0.1, 0.04], [0, 0, 0.2], [-1.2, 0, 0.35], -1.0, 1); const n = probe.localToWorld(V(0, 0.12, 0)), sp = stripHand.localToWorld(V(0, 0.03, 0)); showMist(n, sp, t, 0.9);
+SH[13] = [(k, t) => { hideAll(); const d = place(leH, [ZX + 0.2, 0, 0.4], 0.35, {}, 'grin', t); holdPose(d, [-1.45, 0, 0.3], -1.0); freeAt(probe, d, 0, 0.0, 0.04, 0); holdUp(d, stripHand, [0, -0.1, 0.04], [0, 0, 0.2], [-1.2, 0, 0.35], -1.0, 1); const n = probe.localToWorld(V(0, 0.12, 0)), sp = stripHand.localToWorld(V(0, 0.03, 0)); showMist(n, sp, t, 0.9);
     verAt([-0.5, 0, 0.3], 0.9, 'smug', t);
     return { c: camP([-0.1, 1.45, 2.3], [-0.06, 1.43, 2.15], [-0.12, 1.2, 0.35], [-0.1, 1.2, 0.35], k, 58, 4), mode: LADEN, draw: x => HUD.arrowLabel(x, s, 'PROBE 1 🌸', proj(sp), [300, 470], since(t, Wt('proben') - 0.1, 0.25)) }; },
   (k, t) => { hideAll(); const d = place(leH, LS, -0.4, {}, 'shock', t); stripArm(d, Math.min(12, 3 + Math.floor(k * 12))); const a = wpos(d.userData.elbows[1], [0, -0.15, 0.04]);
