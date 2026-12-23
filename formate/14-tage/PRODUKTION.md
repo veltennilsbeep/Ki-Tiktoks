@@ -4,6 +4,9 @@ Gilt ab 21.12.2026 (Nils, 20.12. abends). Läufe „Studio 2f-A“ (~05:37) und 
 Regeln der Staffel: `folgen/staffel2-lena/README.md` (hat Vorrang, dort stehen alle Vorgaben von Nils). Staffel 1 (Daniel) ist abgeschlossen.
 Kanal ron.films, Metricool-Brand 8268711, TikTok + YouTube. **Jeden Tag 2 Folgen: 10:00 und 18:00.**
 
+## Ausnahme 23.12. (Nils): F9–F15 in eigenen Chats
+- F9 (24.12. 10:00), F10 (24.12. 18:00), F11 (25.12. 10:00), F12 (25.12. 18:00), F13 (26.12. 10:00), F14 (26.12. 18:00), F15 (27.12. 10:00) werden am 23.12. parallel in eigenen Läufen „Lena F<n>“ gebaut und eingeplant. **Die täglichen Läufe 2f-A/2f-B bauen nichts, solange eine dieser Folgen in folgen.json fehlt, „in arbeit“ ist oder ihr Slot belegt ist** – dann nur prüfen, ob die Folge für morgen eingeplant ist, und Nils per PushNotification Bescheid geben, falls nicht. F16 (Finale) nur nach Nils' Okay.
+
 ## Takt (einen Tag Vorlauf)
 - Am Tag D bauen die Läufe die beiden Folgen für **D+1**: **Lauf A → D+1 10:00**, **Lauf B → D+1 18:00** (Folge n+1, baut auf Lenas Stand nach Folge n auf).
 - Folge-Liste, Slots, Status: `folgen/staffel2-lena/plan/folgen.json`. Nächste Folge = höchste Nummer + 1. Ist der Ziel-Slot in Metricool (getScheduledPosts) oder in folgen.json schon belegt → nichts bauen, kurz loggen, Ende.
