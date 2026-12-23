@@ -89,6 +89,10 @@ function mkLena(o = {}) { const st = { ...LENA_GLOW, ...(o.st || {}), schuhe: 'b
   addHaare(d, { stil: o.stil || 'dutt', farbe: o.haar ?? 0xd6a24a }); browsOf(d, 'neu'); cleanUp(d); addMakeup(d); d.userData.makeupSet('schoen'); d.userData.slim(true); if (!o.gast) { addNails(d, 'gel'); contactShine(d); }
   addKleid(d, { art: 'ball', ...(o.farbe ? { farbe: o.farbe } : {}) }); noCuffs(d); if (!o.gast) addHeels(d); return d; }
 const leB = mkLena(); const LIFT = leB.userData.heelLift || 0;
+// Beim Radfahren: Beine (Hosen-Material unter dem Kleid) im Kleid-Stoff zeigen – das Kleid fällt über die Knie
+const legSwap = []; { const dm = leB.userData.rock?.children.find(c => c.isMesh)?.material; leB.userData.legs.forEach(l => l.traverse(o => { if (o.isMesh && o.material?.map && dm) legSwap.push([o, o.material, dm]); })); }
+const legsInDress = (on) => legSwap.forEach(([o, a, b]) => { o.material = on ? b : a; });
+onHide.push(() => legsInDress(false));
 const ball = (p, ry, ps, face, t) => place(leB, [p[0], LIFT + (p[1] || 0), p[2]], ry, ps, face, t);
 
 // ---------- Aula + Figuren ----------
@@ -130,7 +134,7 @@ const bike = prop((() => { const b = fahrrad(); const U = b.userData; U.SATTEL =
 function ride(p, h, t, o = {}) { E.scene.add(bike); bike.visible = true; bike.position.copy(p); bike.rotation.set(0, h, o.roll ?? 0); bike.userData.roll(o.dist ?? t * 4); bike.updateMatrixWorld(true);
   const sp = bike.localToWorld(bike.userData.SATTEL.clone()); const ry = h + Math.PI / 2;
   const d = place(leB, [sp.x - Math.sin(ry) * 0.06, p.y, sp.z - Math.cos(ry) * 0.06], ry, { sit: true, seatH: sp.y - p.y - 0.02 }, o.face || 'grin', t); const U = d.userData;
-  U.arms.forEach((a, i) => { a.rotation.set(-0.55, 0, (i ? -1 : 1) * 0.1); U.elbows[i].rotation.set(-1.0, 0, 0); });
+  legsInDress(true); U.arms.forEach((a, i) => { a.rotation.set(-0.62, 0, (i ? -1 : 1) * 0.12); U.elbows[i].rotation.set(-0.5, 0, 0); });
   const ped = (o.dist ?? t * 4) * 1.6; U.legs?.forEach((l, i) => { l.rotation.x = -1.2 + 0.35 * Math.sin(ped + i * Math.PI); }); U.knees?.forEach((kn, i) => { kn.rotation.x = 1.1 + 0.3 * Math.sin(ped + i * Math.PI + 1.2); });
   d.rotation.z = o.roll ?? 0; d.updateMatrixWorld(true);
   if (o.cat !== false) { const kp = bike.localToWorld(bike.userData.KORB.clone()); cat.visible = true; cat.scale.setScalar(0.85); cat.position.copy(kp).add(V(0, 0.0, 0)); cat.rotation.set(0, ry, 0); cat.userData.pose('sit', t); for (const kk of ['eye1', 'eye-1']) cat.userData[kk] && cat.userData[kk].scale.setScalar(o.catEyes ?? 1); cat.updateMatrixWorld(true); }
