@@ -1,17 +1,43 @@
 // Staffel 2 Lena – Ausstattung für F9–F15: High Heels an den Füßen, Make-up (Clown-Fail / richtig mit Kontur), Kontaktlinsen-Glanz.
 // Kopf-Koordinaten wie daniel.js: Schädel um (0, 0,16, 0), Augen bei (±0,056 | 0,185 | 0,128 + Augapfel), Mund-Gruppe bei z ≈ 0,15.
 import * as THREE from 'three';
-import { heelShoe } from './laeden.js';
 import { SK } from './lena_look.js';
 const V = (...a) => new THREE.Vector3(...a);
 
-// High Heels: Figur mit schuhe 'barfuss' anlegen. Fuß wird gestreckt (Zehen nach unten, U.heelTilt), der Schuh bleibt aufrecht und sitzt unter dem Fuß.
-// Lena steht dann um U.heelLift höher → place(d, [x, U.heelLift, z], …). Die Neigung wird nach jedem place()/update() neu gesetzt.
-export function addHeels(d, col = 0xc81e2a) { const U = d.userData; U.heels = []; const TILT = 0.45; U.heelTilt = TILT;
-  const c = Math.cos(-TILT), s2 = Math.sin(-TILT); const off = [0, -0.15, 0.05]; const py = off[1] * c - off[2] * s2, pz = off[1] * s2 + off[2] * c;   // Ankle→Schuh (welt-aufrecht) in Fuß-Koordinaten
-  U.feet.forEach(f => { const sh = heelShoe(col); sh.position.set(0, py, pz); sh.rotation.x = -TILT; f.add(sh); U.heels.push(sh); });
-  const up = U.update; U.update = (t) => { up(t); U.feet.forEach(f => { f.rotation.x = U.heelTilt; }); };
-  U.heelLift = 0.1; return d; }
+// High Heels (v3, 23.12.): Figur mit schuhe 'barfuss' anlegen. Der barfuß-Fuß wird ausgeblendet und durch einen eigenen Fuß im Pumps ersetzt
+// (Ferse hoch, Ballen + Zehen am Boden, Spann frei, Zehenkappe, Fersenkappe, Stiletto). Lena steht um U.heelLift höher → place(d, [x, U.heelLift, z], …).
+const LIFT = 0.085;
+function taper(pts, r0, rf, mat, seg = 32, rad = 12) { const cur = new THREE.CatmullRomCurve3(pts); const g = new THREE.TubeGeometry(cur, seg, r0, rad, false); const pa = g.attributes.position;
+  for (let i = 0; i < pa.count; i++) { const u = Math.floor(i / (rad + 1)) / seg; const c = cur.getPoint(u); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); v.sub(c).multiplyScalar(rf(u)).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
+  g.computeVertexNormals(); const m = new THREE.Mesh(g, mat); m.castShadow = true; return m; }
+export function pumpFoot(skin, col = 0xc81e2a, o = {}) { const g = new THREE.Group(); const red = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.22, clearcoat: 0.9, clearcoatRoughness: 0.15, side: THREE.DoubleSide });
+  const blk = new THREE.MeshStandardMaterial({ color: 0x161214, roughness: 0.45 }); const G0 = -0.047 - LIFT;
+  // Fuß (Haut): von der Ferse schräg runter zum Ballen, Zehen flach
+  if (!o.leer) {
+  const fp = [V(0, 0.01, -0.035), V(0, -0.03, -0.05), V(0, -0.052, 0.0), V(0, -0.078, 0.05), V(0, -0.098, 0.1), V(0, -0.104, 0.15)];
+  const foot = taper(fp, 0.03, u => (u < 0.15 ? 1.0 : 1 - 0.28 * (u - 0.15)), skin); foot.scale.x = 1.45; g.add(foot);
+  const heelBall = new THREE.Mesh(new THREE.SphereGeometry(0.03, 16, 12), skin); heelBall.position.set(0, -0.03, -0.052); heelBall.scale.set(1.45, 1, 1); g.add(heelBall);
+  const toeEnd = new THREE.Mesh(new THREE.SphereGeometry(0.022, 16, 12), skin); toeEnd.position.set(0, -0.104, 0.15); toeEnd.scale.set(1.45, 1, 1); g.add(toeEnd); }
+  // Sohle: schräger Teil (Ferse → Ballen) + flacher Teil (Ballen → Spitze)
+  const A = V(0, -0.058, -0.085), B = V(0, G0 + 0.004, 0.085), C = V(0, G0 + 0.004, 0.19);
+  const seg = (p, q, w, h, mat) => { const d = q.clone().sub(p); const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d.length()), mat); m.position.copy(p).add(q).multiplyScalar(0.5); m.rotation.x = -Math.atan2(d.y, d.z); m.castShadow = true; return m; };
+  g.add(seg(A, B, 0.07, 0.008, blk)); g.add(seg(B, C, 0.078, 0.008, blk));
+  const tipS = new THREE.Mesh(new THREE.CylinderGeometry(0.039, 0.039, 0.008, 20, 1, false, -Math.PI / 2, Math.PI), blk); tipS.position.set(0, G0 + 0.004, 0.19); tipS.scale.z = 0.6; g.add(tipS);
+  // Zehenkappe (glänzend rot, spitz zulaufend), Oberkante als Rand über dem Spann
+  const cap = new THREE.Mesh(new THREE.SphereGeometry(0.05, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), red); cap.scale.set(0.86, 0.82, 1.75); cap.position.set(0, G0 + 0.008, 0.122); cap.rotation.x = -0.1; g.add(cap);
+  // Fersenkappe um die Ferse + seitliche Flanken bis zur Zehenkappe
+  const back = new THREE.Mesh(new THREE.CylinderGeometry(0.046, 0.044, 0.045, 24, 1, true, -Math.PI * 0.72, Math.PI * 1.44), red); back.rotation.y = Math.PI; back.position.set(0, -0.048, -0.05); back.scale.set(1.0, 1, 0.9); g.add(back);
+  for (const sx of [-1, 1]) { const fl = seg(V(sx * 0.044, -0.055, -0.04), V(sx * 0.044, G0 + 0.03, 0.09), 0.004, 0.03, red); g.add(fl); }
+  // Stiletto unter der Ferse
+  const hh = -0.062 - G0; const heel = new THREE.Mesh(new THREE.CylinderGeometry(0.009, 0.0045, hh, 12), red); heel.position.set(0, G0 + hh / 2, -0.078); heel.rotation.x = 0.06; g.add(heel);
+  const tip = new THREE.Mesh(new THREE.CylinderGeometry(0.0055, 0.0055, 0.006, 10), blk); tip.position.set(0, G0 + 0.003, -0.08); g.add(tip);
+  g.traverse(m => { if (m.isMesh) m.castShadow = true; }); return g; }
+// Einzelner Schuh (Regal/Podest): Boden bei y 0, Spitze nach +z
+export function pumpShoe(col = 0xc81e2a) { const w = new THREE.Group(); const p = pumpFoot(null, col, { leer: true }); p.position.y = 0.047 + LIFT; w.add(p); return w; }
+export function addHeels(d, col = 0xc81e2a) { const U = d.userData; U.heels = []; U.heelTilt = 0;
+  const skin = (() => { let m = null; U.feet[0].traverse(o => { if (!m && o.isMesh) m = o.material; }); return m; })();
+  U.feet.forEach(f => { f.children.forEach(c => { if (!c.isGroup || !U.feet.includes(c)) c.visible = false; }); const sh = pumpFoot(skin, col); f.add(sh); U.heels.push(sh); });
+  U.heelLift = LIFT; return d; }
 
 // Make-up. stil: 'clown' (zu viel Rouge, blauer Lidschatten bis zu den Brauen, Lippenstift über den Rand) | 'schoen' (Kontur, Highlight, Wimperntusche, Lippenstift) | null (aus)
 export function addMakeup(d) { const U = d.userData, H = U.head; const G = new THREE.Group(); H.add(G); U.makeup = G;

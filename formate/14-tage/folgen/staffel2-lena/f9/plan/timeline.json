@@ -1,0 +1,1231 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.87,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.215
+},
+{
+"w": "ist",
+"start": 0.235,
+"end": 0.45
+},
+{
+"w": "Lena.",
+"start": 0.47,
+"end": 0.87
+}
+]
+},
+{
+"text": "Sie läuft gerade zum ersten Mal in High Heels.",
+"start": 1.01,
+"end": 3.66,
+"words": [
+{
+"w": "Sie",
+"start": 1.01,
+"end": 1.225
+},
+{
+"w": "läuft",
+"start": 1.245,
+"end": 1.46
+},
+{
+"w": "gerade",
+"start": 1.48,
+"end": 2.065
+},
+{
+"w": "zum",
+"start": 2.085,
+"end": 2.3
+},
+{
+"w": "ersten",
+"start": 2.32,
+"end": 2.72
+},
+{
+"w": "Mal",
+"start": 2.74,
+"end": 2.955
+},
+{
+"w": "in",
+"start": 2.975,
+"end": 3.19
+},
+{
+"w": "High",
+"start": 3.21,
+"end": 3.425
+},
+{
+"w": "Heels.",
+"start": 3.445,
+"end": 3.66
+}
+]
+},
+{
+"text": "Für zwei Meter hat sie drei Minuten gebraucht.",
+"start": 3.8,
+"end": 6.4,
+"words": [
+{
+"w": "Für",
+"start": 3.8,
+"end": 4.015
+},
+{
+"w": "zwei",
+"start": 4.035,
+"end": 4.25
+},
+{
+"w": "Meter",
+"start": 4.27,
+"end": 4.67
+},
+{
+"w": "hat",
+"start": 4.69,
+"end": 4.905
+},
+{
+"w": "sie",
+"start": 4.925,
+"end": 5.14
+},
+{
+"w": "drei",
+"start": 5.16,
+"end": 5.375
+},
+{
+"w": "Minuten",
+"start": 5.395,
+"end": 5.98
+},
+{
+"w": "gebraucht.",
+"start": 6.0,
+"end": 6.4
+}
+]
+},
+{
+"text": "Und das war Lena vor acht Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 6.54,
+"end": 13.255,
+"words": [
+{
+"w": "Und",
+"start": 6.54,
+"end": 6.755
+},
+{
+"w": "das",
+"start": 6.775,
+"end": 6.99
+},
+{
+"w": "war",
+"start": 7.01,
+"end": 7.225
+},
+{
+"w": "Lena",
+"start": 7.245,
+"end": 7.645
+},
+{
+"w": "vor",
+"start": 7.665,
+"end": 7.88
+},
+{
+"w": "acht",
+"start": 7.9,
+"end": 8.115
+},
+{
+"w": "Tagen,",
+"start": 8.135,
+"end": 8.535
+},
+{
+"w": "als",
+"start": 8.605,
+"end": 8.82
+},
+{
+"w": "ihr",
+"start": 8.84,
+"end": 9.055
+},
+{
+"w": "Kater",
+"start": 9.075,
+"end": 9.475
+},
+{
+"w": "aus",
+"start": 9.495,
+"end": 9.71
+},
+{
+"w": "Versehen",
+"start": 9.73,
+"end": 10.315
+},
+{
+"w": "ihren",
+"start": 10.335,
+"end": 10.735
+},
+{
+"w": "Schwarm",
+"start": 10.755,
+"end": 10.97
+},
+{
+"w": "Jonas",
+"start": 10.99,
+"end": 11.39
+},
+{
+"w": "zum",
+"start": 11.41,
+"end": 11.625
+},
+{
+"w": "Abiball",
+"start": 11.645,
+"end": 12.23
+},
+{
+"w": "eingeladen",
+"start": 12.25,
+"end": 13.02
+},
+{
+"w": "hat.",
+"start": 13.04,
+"end": 13.255
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 13.395,
+"end": 14.03,
+"words": [
+{
+"w": "Das",
+"start": 13.395,
+"end": 13.61
+},
+{
+"w": "Problem:",
+"start": 13.63,
+"end": 14.03
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in sechs Tagen.",
+"start": 14.17,
+"end": 19.02,
+"words": [
+{
+"w": "Jonas",
+"start": 14.17,
+"end": 14.57
+},
+{
+"w": "hat",
+"start": 14.59,
+"end": 14.805
+},
+{
+"w": "sie",
+"start": 14.825,
+"end": 15.04
+},
+{
+"w": "noch",
+"start": 15.06,
+"end": 15.275
+},
+{
+"w": "nie",
+"start": 15.295,
+"end": 15.51
+},
+{
+"w": "ohne",
+"start": 15.53,
+"end": 15.93
+},
+{
+"w": "Kapuze",
+"start": 15.95,
+"end": 16.535
+},
+{
+"w": "gesehen,",
+"start": 16.555,
+"end": 17.14
+},
+{
+"w": "und",
+"start": 17.21,
+"end": 17.425
+},
+{
+"w": "der",
+"start": 17.445,
+"end": 17.66
+},
+{
+"w": "Ball",
+"start": 17.68,
+"end": 17.895
+},
+{
+"w": "ist",
+"start": 17.915,
+"end": 18.13
+},
+{
+"w": "in",
+"start": 18.15,
+"end": 18.365
+},
+{
+"w": "sechs",
+"start": 18.385,
+"end": 18.6
+},
+{
+"w": "Tagen.",
+"start": 18.62,
+"end": 19.02
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 19.16,
+"end": 21.205,
+"words": [
+{
+"w": "Und",
+"start": 19.16,
+"end": 19.375
+},
+{
+"w": "jetzt",
+"start": 19.395,
+"end": 19.61
+},
+{
+"w": "das,",
+"start": 19.63,
+"end": 19.845
+},
+{
+"w": "was",
+"start": 19.915,
+"end": 20.13
+},
+{
+"w": "knapp",
+"start": 20.15,
+"end": 20.365
+},
+{
+"w": "verloren",
+"start": 20.385,
+"end": 20.97
+},
+{
+"w": "hat:",
+"start": 20.99,
+"end": 21.205
+}
+]
+},
+{
+"text": "High Heels.",
+"start": 21.345,
+"end": 21.795,
+"words": [
+{
+"w": "High",
+"start": 21.345,
+"end": 21.56
+},
+{
+"w": "Heels.",
+"start": 21.58,
+"end": 21.795
+}
+]
+},
+{
+"text": "Lena besitzt genau ein Paar Schuhe.",
+"start": 21.935,
+"end": 24.065,
+"words": [
+{
+"w": "Lena",
+"start": 21.935,
+"end": 22.335
+},
+{
+"w": "besitzt",
+"start": 22.355,
+"end": 22.755
+},
+{
+"w": "genau",
+"start": 22.775,
+"end": 23.175
+},
+{
+"w": "ein",
+"start": 23.195,
+"end": 23.41
+},
+{
+"w": "Paar",
+"start": 23.43,
+"end": 23.645
+},
+{
+"w": "Schuhe.",
+"start": 23.665,
+"end": 24.065
+}
+]
+},
+{
+"text": "Turnschuhe mit Loch.",
+"start": 24.205,
+"end": 25.26,
+"words": [
+{
+"w": "Turnschuhe",
+"start": 24.205,
+"end": 24.79
+},
+{
+"w": "mit",
+"start": 24.81,
+"end": 25.025
+},
+{
+"w": "Loch.",
+"start": 25.045,
+"end": 25.26
+}
+]
+},
+{
+"text": "Und selbst darin stolpert sie über Brösel.",
+"start": 25.4,
+"end": 27.765,
+"words": [
+{
+"w": "Und",
+"start": 25.4,
+"end": 25.615
+},
+{
+"w": "selbst",
+"start": 25.635,
+"end": 25.85
+},
+{
+"w": "darin",
+"start": 25.87,
+"end": 26.27
+},
+{
+"w": "stolpert",
+"start": 26.29,
+"end": 26.69
+},
+{
+"w": "sie",
+"start": 26.71,
+"end": 26.925
+},
+{
+"w": "über",
+"start": 26.945,
+"end": 27.345
+},
+{
+"w": "Brösel.",
+"start": 27.365,
+"end": 27.765
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 27.905,
+"end": 29.33,
+"words": [
+{
+"w": "Verbesserung",
+"start": 27.905,
+"end": 28.675
+},
+{
+"w": "Nummer",
+"start": 28.695,
+"end": 29.095
+},
+{
+"w": "eins:",
+"start": 29.115,
+"end": 29.33
+}
+]
+},
+{
+"text": "Schuhe kaufen.",
+"start": 29.47,
+"end": 30.29,
+"words": [
+{
+"w": "Schuhe",
+"start": 29.47,
+"end": 29.87
+},
+{
+"w": "kaufen.",
+"start": 29.89,
+"end": 30.29
+}
+]
+},
+{
+"text": "Im Schuhladen findet sie rote Heels, zehn Zentimeter hoch.",
+"start": 30.43,
+"end": 33.87,
+"words": [
+{
+"w": "Im",
+"start": 30.43,
+"end": 30.645
+},
+{
+"w": "Schuhladen",
+"start": 30.665,
+"end": 31.25
+},
+{
+"w": "findet",
+"start": 31.27,
+"end": 31.67
+},
+{
+"w": "sie",
+"start": 31.69,
+"end": 31.905
+},
+{
+"w": "rote",
+"start": 31.925,
+"end": 32.325
+},
+{
+"w": "Heels,",
+"start": 32.345,
+"end": 32.56
+},
+{
+"w": "zehn",
+"start": 32.63,
+"end": 32.845
+},
+{
+"w": "Zentimeter",
+"start": 32.865,
+"end": 33.635
+},
+{
+"w": "hoch.",
+"start": 33.655,
+"end": 33.87
+}
+]
+},
+{
+"text": "Die Verkäuferin fragt, ob sie schon mal auf Stelzen gelaufen ist.",
+"start": 34.01,
+"end": 37.735,
+"words": [
+{
+"w": "Die",
+"start": 34.01,
+"end": 34.225
+},
+{
+"w": "Verkäuferin",
+"start": 34.245,
+"end": 35.015
+},
+{
+"w": "fragt,",
+"start": 35.035,
+"end": 35.25
+},
+{
+"w": "ob",
+"start": 35.32,
+"end": 35.535
+},
+{
+"w": "sie",
+"start": 35.555,
+"end": 35.77
+},
+{
+"w": "schon",
+"start": 35.79,
+"end": 36.005
+},
+{
+"w": "mal",
+"start": 36.025,
+"end": 36.24
+},
+{
+"w": "auf",
+"start": 36.26,
+"end": 36.475
+},
+{
+"w": "Stelzen",
+"start": 36.495,
+"end": 36.895
+},
+{
+"w": "gelaufen",
+"start": 36.915,
+"end": 37.5
+},
+{
+"w": "ist.",
+"start": 37.52,
+"end": 37.735
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 37.875,
+"end": 39.3,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.875,
+"end": 38.645
+},
+{
+"w": "Nummer",
+"start": 38.665,
+"end": 39.065
+},
+{
+"w": "zwei:",
+"start": 39.085,
+"end": 39.3
+}
+]
+},
+{
+"text": "Gleichgewicht.",
+"start": 39.44,
+"end": 40.025,
+"words": [
+{
+"w": "Gleichgewicht.",
+"start": 39.44,
+"end": 40.025
+}
+]
+},
+{
+"text": "Lena übt im Flur und hält sich an allem fest, was nicht wegläuft.",
+"start": 40.165,
+"end": 43.805,
+"words": [
+{
+"w": "Lena",
+"start": 40.165,
+"end": 40.565
+},
+{
+"w": "übt",
+"start": 40.585,
+"end": 40.8
+},
+{
+"w": "im",
+"start": 40.82,
+"end": 41.035
+},
+{
+"w": "Flur",
+"start": 41.055,
+"end": 41.27
+},
+{
+"w": "und",
+"start": 41.29,
+"end": 41.505
+},
+{
+"w": "hält",
+"start": 41.525,
+"end": 41.74
+},
+{
+"w": "sich",
+"start": 41.76,
+"end": 41.975
+},
+{
+"w": "an",
+"start": 41.995,
+"end": 42.21
+},
+{
+"w": "allem",
+"start": 42.23,
+"end": 42.63
+},
+{
+"w": "fest,",
+"start": 42.65,
+"end": 42.865
+},
+{
+"w": "was",
+"start": 42.935,
+"end": 43.15
+},
+{
+"w": "nicht",
+"start": 43.17,
+"end": 43.385
+},
+{
+"w": "wegläuft.",
+"start": 43.405,
+"end": 43.805
+}
+]
+},
+{
+"text": "Leider läuft Brösel weg.",
+"start": 43.945,
+"end": 45.235,
+"words": [
+{
+"w": "Leider",
+"start": 43.945,
+"end": 44.345
+},
+{
+"w": "läuft",
+"start": 44.365,
+"end": 44.58
+},
+{
+"w": "Brösel",
+"start": 44.6,
+"end": 45.0
+},
+{
+"w": "weg.",
+"start": 45.02,
+"end": 45.235
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 45.375,
+"end": 46.8,
+"words": [
+{
+"w": "Verbesserung",
+"start": 45.375,
+"end": 46.145
+},
+{
+"w": "Nummer",
+"start": 46.165,
+"end": 46.565
+},
+{
+"w": "drei:",
+"start": 46.585,
+"end": 46.8
+}
+]
+},
+{
+"text": "der Laufsteg.",
+"start": 46.94,
+"end": 47.575,
+"words": [
+{
+"w": "der",
+"start": 46.94,
+"end": 47.155
+},
+{
+"w": "Laufsteg.",
+"start": 47.175,
+"end": 47.575
+}
+]
+},
+{
+"text": "Sie klebt Kreppband auf den Boden und läuft die Linie entlang.",
+"start": 47.715,
+"end": 51.02,
+"words": [
+{
+"w": "Sie",
+"start": 47.715,
+"end": 47.93
+},
+{
+"w": "klebt",
+"start": 47.95,
+"end": 48.165
+},
+{
+"w": "Kreppband",
+"start": 48.185,
+"end": 48.585
+},
+{
+"w": "auf",
+"start": 48.605,
+"end": 48.82
+},
+{
+"w": "den",
+"start": 48.84,
+"end": 49.055
+},
+{
+"w": "Boden",
+"start": 49.075,
+"end": 49.475
+},
+{
+"w": "und",
+"start": 49.495,
+"end": 49.71
+},
+{
+"w": "läuft",
+"start": 49.73,
+"end": 49.945
+},
+{
+"w": "die",
+"start": 49.965,
+"end": 50.18
+},
+{
+"w": "Linie",
+"start": 50.2,
+"end": 50.6
+},
+{
+"w": "entlang.",
+"start": 50.62,
+"end": 51.02
+}
+]
+},
+{
+"text": "Erst wackelig.",
+"start": 51.16,
+"end": 51.98,
+"words": [
+{
+"w": "Erst",
+"start": 51.16,
+"end": 51.375
+},
+{
+"w": "wackelig.",
+"start": 51.395,
+"end": 51.98
+}
+]
+},
+{
+"text": "Dann gerade.",
+"start": 52.12,
+"end": 52.94,
+"words": [
+{
+"w": "Dann",
+"start": 52.12,
+"end": 52.335
+},
+{
+"w": "gerade.",
+"start": 52.355,
+"end": 52.94
+}
+]
+},
+{
+"text": "Dann mit Drehung am Ende.",
+"start": 53.08,
+"end": 54.605,
+"words": [
+{
+"w": "Dann",
+"start": 53.08,
+"end": 53.295
+},
+{
+"w": "mit",
+"start": 53.315,
+"end": 53.53
+},
+{
+"w": "Drehung",
+"start": 53.55,
+"end": 53.95
+},
+{
+"w": "am",
+"start": 53.97,
+"end": 54.185
+},
+{
+"w": "Ende.",
+"start": 54.205,
+"end": 54.605
+}
+]
+},
+{
+"text": "Brösel läuft hinterher und macht jeden Schritt nach.",
+"start": 54.745,
+"end": 57.345,
+"words": [
+{
+"w": "Brösel",
+"start": 54.745,
+"end": 55.145
+},
+{
+"w": "läuft",
+"start": 55.165,
+"end": 55.38
+},
+{
+"w": "hinterher",
+"start": 55.4,
+"end": 55.985
+},
+{
+"w": "und",
+"start": 56.005,
+"end": 56.22
+},
+{
+"w": "macht",
+"start": 56.24,
+"end": 56.455
+},
+{
+"w": "jeden",
+"start": 56.475,
+"end": 56.875
+},
+{
+"w": "Schritt",
+"start": 56.895,
+"end": 57.11
+},
+{
+"w": "nach.",
+"start": 57.13,
+"end": 57.345
+}
+]
+},
+{
+"text": "Vorher Turnschuhe mit Loch, nachher zehn Zentimeter mit Stil.",
+"start": 57.485,
+"end": 60.925,
+"words": [
+{
+"w": "Vorher",
+"start": 57.485,
+"end": 57.885
+},
+{
+"w": "Turnschuhe",
+"start": 57.905,
+"end": 58.49
+},
+{
+"w": "mit",
+"start": 58.51,
+"end": 58.725
+},
+{
+"w": "Loch,",
+"start": 58.745,
+"end": 58.96
+},
+{
+"w": "nachher",
+"start": 59.03,
+"end": 59.43
+},
+{
+"w": "zehn",
+"start": 59.45,
+"end": 59.665
+},
+{
+"w": "Zentimeter",
+"start": 59.685,
+"end": 60.455
+},
+{
+"w": "mit",
+"start": 60.475,
+"end": 60.69
+},
+{
+"w": "Stil.",
+"start": 60.71,
+"end": 60.925
+}
+]
+},
+{
+"text": "Nur kann Lena jetzt gerade gehen, aber nicht tanzen.",
+"start": 61.065,
+"end": 64.32,
+"words": [
+{
+"w": "Nur",
+"start": 61.065,
+"end": 61.28
+},
+{
+"w": "kann",
+"start": 61.3,
+"end": 61.515
+},
+{
+"w": "Lena",
+"start": 61.535,
+"end": 61.935
+},
+{
+"w": "jetzt",
+"start": 61.955,
+"end": 62.17
+},
+{
+"w": "gerade",
+"start": 62.19,
+"end": 62.775
+},
+{
+"w": "gehen,",
+"start": 62.795,
+"end": 63.195
+},
+{
+"w": "aber",
+"start": 63.265,
+"end": 63.665
+},
+{
+"w": "nicht",
+"start": 63.685,
+"end": 63.9
+},
+{
+"w": "tanzen.",
+"start": 63.92,
+"end": 64.32
+}
+]
+},
+{
+"text": "Und nachts zockt sie bis vier.",
+"start": 64.46,
+"end": 65.85,
+"words": [
+{
+"w": "Und",
+"start": 64.46,
+"end": 64.675
+},
+{
+"w": "nachts",
+"start": 64.695,
+"end": 64.91
+},
+{
+"w": "zockt",
+"start": 64.93,
+"end": 65.145
+},
+{
+"w": "sie",
+"start": 65.165,
+"end": 65.38
+},
+{
+"w": "bis",
+"start": 65.4,
+"end": 65.615
+},
+{
+"w": "vier.",
+"start": 65.635,
+"end": 65.85
+}
+]
+},
+{
+"text": "Soll Lena mit Papp-Jonas tanzen üben?",
+"start": 65.99,
+"end": 68.305,
+"words": [
+{
+"w": "Soll",
+"start": 65.99,
+"end": 66.205
+},
+{
+"w": "Lena",
+"start": 66.225,
+"end": 66.625
+},
+{
+"w": "mit",
+"start": 66.645,
+"end": 66.86
+},
+{
+"w": "Papp-Jonas",
+"start": 66.88,
+"end": 67.465
+},
+{
+"w": "tanzen",
+"start": 67.485,
+"end": 67.885
+},
+{
+"w": "üben?",
+"start": 67.905,
+"end": 68.305
+}
+]
+},
+{
+"text": "Oder endlich schlafen, statt nachts zu zocken?",
+"start": 68.445,
+"end": 70.86,
+"words": [
+{
+"w": "Oder",
+"start": 68.445,
+"end": 68.845
+},
+{
+"w": "endlich",
+"start": 68.865,
+"end": 69.265
+},
+{
+"w": "schlafen,",
+"start": 69.285,
+"end": 69.685
+},
+{
+"w": "statt",
+"start": 69.755,
+"end": 69.97
+},
+{
+"w": "nachts",
+"start": 69.99,
+"end": 70.205
+},
+{
+"w": "zu",
+"start": 70.225,
+"end": 70.44
+},
+{
+"w": "zocken?",
+"start": 70.46,
+"end": 70.86
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 71.0,
+"end": 72.055,
+"words": [
+{
+"w": "Kommentiert",
+"start": 71.0,
+"end": 71.585
+},
+{
+"w": "ein",
+"start": 71.605,
+"end": 71.82
+},
+{
+"w": "Wort.",
+"start": 71.84,
+"end": 72.055
+}
+]
+}
+],
+"duration": 72.32
+}

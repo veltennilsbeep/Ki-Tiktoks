@@ -3,6 +3,7 @@
 // Orte: LX = { schuhe: 650, tanz: 850, drogerie: 1050, nagel: 1250, parfum: 1450 } (≥ 200 auseinander, damit die Ring-Bäume nicht in andere Orte ragen).
 // Raum lokal x −2,6 … 2,6, z −2,4 … 2,4, Höhe 2,8, Fensterfront z = +2,4 zur Straße. Requisiten am Ende exportiert.
 import * as THREE from 'three';
+import { pumpShoe } from './lena_outfit.js';
 import { T, M, box, cyl, sphere, rng, gable } from './tex.js';
 import { facade, tree, car, lamp, asphalt, paving, signTex, plant, bottle, stripes } from './friseur.js';
 
@@ -130,12 +131,7 @@ function parkettTex() { const [c, x] = cv(512, 512); const r = rng(33); for (let
   return ctex(c, 3, 3); }
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 // ---------- Requisiten Staffel 2 (exportiert) ----------
-export function heelShoe(col = 0xc81e2a) { const g = new THREE.Group(); const m = new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.25, clearcoat: 0.8 }); // Spitze nach +z, Absatz hinten, Höhe ~0,1
-  const sole = new THREE.Mesh(new THREE.BoxGeometry(0.075, 0.008, 0.21), M({ color: 0x1a1a1a, roughness: 0.5 })); sole.position.set(0, 0.06, 0.02); sole.rotation.x = 0.42; g.add(sole);
-  const toe = new THREE.Mesh(new THREE.SphereGeometry(0.045, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), m); toe.scale.set(0.85, 0.55, 1.45); toe.position.set(0, 0.022, 0.085); g.add(toe);
-  const back = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.038, 0.05, 20, 1, true, -Math.PI * 0.65, Math.PI * 1.3), m); back.material = m.clone(); back.material.side = THREE.DoubleSide; back.position.set(0, 0.12, -0.065); back.rotation.y = Math.PI; g.add(back);
-  const heel = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.004, 0.1, 10), m); heel.position.set(0, 0.05, -0.075); g.add(heel); const tip = new THREE.Mesh(new THREE.CylinderGeometry(0.0045, 0.0045, 0.006, 8), M({ color: 0x111111 })); tip.position.set(0, 0.003, -0.075); g.add(tip);
-  g.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g; }
+export function heelShoe(col = 0xc81e2a) { return pumpShoe(col); }   // v3: echter Pumps (lena_outfit.js)
 export function flatShoe(col) { const g = new THREE.Group(); const m = M({ color: col, roughness: 0.5 }); g.add(box(0.08, 0.05, 0.22, m, 0, 0.025, 0, 0.02)); g.add(box(0.082, 0.012, 0.225, M({ color: 0xf0f0f0 }), 0, 0.006, 0, 0.004)); return g; }
 export function polish(col) { const g = new THREE.Group(); g.add(cyl(0.016, 0.016, 0.035, new THREE.MeshPhysicalMaterial({ color: col, roughness: 0.05, clearcoat: 1, transparent: true, opacity: 0.92 }), 0, 0.0175, 0, 14)); g.add(cyl(0.007, 0.009, 0.035, M({ color: 0x111111, roughness: 0.3 }), 0, 0.052, 0, 10)); return g; }
 export function uvLamp() { const g = new THREE.Group(); const w = M({ color: 0xf6f4f2, roughness: 0.3, side: THREE.DoubleSide }); const arch = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.2, 28, 1, true, -Math.PI / 2, Math.PI), w); arch.rotation.x = Math.PI / 2; g.add(arch);
