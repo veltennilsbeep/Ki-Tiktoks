@@ -12,6 +12,7 @@ import { browsOf, cleanUp } from './lena_look.js';
 import { makeJonas, addSmoking } from './jonas.js';
 import { makeNoah, makeFreund, makeMieze, NOAH, addNoahHaare, freckles } from './finale_figuren.js';
 import { buildAula, AX, FY, AULA_L, makeFahrrad, punschGlas } from './aula.js';
+import { fahrrad } from './fahrzeuge.js';
 import { mascara, blush, chatUI, notifBanner, buildKlasse, shards } from './f17_teile.js';
 import { panel, txt, rr, F } from './hud.js';
 const K = await initSerie(17, { lena: true });
@@ -54,6 +55,8 @@ function phonePose(d) { const U = d.userData; U.arms.forEach((a, i) => { a.rotat
 const noah = makeNoah(person); blush(noah); onHide.push(() => noah.userData.setBlush(0));
 // Nils 23.12.: Noah größer als Lena (auch mit Heels) → Skalierung aus den Kopfhöhen
 let NS = 1; { place(leB, [0, LIFT, 0], 0, {}, 'neutral', 0); place(noah, [0, 0, 0], 0, {}, 'neutral', 0); const hl = head(leB, 0.36).y, hn = head(noah, 0.36).y; NS = (hl + 0.07) / hn; hideAll(); console.log('Noah-Skalierung', NS.toFixed(3), hl.toFixed(3), hn.toFixed(3)); }
+const BIG = 1.1;   // wie F16 (Nils 23.12.: die Jungs sind größer als Lena)
+const placeB = (d, ...a) => { place(d, ...a); d.scale.setScalar(BIG); d.updateMatrixWorld(true); return d; };
 const placeN = (...a) => { const d = place(noah, ...a); d.scale.setScalar(NS); d.updateMatrixWorld(true); return d; };
 const jonas = makeJonas(person); const fr1 = makeFreund(person);
 const fr2 = person({ ...NEBEN, frisur: 'buzz', oberteil: 'hemd', shirtFarbe: '#f6f6f2', hautfarbe: 0.45, bauch: 0.05 }); addSmoking(fr2, false, { jacket: '#2a2a30', lapel: [40, 40, 48], sleeve: 0x2a2a30, pants: 0x24242a, bow: 0x1a3a8a });
@@ -65,12 +68,12 @@ GIRL.forEach(([kc, hc, art], i) => { const d = person({ ...NEBEN, frisur: 'ohne'
 BOY.forEach(([jc, bow, fris, hf], i) => { const d = person({ ...NEBEN, frisur: fris, oberteil: 'hemd', shirtFarbe: '#f6f6f2', hautfarbe: hf, bauch: 0.08 }); addSmoking(d, false, { jacket: jc, lapel: [40, 40, 50], sleeve: new THREE.Color(jc).getHex(), pants: 0x22222a, bow }); guests.push(d); });
 // Ring um die Tanzfläche (Mitte A.TANZ = (0, FY, −7,5)), alle schauen zur Mitte
 const TZ = A.TANZ.z; const RING = [[-3.1, -5.2], [-2.0, -4.3], [2.2, -4.4], [3.2, -5.4], [-3.4, -9.4], [-1.6, -10.5], [1.9, -10.4], [3.4, -9.0]];
-function guestsAt(t, look = [0, TZ], clap = 0) { guests.forEach((d, i) => { const [x, z] = RING[i]; const ry = Math.atan2(look[0] - x, look[1] - z); place(d, [AX + x, FY, z], ry, clap > 0 && i % 2 ? { present: true } : {}, ['grin', 'shock', 'smug', 'grin'][i % 4], t + i * 0.3); }); }
+function guestsAt(t, look = [0, TZ], clap = 0) { guests.forEach((d, i) => { const [x, z] = RING[i]; const ry = Math.atan2(look[0] - x, look[1] - z); (i >= 4 ? placeB : place)(d, [AX + x, FY, z], ry, clap > 0 && i % 2 ? { present: true } : {}, ['grin', 'shock', 'smug', 'grin'][i % 4], t + i * 0.3); }); }
 
 // ---------- Fahrrad am Ständer (Brösel im Korb) ----------
-const bike = makeFahrrad(); E.scene.add(bike); bike.rotation.y = -Math.PI / 2; bike.position.set(AX - 5.8, GY, 6.0); bike.updateMatrixWorld(true);
-const KORB = bike.localToWorld(bike.userData.KORB.clone());
-function catInKorb(t, pose = 'sit', ry = 0.3, eyes = 1) { cat.visible = true; cat.scale.setScalar(0.9); cat.position.copy(KORB).add(V(0, -0.02, 0)); cat.rotation.set(0, ry, 0); cat.userData.pose(pose, t); for (const k of ['eye1', 'eye-1']) cat.userData[k] && cat.userData[k].scale.set(1, eyes, 1); cat.updateMatrixWorld(true); return cat; }
+const bike = fahrrad(); E.scene.add(bike); bike.rotation.y = -Math.PI / 2; bike.position.set(AX - 5.8, GY, 6.0); bike.updateMatrixWorld(true);   // dasselbe mintfarbene Hollandrad wie F14 v2/F16
+const KORB = bike.localToWorld(bike.userData.korb.clone().add(V(0, 0.01, 0)));
+function catInKorb(t, pose = 'sit', ry = 0.3, eyes = 1) { cat.visible = true; cat.scale.setScalar(0.85); cat.position.copy(KORB); cat.rotation.set(0, ry, 0); cat.userData.pose(pose, t); for (const k of ['eye1', 'eye-1']) cat.userData[k] && cat.userData[k].scale.set(1, eyes, 1); cat.updateMatrixWorld(true); return cat; }
 const CATH = () => wpos(cat.userData.head);
 
 // ---------- Mathe-Klassenzimmer → drei Polaroids ----------
@@ -112,11 +115,11 @@ function tanzPaar(t, a0 = 0, faceL = 'grin', faceN = 'grin', r = 0.33, c = [0, T
 // ---------- Jonas mit Glas ----------
 const glas = prop(punschGlas(true)); const scherb = prop(shards(16, 7));
 const JP = [3.6, -3.6], JRY = Math.atan2(0 - 3.6, TZ + 3.6);   // Jonas am Rand der Tanzfläche, schaut zur Mitte
-function jonasAt(t, face = 'smug', glassK = -1) { const d = place(jonas, [AX + JP[0], FY, JP[1]], JRY, {}, face, t); const U = d.userData; U.arms[0].rotation.set(-1.2, 0, 0.3); U.elbows[0].rotation.set(-0.9, 0, 0); d.updateMatrixWorld(true);
+function jonasAt(t, face = 'smug', glassK = -1) { const d = placeB(jonas, [AX + JP[0], FY, JP[1]], JRY, {}, face, t); const U = d.userData; U.arms[0].rotation.set(-1.2, 0, 0.3); U.elbows[0].rotation.set(-0.9, 0, 0); d.updateMatrixWorld(true);
   const hp = wpos(U.hands[0], [0, -0.05, 0.02]); E.scene.add(glas); glas.visible = true; glas.rotation.set(0, 0, 0);
   if (glassK < 0) { glas.position.copy(hp).add(V(0, 0.0, 0)); }
   else { const f = clamp(glassK); const yy = hp.y - (hp.y - FY) * f * f; glas.position.set(hp.x + 0.05 * f, yy, hp.z + 0.08 * f); glas.rotation.set(1.4 * f, 0, 0.9 * f); glas.visible = f < 1; }
-  const bk = [-Math.sin(JRY), -Math.cos(JRY)], sd = [Math.cos(JRY), -Math.sin(JRY)]; place(fr1, [AX + JP[0] + bk[0] * 0.65 + sd[0] * 0.55, FY, JP[1] + bk[1] * 0.65 + sd[1] * 0.55], JRY, {}, 'shock', t + 1); place(fr2, [AX + JP[0] + bk[0] * 0.7 - sd[0] * 0.55, FY, JP[1] + bk[1] * 0.7 - sd[1] * 0.55], JRY, {}, 'shock', t + 2); return d; }
+  const bk = [-Math.sin(JRY), -Math.cos(JRY)], sd = [Math.cos(JRY), -Math.sin(JRY)]; placeB(fr1, [AX + JP[0] + bk[0] * 0.65 + sd[0] * 0.55, FY, JP[1] + bk[1] * 0.65 + sd[1] * 0.55], JRY, {}, 'shock', t + 1); placeB(fr2, [AX + JP[0] + bk[0] * 0.7 - sd[0] * 0.55, FY, JP[1] + bk[1] * 0.7 - sd[1] * 0.55], JRY, {}, 'shock', t + 2); return d; }
 const FLOORJ = () => wpos(jonas.userData.hands[0]);
 
 // ---------- Vorher/Nachher ----------
@@ -140,7 +143,7 @@ const KO = t => K.KOMM(t, S(3) + 0.1, 'broesel.fanclub', 'GEHEN!!! der hat sie n
 SH[3] = [(k, t) => { out(); lena(LV, 0.2, {}, 'sad', t, 0.8); return { c: camA([0.0, 1.55, 6.0], [0.05, 1.55, 5.7], [0.25, 1.6, 2.6], [0.25, 1.6, 2.6], k, 46, 6), mode: OUT, draw: x => { KO(t)(x); fin(t)(x); } }; }];
 SH[4] = [(k, t) => { out(); const d = lena(LV, 0.2 + 0.6 * ease(k), {}, 'angst', t, 0.8); return { c: faceCam(d, k, 1.25, 1.1, -0.2, 0.0, 42, 0.1), mode: OUT, draw: x => { fin(t)(x); bigLabel(x, '🚪 GEHEN', [540, 400], since(t, S(4) - 0.05, 0.25), '#ff4d4d'); } }; }];
 // 5: Rückblick: hinter der Säule – Jonas lacht mit den Kumpels über die Wette
-SH[5] = [(k, t) => { inn(); const H0 = A.HINTER; place(jonas, [AX + H0.x, FY, H0.z], -0.75, { present: true }, 'grin', t); place(fr1, [AX + H0.x + 0.95, FY, H0.z - 0.25], -1.25, {}, 'grin', t + 1); place(fr2, [AX + H0.x + 0.55, FY, H0.z - 0.95], -0.6, {}, 'grin', t + 2);
+SH[5] = [(k, t) => { inn(); const H0 = A.HINTER; placeB(jonas, [AX + H0.x, FY, H0.z], -0.75, { present: true }, 'grin', t); placeB(fr1, [AX + H0.x + 0.95, FY, H0.z - 0.25], -1.25, {}, 'grin', t + 1); placeB(fr2, [AX + H0.x + 0.55, FY, H0.z - 0.95], -0.6, {}, 'grin', t + 2);
   [jonas, fr1, fr2].forEach((d, i) => { d.userData.head.rotation.x = -0.15 + 0.06 * Math.sin(t * 14 + i); d.updateMatrixWorld(true); });
   return { c: camA([5.0, FY + 1.55, -6.2], [5.15, FY + 1.55, -6.5], [7.05, FY + 1.5, -9.0], [7.05, FY + 1.5, -9.0], k, 46, 4), mode: IN, draw: x => { flashV(t)(x); bigLabel(x, '🏀 NUR WEGEN EINER WETTE', [540, 1590], since(t, Ws(5, 'wette') - 0.1, 0.25), '#ff4d4d'); bubble(x, 'HAHAHA 😂', [700, 420], since(t, S(5) + 0.2, 0.2), 50); } }; }];
 // 6: Lena läuft raus auf den Schulhof
