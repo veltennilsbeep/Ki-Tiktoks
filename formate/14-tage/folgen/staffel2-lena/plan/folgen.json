@@ -210,10 +210,16 @@
  },
  {
   "n": 15,
-  "titel": "Parfum + Anstecker + Generalprobe im Ballkleid (Vorlauf → wie im Restplan)",
+  "titel": "Parfum + Anstecker + Generalprobe (Verlierer Abstimmung 7, Vorlauf → wie im Restplan) – Intro: Raumspray statt Parfum (Frühlingswiese); Parfümerie Duftzauber (Duftstreifen, 12 Proben, Kaffeebohnen, Vanille), weiße Rose für Jonas an Brösel geübt, Generalprobe vor dem Spiegel, Brösel fällt vom Bett; Ende: Frage fürs Finale JA/NEIN",
   "slot": "2026-12-27 10:00",
-  "status": "skript",
-  "hinweis": "Lauf 23.12. 15:11 (Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk) – Stimme geschnitten 63,5 s, Szenen im Bau",
-  "dauer_s": 63.47
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x, 1 Worker seit 15:42 (1904 Bilder, Jonas-Bilder 1080–1170 zuletzt nach git pull)",
+  "dauer_s": 63.47,
+  "option": "Verlierer – PARFUM (Vorlauf, Abstimmung 7 noch nicht auswertbar → Restplan)",
+  "abstimmung_ende": [
+   "JA",
+   "NEIN"
+  ],
+  "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose"
  }
 ]
