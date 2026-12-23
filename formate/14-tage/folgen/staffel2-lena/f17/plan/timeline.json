@@ -1,0 +1,1292 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.045,
+"end": 0.854,
+"words": [
+{
+"w": "Das",
+"start": 0.045,
+"end": 0.256
+},
+{
+"w": "ist",
+"start": 0.256,
+"end": 0.468
+},
+{
+"w": "Lena.",
+"start": 0.468,
+"end": 0.854
+}
+]
+},
+{
+"text": "Sie steht im Ballkleid vor der Aula.",
+"start": 1.035,
+"end": 2.731,
+"words": [
+{
+"w": "Sie",
+"start": 1.035,
+"end": 1.241
+},
+{
+"w": "steht",
+"start": 1.241,
+"end": 1.409
+},
+{
+"w": "im",
+"start": 1.409,
+"end": 1.577
+},
+{
+"w": "Ballkleid",
+"start": 1.577,
+"end": 2.021
+},
+{
+"w": "vor",
+"start": 2.021,
+"end": 2.189
+},
+{
+"w": "der",
+"start": 2.189,
+"end": 2.338
+},
+{
+"w": "Aula.",
+"start": 2.338,
+"end": 2.731
+}
+]
+},
+{
+"text": "Und weint.",
+"start": 2.795,
+"end": 3.465,
+"words": [
+{
+"w": "Und",
+"start": 2.795,
+"end": 3.074
+},
+{
+"w": "weint.",
+"start": 3.074,
+"end": 3.465
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 3.485,
+"end": 4.568,
+"words": [
+{
+"w": "Ihr",
+"start": 3.485,
+"end": 3.692
+},
+{
+"w": "habt",
+"start": 3.692,
+"end": 3.902
+},
+{
+"w": "kommentiert:",
+"start": 3.902,
+"end": 4.568
+}
+]
+},
+{
+"text": "Gehen.",
+"start": 4.706,
+"end": 5.196,
+"words": [
+{
+"w": "Gehen.",
+"start": 4.706,
+"end": 5.196
+}
+]
+},
+{
+"text": "Denn Jonas hat nur wegen einer Wette Ja gesagt.",
+"start": 5.255,
+"end": 7.661,
+"words": [
+{
+"w": "Denn",
+"start": 5.255,
+"end": 5.41
+},
+{
+"w": "Jonas",
+"start": 5.41,
+"end": 5.776
+},
+{
+"w": "hat",
+"start": 5.776,
+"end": 5.939
+},
+{
+"w": "nur",
+"start": 5.939,
+"end": 6.123
+},
+{
+"w": "wegen",
+"start": 6.123,
+"end": 6.411
+},
+{
+"w": "einer",
+"start": 6.411,
+"end": 6.719
+},
+{
+"w": "Wette",
+"start": 6.719,
+"end": 7.065
+},
+{
+"w": "Ja",
+"start": 7.065,
+"end": 7.248
+},
+{
+"w": "gesagt.",
+"start": 7.248,
+"end": 7.661
+}
+]
+},
+{
+"text": "Lena läuft raus auf den Schulhof.",
+"start": 7.719,
+"end": 9.515,
+"words": [
+{
+"w": "Lena",
+"start": 7.719,
+"end": 8.097
+},
+{
+"w": "läuft",
+"start": 8.097,
+"end": 8.364
+},
+{
+"w": "raus",
+"start": 8.364,
+"end": 8.593
+},
+{
+"w": "auf",
+"start": 8.593,
+"end": 8.783
+},
+{
+"w": "den",
+"start": 8.783,
+"end": 8.973
+},
+{
+"w": "Schulhof.",
+"start": 8.973,
+"end": 9.515
+}
+]
+},
+{
+"text": "Die Wimperntusche läuft gleich mit.",
+"start": 9.573,
+"end": 10.955,
+"words": [
+{
+"w": "Die",
+"start": 9.573,
+"end": 9.71
+},
+{
+"w": "Wimperntusche",
+"start": 9.71,
+"end": 10.346
+},
+{
+"w": "läuft",
+"start": 10.346,
+"end": 10.549
+},
+{
+"w": "gleich",
+"start": 10.549,
+"end": 10.752
+},
+{
+"w": "mit.",
+"start": 10.752,
+"end": 10.955
+}
+]
+},
+{
+"text": "Brösel sitzt noch im Fahrradkorb und schaut sie an.",
+"start": 11.049,
+"end": 13.412,
+"words": [
+{
+"w": "Brösel",
+"start": 11.049,
+"end": 11.45
+},
+{
+"w": "sitzt",
+"start": 11.45,
+"end": 11.684
+},
+{
+"w": "noch",
+"start": 11.684,
+"end": 11.841
+},
+{
+"w": "im",
+"start": 11.841,
+"end": 11.998
+},
+{
+"w": "Fahrradkorb",
+"start": 11.998,
+"end": 12.643
+},
+{
+"w": "und",
+"start": 12.643,
+"end": 12.799
+},
+{
+"w": "schaut",
+"start": 12.799,
+"end": 13.034
+},
+{
+"w": "sie",
+"start": 13.034,
+"end": 13.229
+},
+{
+"w": "an.",
+"start": 13.229,
+"end": 13.412
+}
+]
+},
+{
+"text": "Dann vibriert ihr Handy.",
+"start": 13.47,
+"end": 14.569,
+"words": [
+{
+"w": "Dann",
+"start": 13.47,
+"end": 13.666
+},
+{
+"w": "vibriert",
+"start": 13.666,
+"end": 14.043
+},
+{
+"w": "ihr",
+"start": 14.043,
+"end": 14.213
+},
+{
+"w": "Handy.",
+"start": 14.213,
+"end": 14.569
+}
+]
+},
+{
+"text": "Eine Nachricht von Noah.",
+"start": 14.63,
+"end": 15.842,
+"words": [
+{
+"w": "Eine",
+"start": 14.63,
+"end": 14.946
+},
+{
+"w": "Nachricht",
+"start": 14.946,
+"end": 15.375
+},
+{
+"w": "von",
+"start": 15.375,
+"end": 15.571
+},
+{
+"w": "Noah.",
+"start": 15.571,
+"end": 15.842
+}
+]
+},
+{
+"text": "Noah saß drei Jahre in Mathe neben ihr.",
+"start": 15.9,
+"end": 18.008,
+"words": [
+{
+"w": "Noah",
+"start": 15.9,
+"end": 16.154
+},
+{
+"w": "saß",
+"start": 16.154,
+"end": 16.386
+},
+{
+"w": "drei",
+"start": 16.386,
+"end": 16.618
+},
+{
+"w": "Jahre",
+"start": 16.618,
+"end": 16.945
+},
+{
+"w": "in",
+"start": 16.945,
+"end": 17.099
+},
+{
+"w": "Mathe",
+"start": 17.099,
+"end": 17.446
+},
+{
+"w": "neben",
+"start": 17.446,
+"end": 17.774
+},
+{
+"w": "ihr.",
+"start": 17.774,
+"end": 18.008
+}
+]
+},
+{
+"text": "Er hat ihr jeden Tag die Hälfte seiner Chips abgegeben.",
+"start": 18.066,
+"end": 20.669,
+"words": [
+{
+"w": "Er",
+"start": 18.066,
+"end": 18.216
+},
+{
+"w": "hat",
+"start": 18.216,
+"end": 18.355
+},
+{
+"w": "ihr",
+"start": 18.355,
+"end": 18.534
+},
+{
+"w": "jeden",
+"start": 18.534,
+"end": 18.852
+},
+{
+"w": "Tag",
+"start": 18.852,
+"end": 19.05
+},
+{
+"w": "die",
+"start": 19.05,
+"end": 19.209
+},
+{
+"w": "Hälfte",
+"start": 19.209,
+"end": 19.527
+},
+{
+"w": "seiner",
+"start": 19.527,
+"end": 19.806
+},
+{
+"w": "Chips",
+"start": 19.806,
+"end": 20.042
+},
+{
+"w": "abgegeben.",
+"start": 20.042,
+"end": 20.669
+}
+]
+},
+{
+"text": "Und er war der Einzige, der sie auch mit Kapuze mochte.",
+"start": 20.727,
+"end": 23.519,
+"words": [
+{
+"w": "Und",
+"start": 20.727,
+"end": 21.004
+},
+{
+"w": "er",
+"start": 21.004,
+"end": 21.169
+},
+{
+"w": "war",
+"start": 21.169,
+"end": 21.333
+},
+{
+"w": "der",
+"start": 21.333,
+"end": 21.479
+},
+{
+"w": "Einzige,",
+"start": 21.479,
+"end": 22.006
+},
+{
+"w": "der",
+"start": 22.006,
+"end": 22.158
+},
+{
+"w": "sie",
+"start": 22.158,
+"end": 22.31
+},
+{
+"w": "auch",
+"start": 22.31,
+"end": 22.468
+},
+{
+"w": "mit",
+"start": 22.468,
+"end": 22.614
+},
+{
+"w": "Kapuze",
+"start": 22.614,
+"end": 23.148
+},
+{
+"w": "mochte.",
+"start": 23.148,
+"end": 23.519
+}
+]
+},
+{
+"text": "Er schreibt:",
+"start": 23.577,
+"end": 24.09,
+"words": [
+{
+"w": "Er",
+"start": 23.577,
+"end": 23.768
+},
+{
+"w": "schreibt:",
+"start": 23.768,
+"end": 24.09
+}
+]
+},
+{
+"text": "Hey Lena, ich hab gehofft, dass du kommst.",
+"start": 24.2,
+"end": 26.13,
+"words": [
+{
+"w": "Hey",
+"start": 24.2,
+"end": 24.395
+},
+{
+"w": "Lena,",
+"start": 24.395,
+"end": 24.803
+},
+{
+"w": "ich",
+"start": 24.803,
+"end": 24.977
+},
+{
+"w": "hab",
+"start": 24.977,
+"end": 25.131
+},
+{
+"w": "gehofft,",
+"start": 25.131,
+"end": 25.499
+},
+{
+"w": "dass",
+"start": 25.499,
+"end": 25.654
+},
+{
+"w": "du",
+"start": 25.654,
+"end": 25.808
+},
+{
+"w": "kommst.",
+"start": 25.808,
+"end": 26.13
+}
+]
+},
+{
+"text": "Ich wollte dich schon die ganze Zeit fragen, ob du mit mir tanzt.",
+"start": 26.188,
+"end": 28.828,
+"words": [
+{
+"w": "Ich",
+"start": 26.188,
+"end": 26.328
+},
+{
+"w": "wollte",
+"start": 26.328,
+"end": 26.616
+},
+{
+"w": "dich",
+"start": 26.616,
+"end": 26.77
+},
+{
+"w": "schon",
+"start": 26.77,
+"end": 26.911
+},
+{
+"w": "die",
+"start": 26.911,
+"end": 27.071
+},
+{
+"w": "ganze",
+"start": 27.071,
+"end": 27.391
+},
+{
+"w": "Zeit",
+"start": 27.391,
+"end": 27.59
+},
+{
+"w": "fragen,",
+"start": 27.59,
+"end": 27.963
+},
+{
+"w": "ob",
+"start": 27.963,
+"end": 28.09
+},
+{
+"w": "du",
+"start": 28.09,
+"end": 28.231
+},
+{
+"w": "mit",
+"start": 28.231,
+"end": 28.391
+},
+{
+"w": "mir",
+"start": 28.391,
+"end": 28.571
+},
+{
+"w": "tanzt.",
+"start": 28.571,
+"end": 28.828
+}
+]
+},
+{
+"text": "Dahinter drei Herzen und ein Chips-Emoji.",
+"start": 28.909,
+"end": 31.306,
+"words": [
+{
+"w": "Dahinter",
+"start": 28.909,
+"end": 29.464
+},
+{
+"w": "drei",
+"start": 29.464,
+"end": 29.719
+},
+{
+"w": "Herzen",
+"start": 29.719,
+"end": 30.152
+},
+{
+"w": "und",
+"start": 30.152,
+"end": 30.33
+},
+{
+"w": "ein",
+"start": 30.33,
+"end": 30.507
+},
+{
+"w": "Chips-Emoji.",
+"start": 30.507,
+"end": 31.306
+}
+]
+},
+{
+"text": "Brösel miaut, als wollte er sagen:",
+"start": 31.38,
+"end": 33.271,
+"words": [
+{
+"w": "Brösel",
+"start": 31.38,
+"end": 31.815
+},
+{
+"w": "miaut,",
+"start": 31.815,
+"end": 32.223
+},
+{
+"w": "als",
+"start": 32.223,
+"end": 32.404
+},
+{
+"w": "wollte",
+"start": 32.404,
+"end": 32.729
+},
+{
+"w": "er",
+"start": 32.729,
+"end": 32.89
+},
+{
+"w": "sagen:",
+"start": 32.89,
+"end": 33.271
+}
+]
+},
+{
+"text": "Na los.",
+"start": 33.441,
+"end": 34.154,
+"words": [
+{
+"w": "Na",
+"start": 33.441,
+"end": 33.694
+},
+{
+"w": "los.",
+"start": 33.694,
+"end": 34.154
+}
+]
+},
+{
+"text": "Lena schaut hoch.",
+"start": 34.212,
+"end": 35.239,
+"words": [
+{
+"w": "Lena",
+"start": 34.212,
+"end": 34.645
+},
+{
+"w": "schaut",
+"start": 34.645,
+"end": 34.91
+},
+{
+"w": "hoch.",
+"start": 34.91,
+"end": 35.239
+}
+]
+},
+{
+"text": "Drüben an der Wand steht Noah, das Handy in der Hand.",
+"start": 35.297,
+"end": 37.802,
+"words": [
+{
+"w": "Drüben",
+"start": 35.297,
+"end": 35.661
+},
+{
+"w": "an",
+"start": 35.661,
+"end": 35.816
+},
+{
+"w": "der",
+"start": 35.816,
+"end": 35.951
+},
+{
+"w": "Wand",
+"start": 35.951,
+"end": 36.203
+},
+{
+"w": "steht",
+"start": 36.203,
+"end": 36.416
+},
+{
+"w": "Noah,",
+"start": 36.416,
+"end": 36.753
+},
+{
+"w": "das",
+"start": 36.753,
+"end": 36.947
+},
+{
+"w": "Handy",
+"start": 36.947,
+"end": 37.236
+},
+{
+"w": "in",
+"start": 37.236,
+"end": 37.391
+},
+{
+"w": "der",
+"start": 37.391,
+"end": 37.546
+},
+{
+"w": "Hand.",
+"start": 37.546,
+"end": 37.802
+}
+]
+},
+{
+"text": "Und wird knallrot.",
+"start": 37.86,
+"end": 39.144,
+"words": [
+{
+"w": "Und",
+"start": 37.86,
+"end": 38.107
+},
+{
+"w": "wird",
+"start": 38.107,
+"end": 38.403
+},
+{
+"w": "knallrot.",
+"start": 38.403,
+"end": 39.144
+}
+]
+},
+{
+"text": "Lena geht zu ihm und sagt:",
+"start": 39.202,
+"end": 40.653,
+"words": [
+{
+"w": "Lena",
+"start": 39.202,
+"end": 39.552
+},
+{
+"w": "geht",
+"start": 39.552,
+"end": 39.772
+},
+{
+"w": "zu",
+"start": 39.772,
+"end": 39.992
+},
+{
+"w": "ihm",
+"start": 39.992,
+"end": 40.193
+},
+{
+"w": "und",
+"start": 40.193,
+"end": 40.355
+},
+{
+"w": "sagt:",
+"start": 40.355,
+"end": 40.653
+}
+]
+},
+{
+"text": "Ich hab deine Nachricht gelesen.",
+"start": 40.775,
+"end": 42.191,
+"words": [
+{
+"w": "Ich",
+"start": 40.775,
+"end": 40.924
+},
+{
+"w": "hab",
+"start": 40.924,
+"end": 41.063
+},
+{
+"w": "deine",
+"start": 41.063,
+"end": 41.319
+},
+{
+"w": "Nachricht",
+"start": 41.319,
+"end": 41.676
+},
+{
+"w": "gelesen.",
+"start": 41.676,
+"end": 42.191
+}
+]
+},
+{
+"text": "Und ja.",
+"start": 42.248,
+"end": 42.979,
+"words": [
+{
+"w": "Und",
+"start": 42.248,
+"end": 42.641
+},
+{
+"w": "ja.",
+"start": 42.641,
+"end": 42.979
+}
+]
+},
+{
+"text": "Sie tanzen Walzer, mitten in der Aula, und alle schauen zu.",
+"start": 43.083,
+"end": 46.309,
+"words": [
+{
+"w": "Sie",
+"start": 43.083,
+"end": 43.288
+},
+{
+"w": "tanzen",
+"start": 43.288,
+"end": 43.703
+},
+{
+"w": "Walzer,",
+"start": 43.703,
+"end": 44.144
+},
+{
+"w": "mitten",
+"start": 44.144,
+"end": 44.52
+},
+{
+"w": "in",
+"start": 44.52,
+"end": 44.679
+},
+{
+"w": "der",
+"start": 44.679,
+"end": 44.858
+},
+{
+"w": "Aula,",
+"start": 44.858,
+"end": 45.275
+},
+{
+"w": "und",
+"start": 45.275,
+"end": 45.461
+},
+{
+"w": "alle",
+"start": 45.461,
+"end": 45.78
+},
+{
+"w": "schauen",
+"start": 45.78,
+"end": 46.075
+},
+{
+"w": "zu.",
+"start": 46.075,
+"end": 46.309
+}
+]
+},
+{
+"text": "Und diesmal tritt Lena kein einziges Mal auf einen Fuß.",
+"start": 46.367,
+"end": 49.482,
+"words": [
+{
+"w": "Und",
+"start": 46.367,
+"end": 46.553
+},
+{
+"w": "diesmal",
+"start": 46.553,
+"end": 47.032
+},
+{
+"w": "tritt",
+"start": 47.032,
+"end": 47.252
+},
+{
+"w": "Lena",
+"start": 47.252,
+"end": 47.615
+},
+{
+"w": "kein",
+"start": 47.615,
+"end": 47.874
+},
+{
+"w": "einziges",
+"start": 47.874,
+"end": 48.419
+},
+{
+"w": "Mal",
+"start": 48.419,
+"end": 48.639
+},
+{
+"w": "auf",
+"start": 48.639,
+"end": 48.859
+},
+{
+"w": "einen",
+"start": 48.859,
+"end": 49.184
+},
+{
+"w": "Fuß.",
+"start": 49.184,
+"end": 49.482
+}
+]
+},
+{
+"text": "Jonas schaut zu.",
+"start": 49.58,
+"end": 50.539,
+"words": [
+{
+"w": "Jonas",
+"start": 49.58,
+"end": 50.01
+},
+{
+"w": "schaut",
+"start": 50.01,
+"end": 50.324
+},
+{
+"w": "zu.",
+"start": 50.324,
+"end": 50.539
+}
+]
+},
+{
+"text": "Und lässt sein zweites Glas fallen.",
+"start": 50.615,
+"end": 52.242,
+"words": [
+{
+"w": "Und",
+"start": 50.615,
+"end": 50.811
+},
+{
+"w": "lässt",
+"start": 50.811,
+"end": 51.045
+},
+{
+"w": "sein",
+"start": 51.045,
+"end": 51.223
+},
+{
+"w": "zweites",
+"start": 51.223,
+"end": 51.615
+},
+{
+"w": "Glas",
+"start": 51.615,
+"end": 51.868
+},
+{
+"w": "fallen.",
+"start": 51.868,
+"end": 52.242
+}
+]
+},
+{
+"text": "Vor vierzehn Tagen hat Lena noch im Hoodie gelebt.",
+"start": 52.299,
+"end": 54.828,
+"words": [
+{
+"w": "Vor",
+"start": 52.299,
+"end": 52.516
+},
+{
+"w": "vierzehn",
+"start": 52.516,
+"end": 52.891
+},
+{
+"w": "Tagen",
+"start": 52.891,
+"end": 53.227
+},
+{
+"w": "hat",
+"start": 53.227,
+"end": 53.414
+},
+{
+"w": "Lena",
+"start": 53.414,
+"end": 53.731
+},
+{
+"w": "noch",
+"start": 53.731,
+"end": 53.899
+},
+{
+"w": "im",
+"start": 53.899,
+"end": 54.067
+},
+{
+"w": "Hoodie",
+"start": 54.067,
+"end": 54.403
+},
+{
+"w": "gelebt.",
+"start": 54.403,
+"end": 54.828
+}
+]
+},
+{
+"text": "Heute hatte sie den schönsten Abend ihres Lebens.",
+"start": 54.886,
+"end": 57.584,
+"words": [
+{
+"w": "Heute",
+"start": 54.886,
+"end": 55.306
+},
+{
+"w": "hatte",
+"start": 55.306,
+"end": 55.615
+},
+{
+"w": "sie",
+"start": 55.615,
+"end": 55.809
+},
+{
+"w": "den",
+"start": 55.809,
+"end": 55.983
+},
+{
+"w": "schönsten",
+"start": 55.983,
+"end": 56.467
+},
+{
+"w": "Abend",
+"start": 56.467,
+"end": 56.795
+},
+{
+"w": "ihres",
+"start": 56.795,
+"end": 57.124
+},
+{
+"w": "Lebens.",
+"start": 57.124,
+"end": 57.584
+}
+]
+},
+{
+"text": "Und Brösel?",
+"start": 57.642,
+"end": 58.254,
+"words": [
+{
+"w": "Und",
+"start": 57.642,
+"end": 57.817
+},
+{
+"w": "Brösel?",
+"start": 57.817,
+"end": 58.254
+}
+]
+},
+{
+"text": "Der hat auch eine Begleitung gefunden.",
+"start": 58.332,
+"end": 59.927,
+"words": [
+{
+"w": "Der",
+"start": 58.332,
+"end": 58.476
+},
+{
+"w": "hat",
+"start": 58.476,
+"end": 58.646
+},
+{
+"w": "auch",
+"start": 58.646,
+"end": 58.815
+},
+{
+"w": "eine",
+"start": 58.815,
+"end": 59.038
+},
+{
+"w": "Begleitung",
+"start": 59.038,
+"end": 59.488
+},
+{
+"w": "gefunden.",
+"start": 59.488,
+"end": 59.927
+}
+]
+},
+{
+"text": "Die Katze vom Hausmeister.",
+"start": 59.957,
+"end": 61.578,
+"words": [
+{
+"w": "Die",
+"start": 59.957,
+"end": 60.184
+},
+{
+"w": "Katze",
+"start": 60.184,
+"end": 60.648
+},
+{
+"w": "vom",
+"start": 60.648,
+"end": 60.881
+},
+{
+"w": "Hausmeister.",
+"start": 60.881,
+"end": 61.578
+}
+]
+}
+],
+"duration": 61.83
+}
