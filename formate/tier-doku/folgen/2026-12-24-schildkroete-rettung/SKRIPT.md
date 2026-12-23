@@ -28,7 +28,7 @@ Das Telefon klingelt erneut. Nur ein Tier kann gerettet werden: Chinchilla oder 
 | 5 | Schildkröte stapft zur Ecke, sucht Wasser | `water` → `waterFill` → `ramp`; steigt hinein, `drink` | – |
 | 6 | Schildkröte scharrt im harten Boden (`dig`) | `earth` steigt, `cave` ploppt; gräbt sich ein (`sink`), `sleep` | – |
 | 7 | Fenster: Schnee, Kalender Dezember | `fridge` wächst, `fridgeOpen`, `frBox`; Display 6 °C, Schneeflocke; Mini-Tannenbaum oben (Heiligabend) | – |
-| 8 | Rotes Telefon: Chinchilla oder Meerschweinchen | – (`outro_tiere.js` braucht Chinchilla + Meerschweinchen) | – |
+| 8 | Rotes Telefon: Chinchilla oder Meerschweinchen | fertig eingebaut: `code/outro_tiere2.js` (Chinchilla aus Folge 12.10., Meerschweinchen dreifarbig, macht Popcorn-Sprung bei seinem Namen), Prüfbild `plan/outro_check.jpg`; Namen werden über die Wörter „Chinchilla“/„Meerschwein…“ getaktet | – |
 
 ## Platz im Tierheim (ab Folge 7 fest)
 Schildkrötentisch `TB` = x −0,95 … 0,35, z −1,5 … −0,75 (Beine 0,45 m, Innenboden y 0,48, Einstreu bis 0,54, Glasrand bis 0,80), zwischen Bartagamen-Terrarium (hinten) und Kaninchen-Gehege (vorne). Warm rechts (Lampe am Galgen hinten rechts, Sonnenstein `SUN` x 0,1 z −1,17), kühl links (feuchte Erde + Korkhöhle `CAVE` x −0,74). Futterstein `FOOD` vorne Mitte, Wasserschale `WAT` hinten Mitte. Kühlschrank `FR` bei x −1,3, z −1,2 (Tür nach +z, Scharnier links). Lichterkette an der vorderen Zarge, Zeitschaltuhr vorne rechts an der Zarge. Fertig-Zustand: `TB_FERTIG`.

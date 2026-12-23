@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-23",
- "stand": "06:10 – Analyse",
+ "stand": "06:40 – Tier-Doku Lauf 1",
  "zusammenfassung": "ron.films läuft weiter heiß: Lena F4 Pickel 155,7k, F2 Haare 256,6k, YouTube +1.220 Abos an einem Tag (10.300) – nur F5/F6 starten schwächer (27k/31k). Tier-Doku: zweite schwächere Rettung in Folge (Zwergkaninchen 11,4k), auf YouTube ist die Reihe klar unter dem alten Format; heute 18:00 wieder leer. Frutiger Professor und Tims Haus sind den dritten Tag leer – Spielshow holt auf YouTube nur 6,2k (Notfall-Alarm-Starts: 67–207k).",
  "kanaele": [
   {
@@ -123,6 +123,13 @@
    "status": "wartet",
    "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. Bitte nur eine Fassung freigeben.",
    "skript": "skripte/2026-12-17-achterbahn.md"
+  },
+  {
+   "format": "Tier-Doku",
+   "titel": "Schildkröten-Rettung (Folge 6, für 24.12. 10:00)",
+   "status": "wartet",
+   "hinweis": "Kein Video: ElevenLabs lehnt die Stimme ab (Zahlung offen). Skript, Schildkröte und Schildkrötentisch sind fertig vorgebaut. Sobald du die Rechnung bezahlt hast, sag im Chat Bescheid – dann Stimme, Schnitt, Render (3–9 h).",
+   "skript": "skripte/2026-12-23-tier-doku-schildkroete-rettung.md"
   }
  ],
  "videos": [

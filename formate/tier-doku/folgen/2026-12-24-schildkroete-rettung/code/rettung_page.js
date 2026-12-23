@@ -4,7 +4,7 @@ import { createEngine, OUT_W, OUT_H, lerp, smooth, clamp01, easeOutBack, mat, ad
 import { buildWorld, ROOM, RM, BT, AQ, FC, TUBE, PLAT, BOWLS, HAM, PIT, S0 } from './tierheim.js';
 import { poseGerbil, poseDragon, poseAxo } from './tiere.js';
 import { poseFerretHQ } from './ferret.js';
-import { makeHamster, poseHamster, buildTortoise, poseTortoise } from './outro_tiere.js';
+import { makeChin, poseChin, buildGuineaPig, poseGuineaPig } from './outro_tiere2.js';   // Folge 6: Chinchilla vs. Meerschweinchen
 import { poseRabbitHQ } from './kanin.js';
 import { KG, KDOOR, ETA, RAMP, HAY, DIG, HIDE, COOL, SCAGE } from './gehege.js';
 import { poseDegu } from './degu.js';
@@ -166,9 +166,9 @@ function buildOutro() {
     add(OU.bub, new THREE.ExtrudeGeometry(s, { depth: 0.02, bevelEnabled: true, bevelThickness: 0.006, bevelSize: 0.006, bevelSegments: 3 }), new THREE.MeshLambertMaterial({ color: '#ffffff', side: THREE.DoubleSide }), [0, 0, -0.02], [0, 0, 0], [-1, 1, 1], { group: 'bub', cast: false });
     const gridT = (col) => canvasTex(128, 128, (g, W, H) => { g.fillStyle = col; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 4; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * 32, 0); g.lineTo(i * 32, H); g.stroke(); g.beginPath(); g.moveTo(0, i * 32); g.lineTo(W, i * 32); g.stroke(); } });
     OU.panels = [['#7fc4ee', -1], ['#f4b6cc', 1]].map(([c, sx]) => add(OU.bub, new THREE.PlaneGeometry(0.27, 0.3), mat('#ffffff', { map: gridT(c) }), [sx * 0.15, -0.06, 0.008], [0, 0, 0], 1, { group: 'panel' + sx, cast: false })); }
-  // Tiere: Schildkröte links, Hamster rechts
-  OU.sWrap = group(OU.bub, [-0.15, -0.205, 0.05], [0.15, 0.45, 0]); OU.turtle = buildTortoise(); OU.sWrap.add(OU.turtle);
-  OU.cWrap = group(OU.bub, [0.15, -0.205, 0.05], [0.12, -0.45, 0]); OU.ham = makeHamster(); OU.cWrap.add(OU.ham);
+  // Tiere: Chinchilla links, Meerschweinchen rechts
+  OU.sWrap = group(OU.bub, [-0.15, -0.205, 0.05], [0.15, 0.45, 0]); OU.chin = makeChin('#9ea4ad', '#6f7680', 'oChin'); OU.sWrap.add(OU.chin);
+  OU.cWrap = group(OU.bub, [0.15, -0.205, 0.05], [0.12, -0.45, 0]); OU.gp = buildGuineaPig('tri'); OU.cWrap.add(OU.gp);
 
 }
 buildOutro();
@@ -184,7 +184,7 @@ const words = await (await fetch('words.json')).json();
 const WC = await (await fetch('words_cut.json')).json();
 const wc = i => WC[i];                                   // Schnitt-Zeiten der Wörter
 const OUTW = WC.map((w, i) => [w[0], w[1], w[2], i]).filter(w => w[1] >= toNew(OUTRO_T) - 0.01);
-const O0 = toNew(OUTRO_T), PICK = OUTW[4][1] - 0.05, BUB = PICK + 0.3, OPT_A = OUTW.find(w => w[0].startsWith('Schildkr'))[1], OPT_B = OUTW.find(w => w[0].startsWith('Hamster'))[1], ODER = OUTW.find(w => w[0] === 'oder')[1], SCHREIB = OUTW.find(w => w[0] === 'Schreib')[1];
+const O0 = toNew(OUTRO_T), PICK = OUTW[4][1] - 0.05, BUB = PICK + 0.3, OPT_A = (OUTW.find(w => w[0].startsWith('Chinchilla')) || OUTW.find(w => w[0].startsWith('Schildkr')))[1], OPT_B = (OUTW.find(w => w[0].startsWith('Meerschwein')) || OUTW.find(w => w[0].startsWith('Hamster')))[1], ODER = OUTW.find(w => w[0] === 'oder')[1], SCHREIB = OUTW.find(w => w[0] === 'Schreib')[1];
 const RINGS = [[O0 - 0.05, O0 + 0.45], [O0 + 0.62, O0 + 1.05]];
 const ROLL_C = [WC[3][1], C.BURST];
 let FRAME_SKY = SKY_ROOM;
@@ -296,8 +296,8 @@ function applyOutro(tc) {
   const bk = easeOutBack(clamp01((tc - BUB) / 0.4));
   OU.bub.visible = tc >= BUB; OU.bub.scale.setScalar(Math.max(0.001, bk)); OU.bub.position.set(0.02 - (1 - bk) * 0.2, 0.52 + (1 - bk) * 0.15, -0.35);
   const pa = easeOutBack(clamp01((tc - OPT_A + 0.05) / 0.35)), pb = easeOutBack(clamp01((tc - OPT_B + 0.05) / 0.35));
-  OU.sWrap.visible = pa > 0.01; OU.sWrap.scale.setScalar(TURT_S * Math.max(0.001, pa)); { const up = UD(tc, OPT_A, OPT_A + 0.15, OPT_A + 0.7, OPT_A + 0.9); poseTortoise(OU.turtle, { tf: tc, retract: 0.7 * (1 - clamp01((tc - OPT_A) / 0.4)), look: Math.sin(tc * 1.3) * 0.35 * (1 - up), nod: -0.25 * up + Math.sin(tc * 1.7) * 0.05, chew: 0, idle: 1 }); }
-  OU.cWrap.visible = pb > 0.01; OU.cWrap.scale.setScalar(HAM_S * Math.max(0.001, pb)); { const up = UD(tc, OPT_B, OPT_B + 0.15, OPT_B + 0.7, OPT_B + 0.9); poseHamster(OU.ham, { x: 0, y: 0, z: 0, rot: 0, tf: tc, up: 0.15 + 0.6 * up, sniff: 1, look: Math.sin(tc * 1.5) * 0.4 * (1 - up), cheeks: 0.3, blink: Math.sin(tc * 1.3) > 0.97 ? 1 : 0 }); }
+  OU.sWrap.visible = pa > 0.01; OU.sWrap.scale.setScalar(TURT_S * Math.max(0.001, pa)); { const up = UD(tc, OPT_A, OPT_A + 0.15, OPT_A + 0.7, OPT_A + 0.9); poseChin(OU.chin, { x: 0, y: 0, z: 0, rot: 0, tf: tc, sitUp: 0.25 + 0.6 * up, sniff: 1, look: Math.sin(tc * 1.3) * 0.35 * (1 - up), earsDown: 0.2 * (1 - up), ph: 0.4 }, 1); }
+  OU.cWrap.visible = pb > 0.01; OU.cWrap.scale.setScalar(HAM_S * Math.max(0.001, pb)); { const up = UD(tc, OPT_B, OPT_B + 0.15, OPT_B + 0.7, OPT_B + 0.9); poseGuineaPig(OU.gp, { tm: tc, sniff: 1, look: Math.sin(tc * 1.5) * 0.4 * (1 - up), squeak: up, pop: clamp01((tc - OPT_B - 0.15) / 0.45) < 1 ? clamp01((tc - OPT_B - 0.15) / 0.45) : 0 }); }
   const zo = smooth(U(tc, PICK - 0.1, BUB + 0.45));
   const cp = [lerp(0.1, 0.0, zo) + Math.sin(tc * 0.7) * 0.01, lerp(0.42, 0.55, zo), lerp(0.62, 1.25, zo)], ct = [0, lerp(0.1, 0.36, zo), lerp(-0.3, -0.33, zo)];
   const cs = r * 0.0025;
@@ -527,7 +527,7 @@ function sub(g, w, u) { const sc = 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * 
 const proj = v => { const p = new THREE.Vector3(...v).project(camera); return [(p.x * 0.5 + 0.5) * OUT_W, (1 - (p.y * 0.5 + 0.5)) * OUT_H]; };
 // stilisierte Kommentar-Blasen (PLATZHALTER: vor dem Upload durch echte Top-Kommentare ersetzen)
 const COMMENTS = ['Rettet den Degu!', 'DEGU!!', 'Team Degu'];
-const TURT_S = 1.05, HAM_S = 1.3;
+const TURT_S = 0.62, HAM_S = 0.95;   // Folge 6: Chinchilla (~0,25 m) / Meerschweinchen (~0,22 m)
 function drawOverlay(g, s) {
   const tc = s.tc, intro = tc < C.MAIN, outro = s.time >= OUTRO_T;
   if (intro && tc < C.BURST) COMMENTS.forEach((txt, k) => { const ta = 0.12 + k * 0.28; const u = clamp01((tc - ta) / 0.25); if (u <= 0) return; const out = clamp01((tc - (C.BURST - 0.2)) / 0.18);
@@ -563,8 +563,8 @@ function drawOverlay(g, s) {
       const k = 1 + 0.06 * Math.sin(tc * 30); g.save(); g.translate(OUT_W / 2, 330); g.scale(k, k); g.rotate(Math.sin(tc * 25) * 0.04); outlined(g, 'RING RING!', 0, 0, 110, '#ff4b4b'); g.restore(); }
     if (tc >= BUB) { const bk = clamp01((tc - BUB - 0.1) / 0.3); const [x, y] = proj([0.0, 0.52 + 0.19 - 100, -0.33]);
       g.save(); g.globalAlpha = bk; outlined(g, 'Nur EIN Tier', x, y - 30, 64 * (0.84 + 0.16 * easeOutBack(bk)), '#ffffff'); outlined(g, 'kann gerettet werden!', x, y + 40, 50 * (0.84 + 0.16 * easeOutBack(bk)), '#ffc531'); g.restore();
-      for (const [nm, tt, xx] of [['SCHILD-', OPT_A, -0.15], ['HAMSTER', OPT_B, 0.15]]) { const k = easeOutBack(clamp01((tc - tt) / 0.3)); if (k <= 0) continue; const [nx, ny] = proj([xx, 0.52 + 0.075 - 100, -0.32]);
-        g.save(); g.translate(nx, ny); g.scale(k, k); if (nm === 'SCHILD-') { outlined(g, 'SCHILD-', 0, -22, 44, '#ffffff'); outlined(g, 'KRÖTE', 0, 22, 44, '#ffffff'); } else outlined(g, nm, 0, 0, 46, '#ffffff'); g.restore(); }
+      for (const [nm, tt, xx] of [['CHINCHILLA', OPT_A, -0.15], ['MEERSCHW.', OPT_B, 0.15]]) { const k = easeOutBack(clamp01((tc - tt) / 0.3)); if (k <= 0) continue; const [nx, ny] = proj([xx, 0.52 + 0.075 - 100, -0.32]);
+        g.save(); g.translate(nx, ny); g.scale(k, k); if (nm === 'MEERSCHW.') { outlined(g, 'MEER-', 0, -22, 42, '#ffffff'); outlined(g, 'SCHWEIN', 0, 22, 42, '#ffffff'); } else outlined(g, nm, 0, 0, 40, '#ffffff'); g.restore(); }
       const ok = easeOutBack(clamp01((tc - ODER) / 0.3)); if (ok > 0) { const [ox, oy] = proj([0, 0.52 - 0.06 - 100, -0.3]); g.save(); g.translate(ox, oy); g.scale(ok, ok); g.fillStyle = '#ffffff'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.arc(0, 0, 58, 0, 7); g.fill(); g.stroke(); outlined(g, 'oder', 0, 2, 40, INK, '#ffffff'); g.restore(); }
       const ck = easeOutBack(clamp01((tc - SCHREIB) / 0.3)); if (ck > 0) { const k = ck * (1 + 0.04 * Math.sin(tc * 8)); g.save(); g.translate(OUT_W / 2, OUT_H * 0.86); g.scale(k, k); g.fillStyle = '#fe2c55'; g.strokeStyle = INK; g.lineWidth = 10; g.beginPath(); g.roundRect(-430, -70, 860, 140, 70); g.fill(); g.stroke(); outlined(g, 'Schreib es in die Kommentare!', 0, 2, 50, '#ffffff'); g.restore(); } } }
   // Untertitel (nicht während Name groß steht, nicht während des Knopfs)
