@@ -205,21 +205,25 @@
   "titel": "Frisur: Kontaktlinsen + Dutt (Gewinner Abstimmung 7, Vorlauf → wie im Restplan) – Haarklammer-Chaos, Optikerin, Dutt, Haarspray (Brösel niest), Walzer-Drehung; Ende: Frage fürs Finale",
   "option": "Gewinner – FRISUR (Vorlauf, Abstimmung 7 noch nicht gelaufen → Option A)",
   "abstimmung_ende": [
-   "JA",
-   "NEIN"
+   "LIMOUSINE",
+   "FAHRRAD"
   ],
   "slot": "2026-12-26 18:00",
-  "status": "v1 fertig, ersetzt durch v2",
+  "status": "eingeplant",
   "hinweis": "v1 (Ende JA/NEIN): HQ-Render 2x fertig 24.12. 00:27, Export 80,8 MB, Checks ok – NICHT eingeplant, weil Nils das Ende geändert hat; Slot 26.12. 18:00 hat v2 (Metricool 483391132). Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN",
-  "dauer_s": 62.0,
+  "dauer_s": 60.38,
   "v2": {
-   "status": "wird eingeplant",
+   "status": "eingeplant",
    "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F14 v2' 23.12. 16:30 (Sitzung session_01GKkCBX4qSLiRHcisSDnAub), Ausgabe out/frames14v2, f14v2/, src/video_f14v2.js; Stimme 60,45 s, Mix 12,4 dB; HQ-Render 2x, 1 Worker seit 17:05 (1814 Bilder)",
    "schnell_video": "videos/2026-12-23-14tage-lena-folge14-v2-schnell.mp4"
   },
   "hinweis_v1": "NICHT MEHR EINPLANEN: v1 (Ende JA/NEIN) ist ersetzt. Slot 26.12. 18:00 bekommt v2 (videos/2026-12-26-14tage-lena-folge14-v2.mp4), eingeplant vom Lauf F14 v2 am 24.12. ~00:50.",
   "v1_video": "videos/2026-12-26-14tage-lena-folge14.mp4",
-  "v1_musikabstand_db": 12.3
+  "v1_musikabstand_db": 12.3,
+  "metricool_id": 483391132,
+  "video": "videos/2026-12-26-14tage-lena-folge14-v2.mp4",
+  "musikabstand_db": 15.2,
+  "hinweis_v2": "v2: Ende LIMO/FAHRRAD (Nils 23.12. abends), höhere Brauen; eingeplant vom Lauf F14 v2 24.12. 00:49 (Metricool 483391132, TikTok + YouTube)."
  },
  {
   "n": 15,

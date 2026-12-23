@@ -1,0 +1,31 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-26-14tage-lena-folge14",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 14: Frisur – Kontaktlinsen + Dutt (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "60,4 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-26 18:00 (TikTok + YouTube, Metricool 483391132, v2)",
+   "metricool_id": 483391132,
+   "vorschau": "vorschau/2026-12-26-14tage-lena-folge14.mp4",
+   "skript": "skripte/14tage-lena-f14.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): neues Staffelende – letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)",
+    "Abstimmungs-Bühne: Lena im Ballkleid neben weißer Stretch-Limo (Schleife, ABI 26) | Lena mit mintfarbenem Hollandrad, Brösel im Weidenkorb (neu: src/fahrzeuge.js)",
+    "Chat am Ende: Jonas „wie kommst du morgen hin?“ – Lena tippt „limo oder fahrrad? 🚗🚲“"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (2× Stills aller Einstellungen + Kontaktblatt 1 Bild/s am MP4), selbst behoben: Abstimmungs-Kamera/Aufbau (Lenas hielten sich an der Hand, Limo verdeckt), lila Hoodie-Stulpen am Ballkleid, Optikerin-Shot (nur Hinterkopf), Regler verdeckte Lenas Gesicht",
+    "Finale 2× SS, 1814 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 80,2 MB"
+   ],
+   "upload": {
+    "text": "18 Haarklammern, eine davon in Brösel 😾 Jetzt gibt's Kontaktlinsen, einen Dutt und so viel Haarspray, dass der Kater dreimal niest. Morgen ist der Ball! Limousine oder Fahrrad? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 14 #shorts"
+   },
+   "video": "videos/2026-12-26-14tage-lena-folge14-v2.mp4"
+  }
+ ]
+}
