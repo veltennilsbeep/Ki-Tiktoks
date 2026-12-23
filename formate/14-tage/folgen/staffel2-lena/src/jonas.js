@@ -60,14 +60,14 @@ function addLockenV1(d, col = HAIR) { const H = d.userData.head; const g = new T
   d.userData.locken = g; return g; }
 
 // ---------- Smoking ----------
-function jacketTex() { const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const x = c.getContext('2d'); const W = 1024, H = 512;
-  x.fillStyle = '#16161a'; x.fillRect(0, 0, W, H); const r = rng(4); for (let i = 0; i < 7000; i++) { x.fillStyle = `rgba(255,255,255,${r() * 0.025})`; x.fillRect(r() * W, r() * H, 2, 1); }
+function jacketTex(base = '#16161a', lap = [40, 40, 46]) { const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const x = c.getContext('2d'); const W = 1024, H = 512;
+  x.fillStyle = base; x.fillRect(0, 0, W, H); const r = rng(4); for (let i = 0; i < 7000; i++) { x.fillStyle = `rgba(255,255,255,${r() * 0.025})`; x.fillRect(r() * W, r() * H, 2, 1); }
   // v: 0 = Saum unten, 1 = Hals; Knopf bei v ≈ 0.43. Zeile im Canvas: y = (1 - v) * H. u = 0.5 vorne.
   const half = v => v < 0.43 ? 0.006 + (0.43 - v) * 0.09 : 0.008 + (v - 0.43) * 0.15;
   const img = x.getImageData(0, 0, W, H); const dt = img.data; const lapelW = 0.034;
   for (let py = 0; py < H; py++) { const v = 1 - py / H; const hw = half(v); for (let px = 0; px < W; px++) { const u = px / W; const du = Math.abs(u - 0.5); const k = (py * W + px) * 4;
     if (du < hw) { dt[k + 3] = 0; continue; }
-    if (v > 0.43 && v < 0.96 && du < hw + lapelW * Math.min(1, (v - 0.43) / 0.12) * (v > 0.85 ? (0.96 - v) / 0.11 : 1)) { const sh = 40 + 18 * Math.sin(px * 0.05 + py * 0.02); dt[k] = sh; dt[k + 1] = sh; dt[k + 2] = sh + 6; } } }
+    if (v > 0.43 && v < 0.96 && du < hw + lapelW * Math.min(1, (v - 0.43) / 0.12) * (v > 0.85 ? (0.96 - v) / 0.11 : 1)) { const sh = 18 * Math.sin(px * 0.05 + py * 0.02); dt[k] = lap[0] + sh; dt[k + 1] = lap[1] + sh; dt[k + 2] = lap[2] + sh; } } }
   x.putImageData(img, 0, 0);
   // Knopf, Brusttasche mit Einstecktuch, Seitentaschen
   x.fillStyle = '#050507'; x.beginPath(); x.arc(0.5 * W + 6, (1 - 0.42) * H, 7, 0, 7); x.fill();
@@ -79,15 +79,15 @@ function jacketGeo(st) { const NU = 72, NV = 40, y0 = -0.17, y1 = 0.6; const pos
     const p = torsoSurface(st, ph, y, off); pos.push(p.x, p.y, p.z); uv.push(u, v); } }
   for (let j = 0; j < NV; j++) for (let i = 0; i < NU; i++) { const a = j * (NU + 1) + i, b = a + 1, c = a + NU + 1, e = c + 1; idx.push(a, b, c, b, e, c); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g; }
-export function addSmoking(d, v1 = false) { const U = d.userData, st = U.state, P = U.parts;
-  const black = new THREE.MeshStandardMaterial({ color: 0x18181c, roughness: 0.55, envMapIntensity: 0.5 });
-  const jm = new THREE.MeshStandardMaterial({ map: jacketTex(), alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.5, envMapIntensity: 0.55 });
+export function addSmoking(d, v1 = false, o = {}) { const U = d.userData, st = U.state, P = U.parts;   // o: { jacket: '#css', lapel: [r,g,b], sleeve, pants, bow (Farben), krawatte: Farbe → Krawatte statt Fliege }
+  const black = new THREE.MeshStandardMaterial({ color: o.sleeve ?? 0x18181c, roughness: 0.55, envMapIntensity: 0.5 });
+  const jm = new THREE.MeshStandardMaterial({ map: jacketTex(o.jacket, o.lapel), alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.5, envMapIntensity: 0.55 });
   const jk = new THREE.Mesh(jacketGeo(st), jm); jk.castShadow = jk.receiveShadow = true; P.add(jk); U.jacket = jk;
   // Ärmel schwarz (Hemd-Manschetten bleiben weiß), Hose + Gürtelbund schwarz, Schuhe schwarz glänzend
   const sleeve = U.shirtMat; const footSet = new Set(); U.feet.forEach(f => f.traverse(o => footSet.add(o)));
   const pantMats = new Set(); [...U.legs, ...U.knees].forEach(l => l.traverse(o => { if (o.isMesh && !footSet.has(o) && o.material !== sleeve) pantMats.add(o.material); }));
   const skinMat = (() => { let m = null; U.hands[0].traverse(o => { if (!m && o.isMesh) m = o.material; }); return m; })(); pantMats.delete(skinMat);
-  const pantsM = new THREE.MeshStandardMaterial({ color: 0x1a1a1f, roughness: 0.6 }); const shoeM = new THREE.MeshStandardMaterial({ color: 0x0c0c0e, roughness: 0.18, metalness: 0.2, envMapIntensity: 1.0 });
+  const pantsM = new THREE.MeshStandardMaterial({ color: o.pants ?? 0x1a1a1f, roughness: 0.6 }); const shoeM = new THREE.MeshStandardMaterial({ color: 0x0c0c0e, roughness: 0.18, metalness: 0.2, envMapIntensity: 1.0 });
   const shirtW = new THREE.MeshStandardMaterial({ color: 0xf6f6f3, roughness: 0.75 });
   d.traverse(o => { if (!o.isMesh || footSet.has(o)) return; if (o.material === sleeve) o.material = o.parent === P ? shirtW : black; else if (pantMats.has(o.material)) o.material = pantsM; else if (o.material?.color && o.material.color.getHex() === 0x2a4373) o.material = pantsM; });
   P.children.forEach(o => { if (o.isMesh && o.geometry?.type === 'LatheGeometry' && o.material?.map && o.material !== shirtW && o.position.y === 0) { const bb = new THREE.Box3().setFromObject(o); if (bb.max.y - bb.min.y < 0.4 && o.geometry.parameters?.points?.[0]?.y < -0.1) o.material = pantsM; } });
@@ -95,10 +95,14 @@ export function addSmoking(d, v1 = false) { const U = d.userData, st = U.state, 
   U.head.children.forEach(o => { if (o.isMesh && Math.abs(o.position.y - 0.14) < 0.002 && Math.abs(o.position.z - 0.165) < 0.002) { o.scale.multiplyScalar(0.72); o.position.z -= 0.006; o.material = o.material.clone(); o.material.color.copy(skinMat.color); } });
   U.feet.forEach(f => f.traverse(o => { if (o.isMesh) o.material = shoeM; }));
   // Fliege (Schleife: zwei Flügel mit eingezogener Mitte + Knoten)
-  const bm = new THREE.MeshStandardMaterial({ color: 0x0e0e12, roughness: 0.35, envMapIntensity: 0.8 }); const bs = new THREE.Shape(); bs.moveTo(0, 0.006); bs.bezierCurveTo(0.012, 0.012, 0.03, 0.022, 0.04, 0.018); bs.quadraticCurveTo(0.046, 0, 0.04, -0.018); bs.bezierCurveTo(0.03, -0.022, 0.012, -0.012, 0, -0.006); bs.closePath();
+  const bm = new THREE.MeshStandardMaterial({ color: o.bow ?? 0x0e0e12, roughness: 0.35, envMapIntensity: 0.8 }); const bs = new THREE.Shape(); bs.moveTo(0, 0.006); bs.bezierCurveTo(0.012, 0.012, 0.03, 0.022, 0.04, 0.018); bs.quadraticCurveTo(0.046, 0, 0.04, -0.018); bs.bezierCurveTo(0.03, -0.022, 0.012, -0.012, 0, -0.006); bs.closePath();
   const bg = new THREE.ExtrudeGeometry(bs, { depth: 0.008, bevelEnabled: true, bevelThickness: 0.004, bevelSize: 0.003, bevelSegments: 3, curveSegments: 10 }); bg.translate(0, 0, -0.004);
   const bow = new THREE.Group(); for (const s2 of [-1, 1]) { const w = new THREE.Mesh(bg, bm); w.scale.x = s2; w.castShadow = true; bow.add(w); } const kn = new THREE.Mesh(new THREE.BoxGeometry(0.014, 0.016, 0.014), bm); bow.add(kn);
-  if (v1) { bow.position.set(0, 0.566, 0.112); bow.rotation.x = -0.3; } else { bow.position.set(0, 0.563, 0.138); bow.rotation.x = -0.22; bow.scale.setScalar(1.2); } P.add(bow); U.fliege = bow;
+  if (v1) { bow.position.set(0, 0.566, 0.112); bow.rotation.x = -0.3; } else { bow.position.set(0, 0.563, 0.138); bow.rotation.x = -0.22; bow.scale.setScalar(1.2); } if (o.krawatte == null) { P.add(bow); U.fliege = bow; } else { // lange Krawatte, folgt der Hemdbrust
+    const tm = new THREE.MeshStandardMaterial({ color: o.krawatte, roughness: 0.45, side: THREE.DoubleSide }); const NV = 16, pos = [], idx = []; const y0 = 0.565, y1 = 0.27;
+    for (let j = 0; j <= NV; j++) { const v = j / NV; const y = y0 + (y1 - y0) * v; const w = v < 0.06 ? 0.012 : v > 0.9 ? 0.026 * (1 - (v - 0.9) / 0.1 * 0.9) : 0.012 + 0.016 * v; for (const sx of [-1, 1]) { const q = torsoSurface(st, sx * w / 0.13, y, 0.022); pos.push(q.x, q.y, q.z); } }
+    for (let j = 0; j < NV; j++) { const a = j * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); tg.setIndex(idx); tg.computeVertexNormals();
+    const tie = new THREE.Mesh(tg, tm); tie.castShadow = true; P.add(tie); const knot = new THREE.Mesh(new THREE.BoxGeometry(0.026, 0.026, 0.016), tm); knot.position.set(0, 0.56, 0.135); knot.rotation.x = -0.25; P.add(knot); U.krawatte = tie; }
   return d; }
 export function makeJonas(person, st = JONAS, o = {}) { const d = person(st); if (o.v1) addLockenV1(d); else addLocken(d); addSmoking(d, !!o.v1); d.userData.isJonas = true; d.userData.defaultFace = 'smug'; return d; }
 
