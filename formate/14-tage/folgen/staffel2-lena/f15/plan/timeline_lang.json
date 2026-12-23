@@ -1,0 +1,1226 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.96,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.2
+},
+{
+"w": "ist",
+"start": 0.24,
+"end": 0.427
+},
+{
+"w": "Lena.",
+"start": 0.48,
+"end": 0.96
+}
+]
+},
+{
+"text": "Sie hat sich gerade Parfum aufgesprüht.",
+"start": 1.28,
+"end": 3.6,
+"words": [
+{
+"w": "Sie",
+"start": 1.28,
+"end": 1.44
+},
+{
+"w": "hat",
+"start": 1.48,
+"end": 1.52
+},
+{
+"w": "sich",
+"start": 1.6,
+"end": 1.68
+},
+{
+"w": "gerade",
+"start": 1.76,
+"end": 2.0
+},
+{
+"w": "Parfum",
+"start": 2.08,
+"end": 2.48
+},
+{
+"w": "aufgesprüht.",
+"start": 2.6,
+"end": 3.6
+}
+]
+},
+{
+"text": "Leider war es das Raumspray aus dem Bad.",
+"start": 3.68,
+"end": 6.08,
+"words": [
+{
+"w": "Leider",
+"start": 3.68,
+"end": 4.0
+},
+{
+"w": "war",
+"start": 4.08,
+"end": 4.24
+},
+{
+"w": "es",
+"start": 4.28,
+"end": 4.32
+},
+{
+"w": "das",
+"start": 4.4,
+"end": 4.48
+},
+{
+"w": "Raumspray",
+"start": 4.56,
+"end": 5.04
+},
+{
+"w": "aus",
+"start": 5.12,
+"end": 5.2
+},
+{
+"w": "dem",
+"start": 5.28,
+"end": 5.36
+},
+{
+"w": "Bad.",
+"start": 5.44,
+"end": 6.08
+}
+]
+},
+{
+"text": "Jetzt riecht sie nach Frühlingswiese.",
+"start": 6.16,
+"end": 8.12,
+"words": [
+{
+"w": "Jetzt",
+"start": 6.16,
+"end": 6.4
+},
+{
+"w": "riecht",
+"start": 6.48,
+"end": 6.64
+},
+{
+"w": "sie",
+"start": 6.72,
+"end": 6.8
+},
+{
+"w": "nach",
+"start": 6.853,
+"end": 6.96
+},
+{
+"w": "Frühlingswiese.",
+"start": 7.04,
+"end": 8.12
+}
+]
+},
+{
+"text": "Und das war Lena vor vierzehn Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 8.4,
+"end": 14.8,
+"words": [
+{
+"w": "Und",
+"start": 8.4,
+"end": 8.56
+},
+{
+"w": "das",
+"start": 8.68,
+"end": 8.8
+},
+{
+"w": "war",
+"start": 8.88,
+"end": 8.96
+},
+{
+"w": "Lena",
+"start": 9.0,
+"end": 9.28
+},
+{
+"w": "vor",
+"start": 9.36,
+"end": 9.44
+},
+{
+"w": "vierzehn",
+"start": 9.56,
+"end": 9.84
+},
+{
+"w": "Tagen,",
+"start": 9.92,
+"end": 10.48
+},
+{
+"w": "als",
+"start": 10.56,
+"end": 10.64
+},
+{
+"w": "ihr",
+"start": 10.693,
+"end": 10.8
+},
+{
+"w": "Kater",
+"start": 10.84,
+"end": 11.12
+},
+{
+"w": "aus",
+"start": 11.28,
+"end": 11.44
+},
+{
+"w": "Versehen",
+"start": 11.56,
+"end": 11.92
+},
+{
+"w": "ihren",
+"start": 11.96,
+"end": 12.16
+},
+{
+"w": "Schwarm",
+"start": 12.24,
+"end": 12.48
+},
+{
+"w": "Jonas",
+"start": 12.56,
+"end": 13.04
+},
+{
+"w": "zum",
+"start": 13.093,
+"end": 13.2
+},
+{
+"w": "Abiball",
+"start": 13.28,
+"end": 13.76
+},
+{
+"w": "eingeladen",
+"start": 13.84,
+"end": 14.24
+},
+{
+"w": "hat.",
+"start": 14.32,
+"end": 14.8
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 14.88,
+"end": 15.6,
+"words": [
+{
+"w": "Das",
+"start": 14.88,
+"end": 14.96
+},
+{
+"w": "Problem:",
+"start": 15.04,
+"end": 15.6
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist heute Abend.",
+"start": 15.76,
+"end": 20.24,
+"words": [
+{
+"w": "Jonas",
+"start": 15.76,
+"end": 16.16
+},
+{
+"w": "hat",
+"start": 16.24,
+"end": 16.32
+},
+{
+"w": "sie",
+"start": 16.4,
+"end": 16.48
+},
+{
+"w": "noch",
+"start": 16.6,
+"end": 16.72
+},
+{
+"w": "nie",
+"start": 16.8,
+"end": 17.04
+},
+{
+"w": "ohne",
+"start": 17.08,
+"end": 17.28
+},
+{
+"w": "Kapuze",
+"start": 17.32,
+"end": 17.76
+},
+{
+"w": "gesehen,",
+"start": 17.8,
+"end": 18.48
+},
+{
+"w": "und",
+"start": 18.56,
+"end": 18.64
+},
+{
+"w": "der",
+"start": 18.68,
+"end": 18.72
+},
+{
+"w": "Ball",
+"start": 18.8,
+"end": 19.04
+},
+{
+"w": "ist",
+"start": 19.12,
+"end": 19.2
+},
+{
+"w": "heute",
+"start": 19.24,
+"end": 19.44
+},
+{
+"w": "Abend.",
+"start": 19.52,
+"end": 20.24
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 20.56,
+"end": 22.8,
+"words": [
+{
+"w": "Und",
+"start": 20.56,
+"end": 20.64
+},
+{
+"w": "jetzt",
+"start": 20.72,
+"end": 20.88
+},
+{
+"w": "das,",
+"start": 20.96,
+"end": 21.24
+},
+{
+"w": "was",
+"start": 21.28,
+"end": 21.44
+},
+{
+"w": "knapp",
+"start": 21.52,
+"end": 21.68
+},
+{
+"w": "verloren",
+"start": 21.76,
+"end": 22.16
+},
+{
+"w": "hat:",
+"start": 22.24,
+"end": 22.8
+}
+]
+},
+{
+"text": "Parfum.",
+"start": 22.92,
+"end": 23.36,
+"words": [
+{
+"w": "Parfum.",
+"start": 22.92,
+"end": 23.36
+}
+]
+},
+{
+"text": "Lenas Zimmer riecht seit Jahren nach Chips und Katze.",
+"start": 23.76,
+"end": 26.72,
+"words": [
+{
+"w": "Lenas",
+"start": 23.76,
+"end": 24.08
+},
+{
+"w": "Zimmer",
+"start": 24.16,
+"end": 24.4
+},
+{
+"w": "riecht",
+"start": 24.48,
+"end": 24.64
+},
+{
+"w": "seit",
+"start": 24.68,
+"end": 24.88
+},
+{
+"w": "Jahren",
+"start": 24.96,
+"end": 25.28
+},
+{
+"w": "nach",
+"start": 25.36,
+"end": 25.52
+},
+{
+"w": "Chips",
+"start": 25.6,
+"end": 26.0
+},
+{
+"w": "und",
+"start": 26.08,
+"end": 26.16
+},
+{
+"w": "Katze.",
+"start": 26.24,
+"end": 26.72
+}
+]
+},
+{
+"text": "Und Lena riecht es nicht mal mehr.",
+"start": 27.04,
+"end": 28.64,
+"words": [
+{
+"w": "Und",
+"start": 27.04,
+"end": 27.2
+},
+{
+"w": "Lena",
+"start": 27.28,
+"end": 27.6
+},
+{
+"w": "riecht",
+"start": 27.68,
+"end": 27.92
+},
+{
+"w": "es",
+"start": 27.96,
+"end": 28.0
+},
+{
+"w": "nicht",
+"start": 28.08,
+"end": 28.16
+},
+{
+"w": "mal",
+"start": 28.24,
+"end": 28.32
+},
+{
+"w": "mehr.",
+"start": 28.4,
+"end": 28.64
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 29.28,
+"end": 30.64,
+"words": [
+{
+"w": "Verbesserung",
+"start": 29.28,
+"end": 29.76
+},
+{
+"w": "Nummer",
+"start": 29.84,
+"end": 30.0
+},
+{
+"w": "eins:",
+"start": 30.16,
+"end": 30.64
+}
+]
+},
+{
+"text": "die Parfümerie.",
+"start": 30.8,
+"end": 31.84,
+"words": [
+{
+"w": "die",
+"start": 30.8,
+"end": 30.88
+},
+{
+"w": "Parfümerie.",
+"start": 31.0,
+"end": 31.84
+}
+]
+},
+{
+"text": "Lena testet so viele Proben, dass ihr Arm voller Duftstreifen klebt.",
+"start": 32.08,
+"end": 36.24,
+"words": [
+{
+"w": "Lena",
+"start": 32.08,
+"end": 32.32
+},
+{
+"w": "testet",
+"start": 32.4,
+"end": 32.8
+},
+{
+"w": "so",
+"start": 32.88,
+"end": 32.96
+},
+{
+"w": "viele",
+"start": 33.04,
+"end": 33.2
+},
+{
+"w": "Proben,",
+"start": 33.36,
+"end": 33.76
+},
+{
+"w": "dass",
+"start": 33.813,
+"end": 33.92
+},
+{
+"w": "ihr",
+"start": 33.96,
+"end": 34.08
+},
+{
+"w": "Arm",
+"start": 34.16,
+"end": 34.4
+},
+{
+"w": "voller",
+"start": 34.48,
+"end": 34.72
+},
+{
+"w": "Duftstreifen",
+"start": 34.8,
+"end": 35.44
+},
+{
+"w": "klebt.",
+"start": 35.52,
+"end": 36.24
+}
+]
+},
+{
+"text": "Nach der zwölften Probe riecht sie gar nichts mehr.",
+"start": 36.32,
+"end": 38.88,
+"words": [
+{
+"w": "Nach",
+"start": 36.32,
+"end": 36.4
+},
+{
+"w": "der",
+"start": 36.48,
+"end": 36.56
+},
+{
+"w": "zwölften",
+"start": 36.64,
+"end": 36.96
+},
+{
+"w": "Probe",
+"start": 37.04,
+"end": 37.44
+},
+{
+"w": "riecht",
+"start": 37.52,
+"end": 37.68
+},
+{
+"w": "sie",
+"start": 37.76,
+"end": 37.84
+},
+{
+"w": "gar",
+"start": 37.92,
+"end": 38.0
+},
+{
+"w": "nichts",
+"start": 38.08,
+"end": 38.28
+},
+{
+"w": "mehr.",
+"start": 38.32,
+"end": 38.88
+}
+]
+},
+{
+"text": "Die Verkäuferin hält ihr Kaffeebohnen unter die Nase.",
+"start": 38.92,
+"end": 41.56,
+"words": [
+{
+"w": "Die",
+"start": 38.92,
+"end": 38.96
+},
+{
+"w": "Verkäuferin",
+"start": 39.04,
+"end": 39.6
+},
+{
+"w": "hält",
+"start": 39.68,
+"end": 39.84
+},
+{
+"w": "ihr",
+"start": 39.893,
+"end": 40.0
+},
+{
+"w": "Kaffeebohnen",
+"start": 40.08,
+"end": 40.64
+},
+{
+"w": "unter",
+"start": 40.76,
+"end": 40.88
+},
+{
+"w": "die",
+"start": 40.92,
+"end": 40.96
+},
+{
+"w": "Nase.",
+"start": 41.04,
+"end": 41.56
+}
+]
+},
+{
+"text": "Am Ende nimmt sie ein leichtes Parfum mit Vanille.",
+"start": 41.76,
+"end": 44.56,
+"words": [
+{
+"w": "Am",
+"start": 41.76,
+"end": 41.92
+},
+{
+"w": "Ende",
+"start": 42.0,
+"end": 42.16
+},
+{
+"w": "nimmt",
+"start": 42.24,
+"end": 42.4
+},
+{
+"w": "sie",
+"start": 42.48,
+"end": 42.56
+},
+{
+"w": "ein",
+"start": 42.64,
+"end": 42.72
+},
+{
+"w": "leichtes",
+"start": 42.8,
+"end": 43.12
+},
+{
+"w": "Parfum",
+"start": 43.2,
+"end": 43.6
+},
+{
+"w": "mit",
+"start": 43.68,
+"end": 43.76
+},
+{
+"w": "Vanille.",
+"start": 43.88,
+"end": 44.56
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 44.88,
+"end": 46.4,
+"words": [
+{
+"w": "Verbesserung",
+"start": 44.88,
+"end": 45.44
+},
+{
+"w": "Nummer",
+"start": 45.48,
+"end": 45.6
+},
+{
+"w": "zwei:",
+"start": 45.76,
+"end": 46.4
+}
+]
+},
+{
+"text": "ein Anstecker für Jonas.",
+"start": 46.48,
+"end": 47.92,
+"words": [
+{
+"w": "ein",
+"start": 46.48,
+"end": 46.56
+},
+{
+"w": "Anstecker",
+"start": 46.72,
+"end": 47.2
+},
+{
+"w": "für",
+"start": 47.28,
+"end": 47.36
+},
+{
+"w": "Jonas.",
+"start": 47.44,
+"end": 47.92
+}
+]
+},
+{
+"text": "Eine kleine weiße Rose.",
+"start": 48.16,
+"end": 50.0,
+"words": [
+{
+"w": "Eine",
+"start": 48.16,
+"end": 48.4
+},
+{
+"w": "kleine",
+"start": 48.52,
+"end": 48.88
+},
+{
+"w": "weiße",
+"start": 48.96,
+"end": 49.28
+},
+{
+"w": "Rose.",
+"start": 49.36,
+"end": 50.0
+}
+]
+},
+{
+"text": "Lena übt das Anstecken an Brösel.",
+"start": 50.24,
+"end": 52.28,
+"words": [
+{
+"w": "Lena",
+"start": 50.24,
+"end": 50.48
+},
+{
+"w": "übt",
+"start": 50.56,
+"end": 50.72
+},
+{
+"w": "das",
+"start": 50.8,
+"end": 50.88
+},
+{
+"w": "Anstecken",
+"start": 50.96,
+"end": 51.36
+},
+{
+"w": "an",
+"start": 51.44,
+"end": 51.52
+},
+{
+"w": "Brösel.",
+"start": 51.6,
+"end": 52.28
+}
+]
+},
+{
+"text": "Brösel hält erstaunlich still.",
+"start": 52.48,
+"end": 54.24,
+"words": [
+{
+"w": "Brösel",
+"start": 52.48,
+"end": 52.96
+},
+{
+"w": "hält",
+"start": 53.04,
+"end": 53.2
+},
+{
+"w": "erstaunlich",
+"start": 53.28,
+"end": 53.84
+},
+{
+"w": "still.",
+"start": 54.0,
+"end": 54.24
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 54.88,
+"end": 56.32,
+"words": [
+{
+"w": "Verbesserung",
+"start": 54.88,
+"end": 55.36
+},
+{
+"w": "Nummer",
+"start": 55.44,
+"end": 55.6
+},
+{
+"w": "drei:",
+"start": 55.68,
+"end": 56.32
+}
+]
+},
+{
+"text": "die Generalprobe.",
+"start": 56.4,
+"end": 57.36,
+"words": [
+{
+"w": "die",
+"start": 56.4,
+"end": 56.48
+},
+{
+"w": "Generalprobe.",
+"start": 56.72,
+"end": 57.36
+}
+]
+},
+{
+"text": "Kleid, Heels, Make-up, Gelnägel, Dutt und Parfum.",
+"start": 57.76,
+"end": 61.6,
+"words": [
+{
+"w": "Kleid,",
+"start": 57.76,
+"end": 58.4
+},
+{
+"w": "Heels,",
+"start": 58.48,
+"end": 59.04
+},
+{
+"w": "Make-up,",
+"start": 59.12,
+"end": 59.68
+},
+{
+"w": "Gelnägel,",
+"start": 59.76,
+"end": 60.48
+},
+{
+"w": "Dutt",
+"start": 60.56,
+"end": 60.88
+},
+{
+"w": "und",
+"start": 60.96,
+"end": 61.04
+},
+{
+"w": "Parfum.",
+"start": 61.12,
+"end": 61.6
+}
+]
+},
+{
+"text": "Lena dreht sich einmal vor dem Spiegel.",
+"start": 61.92,
+"end": 63.96,
+"words": [
+{
+"w": "Lena",
+"start": 61.92,
+"end": 62.24
+},
+{
+"w": "dreht",
+"start": 62.32,
+"end": 62.48
+},
+{
+"w": "sich",
+"start": 62.56,
+"end": 62.72
+},
+{
+"w": "einmal",
+"start": 62.8,
+"end": 62.96
+},
+{
+"w": "vor",
+"start": 63.04,
+"end": 63.12
+},
+{
+"w": "dem",
+"start": 63.2,
+"end": 63.28
+},
+{
+"w": "Spiegel.",
+"start": 63.36,
+"end": 63.96
+}
+]
+},
+{
+"text": "Brösel fällt vor Staunen vom Bett.",
+"start": 64.16,
+"end": 66.48,
+"words": [
+{
+"w": "Brösel",
+"start": 64.16,
+"end": 64.64
+},
+{
+"w": "fällt",
+"start": 64.72,
+"end": 64.96
+},
+{
+"w": "vor",
+"start": 65.04,
+"end": 65.12
+},
+{
+"w": "Staunen",
+"start": 65.2,
+"end": 65.6
+},
+{
+"w": "vom",
+"start": 65.68,
+"end": 65.84
+},
+{
+"w": "Bett.",
+"start": 65.88,
+"end": 66.48
+}
+]
+},
+{
+"text": "Vorher Raumspray, nachher Ballkönigin.",
+"start": 66.56,
+"end": 69.4,
+"words": [
+{
+"w": "Vorher",
+"start": 66.56,
+"end": 66.88
+},
+{
+"w": "Raumspray,",
+"start": 66.96,
+"end": 67.76
+},
+{
+"w": "nachher",
+"start": 67.84,
+"end": 68.24
+},
+{
+"w": "Ballkönigin.",
+"start": 68.4,
+"end": 69.4
+}
+]
+},
+{
+"text": "Heute Abend ist der Ball, und Jonas klingelt gleich.",
+"start": 69.68,
+"end": 72.56,
+"words": [
+{
+"w": "Heute",
+"start": 69.68,
+"end": 69.92
+},
+{
+"w": "Abend",
+"start": 70.0,
+"end": 70.24
+},
+{
+"w": "ist",
+"start": 70.32,
+"end": 70.4
+},
+{
+"w": "der",
+"start": 70.48,
+"end": 70.56
+},
+{
+"w": "Ball,",
+"start": 70.64,
+"end": 71.12
+},
+{
+"w": "und",
+"start": 71.2,
+"end": 71.28
+},
+{
+"w": "Jonas",
+"start": 71.36,
+"end": 71.68
+},
+{
+"w": "klingelt",
+"start": 71.76,
+"end": 72.0
+},
+{
+"w": "gleich.",
+"start": 72.08,
+"end": 72.56
+}
+]
+},
+{
+"text": "Soll Lena ihm sagen, dass die Einladung eigentlich ein Versehen war?",
+"start": 72.72,
+"end": 76.32,
+"words": [
+{
+"w": "Soll",
+"start": 72.72,
+"end": 72.88
+},
+{
+"w": "Lena",
+"start": 72.96,
+"end": 73.2
+},
+{
+"w": "ihm",
+"start": 73.24,
+"end": 73.36
+},
+{
+"w": "sagen,",
+"start": 73.4,
+"end": 73.707
+},
+{
+"w": "dass",
+"start": 73.733,
+"end": 73.84
+},
+{
+"w": "die",
+"start": 73.92,
+"end": 74.0
+},
+{
+"w": "Einladung",
+"start": 74.08,
+"end": 74.64
+},
+{
+"w": "eigentlich",
+"start": 74.68,
+"end": 75.12
+},
+{
+"w": "ein",
+"start": 75.16,
+"end": 75.2
+},
+{
+"w": "Versehen",
+"start": 75.28,
+"end": 75.68
+},
+{
+"w": "war?",
+"start": 75.76,
+"end": 76.32
+}
+]
+},
+{
+"text": "Ja oder nein?",
+"start": 76.4,
+"end": 77.52,
+"words": [
+{
+"w": "Ja",
+"start": 76.4,
+"end": 76.64
+},
+{
+"w": "oder",
+"start": 76.72,
+"end": 76.88
+},
+{
+"w": "nein?",
+"start": 76.96,
+"end": 77.52
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 77.6,
+"end": 79.04,
+"words": [
+{
+"w": "Kommentiert",
+"start": 77.6,
+"end": 78.08
+},
+{
+"w": "ein",
+"start": 78.24,
+"end": 78.4
+},
+{
+"w": "Wort.",
+"start": 78.48,
+"end": 79.04
+}
+]
+}
+],
+"duration": 79.29
+}
