@@ -70,8 +70,12 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 16.–19.12. | Tims Haus T2 / T3 / T4 / T5 / T6 | TikTok | **127.026** / 30.998 / 22.760 / 21.293 / 29.634 | – | – | Stand 22.12. |
 | 22.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 114 → 179 → **187** (20.→22.12.) |
 | 22.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (22.–24.12.) | – | – | seit T7 (20.12.) keine Folge – T8 RASEN/HAUSTÜR fehlt den zweiten Tag |
+| 20.12. | Tims Haus T7 Dach | TikTok | 15.968 | – | – | 941 Likes, 39 Komm. (Stand 23.12.) – steht still |
+| 19.12. | Tims Haus T6 Fassade / T7 Dach | YouTube | **25.431** / 3.519 | Ø 32 / 34 s | – | T6 bestes Ronblox-YouTube-Video (Stand 23.12.) |
+| 23.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (23.–25.12.) | – | – | dritter leerer Tag seit T7; Abos 188 |
 
 ## Erkenntnisse
+- 23.12. (Analyse): Tims Haus ist weiter gut, wenn etwas kommt – T6 Fassade holt jetzt auch auf YouTube 25,4k (Ø 32 s). Aber seit 20.12. keine Folge, T7 steht bei 16k, Abos stagnieren (188). T8 RASEN/HAUSTÜR fehlt den dritten Tag.
 - 22.12. (Analyse): Tims Haus steht still, weil nichts kommt: T7 Dach wächst kaum noch (15,3k), seit 20.12. keine neue Folge. YouTube-Abos trotzdem +73 (187). Die Serie lebt vom Takt – je länger T8 fehlt, desto mehr verpufft die Abstimmung.
 - 21.12. (Analyse): **Tims Haus hält das Niveau:** T6 Fassade 28,9k nach ~36 h (Verdreifachung über Nacht), T7 Dach 13,1k nach ~18 h (T5: 16,8k). Die Serie liegt stabil bei 20–30k pro Folge, T2 bei 125k. Aber ab heute ist nichts eingeplant – jeder leere Tag kostet, wie bei 14 Tage nach dem 17.12. Nächste Folge (RASEN/HAUSTÜR) braucht den Chat.
 - 20.12. (Analyse): **Der Abfall bei Tims Haus stoppt:** T5 Sofa 16,8k nach ~18 h, T6 Fassade 9,1k nach ~12 h – T6 liegt über T4 (7,6k) zur gleichen Zeit. T2 jetzt 114k. Die Serie hat sich bei ~15–25k pro Folge eingependelt (wie 14 Tage F11–F14). Nach T7 Dach (heute 13:00) ist nichts eingeplant – nächste Folge (RASEN oder HAUSTÜR) muss aus dem Chat kommen, sonst reißt der Takt.

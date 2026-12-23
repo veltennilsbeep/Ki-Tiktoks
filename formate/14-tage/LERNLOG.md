@@ -71,7 +71,12 @@
 | 19.12. | Lena F1 | YouTube | 19.531 | Ø 17 s (44 %) | – | erste YouTube-Werte Staffel 2 (Metricool bis 19.12.) |
 | 22.12. | (Kanal gesamt) | YouTube | – | – | – | Abos 8.030 → 8.350 → **9.080** (+1.050 in zwei Tagen) |
 | 22.12. | (Metricool) | TikTok + YouTube | eingeplant: F5 Zähne 10:00, F6 Brille 18:00 | – | – | F7 Monobraue in Arbeit (für 23.12. 10:00) |
+| 22.12. | **Lena F5 Zähne (64 s, 10:06)** / **F6 Brille (65 s, 18:07)** | TikTok | **27.083** / **31.034** | – | – | 1.386 / 1.187 Likes, 105 / 54 Komm. nach ~21 / ~13 h (Stand 23.12.) |
+| 19.–21.12. | Lena F1 / F2 Haare / F3 Zimmer / F4 Pickel | TikTok | 83.275 / **256.570** / 44.930 / **155.708** | – | – | F4 378 Shares, 237 Komm. (Stand 23.12.) |
+| 19./20.12. | Lena F1 / F2 | YouTube | 74.913 / 44.520 | Ø 17 s / Ø 23 s | – | Stand 23.12. |
+| 23.12. | (Kanal gesamt / Metricool) | YouTube | – | – | – | Abos 9.080 → **10.300** (+1.220 an einem Tag); eingeplant F7 v2 10:00 + F8 18:00 |
 
+- 23.12. (Analyse): **F4 Pickel explodiert (155,7k), F2 Haare 256,6k, YouTube +1.220 Abos an einem Tag (10.300).** Die 22.12.-Folgen starten schwächer: F5 Zähne 27,1k nach 21 h (10-Uhr-Slot, wie F3), F6 Brille 31,0k nach 13 h (F4 hatte 43k nach 11 h) – passt zu Nils’ Urteil, dass F6 zu sehr Daniels Brillen-Folge kopiert. 10 Uhr ist auf ron.films weiter der schwächere Slot. Kein Umbau nötig, aber jede Folge braucht eigene Gags (Nils, 22.12.).
 - 22.12. (Analyse): **Staffel 2 hebt ab: Lena F2 Haare 197k (×4 über Nacht), F4 Pickel 43k nach ~11 h, YouTube +1.050 Abos in zwei Tagen (9.080).** F3 Zimmer (einzige 10-Uhr-Folge) ist mit 32,8k nach 20 h die schwächste – erste Spur, dass 18 Uhr auf ron.films besser zieht; mit F5 (10:00) vs. F6 (18:00) heute prüfen. Takt steht: 22.12. beide Slots belegt, F7 läuft.
 - 21.12. (Analyse): **Lena F2 Haare 46,8k nach ~11 h – 1,7× F1 zur gleichen Zeit.** Staffel 2 wächst also von Folge zu Folge, das ist besser als Staffel 1 im gleichen Stadium (F2 Duschen: 41k nach 13 h, aber nach viralem F1). F1 liegt bei 59k. Das Problem bleibt der Takt: Für heute 10:00 und 18:00 ist in Metricool noch nichts eingeplant (F3 im Render, F4 ungerendert). Fällt der Tag aus, verpufft der Schwung von F2.
 - 20.12. (Analyse): **Staffel 2 ist gut angelaufen: Lena F1 27,9k nach ~11 h** (Staffel-1-Folgen F13/F14 lagen nach 13 h bei 10–29k). YouTube +50 Abos (8.030). Aber: In Metricool ist für ron.films **20.–22.12. nichts eingeplant** – die Abstimmung HAARE/ZIMMER aus F1 läuft, F2 muss schnell kommen (Läufe 2f-A/B bzw. Chat), sonst verpufft der Start wie nach dem 17.12.
