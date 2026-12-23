@@ -170,7 +170,8 @@
   "option": "Gewinner – MAKE-UP",
   "slot": "2026-12-25 18:00",
   "status": "in arbeit",
-  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW)"
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); Stimme v2 geschnitten 61,09 s (v1 59,35 s → Satz „Das Tuch sieht danach aus wie ein Regenbogen.“ ergänzt)",
+  "dauer_s": 61.09
  },
  {
   "n": 13,

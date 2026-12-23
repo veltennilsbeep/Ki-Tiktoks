@@ -1,0 +1,1184 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.259
+},
+{
+"w": "ist",
+"start": 0.259,
+"end": 0.481
+},
+{
+"w": "Lena.",
+"start": 0.481,
+"end": 0.889
+}
+]
+},
+{
+"text": "Sie hat sich gerade zum ersten Mal geschminkt.",
+"start": 1.004,
+"end": 3.098,
+"words": [
+{
+"w": "Sie",
+"start": 1.004,
+"end": 1.143
+},
+{
+"w": "hat",
+"start": 1.143,
+"end": 1.285
+},
+{
+"w": "sich",
+"start": 1.285,
+"end": 1.484
+},
+{
+"w": "gerade",
+"start": 1.484,
+"end": 1.875
+},
+{
+"w": "zum",
+"start": 1.875,
+"end": 2.091
+},
+{
+"w": "ersten",
+"start": 2.091,
+"end": 2.451
+},
+{
+"w": "Mal",
+"start": 2.451,
+"end": 2.668
+},
+{
+"w": "geschminkt.",
+"start": 2.668,
+"end": 3.098
+}
+]
+},
+{
+"text": "Nach einem Tutorial in doppelter Geschwindigkeit.",
+"start": 3.153,
+"end": 5.394,
+"words": [
+{
+"w": "Nach",
+"start": 3.153,
+"end": 3.323
+},
+{
+"w": "einem",
+"start": 3.323,
+"end": 3.57
+},
+{
+"w": "Tutorial",
+"start": 3.57,
+"end": 4.106
+},
+{
+"w": "in",
+"start": 4.106,
+"end": 4.26
+},
+{
+"w": "doppelter",
+"start": 4.26,
+"end": 4.686
+},
+{
+"w": "Geschwindigkeit.",
+"start": 4.686,
+"end": 5.394
+}
+]
+},
+{
+"text": "Jetzt sieht sie aus wie ein Clown.",
+"start": 5.45,
+"end": 6.991,
+"words": [
+{
+"w": "Jetzt",
+"start": 5.45,
+"end": 5.707
+},
+{
+"w": "sieht",
+"start": 5.707,
+"end": 5.928
+},
+{
+"w": "sie",
+"start": 5.928,
+"end": 6.112
+},
+{
+"w": "aus",
+"start": 6.112,
+"end": 6.278
+},
+{
+"w": "wie",
+"start": 6.278,
+"end": 6.443
+},
+{
+"w": "ein",
+"start": 6.443,
+"end": 6.628
+},
+{
+"w": "Clown.",
+"start": 6.628,
+"end": 6.991
+}
+]
+},
+{
+"text": "Und das war Lena vor elf Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 7.046,
+"end": 12.554,
+"words": [
+{
+"w": "Und",
+"start": 7.046,
+"end": 7.245
+},
+{
+"w": "das",
+"start": 7.245,
+"end": 7.426
+},
+{
+"w": "war",
+"start": 7.426,
+"end": 7.589
+},
+{
+"w": "Lena",
+"start": 7.589,
+"end": 7.915
+},
+{
+"w": "vor",
+"start": 7.915,
+"end": 8.134
+},
+{
+"w": "elf",
+"start": 8.134,
+"end": 8.315
+},
+{
+"w": "Tagen,",
+"start": 8.315,
+"end": 8.752
+},
+{
+"w": "als",
+"start": 8.752,
+"end": 8.896
+},
+{
+"w": "ihr",
+"start": 8.896,
+"end": 9.059
+},
+{
+"w": "Kater",
+"start": 9.059,
+"end": 9.441
+},
+{
+"w": "aus",
+"start": 9.441,
+"end": 9.659
+},
+{
+"w": "Versehen",
+"start": 9.659,
+"end": 10.111
+},
+{
+"w": "ihren",
+"start": 10.111,
+"end": 10.418
+},
+{
+"w": "Schwarm",
+"start": 10.418,
+"end": 10.655
+},
+{
+"w": "Jonas",
+"start": 10.655,
+"end": 11.073
+},
+{
+"w": "zum",
+"start": 11.073,
+"end": 11.255
+},
+{
+"w": "Abiball",
+"start": 11.255,
+"end": 11.744
+},
+{
+"w": "eingeladen",
+"start": 11.744,
+"end": 12.377
+},
+{
+"w": "hat.",
+"start": 12.377,
+"end": 12.554
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 12.625,
+"end": 13.251,
+"words": [
+{
+"w": "Das",
+"start": 12.625,
+"end": 12.829
+},
+{
+"w": "Problem:",
+"start": 12.829,
+"end": 13.251
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in drei Tagen.",
+"start": 13.306,
+"end": 16.948,
+"words": [
+{
+"w": "Jonas",
+"start": 13.306,
+"end": 13.704
+},
+{
+"w": "hat",
+"start": 13.704,
+"end": 13.842
+},
+{
+"w": "sie",
+"start": 13.842,
+"end": 13.98
+},
+{
+"w": "noch",
+"start": 13.98,
+"end": 14.174
+},
+{
+"w": "nie",
+"start": 14.174,
+"end": 14.368
+},
+{
+"w": "ohne",
+"start": 14.368,
+"end": 14.645
+},
+{
+"w": "Kapuze",
+"start": 14.645,
+"end": 15.115
+},
+{
+"w": "gesehen,",
+"start": 15.115,
+"end": 15.55
+},
+{
+"w": "und",
+"start": 15.55,
+"end": 15.689
+},
+{
+"w": "der",
+"start": 15.689,
+"end": 15.864
+},
+{
+"w": "Ball",
+"start": 15.864,
+"end": 16.058
+},
+{
+"w": "ist",
+"start": 16.058,
+"end": 16.215
+},
+{
+"w": "in",
+"start": 16.215,
+"end": 16.372
+},
+{
+"w": "drei",
+"start": 16.372,
+"end": 16.566
+},
+{
+"w": "Tagen.",
+"start": 16.566,
+"end": 16.948
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 17.004,
+"end": 17.96,
+"words": [
+{
+"w": "Ihr",
+"start": 17.004,
+"end": 17.17
+},
+{
+"w": "habt",
+"start": 17.17,
+"end": 17.377
+},
+{
+"w": "kommentiert:",
+"start": 17.377,
+"end": 17.96
+}
+]
+},
+{
+"text": "Make-up.",
+"start": 18.077,
+"end": 18.609,
+"words": [
+{
+"w": "Make-up.",
+"start": 18.077,
+"end": 18.609
+}
+]
+},
+{
+"text": "Lenas Schminktasche enthält einen Lippenpflegestift von zweitausendneunzehn.",
+"start": 18.664,
+"end": 22.404,
+"words": [
+{
+"w": "Lenas",
+"start": 18.664,
+"end": 19.009
+},
+{
+"w": "Schminktasche",
+"start": 19.009,
+"end": 19.604
+},
+{
+"w": "enthält",
+"start": 19.604,
+"end": 19.94
+},
+{
+"w": "einen",
+"start": 19.94,
+"end": 20.219
+},
+{
+"w": "Lippenpflegestift",
+"start": 20.219,
+"end": 21.15
+},
+{
+"w": "von",
+"start": 21.15,
+"end": 21.354
+},
+{
+"w": "zweitausendneunzehn.",
+"start": 21.354,
+"end": 22.404
+}
+]
+},
+{
+"text": "Und Brösels Katzenminze.",
+"start": 22.434,
+"end": 23.912,
+"words": [
+{
+"w": "Und",
+"start": 22.434,
+"end": 22.686
+},
+{
+"w": "Brösels",
+"start": 22.686,
+"end": 23.175
+},
+{
+"w": "Katzenminze.",
+"start": 23.175,
+"end": 23.912
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 24.008,
+"end": 25.247,
+"words": [
+{
+"w": "Verbesserung",
+"start": 24.008,
+"end": 24.624
+},
+{
+"w": "Nummer",
+"start": 24.624,
+"end": 24.913
+},
+{
+"w": "eins:",
+"start": 24.913,
+"end": 25.247
+}
+]
+},
+{
+"text": "die Beratung in der Drogerie.",
+"start": 25.302,
+"end": 26.671,
+"words": [
+{
+"w": "die",
+"start": 25.302,
+"end": 25.449
+},
+{
+"w": "Beratung",
+"start": 25.449,
+"end": 25.937
+},
+{
+"w": "in",
+"start": 25.937,
+"end": 26.05
+},
+{
+"w": "der",
+"start": 26.05,
+"end": 26.181
+},
+{
+"w": "Drogerie.",
+"start": 26.181,
+"end": 26.671
+}
+]
+},
+{
+"text": "Die Beraterin wischt den Clown in drei Durchgängen weg.",
+"start": 26.726,
+"end": 29.403,
+"words": [
+{
+"w": "Die",
+"start": 26.726,
+"end": 26.883
+},
+{
+"w": "Beraterin",
+"start": 26.883,
+"end": 27.524
+},
+{
+"w": "wischt",
+"start": 27.524,
+"end": 27.768
+},
+{
+"w": "den",
+"start": 27.768,
+"end": 27.938
+},
+{
+"w": "Clown",
+"start": 27.938,
+"end": 28.181
+},
+{
+"w": "in",
+"start": 28.181,
+"end": 28.351
+},
+{
+"w": "drei",
+"start": 28.351,
+"end": 28.595
+},
+{
+"w": "Durchgängen",
+"start": 28.595,
+"end": 29.141
+},
+{
+"w": "weg.",
+"start": 29.141,
+"end": 29.403
+}
+]
+},
+{
+"text": "Beim dritten Tuch kommt Lena wieder zum Vorschein.",
+"start": 29.505,
+"end": 31.64,
+"words": [
+{
+"w": "Beim",
+"start": 29.505,
+"end": 29.679
+},
+{
+"w": "dritten",
+"start": 29.679,
+"end": 30.023
+},
+{
+"w": "Tuch",
+"start": 30.023,
+"end": 30.261
+},
+{
+"w": "kommt",
+"start": 30.261,
+"end": 30.461
+},
+{
+"w": "Lena",
+"start": 30.461,
+"end": 30.774
+},
+{
+"w": "wieder",
+"start": 30.774,
+"end": 31.039
+},
+{
+"w": "zum",
+"start": 31.039,
+"end": 31.202
+},
+{
+"w": "Vorschein.",
+"start": 31.202,
+"end": 31.64
+}
+]
+},
+{
+"text": "Das Tuch sieht danach aus wie ein Regenbogen.",
+"start": 31.695,
+"end": 33.6,
+"words": [
+{
+"w": "Das",
+"start": 31.695,
+"end": 31.883
+},
+{
+"w": "Tuch",
+"start": 31.883,
+"end": 32.074
+},
+{
+"w": "sieht",
+"start": 32.074,
+"end": 32.227
+},
+{
+"w": "danach",
+"start": 32.227,
+"end": 32.534
+},
+{
+"w": "aus",
+"start": 32.534,
+"end": 32.669
+},
+{
+"w": "wie",
+"start": 32.669,
+"end": 32.804
+},
+{
+"w": "ein",
+"start": 32.804,
+"end": 32.957
+},
+{
+"w": "Regenbogen.",
+"start": 32.957,
+"end": 33.6
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 33.656,
+"end": 34.807,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.656,
+"end": 34.264
+},
+{
+"w": "Nummer",
+"start": 34.264,
+"end": 34.577
+},
+{
+"w": "zwei:",
+"start": 34.577,
+"end": 34.807
+}
+]
+},
+{
+"text": "Konturieren.",
+"start": 34.927,
+"end": 35.645,
+"words": [
+{
+"w": "Konturieren.",
+"start": 34.927,
+"end": 35.645
+}
+]
+},
+{
+"text": "Dunkler Puder unter die Wangenknochen, heller Puder auf die Stirn.",
+"start": 35.701,
+"end": 38.595,
+"words": [
+{
+"w": "Dunkler",
+"start": 35.701,
+"end": 36.05
+},
+{
+"w": "Puder",
+"start": 36.05,
+"end": 36.359
+},
+{
+"w": "unter",
+"start": 36.359,
+"end": 36.612
+},
+{
+"w": "die",
+"start": 36.612,
+"end": 36.748
+},
+{
+"w": "Wangenknochen,",
+"start": 36.748,
+"end": 37.418
+},
+{
+"w": "heller",
+"start": 37.418,
+"end": 37.727
+},
+{
+"w": "Puder",
+"start": 37.727,
+"end": 38.036
+},
+{
+"w": "auf",
+"start": 38.036,
+"end": 38.19
+},
+{
+"w": "die",
+"start": 38.19,
+"end": 38.345
+},
+{
+"w": "Stirn.",
+"start": 38.345,
+"end": 38.595
+}
+]
+},
+{
+"text": "Plötzlich hat Lena Wangenknochen.",
+"start": 38.65,
+"end": 40.349,
+"words": [
+{
+"w": "Plötzlich",
+"start": 38.65,
+"end": 39.103
+},
+{
+"w": "hat",
+"start": 39.103,
+"end": 39.253
+},
+{
+"w": "Lena",
+"start": 39.253,
+"end": 39.609
+},
+{
+"w": "Wangenknochen.",
+"start": 39.609,
+"end": 40.349
+}
+]
+},
+{
+"text": "Und ihr Gesicht wirkt viel schmaler.",
+"start": 40.375,
+"end": 42.113,
+"words": [
+{
+"w": "Und",
+"start": 40.375,
+"end": 40.577
+},
+{
+"w": "ihr",
+"start": 40.577,
+"end": 40.768
+},
+{
+"w": "Gesicht",
+"start": 40.768,
+"end": 41.168
+},
+{
+"w": "wirkt",
+"start": 41.168,
+"end": 41.426
+},
+{
+"w": "viel",
+"start": 41.426,
+"end": 41.667
+},
+{
+"w": "schmaler.",
+"start": 41.667,
+"end": 42.113
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 42.168,
+"end": 43.334,
+"words": [
+{
+"w": "Verbesserung",
+"start": 42.168,
+"end": 42.762
+},
+{
+"w": "Nummer",
+"start": 42.762,
+"end": 43.04
+},
+{
+"w": "drei:",
+"start": 43.04,
+"end": 43.334
+}
+]
+},
+{
+"text": "Wimperntusche und Lippenstift.",
+"start": 43.386,
+"end": 44.926,
+"words": [
+{
+"w": "Wimperntusche",
+"start": 43.386,
+"end": 44.152
+},
+{
+"w": "und",
+"start": 44.152,
+"end": 44.323
+},
+{
+"w": "Lippenstift.",
+"start": 44.323,
+"end": 44.926
+}
+]
+},
+{
+"text": "Lena blinzelt, und die Wimpern sind endlich zu sehen.",
+"start": 44.956,
+"end": 47.621,
+"words": [
+{
+"w": "Lena",
+"start": 44.956,
+"end": 45.332
+},
+{
+"w": "blinzelt,",
+"start": 45.332,
+"end": 45.84
+},
+{
+"w": "und",
+"start": 45.84,
+"end": 45.99
+},
+{
+"w": "die",
+"start": 45.99,
+"end": 46.16
+},
+{
+"w": "Wimpern",
+"start": 46.16,
+"end": 46.535
+},
+{
+"w": "sind",
+"start": 46.535,
+"end": 46.738
+},
+{
+"w": "endlich",
+"start": 46.738,
+"end": 47.113
+},
+{
+"w": "zu",
+"start": 47.113,
+"end": 47.283
+},
+{
+"w": "sehen.",
+"start": 47.283,
+"end": 47.621
+}
+]
+},
+{
+"text": "Zu Hause erkennt Brösel sie nicht und faucht.",
+"start": 47.683,
+"end": 50.01,
+"words": [
+{
+"w": "Zu",
+"start": 47.683,
+"end": 47.876
+},
+{
+"w": "Hause",
+"start": 47.876,
+"end": 48.273
+},
+{
+"w": "erkennt",
+"start": 48.273,
+"end": 48.669
+},
+{
+"w": "Brösel",
+"start": 48.669,
+"end": 49.066
+},
+{
+"w": "sie",
+"start": 49.066,
+"end": 49.246
+},
+{
+"w": "nicht",
+"start": 49.246,
+"end": 49.463
+},
+{
+"w": "und",
+"start": 49.463,
+"end": 49.643
+},
+{
+"w": "faucht.",
+"start": 49.643,
+"end": 50.01
+}
+]
+},
+{
+"text": "Dann riecht er an ihr und legt sich beruhigt auf ihren Schoß.",
+"start": 50.066,
+"end": 52.829,
+"words": [
+{
+"w": "Dann",
+"start": 50.066,
+"end": 50.267
+},
+{
+"w": "riecht",
+"start": 50.267,
+"end": 50.489
+},
+{
+"w": "er",
+"start": 50.489,
+"end": 50.636
+},
+{
+"w": "an",
+"start": 50.636,
+"end": 50.803
+},
+{
+"w": "ihr",
+"start": 50.803,
+"end": 51.029
+},
+{
+"w": "und",
+"start": 51.029,
+"end": 51.246
+},
+{
+"w": "legt",
+"start": 51.246,
+"end": 51.418
+},
+{
+"w": "sich",
+"start": 51.418,
+"end": 51.615
+},
+{
+"w": "beruhigt",
+"start": 51.615,
+"end": 52.077
+},
+{
+"w": "auf",
+"start": 52.077,
+"end": 52.224
+},
+{
+"w": "ihren",
+"start": 52.224,
+"end": 52.52
+},
+{
+"w": "Schoß.",
+"start": 52.52,
+"end": 52.829
+}
+]
+},
+{
+"text": "Vorher Clown, nachher Model.",
+"start": 52.975,
+"end": 54.561,
+"words": [
+{
+"w": "Vorher",
+"start": 52.975,
+"end": 53.382
+},
+{
+"w": "Clown,",
+"start": 53.382,
+"end": 53.72
+},
+{
+"w": "nachher",
+"start": 53.72,
+"end": 54.157
+},
+{
+"w": "Model.",
+"start": 54.157,
+"end": 54.561
+}
+]
+},
+{
+"text": "Jetzt geht es an die finalen Vorbereitungen für den Ball.",
+"start": 54.617,
+"end": 57.061,
+"words": [
+{
+"w": "Jetzt",
+"start": 54.617,
+"end": 54.846
+},
+{
+"w": "geht",
+"start": 54.846,
+"end": 54.997
+},
+{
+"w": "es",
+"start": 54.997,
+"end": 55.129
+},
+{
+"w": "an",
+"start": 55.129,
+"end": 55.242
+},
+{
+"w": "die",
+"start": 55.242,
+"end": 55.374
+},
+{
+"w": "finalen",
+"start": 55.374,
+"end": 55.825
+},
+{
+"w": "Vorbereitungen",
+"start": 55.825,
+"end": 56.541
+},
+{
+"w": "für",
+"start": 56.541,
+"end": 56.691
+},
+{
+"w": "den",
+"start": 56.691,
+"end": 56.842
+},
+{
+"w": "Ball.",
+"start": 56.842,
+"end": 57.061
+}
+]
+},
+{
+"text": "Soll Lena ihre Haare machen?",
+"start": 57.117,
+"end": 58.426,
+"words": [
+{
+"w": "Soll",
+"start": 57.117,
+"end": 57.293
+},
+{
+"w": "Lena",
+"start": 57.293,
+"end": 57.568
+},
+{
+"w": "ihre",
+"start": 57.568,
+"end": 57.843
+},
+{
+"w": "Haare",
+"start": 57.843,
+"end": 58.118
+},
+{
+"w": "machen?",
+"start": 58.118,
+"end": 58.426
+}
+]
+},
+{
+"text": "Oder ein Parfum finden?",
+"start": 58.481,
+"end": 59.592,
+"words": [
+{
+"w": "Oder",
+"start": 58.481,
+"end": 58.749
+},
+{
+"w": "ein",
+"start": 58.749,
+"end": 58.903
+},
+{
+"w": "Parfum",
+"start": 58.903,
+"end": 59.247
+},
+{
+"w": "finden?",
+"start": 59.247,
+"end": 59.592
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 59.648,
+"end": 60.845,
+"words": [
+{
+"w": "Kommentiert",
+"start": 59.648,
+"end": 60.283
+},
+{
+"w": "ein",
+"start": 60.283,
+"end": 60.507
+},
+{
+"w": "Wort.",
+"start": 60.507,
+"end": 60.845
+}
+]
+}
+],
+"duration": 61.09
+}
