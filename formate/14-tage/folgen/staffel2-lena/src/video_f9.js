@@ -210,7 +210,7 @@ const T17 = [
   (k, t) => { hideAll(); const d = heels([FX - 0.3, 0, -1.25 - 0.1 * k], Math.PI + 0.35, {}, 'angst', t); wobble(d, t, 0.04); const U = d.userData; U.arms.forEach((a2, i) => { a2.rotation.set(-0.75, 0, (i ? -1 : 1) * 0.25); U.elbows[i].rotation.set(-0.35, 0, 0); }); d.rotation.x = 0.12; d.updateMatrixWorld(true);
     return { c: camF([0.42, 1.3, -2.95], [0.4, 1.28, -2.85], [-0.3, 0.85, -1.4], [-0.3, 0.85, -1.4], k, 58, 4), mode: FLURL, draw: x => HUD.arrowLabel(x, s, 'HEIZUNG ✓', proj(FA(-0.66, 0.75, -1.75)), [300, 1560], 1) }; }];
 SH[17] = [(k, t) => { const b1 = Wt('fest') - 0.1, a = S(17) - 0.04, e = S(18) - 0.04; const j = t < b1 ? 0 : 1; const [sa, sb] = [[a, b1], [b1, e]][j]; return T17[j](clamp((t - sa) / (sb - sa)), t); }];
-SH[18] = [(k, t) => { hideAll(); const tw = Wt('weg') - 0.3; const go = ease(clamp((t - tw) / 0.9)); const tip = ease(clamp((t - tw - 0.15) / 0.6));
+SH[18] = [(k, t) => { hideAll(); const tw = S(18) + 0.1; const go = ease(clamp((t - tw) / 0.9)); const tip = ease(clamp((t - tw - 0.15) / 0.6));
   const d = heels([FX + 0.05, 0, -0.55], Math.PI, {}, tip > 0.3 ? 'shock' : 'angst', t); const U = d.userData; U.arms[0].rotation.set(-0.9, 0, 0.2 + 0.4 * tip); U.elbows[0].rotation.set(-0.2, 0, 0); U.arms[1].rotation.set(-0.3, 0, -1.2 * tip - 0.1); d.rotation.z = 0.28 * tip + 0.04 * Math.sin(t * 8); d.rotation.x = 0.1 * tip; d.updateMatrixWorld(true);
   catAt([FX - 0.2, 0, -0.85 - 1.2 * go], Math.PI, go > 0.01 && go < 0.99 ? 'walk' : 'sit', t); if (go < 0.01) cat.rotation.y = 0;
   return { c: camF([0.4, 1.3, -2.95], [0.38, 1.28, -2.85], [-0.05, 0.9, -0.75], [-0.1, 0.85, -1.0], k, 64, 4), mode: FLURL,

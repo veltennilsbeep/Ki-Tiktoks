@@ -52,7 +52,7 @@ q('uebergang_swoosh.mp3', S(15) - 0.15, 0.22, length=1.0); for_t = S(15) + 0.2
 for n in range(4): q('pop_klick.mp3', for_t + n * 0.4, 0.08, lp=4000)
 q('pop_whoosh.mp3', S(16) - 0.05, 0.2); q('luft_cartoon.mp3', S(16) + 0.2, 0.12, lp=5000)
 q('swoosh_kurz.mp3', S(17) - 0.05, 0.2); q('pop_klick.mp3', S(17) + 0.3, 0.16); q('swoosh_kurz.mp3', Ws(17, 'fest') - 0.1, 0.16); q('pop_klick.mp3', Ws(17, 'fest'), 0.16)
-TW = Ws(18, 'weg') - 0.3; q('swoosh_kurz.mp3', S(18) - 0.05, 0.2); q('miau.mp3', TW + 0.1, 0.14, lp=5000); q('gasp_female.mp3', TW + 0.3, 0.1, lp=5000); q('bump.mp3', TW + 0.7, 0.14, lp=3000); q('stempel.mp3', S(19) - 1.0, 0.32)
+TW = S(18) + 0.1; q('swoosh_kurz.mp3', S(18) - 0.05, 0.2); q('miau.mp3', TW + 0.1, 0.14, lp=5000); q('gasp_female.mp3', TW + 0.3, 0.1, lp=5000); q('bump.mp3', TW + 0.7, 0.14, lp=3000); q('stempel.mp3', S(19) - 1.0, 0.32)
 q('uebergang_swoosh.mp3', S(19) - 0.2, 0.22, length=1.0); q('pop_whoosh.mp3', S(20) - 0.05, 0.2); q('glitzer.mp3', S(20) + 0.1, 0.14, lp=6000)
 TB = Ws(21, 'läuft') - 0.1; q('schnipp.mp3', S(21) + 0.1, 0.16, lp=6000); q('blubb.mp3', S(21) + 0.4, 0.06, lp=3000); q('swoosh_kurz.mp3', TB - 0.05, 0.16)
 for n in range(3): q('pop_klick.mp3', S(22) + 0.1 + n * 0.3, 0.08, lp=4000)

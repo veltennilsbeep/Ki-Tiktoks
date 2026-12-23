@@ -134,9 +134,9 @@
    "SCHLAF"
   ],
   "slot": "2026-12-24 10:00",
-  "status": "skript",
+  "status": "rendert",
   "dauer_s": 63.35,
   "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
-  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut"
+  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut; HQ-Render 2x, 1 Worker, Lauf A seit 23.12. 15:00 (Sitzung session_01GKkCBTKoVVZ1GFSgxpS5YU)"
  }
 ]
