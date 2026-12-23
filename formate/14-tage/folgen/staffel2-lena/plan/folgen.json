@@ -224,6 +224,10 @@
    "JA",
    "NEIN"
   ],
-  "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose"
+  "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose",
+  "v2": {
+   "status": "in arbeit",
+   "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F15 v2' 23.12. 16:30 (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t), Ausgabe out/frames15v2, f15v2/, src/video_f15v2.js"
+  }
  }
 ]
