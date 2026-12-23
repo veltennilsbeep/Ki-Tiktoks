@@ -186,7 +186,7 @@ SH[10] = [(k, t) => { CLEANR(); const tt = Wt('stolpert') + 0.1; const fall = ea
   return { c: cam([0.2, 1.15, 3.7], [0.3, 1.1, 3.55], [0.0, 0.85, 0.6], [0.35, 0.75, 0.6], k, 52, 4), mode: DAY, draw: x => bubble(x, 'MIAAAU! 🙀', [700, 470], since(t, tt + 0.05, 0.2), 60) }; }];
 // 11–14 Verbesserung 1: Schuhe kaufen – Absatzliebe, rote Heels 10 cm, „Stelzen?“
 SH[11] = [(k, t) => { hideAll(); const d = place(leS, [ZX - 3.6 + 1.5 * k, 0.12, 3.9], Math.PI / 2 - 0.1, { walk: t * 7, amp: 0.45 }, 'neutral', t); const lp = d.position; return { c: { pos: AT(0.6, 1.45, 4.75), target: V(lp.x, 1.2, lp.z), fov: 46, shadow: 6 }, mode: STREET }; }];
-SH[12] = [(k, t) => { hideAll(); place(leS, [ZX - 0.9 + 0.8 * k, 0.12, 3.5], Math.PI / 2 - 0.25, { walk: t * 7, amp: 0.4 }, 'smug', t); return { c: camP([2.6, 1.5, 7.6], [2.4, 1.55, 7.3], [0.3, 2.2, 2.4], [0.3, 2.25, 2.4], k, 58, 7), mode: STREET,
+SH[12] = [(k, t) => { hideAll(); place(leS, [ZX - 0.2 + 0.7 * k, 0.12, 3.7], Math.PI / 2 - 0.25, { walk: t * 7, amp: 0.4 }, 'smug', t); return { c: camP([2.6, 1.5, 7.6], [2.4, 1.55, 7.3], [0.3, 2.2, 2.4], [0.3, 2.25, 2.4], k, 58, 7), mode: STREET,
   draw: x => HUD.arrowLabel(x, s, 'ABSATZLIEBE 👠', proj(AT(0.3, 3.0, 2.5)), [540, 470], since(t, Wt('schuhe', 1) - 0.1, 0.25)) }; }];
 const POD = [0.2, 0, -0.6];
 SH[13] = [(k, t) => { hideAll(); const b = Wt('zehn'); const d = place(leS, [ZX + 0.3, 0, 0.35], Math.PI - 0.1, {}, t < Ws(13, 'heels') ? 'neutral' : 'shock', t); if (t > Ws(13, 'heels')) d.userData.eyes.forEach(e => e.scale.setScalar(1.2));
@@ -201,7 +201,7 @@ function SH14b(k, t) { hideAll(); const o = verAt([-0.15, 0, 0.5], 1.6, 'smug', 
 SH[15] = [(k, t) => { hideAll(); const d = heels([FX, 0, 2.0 - 0.15 * k], Math.PI, { walk: t * 2.5, amp: 0.1 }, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.06);
   return { c: camF([0.3, 1.4, -0.9], [0.28, 1.38, -0.7], [0.0, 1.0, 1.9], [0.0, 1.0, 1.8], k, 52, 5), mode: FLURL }; }];
 SH[16] = [(k, t) => { hideAll(); const d = heels([FX, 0, 1.75], Math.PI, {}, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.09, 5); const h = head(d, 0.0);
-  return { c: { pos: h.clone().add(V(0.25, -0.1, -2.3 + 0.15 * ease(k))), target: h.clone().add(V(0, -0.45, 0)), fov: 52, shadow: 3 }, mode: FLURL, draw: x => bigLabel(x, '⚖️ GLEICHGEWICHT', [540, 430], since(t, S(16) - 0.05, 0.25), '#ffd43b') }; }];
+  return { c: { pos: h.clone().add(V(0.25, -0.1, -2.3 + 0.15 * ease(k))), target: h.clone().add(V(0, -0.45, 0)), fov: 52, shadow: 3 }, mode: FLURL, draw: x => bigLabel(x, '⚖️ GLEICHGEWICHT', [540, 1580], since(t, S(16) - 0.05, 0.25), '#ffd43b') }; }];
 const T17 = [
   (k, t) => { hideAll(); const d = heels([FX - 0.36, 0, 1.05 - 0.15 * k], Math.PI, {}, 'angst', t); wobble(d, t, 0.04); const U = d.userData; U.arms[0].rotation.set(-1.3, 0, -0.2); U.elbows[0].rotation.set(-0.5, 0, 0); U.arms[1].rotation.set(-0.2, 0, -0.9); d.updateMatrixWorld(true);
     return { c: camF([0.45, 1.4, -1.35], [0.42, 1.38, -1.2], [-0.3, 1.05, 1.0], [-0.3, 1.05, 1.0], k, 56, 4), mode: FLURL, draw: x => HUD.arrowLabel(x, s, 'JACKEN ✓', proj(FA(-0.6, 1.4, 0.95)), [300, 470], 1) }; },
