@@ -1,4 +1,4 @@
-# Mix 14 Tage – Lena Folge 14 (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
+# Mix 14 Tage – Lena Folge 14 v2 (Ende LIMOUSINE/FAHRRAD) (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
 # Effekte: Spitzenpegel auf -6 dBFS normieren (kein loudnorm), relative Gains; Effekt-Bus ohne harten Begrenzer;
 # Zwischenmix mit Reserve (x0.5, alimiter 0.7 ohne Pegelanhebung) als 32-bit-WAV, danach -14 LUFS / TP -1.
 import json, os, re, subprocess, sys
@@ -60,8 +60,8 @@ TW = Ws(23, 'walzer-drehung') - 0.15; q('swoosh_kurz.mp3', S(23) - 0.05, 0.2); q
 for n in range(10): q('swoosh_kurz.mp3', S(24) + 0.05 + (S(25) - 0.3 - S(24)) * (n + 0.5) / 10, 0.06, lp=5000)
 q('uebergang_swoosh.mp3', Ws(25, 'nachher') - 0.25, 0.25, length=1.0); q('glitzer.mp3', Ws(25, 'ballfrisur') - 0.1, 0.2, lp=6000)
 q('pop_cluster.mp3', S(26) + 0.3, 0.16); q('popup_karte.mp3', S(26) + 0.1, 0.18)
-q('swoosh_kurz.mp3', S(27) - 0.05, 0.2); q('nachricht.mp3', S(27) + 0.8, 0.2)
-q('uebergang_swoosh.mp3', S(28) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(28) + 0.2, 0.16); q('pop_klick.mp3', Ws(29, 'nein') - 0.04, 0.16); q('pop_cluster.mp3', S(30) + 0.05, 0.16)
+q('swoosh_kurz.mp3', S(27) - 0.05, 0.2); q('nachricht.mp3', at(27, 0.3), 0.2)
+q('uebergang_swoosh.mp3', S(28) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(28) + 0.2, 0.16); q('pop_klick.mp3', S(29) - 0.04, 0.16); q('miau_cartoon.mp3', Ws(29, 'korb') - 0.1, 0.16, lp=6000); q('pop_cluster.mp3', S(30) + 0.05, 0.16)
 
 # Musik: animal_crossing_6am (Nils 09.12.), ab Videostart
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]

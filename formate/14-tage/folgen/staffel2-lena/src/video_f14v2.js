@@ -172,6 +172,7 @@ function voteProps() { limo.position.set(...LIMO_P); limo.rotation.set(0, LIMO_R
   const kp = bike.localToWorld(bike.userData.korb.clone()); cat.visible = true; cat.scale.setScalar(CAT_SC); cat.position.copy(kp).add(V(0, 0.01, 0)); cat.rotation.set(0, CAT_RY, 0); cat.userData.pose('sit', 0); for (const k of ['eye1', 'eye-1']) cat.userData[k] && cat.userData[k].scale.set(1, 1, 1); cat.updateMatrixWorld(true); }
 const VOPTS = [{ wort: 'LIMOUSINE', zeile: 'Ganz groß vorfahren ✨' }, { wort: 'FAHRRAD', zeile: 'Brösel fährt im Korb mit 🐱' }];
 
+const FC13 = [1.3, 0.75];
 // ---------- Shots (31 Sätze) ----------
 const SH = [];
 const Ws = (i, word, k = 0) => { let c = 0; for (const w of K.SN[i].words) if (w.w.toLowerCase().replace(/[^a-zäöüß-]/g, '') === word) { if (c === k) return w.start; c++; } return K.SN[i].start; };
@@ -222,9 +223,9 @@ SH[12] = [(k, t) => { hideAll(); PA.phoropter && (PA.phoropter.visible = false);
 SH[13] = [(k, t) => { hideAll(); const d = place(leO, SEATO, Math.PI, { sit: true, seatH: 0.55 }, 'neutral', t); d.userData.gl.visible = false; d.userData.head.rotation.x = -0.12; d.updateMatrixWorld(true);
   PA.phoropter && (PA.phoropter.visible = false); const o = place(opt, [SEATO[0] + 0.3, 0, SEATO[2] - 0.45], -0.6, {}, 'smug', t); o.rotation.x = 0.08; o.userData.arms[0].rotation.set(-1.55, 0.2, 0.55); o.userData.elbows[0].rotation.set(-0.75, 0, 0); o.updateMatrixWorld(true);
   const t0 = S(13) + 0.25; const sec = clamp((t - t0) / 2.0) * 2; const eye = wpos(d.userData.head, [0.06, 0.185, 0.2]); const hp = wpos(o.userData.hands[0], [0, -0.07, 0.03]);
-  E.scene.add(lens); lens.visible = sec < 1.9; lens.scale.setScalar(1.0); lens.position.copy(hp.lerp(eye, ease(clamp(sec / 1.6)))); lens.lookAt(eye.clone().add(V(0, 0, 1)));
+  E.scene.add(lens); lens.visible = sec < 1.9; lens.scale.setScalar(1.7); lens.position.copy(hp.lerp(eye, ease(clamp(sec / 1.6)))); lens.lookAt(eye.clone().add(V(0, 0, 1)));
   if (sec > 1.6) blink(d, t, t0 + 1.65, 0.25);
-  const oh = head(o, 0.18); const mid = eye.clone().lerp(oh, 0.5); return { c: { pos: mid.clone().add(V(-1.35, -0.02, -0.55)), target: mid.clone().add(V(0.05, -0.06, -0.05)), fov: 40, shadow: 2 }, mode: SHOP,
+  const oh = head(o, 0.18); const mid = eye.clone().lerp(oh, 0.5); const fc = faceCam(d, 0, FC13[0], FC13[0], FC13[1], 0.03, 40, 0.16); fc.target = eye.clone().lerp(oh, 0.12); return { c: fc, mode: SHOP,
     draw: x => { K.counter(x, '⏱️ STOPPUHR', `0:0${Math.floor(sec)},${String(Math.floor((sec % 1) * 10))} s`, since(t, t0 - 0.1, 0.2), 1520); if (sec >= 2) bigLabel(x, 'SITZT ✓', [540, 420], clamp((t - t0 - 2) / 0.2), '#3ddc84'); } }; }];
 SH[14] = [(k, t) => { hideAll(); const d = place(leL, SEATO, Math.PI, { sit: true, seatH: 0.55 }, t < Ws(14, 'scharf') - 0.1 ? 'neutral' : 'grin', t); const tb = Ws(14, 'blinzelt'); blink(d, t, tb, 0.18); blink(d, t, tb + 0.35, 0.18); if (t > tb && t < tb + 0.55) blink(d, t, t > tb + 0.3 ? tb + 0.35 : tb, 0.18);
   const sharp = clamp((t - Ws(14, 'scharf') + 0.3) / 0.5); const blurPx = 14 * (1 - sharp);
@@ -277,7 +278,7 @@ function vnShots() { if (vnA) return; CLEANR(); place(leC, ROOMSTAND, 0, {}, 'an
 SH[25] = [(k, t) => { vnShots(); CLEANR(); place(leD, ROOMSTAND, 0, {}, 'grin', t); const wk = clamp((t - Ws(25, 'nachher') + 0.15) / 0.35);
   return { c: VNC, mode: DAY, draw: x => { x.drawImage(vnA, 0, 0); if (wk > 0) { x.save(); x.beginPath(); x.rect(W * (1 - wk), 0, W * wk, H); x.clip(); x.drawImage(vnB, 0, 0); x.restore(); x.fillStyle = '#fff'; x.fillRect(W * (1 - wk) - 6 * s, 0, 12 * s, H); } HUD.badge(x, s, wk < 0.5 ? 'VORHER' : 'NACHHER', 1, wk < 0.5 ? HUD.COL.rot : HUD.COL.gruen); } }; }];
 SH[26] = [(k, t) => { CLEANR(); const d = place(leD, ROOMSTAND, -0.12, {}, 'grin', t); hipsHands(d); K.glitter(d, t, 0.14);
-  return { c: cam([-0.05, 1.3, 3.0], [-0.05, 1.3, 2.8], [0.1, 1.0, 0.3], [0.1, 1.0, 0.3], k, 48, 5), mode: DAY, draw: x => { HUD.chadMeter(x, s, 94, 97, clamp(k * 1.1), { y: 330, titel: 'STAND NACH TAG 14', links: 'HOODIE-GOBLIN', rechts: 'BALLKÖNIGIN', emos: ['🧌', '😬', '🙂', '👑'] }); bigLabel(x, '🎓 MORGEN: ABIBALL', [540, 1580], since(t, S(26) + 0.1, 0.25), '#ffd43b'); } }; }];
+  return { c: cam([-0.05, 1.42, 3.4], [-0.05, 1.42, 3.2], [0.1, 1.3, 0.3], [0.1, 1.3, 0.3], k, 48, 5), mode: DAY, draw: x => { HUD.chadMeter(x, s, 94, 97, clamp(k * 1.1), { y: 330, titel: 'STAND NACH TAG 14', links: 'HOODIE-GOBLIN', rechts: 'BALLKÖNIGIN', emos: ['🧌', '😬', '🙂', '👑'] }); bigLabel(x, '🎓 MORGEN: ABIBALL', [540, 1580], since(t, S(26) + 0.1, 0.25), '#ffd43b'); } }; }];
 // 27 Letzte Frage: Lena auf dem Bett, Jonas fragt, wie sie morgen kommt – sie tippt „🚗 oder 🚲 …?“
 SH[27] = [(k, t) => { R({ muell: 0, schimmel: 0, bettAlt: 0, rollladen: 0.2, licht: 'lampe' }); const d = sitBedD(leD, t, k > 0.6 ? 'grin' : 'smug'); phoneInHand(d); const h = head(d);
   return { c: cam([h.x + 1.0, h.y + 0.05, h.z + 0.55], [h.x + 0.85, h.y + 0.04, h.z + 0.45], [h.x, h.y - 0.12, h.z], [h.x, h.y - 0.1, h.z], k, 44, 3), mode: EVE,
