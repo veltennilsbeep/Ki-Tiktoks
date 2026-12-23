@@ -190,8 +190,8 @@
    "NEIN"
   ],
   "slot": "2026-12-26 18:00",
-  "status": "skript",
-  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN)",
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTHxcSDsLjo4PF1QXN); HQ-Render 2x, 1 Worker, seit 15:32 (1860 Bilder)",
   "dauer_s": 62.0
  },
  {
