@@ -138,5 +138,17 @@
   "dauer_s": 63.35,
   "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
   "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut; HQ-Render 2x, 1 Worker, Lauf A seit 23.12. 15:00 (Sitzung session_01GKkCBTKoVVZ1GFSgxpS5YU)"
+ },
+ {
+  "n": 10,
+  "titel": "Tanzen (Gewinner Abstimmung 5, Vorlauf → wie im Restplan)",
+  "option": "Gewinner – TANZEN",
+  "abstimmung_ende": [
+   "MAKE-UP",
+   "NÄGEL"
+  ],
+  "slot": "2026-12-24 18:00",
+  "status": "in arbeit",
+  "hinweis": "Lauf 23.12. 15:06 (Sitzung session_01GKkCBVnAJjCcFoRD3EJoZh)"
  }
 ]
