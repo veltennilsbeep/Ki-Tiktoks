@@ -113,7 +113,7 @@ const STREET = { ...L.STREET, exp: 0.86 };
 const camP = (p0, p1, t0, t1, k, fov = 46, shadow = 5) => cam([ZX + p0[0], p0[1], p0[2]], [ZX + p1[0], p1[1], p1[2]], [ZX + t0[0], t0[1], t0[2]], [ZX + t1[0], t1[1], t1[2]], k, fov, shadow);
 const AT = (x, y, z) => V(ZX + x, y, z);
 // Verkäuferin: schwarzer Dutt, weinrotes Shirt, Brille auf dem Kopf
-const ver = person({ ...NEBEN, hautfarbe: 0.35, oberteil: 'tshirt', shirtFarbe: '#7a1e34', brille: 'keine', bauch: 0.05 }); addBun(ver, 0x1a1414);
+const ver = person({ ...NEBEN, hautfarbe: 0.35, oberteil: 'tshirt', shirtFarbe: '#7a1e34', brille: 'keine', bauch: 0.05, frisur: 'ohne' }); addHaare(ver, { stil: 'offen', farbe: 0x2a1a14 });
 { const lip = ver.userData.lipU?.material; if (lip) lip.color.set(0xa83a52); }
 function verAt(p, ry, face, t, ps = {}) { return place(ver, [ZX + p[0], 0, p[2]], ry, ps, face, t); }
 const heelInHand = prop(heelShoe(0xc81e2a));
@@ -147,13 +147,15 @@ pappJ.scale.setScalar(2.8); pappJ.position.set(-0.86, 0.5, 0.2); pappJ.rotation.
 const VOPTS = [{ wort: 'TANZEN', zeile: 'Walzer üben mit Papp-Jonas.' }, { wort: 'SCHLAF', zeile: 'Gaming-Entzug gegen Augenringe.' }];
 // ---------- Shots (32 Sätze) ----------
 const SH = [];
+const Ws = (i, word) => { const w = K.SN[i].words.find(w => w.w.toLowerCase().replace(/[^a-zäöüß-]/g, '') === word); return w ? w.start : K.SN[i].start; };
 const ROOMCAM = (k) => cam([0.35, 1.25, 3.2], [0.3, 1.22, 2.95], [0.05, 0.95, 0.3], [0.05, 0.95, 0.3], k, 50, 5);
 // 0–2 Intro (vorher): läuft zum ersten Mal in Heels – zwei Meter in drei Minuten
 SH[0] = [(k, t) => { CLEANR(); const d = heels([-0.35 + 0.12 * k, 0, 0.35], 0.35, {}, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.07); catAt([1.0, 0, 1.1], -0.9, 'sit', t, true);
   return { c: cam([0.2, 1.3, 3.25], [0.15, 1.28, 3.0], [-0.2, 0.95, 0.35], [-0.15, 0.95, 0.35], k, 50, 5), mode: DAY, draw: tag9(t) }; }];
 SH[1] = [(k, t) => { CLEANR(); const d = heels([-0.23 + 0.06 * k, 0, 0.35], 0.35, {}, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.05); const f = wpos(d.userData.feet[1], [0, -0.1, 0.05]); const fm = f.clone().lerp(wpos(d.userData.feet[0], [0, -0.1, 0.05]), 0.5);
   return { c: { pos: fm.clone().add(V(0.45 - 0.05 * ease(k), 0.32, 1.3 - 0.1 * ease(k))), target: fm.clone().add(V(0, 0.1, 0)), fov: 44, shadow: 2 }, mode: DAY,
-    draw: x => { tag9(t)(x); HUD.arrowLabel(x, s, 'HIGH HEELS 👠', proj(f), [760, 470], since(t, Wt('heels') - 0.15, 0.25)); } }; }];
+    draw: x => { tag9(t)(x); HUD.arrowLabel(x, s, 'HIGH HEELS 👠', proj(f), [760, 470], since(t, Wt('heels') - 0.15, 0.25)); } }; },
+  (k, t) => { CLEANR(); const d = heels([-0.17, 0, 0.35], 0.35, {}, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.05); return { c: faceCam(d, k, 1.35, 1.15, 0.1, 0.0, 40, 0.05), mode: DAY, draw: x => { tag9(t)(x); bigLabel(x, '👠 10 CM', [540, 300], 1, '#ff8ac8'); } }; }];
 SH[2] = [(k, t) => { CLEANR(); const d = heels([0.1, 0, -0.9 + 1.0 * k], 0.1, { walk: t * 2.2, amp: 0.12 }, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.06); catAt([0.75, 0, 0.75], -0.7, 'lie', t, true);
   const sec = Math.round(180 * ease(clamp((t - S(2)) / Math.max(0.5, S(3) - S(2) - 0.3)))); const mm = Math.floor(sec / 60), ss = String(sec % 60).padStart(2, '0');
   return { c: cam([0.75, 1.25, 3.5], [0.7, 1.22, 3.35], [0.0, 0.85, -0.3], [0.0, 0.85, -0.2], k, 52, 5), mode: DAY,
@@ -187,11 +189,14 @@ SH[11] = [(k, t) => { hideAll(); const d = place(leS, [ZX - 3.6 + 1.5 * k, 0.12,
 SH[12] = [(k, t) => { hideAll(); place(leS, [ZX - 0.9 + 0.8 * k, 0.12, 3.5], Math.PI / 2 - 0.25, { walk: t * 7, amp: 0.4 }, 'smug', t); return { c: camP([2.6, 1.5, 7.6], [2.4, 1.55, 7.3], [0.3, 2.2, 2.4], [0.3, 2.25, 2.4], k, 58, 7), mode: STREET,
   draw: x => HUD.arrowLabel(x, s, 'ABSATZLIEBE 👠', proj(AT(0.3, 3.0, 2.5)), [540, 470], since(t, Wt('schuhe', 1) - 0.1, 0.25)) }; }];
 const POD = [0.2, 0, -0.6];
-SH[13] = [(k, t) => { hideAll(); const b = Wt('zehn'); const d = place(leS, [ZX + 0.3, 0, 0.35], Math.PI - 0.1, {}, t < Wt('heels') ? 'neutral' : 'shock', t); if (t > Wt('heels')) d.userData.eyes.forEach(e => e.scale.setScalar(1.2));
+SH[13] = [(k, t) => { hideAll(); const b = Wt('zehn'); const d = place(leS, [ZX + 0.3, 0, 0.35], Math.PI - 0.1, {}, t < Ws(13, 'heels') ? 'neutral' : 'shock', t); if (t > Ws(13, 'heels')) d.userData.eyes.forEach(e => e.scale.setScalar(1.2));
     if (t < b - 0.05) return { c: camP([0.6, 1.0, -1.95], [0.55, 1.0, -1.85], [0.28, 0.9, 0.35], [0.28, 0.92, 0.35], clamp((t - S(13)) / (b - S(13))), 58, 4), mode: LADEN, draw: x => { K.glint(x, proj(AT(0.2, 0.63, -0.6)), 0.3 + t * 0.6, 50); HUD.arrowLabel(x, s, 'ROTE HEELS ❤️', proj(AT(0.2, 0.62, -0.6)), [760, 1560], since(t, Wt('rote') - 0.1, 0.25)); } };
-    const kk = clamp((t - b) / Math.max(0.4, S(14) - b)); return { c: camP([0.75, 0.75, 0.0], [0.65, 0.72, -0.1], [0.2, 0.62, -0.6], [0.2, 0.62, -0.6], kk, 40, 2), mode: LADEN, draw: x => { K.glint(x, proj(AT(0.15, 0.66, -0.62)), 0.3 + t * 0.6, 44); HUD.arrowLabel(x, s, '10 ZENTIMETER 😳', proj(AT(0.12, 0.6, -0.58)), [300, 470], 1); } }; }];
-SH[14] = [(k, t) => { hideAll(); const d = place(leS, [ZX + 0.5, 0, 0.15], -0.5, {}, 'grin', t); holdUp(d, heelInHand, [0, -0.06, 0.05], [0.2, 1.2, 0], [-1.5, 0, 0.35], -1.0); const o = verAt([-0.15, 0, 0.5], 1.6, t > Wt('stelzen') ? 'smug' : 'neutral', t);
+    const kk = clamp((t - b) / Math.max(0.4, S(14) - b)); return { c: camP([1.05, 1.0, 0.45], [0.95, 0.97, 0.35], [0.2, 0.66, -0.6], [0.2, 0.66, -0.6], kk, 40, 2), mode: LADEN, draw: x => { K.glint(x, proj(AT(0.15, 0.66, -0.62)), 0.3 + t * 0.6, 44); HUD.arrowLabel(x, s, '10 ZENTIMETER 😳', proj(AT(0.12, 0.6, -0.58)), [300, 470], 1); } }; }];
+SH[14] = [(k, t) => { if (t > Ws(14, 'ob') - 0.05) return SH14b(clamp((t - Ws(14, 'ob')) / (S(15) - Ws(14, 'ob'))), t); hideAll(); const d = place(leS, [ZX + 0.5, 0, 0.15], -0.5, {}, 'grin', t); holdUp(d, heelInHand, [0, -0.07, 0.06], [0.3, 1.4, 0.2], [-0.9, 0, 0.3], -0.9); const o = verAt([-0.15, 0, 0.5], 1.6, t > Wt('stelzen') ? 'smug' : 'neutral', t);
   return { c: camP([1.6, 1.45, 2.8], [1.5, 1.43, 2.65], [0.2, 1.15, 0.3], [0.2, 1.17, 0.3], k, 54, 4), mode: LADEN, draw: x => { bubble(x, 'SCHON MAL AUF STELZEN? 🤨', [540, 300], since(t, Wt('stelzen') - 0.4, 0.25), 52); stamp(t, 'SCHUHE', S(15) - 1.0)(x); } }; }];
+function SH14b(k, t) { hideAll(); const o = verAt([-0.15, 0, 0.5], 1.6, 'smug', t);
+  o.userData.head.rotation.z = 0.12 * ease(clamp(k * 3)); o.updateMatrixWorld(true);
+  return { c: faceCam(o, k, 1.55, 1.35, 0.35, 0.0, 40, 0.0), mode: LADEN, draw: x => { bubble(x, 'SCHON MAL AUF STELZEN? 🤨', [540, 300], since(t, Wt('stelzen') - 0.4, 0.25), 52); stamp(t, 'SCHUHE', S(15) - 1.0)(x); } }; }
 // 15–18 Verbesserung 2: Gleichgewicht im Flur – hält sich fest, Brösel läuft weg
 SH[15] = [(k, t) => { hideAll(); const d = heels([FX, 0, 2.0 - 0.15 * k], Math.PI, { walk: t * 2.5, amp: 0.1 }, 'angst', t); armsOut(d, 1, t); wobble(d, t, 0.06);
   return { c: camF([0.3, 1.4, -0.9], [0.28, 1.38, -0.7], [0.0, 1.0, 1.9], [0.0, 1.0, 1.8], k, 52, 5), mode: FLURL }; }];
@@ -215,7 +220,7 @@ SH[19] = [(k, t) => { CLEANR(); showTape(1); E.scene.add(tapeRoll); tapeRoll.vis
   return { c: cam([0.9, 1.6, 3.2], [0.85, 1.58, 3.0], [0.1, 0.5, 0.2], [0.1, 0.52, 0.2], k, 54, 5), mode: DAY }; }];
 SH[20] = [(k, t) => { CLEANR(); showTape(1); const d = heels([TXX, 0, TZ0], 0, {}, 'smug', t); hipsHands(d);
   return { c: cam([TXX + 0.04, 0.35, 2.9], [TXX + 0.04, 0.4, 2.7], [TXX, 0.55, TZ0], [TXX, 0.7, TZ0], k, 46, 4), mode: DAY, draw: x => bigLabel(x, '✨ LAUFSTEG ✨', [540, 430], since(t, Wt('laufsteg') - 0.1, 0.25), '#ff8ac8') }; }];
-SH[21] = [(k, t) => { const b = Wt('läuft') - 0.1; CLEANR();
+SH[21] = [(k, t) => { const b = Ws(21, 'läuft') - 0.1; CLEANR();
     if (t < b) { const kk = clamp((t - S(21)) / (b - S(21))); showTape(ease(kk)); E.scene.add(tapeRoll); tapeRoll.visible = true; const z = TZ0 + (TZ1 - TZ0) * ease(kk); tapeRoll.position.set(TXX, 0.065, z); tapeRoll.rotation.set(-z * 7, Math.PI / 2, 0);
       return { c: cam([TXX + 0.7, 0.75, z + 0.6], [TXX + 0.7, 0.75, z + 0.6], [TXX, 0.0, z - 0.2], [TXX, 0.0, z - 0.2], kk, 50, 3), mode: DAY, draw: x => HUD.arrowLabel(x, s, 'KREPPBAND', proj(V(TXX, 0.02, z - 0.35)), [300, 470], 1) }; }
     const kk = clamp((t - b) / (S(22) - b)); showTape(1); const d = heels([TXX, 0, TZ0 + 0.3 * kk], 0, { walk: t * 3, amp: 0.15 }, 'neutral', t); armsOut(d, 0.6, t); wobble(d, t, 0.03);
@@ -225,10 +230,10 @@ SH[22] = [(k, t) => { CLEANR(); showTape(1); const d = walkLine(t, -0.8, -0.4, k
   return { c: { pos: V(TXX + 0.4, 1.3, h.z + 3.3), target: V(TXX, 0.95, h.z), fov: 48, shadow: 4 }, mode: DAY, draw: x => bigLabel(x, 'WACKELIG 😵‍💫', [540, 1580], since(t, S(22), 0.2), '#ff4d4d') }; }];
 SH[23] = [(k, t) => { CLEANR(); showTape(1); const d = walkLine(t, -0.35, 0.45, k, 0.35); hipsHands(d); const h = head(d, 0.0);
   return { c: { pos: V(TXX - 0.4, 1.3, h.z + 3.3), target: V(TXX, 0.95, h.z), fov: 48, shadow: 4 }, mode: DAY, draw: x => bigLabel(x, 'GERADE ✓', [540, 1580], since(t, S(23), 0.2), '#3ddc84') }; }];
-SH[24] = [(k, t) => { CLEANR(); showTape(1); const tt = clamp((t - Wt('drehung') + 0.1) / 0.8); const z = 0.5 + 0.7 * Math.min(1, k / 0.45); const d = heels([TXX, 0, z], Math.PI * ease(tt), tt > 0 && tt < 1 ? {} : { walk: t * 5, amp: tt >= 1 ? 0 : 0.35 }, 'grin', t); hipsHands(d); if (tt > 0) K.glitter(d, t, 0.1);
+SH[24] = [(k, t) => { CLEANR(); showTape(1); const tt = clamp((t - Wt('drehung') + 0.1) / 0.8); const z = 0.5 + 0.7 * Math.min(1, k / 0.45); const d = heels([TXX, 0, z], 2 * Math.PI * ease(tt), tt > 0 && tt < 1 ? {} : { walk: t * 5, amp: tt >= 1 ? 0 : 0.35 }, 'grin', t); hipsHands(d); if (tt > 0) K.glitter(d, t, 0.1);
   return { c: cam([TXX + 1.5, 1.3, 3.7], [TXX + 1.4, 1.28, 3.55], [TXX, 0.9, 1.0], [TXX, 0.9, 1.05], k, 48, 4), mode: DAY, draw: x => bigLabel(x, 'DREHUNG 💫', [540, 1580], since(t, Wt('drehung') - 0.1, 0.2), '#ffd43b') }; }];
 SH[25] = [(k, t) => { CLEANR(); showTape(1); const z = 1.2 - 1.6 * k; const d = heels([TXX, 0, z], Math.PI, { walk: t * 5, amp: 0.35 }, 'smug', t); hipsHands(d); const cz = z + 0.75; catAt([TXX, 0, cz], Math.PI, 'walk', t); cat.position.x += 0.02 * Math.sin(t * 5); cat.updateMatrixWorld(true);
-  return { c: { pos: V(TXX + 0.8, 1.15, cz + 2.0), target: V(TXX, 0.6, cz - 0.6), fov: 54, shadow: 4 }, mode: DAY, draw: x => { HUD.arrowLabel(x, s, 'COPYCAT 🐾', proj(V(TXX, 0.35, cz)), [760, 1560], since(t, Wt('brösel') - 0.1, 0.25)); stamp(t, 'LAUFSTEG', S(26) - 1.0)(x); } }; }];
+  return { c: { pos: V(TXX + 0.8, 1.15, cz + 2.0), target: V(TXX, 0.6, cz - 0.6), fov: 54, shadow: 4 }, mode: DAY, draw: x => { HUD.arrowLabel(x, s, 'COPYCAT 🐾', proj(V(TXX, 0.35, cz)), [760, 1560], since(t, Ws(25, 'brösel') - 0.1, 0.25)); stamp(t, 'LAUFSTEG', S(26) - 1.0)(x); } }; }];
 // 26 Vorher/Nachher-Wisch + Regler 71 → 77
 let vnA = null, vnB = null, VNC = null;
 function vnShots() { if (vnA) return; CLEANR(); place(leS, ROOMSTAND, 0, {}, 'neutral', 0); VNC = { pos: V(0.15, 1.0, 3.7), target: V(0.15, 0.88, 0.35), fov: 44, shadow: 4 }; vnA = K.shot(VNC, DAY); hideAll();
@@ -251,5 +256,5 @@ SH[29] = [voteF([-300, 1.0, 8.4], [-300, 1.0, 8.0], 0)]; SH[30] = [voteF([-300, 
 
 K.finish(SH, { KEY: { lena: 'pink', high: 'pink', heels: 'pink', meter: 'gelb', minuten: 'rot', brösel: 'gelb', kater: 'gelb', versehen: 'rot', schwarm: 'pink', jonas: 'blau', abiball: 'gelb', problem: 'rot', kapuze: 'rot', '8': 'gelb', '6': 'gelb', knapp: 'gelb', verloren: 'rot',
     schuhe: 'gelb', turnschuhe: 'blau', loch: 'rot', stolpert: 'rot', verbesserung: 'gelb', '1': 'gruen', '2': 'gruen', '3': 'gruen', schuhladen: 'pink', rote: 'rot', '10': 'gelb', stelzen: 'rot', gleichgewicht: 'gelb', flur: 'lila', fest: 'blau', weg: 'rot',
-    laufsteg: 'pink', kreppband: 'gelb', linie: 'gelb', wackelig: 'rot', gerade: 'gruen', drehung: 'gelb', schritt: 'gelb', vorher: 'rot', nachher: 'gruen', stil: 'gruen', tanzen: 'pink', zockt: 'rot', '4': 'rot', 'papp-jonas': 'pink', schlafen: 'blau', zocken: 'rot', wort: 'gelb' },
+    laufsteg: 'pink', kreppband: 'gelb', linie: 'gelb', wackelig: 'rot', drehung: 'gelb', schritt: 'gelb', vorher: 'rot', nachher: 'gruen', stil: 'gruen', tanzen: 'pink', zockt: 'rot', '4': 'rot', 'papp-jonas': 'pink', schlafen: 'blau', zocken: 'rot', wort: 'gelb' },
   NUM: { acht: '8', sechs: '6', zehn: '10', vier: '4', zwei: '2', drei: '3' }, CAPY: { 9: 0.8, 29: 0.62, 30: 0.62, 31: 0.62 } });

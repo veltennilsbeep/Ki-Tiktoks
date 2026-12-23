@@ -21,13 +21,14 @@ export function pumpFoot(skin, col = 0xc81e2a, o = {}) { const g = new THREE.Gro
   // Sohle: schräger Teil (Ferse → Ballen) + flacher Teil (Ballen → Spitze)
   const A = V(0, -0.058, -0.085), B = V(0, G0 + 0.004, 0.085), C = V(0, G0 + 0.004, 0.19);
   const seg = (p, q, w, h, mat) => { const d = q.clone().sub(p); const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d.length()), mat); m.position.copy(p).add(q).multiplyScalar(0.5); m.rotation.x = -Math.atan2(d.y, d.z); m.castShadow = true; return m; };
-  g.add(seg(A, B, 0.07, 0.008, blk)); g.add(seg(B, C, 0.078, 0.008, blk));
+  const inner = o.leer ? new THREE.MeshStandardMaterial({ color: 0xe8c8b0, roughness: 0.6 }) : blk; g.add(seg(A, B, 0.07, 0.008, inner)); g.add(seg(B, C, 0.078, 0.008, inner));
+  if (o.leer) { g.add(seg(A.clone().add(V(0, -0.006, 0)), B.clone().add(V(0, -0.006, 0)), 0.072, 0.005, blk)); g.add(seg(B.clone().add(V(0, -0.006, 0)), C.clone().add(V(0, -0.006, 0)), 0.08, 0.005, blk)); }
   const tipS = new THREE.Mesh(new THREE.CylinderGeometry(0.039, 0.039, 0.008, 20, 1, false, -Math.PI / 2, Math.PI), blk); tipS.position.set(0, G0 + 0.004, 0.19); tipS.scale.z = 0.6; g.add(tipS);
   // Zehenkappe (glänzend rot, spitz zulaufend), Oberkante als Rand über dem Spann
   const cap = new THREE.Mesh(new THREE.SphereGeometry(0.05, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), red); cap.scale.set(0.86, 0.82, 1.75); cap.position.set(0, G0 + 0.008, 0.122); cap.rotation.x = -0.1; g.add(cap);
   // Fersenkappe um die Ferse + seitliche Flanken bis zur Zehenkappe
   const back = new THREE.Mesh(new THREE.CylinderGeometry(0.046, 0.044, 0.045, 24, 1, true, -Math.PI * 0.72, Math.PI * 1.44), red); back.rotation.y = Math.PI; back.position.set(0, -0.048, -0.05); back.scale.set(1.0, 1, 0.9); g.add(back);
-  for (const sx of [-1, 1]) { const fl = seg(V(sx * 0.044, -0.055, -0.04), V(sx * 0.044, G0 + 0.03, 0.09), 0.004, 0.03, red); g.add(fl); }
+  if (!o.leer) for (const sx of [-1, 1]) { const fl = seg(V(sx * 0.044, -0.055, -0.04), V(sx * 0.044, G0 + 0.03, 0.09), 0.004, 0.03, red); g.add(fl); }
   // Stiletto unter der Ferse
   const hh = -0.062 - G0; const heel = new THREE.Mesh(new THREE.CylinderGeometry(0.009, 0.0045, hh, 12), red); heel.position.set(0, G0 + hh / 2, -0.078); heel.rotation.x = 0.06; g.add(heel);
   const tip = new THREE.Mesh(new THREE.CylinderGeometry(0.0055, 0.0055, 0.006, 10), blk); tip.position.set(0, G0 + 0.003, -0.08); g.add(tip);
