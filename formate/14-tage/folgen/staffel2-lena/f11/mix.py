@@ -1,4 +1,4 @@
-# Mix 14 Tage – Lena Folge 10 (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
+# Mix 14 Tage – Lena Folge 11 (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
 # Effekte: Spitzenpegel auf -6 dBFS normieren (kein loudnorm), relative Gains; Effekt-Bus ohne harten Begrenzer;
 # Zwischenmix mit Reserve (x0.5, alimiter 0.7 ohne Pegelanhebung) als 32-bit-WAV, danach -14 LUFS / TP -1.
 import json, os, re, subprocess, sys
@@ -32,7 +32,7 @@ def src(f):
 cues = []   # (Datei, Start, Gain, Optionen)
 def q(f, t, g, **o): cues.append((f, t, g, o))
 def at(i, k, j=0, n=1): a, b = shot(i, j, n); return a + (b - a) * k
-# --- Staffel 2 Lena, Folge 10 (Tanzen; Intro: Walzer mit dem Staubsauger) ---
+# --- Staffel 2 Lena, Folge 11 (Schlaf + Haltung; Intro: wacht um 16:30 im Gamingstuhl auf, Brösel auf dem Kopf) ---
 def Ws(i, word, n=0):
     c = 0
     for w in SN[i]['words']:
@@ -40,35 +40,37 @@ def Ws(i, word, n=0):
             if c == n: return w['start']
             c += 1
     return S(i)
+q('voegel.mp3', 0.05, 0.08, lp=5000, length=max(1.0, S(1) - 0.1))                          # Nachmittag draußen
+TW = Ws(1, 'aufgewacht') - 0.1; q('wecker_piep.mp3', TW - 0.15, 0.12, lp=5000, length=0.6); q('miau_cartoon.mp3', TW + 0.1, 0.18, lp=6000); q('boing.mp3', TW + 0.05, 0.12, lp=5000)
+q('swoosh_kurz.mp3', S(2) - 0.05, 0.18); q('pop_klick.mp3', Ws(2, 'halb') - 0.1, 0.16); q('pop_klick.mp3', Ws(2, 'nachmittag') - 0.1, 0.14)
+q('swoosh_kurz.mp3', S(3) - 0.05, 0.18); q('fail_ton.mp3', Ws(3, 'banane') - 0.05, 0.12)
 b0, b1 = shot(4, 1, 3); c0, c1 = shot(4, 2, 3); LAND = b0 + (b1 - b0) * 0.62
-q('blubb.mp3', 0.05, 0.08, lp=2500, length=max(1.0, S(3) - 0.2))                          # Staubsauger brummt leise (dumpf)
-q('pop_whoosh.mp3', Ws(1, 'walzer') - 0.15, 0.16); q('pop_klick.mp3', Ws(2, 'staubsauger') - 0.1, 0.16)
-TF = Ws(3, 'führt'); q('luft_cartoon.mp3', TF - 0.25, 0.14, lp=4000); q('boing.mp3', TF + 0.1, 0.14, lp=5000); q('miau_cartoon.mp3', TF + 0.2, 0.18, lp=6000)
 q('uebergang_swoosh.mp3', S(4) - 0.2, 0.25, length=1.2); q('swoosh_kurz.mp3', b0 + 0.15, 0.2); q('pop_whoosh.mp3', LAND - 0.03, 0.28); q('miau_cartoon.mp3', LAND + 0.08, 0.2, lp=6000)
-q('nachricht.mp3', c0 + 0.05, 0.3); q('pop_klick.mp3', W('kapuze'), 0.22); q('popup_karte.mp3', W('ball') - 0.05, 0.22); q('uhr_tick.mp3', W('ball') + 0.2, 0.1, length=1.2)
-q('swoosh_kurz.mp3', S(6) - 0.05, 0.22); q('popup_karte.mp3', S(6) + 0.2, 0.22)
-q('swoosh_kurz.mp3', S(7) - 0.05, 0.2); q('ding.mp3', Ws(7, 'siegestanz') - 0.1, 0.12); q('pop_cluster.mp3', Ws(7, 'lieblingsspiel') - 0.1, 0.12)
-TK = Ws(8, 'keiner') - 0.15; q('platte_kratzer.mp3', TK, 0.14, lp=5000); s80, s81 = shot(8, 1, 2); q('swoosh_kurz.mp3', s80 - 0.05, 0.16); q('miau.mp3', s80 + 0.2, 0.12, lp=5000)
-q('uebergang_swoosh.mp3', S(9) - 0.15, 0.22, length=1.0); q('pop_klick.mp3', Ws(9, 'tanzpartner') - 0.1, 0.16)
-q('swoosh_kurz.mp3', S(10) - 0.05, 0.18); q('schnipp.mp3', Ws(10, 'foto'), 0.14, lp=6000); q('schnipp.mp3', Ws(10, 'foto') + 0.3, 0.12, lp=6000)
-t10b, _ = shot(10, 1, 2); q('swoosh_kurz.mp3', t10b - 0.05, 0.18); q('glitzer.mp3', t10b + 0.5, 0.14, lp=6000)
-TS = Ws(11, 'steif') - 0.25; q('swoosh_kurz.mp3', S(11) - 0.05, 0.18); q('bump.mp3', TS + 0.55, 0.24, lp=3000); q('stempel.mp3', S(12) - 1.0, 0.32)
-q('uebergang_swoosh.mp3', S(12) - 0.15, 0.22, length=1.0); q('tuerglocke.mp3', S(12) + 0.5, 0.14, lp=5000)
-q('swoosh_kurz.mp3', S(13) - 0.05, 0.2)
-for w in ('eins', 'zwei', 'drei'): q('pop_klick.mp3', Ws(13, w), 0.14)
-q('swoosh_kurz.mp3', S(14) - 0.05, 0.18)
-for w in ('eins', 'zwei'): q('pop_klick.mp3', Ws(14, w), 0.12)
-q('bump.mp3', Ws(14, 'autsch') - 0.1, 0.2, lp=3000); q('fail_ton.mp3', Ws(14, 'autsch') + 0.1, 0.1)
-st0 = S(15); L15 = max(0.6, S(16) - S(15) - 0.6)
-for n in range(7): q('bump.mp3', st0 + L15 * n / 7 + 0.04, 0.12, lp=2500)
-q('swoosh_kurz.mp3', S(15) - 0.05, 0.18); q('stempel.mp3', S(16) - 1.0, 0.32)
-q('uebergang_swoosh.mp3', S(16) - 0.15, 0.22, length=1.0); q('pop_klick.mp3', Ws(16, 'üben') - 0.1, 0.16)
-q('swoosh_kurz.mp3', S(17) - 0.05, 0.18); q('uhr_tick.mp3', S(17) + 0.1, 0.12, length=max(1.0, S(18) - S(17) - 0.3))
-q('swoosh_kurz.mp3', S(18) - 0.05, 0.18); q('voegel.mp3', S(18) + 0.05, 0.1, lp=6000, length=1.6); q('glitzer.mp3', Ws(18, 'dreht') + 0.2, 0.16, lp=6000); q('ding.mp3', Ws(18, 'umzufallen') - 0.05, 0.12)
-q('swoosh_kurz.mp3', S(19) - 0.05, 0.18); q('luft_cartoon.mp3', Ws(19, 'dreht') - 0.1, 0.12, lp=5000); q('miau_cartoon.mp3', Ws(19, 'begeisterung') + 0.2, 0.16, lp=6000); q('stempel.mp3', S(20) - 1.0, 0.32)
-q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); q('glitzer.mp3', Ws(20, 'tanzfläche') - 0.1, 0.2, lp=6000); t20b, _ = shot(20, 1, 2); q('pop_cluster.mp3', t20b + 0.3, 0.16)
-q('swoosh_kurz.mp3', S(21) - 0.05, 0.2); t21b, _ = shot(21, 1, 2); q('swoosh_kurz.mp3', t21b - 0.05, 0.16); q('pop_klick.mp3', Ws(21, 'blass') - 0.1, 0.16); q('fail_ton.mp3', Ws(21, 'unsichtbar') - 0.05, 0.12)
-q('uebergang_swoosh.mp3', S(22) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(22) - 0.02, 0.16); q('pop_klick.mp3', S(23) - 0.02, 0.16); q('pop_cluster.mp3', S(24) + 0.05, 0.16)
+q('nachricht.mp3', c0 + 0.05, 0.3); q('swoosh_kurz.mp3', S(5) - 0.05, 0.18); q('pop_klick.mp3', W('kapuze'), 0.22); q('popup_karte.mp3', W('ball') - 0.05, 0.22); q('uhr_tick.mp3', W('ball') + 0.2, 0.1, length=1.2)
+q('swoosh_kurz.mp3', S(7) - 0.05, 0.22); q('popup_karte.mp3', S(7) + 0.2, 0.22); q('swoosh_kurz.mp3', S(8) - 0.05, 0.18); q('pop_klick.mp3', S(8) + 0.15, 0.14)
+q('uebergang_swoosh.mp3', S(9) - 0.15, 0.22, length=1.0); q('uhr_tick.mp3', S(9) + 0.1, 0.1, length=max(1.0, S(10) - S(9) - 0.3)); q('pop_klick.mp3', Ws(9, 'vier') - 0.1, 0.14)
+q('swoosh_kurz.mp3', S(10) - 0.05, 0.18); q('pop_klick.mp3', Ws(10, 'zusammengerollt') - 0.1, 0.14); t10b, _ = shot(10, 1, 2); q('swoosh_kurz.mp3', t10b - 0.05, 0.16); q('miau.mp3', Ws(10, 'brösel', 0) + 0.1, 0.1, lp=5000)
+q('swoosh_kurz.mp3', S(11) - 0.05, 0.18); q('voegel.mp3', S(11) + 0.05, 0.08, lp=6000, length=1.2); q('fail_ton.mp3', Ws(11, 'rund') - 0.05, 0.12)
+q('uebergang_swoosh.mp3', S(12) - 0.15, 0.22, length=1.0); q('ding.mp3', S(12) + 0.05, 0.12); q('pop_klick.mp3', Ws(13, 'handy-gefängnis') - 0.1, 0.16)
+q('swoosh_kurz.mp3', S(14) - 0.05, 0.18); q('pop_whoosh.mp3', Ws(14, 'box') - 0.05, 0.18); q('knipser_klick.mp3', Ws(14, 'zeitschloss') - 0.1, 0.2, lp=6000); q('fehler_summer.mp3', Ws(14, 'zeitschloss') + 0.15, 0.06, lp=3000, length=0.5)
+q('swoosh_kurz.mp3', S(15) - 0.05, 0.18); q('uhr_tick.mp3', S(15) + 0.1, 0.12, length=max(1.0, S(16) - S(15) - 1.1)); q('stempel.mp3', S(16) - 1.0, 0.32)
+q('uebergang_swoosh.mp3', S(16) - 0.15, 0.22, length=1.0); q('ding.mp3', S(16) + 0.05, 0.12); q('swoosh_kurz.mp3', S(17) - 0.05, 0.18); q('pop_cluster.mp3', Ws(17, 'kissen') - 0.1, 0.14)
+q('swoosh_kurz.mp3', S(18) - 0.05, 0.18); q('pop_klick.mp3', Ws(18, 'körbchen') - 0.1, 0.16)
+q('swoosh_kurz.mp3', S(19) - 0.05, 0.18); q('fail_ton.mp3', Ws(19, 'ignoriert') - 0.05, 0.1); t19b, _ = shot(19, 1, 2); q('swoosh_kurz.mp3', t19b - 0.05, 0.16); q('miau.mp3', Ws(19, 'karton') + 0.1, 0.1, lp=5000); q('stempel.mp3', S(20) - 1.0, 0.32)
+q('uebergang_swoosh.mp3', S(20) - 0.15, 0.22, length=1.0); q('ding.mp3', S(20) + 0.05, 0.12); q('swoosh_kurz.mp3', S(21) - 0.05, 0.18); q('glitzer.mp3', Ws(21, 'aufrecht') + 0.1, 0.14, lp=6000)
+q('swoosh_kurz.mp3', S(22) - 0.05, 0.18); t22b, _ = shot(22, 1, 2); q('swoosh_kurz.mp3', t22b - 0.05, 0.16); q('schnipp.mp3', Ws(22, 'zettel') + 0.15, 0.14, lp=6000)
+q('popup_karte.mp3', S(23) - 0.05, 0.2)
+for w in ('schultern', 'kopf', 'kapuze'): q('pop_klick.mp3', Ws(23, w) - 0.1, 0.14)
+q('swoosh_kurz.mp3', S(24) - 0.05, 0.18); t24b, _ = shot(24, 1, 2)
+for a_, b_ in ((S(24) - 0.04, t24b), (t24b, S(25) - 0.04)): q('glitzer.mp3', a_ + (b_ - a_) * 0.48, 0.14, lp=6000); q('ding.mp3', a_ + (b_ - a_) * 0.45, 0.1)
+q('swoosh_kurz.mp3', t24b - 0.05, 0.16)
+n0, n1 = shot(25, 0, 3)
+for n in range(3): q('pop_klick.mp3', n0 + (n1 - n0) * n / 3 + 0.03, 0.12)
+t25b, _ = shot(25, 1, 3); t25c, _ = shot(25, 2, 3); q('swoosh_kurz.mp3', t25b - 0.05, 0.16); q('pop_klick.mp3', Ws(25, 'augenringe') - 0.1, 0.14); q('swoosh_kurz.mp3', t25c - 0.05, 0.16); q('ding.mp3', Ws(25, 'gerade') - 0.05, 0.12); q('stempel.mp3', S(26) - 1.0, 0.32)
+q('uebergang_swoosh.mp3', W('nachher') - 0.25, 0.25, length=1.0); t26b, _ = shot(26, 1, 2); q('glitzer.mp3', t26b - 0.1, 0.18, lp=6000); q('pop_cluster.mp3', t26b + 0.3, 0.16)
+q('swoosh_kurz.mp3', S(27) - 0.05, 0.2); t27b, _ = shot(27, 1, 2); q('swoosh_kurz.mp3', t27b - 0.05, 0.16); q('pop_klick.mp3', Ws(27, 'blass') - 0.1, 0.16)
+q('swoosh_kurz.mp3', S(28) - 0.05, 0.18); q('fail_ton.mp3', Ws(28, 'abgekaut') - 0.05, 0.12)
+q('uebergang_swoosh.mp3', S(29) - 0.15, 0.26, length=1.2); q('pop_klick.mp3', S(29) - 0.02, 0.16); q('pop_klick.mp3', S(30) - 0.02, 0.16); q('pop_cluster.mp3', S(31) + 0.05, 0.16)
 
 # Musik: animal_crossing_6am (Nils 09.12.), ab Videostart
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]

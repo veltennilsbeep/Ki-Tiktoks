@@ -160,9 +160,10 @@
    "NÄGEL"
   ],
   "slot": "2026-12-25 10:00",
-  "status": "skript",
-  "hinweis": "Lauf 23.12. 15:07 (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): Stimme geschnitten 62,97 s, Szenen im Bau",
-  "dauer_s": 62.97
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x, 1 Worker, Start ~16:00",
+  "dauer_s": 62.97,
+  "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel"
  },
  {
   "n": 12,
