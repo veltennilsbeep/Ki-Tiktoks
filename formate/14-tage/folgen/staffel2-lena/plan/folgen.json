@@ -160,8 +160,9 @@
    "NÄGEL"
   ],
   "slot": "2026-12-25 10:00",
-  "status": "in arbeit",
-  "hinweis": "Lauf 23.12. 15:07 (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ)"
+  "status": "skript",
+  "hinweis": "Lauf 23.12. 15:07 (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): Stimme geschnitten 62,97 s, Szenen im Bau",
+  "dauer_s": 62.97
  },
  {
   "n": 12,

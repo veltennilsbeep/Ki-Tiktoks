@@ -1,0 +1,1251 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.815,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.213
+},
+{
+"w": "ist",
+"start": 0.213,
+"end": 0.389
+},
+{
+"w": "Lena.",
+"start": 0.389,
+"end": 0.815
+}
+]
+},
+{
+"text": "Sie ist gerade aufgewacht.",
+"start": 0.995,
+"end": 2.167,
+"words": [
+{
+"w": "Sie",
+"start": 0.995,
+"end": 1.171
+},
+{
+"w": "ist",
+"start": 1.171,
+"end": 1.314
+},
+{
+"w": "gerade",
+"start": 1.314,
+"end": 1.672
+},
+{
+"w": "aufgewacht.",
+"start": 1.672,
+"end": 2.167
+}
+]
+},
+{
+"text": "Um halb fünf am Nachmittag.",
+"start": 2.23,
+"end": 3.785,
+"words": [
+{
+"w": "Um",
+"start": 2.23,
+"end": 2.449
+},
+{
+"w": "halb",
+"start": 2.449,
+"end": 2.706
+},
+{
+"w": "fünf",
+"start": 2.706,
+"end": 2.961
+},
+{
+"w": "am",
+"start": 2.961,
+"end": 3.146
+},
+{
+"w": "Nachmittag.",
+"start": 3.146,
+"end": 3.785
+}
+]
+},
+{
+"text": "Und ihr Rücken ist krumm wie eine Banane.",
+"start": 3.81,
+"end": 5.87,
+"words": [
+{
+"w": "Und",
+"start": 3.81,
+"end": 3.943
+},
+{
+"w": "ihr",
+"start": 3.943,
+"end": 4.123
+},
+{
+"w": "Rücken",
+"start": 4.123,
+"end": 4.445
+},
+{
+"w": "ist",
+"start": 4.445,
+"end": 4.681
+},
+{
+"w": "krumm",
+"start": 4.681,
+"end": 4.917
+},
+{
+"w": "wie",
+"start": 4.917,
+"end": 5.065
+},
+{
+"w": "eine",
+"start": 5.065,
+"end": 5.325
+},
+{
+"w": "Banane.",
+"start": 5.325,
+"end": 5.87
+}
+]
+},
+{
+"text": "Und das war Lena vor zehn Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 5.925,
+"end": 11.51,
+"words": [
+{
+"w": "Und",
+"start": 5.925,
+"end": 6.134
+},
+{
+"w": "das",
+"start": 6.134,
+"end": 6.317
+},
+{
+"w": "war",
+"start": 6.317,
+"end": 6.481
+},
+{
+"w": "Lena",
+"start": 6.481,
+"end": 6.828
+},
+{
+"w": "vor",
+"start": 6.828,
+"end": 6.992
+},
+{
+"w": "zehn",
+"start": 6.992,
+"end": 7.211
+},
+{
+"w": "Tagen,",
+"start": 7.211,
+"end": 7.688
+},
+{
+"w": "als",
+"start": 7.688,
+"end": 7.834
+},
+{
+"w": "ihr",
+"start": 7.834,
+"end": 7.998
+},
+{
+"w": "Kater",
+"start": 7.998,
+"end": 8.4
+},
+{
+"w": "aus",
+"start": 8.4,
+"end": 8.583
+},
+{
+"w": "Versehen",
+"start": 8.583,
+"end": 9.02
+},
+{
+"w": "ihren",
+"start": 9.02,
+"end": 9.329
+},
+{
+"w": "Schwarm",
+"start": 9.329,
+"end": 9.623
+},
+{
+"w": "Jonas",
+"start": 9.623,
+"end": 10.007
+},
+{
+"w": "zum",
+"start": 10.007,
+"end": 10.208
+},
+{
+"w": "Abiball",
+"start": 10.208,
+"end": 10.701
+},
+{
+"w": "eingeladen",
+"start": 10.701,
+"end": 11.339
+},
+{
+"w": "hat.",
+"start": 11.339,
+"end": 11.51
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 11.58,
+"end": 12.292,
+"words": [
+{
+"w": "Das",
+"start": 11.58,
+"end": 11.874
+},
+{
+"w": "Problem:",
+"start": 11.874,
+"end": 12.292
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in vier Tagen.",
+"start": 12.348,
+"end": 16.043,
+"words": [
+{
+"w": "Jonas",
+"start": 12.348,
+"end": 12.726
+},
+{
+"w": "hat",
+"start": 12.726,
+"end": 12.866
+},
+{
+"w": "sie",
+"start": 12.866,
+"end": 13.005
+},
+{
+"w": "noch",
+"start": 13.005,
+"end": 13.2
+},
+{
+"w": "nie",
+"start": 13.2,
+"end": 13.395
+},
+{
+"w": "ohne",
+"start": 13.395,
+"end": 13.674
+},
+{
+"w": "Kapuze",
+"start": 13.674,
+"end": 14.149
+},
+{
+"w": "gesehen,",
+"start": 14.149,
+"end": 14.606
+},
+{
+"w": "und",
+"start": 14.606,
+"end": 14.746
+},
+{
+"w": "der",
+"start": 14.746,
+"end": 14.904
+},
+{
+"w": "Ball",
+"start": 14.904,
+"end": 15.136
+},
+{
+"w": "ist",
+"start": 15.136,
+"end": 15.294
+},
+{
+"w": "in",
+"start": 15.294,
+"end": 15.452
+},
+{
+"w": "vier",
+"start": 15.452,
+"end": 15.721
+},
+{
+"w": "Tagen.",
+"start": 15.721,
+"end": 16.043
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 16.098,
+"end": 17.867,
+"words": [
+{
+"w": "Und",
+"start": 16.098,
+"end": 16.272
+},
+{
+"w": "jetzt",
+"start": 16.272,
+"end": 16.5
+},
+{
+"w": "das,",
+"start": 16.5,
+"end": 16.728
+},
+{
+"w": "was",
+"start": 16.728,
+"end": 16.901
+},
+{
+"w": "knapp",
+"start": 16.901,
+"end": 17.11
+},
+{
+"w": "verloren",
+"start": 17.11,
+"end": 17.646
+},
+{
+"w": "hat:",
+"start": 17.646,
+"end": 17.867
+}
+]
+},
+{
+"text": "Schlaf.",
+"start": 17.897,
+"end": 18.447,
+"words": [
+{
+"w": "Schlaf.",
+"start": 17.897,
+"end": 18.447
+}
+]
+},
+{
+"text": "Lena zockt jede Nacht bis vier.",
+"start": 18.502,
+"end": 20.181,
+"words": [
+{
+"w": "Lena",
+"start": 18.502,
+"end": 18.878
+},
+{
+"w": "zockt",
+"start": 18.878,
+"end": 19.131
+},
+{
+"w": "jede",
+"start": 19.131,
+"end": 19.489
+},
+{
+"w": "Nacht",
+"start": 19.489,
+"end": 19.683
+},
+{
+"w": "bis",
+"start": 19.683,
+"end": 19.899
+},
+{
+"w": "vier.",
+"start": 19.899,
+"end": 20.181
+}
+]
+},
+{
+"text": "Sie schläft zusammengerollt im Gamingstuhl, und Brösel schläft auf ihrem Kopf.",
+"start": 20.215,
+"end": 24.036,
+"words": [
+{
+"w": "Sie",
+"start": 20.215,
+"end": 20.373
+},
+{
+"w": "schläft",
+"start": 20.373,
+"end": 20.621
+},
+{
+"w": "zusammengerollt",
+"start": 20.621,
+"end": 21.457
+},
+{
+"w": "im",
+"start": 21.457,
+"end": 21.632
+},
+{
+"w": "Gamingstuhl,",
+"start": 21.632,
+"end": 22.378
+},
+{
+"w": "und",
+"start": 22.378,
+"end": 22.552
+},
+{
+"w": "Brösel",
+"start": 22.552,
+"end": 23.031
+},
+{
+"w": "schläft",
+"start": 23.031,
+"end": 23.261
+},
+{
+"w": "auf",
+"start": 23.261,
+"end": 23.418
+},
+{
+"w": "ihrem",
+"start": 23.418,
+"end": 23.748
+},
+{
+"w": "Kopf.",
+"start": 23.748,
+"end": 24.036
+}
+]
+},
+{
+"text": "Darum ist ihr Rücken morgens rund.",
+"start": 24.091,
+"end": 25.53,
+"words": [
+{
+"w": "Darum",
+"start": 24.091,
+"end": 24.403
+},
+{
+"w": "ist",
+"start": 24.403,
+"end": 24.539
+},
+{
+"w": "ihr",
+"start": 24.539,
+"end": 24.711
+},
+{
+"w": "Rücken",
+"start": 24.711,
+"end": 24.964
+},
+{
+"w": "morgens",
+"start": 24.964,
+"end": 25.29
+},
+{
+"w": "rund.",
+"start": 25.29,
+"end": 25.53
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 25.586,
+"end": 26.791,
+"words": [
+{
+"w": "Verbesserung",
+"start": 25.586,
+"end": 26.176
+},
+{
+"w": "Nummer",
+"start": 26.176,
+"end": 26.459
+},
+{
+"w": "eins:",
+"start": 26.459,
+"end": 26.791
+}
+]
+},
+{
+"text": "ein Handy-Gefängnis.",
+"start": 26.847,
+"end": 27.977,
+"words": [
+{
+"w": "ein",
+"start": 26.847,
+"end": 27.055
+},
+{
+"w": "Handy-Gefängnis.",
+"start": 27.055,
+"end": 27.977
+}
+]
+},
+{
+"text": "Um zehn kommt das Handy in eine Box mit Zeitschloss.",
+"start": 28.033,
+"end": 30.524,
+"words": [
+{
+"w": "Um",
+"start": 28.033,
+"end": 28.231
+},
+{
+"w": "zehn",
+"start": 28.231,
+"end": 28.438
+},
+{
+"w": "kommt",
+"start": 28.438,
+"end": 28.645
+},
+{
+"w": "das",
+"start": 28.645,
+"end": 28.815
+},
+{
+"w": "Handy",
+"start": 28.815,
+"end": 29.136
+},
+{
+"w": "in",
+"start": 29.136,
+"end": 29.287
+},
+{
+"w": "eine",
+"start": 29.287,
+"end": 29.59
+},
+{
+"w": "Box",
+"start": 29.59,
+"end": 29.834
+},
+{
+"w": "mit",
+"start": 29.834,
+"end": 30.004
+},
+{
+"w": "Zeitschloss.",
+"start": 30.004,
+"end": 30.524
+}
+]
+},
+{
+"text": "Lena starrt die Box eine Stunde lang an.",
+"start": 30.565,
+"end": 32.554,
+"words": [
+{
+"w": "Lena",
+"start": 30.565,
+"end": 30.91
+},
+{
+"w": "starrt",
+"start": 30.91,
+"end": 31.13
+},
+{
+"w": "die",
+"start": 31.13,
+"end": 31.276
+},
+{
+"w": "Box",
+"start": 31.276,
+"end": 31.531
+},
+{
+"w": "eine",
+"start": 31.531,
+"end": 31.823
+},
+{
+"w": "Stunde",
+"start": 31.823,
+"end": 32.189
+},
+{
+"w": "lang",
+"start": 32.189,
+"end": 32.354
+},
+{
+"w": "an.",
+"start": 32.354,
+"end": 32.554
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 32.61,
+"end": 33.682,
+"words": [
+{
+"w": "Verbesserung",
+"start": 32.61,
+"end": 33.156
+},
+{
+"w": "Nummer",
+"start": 33.156,
+"end": 33.457
+},
+{
+"w": "zwei:",
+"start": 33.457,
+"end": 33.682
+}
+]
+},
+{
+"text": "ein richtiges Kissen.",
+"start": 33.822,
+"end": 34.945,
+"words": [
+{
+"w": "ein",
+"start": 33.822,
+"end": 34.017
+},
+{
+"w": "richtiges",
+"start": 34.017,
+"end": 34.557
+},
+{
+"w": "Kissen.",
+"start": 34.557,
+"end": 34.945
+}
+]
+},
+{
+"text": "Und für Brösel ein eigenes Körbchen.",
+"start": 35.0,
+"end": 36.702,
+"words": [
+{
+"w": "Und",
+"start": 35.0,
+"end": 35.159
+},
+{
+"w": "für",
+"start": 35.159,
+"end": 35.318
+},
+{
+"w": "Brösel",
+"start": 35.318,
+"end": 35.71
+},
+{
+"w": "ein",
+"start": 35.71,
+"end": 35.869
+},
+{
+"w": "eigenes",
+"start": 35.869,
+"end": 36.31
+},
+{
+"w": "Körbchen.",
+"start": 36.31,
+"end": 36.702
+}
+]
+},
+{
+"text": "Brösel ignoriert das Körbchen und schläft im Karton.",
+"start": 36.785,
+"end": 39.163,
+"words": [
+{
+"w": "Brösel",
+"start": 36.785,
+"end": 37.147
+},
+{
+"w": "ignoriert",
+"start": 37.147,
+"end": 37.644
+},
+{
+"w": "das",
+"start": 37.644,
+"end": 37.809
+},
+{
+"w": "Körbchen",
+"start": 37.809,
+"end": 38.252
+},
+{
+"w": "und",
+"start": 38.252,
+"end": 38.417
+},
+{
+"w": "schläft",
+"start": 38.417,
+"end": 38.638
+},
+{
+"w": "im",
+"start": 38.638,
+"end": 38.785
+},
+{
+"w": "Karton.",
+"start": 38.785,
+"end": 39.163
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 39.255,
+"end": 40.304,
+"words": [
+{
+"w": "Verbesserung",
+"start": 39.255,
+"end": 39.8
+},
+{
+"w": "Nummer",
+"start": 39.8,
+"end": 40.055
+},
+{
+"w": "drei:",
+"start": 40.055,
+"end": 40.304
+}
+]
+},
+{
+"text": "aufrecht stehen.",
+"start": 40.415,
+"end": 41.334,
+"words": [
+{
+"w": "aufrecht",
+"start": 40.415,
+"end": 40.899
+},
+{
+"w": "stehen.",
+"start": 40.899,
+"end": 41.334
+}
+]
+},
+{
+"text": "Lena klebt sich einen Zettel an den Spiegel:",
+"start": 41.389,
+"end": 43.177,
+"words": [
+{
+"w": "Lena",
+"start": 41.389,
+"end": 41.691
+},
+{
+"w": "klebt",
+"start": 41.691,
+"end": 41.901
+},
+{
+"w": "sich",
+"start": 41.901,
+"end": 42.05
+},
+{
+"w": "einen",
+"start": 42.05,
+"end": 42.285
+},
+{
+"w": "Zettel",
+"start": 42.285,
+"end": 42.564
+},
+{
+"w": "an",
+"start": 42.564,
+"end": 42.694
+},
+{
+"w": "den",
+"start": 42.694,
+"end": 42.843
+},
+{
+"w": "Spiegel:",
+"start": 42.843,
+"end": 43.177
+}
+]
+},
+{
+"text": "Schultern runter, Kopf hoch, Kapuze unten.",
+"start": 43.28,
+"end": 45.604,
+"words": [
+{
+"w": "Schultern",
+"start": 43.28,
+"end": 43.697
+},
+{
+"w": "runter,",
+"start": 43.697,
+"end": 44.118
+},
+{
+"w": "Kopf",
+"start": 44.118,
+"end": 44.372
+},
+{
+"w": "hoch,",
+"start": 44.372,
+"end": 44.624
+},
+{
+"w": "Kapuze",
+"start": 44.624,
+"end": 45.214
+},
+{
+"w": "unten.",
+"start": 45.214,
+"end": 45.604
+}
+]
+},
+{
+"text": "Jedes Mal, wenn sie vorbeigeht, richtet sie sich auf.",
+"start": 45.66,
+"end": 48.024,
+"words": [
+{
+"w": "Jedes",
+"start": 45.66,
+"end": 45.991
+},
+{
+"w": "Mal,",
+"start": 45.991,
+"end": 46.181
+},
+{
+"w": "wenn",
+"start": 46.181,
+"end": 46.34
+},
+{
+"w": "sie",
+"start": 46.34,
+"end": 46.486
+},
+{
+"w": "vorbeigeht,",
+"start": 46.486,
+"end": 47.111
+},
+{
+"w": "richtet",
+"start": 47.111,
+"end": 47.404
+},
+{
+"w": "sie",
+"start": 47.404,
+"end": 47.55
+},
+{
+"w": "sich",
+"start": 47.55,
+"end": 47.752
+},
+{
+"w": "auf.",
+"start": 47.752,
+"end": 48.024
+}
+]
+},
+{
+"text": "Nach drei Nächten sind die Augenringe weg, und der Rücken ist gerade.",
+"start": 48.079,
+"end": 51.23,
+"words": [
+{
+"w": "Nach",
+"start": 48.079,
+"end": 48.254
+},
+{
+"w": "drei",
+"start": 48.254,
+"end": 48.467
+},
+{
+"w": "Nächten",
+"start": 48.467,
+"end": 48.818
+},
+{
+"w": "sind",
+"start": 48.818,
+"end": 48.993
+},
+{
+"w": "die",
+"start": 48.993,
+"end": 49.132
+},
+{
+"w": "Augenringe",
+"start": 49.132,
+"end": 49.741
+},
+{
+"w": "weg,",
+"start": 49.741,
+"end": 49.991
+},
+{
+"w": "und",
+"start": 49.991,
+"end": 50.129
+},
+{
+"w": "der",
+"start": 50.129,
+"end": 50.268
+},
+{
+"w": "Rücken",
+"start": 50.268,
+"end": 50.582
+},
+{
+"w": "ist",
+"start": 50.582,
+"end": 50.739
+},
+{
+"w": "gerade.",
+"start": 50.739,
+"end": 51.23
+}
+]
+},
+{
+"text": "Vorher Banane, nachher Ballkönigin-Haltung.",
+"start": 51.345,
+"end": 53.825,
+"words": [
+{
+"w": "Vorher",
+"start": 51.345,
+"end": 51.739
+},
+{
+"w": "Banane,",
+"start": 51.739,
+"end": 52.319
+},
+{
+"w": "nachher",
+"start": 52.319,
+"end": 52.76
+},
+{
+"w": "Ballkönigin-Haltung.",
+"start": 52.76,
+"end": 53.825
+}
+]
+},
+{
+"text": "Nur sieht man jetzt, ausgeschlafen und gerade, wie blass ihr Gesicht ist.",
+"start": 53.881,
+"end": 57.574,
+"words": [
+{
+"w": "Nur",
+"start": 53.881,
+"end": 54.097
+},
+{
+"w": "sieht",
+"start": 54.097,
+"end": 54.311
+},
+{
+"w": "man",
+"start": 54.311,
+"end": 54.506
+},
+{
+"w": "jetzt,",
+"start": 54.506,
+"end": 54.857
+},
+{
+"w": "ausgeschlafen",
+"start": 54.857,
+"end": 55.582
+},
+{
+"w": "und",
+"start": 55.582,
+"end": 55.777
+},
+{
+"w": "gerade,",
+"start": 55.777,
+"end": 56.342
+},
+{
+"w": "wie",
+"start": 56.342,
+"end": 56.518
+},
+{
+"w": "blass",
+"start": 56.518,
+"end": 56.782
+},
+{
+"w": "ihr",
+"start": 56.782,
+"end": 56.946
+},
+{
+"w": "Gesicht",
+"start": 56.946,
+"end": 57.373
+},
+{
+"w": "ist.",
+"start": 57.373,
+"end": 57.574
+}
+]
+},
+{
+"text": "Und ihre Nägel sind abgekaut.",
+"start": 57.645,
+"end": 59.02,
+"words": [
+{
+"w": "Und",
+"start": 57.645,
+"end": 57.812
+},
+{
+"w": "ihre",
+"start": 57.812,
+"end": 58.055
+},
+{
+"w": "Nägel",
+"start": 58.055,
+"end": 58.351
+},
+{
+"w": "sind",
+"start": 58.351,
+"end": 58.5
+},
+{
+"w": "abgekaut.",
+"start": 58.5,
+"end": 59.02
+}
+]
+},
+{
+"text": "Soll Lena Make-up lernen?",
+"start": 59.076,
+"end": 60.281,
+"words": [
+{
+"w": "Soll",
+"start": 59.076,
+"end": 59.245
+},
+{
+"w": "Lena",
+"start": 59.245,
+"end": 59.526
+},
+{
+"w": "Make-up",
+"start": 59.526,
+"end": 59.937
+},
+{
+"w": "lernen?",
+"start": 59.937,
+"end": 60.281
+}
+]
+},
+{
+"text": "Oder sich die Nägel machen lassen?",
+"start": 60.334,
+"end": 61.54,
+"words": [
+{
+"w": "Oder",
+"start": 60.334,
+"end": 60.539
+},
+{
+"w": "sich",
+"start": 60.539,
+"end": 60.673
+},
+{
+"w": "die",
+"start": 60.673,
+"end": 60.789
+},
+{
+"w": "Nägel",
+"start": 60.789,
+"end": 61.039
+},
+{
+"w": "machen",
+"start": 61.039,
+"end": 61.271
+},
+{
+"w": "lassen?",
+"start": 61.271,
+"end": 61.54
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 61.6,
+"end": 62.72,
+"words": [
+{
+"w": "Kommentiert",
+"start": 61.6,
+"end": 62.194
+},
+{
+"w": "ein",
+"start": 62.194,
+"end": 62.42
+},
+{
+"w": "Wort.",
+"start": 62.42,
+"end": 62.72
+}
+]
+}
+],
+"duration": 62.97
+}
