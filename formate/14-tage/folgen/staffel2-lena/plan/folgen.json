@@ -124,5 +124,19 @@
   "metricool_id": 480724266,
   "musikabstand_db": 15.1,
   "video": "videos/2026-12-23-14tage-lena-folge8.mp4"
+ },
+ {
+  "n": 9,
+  "titel": "High Heels (Verlierer Abstimmung 4) – Intro: zwei Meter in drei Minuten; Turnschuhe mit Loch, stolpert über Brösel; Schuhladen Absatzliebe (rote Heels 10 cm, „Stelzen?“), Gleichgewicht im Flur (Brösel läuft weg), Kreppband-Laufsteg mit Drehung, Brösel macht's nach",
+  "option": "Verlierer – HEELS",
+  "abstimmung_ende": [
+   "TANZEN",
+   "SCHLAF"
+  ],
+  "slot": "2026-12-24 10:00",
+  "status": "skript",
+  "dauer_s": 63.35,
+  "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
+  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut"
  }
 ]
