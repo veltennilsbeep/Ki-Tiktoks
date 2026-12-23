@@ -230,7 +230,8 @@
     "v2": {
       "status": "rendert",
       "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F15 v2' (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t): Stimme 64,2 s, Mix 12,2 dB, HQ-Render 2x 1 Worker seit 16:55 (1926 Bilder, out/frames15v2)",
-      "dauer_s": 64.21
+      "dauer_s": 64.21,
+      "schnell_video": "videos/2026-12-23-14tage-lena-folge15-v2-schnell.mp4"
     }
   },
   {
