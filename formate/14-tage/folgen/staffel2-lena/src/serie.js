@@ -28,7 +28,7 @@ export function addBun(d, col = 0x5a3a22) { const hm = new THREE.MeshStandardMat
   for (const sx of [-1, 1]) { const fr = sphere(0.03, hm, sx * 0.1, 0.3, 0.09, 10); fr.scale.set(1.4, 0.7, 1); d.userData.head.add(fr); d.userData.head.add(sphere(0.012, M({ color: 0xf0c02a, metalness: 0.8, roughness: 0.25 }), sx * 0.162, 0.105, 0.0, 8)); } }
 
 export async function initSerie(n, opt = {}) {
-  const TL = await (await fetch(`/f${n}/plan/timeline.json`)).json(); const SN = TL.sentences; const DUR = TL.duration; const FPS = 30;
+  const TL = await (await fetch(opt.tl ?? `/f${n}/plan/timeline.json`)).json(); const SN = TL.sentences; const DUR = TL.duration; const FPS = 30;
   const E = await createEngine(); const { W, H } = E; const s = W / 1080;
   await document.fonts.load('bold 60px "Comic Relief"').catch(() => {}); await document.fonts.load('40px "Noto Color Emoji"').catch(() => {}); await document.fonts.load('bold 60px Poppins').catch(() => {});
   const out = document.createElement('canvas'); out.id = 'out'; out.width = W; out.height = H; document.body.prepend(out); const ox = out.getContext('2d');
