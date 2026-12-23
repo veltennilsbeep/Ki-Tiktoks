@@ -19,7 +19,7 @@ export function addNails(d, stil = 'geschnitten') {
   const U = d.userData; const G = []; let k = 0;
   U.hands.forEach((h, hi) => { const fingers = h.children.filter(c => c.isMesh && c.geometry?.type === 'CapsuleGeometry'); fingers.forEach((f, fi) => { const thumb = fi === fingers.length - 1; k++;
     let len = 0.014, w = 0.0165, th = 0.0022, form = 'rund', mat;
-    if (stil === 'angekaut') { len = 0.008 + 0.002 * (k % 3); form = 'kaputt'; mat = new THREE.MeshStandardMaterial({ map: tex((x, W, H) => { x.fillStyle = '#e8c4b0'; x.fillRect(0, 0, W, H); x.fillStyle = '#5a4030'; x.fillRect(0, H - 14, W, 14); x.fillStyle = 'rgba(200,90,80,0.5)'; x.fillRect(0, 0, W, 10); }), roughness: 0.6 }); }
+    if (stil === 'angekaut') { len = 0.008 + 0.002 * (k % 3); form = 'kaputt'; mat = new THREE.MeshStandardMaterial({ map: tex((x, W, H) => { x.fillStyle = '#e8c4b0'; x.fillRect(0, 0, W, H); x.fillStyle = '#33241a'; x.fillRect(0, H - 16, W, 16); x.fillStyle = 'rgba(200,90,80,0.5)'; x.fillRect(0, 0, W, 10); }), roughness: 0.6 }); }
     else if (stil === 'geschnitten') { len = 0.0115; mat = new THREE.MeshStandardMaterial({ map: tex((x, W, H) => { x.fillStyle = '#f0cbbd'; x.fillRect(0, 0, W, H); x.fillStyle = '#fbf2ea'; x.fillRect(0, H - 16, W, 16); x.fillStyle = 'rgba(255,255,255,0.5)'; x.beginPath(); x.ellipse(W / 2, 18, W / 2.2, 12, 0, 0, 7); x.fill(); }), roughness: 0.35 }); }
     else if (stil === 'lack' || stil === 'verschmiert') { len = 0.0115; mat = new THREE.MeshPhysicalMaterial({ color: 0xe8306a, roughness: 0.12, clearcoat: 1 });
       if (stil === 'verschmiert') { let q = k * 7919 + 13; const rr = () => { q = (q * 16807) % 2147483647; return q / 2147483647; };

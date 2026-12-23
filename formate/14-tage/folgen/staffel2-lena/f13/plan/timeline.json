@@ -1,0 +1,1263 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Lena.",
+"start": 0.0,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.222
+},
+{
+"w": "ist",
+"start": 0.222,
+"end": 0.444
+},
+{
+"w": "Lena.",
+"start": 0.444,
+"end": 0.889
+}
+]
+},
+{
+"text": "Sie will gerade ihre Nägel zeigen.",
+"start": 1.055,
+"end": 2.671,
+"words": [
+{
+"w": "Sie",
+"start": 1.055,
+"end": 1.191
+},
+{
+"w": "will",
+"start": 1.191,
+"end": 1.339
+},
+{
+"w": "gerade",
+"start": 1.339,
+"end": 1.726
+},
+{
+"w": "ihre",
+"start": 1.726,
+"end": 1.965
+},
+{
+"w": "Nägel",
+"start": 1.965,
+"end": 2.297
+},
+{
+"w": "zeigen.",
+"start": 2.297,
+"end": 2.671
+}
+]
+},
+{
+"text": "Leider sind keine mehr da.",
+"start": 2.726,
+"end": 3.854,
+"words": [
+{
+"w": "Leider",
+"start": 2.726,
+"end": 3.026
+},
+{
+"w": "sind",
+"start": 3.026,
+"end": 3.217
+},
+{
+"w": "keine",
+"start": 3.217,
+"end": 3.496
+},
+{
+"w": "mehr",
+"start": 3.496,
+"end": 3.681
+},
+{
+"w": "da.",
+"start": 3.681,
+"end": 3.854
+}
+]
+},
+{
+"text": "Sie hat sie beim Zocken abgekaut.",
+"start": 4.275,
+"end": 5.702,
+"words": [
+{
+"w": "Sie",
+"start": 4.275,
+"end": 4.424
+},
+{
+"w": "hat",
+"start": 4.424,
+"end": 4.555
+},
+{
+"w": "sie",
+"start": 4.555,
+"end": 4.669
+},
+{
+"w": "beim",
+"start": 4.669,
+"end": 4.854
+},
+{
+"w": "Zocken",
+"start": 4.854,
+"end": 5.169
+},
+{
+"w": "abgekaut.",
+"start": 5.169,
+"end": 5.702
+}
+]
+},
+{
+"text": "Und das war Lena vor zwölf Tagen, als ihr Kater aus Versehen ihren Schwarm Jonas zum Abiball eingeladen hat.",
+"start": 5.758,
+"end": 11.509,
+"words": [
+{
+"w": "Und",
+"start": 5.758,
+"end": 5.971
+},
+{
+"w": "das",
+"start": 5.971,
+"end": 6.156
+},
+{
+"w": "war",
+"start": 6.156,
+"end": 6.304
+},
+{
+"w": "Lena",
+"start": 6.304,
+"end": 6.675
+},
+{
+"w": "vor",
+"start": 6.675,
+"end": 6.861
+},
+{
+"w": "zwölf",
+"start": 6.861,
+"end": 7.101
+},
+{
+"w": "Tagen,",
+"start": 7.101,
+"end": 7.583
+},
+{
+"w": "als",
+"start": 7.583,
+"end": 7.738
+},
+{
+"w": "ihr",
+"start": 7.738,
+"end": 7.898
+},
+{
+"w": "Kater",
+"start": 7.898,
+"end": 8.288
+},
+{
+"w": "aus",
+"start": 8.288,
+"end": 8.51
+},
+{
+"w": "Versehen",
+"start": 8.51,
+"end": 8.992
+},
+{
+"w": "ihren",
+"start": 8.992,
+"end": 9.289
+},
+{
+"w": "Schwarm",
+"start": 9.289,
+"end": 9.585
+},
+{
+"w": "Jonas",
+"start": 9.585,
+"end": 9.974
+},
+{
+"w": "zum",
+"start": 9.974,
+"end": 10.178
+},
+{
+"w": "Abiball",
+"start": 10.178,
+"end": 10.697
+},
+{
+"w": "eingeladen",
+"start": 10.697,
+"end": 11.328
+},
+{
+"w": "hat.",
+"start": 11.328,
+"end": 11.509
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 11.539,
+"end": 12.185,
+"words": [
+{
+"w": "Das",
+"start": 11.539,
+"end": 11.748
+},
+{
+"w": "Problem:",
+"start": 11.748,
+"end": 12.185
+}
+]
+},
+{
+"text": "Jonas hat sie noch nie ohne Kapuze gesehen, und der Ball ist in zwei Tagen.",
+"start": 12.28,
+"end": 16.036,
+"words": [
+{
+"w": "Jonas",
+"start": 12.28,
+"end": 12.669
+},
+{
+"w": "hat",
+"start": 12.669,
+"end": 12.809
+},
+{
+"w": "sie",
+"start": 12.809,
+"end": 12.967
+},
+{
+"w": "noch",
+"start": 12.967,
+"end": 13.181
+},
+{
+"w": "nie",
+"start": 13.181,
+"end": 13.375
+},
+{
+"w": "ohne",
+"start": 13.375,
+"end": 13.656
+},
+{
+"w": "Kapuze",
+"start": 13.656,
+"end": 14.167
+},
+{
+"w": "gesehen,",
+"start": 14.167,
+"end": 14.615
+},
+{
+"w": "und",
+"start": 14.615,
+"end": 14.755
+},
+{
+"w": "der",
+"start": 14.755,
+"end": 14.895
+},
+{
+"w": "Ball",
+"start": 14.895,
+"end": 15.126
+},
+{
+"w": "ist",
+"start": 15.126,
+"end": 15.321
+},
+{
+"w": "in",
+"start": 15.321,
+"end": 15.461
+},
+{
+"w": "zwei",
+"start": 15.461,
+"end": 15.674
+},
+{
+"w": "Tagen.",
+"start": 15.674,
+"end": 16.036
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 16.066,
+"end": 18.076,
+"words": [
+{
+"w": "Und",
+"start": 16.066,
+"end": 16.279
+},
+{
+"w": "jetzt",
+"start": 16.279,
+"end": 16.502
+},
+{
+"w": "das,",
+"start": 16.502,
+"end": 16.836
+},
+{
+"w": "was",
+"start": 16.836,
+"end": 17.022
+},
+{
+"w": "knapp",
+"start": 17.022,
+"end": 17.281
+},
+{
+"w": "verloren",
+"start": 17.281,
+"end": 17.802
+},
+{
+"w": "hat:",
+"start": 17.802,
+"end": 18.076
+}
+]
+},
+{
+"text": "Nägel.",
+"start": 18.131,
+"end": 18.641,
+"words": [
+{
+"w": "Nägel.",
+"start": 18.131,
+"end": 18.641
+}
+]
+},
+{
+"text": "Lenas Nägel sind kurz, zackig und haben schwarze Ränder vom Chips-Essen.",
+"start": 18.697,
+"end": 22.419,
+"words": [
+{
+"w": "Lenas",
+"start": 18.697,
+"end": 19.072
+},
+{
+"w": "Nägel",
+"start": 19.072,
+"end": 19.416
+},
+{
+"w": "sind",
+"start": 19.416,
+"end": 19.625
+},
+{
+"w": "kurz,",
+"start": 19.625,
+"end": 19.979
+},
+{
+"w": "zackig",
+"start": 19.979,
+"end": 20.416
+},
+{
+"w": "und",
+"start": 20.416,
+"end": 20.625
+},
+{
+"w": "haben",
+"start": 20.625,
+"end": 20.932
+},
+{
+"w": "schwarze",
+"start": 20.932,
+"end": 21.313
+},
+{
+"w": "Ränder",
+"start": 21.313,
+"end": 21.657
+},
+{
+"w": "vom",
+"start": 21.657,
+"end": 21.848
+},
+{
+"w": "Chips-Essen.",
+"start": 21.848,
+"end": 22.419
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 22.504,
+"end": 23.648,
+"words": [
+{
+"w": "Verbesserung",
+"start": 22.504,
+"end": 23.069
+},
+{
+"w": "Nummer",
+"start": 23.069,
+"end": 23.381
+},
+{
+"w": "eins:",
+"start": 23.381,
+"end": 23.648
+}
+]
+},
+{
+"text": "selber schneiden.",
+"start": 23.783,
+"end": 24.613,
+"words": [
+{
+"w": "selber",
+"start": 23.783,
+"end": 24.177
+},
+{
+"w": "schneiden.",
+"start": 24.177,
+"end": 24.613
+}
+]
+},
+{
+"text": "Mit der Nagelschere.",
+"start": 24.669,
+"end": 25.611,
+"words": [
+{
+"w": "Mit",
+"start": 24.669,
+"end": 24.798
+},
+{
+"w": "der",
+"start": 24.798,
+"end": 24.932
+},
+{
+"w": "Nagelschere.",
+"start": 24.932,
+"end": 25.611
+}
+]
+},
+{
+"text": "Jeder Schnitt knackt so laut, dass Brösel unters Bett flüchtet.",
+"start": 25.666,
+"end": 28.71,
+"words": [
+{
+"w": "Jeder",
+"start": 25.666,
+"end": 26.031
+},
+{
+"w": "Schnitt",
+"start": 26.031,
+"end": 26.287
+},
+{
+"w": "knackt",
+"start": 26.287,
+"end": 26.581
+},
+{
+"w": "so",
+"start": 26.581,
+"end": 26.764
+},
+{
+"w": "laut,",
+"start": 26.764,
+"end": 27.083
+},
+{
+"w": "dass",
+"start": 27.083,
+"end": 27.278
+},
+{
+"w": "Brösel",
+"start": 27.278,
+"end": 27.718
+},
+{
+"w": "unters",
+"start": 27.718,
+"end": 28.046
+},
+{
+"w": "Bett",
+"start": 28.046,
+"end": 28.266
+},
+{
+"w": "flüchtet.",
+"start": 28.266,
+"end": 28.71
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 28.766,
+"end": 29.956,
+"words": [
+{
+"w": "Verbesserung",
+"start": 28.766,
+"end": 29.357
+},
+{
+"w": "Nummer",
+"start": 29.357,
+"end": 29.675
+},
+{
+"w": "zwei:",
+"start": 29.675,
+"end": 29.956
+}
+]
+},
+{
+"text": "selber lackieren.",
+"start": 30.01,
+"end": 30.919,
+"words": [
+{
+"w": "selber",
+"start": 30.01,
+"end": 30.369
+},
+{
+"w": "lackieren.",
+"start": 30.369,
+"end": 30.919
+}
+]
+},
+{
+"text": "Pink.",
+"start": 30.95,
+"end": 31.34,
+"words": [
+{
+"w": "Pink.",
+"start": 30.95,
+"end": 31.34
+}
+]
+},
+{
+"text": "Die Hälfte landet auf dem Nagel, die andere Hälfte auf den Fingern.",
+"start": 31.395,
+"end": 34.351,
+"words": [
+{
+"w": "Die",
+"start": 31.395,
+"end": 31.529
+},
+{
+"w": "Hälfte",
+"start": 31.529,
+"end": 31.869
+},
+{
+"w": "landet",
+"start": 31.869,
+"end": 32.154
+},
+{
+"w": "auf",
+"start": 32.154,
+"end": 32.288
+},
+{
+"w": "dem",
+"start": 32.288,
+"end": 32.44
+},
+{
+"w": "Nagel,",
+"start": 32.44,
+"end": 32.814
+},
+{
+"w": "die",
+"start": 32.814,
+"end": 32.947
+},
+{
+"w": "andere",
+"start": 32.947,
+"end": 33.347
+},
+{
+"w": "Hälfte",
+"start": 33.347,
+"end": 33.707
+},
+{
+"w": "auf",
+"start": 33.707,
+"end": 33.858
+},
+{
+"w": "den",
+"start": 33.858,
+"end": 34.01
+},
+{
+"w": "Fingern.",
+"start": 34.01,
+"end": 34.351
+}
+]
+},
+{
+"text": "Zum Trocknen hält Lena die Hände unter eine UV-Lampe.",
+"start": 34.411,
+"end": 37.038,
+"words": [
+{
+"w": "Zum",
+"start": 34.411,
+"end": 34.595
+},
+{
+"w": "Trocknen",
+"start": 34.595,
+"end": 35.0
+},
+{
+"w": "hält",
+"start": 35.0,
+"end": 35.156
+},
+{
+"w": "Lena",
+"start": 35.156,
+"end": 35.45
+},
+{
+"w": "die",
+"start": 35.45,
+"end": 35.606
+},
+{
+"w": "Hände",
+"start": 35.606,
+"end": 35.937
+},
+{
+"w": "unter",
+"start": 35.937,
+"end": 36.175
+},
+{
+"w": "eine",
+"start": 36.175,
+"end": 36.432
+},
+{
+"w": "UV-Lampe.",
+"start": 36.432,
+"end": 37.038
+}
+]
+},
+{
+"text": "Brösel denkt, das ist ein Spiel, und springt drauf.",
+"start": 37.068,
+"end": 39.51,
+"words": [
+{
+"w": "Brösel",
+"start": 37.068,
+"end": 37.534
+},
+{
+"w": "denkt,",
+"start": 37.534,
+"end": 37.842
+},
+{
+"w": "das",
+"start": 37.842,
+"end": 38.019
+},
+{
+"w": "ist",
+"start": 38.019,
+"end": 38.197
+},
+{
+"w": "ein",
+"start": 38.197,
+"end": 38.393
+},
+{
+"w": "Spiel,",
+"start": 38.393,
+"end": 38.719
+},
+{
+"w": "und",
+"start": 38.719,
+"end": 38.896
+},
+{
+"w": "springt",
+"start": 38.896,
+"end": 39.167
+},
+{
+"w": "drauf.",
+"start": 39.167,
+"end": 39.51
+}
+]
+},
+{
+"text": "Alle zehn Nägel sind verschmiert.",
+"start": 39.565,
+"end": 41.234,
+"words": [
+{
+"w": "Alle",
+"start": 39.565,
+"end": 39.942
+},
+{
+"w": "zehn",
+"start": 39.942,
+"end": 40.176
+},
+{
+"w": "Nägel",
+"start": 40.176,
+"end": 40.551
+},
+{
+"w": "sind",
+"start": 40.551,
+"end": 40.785
+},
+{
+"w": "verschmiert.",
+"start": 40.785,
+"end": 41.234
+}
+]
+},
+{
+"text": "Und Brösel hat jetzt pinke Pfoten.",
+"start": 41.35,
+"end": 43.06,
+"words": [
+{
+"w": "Und",
+"start": 41.35,
+"end": 41.559
+},
+{
+"w": "Brösel",
+"start": 41.559,
+"end": 41.971
+},
+{
+"w": "hat",
+"start": 41.971,
+"end": 42.14
+},
+{
+"w": "jetzt",
+"start": 42.14,
+"end": 42.31
+},
+{
+"w": "pinke",
+"start": 42.31,
+"end": 42.685
+},
+{
+"w": "Pfoten.",
+"start": 42.685,
+"end": 43.06
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 43.144,
+"end": 44.239,
+"words": [
+{
+"w": "Verbesserung",
+"start": 43.144,
+"end": 43.708
+},
+{
+"w": "Nummer",
+"start": 43.708,
+"end": 43.976
+},
+{
+"w": "drei:",
+"start": 43.976,
+"end": 44.239
+}
+]
+},
+{
+"text": "das Nagelstudio.",
+"start": 44.348,
+"end": 45.396,
+"words": [
+{
+"w": "das",
+"start": 44.348,
+"end": 44.559
+},
+{
+"w": "Nagelstudio.",
+"start": 44.559,
+"end": 45.396
+}
+]
+},
+{
+"text": "Die Nageldesignerin feilt, formt und setzt Gelnägel auf.",
+"start": 45.451,
+"end": 48.892,
+"words": [
+{
+"w": "Die",
+"start": 45.451,
+"end": 45.623
+},
+{
+"w": "Nageldesignerin",
+"start": 45.623,
+"end": 46.793
+},
+{
+"w": "feilt,",
+"start": 46.793,
+"end": 47.258
+},
+{
+"w": "formt",
+"start": 47.258,
+"end": 47.545
+},
+{
+"w": "und",
+"start": 47.545,
+"end": 47.757
+},
+{
+"w": "setzt",
+"start": 47.757,
+"end": 48.008
+},
+{
+"w": "Gelnägel",
+"start": 48.008,
+"end": 48.629
+},
+{
+"w": "auf.",
+"start": 48.629,
+"end": 48.892
+}
+]
+},
+{
+"text": "Rosé, mit Glitzer, und auf dem Mittelfinger ein kleines Herz.",
+"start": 48.985,
+"end": 52.252,
+"words": [
+{
+"w": "Rosé,",
+"start": 48.985,
+"end": 49.362
+},
+{
+"w": "mit",
+"start": 49.362,
+"end": 49.545
+},
+{
+"w": "Glitzer,",
+"start": 49.545,
+"end": 50.036
+},
+{
+"w": "und",
+"start": 50.036,
+"end": 50.237
+},
+{
+"w": "auf",
+"start": 50.237,
+"end": 50.402
+},
+{
+"w": "dem",
+"start": 50.402,
+"end": 50.566
+},
+{
+"w": "Mittelfinger",
+"start": 50.566,
+"end": 51.298
+},
+{
+"w": "ein",
+"start": 51.298,
+"end": 51.518
+},
+{
+"w": "kleines",
+"start": 51.518,
+"end": 51.958
+},
+{
+"w": "Herz.",
+"start": 51.958,
+"end": 52.252
+}
+]
+},
+{
+"text": "Lena tippt zum ersten Mal mit langen Nägeln auf ihrem Handy.",
+"start": 52.342,
+"end": 55.328,
+"words": [
+{
+"w": "Lena",
+"start": 52.342,
+"end": 52.684
+},
+{
+"w": "tippt",
+"start": 52.684,
+"end": 52.907
+},
+{
+"w": "zum",
+"start": 52.907,
+"end": 53.082
+},
+{
+"w": "ersten",
+"start": 53.082,
+"end": 53.442
+},
+{
+"w": "Mal",
+"start": 53.442,
+"end": 53.678
+},
+{
+"w": "mit",
+"start": 53.678,
+"end": 53.84
+},
+{
+"w": "langen",
+"start": 53.84,
+"end": 54.164
+},
+{
+"w": "Nägeln",
+"start": 54.164,
+"end": 54.525
+},
+{
+"w": "auf",
+"start": 54.525,
+"end": 54.668
+},
+{
+"w": "ihrem",
+"start": 54.668,
+"end": 54.974
+},
+{
+"w": "Handy.",
+"start": 54.974,
+"end": 55.328
+}
+]
+},
+{
+"text": "Es klingt wie ein Specht.",
+"start": 55.358,
+"end": 56.528,
+"words": [
+{
+"w": "Es",
+"start": 55.358,
+"end": 55.586
+},
+{
+"w": "klingt",
+"start": 55.586,
+"end": 55.814
+},
+{
+"w": "wie",
+"start": 55.814,
+"end": 55.987
+},
+{
+"w": "ein",
+"start": 55.987,
+"end": 56.159
+},
+{
+"w": "Specht.",
+"start": 56.159,
+"end": 56.528
+}
+]
+},
+{
+"text": "Vorher abgekaut, nachher Gelnägel.",
+"start": 56.63,
+"end": 58.772,
+"words": [
+{
+"w": "Vorher",
+"start": 56.63,
+"end": 57.002
+},
+{
+"w": "abgekaut,",
+"start": 57.002,
+"end": 57.683
+},
+{
+"w": "nachher",
+"start": 57.683,
+"end": 58.133
+},
+{
+"w": "Gelnägel.",
+"start": 58.133,
+"end": 58.772
+}
+]
+},
+{
+"text": "Jetzt geht es an die finalen Vorbereitungen für den Ball.",
+"start": 58.827,
+"end": 61.335,
+"words": [
+{
+"w": "Jetzt",
+"start": 58.827,
+"end": 59.053
+},
+{
+"w": "geht",
+"start": 59.053,
+"end": 59.205
+},
+{
+"w": "es",
+"start": 59.205,
+"end": 59.358
+},
+{
+"w": "an",
+"start": 59.358,
+"end": 59.492
+},
+{
+"w": "die",
+"start": 59.492,
+"end": 59.626
+},
+{
+"w": "finalen",
+"start": 59.626,
+"end": 60.083
+},
+{
+"w": "Vorbereitungen",
+"start": 60.083,
+"end": 60.808
+},
+{
+"w": "für",
+"start": 60.808,
+"end": 60.961
+},
+{
+"w": "den",
+"start": 60.961,
+"end": 61.113
+},
+{
+"w": "Ball.",
+"start": 61.113,
+"end": 61.335
+}
+]
+},
+{
+"text": "Soll Lena ihre Haare machen?",
+"start": 61.391,
+"end": 62.686,
+"words": [
+{
+"w": "Soll",
+"start": 61.391,
+"end": 61.563
+},
+{
+"w": "Lena",
+"start": 61.563,
+"end": 61.836
+},
+{
+"w": "ihre",
+"start": 61.836,
+"end": 62.073
+},
+{
+"w": "Haare",
+"start": 62.073,
+"end": 62.365
+},
+{
+"w": "machen?",
+"start": 62.365,
+"end": 62.686
+}
+]
+},
+{
+"text": "Oder ein Parfum finden?",
+"start": 62.741,
+"end": 63.924,
+"words": [
+{
+"w": "Oder",
+"start": 62.741,
+"end": 63.058
+},
+{
+"w": "ein",
+"start": 63.058,
+"end": 63.216
+},
+{
+"w": "Parfum",
+"start": 63.216,
+"end": 63.57
+},
+{
+"w": "finden?",
+"start": 63.57,
+"end": 63.924
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 63.979,
+"end": 65.123,
+"words": [
+{
+"w": "Kommentiert",
+"start": 63.979,
+"end": 64.583
+},
+{
+"w": "ein",
+"start": 64.583,
+"end": 64.808
+},
+{
+"w": "Wort.",
+"start": 64.808,
+"end": 65.123
+}
+]
+}
+],
+"duration": 65.37
+}

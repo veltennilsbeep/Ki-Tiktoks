@@ -178,11 +178,18 @@
  },
  {
   "n": 13,
-  "titel": "Nägel (Verlierer Abstimmung 6, Vorlauf → wie im Restplan)",
+  "titel": "Nägel (Verlierer Abstimmung 6, Vorlauf → wie im Restplan) – Intro: will Nägel zeigen, keine mehr da (beim Zocken abgekaut); selber schneiden (Knack, Brösel flüchtet), selber lackieren pink (halb auf den Fingern), UV-Lampe, Brösel springt drauf (pinke Pfoten), Nagelstudio Glitzerhand: Gelnägel rosé mit Glitzer + Herz, tippt wie ein Specht",
   "option": "Verlierer – NÄGEL",
   "slot": "2026-12-26 10:00",
-  "status": "in arbeit",
-  "hinweis": "Lauf 23.12. 15:12 (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43)"
+  "status": "rendert",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43): Stimme 15:13, HQ-Render 2x, 1 Worker, seit 23.12. ~17:05 (1961 Bilder); Regler 91 → 94 (F11/F12 laufen parallel, Werte geschätzt)",
+  "abstimmung_ende": [
+   "FRISUR",
+   "PARFUM"
+  ],
+  "dauer_s": 65.37,
+  "musikabstand_db": 12.1,
+  "lena_stand_nach": "LENA_NAEGEL = Stand nach F12 (Make-up 'schoen' + slim, goldene Brille, Brauen neu, offene Haare, Hoodie) + Gelnägel (naegel.js 'gel'), src/video_f13.js"
  },
  {
   "n": 14,
