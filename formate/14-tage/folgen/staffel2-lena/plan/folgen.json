@@ -148,8 +148,10 @@
    "NÄGEL"
   ],
   "slot": "2026-12-24 18:00",
-  "status": "in arbeit",
-  "hinweis": "Lauf 23.12. 15:06 (Sitzung session_01GKkCBVnAJjCcFoRD3EJoZh)"
+  "status": "rendert",
+  "hinweis": "Lauf 23.12.: Stimme 15:10, HQ-Render 2x, 1 Worker seit 23.12. ~16:05 (Sitzung session_01GKkCBVnAJjCcFoRD3EJoZh), 1823 Bilder",
+  "dauer_s": 60.76,
+  "lena_stand_nach": "LENA_HEELS (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare, rote Heels) + kann Walzer (src/video_f10.js)"
  },
  {
   "n": 11,

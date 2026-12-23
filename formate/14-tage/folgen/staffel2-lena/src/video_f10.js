@@ -109,7 +109,7 @@ function holdUp(d, o, p = [0, -0.07, 0.04], r = [0, 0, 0], arm = [-1.7, 0, 0.45]
 
 // ---------- Papp-Jonas, lebensgroß: gedrucktes Foto vom neuen Jonas auf Karton (src/jonas.js, Nils 23.12.) ----------
 const papp = makePappJonas(K); E.scene.add(papp); prop(papp); const PAPP_PRINT = papp.userData.print;
-const pappAt = (p, ry, tilt = 0, grow = 1) => { E.scene.add(papp); papp.visible = true; papp.position.set(...p); papp.rotation.set(0, ry, 0); papp.userData.body.rotation.x = tilt; papp.scale.set(1, Math.max(0.001, grow), 1); papp.updateMatrixWorld(true); return papp; };
+const pappAt = (p, ry, tilt = 0, grow = 1) => { E.scene.add(papp); papp.visible = true; papp.position.set(...p); papp.rotation.set(0, ry, 0); papp.userData.body.rotation.set(tilt, 0, 0); papp.scale.set(1, Math.max(0.001, grow), 1); papp.updateMatrixWorld(true); return papp; };
 const vac = vacuum(); prop(vac);
 const kart = carton(0.7, 0.5, 0.55, true); prop(kart);
 // Foto (Ausdruck) für Satz 10
@@ -167,7 +167,7 @@ const SH = [];
 const Ws = (i, word, k = 0) => { let c = 0; for (const w of K.SN[i].words) if (w.w.toLowerCase().replace(/[^a-zäöüß-]/g, '') === word) { if (c === k) return w.start; c++; } return K.SN[i].start; };
 // 0–3 Intro (vorher): Walzer mit dem Staubsauger, der Staubsauger führt
 SH[0] = [(k, t) => { vacWaltz(t, k); catAt([1.05, 0, 1.15], -0.9, 'sit', t, true); return { c: cam([0.1, 1.3, 3.6], [0.1, 1.28, 3.4], [0.15, 0.82, 0.45], [0.15, 0.84, 0.45], k, 56, 5), mode: DAY, draw: tag10(t) }; }];
-SH[1] = [(k, t) => { const d = vacWaltz(t, k); return { c: cam([-0.55, 1.4, 3.7], [-0.5, 1.38, 3.55], [0.15, 0.95, 0.45], [0.15, 0.95, 0.45], k, 54, 4), mode: DAY, draw: x => { tag10(t)(x); bigLabel(x, '💃 WALZER', [540, 430], since(t, Wt('walzer') - 0.1, 0.25), '#ff8ac8'); } }; }];
+SH[1] = [(k, t) => { const d = vacWaltz(t, k); return { c: cam([-0.55, 1.4, 3.7], [-0.5, 1.38, 3.55], [0.15, 0.95, 0.45], [0.15, 0.95, 0.45], k, 54, 4), mode: DAY, draw: x => { tag10(t)(x); bigLabel(x, '💃 WALZER', [540, 1580], since(t, Wt('walzer') - 0.1, 0.25), '#ff8ac8'); } }; }];
 SH[2] = [(k, t) => { const d = vacWaltz(t, k); const vp = wpos(vac, [0, 0.2, -0.25]); return { c: cam([0.95, 1.25, 3.5], [0.9, 1.23, 3.35], [0.15, 0.8, 0.45], [0.15, 0.82, 0.45], k, 56, 4), mode: DAY,
   draw: x => { tag10(t)(x); HUD.arrowLabel(x, s, 'STAUBSAUGER', proj(vp), [760, 1560], since(t, Wt('staubsauger') - 0.1, 0.25)); } }; }];
 SH[3] = [(k, t) => { const go = ease(clamp((t - Wt('führt') + 0.25) / 0.6)); CLEANR(); const c0 = V(0.15, 0, 0.45); const vz = c0.z + 1.2 * go - 0.3 * (1 - go);
@@ -219,11 +219,13 @@ SH[13] = [(k, t) => { hideAll(); const sw = 0.08 * Math.sin(t * 2.4); const dl =
   const n = ['eins', 'zwei', 'drei'].filter(w => t > Ws(13, w) - 0.05).length; const hT = head(dt, 0.25);
   return { c: camT([0.0, 1.45, 2.3], [0.0, 1.45, 2.24], [0.0, 1.22, 0.4], [0.0, 1.24, 0.4], k, 68, 5), mode: SAAL,
     draw: x => { if (n) bubble(x, ['', 'EINS …', 'EINS, ZWEI …', 'EINS, ZWEI, DREI! 🎵'][n], [540, 1600], since(t, Ws(13, ['eins', 'zwei', 'drei'][n - 1]) - 0.05, 0.15), 56); HUD.arrowLabel(x, s, 'TANZLEHRER', proj(hT), [800, 560], since(t, Ws(13, 'tanzlehrer') - 0.1, 0.25) * (n < 1 ? 1 : 0)); } }; }];
-SH[14] = [(k, t) => { hideAll(); const ta = Ws(14, 'autsch') - 0.1; const ouch = t > ta; const { dl, dt } = tanzPaar(t, 0, ouch ? 'shock' : 'angst', ouch ? 'angst' : 'neutral');
+SH[14] = [(k, t) => { hideAll(); const ta = Ws(14, 'autsch') - 0.1; const ouch = t > ta; const sw = 0.06 * Math.sin(t * 2.4);
+    const dl = heels([TX - 0.33 + sw, stepBob(t), 0.4], Math.PI / 2 - 0.55, { walk: t * 4.5, amp: 0.12 }, ouch ? 'shock' : 'angst', t); holdPose(dl);
+    const dt = place(leh, [TX + 0.33 + sw, stepBob(t + 0.3), 0.4], -Math.PI / 2 + 0.55, { walk: t * 4.5 + 1, amp: 0.12 }, ouch ? 'angst' : 'neutral', t); holdPose(dt, true);
     if (ouch) { dt.userData.head.rotation.z = 0.15; dt.updateMatrixWorld(true); }
-    const n = ['eins', 'zwei'].filter(w => t > Ws(14, w) - 0.05).length; const hl = head(dl, 0.12); const f = V(Math.sin(dl.rotation.y), 0, Math.cos(dl.rotation.y)); const nv = V(f.z, 0, -f.x); if (nv.z < 0) nv.negate();
-    return { c: { pos: hl.clone().addScaledVector(f, (0.75 - 0.05 * ease(k))).addScaledVector(nv, 1.05).add(V(0, 0.1, 0)), target: hl.clone().add(V(0, -0.12, 0)), fov: 40, shadow: 4 }, mode: SAAL,
-      draw: x => { if (n && !ouch) bubble(x, n === 1 ? 'EINS …' : 'EINS, ZWEI …', [540, 330], 1, 56); if (ouch) bubble(x, 'AUTSCH! 😖', [540, 330], since(t, ta, 0.15), 64); } }; }];
+    const n = ['eins', 'zwei'].filter(w => t > Ws(14, w) - 0.05).length;
+    return { c: camT([-0.15, 1.5, 2.3], [-0.13, 1.5, 2.2], [-0.05, 1.5, 0.4], [-0.05, 1.51, 0.4], k, 44, 4), mode: SAAL,
+      draw: x => { if (n && !ouch) bubble(x, n === 1 ? 'EINS …' : 'EINS, ZWEI …', [540, 1600], 1, 56); if (ouch) bubble(x, 'AUTSCH! 😖', [540, 1600], since(t, ta, 0.15), 64); } }; }];
 SH[15] = [(k, t) => { hideAll(); const a = WA3(0); const c = [TX + SC[0], 0, SC[2]]; const A0 = waltz(c, 0.2, a, 0), B0 = waltz(c, 0.2, a, 1); const kk = clamp((t - S(15)) / Math.max(0.6, S(16) - S(15) - 0.6)); const n = Math.min(7, 1 + Math.floor(kk * 7)); const ph = (kk * 7) % 1;
   const dl = heels([A0.p[0], 0, A0.p[2]], A0.ry, {}, 'angst', t); holdPose(dl); const U = dl.userData; U.legs[1].rotation.x = -0.35 * Math.max(0, Math.sin(ph * Math.PI)); U.knees[1].rotation.x = 0.5 * Math.max(0, Math.sin(ph * Math.PI)); dl.updateMatrixWorld(true);
   const dt = place(leh, [B0.p[0], 0, B0.p[2]], B0.ry, {}, 'angst', t); holdPose(dt, true); const f = wpos(dt.userData.feet[0], [0, 0, 0.08]); const fl = wpos(dl.userData.feet[1]);
@@ -236,7 +238,7 @@ SH[17] = [(k, t) => { hideAll(); setWohn(WZ, 'nacht'); const kk = clamp((t - S(1
 SH[18] = [(k, t) => { hideAll(); setWohn(WZ, 'morgen'); const tt = clamp((t - Wt('dreht') + 0.1) / 1.0); const d = heels([WC[0], 0, WC[2]], 0.2 + 2 * Math.PI * ease(tt), {}, 'grin', t); const U = d.userData; U.arms[0].rotation.set(-2.7, 0, 0.3); U.elbows[0].rotation.set(-0.4, 0, 0); U.arms[1].rotation.set(-0.3, 0, -0.9); d.updateMatrixWorld(true); if (tt > 0.3) K.glitter(d, t, 0.1);
   pappAt([WX - 1.3, 0.02, -0.8], 0.6); return { c: camW([0.3, 1.35, 1.92], [0.28, 1.33, 1.88], [-0.2, 0.95, 0.1], [-0.2, 0.95, 0.1], k, 72, 4), mode: WMORGEN, draw: x => { K.counter(x, '☀️ AM MORGEN', '06:12', since(t, S(18), 0.2), 430); bigLabel(x, 'OHNE UMFALLEN ✓', [540, 1580], since(t, Wt('umzufallen') - 0.1, 0.2), '#3ddc84'); } }; }];
 SH[19] = [(k, t) => { hideAll(); setWohn(WZ, 'morgen'); heels([WC[0] - 0.9, 0, WC[2] - 0.9], 0.75, {}, 'grin', t); const sp = ease(clamp((t - S(19) - 0.2) / 0.4)); const c = catAt([WX + 0.35, 0, 0.55], (t - S(19)) * 11 * sp, 'walk', t); const h = wpos(c.userData.head);
-  return { c: { pos: WA(0.5, 1.15, 1.92), target: WA(0.0, 0.72, 0.0), fov: 66, shadow: 3 }, mode: WMORGEN, draw: x => { HUD.arrowLabel(x, s, 'BEGEISTERT 🌀', proj(V(WX + 0.35, 0.35, 0.55)), [760, 470], since(t, Wt('begeisterung') - 0.15, 0.25)); stamp(t, 'ÜBEN', S(20) - 1.0)(x); } }; }];
+  return { c: { pos: WA(0.5, 1.2, 1.92), target: WA(0.0, 0.82, 0.0), fov: 68, shadow: 3 }, mode: WMORGEN, draw: x => { HUD.arrowLabel(x, s, 'BEGEISTERT 🌀', proj(V(WX + 0.35, 0.35, 0.55)), [760, 470], since(t, Wt('begeisterung') - 0.15, 0.25)); stamp(t, 'ÜBEN', S(20) - 1.0)(x); } }; }];
 // 20 Vorher/Nachher-Wisch + Regler 77 → 83
 let vnA = null, vnB = null; const VNC = { pos: V(0.2, 1.35, 3.35), target: V(0.15, 0.88, 0.45), fov: 52, shadow: 5 }; const VNT = { pos: AT(-0.1, 1.3, 2.32), target: AT(0.0, 1.05, 0.3), fov: 68, shadow: 5 };
 function vnShots() { if (vnA) return; vacWaltz(0.6, 0); vnA = K.shot(VNC, DAY); hideAll(); tanzPaar(0.6, 0.9, 'grin', 'grin'); hideAll(); const c = [TX + SC[0], 0, SC[2]]; const A0 = waltz(c, 0.22, WA3(0), 0), B0 = waltz(c, 0.22, WA3(0), 1); const d = heels([TX + 0.2, 0, 0.35], -0.35, {}, 'grin', 0); elegant(d, 0); pappAt([TX - 0.45, 0.02, 0.3], 0.45); vnB = K.shot(VNT, SAAL); hideAll(); }
