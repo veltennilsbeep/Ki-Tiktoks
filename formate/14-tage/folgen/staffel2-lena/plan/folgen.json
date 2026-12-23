@@ -165,7 +165,8 @@
     "status": "rendert",
     "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x, 1 Worker, Start ~16:00",
     "dauer_s": 62.97,
-    "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel"
+    "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel",
+    "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4"
   },
   {
     "n": 12,
