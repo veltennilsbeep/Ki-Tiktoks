@@ -261,6 +261,7 @@
     "status": "rendert",
     "hinweis": "Lauf 'Lena F17' 23.12. 16:30 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp); Stimme 16:32 (1 Take, 76,3 s roh), Schnitt TEMPO 1,03 statt 1,08 (Text freigegeben, unverändert) → 61,83 s; Szenen fertig (src/video_f17.js, f17_teile.js), 3 Prüfrunden; Musik Cry → Animal Crossing ab „Und ja.“ (Nils 23.12.), Noah größer als Lena (Nils); HQ-Render 2x, 1 Worker seit 23.12. ~18:00 (Sitzung session_01GKkCBUnSPdKdAjJjX1Fctp), out/frames17",
     "dauer_s": 61.83,
-    "musikabstand_db": 11.2
+    "musikabstand_db": 11.2,
+    "schnell_video": "videos/2026-12-23-14tage-lena-folge17-schnell.mp4"
   }
 ]
