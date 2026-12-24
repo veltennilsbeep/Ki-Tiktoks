@@ -139,8 +139,10 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 | 17.12. | Hallenbad T1 / T2 Finale | YouTube | **205.584** / 14.995 | Ø 32 / 28 s | – | Stand 22.12. |
 | 22.12. | – | TikTok + YouTube | **kein Post** (21.–24.12. leer) | – | – | Achterbahn weiter nicht freigegeben (DB `skripte` ohne Eintrag); Abos 2.210 |
 | 23.12. | – | TikTok + YouTube | **kein Post** (21.–25.12. leer) | – | – | Achterbahn weiter nicht freigegeben (DB `skripte` ohne Eintrag); Abos 2.210 |
+| 24.12. | – | TikTok + YouTube | **kein Post** (21.–27.12. leer) | – | – | Achterbahn weiter nicht freigegeben (DB `skripte` ohne Eintrag); Gondel T1/T2 TikTok 1.033 / 794, YouTube 6.161 / 2.096; Abos 2.210. ElevenLabs wieder aktiv |
 
 ## Erkenntnisse
+- 24.12. (Analyse): Keine neuen Zahlen, vierter leerer Tag. Einer der zwei Blocker ist weg: **ElevenLabs ist wieder aktiv.** Es fehlt nur noch Nils’ Freigabe der Achterbahn (ein Video empfohlen) – dann kann der Produktionslauf sie bauen.
 - 23.12. (Analyse): Spielshow-Gondel holt auf YouTube nur 6,2k – Notfall-Alarm (Hallenbad 207k, Skilehrer 67k) bleibt das stärkere Format auf dem Kanal. Die Achterbahn (ein Video, empfohlen) wartet auf Freigabe; das wäre der schnellste Weg, den Kanal nach drei leeren Tagen wieder zu füllen.
 - 22.12. (Analyse): Hallenbad T1 klettert auf YouTube auf 205,6k – Notfall-Alarm-Teil-1 bleibt der stärkste Inhalt des Kanals. Achterbahn wartet seit 17.12. auf Freigabe, der Kanal ist seit 21.12. leer.
 - 19.12. (Analyse): Zahlen stehen still (Hallenbad T1 400, T2 1.549), YouTube +50 Abos (2.160), der Rückenwind von gestern verpufft ohne neue Videos. **Heute und morgen nichts eingeplant**, Achterbahn wartet seit 16.12. Das Format hat auf YouTube echte Reichweite (Schulbus 435k, Arztpraxis 226k), verliert sie aber durch die Lücken. Klarer Vorschlag an Nils: Achterbahn als EIN Video (~80 s mit Auflösung) freigeben – oder sagen, dass der Kanal pausiert, dann hört das tägliche Nachfragen auf.

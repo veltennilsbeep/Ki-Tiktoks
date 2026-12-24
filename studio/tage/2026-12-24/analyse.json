@@ -1,0 +1,39 @@
+{
+ "zusammenfassung": "ron.films ist auf Rekordkurs: Lena F7 Monobraue 186,6k nach ~21 h (trotz 10-Uhr-Slot), F8 Kleid 117,5k nach ~13 h – bis 27.12. ist fast alles eingeplant, nur heute 10:00 fehlt (F9 rendert). Tier-Doku fängt sich: Degu-Rettung 19,9k, fast doppelt so viel wie das Zwergkaninchen – und ElevenLabs ist wieder aktiv, die Schildkröte kann heute gebaut werden (für 25.12.). Frutiger Professor und Tims Haus sind den vierten Tag leer.",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage bis zum Abiball (Lena)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "F7 Monobraue 186.649 (21 h) · F8 Kleid 117.473 (13 h) · F2 281.671 · F4 218.105 · F6 100.921", "wiedergabe": "nicht verfügbar", "quote": "F7 219 / F8 167 Komm., 297 / 166 Shares"},
+    {"p": "YouTube", "views": "Lena F1 74.913 · F2 44.520 · Abos 10.300 (neuere Werte noch nicht da)", "wiedergabe": "F1 Ø 17 s · F2 Ø 23 s", "quote": "–"}
+   ],
+   "urteil": "Stärkster Kanal, F7/F8 sind die schnellsten Starts der Staffel. Eigene Gags schlagen sogar den schwächeren 10-Uhr-Slot.",
+   "aenderung": "Heute 18:00 F10 Tanzen; F11–F16 bis 27.12. eingeplant. 10:00 heute leer – F9 High Heels rendert (Ziel 16:00)."},
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Degu-Rettung 19.890 (21 h) · Zwergkaninchen 15.921 · Kanarienvogel 16.943 · Kornnatter 48.944", "wiedergabe": "nicht verfügbar", "quote": "201 / 261 / 174 / 354 Komm."},
+    {"p": "YouTube", "views": "Kornnatter-Rettung 417 · Frettchen-Rettung 1.059 · Abos 1.090 (neuere Werte noch nicht da)", "wiedergabe": "Ø 24 / 22 s", "quote": "–"}
+   ],
+   "urteil": "Abwärtskurve gebrochen – Degu fast doppelt so stark wie das Zwergkaninchen. Problem ist nur noch der Takt: 23.12. 18:00 und 24.12. komplett leer.",
+   "aenderung": "ElevenLabs wieder aktiv: heute Schildkröte (vorgebaut) für 25.12. 10:00 + Hamster für 25.12. 18:00, Telefon Chinchilla vs. Meerschweinchen."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T2 127k · T6 30.371 · T7 Dach 16.614", "wiedergabe": "nicht verfügbar", "quote": "T7 40 Komm."},
+    {"p": "YouTube", "views": "T6 Fassade 26.876 · T7 4.799 · Abos 188", "wiedergabe": "Ø 32–33 s", "quote": "–"}
+   ],
+   "urteil": "Inhalt trägt, aber seit 20.12. kommt nichts – vierter leerer Tag.",
+   "aenderung": "T8 (RASEN oder HAUSTÜR) muss aus dem Chat kommen."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.033 · T2 794", "wiedergabe": "nicht verfügbar", "quote": "13 / 2 Komm."},
+    {"p": "YouTube", "views": "Spielshow T1 6.161 · T2 2.096 · zum Vergleich Hallenbad T1 206.952 · Abos 2.210", "wiedergabe": "Ø 31 / 26 s", "quote": "–"}
+   ],
+   "urteil": "Seit 21.12. leer, bis 27.12. nichts geplant. ElevenLabs geht wieder – es fehlt nur deine Freigabe.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der Lauf sie. Spielshow Teil 3 nur mit deinem Okay."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "–", "wiedergabe": "–", "quote": "–"}
+   ],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}
