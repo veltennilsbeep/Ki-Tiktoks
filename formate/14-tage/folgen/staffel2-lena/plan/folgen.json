@@ -141,7 +141,8 @@
   "schnell_video": "videos/2026-12-23-14tage-lena-folge9-schnell.mp4",
   "metricool_id": 483748046,
   "video": "videos/2026-12-24-14tage-lena-folge9.mp4",
-  "musikabstand_db": 14.8
+  "musikabstand_db": 14.8,
+  "hinweis_2x_komplett": "Lauf A 24.12. (Sitzung session_01GKkCBSSRaKRk2PTviGFRQ8) hielt den alten Lauf fälschlich für tot (05:40 war 10:00 noch nicht in Metricool) und renderte F9 komplett neu in 2x mit neuen Brauen (05:47–12:20, 1901 Bilder, crf 13, 83,5 MB, 15,0 dB, −14 LUFS). NICHT eingeplant (F9 lief schon 10:00). Liegt unter derselben Datei videos/2026-12-24-14tage-lena-folge9.mp4 im Uploads-Repo (Metricool hatte seine Kopie schon) – beste Fassung fürs lange YouTube-Video."
  },
  {
   "n": 10,
