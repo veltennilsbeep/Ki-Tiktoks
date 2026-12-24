@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-23",
- "stand": "18:15 – Upload",
+ "stand": "01:58 – Lena F10",
  "zusammenfassung": "Upload-Lauf 23.12.: nichts eingeplant – für morgen gibt es kein fertiges Routine-Video. Tier-Doku Folge 6 (Schildkröte) ist vorgebaut, aber ohne Stimme (ElevenLabs-Abo: Zahlung offen). Frutiger Professor wartet weiter auf deine Achterbahn-Freigabe. Für 24.12. ist in Metricool auf keinem Kanal etwas eingeplant (auch ron.films nicht – das planen die Lena-Läufe/Chats selbst). ron.films läuft weiter heiß: Lena F4 Pickel 155,7k, F2 Haare 256,6k, YouTube +1.220 Abos an einem Tag (10.300) – nur F5/F6 starten schwächer (27k/31k). Tier-Doku: zweite schwächere Rettung in Folge (Zwergkaninchen 11,4k), auf YouTube ist die Reihe klar unter dem alten Format; heute 18:00 wieder leer. Frutiger Professor und Tims Haus sind den dritten Tag leer – Spielshow holt auf YouTube nur 6,2k (Notfall-Alarm-Starts: 67–207k).",
  "kanaele": [
   {
@@ -453,6 +453,59 @@
     "3 Prüfrunden Stills/Kontaktblatt",
     "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−0,9 dBTP, Musik 12,2 dB unter der Stimme, crf 13 (95-MB-Grenze)"
    ]
+  },
+  {
+   "id": "2026-12-26-14tage-lena-folge14",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 14: Frisur – Kontaktlinsen + Dutt (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "60,4 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-26 18:00 (TikTok + YouTube, Metricool 483391132, v2)",
+   "metricool_id": 483391132,
+   "vorschau": "vorschau/2026-12-26-14tage-lena-folge14.mp4",
+   "skript": "skripte/14tage-lena-f14.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): neues Staffelende – letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)",
+    "Abstimmungs-Bühne: Lena im Ballkleid neben weißer Stretch-Limo (Schleife, ABI 26) | Lena mit mintfarbenem Hollandrad, Brösel im Weidenkorb (neu: src/fahrzeuge.js)",
+    "Chat am Ende: Jonas „wie kommst du morgen hin?“ – Lena tippt „limo oder fahrrad? 🚗🚲“"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (2× Stills aller Einstellungen + Kontaktblatt 1 Bild/s am MP4), selbst behoben: Abstimmungs-Kamera/Aufbau (Lenas hielten sich an der Hand, Limo verdeckt), lila Hoodie-Stulpen am Ballkleid, Optikerin-Shot (nur Hinterkopf), Regler verdeckte Lenas Gesicht",
+    "Finale 2× SS, 1814 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 80,2 MB"
+   ],
+   "upload": {
+    "text": "18 Haarklammern, eine davon in Brösel 😾 Jetzt gibt's Kontaktlinsen, einen Dutt und so viel Haarspray, dass der Kater dreimal niest. Morgen ist der Ball! Limousine oder Fahrrad? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 14 #shorts"
+   },
+   "video": "videos/2026-12-26-14tage-lena-folge14-v2.mp4"
+  },
+  {
+   "id": "2026-12-24-14tage-lena-folge10",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 10: Tanzen – Staubsauger-Walzer, Papp-Jonas, Tanzschule, Nacht im Wohnzimmer",
+   "dauer": "60,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-24 18:00 (TikTok + YouTube, Metricool 483463982)",
+   "metricool_id": 483463982,
+   "vorschau": "vorschau/2026-12-24-14tage-lena-folge10.mp4",
+   "skript": "skripte/14tage-lena-f10.md",
+   "was_neu": [
+    "Gewinner Abstimmung 5 (Vorlauf → Option A TANZEN laut Restplan), Ende Abstimmung 6 MAKE-UP/NÄGEL",
+    "Papp-Jonas mit gedrucktem Foto vom neuen Jonas (src/jonas.js)",
+    "Neue Orte: Wohnzimmer mit echtem Spiegel, Tanzschule „Taktgefühl“ mit Tanzlehrer"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen + 1 Bild/s), selbst behoben: Tanzpaar-Kameras (Lehrer verdeckte Lena), Spiegel-Shot, Papp-Jonas lag nach dem Umkippen in allen späteren Szenen am Boden, Labels über Gesichtern",
+    "Finale 2× SS, 1823 Bilder, 0 Schwarzbilder; 2 Bilder mit schwarzem Render-Block (Bild 0 + 18, nur in 2×) per minimalem Zeitversatz neu gerendert; Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 92,5 MB"
+   ],
+   "upload": {
+    "text": "Tag 10: Lenas einziger Tanz ist der Siegestanz aus ihrem Lieblingsspiel – also bastelt sie Papp-Jonas, tritt dem Tanzlehrer sieben Mal auf den Fuß und übt die ganze Nacht Walzer. 💃 Make-up oder Nägel? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 10 #shorts"
+   },
+   "video": "videos/2026-12-24-14tage-lena-folge10.mp4"
   }
  ]
 }
