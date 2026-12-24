@@ -26,7 +26,7 @@ def badge(base, text, cx, cy, c1, c2, rot, size=104):
     d.text((cxL, cyL + 6 * S), text, font=f, fill=(18, 16, 24, 150), anchor='mm')
     d.text((cxL, cyL + 2 * S), text, font=f, fill='white', anchor='mm', stroke_width=7 * S, stroke_fill=tuple(int(v * 0.42) for v in c2) + (255,))
     L = L.rotate(rot, resample=Image.BICUBIC, expand=True); lay = Image.new('RGBA', base.size, (0, 0, 0, 0)); lay.paste(L, (int(cx * S - L.width / 2), int(cy * S - L.height / 2)), L); shadow(base, lay)
-def pfeil(base, x0, y0, x1, y1, bend, w0=17, w1=38, hw=108, hl=98):
+def pfeil(base, x0, y0, x1, y1, bend, w0=26, w1=50, hw=128, hl=96):
     Q = 2; K = S * Q; big = Image.new('RGBA', (W * Q, H * Q), (0, 0, 0, 0)); d = ImageDraw.Draw(big)
     mx, my = (x0 + x1) / 2, (y0 + y1) / 2 - bend
     P = lambda t: ((1 - t) ** 2 * x0 + 2 * (1 - t) * t * mx + t * t * x1, (1 - t) ** 2 * y0 + 2 * (1 - t) * t * my + t * t * y1)
@@ -43,7 +43,7 @@ def pfeil(base, x0, y0, x1, y1, bend, w0=17, w1=38, hw=108, hl=98):
     for grow, col in [(9, (20, 20, 28, 255)), (0, (255, 255, 255, 255))]:
         poly, (cx, cy, r) = shape(grow); d.polygon(poly, fill=col); d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=col)
     lay = big.resize((W, H), Image.LANCZOS); shadow(base, lay, r=22, off=(0, 14), a=230)
-badge(im, 'TAG 1', 340, 935, (255, 92, 92), (200, 30, 58), 3)
+badge(im, 'TAG 1', 268, 935, (255, 92, 92), (200, 30, 58), 3)
 badge(im, 'ABIBALL', 1585, 935, (255, 216, 74), (240, 138, 30), -2.5)
-pfeil(im, 640, 850, 1260, 825, 215)
+pfeil(im, 700, 845, 1215, 825, 175)
 im.convert('RGB').resize((1920, 1080), Image.LANCZOS).save(out, quality=94, optimize=True)
