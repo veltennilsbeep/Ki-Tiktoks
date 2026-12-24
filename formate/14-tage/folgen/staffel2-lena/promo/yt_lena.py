@@ -1,0 +1,100 @@
+# YouTube-Fassung einer Lena-Folge mit Werbung fürs lange Video – NUR YouTube, NIE TikTok (Nils 14.12. + 24.12.).
+# Neu gegenüber Daniel (Nils 24.12.): „Kommentiert ein Wort.“ fällt weg. Direkt nach der zweiten Frage fahren die beiden Abstimmungs-Hälften an der
+# weißen Mittellinie nach links/rechts raus (0,38 s), dahinter erscheint sofort die verpixelte Finale-Vorschau (F16/F17), dann wie bei Daniel:
+# Thumbnail fliegt rein und wackelt, „ALLE 14 TAGE“ / „+ DAS GROSSE FINALE“ / „JETZT AUF DEM KANAL“ / „GANZES VIDEO“ + Pfeil, Plopps,
+# Ansage Richard („Alle vierzehn Tage und das große Finale – jetzt als langes Video auf dem Kanal!“, aus Staffel 1). Musik läuft durch.
+# python3 promo/yt_lena.py <ordner, z. B. 11 oder 14v2> <finales Kurzvideo.mp4>  → f<ordner>/yt/final_yt.mp4
+import os, sys, math, json, subprocess, shutil
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
+n, SRC = sys.argv[1], sys.argv[2]
+P = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = f'{P}/f{n}'; Y = F + '/yt'; FR = Y + '/frames'; os.makedirs(FR, exist_ok=True); os.makedirs(Y + '/audio', exist_ok=True)
+DAN = os.path.join(os.path.dirname(P), 'staffel1-daniel'); PVO = DAN + '/audio/promo_lang.mp3'; LANG = '/home/claude/lang_lena_src/'
+W, H, FPS = 1080, 1920, 30; DIV = 542
+TL = json.load(open(F + '/plan/timeline.json')); SN = TL['sentences']
+assert SN[-1]['text'].startswith('Kommentiert'), SN[-1]['text']
+T_CUT = round(SN[-1]['start'] - 0.04, 3)            # Bild + Stimme der Folge enden vor „Kommentiert ein Wort.“
+VO_LEAD = 0.12; VO_END = 5.56; PD = round(VO_LEAD + VO_END + 0.25, 2)   # endet 0,25 s nach dem letzten Wort
+SLIDE = 0.38
+THUMB = P + '/promo/thumbnail.jpg'
+AN = '/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'
+# ---------- Bild ----------
+last = Y + '/last.png'; subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{T_CUT - 1 / FPS:.3f}', '-i', SRC, '-frames:v', '1', last], check=True)
+LAST = Image.open(last).convert('RGBA'); LH = LAST.crop((0, 0, DIV, H)); RH = LAST.crop((DIV, 0, W, H))
+# Finale-Vorschau: drei Szenen (Jonas wartet vor der Aula, „Wow“, Walzer) – verpixelt, nicht zu erkennen
+PRE = Y + '/pre'; os.makedirs(PRE, exist_ok=True); CL = []
+for k, (f, a, b) in enumerate([('f16', 29.5, 31.5), ('f16', 39.5, 41.5), ('f17', 43.1, 45.1)]):
+    d = f'{PRE}/{k}'; os.makedirs(d, exist_ok=True)
+    if not os.listdir(d): subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', str(a), '-t', str(b - a), '-i', LANG + f + '.mp4', '-vf', 'fps=30,scale=540:960', d + '/f_%04d.png'], check=True)
+    CL.append(sorted(os.listdir(d)))
+def bg(t):
+    seg = PD / len(CL); i = min(len(CL) - 1, int(t / seg)); fs = CL[i]; f = fs[min(len(fs) - 1, int((t - i * seg) / seg * len(fs)))]
+    im = Image.open(f'{PRE}/{i}/{f}').convert('RGB')
+    px = im.resize((W // 45, H // 45), Image.BILINEAR).resize((W, H), Image.NEAREST).filter(ImageFilter.GaussianBlur(6))
+    return Image.blend(px, Image.new('RGB', (W, H), (12, 10, 24)), 0.45)
+def rounded(im, r):
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=r, fill=255); o = Image.new('RGBA', im.size); o.paste(im, (0, 0), m); return o
+th0 = Image.open(THUMB).convert('RGB').resize((960, 540), Image.LANCZOS)
+card = Image.new('RGBA', (984, 564), (0, 0, 0, 0)); ImageDraw.Draw(card).rounded_rectangle((0, 0, 983, 563), radius=40, fill=(255, 255, 255, 255)); card.alpha_composite(rounded(th0, 30), (12, 12))
+def ease_back(u): c1 = 1.70158; c3 = c1 + 1; u = min(1, max(0, u)); return 1 + c3 * (u - 1) ** 3 + c1 * (u - 1) ** 2
+def txt(im, s, x, y, size, fill, k=1.0, stroke=10):
+    if k <= 0: return
+    L = Image.new('RGBA', im.size, (0, 0, 0, 0)); f = ImageFont.truetype(AN, int(size * (0.84 + 0.16 * min(1, k))))
+    ImageDraw.Draw(L).text((x, y), s, font=f, fill=fill, anchor='mm', stroke_width=stroke, stroke_fill=(20, 18, 28, 255))
+    if k < 1: L.putalpha(ImageChops.multiply(L.split()[3], Image.new('L', im.size, int(255 * min(1, k)))))
+    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 150), (0, 8), L.split()[3].filter(ImageFilter.GaussianBlur(8))); im.alpha_composite(sh); im.alpha_composite(L)
+def pfeil(im, t, k):
+    if k <= 0: return
+    L = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); bob = 14 * math.sin(t * 7)
+    x, y0 = 300, 1330 + bob; pts = [(x + 40 * math.sin(i / 20 * 1.2), y0 + i * 11) for i in range(21)]
+    for w, c in [(46, (20, 18, 28, 255)), (30, (255, 226, 60, 255))]:
+        d.line(pts, fill=c, width=w, joint='curve'); tx, ty = pts[-1]; s = 1 if w == 30 else 1.35
+        d.polygon([(tx - 50 * s, ty - 10 * s), (tx + 50 * s, ty - 10 * s), (tx, ty + 62 * s)], fill=c)
+    L.putalpha(ImageChops.multiply(L.split()[3], Image.new('L', im.size, int(255 * min(1, k))))); im.alpha_composite(L)
+def panels(im, t):   # Abstimmungs-Hälften fahren auseinander (beschleunigend), weiße Kante + Schatten an der Innenseite
+    u = min(1, t / SLIDE); e = u ** 2.2 if u < 1 else 1
+    if e >= 1: return
+    dx = int(e * (DIV + 60)); dxr = int(e * (W - DIV + 60))
+    for half, x, edge in [(LH, -dx, DIV - 1), (RH, DIV + dxr, 0)]:
+        sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); m = Image.new('L', half.size, 255)
+        sh.paste((0, 0, 0, 170), (x + (14 if edge else -14), 0), m); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+        im.alpha_composite(half, (x, 0)); ImageDraw.Draw(im).rectangle((x + edge - 3, 0, x + edge + 3, H), fill=(255, 255, 255, 255))
+N = int(round(PD * FPS))
+for i in range(N):
+    t = i / FPS; im = bg(t).convert('RGBA')
+    u = (t - 0.1) / 0.55; s = 0.15 + 0.85 * ease_back(u) if u > 0 else 0
+    if s > 0:
+        wob = 2.2 * math.sin(t * 4.2) * min(1, max(0, (t - 0.6) / 0.4)); br = 1 + 0.018 * math.sin(t * 3.1); rot = (1 - min(1, max(0, u))) * -18 + wob
+        c = card.resize((max(1, int(card.width * s * br)), max(1, int(card.height * s * br))), Image.BICUBIC).rotate(rot, Image.BICUBIC, expand=True)
+        cx, cy = W // 2, int(880 + (1 - min(1, max(0, u))) * 600 + 8 * math.sin(t * 2.6))
+        sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 170), (cx - c.width // 2, cy - c.height // 2 + 22), c.split()[3]); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(22)))
+        im.alpha_composite(c, (cx - c.width // 2, cy - c.height // 2))
+    txt(im, 'ALLE 14 TAGE', W // 2, 300, 150, (255, 255, 255, 255), k=(t - 0.2) / 0.25)
+    txt(im, '+ DAS GROSSE FINALE', W // 2, 450, 92, (255, 226, 60, 255), k=(t - 1.6) / 0.25)
+    txt(im, 'JETZT AUF DEM KANAL', W // 2, 1290, 96, (255, 255, 255, 255), k=(t - 3.1) / 0.25)
+    txt(im, 'GANZES VIDEO', 640, 1500, 84, (255, 226, 60, 255), k=(t - 3.5) / 0.25)
+    pfeil(im, t, (t - 3.5) / 0.25); panels(im, t)
+    im.convert('RGB').save(FR + '/p_%05d.png' % i)
+# ---------- Ton: Folge neu mischen (gleiche Cues), Stimme bis T_CUT + Promo-Ansage, Cues ab „Kommentiert“ weg, Plopps der Werbung ----------
+POPS = [0.2, 0.5, 1.6, 3.1, 3.5]
+shutil.copytree(F + '/plan', Y + '/plan', dirs_exist_ok=True)
+raw = f'{P}/audio/voiceover_f{n}_raw.mp3'; cut = F + '/cut_voice.py'
+W2 = Y + '/vc'; os.makedirs(W2 + '/audio', exist_ok=True); shutil.copytree(F + '/plan', W2 + '/plan', dirs_exist_ok=True)
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', raw, '-ar', '44100', W2 + '/audio/voiceover_raw.wav'], check=True)
+subprocess.run(['python3', cut], cwd=W2, check=True, capture_output=True)   # schreibt nur in die Kopie (vc/plan)
+D = T_CUT + PD
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', W2 + '/audio/voiceover_cut.wav', '-i', PVO, '-filter_complex',
+  f'[0:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{T_CUT:.3f},afade=t=out:st={T_CUT - 0.03:.3f}:d=0.03,apad=whole_dur={T_CUT:.3f}[a];[1:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(VO_LEAD * 1000)}[b];[a][b]concat=n=2:v=0:a=1[o]',
+  '-map', '[o]', Y + '/audio/voiceover_cut.wav'], check=True)
+src = open(F + '/mix.py').read()
+src = src.replace("DIRS = ['../sfx/']", f"DIRS = ['{P}/sfx/']")
+src = src.replace("DUR = TL['duration'];", f"DUR = {D:.3f};", 1); assert f"DUR = {D:.3f};" in src
+extra = f"cues[:] = [c for c in cues if c[1] < {T_CUT - 0.02:.3f}]\n" + ''.join(f"q('pop_klick.mp3', {T_CUT + t:.3f}, 0.3)\n" for t in POPS)
+assert src.count("# Musik: animal_crossing_6am") == 1; src = src.replace("# Musik: animal_crossing_6am", extra + "# Musik: animal_crossing_6am", 1)
+open(Y + '/mix_yt.py', 'w').write(src)
+r = subprocess.run(['python3', 'mix_yt.py'], cwd=Y, capture_output=True, text=True); print(r.stdout[-500:], r.stderr[-800:])
+# ---------- zusammensetzen ----------
+subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', SRC, '-framerate', str(FPS), '-i', FR + '/p_%05d.png', '-i', Y + '/audio/mix.wav', '-filter_complex',
+  f'[0:v]trim=0:{T_CUT:.3f},setpts=PTS-STARTPTS,fps=30[a];[1:v]trim=0:{PD},setpts=PTS-STARTPTS,fps=30,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,format=yuv420p[v];[2:a]afade=t=out:st={D - 0.2:.3f}:d=0.2[au]',
+  '-map', '[v]', '-map', '[au]', '-t', f'{D:.3f}', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '14', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '60',
+  '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-movflags', '+faststart', Y + '/final_yt.mp4'], check=True)
+print(f'F{n} YouTube-Fassung', round(D, 2), 's (Schnitt', T_CUT, ')', os.path.getsize(Y + '/final_yt.mp4') // 1e6, 'MB')
