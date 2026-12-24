@@ -50,7 +50,7 @@ function links() { hideAll(); A.setInside(false); room({}); K.Z.roach.visible = 
   return K.shot(nah(d, -1), NACHT2); }
 function rechts() { hideAll(); phone.visible = false; A.setInside(true); dancers(0.6);
   const d = place(leB, [AX + 1.0, FY + LIFT, -3.4], -0.3, {}, 'smug', 0); d.userData.head.rotation.y = 0.14; d.updateMatrixWorld(true);
-  const n = nah(d, 1, 0.8); n.target.y += 0.075; n.pos.y += 0.06; return K.shot(n, BALL2); }   // Nils 24.12.: rechte Lena noch etwas größer
+  const n = nah(d, 1, 0.8); n.target.y += 0.04; n.pos.y += 0.03; return K.shot(n, BALL2); }   // Nils 24.12.: rechte Lena noch etwas größer
 function badge(t, x, y, c1, c2, rot) { ox.save(); ox.font = 'bold 118px Poppins'; const w = ox.measureText(t).width + 96, h = 150; ox.translate(x, y); ox.rotate(rot);
   ox.shadowColor = 'rgba(0,0,0,0.55)'; ox.shadowBlur = 30; ox.shadowOffsetY = 10; ox.fillStyle = 'rgba(18,16,24,0.6)'; ox.beginPath(); ox.roundRect(-w / 2 - 6, -h / 2 - 6, w + 12, h + 22, 34); ox.fill(); ox.shadowColor = 'transparent';
   const g = ox.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, c1); g.addColorStop(1, c2); ox.fillStyle = g; ox.beginPath(); ox.roundRect(-w / 2, -h / 2, w, h, 30); ox.fill();
