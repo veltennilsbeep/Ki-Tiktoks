@@ -178,14 +178,18 @@
   "titel": "Make-up (Gewinner Abstimmung 6, Vorlauf → wie im Restplan) – erst Clown-Fail, dann richtig schön",
   "option": "Gewinner – MAKE-UP",
   "slot": "2026-12-25 18:00",
-  "status": "rendert",
-  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); Stimme v2 geschnitten 61,09 s (v1 59,35 s → Satz „Das Tuch sieht danach aus wie ein Regenbogen.“ ergänzt); HQ-Render 2x, 1 Worker, seit 23.12. ~15:45 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW)",
+  "status": "eingeplant",
+  "hinweis": "Lauf 23.12. 15:10 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); Stimme v2 geschnitten 61,09 s (v1 59,35 s → Satz „Das Tuch sieht danach aus wie ein Regenbogen.“ ergänzt); HQ-Render 2x, 1 Worker, seit 23.12. ~15:45 (Sitzung session_01GKkCBTnjEdE2kv88pVs9DW); HQ-Render 15:45–02:50 (1833 Bilder, ~21 s/Bild), eingeplant 24.12. 03:18",
   "dauer_s": 61.09,
   "abstimmung_ende": [
    "FRISUR",
    "PARFUM"
   ],
-  "schnell_video": "videos/2026-12-23-14tage-lena-folge12-schnell.mp4"
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge12-schnell.mp4",
+  "metricool_id": 483540429,
+  "musikabstand_db": 14.8,
+  "video": "videos/2026-12-25-14tage-lena-folge12.mp4",
+  "lena_stand_nach": "LENA_MAKEUP = Stand nach F11 (Augenringe 0, gerade, müde 0,15) + blass 0,2 + addMakeup 'schoen' + U.slim(true), goldene Brille, offene Haare (src/video_f12.js)"
  },
  {
   "n": 13,

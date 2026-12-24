@@ -74,6 +74,34 @@
     "3 Prüfrunden (Stills aller Einstellungen, Ende zeitgenau, 1 Bild/s) – selbst behoben: Limo/Fahrrad anfangs von den Lenas verdeckt, Untertitel über den Köpfen, Windschutzscheibe falsch gedreht, Aula-Einblendung kam erst im letzten Bild",
     "HQ 2× Supersampling, 0 Schwarz-/Teilschwarzbilder, flimmer.py 0 Ausreißer, −14,0 LUFS / −1,0 dBTP, Musik 15,4 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,1 MB"
    ]
+  },
+  {
+   "id": "2026-12-25-14tage-lena-folge12",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 12: Make-up – Clown-Fail, Drogerie, Kontur",
+   "dauer": "61,1 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-25 18:00 (TikTok + YouTube, Metricool 483540429)",
+   "metricool_id": 483540429,
+   "vorschau": "vorschau/2026-12-25-14tage-lena-folge12.mp4",
+   "skript": "skripte/14tage-lena-f12.md",
+   "was_neu": [
+    "Intro: erstes Make-up nach Tutorial in 2×-Tempo → Clown, Brösel starrt",
+    "Drogerie „Röschen“ (Welt aus laeden.js): Beraterin wischt den Clown in 3 Durchgängen weg, Regenbogen-Tuch",
+    "Kontur: dunkler Puder unter die Wangenknochen, heller auf die Stirn, Split-Vergleich vorher/Kontur – Gesicht dezent schmaler (Nils 23.12.)",
+    "Wimperntusche + Lippenstift, Lena blinzelt; zu Hause faucht Brösel, dann Schoß",
+    "Ende Abstimmung 7: FRISUR oder PARFUM",
+    "Stimme: erste Fassung 59,4 s → ein Satz ergänzt („Das Tuch sieht danach aus wie ein Regenbogen.“)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen ×2 + Kontaktblatt 1 Bild/s), selbst behoben: Pinsel quer übers Gesicht, Kontur zu schwach, Kameras zu nah/in der Schaufensterwand, Baum vor dem Drogerie-Schild, Katze/Katzenminze neben dem Bett, Tuch durch die Nase, Vorher-Bild ohne Gesicht",
+    "Finale 2× SS, 1833 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,8 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 77,2 MB"
+   ],
+   "upload": {
+    "text": "Lenas erstes Make-up nach einem Tutorial in doppelter Geschwindigkeit: Clown 🤡 Dann zeigt ihr die Drogerie, wie Kontur wirklich geht – und Brösel erkennt sie nicht wieder 😾💄 FRISUR oder PARFUM? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 12 #shorts"
+   }
   }
  ]
 }
