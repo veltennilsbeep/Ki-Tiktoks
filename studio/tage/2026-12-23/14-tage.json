@@ -52,6 +52,28 @@
     "youtube_titel": "14 Tage bis zum Abiball – Tag 10 #shorts"
    },
    "video": "videos/2026-12-24-14tage-lena-folge10.mp4"
+  },
+  {
+   "id": "2026-12-27-14tage-lena-folge15-v2",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 15: Parfum + Anstecker + Generalprobe (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-27 10:00 (TikTok + YouTube, Metricool 483523481, v2)",
+   "metricool_id": 483523481,
+   "vorschau": "vorschau/2026-12-27-14tage-lena-folge15-v2.mp4",
+   "skript": "skripte/14tage-lena-f15v2.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“; A leuchtet bei „Limousine“, B bei „Fahrrad“, am Ende beide",
+    "Jonas klingelt nicht mehr – Chat „stehe vor der aula 😊🌹“ + Einblendung „JONAS WARTET VOR DER AULA“",
+    "Abstimmungs-Bühne: Lena im Ballkleid vor schwarzer Stretch-Limo (Party-Lichter, pinke Schleife) | Lena am mintfarbenen Hollandrad, Brösel im Weidenkorb (src/limo_rad.js)",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen, Ende zeitgenau, 1 Bild/s) – selbst behoben: Limo/Fahrrad anfangs von den Lenas verdeckt, Untertitel über den Köpfen, Windschutzscheibe falsch gedreht, Aula-Einblendung kam erst im letzten Bild",
+    "HQ 2× Supersampling, 0 Schwarz-/Teilschwarzbilder, flimmer.py 0 Ausreißer, −14,0 LUFS / −1,0 dBTP, Musik 15,4 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,1 MB"
+   ]
   }
  ]
 }

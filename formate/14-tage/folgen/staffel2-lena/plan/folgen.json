@@ -232,21 +232,26 @@
   "n": 15,
   "titel": "Parfum + Anstecker + Generalprobe (Verlierer Abstimmung 7, Vorlauf → wie im Restplan) – Intro: Raumspray statt Parfum (Frühlingswiese); Parfümerie Duftzauber (Duftstreifen, 12 Proben, Kaffeebohnen, Vanille), weiße Rose für Jonas an Brösel geübt, Generalprobe vor dem Spiegel, Brösel fällt vom Bett; Ende: Frage fürs Finale JA/NEIN",
   "slot": "2026-12-27 10:00",
-  "status": "v1 abgebrochen – v2 übernimmt",
+  "status": "eingeplant",
   "hinweis": "v1 (Ende JA/NEIN, Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x 23.12. 15:51–24.12. 02:35 bis Bild 1814/1904 (nur die 90 Papp-Jonas-Bilder fehlten), dann abgebrochen, weil Nils das Ende auf LIMO/FAHRRAD geändert hat (README 'Staffelende') – v1 wird NICHT eingeplant (wie F14 v1). Slot 27.12. 10:00 gehört v2 (siehe v2).",
-  "dauer_s": 63.47,
+  "dauer_s": 64.2,
   "option": "Verlierer – PARFUM (Vorlauf, Abstimmung 7 noch nicht auswertbar → Restplan)",
   "abstimmung_ende": [
-   "JA",
-   "NEIN"
+   "LIMOUSINE",
+   "FAHRRAD"
   ],
   "lena_stand_nach": "LENA_GLOW (src/video_f15.js: Brauen neu, Kontaktlinsen, augenringe 0, buckel 0) + Dutt + Make-up 'schoen' + slim + Gelnägel; Ball: addKleid 'ball' + noCuffs (Unterarm-Ärmel → Haut) + addHeels; Parfum Vanille, Anstecker weiße Rose",
   "v2": {
-   "status": "rendert",
-   "hinweis": "v2: Ende LIMO/FAHRRAD + höhere Brauen – Lauf 'F15 v2' (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t): Stimme 64,2 s, Mix 12,2 dB, HQ-Render 2x 1 Worker seit 16:55 (1926 Bilder, out/frames15v2)",
-   "dauer_s": 64.21,
-   "schnell_video": "videos/2026-12-23-14tage-lena-folge15-v2-schnell.mp4"
-  }
+   "status": "eingeplant",
+   "hinweis": "v2: Ende LIMO/FAHRRAD – Lauf 'F15 v2' (Sitzung session_01GKkCBVKn4EWmJL9tDjYn3t): Stimme Richard 1 Take (64,2 s), HQ 2x 1 Worker 23.12. 16:55–24.12. 02:45, crf 12 (90,1 MB), Musikabstand 15,4 dB (musikpegel.py), −14,0 LUFS / −1,0 dBTP; eingeplant 27.12. 10:00 (Metricool 483523481, selbst angelegt, da v1 abgebrochen). v1 darf NICHT mehr eingeplant werden.",
+   "dauer_s": 64.2,
+   "schnell_video": "videos/2026-12-23-14tage-lena-folge15-v2-schnell.mp4",
+   "metricool_id": 483523481,
+   "video": "videos/2026-12-27-14tage-lena-folge15-v2.mp4"
+  },
+  "metricool_id": 483523481,
+  "video": "videos/2026-12-27-14tage-lena-folge15-v2.mp4",
+  "musikabstand_db": 15.4
  },
  {
   "n": 16,
