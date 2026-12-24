@@ -167,11 +167,14 @@
    "NÄGEL"
   ],
   "slot": "2026-12-25 10:00",
-  "status": "rendert",
-  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x fertig 22:28, aber mit alten Brauen (Brauen-Fix lena_look.js kam 15:48/16:02 nach Renderstart) -> 1407 Bilder mit Lena neu, seit 22:53",
+  "status": "eingeplant",
+  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBU3XET6xEEKK11ErFZ): HQ-Render 2x 15:35–22:28, Teil-Nachrender 1407 Bilder mit neuen Brauen 22:53–03:55, eingeplant 25.12. 10:00 (24.12. 04:08)",
   "dauer_s": 62.97,
   "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel",
-  "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4"
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4",
+  "metricool_id": 483581136,
+  "musikabstand_db": 14.7,
+  "video": "videos/2026-12-25-14tage-lena-folge11.mp4"
  },
  {
   "n": 12,
