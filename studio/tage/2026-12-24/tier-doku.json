@@ -9,7 +9,7 @@
    "titel": "Das gerettete Tier ist eine Schildkröte (Rettungs-Reihe Folge 6)",
    "dauer": "68,1 s",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-25",
    "abfrage": "Chinchilla vs. Meerschweinchen",
@@ -34,7 +34,9 @@
     "youtube_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
     "tiktok_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-24-tier-doku-schildkroete-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-25 10:00 (TikTok + YouTube, Metricool 484537512)",
+   "metricool_id": 484537512
   }
  ],
  "vorbau": [
