@@ -1,4 +1,4 @@
-// Tier-Doku Rettungs-Reihe #5 – Degu (Seite: Intro-Lootbox, Übergang, Tierheim, Telefon-Outro)
+// Tier-Doku Rettungs-Reihe #6 – Schildkröte (Seite: Intro-Lootbox, Übergang, Tierheim, Telefon-Outro)
 import * as THREE from 'three';
 import { createEngine, OUT_W, OUT_H, lerp, smooth, clamp01, easeOutBack, mat, add as add0, group, canvasTex, rng } from './engine.js';
 import { buildWorld, ROOM, RM, BT, AQ, FC, TUBE, PLAT, BOWLS, HAM, PIT, S0 } from './tierheim.js';
@@ -14,7 +14,8 @@ import { DG, SAND, WHEEL, RAUFE, HUT, TUN } from './glas.js';
 import { poseSnake } from './snake.js';
 import { poseCanary, V, VDOOR, BATH, BOWL, PERCH } from './voliere.js';
 import { TOFF, TER, TY, FRZ } from './terra.js';
-import { stateAt, DURATION, SHOTS, toNew, toOld, C, MAIN_T, OUTRO_T, NAME, canHead, kanHead, degHead, inVol } from './rettung_timeline.js';
+import { stateAt, DURATION, SHOTS, toNew, toOld, C, MAIN_T, OUTRO_T, NAME, canHead, kanHead, turtHead, inVol } from './rettung_timeline.js';
+const degHead = c => [c.x, c.y + 0.07, c.z];
 const add = (p, g, m, pos = [0, 0, 0], rot = [0, 0, 0], scl = 1, opts = {}) => add0(p, g, m, pos, rot, scl, opts);
 const boxB = (w, h, d) => { const g = new THREE.BoxGeometry(w, h, d); g.translate(0, h / 2, 0); return g; };
 const PI = Math.PI, INK = '#1a1a21';
@@ -232,17 +233,16 @@ function applyRoomAnimals(s) {
   // Bartagamen-Lampe flackert leicht
   O.btLampM.color.setRGB(1, 0.82 + 0.03 * Math.sin(tf * 11), 0.48);
 }
-// Degu im Intro/Übergang (Schnitt-Zeit tc, Weltkoordinaten): springt aus dem Karton, wird gehoben, landet auf dem Boden
-function degIntro(tc) {
+// Schildkröte im Intro/Übergang (Schnitt-Zeit tc, Weltkoordinaten): kommt aus dem Karton, wird gehoben, landet auf dem Boden
+function turtIntro(tc) {
   const rise = easeOutBack(clamp01((tc - C.BURST - 0.02) / 0.4));
-  let y = 0, alert = 0.6, look = Math.sin(tc * 2.2) * 0.5 * clamp01((tc - C.BURST - 0.4) * 2), rear = 0;
-  if (tc < C.LIFT[0]) { y = -0.03 + 0.2 * rise; alert = 1; rear = 0.8; }
-  else if (tc < C.DROP[0]) { const u = smooth(U(tc, C.LIFT[0], C.LIFT[1])); y = 0.17 + u * 0.13; alert = 0.8; look = 0; rear = 0.5; }
-  else { const u = U(tc, C.DROP[0], C.DROP[1]); y = 0.3 * (1 - u * u); alert = 0.5; }
-  if (tc >= C.DROP[1]) { y = 0; look = Math.sin((tc - C.DROP[1]) * 2.5) * 0.4; alert = 0.3; rear = smooth(clamp01((tc - C.DROP[1] - 0.25) * 2)) * 0.9; }
+  let y = 0, look = Math.sin(tc * 2.2) * 0.5 * clamp01((tc - C.BURST - 0.4) * 2), out = 0.6, ret = 0, lookUp = 0.3;
+  if (tc < C.LIFT[0]) { y = -0.03 + 0.27 * rise; out = 1; lookUp = 0.5; }
+  else if (tc < C.DROP[0]) { const u = smooth(U(tc, C.LIFT[0], C.LIFT[1])); y = 0.24 + u * 0.1; look = 0; out = 0.4; ret = 0.3 * u; }
+  else { const u = U(tc, C.DROP[0], C.DROP[1]); y = 0.34 * (1 - u * u); ret = 0.6; out = 0; }
+  if (tc >= C.DROP[1]) { const v = tc - C.DROP[1]; y = 0; ret = 0.7 * Math.max(0, 1 - v / 0.45); out = smooth(clamp01((v - 0.3) * 2)) * 0.6; look = Math.sin(v * 2.5) * 0.4 * clamp01(v * 2); lookUp = 0.2; }
   const sq = tc >= C.DROP[1] ? Math.exp(-(tc - C.DROP[1]) * 12) * Math.sin((tc - C.DROP[1]) * 30) : 0;
-  poseDegu(O.degu, { x: S0.x, y, z: S0.z, rot: 0.3, tf: tc, alert, look, rear, flat: Math.max(0, sq) * 0.4, show: tc >= C.BURST ? 1 : 0, seed: 0.7, sniff: 1 });
-  O.degu.rotation.x = 0; O.degu.scale.setScalar(DS);
+  poseTurtle(O.turt, { x: S0.x, y: y - Math.max(0, sq) * 0.006, z: S0.z, rot: 0.3, tf: tc, out, retract: ret, look, lookUp, show: tc >= C.BURST ? 1 : 0, seed: 0.4 });
 }
 function applyIntro(tc) {
   const burst = C.BURST, roll = U(tc, ROLL_C[0], burst);
@@ -276,7 +276,7 @@ function applyIntro(tc) {
   IS.position.x = S0.x - sw * SHIFT; IS.visible = sw < 0.999;
   O.room.position.x = (1 - sw) * SHIFT;
   FRAME_SKY = sw < 0.5 ? SKY_DUSK : SKY_ROOM;
-  degIntro(tc);
+  turtIntro(tc);
   // Kamera
   const push = smooth(U(tc, 0, burst));
   let cp = [S0.x + lerp(0.25, 0.08, push), lerp(0.95, 0.62, push), S0.z + lerp(1.85, 0.95, push)], ct = [S0.x, lerp(0.2, 0.17, push), S0.z];
@@ -442,7 +442,13 @@ function applyGehege(s, intro, outro) {
 const DS = 1.0;
 const CAR = group(O.room); { add(CAR, new THREE.ConeGeometry(0.016, 0.11, 14).rotateX(PI / 2), mat('#f08a2a'), [0, 0, 0], [0, 0, 0], 1, { group: 'carrot' });
   for (let k = 0; k < 3; k++) add(CAR, new THREE.ConeGeometry(0.006, 0.05, 6).translate(0, 0.025, 0), mat(['#5f9a3a', '#78b04a', '#4f8a32'][k]), [0, 0, -0.055], [-1.3 + k * 0.25, 0, (k - 1) * 0.4], 1, { group: 'carrotL', cast: false }); }
-function placeCarrot(c) { CAR.visible = (c.carrot || 0) > 0.5; if (!CAR.visible) return; const h = kanHead(c), tf = c.tf;
+const APL = group(O.room); { add(APL, new THREE.SphereGeometry(0.03, 20, 14), mat('#d8423a'), [0, 0.028, 0], [0, 0, 0], [1, 0.9, 1], { group: 'apple' });
+  add(APL, new THREE.CylinderGeometry(0.0025, 0.002, 0.018, 6), mat('#6b4a2a'), [0, 0.06, 0], [0.2, 0, 0.15], 1, { group: 'appleS', cast: false });
+  add(APL, new THREE.CircleGeometry(0.019, 18), mat('#f6ecc8'), [0.0, 0.03, 0.0285], [0, 0, 0], 1, { group: 'appleB', cast: false, noPass: true });
+  add(APL, new THREE.ConeGeometry(0.006, 0.022, 5).rotateZ(PI / 2), mat('#5f9a3a'), [0.01, 0.062, 0], [0, 0, 0.3], 1, { group: 'appleL', cast: false }); }
+function placeApple(c) { APL.visible = (c.apple || 0) > 0.5; if (!APL.visible) return; const h = kanHead(c), a = c.rot;
+  APL.position.set(h[0] + Math.sin(a) * 0.09, KG.fy + 0.002, h[2] + Math.cos(a) * 0.09); APL.rotation.set(0, a + PI, 0); }
+function placeCarrot(c) { placeApple(c); CAR.visible = (c.carrot || 0) > 0.5; if (!CAR.visible) return; const h = kanHead(c), tf = c.tf;
   // Möhre liegt vor dem Kaninchen auf dem Boden, Spitze zum Maul, wird kürzer
   const a = c.rot; CAR.position.set(h[0] + Math.sin(a) * 0.1, h[1] - 0.045, h[2] + Math.cos(a) * 0.1); CAR.rotation.set(0.15, a + PI, 0); }
 const DEGM = []; O.degu.traverse(o => { if (o.isMesh && o.material && o.material.map && o.userData.lineGroup === 'degu') DEGM.push(o.material); }); const DEGM_U = [...new Set(DEGM)];
@@ -486,13 +492,14 @@ function apply(s) {
   let cam;
   if (intro) cam = applyIntro(tc);
   else { IS.visible = false; FX.visible = !outro && false; O.room.position.x = 0; FRAME_SKY = SKY_ROOM; IN.box.visible = false;
-    if (!outro) { poseDegu(O.degu, s.deg); O.degu.rotation.x = -(s.deg.pitch || 0); O.degu.scale.setScalar(DS); } else O.degu.visible = false; }
-  if (!outro) { poseRabbitHQ(O.kan, s.kan); placeCarrot(s.kan); } else { O.kan.visible = false; CAR.visible = false; }
+    if (!outro) poseTurtle(O.turt, s.turt); else O.turt.visible = false; }
+  if (!outro) { poseDegu(O.degu, s.deg); O.degu.rotation.x = 0; O.degu.scale.setScalar(DS); } else O.degu.visible = false;
+  if (!outro) { poseRabbitHQ(O.kan, s.kan); placeCarrot(s.kan); } else { O.kan.visible = false; CAR.visible = false; APL.visible = false; }
   if (!outro) poseCanary(O.canary, s.can); else O.canary.visible = false;
   if (!outro && s.sn) poseSnake(O.snake, s.sn); else O.snake.visible = false;
   if (!outro) { poseFerretHQ(O.fer, s.f); O.fer.scale.setScalar(FS); } else O.fer.visible = false;
   applyTerra({ ...TF1, tf: s.tf }); applyVoliere({ ...VF, tf: s.tf, can: s.can }); applyGehege(s, intro, outro); applyGlas(s, outro);
-  applyTisch(O, window.TBV || TB_FERTIG, s.tf); poseTurtle(O.turt, window.TURT || { x: SUN.x, y: TB.sy + 0.024, z: SUN.z, rot: 0.6, tf: s.tf, bask: 1 });
+  applyTisch(O, window.TBV || s.tb, s.tf); if (window.TURT) poseTurtle(O.turt, window.TURT);
   if (intro) FX.visible = true;
   if (outro) cam = applyOutro(tc); else if (!intro) cam = s.cam;
   if (window.CAMOV) cam = { dist: 2, ...window.CAMOV };
@@ -526,7 +533,7 @@ function sub(g, w, u) { const sc = 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * 
   g.save(); g.globalAlpha = Math.min(1, u / 0.07); g.translate(OUT_W / 2, OUT_H * 0.72); g.rotate(rot); g.scale(sc, sc); outlined(g, w, 0, 0, 72, '#ffffff'); g.restore(); g.globalAlpha = 1; }
 const proj = v => { const p = new THREE.Vector3(...v).project(camera); return [(p.x * 0.5 + 0.5) * OUT_W, (1 - (p.y * 0.5 + 0.5)) * OUT_H]; };
 // stilisierte Kommentar-Blasen (PLATZHALTER: vor dem Upload durch echte Top-Kommentare ersetzen)
-const COMMENTS = ['Rettet den Degu!', 'DEGU!!', 'Team Degu'];
+const COMMENTS = ['Rettet die Schildkröte!', 'SCHILDKRÖTE!!', 'Team Schildkröte'];
 const TURT_S = 0.62, HAM_S = 0.95;   // Folge 6: Chinchilla (~0,25 m) / Meerschweinchen (~0,22 m)
 function drawOverlay(g, s) {
   const tc = s.tc, intro = tc < C.MAIN, outro = s.time >= OUTRO_T;
@@ -556,6 +563,9 @@ function drawOverlay(g, s) {
   // Zzz, wenn er schläft
   if (!intro && !outro && s.can && s.can.sleep > 0.5 && s.dusk > 0.5 && (s._cam?.inV || s.cloth < 0.3)) { const [hx, hy] = proj(canHead(s.can)); for (let k = 0; k < 3; k++) { const ph = (s.tf * 0.5 + k / 3) % 1;
       g.save(); g.globalAlpha = Math.min(1, ph * 4) * (1 - ph) * Math.min(1, (s.can.sleep - 0.5) * 4); g.translate(hx + 70 + ph * 110, hy - 70 - ph * 220); outlined(g, 'z', 0, 0, 56 + ph * 40, '#e9eefc'); g.restore(); } }
+  // Zzz über der schlafenden Schildkröte
+  if (!intro && !outro && s.turt && s.turt.sleep > 0.5) { const [hx, hy] = proj(turtHead(s.turt)); for (let k = 0; k < 3; k++) { const ph = (s.tf * 0.5 + k / 3) % 1;
+      g.save(); g.globalAlpha = Math.min(1, ph * 4) * (1 - ph) * Math.min(1, (s.turt.sleep - 0.5) * 4); g.translate(hx + 60 + ph * 100, hy - 60 - ph * 200); outlined(g, 'z', 0, 0, 52 + ph * 36, '#e9eefc'); g.restore(); } }
   // Outro: Klingeln, Sprechblase, Namen, Knopf
   if (outro) {
     if (RINGS.find(([a, b]) => tc >= a && tc < b)) { const [x, y] = proj([0, 0.22 - 100, -0.3]);

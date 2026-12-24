@@ -1,0 +1,16 @@
+{
+ "stand": "code",
+ "hinweis": "Lauf 1 (24.12.): Folge 6 Schildkröte – Stimme da (Take a), Timeline + Szene stehen, Vorschau/Prüfung/HQ-Render laufen. Slot 25.12. 10:00.",
+ "videos": [],
+ "vorbau": [
+  {
+   "id": "2026-12-24-tier-doku-schildkroete-rettung",
+   "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
+   "stand": "code",
+   "slot": "10:00",
+   "fuer": "2026-12-25",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "hinweis_lauf2": "Folge 7 (Hamster) baut auf diesem Stand auf: alles aus tisch.js fertig (applyTisch(O, TB_FERTIG, tf)), Schildkröte z. B. bask auf dem Sonnenstein (x SUN.x, y TB.sy + 0.014, z SUN.z) oder schlafend vor der Korkhöhle; Kühlschrank FR links neben dem Tisch (Tür zu). Wasserschale ist jetzt WAT.r = 0,12. Degu fertig im Laufrad (degAt in rettung_timeline.js). Timeline/Kamera-Code: rettung_timeline.js (turtAt, tischAt, FACE-Kamera klemmt im Tisch)."
+  }
+ ]
+}

@@ -19,7 +19,7 @@ TB.top = TB.fy + TB.wall + TB.glass;  // Oberkante Glasrand (Deckel liegt hier)
 export const SUN = { x: 0.1, z: -1.17, r: 0.13 };          // Sonnenstein unter der Lampe
 export const LAMP = { x: 0.1, z: -1.17, y: TB.top + 0.1 }; // Strahler hängt am Galgen hinten rechts
 export const FOOD = { x: -0.3, z: -0.95 };                 // Futterstein vorne Mitte
-export const WAT = { x: -0.28, z: -1.3, r: 0.085 };        // flache Wasserschale hinten Mitte
+export const WAT = { x: -0.28, z: -1.3, r: 0.12 };   // groß genug, dass die Schildkröte ganz hineinsteigt        // flache Wasserschale hinten Mitte
 export const CAVE = { x: -0.74, z: -1.17 };                // Korkhöhle links (kühle, feuchte Ecke)
 export const EARTH = { x0: TB.x0 + 0.02, x1: TB.x0 + 0.42 };
 export const FR = { x: -1.3, z: -1.2, w: 0.44, d: 0.48, h: 0.84 };   // Mini-Kühlschrank links neben dem Tisch, Tür zeigt nach +z
@@ -67,7 +67,7 @@ export function buildTisch(R, O) {
   add(T.box, boxB(w + 0.012, 0.014, 0.034), woodD, [0, plate + wall - 0.002, d / 2 - 0.012], 0, 1, { group: 'tbLip' });          // Abschlussleiste vorne
   // --- Einstreu (Erde-Sand) ---------------------------------------------------------------------------------------------------
   T.sub = add(R, boxB(w - 2 * t, TB.sub, d - 2 * t), new THREE.MeshLambertMaterial({ color: '#ffffff', map: subTex() }), [cx, fy, cz], 0, 1, { group: 'tbSub', cast: false });
-  T.pebbles = []; { const r = rng(91); for (let k = 0; k < 26; k++) { const px = x0 + 0.06 + r() * (w - 0.12), pz = z0 + 0.06 + r() * (d - 0.12); if (Math.hypot(px - SUN.x, pz - SUN.z) < 0.16 || Math.hypot(px - WAT.x, pz - WAT.z) < 0.12 || px < EARTH.x1 + 0.02) continue;
+  T.pebbles = []; { const r = rng(91); for (let k = 0; k < 26; k++) { const px = x0 + 0.06 + r() * (w - 0.12), pz = z0 + 0.06 + r() * (d - 0.12); if (Math.hypot(px - SUN.x, pz - SUN.z) < 0.16 || Math.hypot(px - WAT.x, pz - WAT.z) < 0.16 || px < EARTH.x1 + 0.02) continue;
     T.pebbles.push(add(R, new THREE.SphereGeometry(1, 8, 6), mat(['#a9a297', '#c9c0b0', '#8f877c'][k % 3]), [px, TB.sy, pz], [0, r() * 3, 0], [0.008 + r() * 0.01, 0.005, 0.007 + r() * 0.01], { group: 'tbPeb', cast: false })); } }
   // Grasbüschel (Wiesenkräuter) in den Ecken
   T.tufts = []; for (const [px, pz, k] of [[x1 - 0.06, z1 - 0.07, 0], [x0 + 0.5, z1 - 0.06, 1], [x1 - 0.08, z0 + 0.07, 2]]) { const g = group(R, [px, TB.sy, pz]);
@@ -167,11 +167,13 @@ export function buildTisch(R, O) {
     for (const s of [-1, 1]) add(T.fridge, boxB(0.02, fh - 0.04, fd), white, [s * (fw / 2 - 0.01), 0.04, 0], 0, 1, { group: 'frSide' });
     add(T.fridge, boxB(fw, 0.02, fd), white, [0, fh - 0.02, 0], 0, 1, { group: 'frTop' }); add(T.fridge, boxB(fw, 0.03, fd), white, [0, 0.04, 0], 0, 1, { group: 'frBot' });
     add(T.fridge, boxB(fw - 0.04, fh - 0.12, 0.004), mat('#e8eef2'), [0, 0.07, -fd / 2 + 0.022], 0, 1, { group: 'frIn', cast: false });
-    for (const y of [0.33, 0.58]) add(T.fridge, boxB(fw - 0.05, 0.006, fd - 0.08), new THREE.MeshLambertMaterial({ color: '#dff0f6', transparent: true, opacity: 0.6 }), [0, y, -0.02], 0, 1, { group: 'frShelf', cast: false });
+    for (const y of [0.58]) add(T.fridge, boxB(fw - 0.05, 0.006, fd - 0.08), new THREE.MeshLambertMaterial({ color: '#dff0f6', transparent: true, opacity: 0.6 }), [0, y, -0.02], 0, 1, { group: 'frShelf', cast: false });
     T.frLightM = new THREE.MeshBasicMaterial({ color: '#eaf6ff' }); add(T.fridge, boxB(0.08, 0.012, 0.03), T.frLightM, [0, fh - 0.04, -0.05], 0, 1, { group: 'frLamp', cast: false });
     // Box mit Erde-Laub-Gemisch für die Winterstarre (unteres Fach)
     T.frBox = group(T.fridge, [0, 0.075, -0.01]);
-    add(T.frBox, boxB(fw - 0.08, 0.2, fd - 0.12), new THREE.MeshLambertMaterial({ color: '#f2efe6', transparent: true, opacity: 0.55 }), [0, 0, 0], 0, 1, { group: 'frBoxW', cast: false });
+    { const bw = fw - 0.08, bd = fd - 0.12, bh = 0.17, wt = 0.006, bm = new THREE.MeshLambertMaterial({ color: '#f2efe6', transparent: true, opacity: 0.55 });   // oben offen
+      add(T.frBox, boxB(bw, 0.006, bd), bm, [0, 0, 0], 0, 1, { group: 'frBoxW', cast: false });
+      for (const sg of [-1, 1]) { add(T.frBox, boxB(bw, bh, wt), bm, [0, 0, sg * (bd / 2 - wt / 2)], 0, 1, { group: 'frBoxW', cast: false }); add(T.frBox, boxB(wt, bh, bd - 2 * wt), bm, [sg * (bw / 2 - wt / 2), 0, 0], 0, 1, { group: 'frBoxW', cast: false }); } }
     add(T.frBox, boxB(fw - 0.09, 0.15, fd - 0.13), new THREE.MeshLambertMaterial({ color: '#ffffff', map: earthTex() }), [0, 0.005, 0], 0, 1, { group: 'frBoxE', cast: false });
     T.frLeaves = []; { const r = rng(97); for (let k = 0; k < 7; k++) T.frLeaves.push(add(T.frBox, leafShape(0.04, 0.012), mat(['#b8863e', '#9c6a2e', '#c99a4a'][k % 3], { side: THREE.DoubleSide }), [(r() - 0.5) * 0.24, 0.157, (r() - 0.5) * 0.2], [-PI / 2, r() * 6, 0], 1, { group: 'frLeaf', cast: false })); }
     // Tür (Scharnier links), Griff, Thermometer-Anzeige
