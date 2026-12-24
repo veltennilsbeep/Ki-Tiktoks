@@ -134,11 +134,14 @@
    "SCHLAF"
   ],
   "slot": "2026-12-24 10:00",
-  "status": "rendert",
-  "dauer_s": 63.35,
+  "status": "eingeplant",
+  "dauer_s": 63.33,
   "lena_stand_nach": "LENA_HEELS = Stand nach F8 (Alltag Hoodie, goldene Brille, Brauen neu, offene Haare) + rote Pumps (addHeels v3, lena_outfit.js), kann darin gerade gehen (src/video_f9.js)",
-  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due bis ~14:50), Szenen vorher mit vorläufigem Timing gebaut; HQ-Render 2x, 1 Worker, Lauf A seit 23.12. 15:00 (Sitzung session_01GKkCBTKoVVZ1GFSgxpS5YU) | 24.12. 05:40 (Lauf A, Sitzung session_01GKkCBSSRaKRk2PTviGFRQ8): HQ-Render von 23.12. nie fertig geworden, 24.12. 10:00 blieb leer → HQ 2x neu gestartet 06:00 mit höheren Brauen (lena_look.js, README 'Brauen höher' gilt ab F9), Ton aus voiceover_f9_raw neu geschnitten/gemischt (identisch mit Schnell-Version, 12,1 dB); Ziel: heute 16:00 einplanen",
-  "schnell_video": "videos/2026-12-23-14tage-lena-folge9-schnell.mp4"
+  "hinweis": "Lauf A 23.12.: Stimme erst 14:55 (ElevenLabs past_due), HQ-Render 2x 15:00–02:00 (1900 Bilder) noch mit alten Brauen → Teil-Nachrender mit Nils' höheren Brauen (2af0312/72fbf74) 02:36–07:15: 1235 Bilder mit sichtbarer Lena, die 196 nahsten Bilder in 2x, der Rest aus Zeitnot in 1,5x SS; eingeplant 24.12. 07:35",
+  "schnell_video": "videos/2026-12-23-14tage-lena-folge9-schnell.mp4",
+  "metricool_id": 483748046,
+  "video": "videos/2026-12-24-14tage-lena-folge9.mp4",
+  "musikabstand_db": 14.8
  },
  {
   "n": 10,

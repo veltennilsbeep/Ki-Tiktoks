@@ -133,6 +133,33 @@
     "youtube_titel": "14 Tage bis zum Abiball – Tag 11 #shorts"
    },
    "video": "videos/2026-12-25-14tage-lena-folge11.mp4"
+  },
+  {
+   "id": "2026-12-24-14tage-lena-folge9",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 9: High Heels – Turnschuhe mit Loch, Schuhladen Absatzliebe, Flur-Gleichgewicht, Kreppband-Laufsteg",
+   "dauer": "63,3 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-24 10:00 (TikTok + YouTube, Metricool 483748046)",
+   "metricool_id": 483748046,
+   "vorschau": "vorschau/2026-12-24-14tage-lena-folge9.mp4",
+   "skript": "skripte/14tage-lena-f9.md",
+   "was_neu": [
+    "Verlierer Abstimmung 4 (HEELS), Ende Abstimmung 5 TANZEN/SCHLAF",
+    "Echte Pumps (lena_outfit.js addHeels v3: Ferse hoch, Zehenkappe, Stiletto; pumpShoe fürs Regal)",
+    "Neue Orte: Flur der Wohnung (flur.js), Schuhladen „Absatzliebe“ mit Verkäuferin, Kreppband-Laufsteg im Zimmer",
+    "Brauen höher (Nils 23.12.) per Teil-Nachrender"
+   ],
+   "pruefung": [
+    "3 Prüfrunden vorab (Stills aller Einstellungen + 1 Bild/s), selbst behoben: Kameras zu nah/Kopf abgeschnitten, Verkäuferin-Nahaufnahme in Lenas Haaren, Gaming-Shot hinter der Stuhllehne, Stolper-Pose, Label über Gesichtern, Wort-Zeiten mehrdeutiger Wörter",
+    "Finale 1900 Bilder (2x, Lena-Bilder nachgerendert: nah 2x, Rest 1,5x), 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,8 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 81,8 MB"
+   ],
+   "upload": {
+    "text": "Lena besitzt genau ein Paar Schuhe – Turnschuhe mit Loch 🕳️ Jetzt: rote Heels, 10 cm, ein Kreppband-Laufsteg und Brösel als Copycat 👠🐾 Tanzen oder Schlaf? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 9 #shorts"
+   },
+   "video": "videos/2026-12-24-14tage-lena-folge9.mp4"
   }
  ]
 }
