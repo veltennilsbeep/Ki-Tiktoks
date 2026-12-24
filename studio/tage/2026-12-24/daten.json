@@ -612,25 +612,30 @@
   {
    "id": "2026-12-26-14tage-lena-folge13",
    "format": "14 Tage bis zum Abiball (ron.films)",
-   "titel": "Lena Folge 13: Nägel – alle beim Zocken abgekaut, Kater mit pinken Pfoten",
+   "titel": "Lena Tag 13: Nägel – alle beim Zocken abgekaut, Kater mit pinken Pfoten",
    "dauer": "65,4 s",
    "slot": "10:00",
    "status": "eingeplant",
-   "geplant_fuer": "2026-12-26 10:00 (TikTok + YouTube, Metricool 483602854)",
-   "metricool_id": 483602854,
+   "geplant_fuer": "2026-12-26 10:00 (TikTok + YouTube, Metricool 484276116, v2)",
+   "metricool_id": 484276116,
    "vorschau": "vorschau/2026-12-26-14tage-lena-folge13.mp4",
    "skript": "skripte/14tage-lena-f13.md",
    "was_neu": [
-    "Verlierer Abstimmung 6 (Make-up oder Nägel)",
-    "Nägel v2 (Fingerspitze, verschmiert individuell), Brösel mit pinken Pfoten"
+    "Verlierer Abstimmung 6 (Vorlauf → Restplan NÄGEL), Ende Abstimmung 7 FRISUR/PARFUM",
+    "Intro: will ihre Nägel zeigen – keine mehr da, beim Zocken abgekaut (Nachtszene am Gamingtisch)",
+    "Selber schneiden (KNACK, Brösel flüchtet), selber lackieren (halb auf den Fingern), UV-Lampe am Schreibtisch, Brösel springt drauf → pinke Pfoten + Pfotenabdrücke",
+    "Nagelstudio Glitzerhand mit Nageldesignerin, Gelnägel rosé mit Glitzer + Herz, tippt wie ein Specht",
+    "v2: Lenas Brauen höher (lena_look.js, Nils 23.12.)"
    ],
    "pruefung": [
-    "Eingeplant vom 14-Tage-Lauf; Vorschau vom Analyse-Lauf 24.12. nachgetragen (fehlte im Studio). Neu-Render v2 mit höheren Brauen läuft laut Lena-Lauf"
+    "3 Prüfrunden (2× Stills aller Einstellungen + Zeitpunkte, Kontaktblatt alle 2 s), selbst behoben: Handnahaufnahmen (Fingerspitzen im Bild, Hand vor der Brust), Nagelbiss-Pose, UV-Lampe/Hände, Kamera am Schreibtisch, Brösel mit pinken Pfoten von vorn, Studio-Totale",
+    "Finale 2× SS, 1961 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 78,6 MB"
    ],
    "upload": {
     "text": "Lena will ihre Nägel zeigen – blöd nur, dass sie alle beim Zocken abgekaut hat 😬 Selber lackieren endet mit einem Kater mit pinken Pfoten 🐾💅 Frisur oder Parfum? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
     "youtube_titel": "14 Tage bis zum Abiball – Tag 13 #shorts"
-   }
+   },
+   "video": "videos/2026-12-26-14tage-lena-folge13-v2.mp4"
   },
   {
    "id": "2026-12-24-14tage-lena-folge9",

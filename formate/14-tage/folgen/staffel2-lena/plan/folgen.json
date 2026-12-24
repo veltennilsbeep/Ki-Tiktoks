@@ -204,7 +204,7 @@
   "option": "Verlierer – NÄGEL",
   "slot": "2026-12-26 10:00",
   "status": "eingeplant",
-  "hinweis": "Lauf 23./24.12. (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43): HQ v1 fertig 24.12. 04:05 und eingeplant (26.12. 10:00). v1 hat noch die alten Brauen (Nils' Brauen-Änderung kam 15:48, nach Renderstart) → Neu-Render v2 mit lena_look.js-Brauen läuft seit 24.12. 04:40 (alle Bilder außer Rückblende); danach Datei im Uploads-Repo ersetzen und Metricool-Post auf v2 umstellen. Regler 91 → 94.",
+  "hinweis": "Lauf 23./24.12. (Sitzung session_01GKkCBTxi1KgNDRX4bNVz43): v1 (alte Brauen) 04:05 fertig, v2 mit höheren Brauen (lena_look.js) neu gerendert bis 24.12. 15:00, Metricool-Post auf v2 umgestellt (neue id 484276116). Regler 91 → 94.",
   "abstimmung_ende": [
    "FRISUR",
    "PARFUM"
@@ -213,8 +213,8 @@
   "musikabstand_db": 15.2,
   "lena_stand_nach": "LENA_NAEGEL = Stand nach F12 (Make-up 'schoen' + slim, goldene Brille, Brauen neu, offene Haare, Hoodie) + Gelnägel (naegel.js 'gel'), src/video_f13.js",
   "schnell_video": "videos/2026-12-23-14tage-lena-folge13-schnell.mp4",
-  "metricool_id": 483602854,
-  "video": "videos/2026-12-26-14tage-lena-folge13.mp4"
+  "metricool_id": 484276116,
+  "video": "videos/2026-12-26-14tage-lena-folge13-v2.mp4"
  },
  {
   "n": 14,
