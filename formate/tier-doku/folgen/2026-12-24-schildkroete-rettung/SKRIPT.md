@@ -1,10 +1,10 @@
-# Tiere retten – Folge 6: Schildkröte (für 24.12. 10:00)
+# Tiere retten – Folge 6: Schildkröte (für 25.12. 10:00)
 
-**Titel:** Das gerettete Tier ist eine Schildkröte 🐢 · **Länge:** ~215 Wörter, geschätzt ~64 s (Stimme Daniel, ruhige Einstellungen)
+**Titel:** Das gerettete Tier ist eine Schildkröte 🐢 · **Länge:** 215 Wörter, 68,1 s geschnitten (Stimme Daniel, ruhige Einstellungen, Take a: 111 Hz, Streuung 5,65 Halbtöne)
 **Grund für das Tier:** Abstimmung Schildkröte vs. Hamster (Folge 4 + 5) – Kommentare aus der Cloud nicht auszählbar, Schildkröte zuerst genannt = Gewinner. Hamster kommt in Folge 7.
 **Telefon am Ende:** Chinchilla oder Meerschweinchen (neues Paar, laut Plan 23.12.; Folge 7 endet mit derselben Frage).
 
-**Stand 23.12. 08:00:** Stimme fehlt – ElevenLabs lehnt ab („failed or incomplete payment“, Abo `past_due`). Welt + Modell sind vorgebaut (siehe unten). Sobald die Zahlung durch ist: 2 Takes (Einstellungen RETTUNGS-REIHE §3), `stimmcheck.py`, schneiden, Timeline bauen, rendern.
+**Stand 24.12.:** ElevenLabs wieder aktiv – 2 Takes erzeugt, Take a genommen, Pausen eng geschnitten (85,1 s → 67,8 s). Timeline/Kameras neu für die Schildkröte gebaut.
 
 ## Voice-over
 Ihr habt kommentiert, und das gerettete Tier ist eine Schildkröte. Sie zieht in dein Tierheim.

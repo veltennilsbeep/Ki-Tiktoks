@@ -212,7 +212,7 @@ export function applyTisch(O, v, tf = 0) {
   T.stone.visible = v.stone > 0.02; T.stone.scale.set(pop(v.stone), 1, pop(v.stone) * 0.8);
   T.lamp.visible = v.lamp > 0.02; T.shade.position.y = LAMP.y + (1 - smooth(v.lamp)) * 0.6;
   const on = v.lampOn || 0; T.bulbM.emissiveIntensity = 0.05 + 1.2 * on; T.bulbM.color.set(on > 0.5 ? '#fff6dc' : '#d8d2c4');
-  T.cone.visible = on > 0.02 && v.lamp > 0.98; T.coneM.opacity = 0.12 * on; T.spot.visible = T.cone.visible && v.stone > 0.5; T.spotM.opacity = 0.18 * on * (0.94 + 0.06 * Math.sin(tf * 3)); T.light.intensity = 1.6 * on;
+  T.cone.visible = on > 0.02 && v.lamp > 0.98; T.coneM.opacity = 0.12 * on; T.spot.visible = T.cone.visible && v.stone > 0.5; T.spotM.opacity = 0.11 * on * (0.94 + 0.06 * Math.sin(tf * 3)); T.light.intensity = 0.55 * on;
   ps(T.timer, v.timer); T.dial.rotation.z = -(v.timerT || 0) * PI * 2;
   ps(T.food, v.food); T.leaves.forEach((m, k) => { const u = clamp01((v.leaves || 0) * 1.4 - k * 0.03), b0 = m.userData.s0 || (m.userData.s0 = m.scale.clone()); m.visible = u > 0.02; m.scale.copy(b0).multiplyScalar(Math.max(0.001, pop(u))); });
   T.sepia.visible = v.sepia > 0.02; T.sepia.scale.set(0.024 * pop(v.sepia), 0.008 * pop(v.sepia), 0.055 * pop(v.sepia));
@@ -222,7 +222,7 @@ export function applyTisch(O, v, tf = 0) {
   T.glass.visible = v.glass > 0.02; T.glass.scale.y = Math.max(0.001, smooth(v.glass));
   T.lidP.visible = v.lid > 0.02; T.lidP.position.y = TB.top + (1 - smooth(v.lid)) * 0.5; T.lidP.rotation.x = -(v.lidOpen || 0) * 1.25;
   ps(T.lock, v.lock, 1.2); T.lock.children[1].position.y = v.lock > 0.95 ? 0.02 : 0.034;
-  T.fridge.visible = v.fridge > 0.02; T.fridge.scale.set(1, Math.max(0.001, smooth(v.fridge)), 1); T.frDoorP.rotation.y = -(v.fridgeOpen || 0) * 1.7;
+  T.fridge.visible = v.fridge > 0.02; T.fridge.scale.set(1, Math.max(0.001, smooth(v.fridge)), 1); T.xtree.visible = v.fridge > 0.97; T.xtree.scale.setScalar(pop(clamp01((v.fridge - 0.97) / 0.03)) / Math.max(0.001, smooth(v.fridge))); T.frDoorP.rotation.y = -(v.fridgeOpen || 0) * 1.7;
   ps(T.frBox, v.frBox); T.frLightM.color.set((v.fridgeOpen || 0) > 0.1 ? '#f4fbff' : '#9aa6b0');
   T.fairy.forEach((m, k) => { const b = 0.55 + 0.45 * Math.sin(tf * 2.2 + k * 1.7); m.material.color.setHSL([0.11, 0.02, 0.55, 0.3][k % 4], 0.9, 0.45 + 0.3 * b); });
 }
