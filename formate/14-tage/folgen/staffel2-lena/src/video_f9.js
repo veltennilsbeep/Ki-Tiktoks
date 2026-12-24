@@ -9,6 +9,7 @@ import { buildLaden, LX, heelShoe } from './laeden.js';
 import { addHeels } from './lena_outfit.js';
 import { buildFlur, FX } from './flur.js';
 import { panel, txt, rr, F } from './hud.js';
+import { browsOf } from './lena_look.js';   // Nils 23.12.: höhere Brauen (README) – gilt ab F9
 const K = await initSerie(9, { lena: true });
 const { THREE, E, V, ease, clamp, person, prop, onHide, hideAll, place, proj, wpos, cam, room, S, Wt, since, head, shake, HUD, s, W, H, M, box, sphere, cyl, Z } = K;
 const R = (st = {}) => { hideAll(); room({ kakerlake: false, ...st }); };
@@ -59,7 +60,7 @@ const BM = new THREE.MeshStandardMaterial({ color: 0x4a2e18, roughness: 0.85 });
 function taperTube(pts, r0, rf, seg = 40, rad = 10) { const cur = new THREE.CatmullRomCurve3(pts); const g = new THREE.TubeGeometry(cur, seg, r0, rad, false); const pa = g.attributes.position;
   for (let i = 0; i < pa.count; i++) { const sI = Math.floor(i / (rad + 1)) / seg; const c = cur.getPoint(sI); const v = V(pa.getX(i), pa.getY(i), pa.getZ(i)); v.sub(c).multiplyScalar(rf(sI)).add(c); pa.setXYZ(i, v.x, v.y, v.z); }
   g.computeVertexNormals(); const m = new THREE.Mesh(g, BM); m.castShadow = false; return m; }
-function browsOf(d, mode) { const U = d.userData, Hd = U.head; U.brows.forEach(b => b.children.forEach(c => { c.visible = false; }));
+function browsOfAlt(d, mode) { const U = d.userData, Hd = U.head; U.brows.forEach(b => b.children.forEach(c => { c.visible = false; }));
   Hd.children.forEach(c => { if (c.isMesh && Math.abs(c.position.y - 0.232) < 0.002 && Math.abs(c.position.x) < 0.001 && Math.abs(c.position.z - 0.152) < 0.002) c.visible = false; });
   const g = new THREE.Group(); Hd.add(g); let sd = 7; const r = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
   if (mode === 'mono') { // ein buschiger Balken quer über die Stirn, in der Mitte nur leicht abgesenkt
