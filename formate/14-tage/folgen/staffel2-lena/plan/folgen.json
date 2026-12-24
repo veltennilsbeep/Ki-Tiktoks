@@ -232,8 +232,8 @@
   "n": 15,
   "titel": "Parfum + Anstecker + Generalprobe (Verlierer Abstimmung 7, Vorlauf → wie im Restplan) – Intro: Raumspray statt Parfum (Frühlingswiese); Parfümerie Duftzauber (Duftstreifen, 12 Proben, Kaffeebohnen, Vanille), weiße Rose für Jonas an Brösel geübt, Generalprobe vor dem Spiegel, Brösel fällt vom Bett; Ende: Frage fürs Finale JA/NEIN",
   "slot": "2026-12-27 10:00",
-  "status": "rendert",
-  "hinweis": "Lauf 23.12. (Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x, 1 Worker seit 15:42 (1904 Bilder, Jonas-Bilder 1080–1170 zuletzt nach git pull)",
+  "status": "v1 abgebrochen – v2 übernimmt",
+  "hinweis": "v1 (Ende JA/NEIN, Sitzung session_01GKkCBWbGVvDJ1grs8X2ENk): HQ-Render 2x 23.12. 15:51–24.12. 02:35 bis Bild 1814/1904 (nur die 90 Papp-Jonas-Bilder fehlten), dann abgebrochen, weil Nils das Ende auf LIMO/FAHRRAD geändert hat (README 'Staffelende') – v1 wird NICHT eingeplant (wie F14 v1). Slot 27.12. 10:00 gehört v2 (siehe v2).",
   "dauer_s": 63.47,
   "option": "Verlierer – PARFUM (Vorlauf, Abstimmung 7 noch nicht auswertbar → Restplan)",
   "abstimmung_ende": [
