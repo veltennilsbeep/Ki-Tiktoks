@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-24",
- "stand": "06:10 – Analyse",
+ "stand": "11:20 – Produktion Tier-Doku (Lauf 1)",
  "zusammenfassung": "ron.films ist auf Rekordkurs: Lena F7 Monobraue 186,6k nach ~21 h (trotz 10-Uhr-Slot), F8 Kleid 117,5k nach ~13 h – bis 27.12. ist fast alles eingeplant, nur heute 10:00 fehlt (F9 rendert). Tier-Doku fängt sich: Degu-Rettung 19,9k, fast doppelt so viel wie das Zwergkaninchen – und ElevenLabs ist wieder aktiv, die Schildkröte kann heute gebaut werden (für 25.12.). Frutiger Professor und Tims Haus sind den vierten Tag leer.",
  "kanaele": [
   {
@@ -123,13 +123,6 @@
    "status": "wartet",
    "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. Bitte nur eine Fassung freigeben.",
    "skript": "skripte/2026-12-17-achterbahn.md"
-  },
-  {
-   "format": "Tier-Doku",
-   "titel": "Schildkröten-Rettung (Folge 6, jetzt für 25.12. 10:00)",
-   "status": "wird gebaut",
-   "hinweis": "ElevenLabs ist wieder aktiv (24.12. früh). Skript, Schildkröte und Tisch sind vorgebaut – der heutige Lauf vertont und rendert sie für 25.12. 10:00, danach Hamster für 25.12. 18:00. Du musst nichts tun.",
-   "skript": "skripte/2026-12-23-tier-doku-schildkroete-rettung.md"
   }
  ],
  "videos": [
@@ -637,6 +630,95 @@
    "upload": {
     "text": "Lena will ihre Nägel zeigen – blöd nur, dass sie alle beim Zocken abgekaut hat 😬 Selber lackieren endet mit einem Kater mit pinken Pfoten 🐾💅 Frisur oder Parfum? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
     "youtube_titel": "14 Tage bis zum Abiball – Tag 13 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-24-14tage-lena-folge9",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 9: High Heels – Turnschuhe mit Loch, Schuhladen Absatzliebe, Flur-Gleichgewicht, Kreppband-Laufsteg",
+   "dauer": "63,3 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-24 10:00 (TikTok + YouTube, Metricool 483748046)",
+   "metricool_id": 483748046,
+   "vorschau": "vorschau/2026-12-24-14tage-lena-folge9.mp4",
+   "skript": "skripte/14tage-lena-f9.md",
+   "was_neu": [
+    "Verlierer Abstimmung 4 (HEELS), Ende Abstimmung 5 TANZEN/SCHLAF",
+    "Echte Pumps (lena_outfit.js addHeels v3: Ferse hoch, Zehenkappe, Stiletto; pumpShoe fürs Regal)",
+    "Neue Orte: Flur der Wohnung (flur.js), Schuhladen „Absatzliebe“ mit Verkäuferin, Kreppband-Laufsteg im Zimmer",
+    "Brauen höher (Nils 23.12.) per Teil-Nachrender"
+   ],
+   "pruefung": [
+    "3 Prüfrunden vorab (Stills aller Einstellungen + 1 Bild/s), selbst behoben: Kameras zu nah/Kopf abgeschnitten, Verkäuferin-Nahaufnahme in Lenas Haaren, Gaming-Shot hinter der Stuhllehne, Stolper-Pose, Label über Gesichtern, Wort-Zeiten mehrdeutiger Wörter",
+    "Finale 1900 Bilder (2x, Lena-Bilder nachgerendert: nah 2x, Rest 1,5x), 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,8 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 81,8 MB"
+   ],
+   "upload": {
+    "text": "Lena besitzt genau ein Paar Schuhe – Turnschuhe mit Loch 🕳️ Jetzt: rote Heels, 10 cm, ein Kreppband-Laufsteg und Brösel als Copycat 👠🐾 Tanzen oder Schlaf? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 9 #shorts"
+   },
+   "video": "videos/2026-12-24-14tage-lena-folge9.mp4"
+  },
+  {
+   "id": "2026-12-28-14tage-lena-folge17",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Folge 17: Das Finale (Staffelende) – Noah, „Und ja.“, Walzer, Brösel + Mieze",
+   "dauer": "61,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-28 18:00 (TikTok + YouTube, Metricool 483857349)",
+   "metricool_id": 483857349,
+   "vorschau": "vorschau/2026-12-28-14tage-lena-folge17.mp4",
+   "skript": "skripte/14tage-lena-f17.md",
+   "was_neu": [
+    "Gewinner GEHEN (Vorlauf, Nils' Plan); keine Abstimmung am Ende (Staffelende)",
+    "Wimperntusche läuft + Tränen (f17_teile.js), Noahs Chat mit ❤️❤️❤️🥔, Mathe-Rückblende als drei Polaroids",
+    "Noah wird knallrot (Gesicht + Wangen), Noah größer als Lena mit Heels (Nils 23.12.), Jungs 10 % größer wie F16",
+    "Walzer mitten in der Aula mit 8 Gästen, Jonas lässt Glas Nr. 2 fallen (Scherben + Klirren)",
+    "Schluss: Brösel + Mieze (blaugrau, rosa Schleife) auf der Vordach-Ecke unter Lichterketten",
+    "Musik (Nils 23.12.): Cry von Anfang an, ab „Und ja.“ zurück zu Animal Crossing"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden (Stills aller Einstellungen + Kontaktblatt 1 Bild/s), selbst behoben: Katzen hinter dem Banner (→ Vordach-Ecke), Polaroids ohne Köpfe, Jonas von hinten in der Rückblende, Fuß-Einstellung nur Stoff, „Und ja.“ nur Rücken, Laterne vor Noah, Chat vor Lenas Rücken (→ von vorn), Fahrrad wie F16",
+    "Final: 2× Supersampling, 1855 Bilder, 0 Schwarzbilder, Flimmer 0, −14,0 LUFS / −1,0 dBTP, Musikabstand Cry 13,3 dB / Animal Crossing 11,2 dB, Ende 0,25 s nach dem letzten Wort, 75 MB"
+   ],
+   "upload": {
+    "text": "Lena geht – und dann schreibt Noah, der ihr drei Jahre lang seine Chips abgegeben hat. Das große Finale: der schönste Abend ihres Lebens (und Brösel hat auch ein Date). 💙 #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Das Finale #shorts"
+   }
+  },
+  {
+   "id": "2026-12-24-tier-doku-schildkroete-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
+   "titel": "Das gerettete Tier ist eine Schildkröte (Rettungs-Reihe Folge 6)",
+   "dauer": "68,1 s",
+   "slot": "10:00",
+   "status": "wartet",
+   "stand": "fertig",
+   "fuer": "2026-12-25",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "was_neu": [
+    "Rettungs-Reihe Folge 6: Schildkrötentisch mitten im Tierheim – Beine, Holzwanne, Einstreu, Glasrand und Gitterdeckel mit Riegel bauen sich nacheinander auf",
+    "Mitbewohner richtig eingebunden: Frettchen läuft frei zur Schildkröte (sie zieht sich in den Panzer), Kanarienvogel wird abends von der Wärmelampe wachgehalten → Zeitschaltuhr, Licht aus, Vogel schläft; Kaninchen kaut einen Apfel → Schildkröte bekommt Wildkräuter",
+    "Wärme/UV-Lampe senkt sich mit Lichtkegel auf den Sonnenstein, Schildkröte sonnt sich; große Wasserschale mit Rampe (steigt ganz hinein), feuchte Erde + Korkhöhle (gräbt sich ein, Zzz)",
+    "Weihnachts-Finale: eigener Winterstarre-Kühlschrank (6 °C, Mini-Tannenbaum oben drauf), Schildkröte schläft in der Erdbox",
+    "Telefon-Paar neu: Chinchilla vs. Meerschweinchen (Folge 7 Hamster endet mit derselben Frage)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s, ganzes Video): Kameras landeten außerhalb des Tisches/in der Holzwand, Schildkröte steckte mit dem Kopf in der Vorderwand, Sonnenstein-Szene zeigte nur gelbe Einstreu, Kanarienvogel-Einstellung wurde vom Schnitt verdrängt, Kühlschrank-Box hatte einen milchigen Deckel → alles behoben",
+    "Durchgang 2 (nochmal ganz, 1 Bild/s): Kühlschranktür fegte beim Öffnen durchs Bild, Erd-Ecke kam zu spät, Wasserschale zu klein für die Schildkröte, Lampenlicht brannte die Einstreu aus → behoben",
+    "Durchgang 3 (kritische Stellen + Hochqualitäts-Bilder): Intro (Karton, Knall, Swoosh, Landung), Tisch-Bau, Sonneninsel, Kühlschrank; Tannenbaum ploppt erst nach dem Kühlschrank-Bau",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 2043 Bilder, 0 schwarz, 0 Kamerasprünge; Export veryslow CRF 13 (80,5 MB)",
+    "Musik 14,2 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-24-tier-doku-schildkroete-rettung.mp4",
+   "skript": "skripte/2026-12-24-tier-doku-schildkroete-rettung.md",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist eine Schildkröte 🐢 Das Frettchen beißt in alles, also bekommt sie einen hohen Schildkrötentisch mit Gitterdeckel: Wärmelampe mit UV-Licht über der Sonneninsel (mit Zeitschaltuhr, damit der Kanarienvogel schlafen kann), Wildkräuter statt Obst, eine flache Wasserschale mit Rampe, eine Korkhöhle in feuchter Erde – und für die Winterstarre einen eigenen Kühlschrank bei 6 Grad. Wen rettest du als Nächstes: Chinchilla oder Meerschweinchen? Schreib es in die Kommentare! #tierarchitekt #schildkröte #landschildkröte #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "tiktok_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-24-tier-doku-schildkroete-rettung.mp4"
    }
   }
  ]
