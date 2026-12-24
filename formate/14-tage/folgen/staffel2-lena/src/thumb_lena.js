@@ -41,7 +41,7 @@ await document.fonts.load('bold 120px Poppins').catch(() => {});
 const NACHT2 = { ...L.NIGHT, key: [0xb08cff, 1.4, [0.6, 0.7, 0.6]], hemi: [0x6a7ad8, 0x2a1a30, 0.95], fill: 0.35, rim: [0x40f0ff, 1.4], rimDir: [-0.8, 0.5, -1], exp: 1.1, bloom: 0.3, vig: 0.35, sat: 1.25, con: 1.12 };
 const BALL2 = { ...AULA_L.INNEN, key: [0xffd8a8, 1.6, [-0.5, 0.6, 0.8]], fill: 0.5, rim: [0xffd0a0, 1.5], rimDir: [0.9, 0.6, -1], exp: 1.12, bloom: 0.5, sat: 1.2, con: 1.08, vig: 0.2 };
 // Nils 24.12.: beide gleich groß und mittig, Kopf etwas tiefer im Bild – beide Hälften mit genau derselben Kamera relativ zum Kopf
-function nah(d, seite, dist = 1.12, fov = 40) { const top = head(d, 0.22); const c = V(top.x, top.y - 0.1, top.z); return { pos: V(c.x - seite * 0.13, c.y - 0.03, c.z + dist), target: c, fov, shadow: 3 }; }
+function nah(d, seite, dist = 0.92, fov = 40) { const top = head(d, 0.22); const c = V(top.x, top.y - 0.1, top.z); return { pos: V(c.x - seite * 0.13, c.y - 0.03, c.z + dist), target: c, fov, shadow: 3 }; }
 function links() { hideAll(); A.setInside(false); room({}); roachAt(V(-0.35, 1.02, 0.3), 0.6);
   le.userData.setHood(true); const d = place(le, K.ROOMSTAND, 0.28, {}, 'grin', 0); d.userData.head.rotation.y = -0.12;
   const U = d.userData; U.arms[0].rotation.set(-0.95, 0, 0.3); U.elbows[0].rotation.set(-1.3, 0, -0.3); d.updateMatrixWorld(true);
