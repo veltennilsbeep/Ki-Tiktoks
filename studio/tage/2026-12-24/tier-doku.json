@@ -1,12 +1,47 @@
 {
- "stand": "code",
- "hinweis": "Lauf 1 (24.12.): Folge 6 Schildkröte – Stimme da (Take a), Timeline + Szene stehen, Vorschau/Prüfung/HQ-Render laufen. Slot 25.12. 10:00.",
- "videos": [],
+ "stand": "fertig",
+ "hinweis": "Lauf 1 (24.12.): Folge 6 Schildkröte fertig für 25.12. 10:00 (wartet auf den 18-Uhr-Upload-Lauf).",
+ "videos": [
+  {
+   "id": "2026-12-24-tier-doku-schildkroete-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
+   "titel": "Das gerettete Tier ist eine Schildkröte (Rettungs-Reihe Folge 6)",
+   "dauer": "68,1 s",
+   "slot": "10:00",
+   "status": "wartet",
+   "stand": "fertig",
+   "fuer": "2026-12-25",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "was_neu": [
+    "Rettungs-Reihe Folge 6: Schildkrötentisch mitten im Tierheim – Beine, Holzwanne, Einstreu, Glasrand und Gitterdeckel mit Riegel bauen sich nacheinander auf",
+    "Mitbewohner richtig eingebunden: Frettchen läuft frei zur Schildkröte (sie zieht sich in den Panzer), Kanarienvogel wird abends von der Wärmelampe wachgehalten → Zeitschaltuhr, Licht aus, Vogel schläft; Kaninchen kaut einen Apfel → Schildkröte bekommt Wildkräuter",
+    "Wärme/UV-Lampe senkt sich mit Lichtkegel auf den Sonnenstein, Schildkröte sonnt sich; große Wasserschale mit Rampe (steigt ganz hinein), feuchte Erde + Korkhöhle (gräbt sich ein, Zzz)",
+    "Weihnachts-Finale: eigener Winterstarre-Kühlschrank (6 °C, Mini-Tannenbaum oben drauf), Schildkröte schläft in der Erdbox",
+    "Telefon-Paar neu: Chinchilla vs. Meerschweinchen (Folge 7 Hamster endet mit derselben Frage)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s, ganzes Video): Kameras landeten außerhalb des Tisches/in der Holzwand, Schildkröte steckte mit dem Kopf in der Vorderwand, Sonnenstein-Szene zeigte nur gelbe Einstreu, Kanarienvogel-Einstellung wurde vom Schnitt verdrängt, Kühlschrank-Box hatte einen milchigen Deckel → alles behoben",
+    "Durchgang 2 (nochmal ganz, 1 Bild/s): Kühlschranktür fegte beim Öffnen durchs Bild, Erd-Ecke kam zu spät, Wasserschale zu klein für die Schildkröte, Lampenlicht brannte die Einstreu aus → behoben",
+    "Durchgang 3 (kritische Stellen + Hochqualitäts-Bilder): Intro (Karton, Knall, Swoosh, Landung), Tisch-Bau, Sonneninsel, Kühlschrank; Tannenbaum ploppt erst nach dem Kühlschrank-Bau",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 2043 Bilder, 0 schwarz, 0 Kamerasprünge; Export veryslow CRF 13 (80,5 MB)",
+    "Musik 14,2 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-24-tier-doku-schildkroete-rettung.mp4",
+   "skript": "skripte/2026-12-24-tier-doku-schildkroete-rettung.md",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist eine Schildkröte 🐢 Das Frettchen beißt in alles, also bekommt sie einen hohen Schildkrötentisch mit Gitterdeckel: Wärmelampe mit UV-Licht über der Sonneninsel (mit Zeitschaltuhr, damit der Kanarienvogel schlafen kann), Wildkräuter statt Obst, eine flache Wasserschale mit Rampe, eine Korkhöhle in feuchter Erde – und für die Winterstarre einen eigenen Kühlschrank bei 6 Grad. Wen rettest du als Nächstes: Chinchilla oder Meerschweinchen? Schreib es in die Kommentare! #tierarchitekt #schildkröte #landschildkröte #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "tiktok_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-24-tier-doku-schildkroete-rettung.mp4"
+   }
+  }
+ ],
  "vorbau": [
   {
    "id": "2026-12-24-tier-doku-schildkroete-rettung",
    "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
-   "stand": "code",
+   "stand": "fertig",
    "slot": "10:00",
    "fuer": "2026-12-25",
    "abfrage": "Chinchilla vs. Meerschweinchen",
