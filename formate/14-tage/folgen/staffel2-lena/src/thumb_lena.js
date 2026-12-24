@@ -42,7 +42,8 @@ await document.fonts.load('bold 120px Poppins').catch(() => {});
 const NACHT2 = { ...L.NIGHT, key: [0xb08cff, 1.4, [0.6, 0.7, 0.6]], hemi: [0x6a7ad8, 0x2a1a30, 0.95], fill: 0.35, rim: [0x40f0ff, 1.4], rimDir: [-0.8, 0.5, -1], exp: 1.1, bloom: 0.3, vig: 0.35, sat: 1.25, con: 1.12 };
 const BALL2 = { ...AULA_L.INNEN, key: [0xffd8a8, 1.6, [-0.5, 0.6, 0.8]], fill: 0.5, rim: [0xffd0a0, 1.5], rimDir: [0.9, 0.6, -1], exp: 1.12, bloom: 0.5, sat: 1.2, con: 1.08, vig: 0.2 };
 // Nils 24.12.: beide gleich groß und mittig, Kopf etwas tiefer im Bild – beide Hälften mit genau derselben Kamera relativ zum Kopf
-function nah(d, seite, dist = 0.92, fov = 40) { const top = head(d, 0.22); const c = V(top.x, top.y - 0.1, top.z); return { pos: V(c.x - seite * 0.13, c.y - 0.03, c.z + dist), target: c, fov, shadow: 3 }; }
+// Nils 24.12. (Referenzbild): Augen bei ~24 % der Höhe, Kinn ~60 %, Gesicht ~55–60 % der Hälftenbreite, Kopf oben leicht angeschnitten, unten bis zur Brust
+function nah(d, seite, dist = 0.97, fov = 40, dy = -0.195) { const top = head(d, 0.22); const c = V(top.x, top.y + dy, top.z); return { pos: V(c.x - seite * 0.13, c.y - 0.03, c.z + dist), target: c, fov, shadow: 3 }; }
 function links() { hideAll(); A.setInside(false); room({}); K.Z.roach.visible = false;
   le.userData.setHood(true); const d = place(le, K.ROOMSTAND, 0.28, {}, 'grin', 0); d.userData.head.rotation.y = -0.12;
   const U = d.userData; U.arms[0].rotation.set(-0.95, 0, 0.3); U.elbows[0].rotation.set(-1.3, 0, -0.3); d.updateMatrixWorld(true);
@@ -50,7 +51,7 @@ function links() { hideAll(); A.setInside(false); room({}); K.Z.roach.visible = 
   return K.shot(nah(d, -1), NACHT2); }
 function rechts() { hideAll(); phone.visible = false; A.setInside(true); dancers(0.6);
   const d = place(leB, [AX + 1.0, FY + LIFT, -3.4], -0.3, {}, 'smug', 0); d.userData.head.rotation.y = 0.14; d.updateMatrixWorld(true);
-  const n = nah(d, 1, 0.8); n.target.y += 0.04; n.pos.y += 0.03; return K.shot(n, BALL2); }   // Nils 24.12.: rechte Lena noch etwas größer
+  const n = nah(d, 1, 0.77, 40, -0.155); return K.shot(n, BALL2); }   // Nils 24.12.: rechte Lena noch etwas größer
 function badge(t, x, y, c1, c2, rot) { ox.save(); ox.font = 'bold 118px Poppins'; const w = ox.measureText(t).width + 96, h = 150; ox.translate(x, y); ox.rotate(rot);
   ox.shadowColor = 'rgba(0,0,0,0.55)'; ox.shadowBlur = 30; ox.shadowOffsetY = 10; ox.fillStyle = 'rgba(18,16,24,0.6)'; ox.beginPath(); ox.roundRect(-w / 2 - 6, -h / 2 - 6, w + 12, h + 22, 34); ox.fill(); ox.shadowColor = 'transparent';
   const g = ox.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, c1); g.addColorStop(1, c2); ox.fillStyle = g; ox.beginPath(); ox.roundRect(-w / 2, -h / 2, w, h, 30); ox.fill();
