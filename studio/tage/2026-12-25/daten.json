@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-25",
- "stand": "10:15 – Tier-Doku Lauf 1 (Hamster für 26.12. 10:00 fertig)",
- "zusammenfassung": "ron.films läuft weiter stark: Lena F7 und F8 stehen beide bei ~262k, F9 High Heels 80,6k nach 21 h, YouTube-Abos 11.500 (+1.200 in zwei Tagen) – bis 28.12. ist alles eingeplant, danach endet die Staffel und es fehlt dein Plan für die Zeit danach. Tier-Doku: Schildkröte läuft heute 10:00, aber 18:00 und der 26.12. sind leer (Hamster wurde gestern nicht gebaut) – heute werden Hamster und Folge 8 für morgen gebaut. Frutiger Professor und Tims Haus sind den fünften Tag leer.",
+ "stand": "18:12 – Upload",
+ "zusammenfassung": "Upload 18:12: Tier-Doku Hamster (Folge 7) für morgen 26.12. 10:00 auf TikTok + YouTube eingeplant. Folge 8 für 26.12. 18:00 ist noch nicht fertig – der Slot bleibt vorerst leer. ron.films (Lena) ist bis 28.12. komplett eingeplant, danach endet die Staffel und es fehlt dein Plan für die Zeit danach. Frutiger Professor und Tims Haus sind den fünften Tag leer.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -735,7 +735,7 @@
    "titel": "Das gerettete Tier ist ein Hamster (Rettungs-Reihe Folge 7)",
    "dauer": "55,5 s",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-26",
    "abfrage": "Chinchilla vs. Meerschweinchen",
@@ -760,7 +760,8 @@
     "youtube_titel": "Das gerettete Tier ist ein Hamster 🐹",
     "tiktok_titel": "Das gerettete Tier ist ein Hamster 🐹",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-25-tier-doku-hamster-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-26 10:00 (TikTok + YouTube, Metricool 485764846)"
   }
  ]
 }

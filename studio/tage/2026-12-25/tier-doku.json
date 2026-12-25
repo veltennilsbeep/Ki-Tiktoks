@@ -7,7 +7,7 @@
    "titel": "Das gerettete Tier ist ein Hamster (Rettungs-Reihe Folge 7)",
    "dauer": "55,5 s",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-26",
    "abfrage": "Chinchilla vs. Meerschweinchen",
@@ -32,7 +32,8 @@
     "youtube_titel": "Das gerettete Tier ist ein Hamster 🐹",
     "tiktok_titel": "Das gerettete Tier ist ein Hamster 🐹",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-25-tier-doku-hamster-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-26 10:00 (TikTok + YouTube, Metricool 485764846)"
   }
  ]
 }
