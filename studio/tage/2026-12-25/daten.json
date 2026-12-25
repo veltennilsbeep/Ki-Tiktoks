@@ -1,0 +1,732 @@
+{
+ "datum": "2026-12-25",
+ "stand": "06:10 – Analyse",
+ "zusammenfassung": "ron.films läuft weiter stark: Lena F7 und F8 stehen beide bei ~262k, F9 High Heels 80,6k nach 21 h, YouTube-Abos 11.500 (+1.200 in zwei Tagen) – bis 28.12. ist alles eingeplant, danach endet die Staffel und es fehlt dein Plan für die Zeit danach. Tier-Doku: Schildkröte läuft heute 10:00, aber 18:00 und der 26.12. sind leer (Hamster wurde gestern nicht gebaut) – heute werden Hamster und Folge 8 für morgen gebaut. Frutiger Professor und Tims Haus sind den fünften Tag leer.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis zum Abiball (Lena)",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F9 High Heels 80.600 (21 h) · F10 Tanzen 16.232 (13 h) · F7 263.015 · F8 261.954 · F2 284.569",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F9 166 / F10 70 Komm., 122 / 30 Shares"
+    },
+    {
+     "p": "YouTube",
+     "views": "Lena Tag 5 251.201 · Tag 4 214.166 · Tag 6 79.034 · Abos 11.500",
+     "wiedergabe": "Ø 16 s (Tag 1) → 30 s (Tag 6)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Stärkster Kanal. F10 Tanzen ist der schwächste Abend-Start (Heiligabend) – morgen nochmal prüfen. YouTube-Wiedergabe steigt von Folge zu Folge.",
+   "aenderung": "F11–F17 eingeplant bis 28.12. 18:00 (YouTube mit Werbung fürs lange Video). Ab 29.12. nichts – wie geht's nach der Staffel weiter?"
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku (Rettungs-Reihe)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Degu 23.065 · Zwergkaninchen 16.479 · Kanarienvogel 17.149 · Kornnatter 49.108",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "245 / 265 / 174 / 354 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Zwergkaninchen 2.783 · Kanarienvogel 2.512 · Abos 1.070",
+     "wiedergabe": "Ø 20 / 21 s (≈ 32 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "TikTok stabil mit vielen Kommentaren, YouTube schwach (Zuschauer steigen im Intro aus). Takt ist das Hauptproblem: 25.12. 18:00 und 26.12. leer.",
+   "aenderung": "Heute Hamster (26.12. 10:00) + Folge 8 Chinchilla/Meerschweinchen nach Kommentaren (26.12. 18:00); Einstieg straffen, ~60 s."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T6 Fassade 30.534 · T7 Dach 16.895",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T7 40 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T6 26.876 · T7 4.799 · Abos 190",
+     "wiedergabe": "Ø 32–33 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Fünfter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 muss aus dem Chat kommen – beim Neustart lieber eine frische Abstimmung."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Gondel T1 1.041 · T2 798",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "13 / 2 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Gondel T1 7.755 · T2 3.049 · Hallenbad T1 209.048 · Abos 2.220",
+     "wiedergabe": "Ø 31 / 27 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Seit 21.12. leer, bis 28.12. nichts geplant. Es fehlt nur deine Freigabe.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie. Gondel Teil 3 nur mit deinem Okay."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "–",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – alles in EINEM Video (empfohlen)",
+   "status": "wartet",
+   "hinweis": "Dieselbe Geschichte mit Auflösung in einem Video, ~65–75 s. Bitte nur EINE Fassung freigeben: diese oder die zwei Teile darunter. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-22-achterbahn-ein-video.md"
+  },
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Alternative)",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. Bitte nur eine Fassung freigeben.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-20-tier-doku-kornnatter-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-20-kornnatter-rettung",
+   "titel": "Das gerettete Tier ist eine Kornnatter (Rettungs-Reihe Folge 2)",
+   "dauer": "65,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-20 10:00 (TikTok + YouTube, Metricool 476008485)",
+   "hinweis": "Von Nils an den Studio-Chat übergeben (19.12. nachmittags): nachgebessert, in Höchstqualität neu gerendert und im geplanten Post (gleiche Texte, 20.12. 10:00) ausgetauscht.",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Schlangenhaus im Tierheim weit weg von den Rennmäusen",
+    "Frettchen schnüffelt am Terrarium → Schloss",
+    "Wärmelampe wie bei der Bartagame, Frostfutter aus dem Gefrierschrank"
+   ],
+   "pruefung": [
+    "1964 Bilder, 0 schwarz, 0 Kamerasprünge",
+    "Musik 14,9 dB unter der Stimme",
+    "Ende 0,27 s nach dem letzten Wort",
+    "Übernahme-Durchgang 1 (ganzes Video, 1 Bild/s): Leiste vorne am Terrarium flackerte (Flächen übereinander) → nach vorne gesetzt; Steinwand und Kork in Nahaufnahmen pixelig → 4× feinere Texturen",
+    "Durchgang 2 (am Hochqualitäts-Render): „Erst taut es …“ zeigte nur die zugeklappte Gefrierschranktür → Kamera von oben auf Gefrierschrank, Brett und Maus im Wasser; „Das ist der Kletterwald“ ohne Schlange (hinter einem Ast) → Kamera von der anderen Seite, Schlange klettert sichtbar (jeweils neu gerendert)",
+    "Durchgang 3 (volle Größe, Abschnitte): 0 Schwarzbilder, Musik 14,9 dB unter der Stimme, Ende 0,27 s nach dem letzten Wort; 2× Supersampling + 4× MSAA + SMAA, Schatten 4096, PNG-Einzelbilder, CRF 12 veryslow, 1080×1920 bt709, 95 MB"
+   ],
+   "upload": {
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-19-tier-doku-kornnatter-rettung.mp4"
+   },
+   "vorschau": "vorschau/2026-12-20-tier-doku-kornnatter-rettung.mp4"
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil1",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 1",
+   "dauer": "54,8 s",
+   "was_neu": [
+    "Neues Format Spielshow, Staffel 1 Spiel 1: Gondel über dem Abgrund, MAX 4, eine durchgehende Ich-Einstellung",
+    "Rocco tritt einen Spieler in den Abgrund und zieht Mira in Gondel 2, Oma Ruth ruft von hinten",
+    "Musik „Day“, Stimmen aus der Richtung der Figur, Abstimmung mit Klick-Pop"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität (2× Supersampling, PNG, MSAA+SMAA, veryslow crf 12), 0 Schwarzbilder, Übergänge geprüft",
+    "Musik 12,4 dB unter der Stimme"
+   ],
+   "slot": "10:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil1.mp4",
+   "upload": {
+    "text": "Jede Gondel trägt nur 4… aber 12 quetschen sich rein 😳 Würdest du mit Mira gehen oder auf Oma Ruth warten? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Die Gondel trägt nur 4 – aber 12 steigen ein (Teil 1) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 1"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil1.mp4",
+   "geplant_fuer": "2026-12-20T10:00 Europe/Berlin",
+   "metricool_id": 476424329
+  },
+  {
+   "id": "2026-12-20-spielshow-gondel-teil2",
+   "format": "Spielshow (Frutiger Professor)",
+   "titel": "Die Gondel – Teil 2: Übergewicht",
+   "dauer": "46,1 s",
+   "was_neu": [
+    "Hook: Sprung in die abfahrende Gondel, Julian hängt über dem Abgrund",
+    "Übergewicht: Rocco stößt Timo raus, Timo hängt an der Kante",
+    "Frage: Timo hochziehen oder loslassen?"
+   ],
+   "pruefung": [
+    "3 Durchgänge Kontaktblatt + Kamera-Check",
+    "Maximal-Qualität, 0 Schwarzbilder",
+    "Wind-Schleife entfernt, Wusch nur 2× und 8 dB leiser, Musik „Day“ 14 dB unter der Stimme"
+   ],
+   "slot": "18:00",
+   "status": "eingeplant",
+   "vorschau": "vorschau/2026-12-20-spielshow-gondel-teil2.mp4",
+   "upload": {
+    "text": "Fünf Leute, Platz für vier… und Rocco entscheidet, wer fliegt 😳 Würdest du Timo hochziehen oder loslassen? 👇 #spielshow #story #gondel #plottwist #survival",
+    "youtube_titel": "Einer muss raus – sonst stürzen alle ab (Teil 2) #shorts",
+    "tiktok_titel": "Die Gondel – Teil 2"
+   },
+   "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-spielshow-gondel-teil2.mp4",
+   "geplant_fuer": "2026-12-20T18:00 Europe/Berlin",
+   "metricool_id": 476424349
+  },
+  {
+   "id": "2026-12-20-tier-doku-kanarienvogel-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-21-kanarienvogel-rettung",
+   "titel": "Das gerettete Tier ist ein Kanarienvogel (Rettungs-Reihe Folge 3)",
+   "dauer": "61,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "abfrage": "Zwergkaninchen vs. Degu",
+   "was_neu": [
+    "Erster Vogel in der Rettungs-Reihe: neues Kanarienvogel-Modell (fliegt, hüpft, badet, plustert sich auf, schläft, singt mit Noten)",
+    "Voliere wächst fest ins Tierheim (Vorderwand): Unterschrank, Wanne, Gitter, feines Geflecht + Schloss gegen Frettchen und Kornnatter",
+    "Mehr Mitbewohner-Momente: Frettchen richtet sich an der Voliere auf und frisst die Körnerschalen, Kornnatter schaut hoch, Bartagamen-Lampe als Grund fürs Nachtrollo",
+    "Erste Tag-Nacht-Stimmung im Tierheim: Abendlicht, Sternen-Rollo, drinnen dunkel mit Zzz, morgens Rollo hoch und Vogelgesang",
+    "Etwas kürzer (61,5 s statt 65 s) bei gleichem Ablauf"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter 1 Bild/s (4 Runden) – Kameras neu gesetzt (Totalen zu nah, Vogel hinter Ast, Kamera unter dem Futterhaus-Dach, Frettchen am Schrank verdeckt), Schwanz zeigte nach unten wie Beine → gedreht, Napf/Stangen vor dem Bau sichtbar → erst mit dem Dach, Badehaus hing nachts vor dem Rollo → nach dem Baden abgehängt, Körnerschalen flogen durch den Schrank → Flugbahn über die Wanne",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro mit 6 Bildern/s, Flacker-Check (nur Kamera-Bewegung an Gitterstäben, keine Einzelbild-Ausreißer), Schnittcheck 0 Kamerasprünge, 2 Einstellungen 0,94 s",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 14,5 wegen 95-MB-Grenze): 1844 Bilder, 0 schwarz, 0 Flacker-Spitzen, Standbilder in voller Größe",
+    "Ton: Stimme -16 LUFS, Musik 14,9 dB darunter (musikpegel.py), Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "skript": "skripte/2026-12-20-tier-doku-kanarienvogel-rettung.md",
+   "vorschau": "vorschau/2026-12-20-tier-doku-kanarienvogel-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Kanarienvogel 🐤 Er bekommt eine Voliere mit feinem Gitter (Frettchen & Kornnatter wohnen ja auch hier), Naturäste, ein Badehaus, ein Futterhaus mit Glaswänden und ein Nachtrollo. Wen rettest du als Nächstes: Zwergkaninchen oder Degu? Schreib es in die Kommentare! #tierarchitekt #kanarienvogel #vogel #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
+    "tiktok_titel": "Das gerettete Tier ist ein Kanarienvogel 🐤",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-20-tier-doku-kanarienvogel-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 477246095)",
+   "metricool_id": 477246095
+  },
+  {
+   "id": "2026-12-21-tier-doku-zwergkaninchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-22-zwergkaninchen-rettung",
+   "titel": "Das gerettete Tier ist ein Zwergkaninchen (Rettungs-Reihe Folge 4)",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "abfrage": "Schildkröte vs. Hamster",
+   "skript": "skripte/2026-12-21-tier-doku-zwergkaninchen-rettung.md",
+   "dauer": "60,2 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 4: erstes großes Bodengehege mitten im Zimmer – bleibt fest im Tierheim (Etage mit Rampe, Gitterdeckel, Schloss, Heuraufe, Buddelkiste, Versteck, Kühlplatte)",
+    "Neues Zwergkaninchen-Modell: hoppelt, schlägt Haken, buddelt, kaut Heu (Zähne werden sichtbar länger und wieder kürzer), Schreck-Sprung, legt sich lang auf die kühle Platte",
+    "Drei Mitbewohner-Konflikte: Frettchen klettert am Gitter hoch, Kanarienvogel singt laut (Gesang + Noten), Bartagamen-Lampe heizt das Zimmer",
+    "Neues Telefon-Paar: Schildkröte vs. Hamster (beide als 3D-Tier in der Sprechblase)",
+    "Kameras im Gehege immer innen und vor dem Gesicht des Kaninchens – nie durchs Gitter"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter je Einstellung (3 Runden Standbilder) – Kamera stand im Intro in der Voliere (grau), mehrere Einstellungen von hinten/durchs Gitter, Kamera im Versteck bzw. über der Buddelkiste, Frettchen-Kopf ragte ins Gehege, Heuraufe zu nah → alles umgestellt",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro + Ende, Schnittcheck 0 Kamerasprünge (2 Einstellungen 0,9 s), Sprung-Check Kaninchen/Frettchen ohne Treffer",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 14): 1807 Bilder, 0 schwarz, Flacker-Check nur echte Bewegung (Hoppeln, Telefon-Wackeln), Kontaktblatt 1 Bild/s; Versteck-Einstellung (Label über dem Auge) nachgerendert",
+    "Ton: Stimme −16 LUFS, Musik 14,9 dB darunter (musikpegel.py), Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Zwergkaninchen 🐰 Es bekommt ein Gehege mitten im Zimmer mit Gitterdeckel (das Frettchen wohnt ja auch hier), eine Heuraufe, eine Buddelkiste, ein Versteck mit zwei Ausgängen und eine kühle Steinplatte. Wen rettest du als Nächstes: Schildkröte oder Hamster? Schreib es in die Kommentare! #tierarchitekt #zwergkaninchen #kaninchen #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "tiktok_titel": "Das gerettete Tier ist ein Zwergkaninchen 🐰",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-21-tier-doku-zwergkaninchen-rettung.mp4"
+   },
+   "hinweis_lauf2": "Folge 5 (Degu) baut auf diesem Stand auf: Gehege fertig (code/gehege.js, applyGehege mit fin=true), Kaninchen code/kanin.js, Telefon-Paar Schildkröte vs. Hamster (code/outro_tiere.js).",
+   "geplant_fuer": "2026-12-22 10:00 (TikTok + YouTube, Metricool 478948405)",
+   "metricool_id": 478948405
+  },
+  {
+   "id": "2026-12-21-14tage-lena-folge3",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 3: Zimmer (Intro: Handy-Suche mit der Handy-Taschenlampe)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-21 10:00 (TikTok + YouTube, Metricool 478013165)",
+   "metricool_id": 478013165,
+   "pruefung": [
+    "3 Prüfrunden Stills/Kontaktblatt",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 12,2 dB unter der Stimme",
+    "Dunkle Einzelbilder bei 2,3 s (Arm vor der Kamera) gefunden und neu gerendert"
+   ]
+  },
+  {
+   "id": "2026-12-22-14tage-lena-folge5",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 5: Zähne (Intro: übt ihr Lächeln für Jonas, Brösel flüchtet)",
+   "dauer": "64,7 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-22 10:00 (TikTok + YouTube, Metricool 478870971)",
+   "metricool_id": 478870971,
+   "vorschau": "vorschau/2026-12-22-14tage-lena-folge5.mp4",
+   "skript": "skripte/14tage-lena-f5.md",
+   "was_neu": [
+    "Verlierer Abstimmung 2 (ZÄHNE), Ende Abstimmung 3 BRILLE/MONOBRAUE",
+    "Intro Problem vorher: Lena übt ihr Lächeln, Brösel flüchtet aus dem Zimmer",
+    "Zahnarztpraxis aus Staffel 1 mit neuer Zahnärztin: Gasmaske, Zahnseide mit Chip von Ostern (Museumsglas), Bleaching mit UV-Licht, Sonnenbrille",
+    "Gähnen mit umfallenden Fliegen, Brösel mit Sonnenbrille am Ende"
+   ],
+   "pruefung": [
+    "3 Prüfrunden Stills + Kontaktblatt 1 Bild/s, selbst behoben: Flucht-Kamera (Brösel war nicht im Bild), Chips-Tüte spiegelverkehrt, Museumsglas steckte in der Ärztin, Uhr/Gasmaske/Sonnenbrille zu nah, Brösel von hinten, Labels über Mund/Untertitel",
+    "Finale 2× SS, 1942 Bilder, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 15,4 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 94,4 MB"
+   ],
+   "upload": {
+    "text": "Lenas Zähne sind gelb wie ihre Paprika-Chips 😬 … Brille oder Monobraue? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 5 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-22-14tage-lena-folge6",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 6: Brille (Intro: sagt dem Kissen gute Nacht statt Brösel)",
+   "dauer": "65,2 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-22 18:00 (TikTok + YouTube, Metricool 478685460)",
+   "metricool_id": 478685460,
+   "vorschau": "vorschau/2026-12-22-14tage-lena-folge6.mp4",
+   "skript": "skripte/14tage-lena-f6.md",
+   "was_neu": [
+    "Gewinner Abstimmung 3 (Vorlauf → Option A: Brille), Ende Abstimmung 4 KLEID/HEELS",
+    "Intro Problem vorher: Kissen statt Brösel, unscharfe Lena-Sicht",
+    "Optiker-Welt aus Staffel 1, Kontaktlinsen-Fail mit Augenklappe, goldene runde Brille"
+   ],
+   "pruefung": [
+    "3 Prüfrunden Stills + Kontaktblatt 1 Bild/s, alles selbst behoben (Intro-Kamera, Brillengläser, Optikerin-Kittel, Augenklappe, Zwei-Personen-Shots)",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 15,1 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 78,7 MB"
+   ],
+   "upload": {
+    "text": "Lena sagt dem Kissen gute Nacht statt Brösel 😭 … Kleid oder High Heels? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 6 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-22-tier-doku-degu-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-23-degu-rettung",
+   "titel": "Das gerettete Tier ist ein Degu (Rettungs-Reihe Folge 5)",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "abfrage": "Schildkröte vs. Hamster",
+   "hinweis_lauf2": "Folge 6 baut auf diesem Stand auf: Glasgehege fertig (code/glas.js, buildGlas in tierheim.js; in rettung_page.js applyGlas mit allen Werten = 1 bzw. stateAt-Ausgabe für t >= OUTRO_T), Degu code/degu.js (makeDegu/poseDegu, O.degu). Holz-/Plastikhäuschen vom Anfang (D.hut/D.plast) ausblenden. Kaninchen liegt im Gehege auf der Kühlplatte. Telefon-Paar Folge 6 neu (Plan: Chinchilla vs. Meerschweinchen).",
+   "skript": "skripte/2026-12-22-tier-doku-degu-rettung.md",
+   "dauer": "63,1 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 5: erstes Glasgehege im Tierheim (Metall-Unterschrank, Glaswände, Schiebetüren mit Schloss, Gitterdach) – Kameras filmen durch die Scheibe statt durchs Gitter",
+    "Echte Tunnel hinter der Frontscheibe: Erde steigt 22 cm, der Degu gräbt sich sichtbar durch, mit Nestkammer – man sieht ihn im Tunnel laufen",
+    "Neues Degu-Modell (orange Nagezähne, große runde Ohren, Pinselschwanz): nagt Holz- und Plastikhaus an (Kerben wachsen, Späne fliegen), wälzt sich im Sandbad (Staubwolken, Fell wird von dunkel-fettig wieder hell), frisst Kräuter, rennt im Laufrad",
+    "Mitbewohner: Kornnatter hebt den Kopf und züngelt, Kamera-Schwenk vom Schlangenhaus quer durchs Zimmer zum Gehege („weit weg“); Kaninchen kaut eine Möhre",
+    "Telefon-Paar wie Folge 4: Schildkröte vs. Hamster"
+   ],
+   "pruefung": [
+    "Durchgang 1: Kontaktblätter je Einstellung (5 Runden Standbilder) – Nage-Szene am Holzhaus 4× umgebaut (Kopf steckte in der Wand bzw. nur Rücken zu sehen → jetzt Profil mit Kerben), Gehege-Totalen zu nah, Mittelpfosten + Türrahmen vor dem Gesicht (Pfosten entfernt, Szenen weg von der Türmitte), Raufe hinter dem Schloss (verschoben), Tunnel-Füllstücke ragten aus der Erde (Clipping), „weit weg“ als Schwenk statt Totale",
+    "Durchgang 2: Vorschau 540×960 komplett, Intro mit 6 Bildern/s, Schnittcheck 0 Kamerasprünge (kürzeste Einstellung 0,94 s), Schwanz-Haltung korrigiert, Fell-fettig deutlicher, Glitzer bei „sauber“",
+    "Durchgang 3: Finale (2× Supersampling, 4× MSAA + SMAA, PNG, veryslow CRF 13, 88 MB): 1892 Bilder, 0 schwarz, Flacker-Check nur echte Bewegung (Schwenk, Laufrad, Klingeln), Kontaktblatt 1 Bild/s",
+    "Ton: Stimme −16 LUFS, Musik 14,1 dB darunter (musikpegel.py), Video endet 0,29 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-22-tier-doku-degu-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Degu 🐭 Holz und Plastik nagt er kaputt, also bekommt er ein Glasgehege weit weg von der Kornnatter: tiefe Erde mit Tunneln hinter der Scheibe, ein Sandbad, eine eigene Kräuterraufe ohne Zucker und ein Laufrad mit geschlossener Lauffläche. Wen rettest du als Nächstes: Schildkröte oder Hamster? Schreib es in die Kommentare! #tierarchitekt #degu #nager #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Degu 🐭",
+    "tiktok_titel": "Das gerettete Tier ist ein Degu 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-22-tier-doku-degu-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-23 10:00 (TikTok + YouTube, Metricool 480881527)"
+  },
+  {
+   "id": "2026-12-23-14tage-lena-folge7",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 7: Monobraue (Intro: will Augenbrauen zupfen – hat nur eine)",
+   "dauer": "70,5 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-23 10:00 (TikTok + YouTube, Metricool 481736217, v2)",
+   "metricool_id": 481736217,
+   "vorschau": "vorschau/2026-12-23-14tage-lena-folge7.mp4",
+   "skript": "skripte/14tage-lena-f7.md",
+   "was_neu": [
+    "Verlierer Abstimmung 3 (MONOBRAUE), Ende Abstimmung 4 KLEID/HEELS",
+    "Erstmals Lenas neue Haare (haare.js, offen) + eigene Brauen: buschige Monobraue / kahl nach dem Wachs / zwei geschwungene Brauen",
+    "Kosmetikstudio „Glanzpunkt“ (Hautarzt-Gebäude umgebaut): Lupe → XXL-Lupe, Wachs, 3-2-1-Ratsch, Streifen mit kompletter Raupe, Rekordwand (LENA 21 cm)",
+    "Brösel hält die Braue für eine Raupe und sucht sie später unterm Bett, im Wäscheberg und in Lenas Kapuze",
+    "Überleitung: Hoodie passt nicht mehr zum Gesicht, Turnschuhe mit Loch",
+    "v2 (Nils): Wachs nur in der Mitte, nach dem Ratsch zwei buschige Hälften, am Ende zwei dünne geschwungene Brauen"
+   ],
+   "pruefung": [
+    "3 Prüfrunden Stills/Kontaktblatt, selbst behoben: Kamera im Spiegel-Hoodie, Behandlungslampe im Bild (ausgeblendet), Ketchup/Krümel an der gepflegten Lena, zu nahe Gesichtskameras, Kapuzen-Shot von vorn, Lupe schwebte über der Hand, Monobraue nach dem Ratsch noch da (neu gerendert)",
+    "Finale 2× SS, 2116 Bilder, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 15,6 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 84,8 MB"
+   ],
+   "upload": {
+    "text": "Lenas Monobraue geht einmal quer über die Stirn – Brösel hält sie für eine Raupe 🐛 Lupe, XXL-Lupe, Wachs… RATSCH! Kleid oder High Heels? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 7 #shorts"
+   },
+   "video": "videos/2026-12-23-14tage-lena-folge7-v2.mp4"
+  },
+  {
+   "id": "2026-12-23-14tage-lena-folge8",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 8: Kleid (Intro: Ball-Outfit = Hoodie mit Gürtel)",
+   "dauer": "62,5 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-23 18:00 (TikTok + YouTube, Metricool 480724266)",
+   "metricool_id": 480724266,
+   "vorschau": "vorschau/2026-12-23-14tage-lena-folge8.mp4",
+   "skript": "skripte/14tage-lena-f8.md",
+   "was_neu": [
+    "Gewinner Abstimmung 4 (KLEID) – Vorlauf, Abstimmung noch nicht auswertbar → Option A; Ende Abstimmung 5 TANZEN/SCHLAF",
+    "Intro Problem vorher: Ball-Outfit = Hoodie mit Gürtel, Brösel guckt skeptisch",
+    "Neu: Kleider als richtige 3D-Kleider (kleid.js): dunkelblaues Ballkleid mit Glitzersteinen + Satin, enges Hüpf-Kleid, Tüll-Kleid, Einschulungskleid mit Dino (Polaroid)",
+    "Boutique „Glanzstück“ mit Umkleiden, Verkäuferin mit Maßband (‚Hoodie XXL‘), Tüll passt nicht durch die Tür, Verkäuferin weint",
+    "Brösel legt sich aufs Kleid → orange Katzenhaare; Jonas fragt nach Walzer, Augenringe als Überleitung"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden Stills + Kontaktblatt 2 Bilder/s, selbst behoben: Kameras in Verkäuferin/Lena, Hüpf-Kamera hinter der Glaswand, Laternenmast vor Lena, Kinderfoto falsch gerahmt, Papp-Jonas unsichtbar, Augenringe kaum sichtbar, ‚lang‘-Einstellung nur 0,3 s, grüne Stinklinien am Kleid",
+    "Finale 2× SS, 1876 Bilder, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 15,1 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 76,9 MB"
+   ],
+   "upload": {
+    "text": "Ihr habt kommentiert: KLEID! 👗 Lena war seit der Einschulung in keinem Kleid mehr – und dann kam Brösel… Tanzen oder Schlaf? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 8 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-21-14tage-lena-folge4",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 4: Pickel (Intro: Pflaster gehen aus, Gustav, Trauerfeier)",
+   "dauer": "63,3 s",
+   "slot": "19:30",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-21 19:30 (TikTok + YouTube, Metricool 479039937)",
+   "metricool_id": 479039937,
+   "pruefung": [
+    "3 Prüfrunden Stills/Kontaktblatt",
+    "Finale 2× SS, 0 Schwarzbilder, Flacker 0, −14 LUFS/−0,9 dBTP, Musik 12,2 dB unter der Stimme, crf 13 (95-MB-Grenze)"
+   ]
+  },
+  {
+   "id": "2026-12-26-14tage-lena-folge14",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 14: Frisur – Kontaktlinsen + Dutt (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "60,4 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-26 18:00 (TikTok + YouTube, Metricool 483391132, v2)",
+   "metricool_id": 483391132,
+   "vorschau": "vorschau/2026-12-26-14tage-lena-folge14.mp4",
+   "skript": "skripte/14tage-lena-f14.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): neues Staffelende – letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)",
+    "Abstimmungs-Bühne: Lena im Ballkleid neben weißer Stretch-Limo (Schleife, ABI 26) | Lena mit mintfarbenem Hollandrad, Brösel im Weidenkorb (neu: src/fahrzeuge.js)",
+    "Chat am Ende: Jonas „wie kommst du morgen hin?“ – Lena tippt „limo oder fahrrad? 🚗🚲“"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (2× Stills aller Einstellungen + Kontaktblatt 1 Bild/s am MP4), selbst behoben: Abstimmungs-Kamera/Aufbau (Lenas hielten sich an der Hand, Limo verdeckt), lila Hoodie-Stulpen am Ballkleid, Optikerin-Shot (nur Hinterkopf), Regler verdeckte Lenas Gesicht",
+    "Finale 2× SS, 1814 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 80,2 MB"
+   ],
+   "upload": {
+    "text": "18 Haarklammern, eine davon in Brösel 😾 Jetzt gibt's Kontaktlinsen, einen Dutt und so viel Haarspray, dass der Kater dreimal niest. Morgen ist der Ball! Limousine oder Fahrrad? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 14 #shorts"
+   },
+   "video": "videos/2026-12-26-14tage-lena-folge14-v2.mp4"
+  },
+  {
+   "id": "2026-12-24-14tage-lena-folge10",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 10: Tanzen – Staubsauger-Walzer, Papp-Jonas, Tanzschule, Nacht im Wohnzimmer",
+   "dauer": "60,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-24 18:00 (TikTok + YouTube, Metricool 483463982)",
+   "metricool_id": 483463982,
+   "vorschau": "vorschau/2026-12-24-14tage-lena-folge10.mp4",
+   "skript": "skripte/14tage-lena-f10.md",
+   "was_neu": [
+    "Gewinner Abstimmung 5 (Vorlauf → Option A TANZEN laut Restplan), Ende Abstimmung 6 MAKE-UP/NÄGEL",
+    "Papp-Jonas mit gedrucktem Foto vom neuen Jonas (src/jonas.js)",
+    "Neue Orte: Wohnzimmer mit echtem Spiegel, Tanzschule „Taktgefühl“ mit Tanzlehrer"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen + 1 Bild/s), selbst behoben: Tanzpaar-Kameras (Lehrer verdeckte Lena), Spiegel-Shot, Papp-Jonas lag nach dem Umkippen in allen späteren Szenen am Boden, Labels über Gesichtern",
+    "Finale 2× SS, 1823 Bilder, 0 Schwarzbilder; 2 Bilder mit schwarzem Render-Block (Bild 0 + 18, nur in 2×) per minimalem Zeitversatz neu gerendert; Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 92,5 MB"
+   ],
+   "upload": {
+    "text": "Tag 10: Lenas einziger Tanz ist der Siegestanz aus ihrem Lieblingsspiel – also bastelt sie Papp-Jonas, tritt dem Tanzlehrer sieben Mal auf den Fuß und übt die ganze Nacht Walzer. 💃 Make-up oder Nägel? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 10 #shorts"
+   },
+   "video": "videos/2026-12-24-14tage-lena-folge10.mp4"
+  },
+  {
+   "id": "2026-12-27-14tage-lena-folge15-v2",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 15: Parfum + Anstecker + Generalprobe (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-27 10:00 (TikTok + YouTube, Metricool 483523481, v2)",
+   "metricool_id": 483523481,
+   "vorschau": "vorschau/2026-12-27-14tage-lena-folge15-v2.mp4",
+   "skript": "skripte/14tage-lena-f15v2.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“; A leuchtet bei „Limousine“, B bei „Fahrrad“, am Ende beide",
+    "Jonas klingelt nicht mehr – Chat „stehe vor der aula 😊🌹“ + Einblendung „JONAS WARTET VOR DER AULA“",
+    "Abstimmungs-Bühne: Lena im Ballkleid vor schwarzer Stretch-Limo (Party-Lichter, pinke Schleife) | Lena am mintfarbenen Hollandrad, Brösel im Weidenkorb (src/limo_rad.js)",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen, Ende zeitgenau, 1 Bild/s) – selbst behoben: Limo/Fahrrad anfangs von den Lenas verdeckt, Untertitel über den Köpfen, Windschutzscheibe falsch gedreht, Aula-Einblendung kam erst im letzten Bild",
+    "HQ 2× Supersampling, 0 Schwarz-/Teilschwarzbilder, flimmer.py 0 Ausreißer, −14,0 LUFS / −1,0 dBTP, Musik 15,4 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,1 MB"
+   ]
+  },
+  {
+   "id": "2026-12-25-14tage-lena-folge12",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 12: Make-up – Clown-Fail, Drogerie, Kontur",
+   "dauer": "61,1 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-25 18:00 (TikTok + YouTube, Metricool 483540429)",
+   "metricool_id": 483540429,
+   "vorschau": "vorschau/2026-12-25-14tage-lena-folge12.mp4",
+   "skript": "skripte/14tage-lena-f12.md",
+   "was_neu": [
+    "Intro: erstes Make-up nach Tutorial in 2×-Tempo → Clown, Brösel starrt",
+    "Drogerie „Röschen“ (Welt aus laeden.js): Beraterin wischt den Clown in 3 Durchgängen weg, Regenbogen-Tuch",
+    "Kontur: dunkler Puder unter die Wangenknochen, heller auf die Stirn, Split-Vergleich vorher/Kontur – Gesicht dezent schmaler (Nils 23.12.)",
+    "Wimperntusche + Lippenstift, Lena blinzelt; zu Hause faucht Brösel, dann Schoß",
+    "Ende Abstimmung 7: FRISUR oder PARFUM",
+    "Stimme: erste Fassung 59,4 s → ein Satz ergänzt („Das Tuch sieht danach aus wie ein Regenbogen.“)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen ×2 + Kontaktblatt 1 Bild/s), selbst behoben: Pinsel quer übers Gesicht, Kontur zu schwach, Kameras zu nah/in der Schaufensterwand, Baum vor dem Drogerie-Schild, Katze/Katzenminze neben dem Bett, Tuch durch die Nase, Vorher-Bild ohne Gesicht",
+    "Finale 2× SS, 1833 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,8 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 77,2 MB"
+   ],
+   "upload": {
+    "text": "Lenas erstes Make-up nach einem Tutorial in doppelter Geschwindigkeit: Clown 🤡 Dann zeigt ihr die Drogerie, wie Kontur wirklich geht – und Brösel erkennt sie nicht wieder 😾💄 FRISUR oder PARFUM? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 12 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-25-14tage-lena-folge11",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 11: Schlaf + Haltung – Banane → Ballkönigin-Haltung",
+   "dauer": "63,0 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-25 10:00 (TikTok + YouTube, Metricool 483581136)",
+   "metricool_id": 483581136,
+   "vorschau": "vorschau/2026-12-25-14tage-lena-folge11.mp4",
+   "skript": "skripte/14tage-lena-f11.md",
+   "was_neu": [
+    "Intro: Lena wacht um 16:30 im Gamingstuhl auf, Brösel schläft auf ihrem Kopf, Rücken krumm wie eine Banane (gestrichelte Rücken-Linie)",
+    "Verlierer Abstimmung 5 (SCHLAF), Kommentar-Karte „ihre augenringe haben schon eigene augenringe“",
+    "Handy-Gefängnis mit Zeitschloss (22:00 → 🔒), Lena starrt die Box eine Stunde an",
+    "Richtiges Kissen + Körbchen – Brösel ignoriert es und schläft im Karton",
+    "Zettel am Spiegel (Spiegel-Blick als Kamera), Vorbeigehen ×2: krumm → aufgerichtet",
+    "Nach 3 Nächten: Augenringe weg, Rücken gerade, Vorher/Nachher im 3/4-Profil, Regler 83 → 87",
+    "Überleitung blass + abgekaute Nägel → Abstimmung 6 MAKE-UP/NÄGEL",
+    "Neue höhere Brauen (lena_look.js) – dafür 1407 Bilder nachgerendert"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen + Kontaktblatt 1 Bild/s), selbst behoben: Profil-Kameras zeigten nur Haare/Rücken (→ 3/4), Gesicht hinter den Haaren bei tiefen Kameras, Stuhl im Bild der Box-Nahaufnahmen (beiseite gestellt), Spiegel-Szenen von hinten (→ Blick aus dem Spiegel), Kamera im Kopf beim Starren, Zettel-Karte über dem Gesicht",
+    "Finale 2× SS, 1889 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,7 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 86,7 MB"
+   ],
+   "upload": {
+    "text": "Lena wacht um 16:30 auf – mit Brösel auf dem Kopf und einem Rücken wie eine Banane 🍌 Handy-Gefängnis, richtiges Kissen, Zettel am Spiegel … und Brösel schläft trotzdem im Karton 📦 MAKE-UP oder NÄGEL? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 11 #shorts"
+   },
+   "video": "videos/2026-12-25-14tage-lena-folge11.mp4"
+  },
+  {
+   "id": "2026-12-27-14tage-lena-folge16",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Folge 16: Der Abiball (Finale 1) – Jonas sagt Wow, dann die Wette hinter der Säule",
+   "dauer": "61,4 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-27 18:00 (TikTok + YouTube, Metricool 483596667)",
+   "metricool_id": 483596667,
+   "vorschau": "vorschau/2026-12-27-14tage-lena-folge16.mp4",
+   "skript": "skripte/14tage-lena-f16.md",
+   "was_neu": [
+    "Gewinner LIMOUSINE (Vorlauf → Plan): Sparschwein zerschlagen, 5 Cent + Knopf → doch Fahrrad (mint Hollandrad aus F14, Brösel im offenen Weidenkorb)",
+    "Neue Welt aula.js: Aula mit Lichterketten, Bühne „ABIBALL 2026“, Punsch-Tisch, Säulen, Tanzfläche mit Gästen; Eingang mit Vordach, rotem Teppich, Schulhof bei Nacht, Straße + Häuser rundum",
+    "Jonas (v2) erkennt sie nicht, Kinnlade + Glas fallen, „Wow“; Wette hinter der Säule mit zwei Kumpels; Gläser fallen, Jonas dreht sich um",
+    "Musik (Nils 23.12.): Animal Crossing → Plattenkratzer beim Lachen hinter der Säule → Cry bis zum Ende",
+    "Jungs 10 % größer als Lena (Nils 23.12.)",
+    "Ende: TANZEN / GEHEN mit Hervorhebung"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden Stills + Kontaktblatt 2 Bilder/s, selbst behoben: Kameras außerhalb des Bildausschnitts (Lena nicht im Bild), Figuren ohne Aula-Versatz, Stuhl/Tastatur in der Sparschwein-Einstellung, parkende Autos vor der Fahrspur, Laternenmast, Beine aus dem Kleid beim Radfahren, Hände nicht am Lenker, Säule vor Jonas' Gesicht",
+    "Finale 2× SS, 1841 Bilder, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 12,0 dB (Animal Crossing) bzw. 14,2 dB (Cry) unter der Stimme, Ende 0,25 s nach dem letzten Wort, 83,4 MB"
+   ],
+   "upload": {
+    "text": "Der Abiball ist da – Jonas ist sprachlos, sein Glas fällt… und dann hört Lena hinter der Säule, warum er wirklich Ja gesagt hat. 💔 Tanzen oder gehen? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Der Abiball #shorts"
+   }
+  },
+  {
+   "id": "2026-12-26-14tage-lena-folge13",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 13: Nägel – alle beim Zocken abgekaut, Kater mit pinken Pfoten",
+   "dauer": "65,4 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-26 10:00 (TikTok + YouTube, Metricool 484276116, v2)",
+   "metricool_id": 484276116,
+   "vorschau": "vorschau/2026-12-26-14tage-lena-folge13.mp4",
+   "skript": "skripte/14tage-lena-f13.md",
+   "was_neu": [
+    "Verlierer Abstimmung 6 (Vorlauf → Restplan NÄGEL), Ende Abstimmung 7 FRISUR/PARFUM",
+    "Intro: will ihre Nägel zeigen – keine mehr da, beim Zocken abgekaut (Nachtszene am Gamingtisch)",
+    "Selber schneiden (KNACK, Brösel flüchtet), selber lackieren (halb auf den Fingern), UV-Lampe am Schreibtisch, Brösel springt drauf → pinke Pfoten + Pfotenabdrücke",
+    "Nagelstudio Glitzerhand mit Nageldesignerin, Gelnägel rosé mit Glitzer + Herz, tippt wie ein Specht",
+    "v2: Lenas Brauen höher (lena_look.js, Nils 23.12.)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (2× Stills aller Einstellungen + Zeitpunkte, Kontaktblatt alle 2 s), selbst behoben: Handnahaufnahmen (Fingerspitzen im Bild, Hand vor der Brust), Nagelbiss-Pose, UV-Lampe/Hände, Kamera am Schreibtisch, Brösel mit pinken Pfoten von vorn, Studio-Totale",
+    "Finale 2× SS, 1961 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 78,6 MB"
+   ],
+   "upload": {
+    "text": "Lena will ihre Nägel zeigen – blöd nur, dass sie alle beim Zocken abgekaut hat 😬 Selber lackieren endet mit einem Kater mit pinken Pfoten 🐾💅 Frisur oder Parfum? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 13 #shorts"
+   },
+   "video": "videos/2026-12-26-14tage-lena-folge13-v2.mp4"
+  },
+  {
+   "id": "2026-12-24-14tage-lena-folge9",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 9: High Heels – Turnschuhe mit Loch, Schuhladen Absatzliebe, Flur-Gleichgewicht, Kreppband-Laufsteg",
+   "dauer": "63,3 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-24 10:00 (TikTok + YouTube, Metricool 483748046)",
+   "metricool_id": 483748046,
+   "vorschau": "vorschau/2026-12-24-14tage-lena-folge9.mp4",
+   "skript": "skripte/14tage-lena-f9.md",
+   "was_neu": [
+    "Verlierer Abstimmung 4 (HEELS), Ende Abstimmung 5 TANZEN/SCHLAF",
+    "Echte Pumps (lena_outfit.js addHeels v3: Ferse hoch, Zehenkappe, Stiletto; pumpShoe fürs Regal)",
+    "Neue Orte: Flur der Wohnung (flur.js), Schuhladen „Absatzliebe“ mit Verkäuferin, Kreppband-Laufsteg im Zimmer",
+    "Brauen höher (Nils 23.12.) per Teil-Nachrender"
+   ],
+   "pruefung": [
+    "3 Prüfrunden vorab (Stills aller Einstellungen + 1 Bild/s), selbst behoben: Kameras zu nah/Kopf abgeschnitten, Verkäuferin-Nahaufnahme in Lenas Haaren, Gaming-Shot hinter der Stuhllehne, Stolper-Pose, Label über Gesichtern, Wort-Zeiten mehrdeutiger Wörter",
+    "Finale 1900 Bilder (2x, Lena-Bilder nachgerendert: nah 2x, Rest 1,5x), 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 14,8 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 81,8 MB"
+   ],
+   "upload": {
+    "text": "Lena besitzt genau ein Paar Schuhe – Turnschuhe mit Loch 🕳️ Jetzt: rote Heels, 10 cm, ein Kreppband-Laufsteg und Brösel als Copycat 👠🐾 Tanzen oder Schlaf? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Tag 9 #shorts"
+   },
+   "video": "videos/2026-12-24-14tage-lena-folge9.mp4"
+  },
+  {
+   "id": "2026-12-28-14tage-lena-folge17",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Folge 17: Das Finale (Staffelende) – Noah, „Und ja.“, Walzer, Brösel + Mieze",
+   "dauer": "61,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-28 18:00 (TikTok + YouTube, Metricool 483857349)",
+   "metricool_id": 483857349,
+   "vorschau": "vorschau/2026-12-28-14tage-lena-folge17.mp4",
+   "skript": "skripte/14tage-lena-f17.md",
+   "was_neu": [
+    "Gewinner GEHEN (Vorlauf, Nils' Plan); keine Abstimmung am Ende (Staffelende)",
+    "Wimperntusche läuft + Tränen (f17_teile.js), Noahs Chat mit ❤️❤️❤️🥔, Mathe-Rückblende als drei Polaroids",
+    "Noah wird knallrot (Gesicht + Wangen), Noah größer als Lena mit Heels (Nils 23.12.), Jungs 10 % größer wie F16",
+    "Walzer mitten in der Aula mit 8 Gästen, Jonas lässt Glas Nr. 2 fallen (Scherben + Klirren)",
+    "Schluss: Brösel + Mieze (blaugrau, rosa Schleife) auf der Vordach-Ecke unter Lichterketten",
+    "Musik (Nils 23.12.): Cry von Anfang an, ab „Und ja.“ zurück zu Animal Crossing"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden (Stills aller Einstellungen + Kontaktblatt 1 Bild/s), selbst behoben: Katzen hinter dem Banner (→ Vordach-Ecke), Polaroids ohne Köpfe, Jonas von hinten in der Rückblende, Fuß-Einstellung nur Stoff, „Und ja.“ nur Rücken, Laterne vor Noah, Chat vor Lenas Rücken (→ von vorn), Fahrrad wie F16",
+    "Final: 2× Supersampling, 1855 Bilder, 0 Schwarzbilder, Flimmer 0, −14,0 LUFS / −1,0 dBTP, Musikabstand Cry 13,3 dB / Animal Crossing 11,2 dB, Ende 0,25 s nach dem letzten Wort, 75 MB"
+   ],
+   "upload": {
+    "text": "Lena geht – und dann schreibt Noah, der ihr drei Jahre lang seine Chips abgegeben hat. Das große Finale: der schönste Abend ihres Lebens (und Brösel hat auch ein Date). 💙 #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Das Finale #shorts"
+   }
+  },
+  {
+   "id": "2026-12-24-tier-doku-schildkroete-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-24-schildkroete-rettung",
+   "titel": "Das gerettete Tier ist eine Schildkröte (Rettungs-Reihe Folge 6)",
+   "dauer": "68,1 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "fuer": "2026-12-25",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "was_neu": [
+    "Rettungs-Reihe Folge 6: Schildkrötentisch mitten im Tierheim – Beine, Holzwanne, Einstreu, Glasrand und Gitterdeckel mit Riegel bauen sich nacheinander auf",
+    "Mitbewohner richtig eingebunden: Frettchen läuft frei zur Schildkröte (sie zieht sich in den Panzer), Kanarienvogel wird abends von der Wärmelampe wachgehalten → Zeitschaltuhr, Licht aus, Vogel schläft; Kaninchen kaut einen Apfel → Schildkröte bekommt Wildkräuter",
+    "Wärme/UV-Lampe senkt sich mit Lichtkegel auf den Sonnenstein, Schildkröte sonnt sich; große Wasserschale mit Rampe (steigt ganz hinein), feuchte Erde + Korkhöhle (gräbt sich ein, Zzz)",
+    "Weihnachts-Finale: eigener Winterstarre-Kühlschrank (6 °C, Mini-Tannenbaum oben drauf), Schildkröte schläft in der Erdbox",
+    "Telefon-Paar neu: Chinchilla vs. Meerschweinchen (Folge 7 Hamster endet mit derselben Frage)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s, ganzes Video): Kameras landeten außerhalb des Tisches/in der Holzwand, Schildkröte steckte mit dem Kopf in der Vorderwand, Sonnenstein-Szene zeigte nur gelbe Einstreu, Kanarienvogel-Einstellung wurde vom Schnitt verdrängt, Kühlschrank-Box hatte einen milchigen Deckel → alles behoben",
+    "Durchgang 2 (nochmal ganz, 1 Bild/s): Kühlschranktür fegte beim Öffnen durchs Bild, Erd-Ecke kam zu spät, Wasserschale zu klein für die Schildkröte, Lampenlicht brannte die Einstreu aus → behoben",
+    "Durchgang 3 (kritische Stellen + Hochqualitäts-Bilder): Intro (Karton, Knall, Swoosh, Landung), Tisch-Bau, Sonneninsel, Kühlschrank; Tannenbaum ploppt erst nach dem Kühlschrank-Bau",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 2043 Bilder, 0 schwarz, 0 Kamerasprünge; Export veryslow CRF 13 (80,5 MB)",
+    "Musik 14,2 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-24-tier-doku-schildkroete-rettung.mp4",
+   "skript": "skripte/2026-12-24-tier-doku-schildkroete-rettung.md",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist eine Schildkröte 🐢 Das Frettchen beißt in alles, also bekommt sie einen hohen Schildkrötentisch mit Gitterdeckel: Wärmelampe mit UV-Licht über der Sonneninsel (mit Zeitschaltuhr, damit der Kanarienvogel schlafen kann), Wildkräuter statt Obst, eine flache Wasserschale mit Rampe, eine Korkhöhle in feuchter Erde – und für die Winterstarre einen eigenen Kühlschrank bei 6 Grad. Wen rettest du als Nächstes: Chinchilla oder Meerschweinchen? Schreib es in die Kommentare! #tierarchitekt #schildkröte #landschildkröte #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "tiktok_titel": "Das gerettete Tier ist eine Schildkröte 🐢",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-24-tier-doku-schildkroete-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-25 10:00 (TikTok + YouTube, Metricool 484537512)",
+   "metricool_id": 484537512
+  }
+ ]
+}

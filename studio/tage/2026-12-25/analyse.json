@@ -1,0 +1,39 @@
+{
+ "zusammenfassung": "ron.films läuft weiter stark: Lena F7 und F8 stehen beide bei ~262k, F9 High Heels 80,6k nach 21 h, YouTube-Abos 11.500 (+1.200 in zwei Tagen) – bis 28.12. ist alles eingeplant, danach endet die Staffel und es fehlt dein Plan für die Zeit danach. Tier-Doku: Schildkröte läuft heute 10:00, aber 18:00 und der 26.12. sind leer (Hamster wurde gestern nicht gebaut) – heute werden Hamster und Folge 8 für morgen gebaut. Frutiger Professor und Tims Haus sind den fünften Tag leer.",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage bis zum Abiball (Lena)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "F9 High Heels 80.600 (21 h) · F10 Tanzen 16.232 (13 h) · F7 263.015 · F8 261.954 · F2 284.569", "wiedergabe": "nicht verfügbar", "quote": "F9 166 / F10 70 Komm., 122 / 30 Shares"},
+    {"p": "YouTube", "views": "Lena Tag 5 251.201 · Tag 4 214.166 · Tag 6 79.034 · Abos 11.500", "wiedergabe": "Ø 16 s (Tag 1) → 30 s (Tag 6)", "quote": "–"}
+   ],
+   "urteil": "Stärkster Kanal. F10 Tanzen ist der schwächste Abend-Start (Heiligabend) – morgen nochmal prüfen. YouTube-Wiedergabe steigt von Folge zu Folge.",
+   "aenderung": "F11–F17 eingeplant bis 28.12. 18:00 (YouTube mit Werbung fürs lange Video). Ab 29.12. nichts – wie geht's nach der Staffel weiter?"},
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "Degu 23.065 · Zwergkaninchen 16.479 · Kanarienvogel 17.149 · Kornnatter 49.108", "wiedergabe": "nicht verfügbar", "quote": "245 / 265 / 174 / 354 Komm."},
+    {"p": "YouTube", "views": "Zwergkaninchen 2.783 · Kanarienvogel 2.512 · Abos 1.070", "wiedergabe": "Ø 20 / 21 s (≈ 32 %)", "quote": "–"}
+   ],
+   "urteil": "TikTok stabil mit vielen Kommentaren, YouTube schwach (Zuschauer steigen im Intro aus). Takt ist das Hauptproblem: 25.12. 18:00 und 26.12. leer.",
+   "aenderung": "Heute Hamster (26.12. 10:00) + Folge 8 Chinchilla/Meerschweinchen nach Kommentaren (26.12. 18:00); Einstieg straffen, ~60 s."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T6 Fassade 30.534 · T7 Dach 16.895", "wiedergabe": "nicht verfügbar", "quote": "T7 40 Komm."},
+    {"p": "YouTube", "views": "T6 26.876 · T7 4.799 · Abos 190", "wiedergabe": "Ø 32–33 s", "quote": "–"}
+   ],
+   "urteil": "Fünfter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 muss aus dem Chat kommen – beim Neustart lieber eine frische Abstimmung."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.041 · T2 798", "wiedergabe": "nicht verfügbar", "quote": "13 / 2 Komm."},
+    {"p": "YouTube", "views": "Gondel T1 7.755 · T2 3.049 · Hallenbad T1 209.048 · Abos 2.220", "wiedergabe": "Ø 31 / 27 s", "quote": "–"}
+   ],
+   "urteil": "Seit 21.12. leer, bis 28.12. nichts geplant. Es fehlt nur deine Freigabe.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie. Gondel Teil 3 nur mit deinem Okay."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"},
+    {"p": "YouTube", "views": "–", "wiedergabe": "–", "quote": "–"}
+   ],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}

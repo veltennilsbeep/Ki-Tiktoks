@@ -76,9 +76,12 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 | 19.–20.12. | Tims Haus T6 Fassade / T7 Dach | TikTok | 30.371 / 16.614 | – | – | Stand 24.12. |
 | 19.–20.12. | Tims Haus T6 / T7 | YouTube | **26.876** / 4.799 | Ø 32 / 33 s | – | Stand 24.12. |
 | 24.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (24.–27.12.) | – | – | vierter leerer Tag seit T7; Abos 188 |
+| 20.12. / 19.12. | Tims Haus T7 Dach / T6 Fassade | TikTok | 16.895 / 30.534 | – | – | Stand 25.12. |
+| 25.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (25.–28.12.) | – | – | fünfter leerer Tag seit T7; Abos 190 |
 
 ## Erkenntnisse
 - 24.12. (Analyse): Tims Haus steht den vierten Tag still. T6 wächst auf YouTube weiter (26,9k), T7 bei 16,6k auf TikTok. Die Abstimmung RASEN/HAUSTÜR aus T7 verpufft – T8 muss aus dem Chat kommen, sonst ist der Schwung über Weihnachten weg.
+- 25.12. (Analyse): Tims Haus steht den fünften Tag. Zahlen praktisch eingefroren (T6 30,5k / T7 16,9k TikTok). Ohne T8 aus dem Chat ist die RASEN/HAUSTÜR-Abstimmung verbrannt – beim Neustart lieber mit einer frischen Frage einsteigen.
 - 23.12. (Analyse): Tims Haus ist weiter gut, wenn etwas kommt – T6 Fassade holt jetzt auch auf YouTube 25,4k (Ø 32 s). Aber seit 20.12. keine Folge, T7 steht bei 16k, Abos stagnieren (188). T8 RASEN/HAUSTÜR fehlt den dritten Tag.
 - 22.12. (Analyse): Tims Haus steht still, weil nichts kommt: T7 Dach wächst kaum noch (15,3k), seit 20.12. keine neue Folge. YouTube-Abos trotzdem +73 (187). Die Serie lebt vom Takt – je länger T8 fehlt, desto mehr verpufft die Abstimmung.
 - 21.12. (Analyse): **Tims Haus hält das Niveau:** T6 Fassade 28,9k nach ~36 h (Verdreifachung über Nacht), T7 Dach 13,1k nach ~18 h (T5: 16,8k). Die Serie liegt stabil bei 20–30k pro Folge, T2 bei 125k. Aber ab heute ist nichts eingeplant – jeder leere Tag kostet, wie bei 14 Tage nach dem 17.12. Nächste Folge (RASEN/HAUSTÜR) braucht den Chat.
