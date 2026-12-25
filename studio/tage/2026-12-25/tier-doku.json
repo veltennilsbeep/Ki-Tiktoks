@@ -1,0 +1,15 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-25-tier-doku-hamster-rettung",
+   "format": "Tier-Doku (Tier Architekt)",
+   "titel": "Das gerettete Tier ist ein Hamster 🐹",
+   "slot": "10:00",
+   "geplant_fuer_tag": "2026-12-26",
+   "stand": "code",
+   "status": "in_arbeit",
+   "folge": "formate/tier-doku/folgen/2026-12-25-hamster-rettung",
+   "hinweis_lauf2": "Folge 8 (26.12. 18:00) baut auf diesem Tierheim auf: Hamster-Glasgehege fertig (alle hgAt-Werte = 1), Hamster schläft im Haus oder rennt im Laufrad. Telefon-Paar weiter Chinchilla vs. Meerschweinchen → Folge 8 = Gewinner (zu wenig Stimmen: Chinchilla)."
+  }
+ ]
+}
