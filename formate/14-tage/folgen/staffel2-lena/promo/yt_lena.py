@@ -11,9 +11,11 @@ P = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = f'{P}/f{n}'
 DAN = os.path.join(os.path.dirname(P), 'staffel1-daniel'); PVO = DAN + '/audio/promo_lang.mp3'; LANG = '/home/claude/lang_lena_src/'
 W, H, FPS = 1080, 1920, 30; DIV = 542
 TL = json.load(open(F + '/plan/timeline.json')); SN = TL['sentences']
-assert SN[-1]['text'].startswith('Kommentiert'), SN[-1]['text']
-T_CUT = round(SN[-1]['start'] - 0.04, 3)            # Stimme der Folge endet vor „Kommentiert ein Wort.“
-LW = SN[-2]['words'][-1]; T_SPLIT = round(LW['end'] - 0.25, 3)   # Nils 24.12.: Bild fährt schon auseinander, kurz bevor die Frage zu Ende ist
+if SN[-1]['text'].startswith('Kommentiert'):
+    T_CUT = round(SN[-1]['start'] - 0.04, 3)            # Stimme der Folge endet vor „Kommentiert ein Wort.“
+    LW = SN[-2]['words'][-1]; T_SPLIT = round(LW['end'] - 0.25, 3)   # Nils 24.12.: Bild fährt schon auseinander, kurz bevor die Frage zu Ende ist
+else:   # F17 (Staffelende, keine Abstimmung): Pointe ausreden lassen, dann sofort teilen
+    LW = SN[-1]['words'][-1]; T_CUT = round(LW['end'] + 0.12, 3); T_SPLIT = T_CUT
 VO_LEAD = 0.12; VO_END = 5.56; OFF = round(T_CUT - T_SPLIT + VO_LEAD - 0.15, 3)   # Texte/Plopps wie bei Daniel, relativ zur Ansage
 PD = round(T_CUT - T_SPLIT + VO_LEAD + VO_END + 0.25, 2)   # endet 0,25 s nach dem letzten Wort
 SLIDE = 0.38
@@ -80,9 +82,12 @@ def panels(im, t, i):   # Abstimmungs-Hälften fahren auseinander (beschleunigen
     for half, x, edge in [(LH, -dx, DIV - 1), (RH, DIV + dxr, 0)]:
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); m = Image.new('L', half.size, 255)
         sh.paste((0, 0, 0, 170), (x + (14 if edge else -14), 0), m); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
-        im.alpha_composite(half, (x, 0)); ImageDraw.Draw(im).rectangle((x + edge - 3, 0, x + edge + 3, H), fill=(255, 255, 255, 255))
+        a0, x0 = max(0, -x), max(0, x); a1 = min(half.width, W - x)   # sichtbarer Teil (alpha_composite kann keine negative Position, sonst rosa Streifen rechts)
+        if a1 > a0: im.alpha_composite(half.crop((a0, 0, a1, H)), (x0, 0))
+        ImageDraw.Draw(im).rectangle((x + edge - 3, 0, x + edge + 3, H), fill=(255, 255, 255, 255))
 N = int(round(PD * FPS))
-for i in range(N):
+SKIP = len([f for f in os.listdir(FR) if f.startswith('p_')]) == N and os.environ.get('NEU') != '1'   # Bilder schon da → nicht neu rendern
+for i in (range(int(SLIDE * FPS) + 2) if SKIP else range(N)):   # vorhandene Bilder: nur den Übergang neu
     t = i / FPS; im = bg(t); glanz(im, t)
     u = (t - 0.1) / 0.55; s = 0.15 + 0.85 * ease_back(u) if u > 0 else 0
     if s > 0:
@@ -100,7 +105,7 @@ for i in range(N):
 # ---------- Ton: Folge neu mischen (gleiche Cues), Stimme bis T_CUT + Promo-Ansage, Cues ab „Kommentiert“ weg, Plopps der Werbung ----------
 POPS = [0.2, 0.5, 1.6, 3.1, 3.5]
 shutil.copytree(F + '/plan', Y + '/plan', dirs_exist_ok=True)
-raw = f'{P}/audio/voiceover_f{n}_raw.mp3'; cut = F + '/cut_voice.py'
+raw = f'{P}/audio/voiceover_f{ {"12": "12b"}.get(n, n)}_raw.mp3'; cut = F + '/cut_voice.py'   # F12 nutzt die zweite Aufnahme (f12b)
 W2 = Y + '/vc'; os.makedirs(W2 + '/audio', exist_ok=True); shutil.copytree(F + '/plan', W2 + '/plan', dirs_exist_ok=True)
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', raw, '-ar', '44100', W2 + '/audio/voiceover_raw.wav'], check=True)
 subprocess.run(['python3', cut], cwd=W2, check=True, capture_output=True)   # schreibt nur in die Kopie (vc/plan)
@@ -109,15 +114,25 @@ subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', W2 + '/audio/voiceover_cut.
   f'[0:a]aresample=48000,aformat=channel_layouts=mono,atrim=0:{T_CUT:.3f},afade=t=out:st={T_CUT - 0.03:.3f}:d=0.03,apad=whole_dur={T_CUT:.3f}[a];[1:a]aresample=48000,aformat=channel_layouts=mono,adelay={int(VO_LEAD * 1000)}[b];[a][b]concat=n=2:v=0:a=1[o]',
   '-map', '[o]', Y + '/audio/voiceover_cut.wav'], check=True)
 src = open(F + '/mix.py').read()
-src = src.replace("DIRS = ['../sfx/']", f"DIRS = ['{P}/sfx/']")
+src = src.replace("'../sfx/'", f"'{P}/sfx/'")   # alle relativen SFX-Ordner (F17 setzt DIRS zweimal)
 src = src.replace("DUR = TL['duration'];", f"DUR = {D:.3f};", 1); assert f"DUR = {D:.3f};" in src
 extra = f"cues[:] = [c for c in cues if c[1] < {T_CUT - 0.02:.3f}]\n" + ''.join(f"q('pop_klick.mp3', {T_SPLIT + OFF + t:.3f}, 0.3)\n" for t in POPS)
-assert src.count("# Musik: animal_crossing_6am") == 1; src = src.replace("# Musik: animal_crossing_6am", extra + "# Musik: animal_crossing_6am", 1)
+assert src.count("\nMUSIK = [(") == 1; src = src.replace("\nMUSIK = [(", "\n" + extra + "MUSIK = [(", 1)
 open(Y + '/mix_yt.py', 'w').write(src)
 r = subprocess.run(['python3', 'mix_yt.py'], cwd=Y, capture_output=True, text=True); print(r.stdout[-500:], r.stderr[-800:])
 # ---------- zusammensetzen ----------
+# Ton bis kurz vor dem Schnitt 1:1 aus dem Original-Kurzvideo (exakt lippensynchron), danach 0,1 s Überblendung auf die neue Mischung (Musik + Ansage)
+X = T_CUT - 0.03
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', SRC, '-framerate', str(FPS), '-i', FR + '/p_%05d.png', '-i', Y + '/audio/mix.wav', '-filter_complex',
-  f'[0:v]trim=0:{T_SPLIT:.3f},setpts=PTS-STARTPTS,fps=30[a];[1:v]trim=0:{PD},setpts=PTS-STARTPTS,fps=30,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,format=yuv420p[v];[2:a]afade=t=out:st={D - 0.2:.3f}:d=0.2[au]',
+  f'[0:v]trim=0:{T_SPLIT:.3f},setpts=PTS-STARTPTS,fps=30[a];[1:v]trim=0:{PD},setpts=PTS-STARTPTS,fps=30,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[b];[a][b]concat=n=2:v=1:a=0,format=yuv420p[v];[0:a]aresample=48000,atrim=0:{X + 0.05:.3f},asetpts=PTS-STARTPTS[o];[2:a]aresample=48000,atrim={X - 0.05:.3f}:{D:.3f},asetpts=PTS-STARTPTS[p];[o][p]acrossfade=d=0.1:c1=tri:c2=tri,afade=t=out:st={D - 0.2:.3f}:d=0.2[au]',
   '-map', '[v]', '-map', '[au]', '-t', f'{D:.3f}', '-c:v', 'libx264', '-preset', 'slow', '-tune', 'animation', '-crf', '14', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '60',
   '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-movflags', '+faststart', Y + '/final_yt.mp4'], check=True)
 print(f'F{n} YouTube-Fassung', round(D, 2), 's (Bild teilt sich', T_SPLIT, ', Stimme bis', T_CUT, ')', os.path.getsize(Y + '/final_yt.mp4') // 1e6, 'MB')
+# ---------- Prüfung: Ton bis zum Schnitt = Original (Stimme/Musik/SFX), Lautheit ----------
+import numpy as np
+def A(f):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'], capture_output=True).stdout; return np.frombuffer(r, np.int16).astype(float)
+a, b = A(Y + '/final_yt.mp4'), A(SRC)
+def env(x): k = len(x) // 400; return np.sqrt((x[:k * 400].reshape(k, 400) ** 2).mean(1))   # Lautstärke-Hüllkurve, 50 ms
+ea, eb = env(a), env(b); m = int((T_SPLIT - 0.3) * 20)
+c = float(np.corrcoef(ea[:m], eb[:m])[0, 1]); print(f'Vergleich Hüllkurve 0-{T_SPLIT - 0.3:.1f} s: {c:.4f}'); assert c > 0.95, 'Ton weicht vom Original ab!'

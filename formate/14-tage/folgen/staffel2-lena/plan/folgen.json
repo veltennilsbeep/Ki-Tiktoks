@@ -176,9 +176,13 @@
   "dauer_s": 62.97,
   "lena_stand_nach": "LENA_GERADE = LENA_ALLTAG + buckel 0 + augenringe 0 (src/video_f11.js); Spiegel im Zimmer jetzt an der rechten Wand Mitte (z 0,22) mit Zettel",
   "schnell_video": "videos/2026-12-23-14tage-lena-folge11-schnell.mp4",
-  "metricool_id": 483581136,
+  "metricool_id": 484923634,
   "musikabstand_db": 14.7,
-  "video": "videos/2026-12-25-14tage-lena-folge11.mp4"
+  "video": "videos/2026-12-25-14tage-lena-folge11.mp4",
+  "metricool_tiktok": 484923634,
+  "metricool_youtube": 484923558,
+  "youtube_video": "videos/2026-12-25-14tage-lena-folge11-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 12,
@@ -193,10 +197,14 @@
    "PARFUM"
   ],
   "schnell_video": "videos/2026-12-23-14tage-lena-folge12-schnell.mp4",
-  "metricool_id": 483540429,
+  "metricool_id": 485001470,
   "musikabstand_db": 14.8,
   "video": "videos/2026-12-25-14tage-lena-folge12.mp4",
-  "lena_stand_nach": "LENA_MAKEUP = Stand nach F11 (Augenringe 0, gerade, müde 0,15) + blass 0,2 + addMakeup 'schoen' + U.slim(true), goldene Brille, offene Haare (src/video_f12.js)"
+  "lena_stand_nach": "LENA_MAKEUP = Stand nach F11 (Augenringe 0, gerade, müde 0,15) + blass 0,2 + addMakeup 'schoen' + U.slim(true), goldene Brille, offene Haare (src/video_f12.js)",
+  "metricool_tiktok": 485001470,
+  "metricool_youtube": 485001033,
+  "youtube_video": "videos/2026-12-25-14tage-lena-folge12-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 13,
@@ -213,8 +221,12 @@
   "musikabstand_db": 15.2,
   "lena_stand_nach": "LENA_NAEGEL = Stand nach F12 (Make-up 'schoen' + slim, goldene Brille, Brauen neu, offene Haare, Hoodie) + Gelnägel (naegel.js 'gel'), src/video_f13.js",
   "schnell_video": "videos/2026-12-23-14tage-lena-folge13-schnell.mp4",
-  "metricool_id": 484276116,
-  "video": "videos/2026-12-26-14tage-lena-folge13-v2.mp4"
+  "metricool_id": 485001479,
+  "video": "videos/2026-12-26-14tage-lena-folge13-v2.mp4",
+  "metricool_tiktok": 485001479,
+  "metricool_youtube": 485001084,
+  "youtube_video": "videos/2026-12-26-14tage-lena-folge13-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 14,
@@ -236,10 +248,14 @@
   "hinweis_v1": "NICHT MEHR EINPLANEN: v1 (Ende JA/NEIN) ist ersetzt. Slot 26.12. 18:00 bekommt v2 (videos/2026-12-26-14tage-lena-folge14-v2.mp4), eingeplant vom Lauf F14 v2 am 24.12. ~00:50.",
   "v1_video": "videos/2026-12-26-14tage-lena-folge14.mp4",
   "v1_musikabstand_db": 12.3,
-  "metricool_id": 483391132,
+  "metricool_id": 485001487,
   "video": "videos/2026-12-26-14tage-lena-folge14-v2.mp4",
   "musikabstand_db": 15.2,
-  "hinweis_v2": "v2: Ende LIMO/FAHRRAD (Nils 23.12. abends), höhere Brauen; eingeplant vom Lauf F14 v2 24.12. 00:49 (Metricool 483391132, TikTok + YouTube)."
+  "hinweis_v2": "v2: Ende LIMO/FAHRRAD (Nils 23.12. abends), höhere Brauen; eingeplant vom Lauf F14 v2 24.12. 00:49 (Metricool 483391132, TikTok + YouTube).",
+  "metricool_tiktok": 485001487,
+  "metricool_youtube": 485001138,
+  "youtube_video": "videos/2026-12-26-14tage-lena-folge14-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 15,
@@ -262,9 +278,13 @@
    "metricool_id": 483523481,
    "video": "videos/2026-12-27-14tage-lena-folge15-v2.mp4"
   },
-  "metricool_id": 483523481,
+  "metricool_id": 485001496,
   "video": "videos/2026-12-27-14tage-lena-folge15-v2.mp4",
-  "musikabstand_db": 15.4
+  "musikabstand_db": 15.4,
+  "metricool_tiktok": 485001496,
+  "metricool_youtube": 485001238,
+  "youtube_video": "videos/2026-12-27-14tage-lena-folge15-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 16,
@@ -280,7 +300,11 @@
   "musikabstand_db": 12.0,
   "option": "Gewinner – LIMOUSINE (Vorlauf → Plan: Sparschwein reicht nicht → Fahrrad)",
   "schnell_video": "videos/2026-12-23-14tage-lena-folge16-schnell.mp4",
-  "metricool_id": 483596667
+  "metricool_id": 485006848,
+  "metricool_tiktok": 485006848,
+  "metricool_youtube": 485006708,
+  "youtube_video": "videos/2026-12-27-14tage-lena-folge16-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  },
  {
   "n": 17,
@@ -295,6 +319,10 @@
    "animal_crossing": 11.2
   },
   "schnell_video": "videos/2026-12-23-14tage-lena-folge17-schnell.mp4",
-  "metricool_id": 483857349
+  "metricool_id": 485006856,
+  "metricool_tiktok": 485006856,
+  "metricool_youtube": 485006746,
+  "youtube_video": "videos/2026-12-28-14tage-lena-folge17-youtube.mp4",
+  "hinweis_youtube": "25.12. nachts (Chat mit Nils): getrennte Posts – TikTok nur Original ohne Werbung, YouTube mit Werbung fürs lange Video (promo/yt_lena.py)."
  }
 ]
