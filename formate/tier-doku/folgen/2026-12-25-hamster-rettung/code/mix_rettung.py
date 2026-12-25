@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mix für Tier-Doku Rettungs-Reihe #6 (Schildkröte): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
+"""Mix für Tier-Doku Rettungs-Reihe #7 (Hamster): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
 usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
 Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
 Keine ElevenLabs-SFX: Trommelwirbel/Loot-Ticken/Loot-Knall/Klingel synthetisch, Loot-Riser/-Jingle/-Glitzer/-Erscheinen = Mixkit 869/952/867/2350 (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
@@ -15,7 +15,7 @@ def N(t):
     for (a0, b0), (a1, b1) in zip(K, K[1:]):
         if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
 DUR = round(W2[-1][2] + 0.27, 3)
-# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Schildkröte“
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Hamster“
 BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
 io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
 ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
@@ -45,13 +45,13 @@ ev += [('whoosh_fast.mp3', SW0 - 0.08, G('whoosh_fast.mp3', -2))]
 ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]          # rausheben, landen
 # Bauten (Roh-Zeit), genau wie in rettung_timeline.js (stateAt)
 TW = lambda i: W1[i][1]
-raw = [TW(28) + 0.1, TW(33) + 0.25, TW(35) + 0.3, TW(37) + 0.05, TW(40) + 0.33, TW(41) - 0.05]            # Beine, Wanne, Einstreu, Glasrand, Deckel, Riegel
-raw += [TW(69) + 0.05, TW(70) + 0.05, TW(77) + 0.05]                                                       # Lampe, Licht an, Stein
-raw += [TW(96) + 0.1, TW(101) + 0.1]                                                                       # Zeitschaltuhr, Licht aus
-raw += [TW(117), TW(118) + 0.1, TW(122) + 0.1]                                                             # Kräuter, Futterstein, Sepia
-raw += [TW(141) + 0.05, TW(142) + 0.1, TW(142) + 0.3]                                                     # Schale, Wasser, Rampe
-raw += [TW(157), TW(164)]                                                                            # Erde, Korkhöhle
-raw += [TW(187), TW(188) + 0.35, TW(189) + 0.45]                                                           # Kühlschrank, Tür, Box
+raw = [TW(28) + 0.1, TW(31) + 0.15, TW(33) + 0.2, TW(35) + 0.3, TW(37) + 0.25, TW(40) + 0.3, TW(42) + 0.1, TW(43) - 0.05]   # Schrank, Boden, Pfosten, Glas, Türen, Gitterdach, Schloss, Flasche
+raw += [TW(55) + 0.15]                                                                                     # Einstreu
+raw += [TW(83) + 0.05, TW(84) + 0.45]                                                                      # Standfuß, Laufrad
+raw += [TW(103) + 0.15, TW(104) + 0.25]                                                                    # Kugellager, Kork-Sockel
+raw += [TW(112) - 0.05]                                                                                    # Napf
+raw += [TW(127) - 0.05, TW(128) + 0.25, TW(130) + 0.3, TW(133) + 0.4, TW(137) + 0.2, TW(142)]                            # Hausboden, Wände, Trennwand, Nest, Dach
+raw += [TW(155) + 0.05 + k * 0.12 for k in range(3)]                                                       # Korkwand (3 Platten)
 ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
 # Kanarienvogel singt laut (Bibliothek: meine-schule/Wald/sfx/voegel_morgen.mp3 ab 3,3 s), auf SFX-Pegel
 # Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button
