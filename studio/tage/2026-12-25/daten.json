@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-25",
- "stand": "06:10 – Analyse",
+ "stand": "10:15 – Tier-Doku Lauf 1 (Hamster für 26.12. 10:00 fertig)",
  "zusammenfassung": "ron.films läuft weiter stark: Lena F7 und F8 stehen beide bei ~262k, F9 High Heels 80,6k nach 21 h, YouTube-Abos 11.500 (+1.200 in zwei Tagen) – bis 28.12. ist alles eingeplant, danach endet die Staffel und es fehlt dein Plan für die Zeit danach. Tier-Doku: Schildkröte läuft heute 10:00, aber 18:00 und der 26.12. sind leer (Hamster wurde gestern nicht gebaut) – heute werden Hamster und Folge 8 für morgen gebaut. Frutiger Professor und Tims Haus sind den fünften Tag leer.",
  "kanaele": [
   {
@@ -727,6 +727,40 @@
    },
    "geplant_fuer": "2026-12-25 10:00 (TikTok + YouTube, Metricool 484537512)",
    "metricool_id": 484537512
+  },
+  {
+   "id": "2026-12-25-tier-doku-hamster-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-25-hamster-rettung",
+   "titel": "Das gerettete Tier ist ein Hamster (Rettungs-Reihe Folge 7)",
+   "dauer": "55,5 s",
+   "slot": "10:00",
+   "status": "wartet",
+   "stand": "fertig",
+   "fuer": "2026-12-26",
+   "abfrage": "Chinchilla vs. Meerschweinchen",
+   "was_neu": [
+    "Rettungs-Reihe Folge 7: neues Glasgehege in der rechten vorderen Ecke, möglichst weit weg von der Kornnatter (Schrank, Boden, Pfosten, Glaswände, Schiebetüren, Gitterdach und Schloss bauen sich nacheinander auf)",
+    "Einstreu rieselt 30 cm hoch, dann gräbt der Hamster echte Gänge mit Nestkammer hinter der Scheibe (wie beim Degu, der am besten lief)",
+    "Drei Mitbewohner eingebunden: Kornnatter hebt den Kopf und züngelt, Kanarienvogel wird nachts vom quietschenden Laufrad geweckt (QUIETSCH-Einblendung) → Flüsterrad mit Kugellagern, Frettchen klettert ans Gitter und kratzt → Korkwand mit Efeu",
+    "Erste Nacht-Szene der Reihe, Hamster stopft sich am Napf die Backen voll und leert sie in der Vorratskammer des Zwei-Kammer-Hauses",
+    "Kürzer als die letzten Folgen: 55,5 s statt 63–68 s (Plan: Richtung 60 s, YouTube verliert früh Zuschauer)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s, ganzes Video): Kameras filmten Kanarienvogel und Hamster von hinten, Kugellager hinter dem Standfuß versteckt, Hausfront mit Plexischeibe flackerte, Hamster stand im Bild vor der Kamera → behoben",
+    "Durchgang 2 (ganzes Video, 1 Bild/s): Schloss verdeckte die Einstreu-Einstellung, Totalen im Hochformat zu nah, Haus-Kammern von oben nicht einsehbar, schlafender Hamster mit dem Rücken zum Fenster → behoben",
+    "Durchgang 3/4 (kritische Stellen + fertiges Video): Intro mit 6 Bildern/s, Vorratskammer, Korkwand (Einstellung neu, Bilder nachgerendert)",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1665 Bilder, 0 schwarz, 0 Kamerasprünge; Export veryslow CRF 12 (74,5 MB)",
+    "Musik 14,6 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-25-tier-doku-hamster-rettung.mp4",
+   "skript": "skripte/2026-12-25-tier-doku-hamster-rettung.md",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Hamster 🐹 Die Kornnatter riecht ihn sofort, also bekommt er ein Glasgehege auf der anderen Seite des Zimmers: 30 cm Einstreu für eigene Gänge, ein großes Flüsterrad mit Kugellagern (damit der Kanarienvogel schlafen kann), ein Haus mit Schlaf- und Vorratskammer – und eine Korkwand gegen das neugierige Frettchen. Wen rettest du als Nächstes: Chinchilla oder Meerschweinchen? Schreib es in die Kommentare! #tierarchitekt #hamster #goldhamster #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Hamster 🐹",
+    "tiktok_titel": "Das gerettete Tier ist ein Hamster 🐹",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-25-tier-doku-hamster-rettung.mp4"
+   }
   }
  ]
 }
