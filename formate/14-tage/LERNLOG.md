@@ -164,3 +164,4 @@
 - 25.12. (Lauf A, 05:37): Ziel 26.12. 10:00 schon belegt (F13 Nägel, TikTok 485001084 + YouTube, in Metricool geprüft), Staffel bis F17 komplett eingeplant → nichts gebaut.
 - 25.12. (Lauf B, 06:37): Ziel 26.12. 18:00 schon belegt (F14 v2 Frisur, TikTok + YouTube, u. a. Metricool 485001138, geprüft) → nichts gebaut. Staffel bis F17 (28.12.) komplett eingeplant; danach wartet alles auf Nils' Entscheidung.
 - 26.12. (Lauf A, 05:37): Ziel 27.12. 10:00 schon belegt (F15 v2 Parfum, TikTok 485001496 + YouTube 485001238, in Metricool geprüft) → nichts gebaut. Nach F17 (28.12.) ist nichts geplant – ab 28.12. haben Lauf A/B kein Ziel mehr, Nils muss entscheiden.
+- 26.12. (Lauf B, 06:37): Ziel 27.12. 18:00 schon belegt (F16 Der Abiball, TikTok 485006848 + YouTube 485006708, in Metricool geprüft) → nichts gebaut. Nach F17 (28.12. 18:00) gibt es keine Ziele mehr – Nils muss entscheiden, wie es weitergeht.
