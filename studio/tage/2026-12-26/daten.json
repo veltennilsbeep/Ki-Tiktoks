@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-26",
- "stand": "08:45 – Tier-Doku Lauf 1",
- "zusammenfassung": "ron.films: F8 Kleid ist mit 299k der Staffel-Hit, die Weihnachtsfolgen danach sind deutlich schwächer (F10 Tanzen 29k, F12 Make-up 29k nach 13 h), YouTube-Abos 11.800. Das Finale läuft 28.12. 18:00 – danach ist nichts geplant, deine Entscheidung zu Staffel 3 fehlt. Tier-Doku: Schildkröte startet schwach (7,6k), Hamster läuft heute 10:00, aber 18:00 und der 27.12. sind leer – heute werden Chinchilla und Meerschweinchen für morgen gebaut. Frutiger Professor und Tims Haus stehen den sechsten Tag.",
+ "stand": "18:15 – Upload",
+ "zusammenfassung": "ron.films: F8 Kleid ist mit 299k der Staffel-Hit, die Weihnachtsfolgen danach sind deutlich schwächer (F10 Tanzen 29k, F12 Make-up 29k nach 13 h), YouTube-Abos 11.800. Das Finale läuft 28.12. 18:00 – danach ist nichts geplant, deine Entscheidung zu Staffel 3 fehlt. Tier-Doku: Schildkröte startet schwach (7,6k), Hamster läuft heute 10:00, aber 18:00 und der 27.12. sind leer – heute werden Chinchilla und Meerschweinchen für morgen gebaut. Frutiger Professor und Tims Haus stehen den sechsten Tag. Update 18:15: Chinchilla ist für morgen 10:00 eingeplant (TikTok + YouTube). Der Meerschweinchen-Lauf hat heute nichts geliefert – Tier-Doku 27.12. 18:00 ist leer.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -504,7 +504,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-26-chinchilla-rettung",
    "titel": "Das gerettete Tier ist ein Chinchilla (Rettungs-Reihe Folge 8)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-27",
    "abfrage": "Igel vs. Wellensittich",
@@ -531,7 +531,9 @@
     "youtube_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
     "tiktok_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-26-tier-doku-chinchilla-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-27 10:00",
+   "metricool_post": 487029630
   }
  ]
 }

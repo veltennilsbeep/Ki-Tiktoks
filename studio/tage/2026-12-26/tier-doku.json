@@ -6,7 +6,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-26-chinchilla-rettung",
    "titel": "Das gerettete Tier ist ein Chinchilla (Rettungs-Reihe Folge 8)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-27",
    "abfrage": "Igel vs. Wellensittich",
@@ -33,7 +33,9 @@
     "youtube_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
     "tiktok_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-26-tier-doku-chinchilla-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-27 10:00",
+   "metricool_post": 487029630
   }
  ]
 }
