@@ -1,0 +1,17 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-26-tier-doku-chinchilla-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-26-chinchilla-rettung",
+   "titel": "Das gerettete Tier ist ein Chinchilla (Rettungs-Reihe Folge 8)",
+   "slot": "10:00",
+   "status": "in_arbeit",
+   "stand": "code",
+   "fuer": "2026-12-27",
+   "abfrage": "Igel vs. Wellensittich",
+   "skript": "skripte/2026-12-26-tier-doku-chinchilla-rettung.md",
+   "hinweis_lauf2": "Tierheim-Stand: Chinchilla-Kletterturm in der linken hinteren Ecke (code/chinturm.js, CT x -2.95…-2.17, z -1.92…-1.0, Höhe 1,75 m), Pflanze dort entfernt. Ab Folge 9 alles fertig: CT_FERTIG, Chinchilla z. B. im Baumhaus. Hamster schläft im Glasgehege."
+  }
+ ]
+}

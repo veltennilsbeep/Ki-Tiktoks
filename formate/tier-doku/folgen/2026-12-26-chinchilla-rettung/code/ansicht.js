@@ -1,0 +1,15 @@
+import * as THREE from 'three';
+import { createEngine } from './engine.js';
+import { buildWorld, RM, BT, AQ, S0 } from './tierheim.js';
+import { poseGerbil, poseDragon, poseAxo } from './tiere.js';
+import { poseFerretHQ } from './ferret.js';
+const E = createEngine({ ss: 0.5, linePx: 5 }); const { scene, camera } = E; scene.background = new THREE.Color('#bfdcf0');
+const O = buildWorld(scene);
+poseGerbil(O.ger, { x: -0.2, y: O.rmHy, z: 0.05, rot: 0.4, tf: 1 }); poseGerbil(O.ger2, { x: 0.2, y: O.rmHy, z: -0.05, rot: -0.6, tf: 1, seed: 2 });
+poseDragon(O.drag, { x: BT.x1 - 0.35, y: O.btSurf + 0.03, z: (BT.z0 + BT.z1) / 2 - 0.05, rot: -1.2, flat: 1, tf: 1 });
+poseAxo(O.axo, { x: (AQ.x0 + AQ.x1) / 2 + 0.05, y: O.aqFloor, z: -0.2, rot: 0.3, tf: 1 });
+poseFerretHQ(O.fer, { x: S0.x, y: 0, z: S0.z, rot: 0.6, tf: 1 });
+window.view = (p, t, fov = 50) => { camera.position.set(...p); camera.fov = fov; camera.near = 0.02; camera.far = 500; camera.updateProjectionMatrix(); camera.lookAt(...t);
+  O.sun.position.set(12, 7, 3); O.sun.target.position.set(0, 0, 0); Object.assign(O.sun.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 1, far: 40 }); O.sun.shadow.camera.updateProjectionMatrix();
+  E.render(0); return E.renderer.domElement.toDataURL('image/jpeg', 0.9); };
+window.ready = true;
