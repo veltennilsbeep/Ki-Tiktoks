@@ -6,12 +6,34 @@
    "ordner": "formate/tier-doku/folgen/2026-12-26-chinchilla-rettung",
    "titel": "Das gerettete Tier ist ein Chinchilla (Rettungs-Reihe Folge 8)",
    "slot": "10:00",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "fuer": "2026-12-27",
    "abfrage": "Igel vs. Wellensittich",
    "skript": "skripte/2026-12-26-tier-doku-chinchilla-rettung.md",
-   "hinweis_lauf2": "Tierheim-Stand: Chinchilla-Kletterturm in der linken hinteren Ecke (code/chinturm.js, CT x -2.95…-2.17, z -1.92…-1.0, Höhe 1,75 m), Pflanze dort entfernt. Ab Folge 9 alles fertig: CT_FERTIG, Chinchilla z. B. im Baumhaus. Hamster schläft im Glasgehege."
+   "hinweis_lauf2": "Tierheim-Stand: Chinchilla-Kletterturm in der linken hinteren Ecke (code/chinturm.js, CT x -2.95…-2.17, z -1.92…-1.0, Höhe 1,75 m), Pflanze dort entfernt. Ab Folge 9 alles fertig: CT_FERTIG, Chinchilla z. B. im Baumhaus. Hamster schläft im Glasgehege.",
+   "dauer": "50,0 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 8: Kletterturm bis fast unter die Decke hinter dem Axolotl-Aquarium – erst wächst ein blaues Bauplan-Hologramm auf 1,75 m, dann Pfosten, Gitter, 4 versetzte Bretter und Gitterdach",
+    "Erstes Tier der Reihe, das richtig springt: Chinchilla hüpft über einen Meter hoch, später von Brett zu Brett",
+    "Mitbewohner-Story mit Temperatur: Wärmelampen von Bartagame und Schildkröte heizen (warmes Licht, Thermometer 26 °C), Chinchilla liegt platt → kühlste Ecke neben dem Axolotl (18 °C, mögen beide), Granitplatte fällt rein",
+    "Sandbad im Glashaus mit Staubwölkchen, Frettchen schleicht ans Gitter → Chinchilla flüchtet nach oben → Baumhaus mit 2 Ausgängen",
+    "Telefon-Paar neu: Igel vs. Wellensittich (Igel neu modelliert); kürzeste Rettung bisher (50 s)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras in der Voliere und hinter dem Kühlschrank, Gesicht-Nahaufnahmen viel zu nah, Kamera im Bartagamen-Rohr, Outro-Namen noch Chinchilla/Meerschweinchen → behoben",
+    "Durchgang 2/3 (1–2 Bilder/s): Turm-Innenraum zu eng → Turm tiefer gebaut, Tier quer gestellt; Sandhaus zu klein (Ohren durchs Glasdach), Chinchilla verdeckte den Sandhaus-Bau, Brett-Unterseiten im Bild, Granit rutschte durchs Gitter (fällt jetzt von oben) → behoben",
+    "Durchgang 4 (Intro mit 6 Bildern/s + fertiges Video 1 Bild/s): Schlusskamera im Intro zu nah am Chinchilla → weiter weg, Intro-Bilder neu gerendert",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1501 Bilder, 0 schwarz, 0 Kamerasprünge; Export veryslow CRF 12 (64 MB)",
+    "Musik 14,4 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-26-tier-doku-chinchilla-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Chinchilla 🐭 Es springt über einen Meter hoch, also bekommt es einen Kletterturm bis unter die Decke. Weil die Wärmelampen von Bartagame und Schildkröte das Zimmer aufheizen, steht der Turm in der kühlsten Ecke neben dem Axolotl – mit Granitplatte, Sandbad im Glashaus und einem Baumhaus als Versteck vor dem Frettchen. Wen rettest du als Nächstes: Igel oder Wellensittich? Schreib es in die Kommentare! #tierarchitekt #chinchilla #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
+    "tiktok_titel": "Das gerettete Tier ist ein Chinchilla 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-26-tier-doku-chinchilla-rettung.mp4"
+   }
   }
  ]
 }
