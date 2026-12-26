@@ -75,7 +75,7 @@ export const CS = 1.05;                                      // Skalierung (~0,3
 const CN = ['walk', 'sitUp', 'roll', 'lie', 'sleep', 'chew', 'look', 'earsDown', 'sniff', 'air', 'show', 'squint'];
 const CD = { show: 1, sniff: 0.6 };
 const FRONTC = { x: -1.8, z: -1.3 };                        // vor dem Turm auf dem Boden (während des Baus)
-const SH = k => ({ x: CT.cx + 0.02, y: SHELVES[k].y + 0.002, z: (SHELVES[k].z0 + SHELVES[k].z1) / 2 });
+const SH = k => ({ x: CT.cx - 0.1, y: SHELVES[k].y + 0.002, z: (SHELVES[k].z0 + SHELVES[k].z1) / 2 });
 const S1 = SH(0), S2 = SH(1), S3 = SH(2);
 const FY = CT.fy + 0.002;
 const PX = PI / 2;                                           // Blick nach vorne (+x)
@@ -101,9 +101,9 @@ const CA_ = [
   // dichtes Fell: sitzt auf Brett 1, putzt sich
   K(T(96), S1.x + 0.02, S1.y, S1.z, { tp: true, rot: 0.35, sitUp: 0.35, sniff: 1, look: 0.2 }), K(T(108) - 0.01, S1.x + 0.02, S1.y, S1.z, { rot: 0.4, sitUp: 0.35, sniff: 1, look: -0.2 }),
   // Sandbad wird gebaut: sitzt davor (Eingang zeigt nach -z)
-  K(T(108), SANDH.x - 0.08, FY, SANDH.z - SANDH.d / 2 - 0.17, { tp: true, rot: 0.25, sniff: 1 }), K(T(117) - 0.01, SANDH.x - 0.08, FY, SANDH.z - SANDH.d / 2 - 0.16, { rot: 0.15, sniff: 1, sitUp: 0.3 }),
+  K(T(108), S1.x + 0.02, S1.y, S1.z, { tp: true, rot: 0.3, sniff: 1, look: 0.2 }), K(T(117) - 0.01, S1.x + 0.02, S1.y, S1.z, { rot: 0.35, sniff: 1, sitUp: 0.3, look: 0.3 }),
   // wälzt sich im Sand
-  K(T(117), SANDH.x, SANDH.y + 0.012 + SANDH.sand - 0.03, SANDH.z, { tp: true, rot: PX - 0.1, roll: 1, squint: 0.6 }), K(T(125) - 0.01, SANDH.x, SANDH.y + 0.012 + SANDH.sand - 0.03, SANDH.z, { rot: PX + 0.1, roll: 1, squint: 0.7 }),
+  K(T(117), SANDH.x, SANDH.y + 0.012 + SANDH.sand - 0.03, SANDH.z, { tp: true, rot: PX - 0.1, roll: 0.5, squint: 0.6 }), K(T(125) - 0.01, SANDH.x, SANDH.y + 0.012 + SANDH.sand - 0.03, SANDH.z, { rot: PX + 0.1, roll: 0.5, squint: 0.7 }),
   // Frettchen schleicht: sitzt auf Brett 2, erschrickt, springt auf Brett 3
   K(T(125), S2.x, S2.y, S2.z + 0.02, { tp: true, rot: PI - 0.5, sniff: 1 }), K(T(129), S2.x, S2.y, S2.z + 0.02, { rot: PI - 0.7, sitUp: 0.6, sniff: 1 }),
   K(T(131), S2.x, S2.y, S2.z + 0.02, { rot: PI - 0.8, sitUp: 0.9, earsDown: 0.8 }), K(T(132) + 0.1, S2.x, S2.y, S2.z - 0.02, { rot: PI, air: 0.5, earsDown: 0.8 }),
@@ -111,7 +111,7 @@ const CA_ = [
   // Baumhaus wird gebaut: sitzt auf Brett 3, schaut hoch
   K(T(137), S3.x, S3.y, S3.z + 0.02, { tp: true, rot: 0.3, sitUp: 0.6, sniff: 1, look: 0.1 }), K(T(147) - 0.01, S3.x, S3.y, S3.z + 0.02, { rot: 0.35, sitUp: 0.8, sniff: 1, look: 0.2 }),
   // „Baumhaus“: schaut aus dem Ausgang zur Mitte (-z)
-  K(T(147), TREE.x + 0.06, TREE.y + 0.012, TREE.z - TREE.d / 2 + 0.11, { tp: true, rot: PI - 0.05, sniff: 1, squint: 0.2 }), K(OUTRO_T, TREE.x + 0.06, TREE.y + 0.012, TREE.z - TREE.d / 2 + 0.11, { rot: PI + 0.1, sniff: 1 }),
+  K(T(147), TREE.x + 0.06, TREE.y + 0.012, TREE.z - TREE.d / 2 + 0.11, { tp: true, rot: PI - 0.05, sniff: 1, lie: 0.3, squint: 0.2 }), K(OUTRO_T, TREE.x + 0.06, TREE.y + 0.012, TREE.z - TREE.d / 2 + 0.11, { rot: PI + 0.1, sniff: 1, lie: 0.3 }),
 ];
 export function chinAt(t) { const c = animAt(CA_, t, CN, CD, 0.4); c.show = t >= OUTRO_T ? 0 : 1; return c; }
 export function chinHead(c) { const sit = c.sitUp || 0, f = (0.11 - sit * 0.03) * CS; return [c.x + Math.sin(c.rot) * f, c.y + (0.15 + sit * 0.045 - (c.lie || 0) * 0.035) * CS, c.z + Math.cos(c.rot) * f]; }
@@ -169,7 +169,7 @@ const MAIN = [
   // springt höher als einen Meter
   [MAIN_T, 'c', [1.05, 0.38, 1.62], 46], [T(18), [S0.x, 0.6, S0.z], [1.62, 0.62, 1.72], 54], [T(22), 'cc', CF(0.6, 0.08, 0.5), 44],
   // Turm wird gebaut
-  [T(23), [-2.2, 0.22, -1.38], [-1.2, 0.62, -0.62], 50], [T(26), 'cc', [-1.55, 0.24, -0.95], 42],
+  [T(23), [-2.2, 0.22, -1.38], [-1.75, 0.5, -0.5], 50], [T(26), 'cc', [-1.55, 0.24, -0.95], 42],
   [T(28), [CT.cx, 1.55, CT.cz], [-1.25, 0.75, -0.55], 58], [T(31), [CT.cx, 1.35, CT.cz], [-1.1, 1.65, -0.2], 56],
   [T(34), CTC(0.95), [-1.2, 1.3, -0.3], 54], [T(36), [CT.x1, 0.8, CT.z1], [-1.7, 0.6, -0.72], 48],
   [T(38), CTC(0.9), [-1.25, 1.4, -0.6], 54], [T(41), CTC(0.7), [-1.75, 0.95, -1.05], 54], [T(43), CTC(1.3), [-1.7, 1.55, -0.85], 54],
@@ -182,17 +182,17 @@ const MAIN = [
   [T(69), [-2.6, 0.85, -0.9], [-0.85, 1.4, 0.65], 52], [T(73), [-1.3, 0.6, -1.3], [1.0, 2.25, 1.7], 58], [T(77), [-2.65, 0.95, -0.95], [-1.85, 1.05, -0.15], 52],
   [T(79), AXC, [-2.05, 0.98, -0.1], 36], [T(82), THM, [-1.97, 0.92, -1.6], 30], [T(84), 'cc', CF(0.5, 0.06, 0.4), 44],
   // Granit
-  [T(86), GRC, IN(-2.25, 0.3, -1.28), 54], [T(89), 'cc', IN(-2.27, 0.62, -1.32), 46], [T(92), 'cc', IN(-2.26, 0.27, -1.42), 46], [T(94), 'c', IN(-2.25, 0.36, -1.32), 50],
+  [T(86), GRC, IN(-2.22, 0.3, -1.36), 54], [T(90), GRC, IN(-2.24, 0.34, -1.5), 56], [T(92), 'cc', IN(-2.26, 0.27, -1.42), 46], [T(94), 'c', IN(-2.25, 0.36, -1.32), 50],
   // dichtes Fell
-  [T(96), 'cc', CF(0.5, 0.04, 0.4), 40], [T(100), 'cc', CF(0.48, 0.0, -0.5), 38], [T(104), 'c', IN(-2.25, 0.62, -1.05), 52],
+  [T(96), 'cc', CF(0.5, 0.04, 0.4), 40], [T(104), 'cc', IN(-2.24, 0.62, -1.3), 48],
   // Sandbad
-  [T(108), SHC, IN(-2.24, 0.37, -1.46), 56], [T(111), SHC, IN(-2.25, 0.6, -1.46), 52], [T(114), SHC, IN(-2.24, 0.34, -1.47), 56],
+  [T(108), [-2.6, 0.18, -1.32], IN(-2.22, 0.36, -1.7), 56], [T(111), SHC, IN(-2.25, 0.62, -1.46), 52], [T(114), [-2.6, 0.2, -1.3], IN(-2.22, 0.34, -1.75), 56],
   [T(117), 'c', IN(-2.25, 0.36, -1.46), 46], [T(119), 'c', IN(-2.26, 0.62, -1.45), 42], [T(121), SHC, IN(-2.24, 0.5, -1.47), 54],
   // Frettchen
-  [T(125), 'fh', [-0.95, 0.42, -0.2], 44], [T(127), 'fh', [-1.72, 0.3, -1.78], 44], [T(129), 'cc', IN(-2.25, 1.0, -1.6), 50],
-  [T(131), 'fh', [-1.62, 0.38, -1.0], 44], [T(132), 'c', IN(-2.25, 0.86, -1.06), 60], [T(134), 'cc', IN(-2.3, 1.24, -1.3), 48],
+  [T(125), 'fh', [-0.95, 0.42, -0.2], 44], [T(127), 'fh', [-1.72, 0.3, -1.78], 44], [T(129), 'cc', IN(-2.22, 1.2, -1.12), 54],
+  [T(131), 'fh', [-1.62, 0.38, -1.0], 44], [T(134), 'cc', IN(-2.22, 1.28, -1.42), 44],
   // Baumhaus
-  [T(137), TRC, IN(-2.24, 1.6, -1.62), 54], [T(141), TRC, IN(-2.25, 1.66, -1.84), 56], [T(143), TRC, IN(-2.85, 1.66, -1.6), 56], [T(145), TRC, IN(-2.25, 1.64, -1.62), 54],
+  [T(137), TRC, IN(-2.24, 1.6, -1.62), 54], [T(141), TRC, IN(-2.25, 1.66, -1.84), 56], [T(143), TRC, IN(-2.85, 1.66, -1.6), 56], [T(145), [-2.5, 1.52, -1.36], IN(-2.2, 1.66, -1.8), 56],
   [T(147), 'cc', IN(-2.27, 1.52, -1.8), 42], [T(149), 'cc', IN(-2.82, 1.62, -1.75), 46],
 ];
 export const SHOTS = [];

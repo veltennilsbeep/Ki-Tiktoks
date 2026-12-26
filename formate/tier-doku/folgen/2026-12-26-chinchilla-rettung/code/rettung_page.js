@@ -289,7 +289,7 @@ function applyIntro(tc) {
   const push = smooth(U(tc, 0, burst));
   let cp = [S0.x + lerp(0.25, 0.08, push), lerp(0.95, 0.62, push), S0.z + lerp(1.85, 0.95, push)], ct = [S0.x, lerp(0.2, 0.17, push), S0.z];
   if (tc >= burst) { const b = smooth(U(tc, burst, burst + 0.5)); cp = [S0.x + lerp(0.08, 0.0, b), lerp(0.62, 0.58, b), S0.z + lerp(0.95, 0.82, b)]; ct = [S0.x, lerp(0.17, 0.3, b), S0.z]; }
-  if (tc >= C.LIFT[0]) { const b = smooth(U(tc, C.LIFT[0], C.MAIN)); cp = [lerp(cp[0], S0.x + 0.14, b), lerp(cp[1], 0.27, b), lerp(cp[2], S0.z + 0.52, b)]; ct = [lerp(ct[0], S0.x, b), lerp(ct[1], 0.075, b), lerp(ct[2], S0.z, b)]; }
+  if (tc >= C.LIFT[0]) { const b = smooth(U(tc, C.LIFT[0], C.MAIN)); cp = [lerp(cp[0], S0.x + 0.2, b), lerp(cp[1], 0.34, b), lerp(cp[2], S0.z + 0.78, b)]; ct = [lerp(ct[0], S0.x, b), lerp(ct[1], 0.12, b), lerp(ct[2], S0.z, b)]; }
   const cs = sh * 0.004 + (tc >= burst && tc < burst + 0.25 ? (1 - (tc - burst) / 0.25) * 0.02 : 0);
   return { pos: [cp[0] + Math.sin(tc * 53) * cs, cp[1] + Math.sin(tc * 41) * cs, cp[2]], target: ct, fov: 40, dist: 1.0, dusk: 1 - sw };
 }
@@ -535,7 +535,7 @@ function applyChinTurm(g, tf) {
   D.door.visible = g.door > 0.02; D.door.rotation.y = (1 - smooth(g.door)) * 1.6; D.door.scale.setScalar(Math.max(0.001, Math.min(1, g.door * 3)));
   D.roof.visible = g.roof > 0.02; D.roof.position.y = CT.top + 0.005 + (1 - smooth(g.roof)) * 0.5;
   D.shelves.forEach((m, k) => { const u = g.shelves[k]; m.visible = u > 0.02; m.position.x = m.userData.x0 + (1 - easeOutBack(u)) * 0.7; });
-  D.gran.visible = g.gran > 0.02; D.gran.position.x = -2.62 + (1 - easeOutBack(g.gran)) * 0.6; D.gran.position.y = CT.fy + 0.003 + Math.sin(Math.min(1, g.gran) * PI) * 0.03;
+  D.gran.visible = g.gran > 0.02; D.gran.position.x = -2.62; D.gran.position.y = CT.fy + 0.003 + (1 - Math.min(1, g.gran * 1.15)) * 0.24; D.gran.scale.setScalar(Math.max(0.001, Math.min(1, g.gran * 3)));
   D.sandHouse.forEach((m, k) => { const u = g.sandHouse[k]; m.visible = u > 0.02;
     if (k === 0) m.scale.set(pop(u), 1, pop(u)); else if (k === 1) m.scale.set(1, Math.max(0.001, smooth(u)), 1); else m.position.y = m.userData.y0 + (1 - smooth(u)) * 0.25; });
   D.sand.visible = g.sand > 0.02 && g.sandHouse[0] > 0.5; D.sand.scale.y = Math.max(0.001, SANDH.sand * smooth(g.sand));

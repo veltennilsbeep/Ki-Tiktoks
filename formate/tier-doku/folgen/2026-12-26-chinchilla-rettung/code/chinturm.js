@@ -20,9 +20,9 @@ export const SHELVES = [
   { y: 1.42, z0: CT.z1 - 0.46, z1: CT.z1 - 0.03 },
 ];
 export const GRAN = { x: -2.62, z: -1.755, w: 0.32, d: 0.22, t: 0.03 };           // Granitplatte (unten, unter Brett 1)
-export const SANDH = { x: -2.68, z: -1.2, w: 0.42, d: 0.3, h: 0.3 };          // Glashaus mit Sandbad (unten, unter Brett 2)
+export const SANDH = { x: -2.68, z: -1.2, w: 0.42, d: 0.3, h: 0.36 };          // Glashaus mit Sandbad (unten, unter Brett 2)
 SANDH.y = CT.fy + 0.004; SANDH.sand = 0.05;
-export const TREE = { x: -2.62, z: -1.255, w: 0.4, d: 0.3, h: 0.22 };            // Baumhaus auf Brett 4
+export const TREE = { x: -2.62, z: -1.255, w: 0.4, d: 0.3, h: 0.27 };            // Baumhaus auf Brett 4
 TREE.y = SHELVES[3].y + 0.004;
 export const CT_FERTIG = { ghost: 0, base: 1, posts: [1, 1, 1, 1], back: 1, grids: [1, 1, 1], roof: 1, door: 1, shelves: [1, 1, 1, 1], gran: 1, sandHouse: [1, 1, 1], sand: 1, dustT: -1, tree: { floor: 1, walls: [1, 1, 1, 1], roof: 1 }, therm: 0 };
 export const inCT = p => p[0] > CT.x0 + 0.02 && p[0] < CT.x1 - 0.02 && p[2] > CT.z0 + 0.02 && p[2] < CT.z1 - 0.02 && p[1] > CT.base && p[1] < CT.top;
