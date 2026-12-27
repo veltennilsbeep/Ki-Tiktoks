@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-27",
- "stand": "09:10 – Produktion Tier-Doku",
- "zusammenfassung": "ron.films hat sich nach den Feiertagen gefangen: F13 Nägel 92k nach 21 h, F11/F12 wachsen kräftig nach, Abos 12.100 (+300). Heute 18:00 kommt der Abiball, morgen 18:00 das Finale – danach ist der Kanal leer, deine Staffel-3-Entscheidung fehlt. Tier-Doku: Hamster startet mit 8,9k wieder schwach, Chinchilla läuft heute 10:00, 18:00 und morgen sind leer – heute wird das Meerschweinchen für morgen 10:00 gebaut. Frutiger Professor und Tims Haus stehen den siebten Tag.",
+ "stand": "18:13 – Upload",
+ "zusammenfassung": "ron.films hat sich nach den Feiertagen gefangen: F13 Nägel 92k nach 21 h, F11/F12 wachsen kräftig nach, Abos 12.100 (+300). Heute 18:00 kommt der Abiball, morgen 18:00 das Finale – danach ist der Kanal leer, deine Staffel-3-Entscheidung fehlt. Tier-Doku: Hamster startet mit 8,9k wieder schwach, Chinchilla läuft heute 10:00, 18:00 und morgen sind leer – das Meerschweinchen ist fertig und für morgen 10:00 eingeplant, morgen 18:00 bleibt bei Tier-Doku leer. Frutiger Professor und Tims Haus stehen den siebten Tag.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -485,7 +485,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung",
    "titel": "Das gerettete Tier ist ein Meerschweinchen (Rettungs-Reihe Folge 9)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-28",
    "abfrage": "Igel vs. Wellensittich",
@@ -512,7 +512,9 @@
     "youtube_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
     "tiktok_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-27-tier-doku-meerschweinchen-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-28 10:00",
+   "metricool_post": 488485071
   }
  ]
 }

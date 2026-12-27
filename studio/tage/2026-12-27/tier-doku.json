@@ -6,7 +6,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung",
    "titel": "Das gerettete Tier ist ein Meerschweinchen (Rettungs-Reihe Folge 9)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-28",
    "abfrage": "Igel vs. Wellensittich",
@@ -33,7 +33,9 @@
     "youtube_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
     "tiktok_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-27-tier-doku-meerschweinchen-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-28 10:00",
+   "metricool_post": 488485071
   }
  ]
 }
