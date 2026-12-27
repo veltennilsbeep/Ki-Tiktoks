@@ -1,0 +1,16 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-27-tier-doku-meerschweinchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung",
+   "titel": "Das gerettete Tier ist ein Meerschweinchen (Rettungs-Reihe Folge 9)",
+   "slot": "10:00",
+   "status": "in_arbeit",
+   "stand": "code",
+   "fuer": "2026-12-28",
+   "abfrage": "Igel vs. Wellensittich",
+   "hinweis_lauf2": "Tierheim-Stand: offenes Meerschweinchen-Gehege in der Raummitte (code/msgehege.js, MG x 0…0,66, z 0,22…1,68, Wände 0,36 m, oben offen) rechts neben dem Kaninchen-Gehege, mit Etage hinten + Rampe, Gemüsebar an der rechten Wand, zwei Häuschen vorne. Zwei Meerschweinchen (code/meersch.js makeGuineaHQ 'tri' + 'gold'). Ab Folge 10 alles fertig: MG_FERTIG, Meerschweinchen z. B. in den Häuschen oder an der Gemüsebar. Kameras im Gehege: Paare entlang z filmen (Hochformat), nie von +x durch die Bar."
+  }
+ ]
+}
