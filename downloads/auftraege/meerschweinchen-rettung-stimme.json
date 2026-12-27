@@ -1,0 +1,12 @@
+{
+ "dateien": [
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/6mhT139jY9t11KjKIy4Q/y16aZivyRRC5DpW6hLpI/content.mp3?Expires=1798441200&KeyName=assets-cdn-key-1&Signature=Apd-15UFXdUQ8UOdCaPOx_HtRs0=",
+   "ziel": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung/audio/vo_a.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/COK3hJ6QdAHfllUfiEgc/psDXScRhOce6iPPJm6Ak/content.mp3?Expires=1798441200&KeyName=assets-cdn-key-1&Signature=y2Hoquc5tP-ID-iQmILaH1dLtdU=",
+   "ziel": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung/audio/vo_b.mp3"
+  }
+ ]
+}
