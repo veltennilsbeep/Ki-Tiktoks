@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-27",
- "stand": "06:15 – Analyse",
+ "stand": "09:10 – Produktion Tier-Doku",
  "zusammenfassung": "ron.films hat sich nach den Feiertagen gefangen: F13 Nägel 92k nach 21 h, F11/F12 wachsen kräftig nach, Abos 12.100 (+300). Heute 18:00 kommt der Abiball, morgen 18:00 das Finale – danach ist der Kanal leer, deine Staffel-3-Entscheidung fehlt. Tier-Doku: Hamster startet mit 8,9k wieder schwach, Chinchilla läuft heute 10:00, 18:00 und morgen sind leer – heute wird das Meerschweinchen für morgen 10:00 gebaut. Frutiger Professor und Tims Haus stehen den siebten Tag.",
  "kanaele": [
   {
@@ -478,6 +478,41 @@
    },
    "geplant_fuer": "2026-12-27 10:00",
    "metricool_post": 487029630
+  },
+  {
+   "id": "2026-12-27-tier-doku-meerschweinchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung",
+   "titel": "Das gerettete Tier ist ein Meerschweinchen (Rettungs-Reihe Folge 9)",
+   "slot": "10:00",
+   "status": "wartet",
+   "stand": "fertig",
+   "fuer": "2026-12-28",
+   "abfrage": "Igel vs. Wellensittich",
+   "hinweis_lauf2": "Tierheim-Stand: offenes Meerschweinchen-Gehege in der Raummitte (code/msgehege.js, MG x 0…0,66, z 0,22…1,68, Wände 0,36 m, oben offen) rechts neben dem Kaninchen-Gehege, mit Etage hinten + Rampe, Gemüsebar an der rechten Wand, zwei Häuschen vorne. Zwei Meerschweinchen (code/meersch.js makeGuineaHQ 'tri' + 'gold'). Ab Folge 10 alles fertig: MG_FERTIG, Meerschweinchen z. B. in den Häuschen oder an der Gemüsebar. Kameras im Gehege: Paare entlang z filmen (Hochformat), nie von +x durch die Bar.",
+   "dauer": "47,4 s",
+   "skript": "skripte/2026-12-27-tier-doku-meerschweinchen-rettung.md",
+   "was_neu": [
+    "Rettungs-Reihe Folge 9: zum ersten Mal ZWEI Tiere – das Meerschweinchen sitzt allein und traurig da, ein zweites (goldenes) kommt dazu, Nasenstupser, Herzen und „QUIEK!“",
+    "Neues HQ-Meerschweinchen-Modell (dreifarbig mit Blesse + gold): Blütenblatt-Ohren, Knopfaugen, Schnurrhaare, kann fressen, quieken, erstarren und Popcorn-Sprünge",
+    "Mitbewohner-Story mit dem Kaninchen: es steht auf der Kühlplatte auf und tritt mit den Hinterbeinen → eigenes offenes Gehege mit Abstand (Boden, Wände, Etage mit Rampe, Trinkflasche)",
+    "Gemüsebar: Paprika, Gurke und Kräuter ploppen als „Bestellung“ in der Luft auf und fallen aufs neue Brett unter Heuraufe + rotem Dach; beide fressen Paprika",
+    "Kornnatter hebt den Kopf → zwei Häuschen mit Heu, beide schauen aus dem Eingang; Ende mit Popcornen vor Freude, Telefon Igel vs. Wellensittich"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras zu nah an den Meerschweinchen, Heuraufe stand als flache Heu-Platte quer im Gehege, Rampe zeigte nach unten in den Boden, Bar-Dach zu groß, Kameras durch Bar und Häuschen → behoben",
+    "Durchgang 2: Rückenansichten der Tiere (Kaninchen-, Warte- und Popcorn-Szene) durch Frontkameras ersetzt, Paare im Hochformat hintereinander statt nebeneinander gefilmt, Eingangsöffnung der Häuschen größer (Kopf schaut sauber raus), Heu in den Häuschen sichtbar, B lief die Rampe zu schnell → langsamer",
+    "Durchgang 3 (gezielt + Popcorn mit 4 Bildern/s): Popcorn-Sprünge jetzt gut sichtbar, Heu nicht mehr vor den Raufen-Stäben, Kartonrest am Intro-Ende weg; 0 Kamerasprünge, 0 Tier-Sprünge im Schnitt",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1423 Bilder, 0 schwarz; Export veryslow CRF 12 (74 MB); fertiges Video nochmal im Kontaktblatt geprüft",
+    "Musik 15,4 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-27-tier-doku-meerschweinchen-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Meerschweinchen 🐹 Allein wird es einsam, also kommt ein zweites dazu. Weil das Kaninchen beim Spielen tritt, bekommen die beiden ein eigenes Gehege mit Etage, eine Gemüsebar mit Paprika (Vitamin C!) und zwei Häuschen als Versteck vor der Kornnatter. Und dann: Popcornen vor Freude! Wen rettest du als Nächstes: Igel oder Wellensittich? Schreib es in die Kommentare! #tierarchitekt #meerschweinchen #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
+    "tiktok_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-27-tier-doku-meerschweinchen-rettung.mp4"
+   }
   }
  ]
 }
