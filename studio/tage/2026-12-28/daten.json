@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-28",
- "stand": "11:40 – Tier-Doku Lauf 1",
- "zusammenfassung": "ron.films ist auf dem Höhepunkt: F15 Parfum 196k nach 21 h, F16 Abiball 116k nach 13 h – stärkster Doppeltag seit Kleid/Monobraue, Abos 12.200. Heute 18:00 kommt das Finale, ab morgen ist der Kanal leer – deine Staffel-3-Entscheidung ist jetzt dringend. Tier-Doku: Chinchilla nur 9,1k, dritter Start unter 10k – heute Test mit Notfall-Hook (Igel für morgen 10:00). Frutiger Professor und Tims Haus stehen den achten Tag.",
+ "stand": "18:14 – Upload",
+ "zusammenfassung": "Upload-Lauf 28.12.: Tier-Doku #10 Igel für 29.12. 10:00 eingeplant (TikTok + YouTube). Kein 18-Uhr-Video für morgen. 14 Tage: Staffel 2 mit F17 heute beendet, wartet auf Nils (Staffel 3?).",
  "kanaele": [
   {
    "name": "ron.films",
@@ -433,7 +433,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-28-igel-rettung",
    "titel": "Das gerettete Tier ist ein Igel (Rettungs-Reihe Folge 10)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-29",
    "abfrage": "Ratte vs. Leopardgecko",
@@ -461,7 +461,8 @@
     "youtube_titel": "Das gerettete Tier ist ein Igel 🦔",
     "tiktok_titel": "Das gerettete Tier ist ein Igel 🦔",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-28-tier-doku-igel-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-29 10:00 (TikTok + YouTube, Metricool 490419474)"
   }
  ]
 }

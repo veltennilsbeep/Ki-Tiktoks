@@ -6,7 +6,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-28-igel-rettung",
    "titel": "Das gerettete Tier ist ein Igel (Rettungs-Reihe Folge 10)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-29",
    "abfrage": "Ratte vs. Leopardgecko",
@@ -34,7 +34,8 @@
     "youtube_titel": "Das gerettete Tier ist ein Igel 🦔",
     "tiktok_titel": "Das gerettete Tier ist ein Igel 🦔",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-28-tier-doku-igel-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-29 10:00 (TikTok + YouTube, Metricool 490419474)"
   }
  ]
 }
