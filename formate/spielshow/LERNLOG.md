@@ -15,6 +15,7 @@
 | 27.12. | Gondel T1 / T2 | TikTok / YouTube | 1.051 / 800 · YouTube 7.755 / 3.049 | Ø 31 / 27 s | – | unverändert, nichts eingeplant (Stand 27.12.) |
 | 20.12. | Gondel T1 / T2 | YouTube | **6.161** / 2.096 | Ø 31 / 26 s | – | **erste YouTube-Werte** (Stand 23.12.); Notfall-Teil-1 zum Vergleich: Hallenbad 207k, Skilehrer 66,6k |
 | 23.12. | (Metricool) | TikTok + YouTube | **nichts eingeplant** (23.–25.12.) | – | – | dritter leerer Tag; Abos 2.210 (stagniert) |
+| 28.12. | Gondel T1 / T2 | TikTok / YouTube | 1.058 / 802 · YouTube 8.236 / 3.184 | Ø 31 / 26 s | – | Stand 28.12.; Abos 2.220 → 2.210, achter leerer Tag, bis 05.01. nichts eingeplant |
 
 - 23.12. (Analyse): **Erstes echtes Signal: Gondel T1 nur 6,2k auf YouTube (Ø 31 s), T2 2,1k** – ein Bruchteil der Notfall-Alarm-Teil-1-Starts (Skilehrer 66,6k, Hallenbad 207k). Die Haltezeit ist fast gleich (Ø 31 vs. 32–33 s), also liegt es am Einstieg/Thema, nicht am Erzählen. Ehrlich: Spielshow ist bisher schwächer als Notfall-Alarm. Kanal seit 21.12. leer, Teil 3 liegt fertig.
 

@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "ron.films ist auf dem Höhepunkt: F15 Parfum 196k nach 21 h, F16 Abiball 116k nach 13 h – stärkster Doppeltag seit Kleid/Monobraue, Abos 12.200. Heute 18:00 kommt das Finale, ab morgen ist der Kanal leer – deine Staffel-3-Entscheidung ist jetzt dringend. Tier-Doku: Chinchilla nur 9,1k, dritter Start unter 10k – heute Test mit Notfall-Hook (Igel für morgen 10:00). Frutiger Professor und Tims Haus stehen den achten Tag.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage bis zum Abiball (Lena)",
+   "ampel": "gruen",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F15 Parfum 196.053 (21 h) · F16 Abiball 115.652 (13 h) · F13 136.929 · F14 79.186 · F8 Kleid 308.135",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F15 336 / F16 286 Komm., 356 / 278 Shares"
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 7 230.790 · Tag 8 194.909 · Tag 12 48.951 · lange Version 28.179 · Abos 12.200",
+     "wiedergabe": "Ø 26–33 s (lang Ø 284 s)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Finale-Wochenende zündet – Story-Höhepunkte schlagen Kleinkram deutlich. Der Kanal ist so stark wie seit F8 nicht mehr und ab morgen leer.",
+   "aenderung": "Finale heute 18:00. Ab 29.12. nichts geplant – Staffel 3 (neue Figur, gleiche Bauart, große Verwandlungen) jetzt entscheiden, sonst verpufft der Schwung."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku (Rettungs-Reihe)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Chinchilla 9.097 (21 h) · Hamster 9.871 · Schildkröte 8.530 · Degu 24.601 · Kornnatter 49.671",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "157 / 187 / 108 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Schildkröte 1.622 · Degu 3.145 · Kanarienvogel 3.941 · Abos 1.150",
+     "wiedergabe": "Ø 21–25 s (≈ 40 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Dritter Start unter 10k – auch das Lieblingstier zieht nicht. Bindung da, Reichweite gedeckelt. Nach deiner Regel wäre ein Umbau fällig.",
+   "aenderung": "Heute Igel (29.12. 10:00) mit Notfall-Hook statt „Ihr habt kommentiert“, Lauf 2 Wellensittich (29.12. 18:00). Größeren Umbau mit dir besprechen."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T6 Fassade 31.002 · T7 Dach 17.583",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T7 40 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T6 28.214 · T7 5.766 · Abos 190",
+     "wiedergabe": "Ø 32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Achter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Gondel T1 1.058 · T2 802",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "13 / 2 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Gondel T1 8.236 · T2 3.184 · Hallenbad T1 213.135 · Abos 2.210",
+     "wiedergabe": "Ø 31 / 26 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Seit 21.12. leer, Abos erstmals rückläufig. Es fehlt nur deine Freigabe.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie. Silvester-Idee verfällt nach morgen."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "–",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ]
+}
