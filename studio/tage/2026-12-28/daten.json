@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-28",
- "stand": "06:05 – Analyse",
+ "stand": "11:40 – Tier-Doku Lauf 1",
  "zusammenfassung": "ron.films ist auf dem Höhepunkt: F15 Parfum 196k nach 21 h, F16 Abiball 116k nach 13 h – stärkster Doppeltag seit Kleid/Monobraue, Abos 12.200. Heute 18:00 kommt das Finale, ab morgen ist der Kanal leer – deine Staffel-3-Entscheidung ist jetzt dringend. Tier-Doku: Chinchilla nur 9,1k, dritter Start unter 10k – heute Test mit Notfall-Hook (Igel für morgen 10:00). Frutiger Professor und Tims Haus stehen den achten Tag.",
  "kanaele": [
   {
@@ -426,6 +426,42 @@
    },
    "geplant_fuer": "2026-12-28 10:00",
    "metricool_post": 488485071
+  },
+  {
+   "id": "2026-12-28-tier-doku-igel-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-28-igel-rettung",
+   "titel": "Das gerettete Tier ist ein Igel (Rettungs-Reihe Folge 10)",
+   "slot": "10:00",
+   "status": "wartet",
+   "stand": "fertig",
+   "fuer": "2026-12-29",
+   "abfrage": "Ratte vs. Leopardgecko",
+   "hinweis_lauf2": "Tierheim-Stand: Igel-Gehege im Mittelgang (code/igelgehege.js, IG x −1,6…0,52, z −0,64…0,12, glatte weiße Wände 0,4 m, Holztür mit Riegel innen+außen), Wühlkiste mit Laub, Igelhaus mit Gang, Futterstelle + Küchenwaage. Igel code/igel.js (makeIgelHQ, IGS 0,85, fat 1). Ab Folge 11 alles fertig: IG_FERTIG, Igel schläft im Igelhaus oder schaut aus dem Gang. Intro-Landepunkt S0 liegt jetzt im Igel-Gehege → für Folge 11 neu wählen. Telefon Folge 11 = dasselbe Paar Ratte vs. Leopardgecko (code/outro_tiere4.js). Details RETTUNGS-REIHE.md Folge 10.",
+   "dauer": "55,0 s",
+   "skript": "skripte/2026-12-28-tier-doku-igel-rettung.md",
+   "was_neu": [
+    "Rettungs-Reihe Folge 10: Fundigel mit echtem Bogen – zu leicht (300 g) → wird jeden Morgen gewogen, Katzenfutter + Rührei, Milch bekommt ein rotes X → drei Wochen später 600 g, sichtbar runder, Winterschlaf im Laubnest",
+    "Neues Igel-Modell: kann sich zur Stachelkugel einrollen, zunehmen, wühlen, fressen, schlafen; Küchenwaage mit echter Anzeige, die mitzählt",
+    "Mitbewohner-Story: Frettchen läuft frei zur Futterschale, Igel rollt sich ein → eigenes Igel-Gehege mit glatten Wänden und Holztür mit Riegel",
+    "Erster Nacht-Abschnitt seit dem Kanarienvogel: Igel läuft nachts weit → Wühlkiste, Laub rieselt hinein, Mehlwürmer (Schnitt zur Bartagame)",
+    "Kanarienvogel singt morgens laut (Noten + Vogelgesang) → Igelhaus mit dicken Wänden und Gang als Eingang; Dach hebt sich zum Reinschauen, Igel schaut am Ende aus dem Gang",
+    "Telefon neu: Ratte oder Leopardgecko?"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras standen im Kaninchen-/Meerschweinchen-Gehege (Gitter/Bretter im Vordergrund), Nacht kaum erkennbar, Wühlkiste zu nah am Gang, Gecko im Telefon zu klein → alles behoben",
+    "Durchgang 2 + 3 (Einstellungsmitten + gezielte Stellen): Waage/Igel-Framing, Milch-X, Tür, Schlaf- und Gang-Einstellung, 3-Wochen-Einstellung nachgesetzt; 0 Kamerasprünge im Schnitt",
+    "Prüfung des fertigen Renders: Türöffnung war nicht ausgeschnitten (Tür steckte in der Wand) → Vorderwand neu gebaut, Riegel auch innen, Tür von innen gefilmt; Hausdach klappte durchs Bild → Dach nur noch an Schnitten auf/zu, Schluss-Einstellung auf den schlafenden Igel; Frettchen lief direkt unter der Kamera → Kamera weiter weg; 2 Bau-Einstellungen zu nah → weiter weg. Betroffene 830 Bilder neu gerendert",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1650 Bilder, 0 schwarz, 0 fehlend; Export veryslow CRF 12 (79,8 MB), bt709",
+    "Musik 14,5 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-28-tier-doku-igel-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Igel 🦔 Er wiegt nur 300 Gramm, viel zu wenig für den Winter. Also: jeden Morgen auf die Waage, Katzenfutter und Rührei (keine Milch!). Weil das Frettchen mitfressen will, bekommt er ein eigenes Gehege, eine Wühlkiste voller Laub und ein Igelhaus mit Gang. Nach drei Wochen: 600 Gramm! Wen rettest du als Nächstes: Ratte oder Leopardgecko? Schreib es in die Kommentare! #tierarchitekt #igel #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Igel 🦔",
+    "tiktok_titel": "Das gerettete Tier ist ein Igel 🦔",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-28-tier-doku-igel-rettung.mp4"
+   }
   }
  ]
 }
