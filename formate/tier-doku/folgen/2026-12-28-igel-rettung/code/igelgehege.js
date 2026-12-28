@@ -41,11 +41,12 @@ export function buildIgGehege(R, O) {
   add(M.floor, boxB(w - 0.05, 0.008, d - 0.05), mat('#ffffff', { map: beddingTex() }), [0, fy - yb - 0.008, 0], 0, 1, { group: 'igBed', cast: false });
   // Wände: glatte weiße Platten mit Holzleiste oben (Leiste 5 mm über der Platte, an den Ecken versetzt)
   const mkWall = (len, along, px, pz, holes = null, k = 0) => { const g = group(R, [px, fy - 0.004, pz]);
-    let geo; if (holes) { const s = new THREE.Shape(); s.moveTo(-len / 2, 0); s.lineTo(len / 2, 0); s.lineTo(len / 2, wh); s.lineTo(-len / 2, wh); s.closePath();
-      for (const [a, b] of holes) { const hp = new THREE.Path(); hp.moveTo(a, -0.001); hp.lineTo(b, -0.001); hp.lineTo(b, wh - 0.06); hp.lineTo(a, wh - 0.06); hp.closePath(); s.holes.push(hp); }
-      geo = new THREE.ExtrudeGeometry(s, { depth: t, bevelEnabled: false }); geo.translate(0, 0, -t / 2); if (along === 'z') geo.rotateY(PI / 2); }
-    else geo = along === 'x' ? boxB(len, wh, t) : boxB(t, wh, len);
-    add(g, geo, wallM, [0, 0, 0], 0, 1, { group: 'igWall' + k });
+    if (holes) { // Wand mit echter Türöffnung: links, rechts, Sturz (nur entlang x)
+      const [a, b] = holes[0], L = a + len / 2, Rr = len / 2 - b;
+      add(g, boxB(L, wh, t), wallM, [-len / 2 + L / 2, 0, 0], 0, 1, { group: 'igWall' + k });
+      add(g, boxB(Rr, wh, t), wallM, [len / 2 - Rr / 2, 0, 0], 0, 1, { group: 'igWall' + k });
+      add(g, boxB(b - a + 0.002, 0.06, t), wallM, [(a + b) / 2, wh - 0.06, 0], 0, 1, { group: 'igWall' + k }); }
+    else add(g, along === 'x' ? boxB(len, wh, t) : boxB(t, wh, len), wallM, [0, 0, 0], 0, 1, { group: 'igWall' + k });
     add(g, along === 'x' ? boxB(len + 0.012, 0.022, t + 0.014) : boxB(t + 0.014, 0.022, len + 0.012), rail, [0, wh - 0.017 + (k % 2 ? 0.006 : 0.011), 0], 0, 1, { group: 'igRail' + k });
     return g; };
   M.walls = [mkWall(w, 'x', cx, z0 + t / 2, null, 0), mkWall(d - 2 * t, 'z', x1 - t / 2, cz, null, 1),
