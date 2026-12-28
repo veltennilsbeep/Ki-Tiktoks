@@ -60,6 +60,11 @@ export function buildIgGehege(R, O) {
   add(M.latch, boxB(0.03, 0.04, 0.008), mat('#7d858f'), [0.025, -0.02, 0], 0, 1, { group: 'igLatchB' });
   M.bolt = add(M.latch, new THREE.CylinderGeometry(0.0055, 0.0055, 0.06, 10).rotateZ(PI / 2), mat('#c9ced6'), [0.0, 0, 0.008], 0, 1, { group: 'igBolt' });
   add(M.latch, new THREE.CylinderGeometry(0.004, 0.004, 0.022, 8), mat('#c9ced6'), [0.012, 0.011, 0.008], 0, 1, { group: 'igBolt' });
+  // Riegel auch innen (gleiche Höhe, durch die Tür), damit man ihn von innen sieht
+  M.latchIn = group(R, [IDOOR.x1 - 0.004, fy + 0.27, z1 - t - 0.003], [0, PI, 0]);
+  add(M.latchIn, boxB(0.03, 0.04, 0.008), mat('#7d858f'), [-0.025, -0.02, 0], 0, 1, { group: 'igLatchB2' });
+  M.boltIn = add(M.latchIn, new THREE.CylinderGeometry(0.0055, 0.0055, 0.06, 10).rotateZ(PI / 2), mat('#c9ced6'), [0.0, 0, 0.008], 0, 1, { group: 'igBolt2' });
+  add(M.latchIn, new THREE.CylinderGeometry(0.004, 0.004, 0.022, 8), mat('#c9ced6'), [-0.012, 0.011, 0.008], 0, 1, { group: 'igBolt2' });
   // ---------- Wühlkiste ----------
   const W = M.wk = {}, wkx = (WK.x0 + WK.x1) / 2, wkz = (WK.z0 + WK.z1) / 2, ww = WK.x1 - WK.x0, wd = WK.z1 - WK.z0;
   W.base = group(R, [wkx, fy + 0.002, wkz]); add(W.base, boxB(ww, 0.014, wd), woodM, [0, 0, 0], 0, 1, { group: 'wkBase' });
@@ -138,6 +143,7 @@ export function applyIgGehege(O, g, pr = {}) {
   M.walls.forEach((m, k) => sy(m, g.walls[k]));
   M.door.visible = g.door > 0.02; M.door.rotation.y = (1 - smooth(g.door)) * 1.5; M.door.scale.y = Math.max(0.001, Math.min(1, g.door * 3));
   popS(M.latch, g.latch); M.bolt.position.x = g.latch > 0.9 ? -0.012 * smooth(clamp01((g.latch - 0.9) * 10)) : 0;
+  popS(M.latchIn, g.latch); M.boltIn.position.x = g.latch > 0.9 ? 0.012 * smooth(clamp01((g.latch - 0.9) * 10)) : 0;
   const W = M.wk; W.base.visible = g.wk.base > 0.02; W.base.scale.set(pop(g.wk.base), 1, pop(g.wk.base)); W.walls.forEach((m, k) => sy(m, g.wk.walls[k]));
   W.leaves.visible = g.wk.leaves > 0.02; W.leaves.scale.y = Math.max(0.001, smooth(g.wk.leaves));
   const lt = pr.leafT ?? -1;
