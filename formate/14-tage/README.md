@@ -51,3 +51,9 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - Eingeplant: F1 10.12. 10:00, F2 10.12. 18:00, F3 11.12. 10:00 (Metricool 461410505, 461410638, 461495236).
 - Danach jeden Tag 2 Folgen, fortlaufend: **F4 11.12. 18:00, F5 12.12. 10:00, F6 12.12. 18:00, …, F15 17.12. 10:00.** Gewinner-Folgen (gerade Nummer) laufen um 18:00, Verlierer-Folgen (ungerade) am nächsten Tag um 10:00.
 - **Jeden Morgen produzieren zwei Läufe** (siehe `PRODUKTION.md`): Lauf A macht die Gewinner-Folge für **heute 18:00** (Abstimmung kurz vorher auswerten), Lauf B die Verlierer-Folge desselben Paars für **morgen 10:00**. Beide planen ihr Video selbst über Metricool ein (der 18-Uhr-Upload-Lauf fasst 14 Tage nicht an).
+
+## Neue Staffeln: spezifische Probleme aus der Lebenssituation (Nils, 29.12. – gilt für jede neue Staffel)
+- Nicht mehr immer dieselben Standard-Probleme (stinkt, Pickel, fett). Jede Figur bekommt eine **konkrete Lebenssituation**, aus der ihre Probleme folgen – und die Probleme werden **in die Handlung eingebaut** (wie/womit sie gelöst werden, wohin die Figur geht).
+- Nur Probleme, die zur Figur passen (Beispiel Nils: Waldmensch hat langen Bart, lange Körperhaare, alte dreckige Kleidung – aber **keine** Pickel).
+- Beispiel von Nils: Mann lebt abgeschottet in einer Hütte im Wald, hat keine Hygieneartikel und baut alles selbst aus der Natur (Zahnbürste aus Ästen/Blättern …), lernt die normale Menschenwelt kennen (erstes Mal in der Mall, braucht Geld, verkauft dafür etwas).
+- Staffel 3 noch nicht entschieden (Ideen im Chat 29.12.); vor dem Bau Figur + Staffelplan mit Nils abstimmen.
