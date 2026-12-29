@@ -293,7 +293,7 @@ function applyIntro(tc) {
   IN.conf.forEach((m, k) => { const u = tc - burst - m.userData.d; m.visible = u > 0 && tc < C.SW[1]; if (!m.visible) return; const [vx, vy, vz] = m.userData.v, [ox, oy, oz] = m.userData.o; const drag = 1 - Math.exp(-u * 2.2);
     m.position.set(ox + vx * drag / 2.2, 0.27 + oy + vy * drag / 2.2 - 0.55 * u * u, -0.35 + oz + vz * drag / 2.2); const [a1, a2, a3] = m.userData.s; m.rotation.set(a1 * u + k, a2 * u, a3 * u); });
   IN.spark.forEach((m, k) => { const u = tc - burst - 0.2 - k * 0.05; m.visible = u > 0 && tc < C.SW[0]; if (!m.visible) return; const ph = (u * 1.3) % 1, a2 = k * 2.4; m.position.set(Math.cos(a2) * (0.22 + 0.05 * (k % 3)), 0.35 + Math.sin(a2) * 0.18, -0.25); m.scale.setScalar(Math.sin(ph * PI) * 1.2 + 0.001); m.rotation.y = u * 3; });
-  IN.dust.forEach((m, k) => { const u = (tc - C.DROP[1]) / 0.5; m.visible = u > 0 && u < 1; if (!m.visible) return; const a2 = m.userData.a; m.position.set(S0.x + Math.cos(a2) * (0.05 + u * 0.1), 0.012 + u * 0.02, S0.z + Math.sin(a2) * (0.04 + u * 0.08)); m.scale.setScalar(0.012 + u * 0.01); m.material.opacity = 0.6 * (1 - u); });
+  IN.dust.forEach((m, k) => { const u = (tc - C.DROP[1]) / 0.5; m.visible = u > 0 && u < 1; if (!m.visible) return; const a2 = m.userData.a; m.position.set(S0.x + Math.cos(a2) * (0.03 + u * 0.06), 0.008 + u * 0.012, S0.z + Math.sin(a2) * (0.025 + u * 0.05)); m.scale.setScalar(0.006 + u * 0.006); m.material.opacity = 0.6 * (1 - u); });
   // Kulissen-Wechsel (Swoosh nach links)
   const sw = smooth(U(tc, C.SW[0], C.SW[1]));
   { const p0 = RO(0, 0.35); IS.position.set(p0[0] - sw * SHIFT * RIGHT[0], 0, p0[1] - sw * SHIFT * RIGHT[1]); } IS.visible = sw < 0.999;
