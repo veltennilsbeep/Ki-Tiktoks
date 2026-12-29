@@ -1,0 +1,32 @@
+{
+ "zusammenfassung": "ron.films: Das Finale F17 ist mit 147k nach 13 h der stärkste Start der ganzen Staffel (Like-Rate 9,3 %), F15/F16 jetzt 269k/257k – und ab heute ist der Kanal leer. Staffel 3 braucht nur dein Okay. Tier-Doku: Meerschweinchen nur 377 Views nach 21 h – sieht nach Drosselung durch TikTok aus, bitte in der App nachschauen. Heute 10:00 kommt der Igel, 18:00 ist leer. Frutiger Professor und Tims Haus stehen den neunten Tag.",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage bis zum Abiball (Lena)", "ampel": "gruen",
+   "plattformen": [
+    {"p": "TikTok", "views": "F17 Finale 146.638 (13 h) · F15 Parfum 269.471 · F16 Abiball 256.923 · F13 142.242 · F8 Kleid 311.488", "wiedergabe": "nicht verfügbar", "quote": "F17 13.591 Likes (9,3 %), 232 Shares · F16 603 Komm."},
+    {"p": "YouTube", "views": "Tag 7 230.790 · Tag 8 194.909 · Tag 12 48.951 · Videos ab 26.12. noch nicht da · Abos 12.200", "wiedergabe": "Ø 26–33 s (lang Ø 284 s)", "quote": "–"}],
+   "urteil": "Staffel endet auf dem Höhepunkt – Finale bester Start überhaupt. Ab heute nichts mehr geplant, jeder leere Tag kostet Schwung.",
+   "aenderung": "Staffel 3 jetzt entscheiden (neue Figur, gleiche Bauart, Haustier-Gag, große Verwandlungen). Mit deinem Okay baut Lauf A am nächsten Morgen F1."},
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Meerschweinchen 377 (21 h) · Chinchilla 9.438 · Hamster 10.024 · Schildkröte 8.584 · Degu 24.714", "wiedergabe": "nicht verfügbar", "quote": "Meerschw. 28 Likes, 11 Komm., 0 Shares"},
+    {"p": "YouTube", "views": "Schildkröte 1.622 · Degu 3.145 · Kanarienvogel 3.941 (nur bis 25.12.) · Abos 1.170", "wiedergabe": "Ø 21–25 s (≈ 40 %)", "quote": "–"}],
+   "urteil": "377 nach 21 h ist ein Ausreißer nach unten – vermutlich hält TikTok das Video zurück. Ohnehin seit dem Degu bei ~10k gedeckelt.",
+   "aenderung": "Bitte Meerschweinchen in der TikTok-App prüfen. Ab Folge 11 Caption mit Notfall-Satz statt „Ihr habt kommentiert“. Heute beide Läufe: Wellensittich (30.12. 10:00) + Ratte (30.12. 18:00). Notfall-Hook auch im Voice-over nur mit deinem Okay."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T6 Fassade 31.125 · T7 Dach 17.735", "wiedergabe": "nicht verfügbar", "quote": "T7 40 Komm."},
+    {"p": "YouTube", "views": "T6 28.244 · T7 5.771 · Abos 190", "wiedergabe": "Ø 32 s", "quote": "–"}],
+   "urteil": "Neunter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.058 · T2 802", "wiedergabe": "nicht verfügbar", "quote": "13 / 2 Komm."},
+    {"p": "YouTube", "views": "Gondel T1 8.236 · T2 3.184 · Hallenbad T1 213.135 · Abos 2.210", "wiedergabe": "Ø 31 / 26 s", "quote": "–"}],
+   "urteil": "Seit 21.12. leer. Es fehlt nur deine Freigabe.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie. Silvester nur noch, wenn du heute früh freigibst."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [{"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"}, {"p": "YouTube", "views": "–", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}

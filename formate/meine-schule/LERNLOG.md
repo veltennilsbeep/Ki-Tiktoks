@@ -87,6 +87,7 @@ Wird von der täglichen Analyse (studio/ABLAUF.md, Abschnitt A) fortgeschrieben.
 - 26.12. (Analyse): Sechster leerer Tag, Zahlen eingefroren. Nichts zu tun ohne Nils (T8 nur aus dem Chat).
 - 27.12. (Analyse): Siebter leerer Tag, Zahlen eingefroren. T8 weiter nur aus dem Chat.
 - 28.12. (Analyse): Achter leerer Tag, Zahlen eingefroren (T6 31,0k / T7 17,6k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
+- 29.12. (Analyse): Neunter leerer Tag, Zahlen eingefroren (T6 31,1k / T7 17,7k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
 - 23.12. (Analyse): Tims Haus ist weiter gut, wenn etwas kommt – T6 Fassade holt jetzt auch auf YouTube 25,4k (Ø 32 s). Aber seit 20.12. keine Folge, T7 steht bei 16k, Abos stagnieren (188). T8 RASEN/HAUSTÜR fehlt den dritten Tag.
 - 22.12. (Analyse): Tims Haus steht still, weil nichts kommt: T7 Dach wächst kaum noch (15,3k), seit 20.12. keine neue Folge. YouTube-Abos trotzdem +73 (187). Die Serie lebt vom Takt – je länger T8 fehlt, desto mehr verpufft die Abstimmung.
 - 21.12. (Analyse): **Tims Haus hält das Niveau:** T6 Fassade 28,9k nach ~36 h (Verdreifachung über Nacht), T7 Dach 13,1k nach ~18 h (T5: 16,8k). Die Serie liegt stabil bei 20–30k pro Folge, T2 bei 125k. Aber ab heute ist nichts eingeplant – jeder leere Tag kostet, wie bei 14 Tage nach dem 17.12. Nächste Folge (RASEN/HAUSTÜR) braucht den Chat.
