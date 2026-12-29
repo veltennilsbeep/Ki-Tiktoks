@@ -33,3 +33,8 @@ Kanal ron.films, Metricool-Brand 8268711, TikTok + YouTube. **Jeden Tag 2 Folgen
 - `createScheduledPost` Brand 8268711, Europe/Berlin, D+1 10:00 bzw. 18:00, tiktok + youtube. tiktokData {title "14 Tage bis zum Abiball – Tag n", isAigc true}, youtubeData {title "14 Tage bis zum Abiball – Tag n #shorts", type short, madeForKids false}. Text: 1–2 Sätze zur Folge + „<A> oder <B>? Kommentiert ein Wort!“ + #14tagebiszumabiball #glowup #abiball #fyp.
 - folgen.json (status `eingeplant`, slot, metricool_id, dauer, musikabstand), `studio/tage/<D>/14-tage.json` (Video an `videos` anhängen, `geplant_fuer`), LERNLOG kurz, Code committen (kein MP4/WAV/PNG), Dashboard laut ABLAUF D, Datei an Nils (SendUserFile) + kurze Nachricht: welche Folge, wann sie läuft, wie die Abstimmung gewählt wurde.
 - Der Upload-Lauf (C) plant für 14 Tage nichts ein.
+
+## Staffel 3 „Michael, der Waldmann“ (in Vorbereitung, Nils 29.12.)
+- Ordner `folgen/staffel3-michael/` (README dort), Story + Vorgaben im Format-README („Staffel 3 …“), Staffelplan `plan/STAFFELPLAN.md`, Skript Folge 0 `f0/SKRIPT.md`.
+- Welt fertig: `src/huette.js` (Hütte, Zaun, Gehege, Dusche, Plumpsklo, Feuerstelle, Wald). Noch offen: Figuren Michael, Günther, Steffi – **vorher Bilder an Nils**.
+- **Lauf A/B produzieren für Staffel 3 erst, wenn Nils Folge-0-Skript und Figuren freigegeben hat** (steht dann hier). Bis dahin wie gehabt nur loggen.
