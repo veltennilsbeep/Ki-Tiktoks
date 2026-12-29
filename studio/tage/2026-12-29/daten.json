@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-29",
- "stand": "10:15 – Tier-Doku Lauf 1",
- "zusammenfassung": "ron.films: Das Finale F17 ist mit 147k nach 13 h der stärkste Start der ganzen Staffel (Like-Rate 9,3 %), F15/F16 jetzt 269k/257k – und ab heute ist der Kanal leer. Staffel 3 braucht nur dein Okay. Tier-Doku: Meerschweinchen nur 377 Views nach 21 h – sieht nach Drosselung durch TikTok aus, bitte in der App nachschauen. Heute 10:00 kommt der Igel, 18:00 ist leer. Frutiger Professor und Tims Haus stehen den neunten Tag.",
+ "stand": "18:13 – Upload",
+ "zusammenfassung": "Upload 18:13: Wellensittich (Tier-Doku F11) ist für morgen 30.12. 10:00 eingeplant (TikTok + YouTube), morgen 18:00 bleibt bei Tier-Doku leer. ron.films: Das Finale F17 ist mit 147k nach 13 h der stärkste Start der ganzen Staffel (Like-Rate 9,3 %), F15/F16 jetzt 269k/257k – und ab heute ist der Kanal leer. Staffel 3 braucht nur dein Okay. Tier-Doku: Meerschweinchen nur 377 Views nach 21 h – sieht nach Drosselung durch TikTok aus, bitte in der App nachschauen. Heute 10:00 kommt der Igel, 18:00 ist leer. Frutiger Professor und Tims Haus stehen den neunten Tag.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -376,7 +376,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-29-wellensittich-rettung",
    "titel": "Das gerettete Tier ist ein Wellensittich (Rettungs-Reihe Folge 11)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-30",
    "abfrage": "Ratte vs. Leopardgecko",
@@ -404,7 +404,9 @@
     "youtube_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
     "tiktok_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-29-tier-doku-wellensittich-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-30 10:00",
+   "metricool_id": 492500001
   }
  ]
 }

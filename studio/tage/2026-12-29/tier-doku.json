@@ -6,7 +6,7 @@
    "ordner": "formate/tier-doku/folgen/2026-12-29-wellensittich-rettung",
    "titel": "Das gerettete Tier ist ein Wellensittich (Rettungs-Reihe Folge 11)",
    "slot": "10:00",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "fuer": "2026-12-30",
    "abfrage": "Ratte vs. Leopardgecko",
@@ -34,7 +34,9 @@
     "youtube_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
     "tiktok_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-29-tier-doku-wellensittich-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-30 10:00",
+   "metricool_id": 492500001
   }
  ]
 }
