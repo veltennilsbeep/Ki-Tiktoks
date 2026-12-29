@@ -1,0 +1,1570 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 1.037,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.278
+},
+{
+"w": "ist",
+"start": 0.278,
+"end": 0.519
+},
+{
+"w": "Michael.",
+"start": 0.519,
+"end": 1.037
+}
+]
+},
+{
+"text": "Michael lebt seit fünf Jahren allein im Wald.",
+"start": 1.115,
+"end": 3.644,
+"words": [
+{
+"w": "Michael",
+"start": 1.115,
+"end": 1.557
+},
+{
+"w": "lebt",
+"start": 1.557,
+"end": 1.783
+},
+{
+"w": "seit",
+"start": 1.783,
+"end": 2.009
+},
+{
+"w": "fünf",
+"start": 2.009,
+"end": 2.272
+},
+{
+"w": "Jahren",
+"start": 2.272,
+"end": 2.687
+},
+{
+"w": "allein",
+"start": 2.687,
+"end": 3.139
+},
+{
+"w": "im",
+"start": 3.139,
+"end": 3.328
+},
+{
+"w": "Wald.",
+"start": 3.328,
+"end": 3.644
+}
+]
+},
+{
+"text": "Vor fünf Jahren hatte Michael keine Lust mehr auf seinen Job.",
+"start": 3.715,
+"end": 6.404,
+"words": [
+{
+"w": "Vor",
+"start": 3.715,
+"end": 3.884
+},
+{
+"w": "fünf",
+"start": 3.884,
+"end": 4.09
+},
+{
+"w": "Jahren",
+"start": 4.09,
+"end": 4.404
+},
+{
+"w": "hatte",
+"start": 4.404,
+"end": 4.681
+},
+{
+"w": "Michael",
+"start": 4.681,
+"end": 5.032
+},
+{
+"w": "keine",
+"start": 5.032,
+"end": 5.364
+},
+{
+"w": "Lust",
+"start": 5.364,
+"end": 5.558
+},
+{
+"w": "mehr",
+"start": 5.558,
+"end": 5.732
+},
+{
+"w": "auf",
+"start": 5.732,
+"end": 5.871
+},
+{
+"w": "seinen",
+"start": 5.871,
+"end": 6.168
+},
+{
+"w": "Job.",
+"start": 6.168,
+"end": 6.404
+}
+]
+},
+{
+"text": "Also hat er gekündigt, sein Handy in eine Schublade gelegt und ist in den Wald gezogen.",
+"start": 6.459,
+"end": 10.694,
+"words": [
+{
+"w": "Also",
+"start": 6.459,
+"end": 6.796
+},
+{
+"w": "hat",
+"start": 6.796,
+"end": 6.951
+},
+{
+"w": "er",
+"start": 6.951,
+"end": 7.107
+},
+{
+"w": "gekündigt,",
+"start": 7.107,
+"end": 7.696
+},
+{
+"w": "sein",
+"start": 7.696,
+"end": 7.888
+},
+{
+"w": "Handy",
+"start": 7.888,
+"end": 8.162
+},
+{
+"w": "in",
+"start": 8.162,
+"end": 8.299
+},
+{
+"w": "eine",
+"start": 8.299,
+"end": 8.555
+},
+{
+"w": "Schublade",
+"start": 8.555,
+"end": 9.003
+},
+{
+"w": "gelegt",
+"start": 9.003,
+"end": 9.369
+},
+{
+"w": "und",
+"start": 9.369,
+"end": 9.561
+},
+{
+"w": "ist",
+"start": 9.561,
+"end": 9.736
+},
+{
+"w": "in",
+"start": 9.736,
+"end": 9.872
+},
+{
+"w": "den",
+"start": 9.872,
+"end": 10.028
+},
+{
+"w": "Wald",
+"start": 10.028,
+"end": 10.221
+},
+{
+"w": "gezogen.",
+"start": 10.221,
+"end": 10.694
+}
+]
+},
+{
+"text": "Nie wieder arbeiten.",
+"start": 10.749,
+"end": 12.071,
+"words": [
+{
+"w": "Nie",
+"start": 10.749,
+"end": 11.076
+},
+{
+"w": "wieder",
+"start": 11.076,
+"end": 11.481
+},
+{
+"w": "arbeiten.",
+"start": 11.481,
+"end": 12.071
+}
+]
+},
+{
+"text": "Er hat sich eine Hütte gebaut.",
+"start": 12.139,
+"end": 13.398,
+"words": [
+{
+"w": "Er",
+"start": 12.139,
+"end": 12.242
+},
+{
+"w": "hat",
+"start": 12.242,
+"end": 12.386
+},
+{
+"w": "sich",
+"start": 12.386,
+"end": 12.53
+},
+{
+"w": "eine",
+"start": 12.53,
+"end": 12.743
+},
+{
+"w": "Hütte",
+"start": 12.743,
+"end": 12.994
+},
+{
+"w": "gebaut.",
+"start": 12.994,
+"end": 13.398
+}
+]
+},
+{
+"text": "Einen Zaun.",
+"start": 13.453,
+"end": 14.108,
+"words": [
+{
+"w": "Einen",
+"start": 13.453,
+"end": 13.814
+},
+{
+"w": "Zaun.",
+"start": 13.814,
+"end": 14.108
+}
+]
+},
+{
+"text": "Eine Dusche aus einem Regenfass.",
+"start": 14.185,
+"end": 15.792,
+"words": [
+{
+"w": "Eine",
+"start": 14.185,
+"end": 14.438
+},
+{
+"w": "Dusche",
+"start": 14.438,
+"end": 14.825
+},
+{
+"w": "aus",
+"start": 14.825,
+"end": 14.969
+},
+{
+"w": "einem",
+"start": 14.969,
+"end": 15.218
+},
+{
+"w": "Regenfass.",
+"start": 15.218,
+"end": 15.792
+}
+]
+},
+{
+"text": "Und ein Klo mit einem Herz in der Tür.",
+"start": 15.848,
+"end": 17.915,
+"words": [
+{
+"w": "Und",
+"start": 15.848,
+"end": 16.067
+},
+{
+"w": "ein",
+"start": 16.067,
+"end": 16.282
+},
+{
+"w": "Klo",
+"start": 16.282,
+"end": 16.57
+},
+{
+"w": "mit",
+"start": 16.57,
+"end": 16.729
+},
+{
+"w": "einem",
+"start": 16.729,
+"end": 17.066
+},
+{
+"w": "Herz",
+"start": 17.066,
+"end": 17.336
+},
+{
+"w": "in",
+"start": 17.336,
+"end": 17.495
+},
+{
+"w": "der",
+"start": 17.495,
+"end": 17.672
+},
+{
+"w": "Tür.",
+"start": 17.672,
+"end": 17.915
+}
+]
+},
+{
+"text": "Er hat eine Ziege, vier Hühner und einen Mitbewohner.",
+"start": 17.971,
+"end": 20.688,
+"words": [
+{
+"w": "Er",
+"start": 17.971,
+"end": 18.088
+},
+{
+"w": "hat",
+"start": 18.088,
+"end": 18.247
+},
+{
+"w": "eine",
+"start": 18.247,
+"end": 18.528
+},
+{
+"w": "Ziege,",
+"start": 18.528,
+"end": 18.971
+},
+{
+"w": "vier",
+"start": 18.971,
+"end": 19.167
+},
+{
+"w": "Hühner",
+"start": 19.167,
+"end": 19.538
+},
+{
+"w": "und",
+"start": 19.538,
+"end": 19.771
+},
+{
+"w": "einen",
+"start": 19.771,
+"end": 20.052
+},
+{
+"w": "Mitbewohner.",
+"start": 20.052,
+"end": 20.688
+}
+]
+},
+{
+"text": "Günther.",
+"start": 20.775,
+"end": 21.165,
+"words": [
+{
+"w": "Günther.",
+"start": 20.775,
+"end": 21.165
+}
+]
+},
+{
+"text": "Günther ist ein Waschbär.",
+"start": 21.22,
+"end": 22.517,
+"words": [
+{
+"w": "Günther",
+"start": 21.22,
+"end": 21.661
+},
+{
+"w": "ist",
+"start": 21.661,
+"end": 21.844
+},
+{
+"w": "ein",
+"start": 21.844,
+"end": 22.026
+},
+{
+"w": "Waschbär.",
+"start": 22.026,
+"end": 22.517
+}
+]
+},
+{
+"text": "Er hat nie gefragt, ob er einziehen darf.",
+"start": 22.58,
+"end": 24.506,
+"words": [
+{
+"w": "Er",
+"start": 22.58,
+"end": 22.759
+},
+{
+"w": "hat",
+"start": 22.759,
+"end": 22.938
+},
+{
+"w": "nie",
+"start": 22.938,
+"end": 23.098
+},
+{
+"w": "gefragt,",
+"start": 23.098,
+"end": 23.51
+},
+{
+"w": "ob",
+"start": 23.51,
+"end": 23.634
+},
+{
+"w": "er",
+"start": 23.634,
+"end": 23.794
+},
+{
+"w": "einziehen",
+"start": 23.794,
+"end": 24.22
+},
+{
+"w": "darf.",
+"start": 24.22,
+"end": 24.506
+}
+]
+},
+{
+"text": "Fünf Jahre Wald haben Spuren hinterlassen.",
+"start": 24.57,
+"end": 26.88,
+"words": [
+{
+"w": "Fünf",
+"start": 24.57,
+"end": 24.836
+},
+{
+"w": "Jahre",
+"start": 24.836,
+"end": 25.174
+},
+{
+"w": "Wald",
+"start": 25.174,
+"end": 25.489
+},
+{
+"w": "haben",
+"start": 25.489,
+"end": 25.828
+},
+{
+"w": "Spuren",
+"start": 25.828,
+"end": 26.239
+},
+{
+"w": "hinterlassen.",
+"start": 26.239,
+"end": 26.88
+}
+]
+},
+{
+"text": "Sein Bart ist so lang, dass Günther darin Nüsse versteckt.",
+"start": 26.972,
+"end": 29.824,
+"words": [
+{
+"w": "Sein",
+"start": 26.972,
+"end": 27.204
+},
+{
+"w": "Bart",
+"start": 27.204,
+"end": 27.472
+},
+{
+"w": "ist",
+"start": 27.472,
+"end": 27.667
+},
+{
+"w": "so",
+"start": 27.667,
+"end": 27.842
+},
+{
+"w": "lang,",
+"start": 27.842,
+"end": 28.154
+},
+{
+"w": "dass",
+"start": 28.154,
+"end": 28.342
+},
+{
+"w": "Günther",
+"start": 28.342,
+"end": 28.694
+},
+{
+"w": "darin",
+"start": 28.694,
+"end": 29.028
+},
+{
+"w": "Nüsse",
+"start": 29.028,
+"end": 29.361
+},
+{
+"w": "versteckt.",
+"start": 29.361,
+"end": 29.824
+}
+]
+},
+{
+"text": "Er putzt seine Zähne mit einem Stock.",
+"start": 29.928,
+"end": 31.675,
+"words": [
+{
+"w": "Er",
+"start": 29.928,
+"end": 30.08
+},
+{
+"w": "putzt",
+"start": 30.08,
+"end": 30.297
+},
+{
+"w": "seine",
+"start": 30.297,
+"end": 30.601
+},
+{
+"w": "Zähne",
+"start": 30.601,
+"end": 30.961
+},
+{
+"w": "mit",
+"start": 30.961,
+"end": 31.11
+},
+{
+"w": "einem",
+"start": 31.11,
+"end": 31.409
+},
+{
+"w": "Stock.",
+"start": 31.409,
+"end": 31.675
+}
+]
+},
+{
+"text": "Er hat Haare an Stellen, die keiner sehen will.",
+"start": 31.7,
+"end": 34.065,
+"words": [
+{
+"w": "Er",
+"start": 31.7,
+"end": 31.849
+},
+{
+"w": "hat",
+"start": 31.849,
+"end": 32.014
+},
+{
+"w": "Haare",
+"start": 32.014,
+"end": 32.384
+},
+{
+"w": "an",
+"start": 32.384,
+"end": 32.55
+},
+{
+"w": "Stellen,",
+"start": 32.55,
+"end": 32.994
+},
+{
+"w": "die",
+"start": 32.994,
+"end": 33.161
+},
+{
+"w": "keiner",
+"start": 33.161,
+"end": 33.53
+},
+{
+"w": "sehen",
+"start": 33.53,
+"end": 33.861
+},
+{
+"w": "will.",
+"start": 33.861,
+"end": 34.065
+}
+]
+},
+{
+"text": "Und er riecht nach Ziege.",
+"start": 34.169,
+"end": 35.707,
+"words": [
+{
+"w": "Und",
+"start": 34.169,
+"end": 34.475
+},
+{
+"w": "er",
+"start": 34.475,
+"end": 34.677
+},
+{
+"w": "riecht",
+"start": 34.677,
+"end": 34.953
+},
+{
+"w": "nach",
+"start": 34.953,
+"end": 35.229
+},
+{
+"w": "Ziege.",
+"start": 35.229,
+"end": 35.707
+}
+]
+},
+{
+"text": "Doch heute passiert etwas, das seit fünf Jahren nicht passiert ist.",
+"start": 35.762,
+"end": 38.891,
+"words": [
+{
+"w": "Doch",
+"start": 35.762,
+"end": 35.946
+},
+{
+"w": "heute",
+"start": 35.946,
+"end": 36.326
+},
+{
+"w": "passiert",
+"start": 36.326,
+"end": 36.689
+},
+{
+"w": "etwas,",
+"start": 36.689,
+"end": 37.106
+},
+{
+"w": "das",
+"start": 37.106,
+"end": 37.26
+},
+{
+"w": "seit",
+"start": 37.26,
+"end": 37.487
+},
+{
+"w": "fünf",
+"start": 37.487,
+"end": 37.733
+},
+{
+"w": "Jahren",
+"start": 37.733,
+"end": 38.077
+},
+{
+"w": "nicht",
+"start": 38.077,
+"end": 38.301
+},
+{
+"w": "passiert",
+"start": 38.301,
+"end": 38.701
+},
+{
+"w": "ist.",
+"start": 38.701,
+"end": 38.891
+}
+]
+},
+{
+"text": "Die Schublade klingelt.",
+"start": 38.991,
+"end": 40.187,
+"words": [
+{
+"w": "Die",
+"start": 38.991,
+"end": 39.203
+},
+{
+"w": "Schublade",
+"start": 39.203,
+"end": 39.761
+},
+{
+"w": "klingelt.",
+"start": 39.761,
+"end": 40.187
+}
+]
+},
+{
+"text": "Michael weiß nicht mehr, wie man ein Handy entsperrt.",
+"start": 40.21,
+"end": 42.362,
+"words": [
+{
+"w": "Michael",
+"start": 40.21,
+"end": 40.58
+},
+{
+"w": "weiß",
+"start": 40.58,
+"end": 40.782
+},
+{
+"w": "nicht",
+"start": 40.782,
+"end": 40.972
+},
+{
+"w": "mehr,",
+"start": 40.972,
+"end": 41.162
+},
+{
+"w": "wie",
+"start": 41.162,
+"end": 41.296
+},
+{
+"w": "man",
+"start": 41.296,
+"end": 41.442
+},
+{
+"w": "ein",
+"start": 41.442,
+"end": 41.606
+},
+{
+"w": "Handy",
+"start": 41.606,
+"end": 41.955
+},
+{
+"w": "entsperrt.",
+"start": 41.955,
+"end": 42.362
+}
+]
+},
+{
+"text": "Er pustet drauf.",
+"start": 42.43,
+"end": 43.35,
+"words": [
+{
+"w": "Er",
+"start": 42.43,
+"end": 42.634
+},
+{
+"w": "pustet",
+"start": 42.634,
+"end": 43.059
+},
+{
+"w": "drauf.",
+"start": 43.059,
+"end": 43.35
+}
+]
+},
+{
+"text": "Dann leckt Günther dran.",
+"start": 43.405,
+"end": 44.595,
+"words": [
+{
+"w": "Dann",
+"start": 43.405,
+"end": 43.695
+},
+{
+"w": "leckt",
+"start": 43.695,
+"end": 43.962
+},
+{
+"w": "Günther",
+"start": 43.962,
+"end": 44.348
+},
+{
+"w": "dran.",
+"start": 44.348,
+"end": 44.595
+}
+]
+},
+{
+"text": "Es ist eine Dating-App.",
+"start": 44.651,
+"end": 45.978,
+"words": [
+{
+"w": "Es",
+"start": 44.651,
+"end": 44.817
+},
+{
+"w": "ist",
+"start": 44.817,
+"end": 45.023
+},
+{
+"w": "eine",
+"start": 45.023,
+"end": 45.36
+},
+{
+"w": "Dating-App.",
+"start": 45.36,
+"end": 45.978
+}
+]
+},
+{
+"text": "Michael hat sich dort vor fünf Jahren angemeldet.",
+"start": 46.03,
+"end": 48.368,
+"words": [
+{
+"w": "Michael",
+"start": 46.03,
+"end": 46.399
+},
+{
+"w": "hat",
+"start": 46.399,
+"end": 46.563
+},
+{
+"w": "sich",
+"start": 46.563,
+"end": 46.728
+},
+{
+"w": "dort",
+"start": 46.728,
+"end": 46.95
+},
+{
+"w": "vor",
+"start": 46.95,
+"end": 47.115
+},
+{
+"w": "fünf",
+"start": 47.115,
+"end": 47.337
+},
+{
+"w": "Jahren",
+"start": 47.337,
+"end": 47.666
+},
+{
+"w": "angemeldet.",
+"start": 47.666,
+"end": 48.368
+}
+]
+},
+{
+"text": "Und es komplett vergessen.",
+"start": 48.424,
+"end": 49.967,
+"words": [
+{
+"w": "Und",
+"start": 48.424,
+"end": 48.679
+},
+{
+"w": "es",
+"start": 48.679,
+"end": 48.9
+},
+{
+"w": "komplett",
+"start": 48.9,
+"end": 49.379
+},
+{
+"w": "vergessen.",
+"start": 49.379,
+"end": 49.967
+}
+]
+},
+{
+"text": "Und jetzt hat ihm eine Frau namens Steffi geschrieben.",
+"start": 50.022,
+"end": 52.47,
+"words": [
+{
+"w": "Und",
+"start": 50.022,
+"end": 50.189
+},
+{
+"w": "jetzt",
+"start": 50.189,
+"end": 50.462
+},
+{
+"w": "hat",
+"start": 50.462,
+"end": 50.605
+},
+{
+"w": "ihm",
+"start": 50.605,
+"end": 50.748
+},
+{
+"w": "eine",
+"start": 50.748,
+"end": 51.034
+},
+{
+"w": "Frau",
+"start": 51.034,
+"end": 51.269
+},
+{
+"w": "namens",
+"start": 51.269,
+"end": 51.629
+},
+{
+"w": "Steffi",
+"start": 51.629,
+"end": 52.008
+},
+{
+"w": "geschrieben.",
+"start": 52.008,
+"end": 52.47
+}
+]
+},
+{
+"text": "Hey Michael.",
+"start": 52.526,
+"end": 53.195,
+"words": [
+{
+"w": "Hey",
+"start": 52.526,
+"end": 52.824
+},
+{
+"w": "Michael.",
+"start": 52.824,
+"end": 53.195
+}
+]
+},
+{
+"text": "Hast du Lust auf ein Date?",
+"start": 53.293,
+"end": 54.45,
+"words": [
+{
+"w": "Hast",
+"start": 53.293,
+"end": 53.46
+},
+{
+"w": "du",
+"start": 53.46,
+"end": 53.598
+},
+{
+"w": "Lust",
+"start": 53.598,
+"end": 53.792
+},
+{
+"w": "auf",
+"start": 53.792,
+"end": 53.93
+},
+{
+"w": "ein",
+"start": 53.93,
+"end": 54.068
+},
+{
+"w": "Date?",
+"start": 54.068,
+"end": 54.45
+}
+]
+},
+{
+"text": "In vierzehn Tagen?",
+"start": 54.48,
+"end": 55.42,
+"words": [
+{
+"w": "In",
+"start": 54.48,
+"end": 54.636
+},
+{
+"w": "vierzehn",
+"start": 54.636,
+"end": 55.046
+},
+{
+"w": "Tagen?",
+"start": 55.046,
+"end": 55.42
+}
+]
+},
+{
+"text": "Michael will Ja schreiben.",
+"start": 55.482,
+"end": 56.936,
+"words": [
+{
+"w": "Michael",
+"start": 55.482,
+"end": 55.968
+},
+{
+"w": "will",
+"start": 55.968,
+"end": 56.201
+},
+{
+"w": "Ja",
+"start": 56.201,
+"end": 56.433
+},
+{
+"w": "schreiben.",
+"start": 56.433,
+"end": 56.936
+}
+]
+},
+{
+"text": "Doch seine Fingernägel sind so lang, dass er aus Versehen zwölfmal Ja schickt.",
+"start": 56.96,
+"end": 61.076,
+"words": [
+{
+"w": "Doch",
+"start": 56.96,
+"end": 57.13
+},
+{
+"w": "seine",
+"start": 57.13,
+"end": 57.448
+},
+{
+"w": "Fingernägel",
+"start": 57.448,
+"end": 58.158
+},
+{
+"w": "sind",
+"start": 58.158,
+"end": 58.373
+},
+{
+"w": "so",
+"start": 58.373,
+"end": 58.588
+},
+{
+"w": "lang,",
+"start": 58.588,
+"end": 58.877
+},
+{
+"w": "dass",
+"start": 58.877,
+"end": 59.055
+},
+{
+"w": "er",
+"start": 59.055,
+"end": 59.251
+},
+{
+"w": "aus",
+"start": 59.251,
+"end": 59.447
+},
+{
+"w": "Versehen",
+"start": 59.447,
+"end": 59.942
+},
+{
+"w": "zwölfmal",
+"start": 59.942,
+"end": 60.522
+},
+{
+"w": "Ja",
+"start": 60.522,
+"end": 60.774
+},
+{
+"w": "schickt.",
+"start": 60.774,
+"end": 61.076
+}
+]
+},
+{
+"text": "Und ein Eichhörnchen.",
+"start": 61.095,
+"end": 62.323,
+"words": [
+{
+"w": "Und",
+"start": 61.095,
+"end": 61.357
+},
+{
+"w": "ein",
+"start": 61.357,
+"end": 61.587
+},
+{
+"w": "Eichhörnchen.",
+"start": 61.587,
+"end": 62.323
+}
+]
+},
+{
+"text": "Das Date ist in vierzehn Tagen.",
+"start": 62.379,
+"end": 64.047,
+"words": [
+{
+"w": "Das",
+"start": 62.379,
+"end": 62.572
+},
+{
+"w": "Date",
+"start": 62.572,
+"end": 62.906
+},
+{
+"w": "ist",
+"start": 62.906,
+"end": 63.109
+},
+{
+"w": "in",
+"start": 63.109,
+"end": 63.276
+},
+{
+"w": "vierzehn",
+"start": 63.276,
+"end": 63.684
+},
+{
+"w": "Tagen.",
+"start": 63.684,
+"end": 64.047
+}
+]
+},
+{
+"text": "Und Michael hat seit fünf Jahren keinen Menschen gesehen.",
+"start": 64.103,
+"end": 67.057,
+"words": [
+{
+"w": "Und",
+"start": 64.103,
+"end": 64.296
+},
+{
+"w": "Michael",
+"start": 64.296,
+"end": 64.715
+},
+{
+"w": "hat",
+"start": 64.715,
+"end": 64.906
+},
+{
+"w": "seit",
+"start": 64.906,
+"end": 65.134
+},
+{
+"w": "fünf",
+"start": 65.134,
+"end": 65.381
+},
+{
+"w": "Jahren",
+"start": 65.381,
+"end": 65.8
+},
+{
+"w": "keinen",
+"start": 65.8,
+"end": 66.201
+},
+{
+"w": "Menschen",
+"start": 66.201,
+"end": 66.564
+},
+{
+"w": "gesehen.",
+"start": 66.564,
+"end": 67.057
+}
+]
+},
+{
+"text": "Ihr entscheidet, was er als Erstes in Ordnung bringt.",
+"start": 67.112,
+"end": 69.505,
+"words": [
+{
+"w": "Ihr",
+"start": 67.112,
+"end": 67.333
+},
+{
+"w": "entscheidet,",
+"start": 67.333,
+"end": 67.887
+},
+{
+"w": "was",
+"start": 67.887,
+"end": 68.034
+},
+{
+"w": "er",
+"start": 68.034,
+"end": 68.182
+},
+{
+"w": "als",
+"start": 68.182,
+"end": 68.385
+},
+{
+"w": "Erstes",
+"start": 68.385,
+"end": 68.754
+},
+{
+"w": "in",
+"start": 68.754,
+"end": 68.902
+},
+{
+"w": "Ordnung",
+"start": 68.902,
+"end": 69.234
+},
+{
+"w": "bringt.",
+"start": 69.234,
+"end": 69.505
+}
+]
+},
+{
+"text": "Soll Michael seinen Bart loswerden, in dem Günther seine Nüsse versteckt?",
+"start": 69.561,
+"end": 73.058,
+"words": [
+{
+"w": "Soll",
+"start": 69.561,
+"end": 69.757
+},
+{
+"w": "Michael",
+"start": 69.757,
+"end": 70.126
+},
+{
+"w": "seinen",
+"start": 70.126,
+"end": 70.459
+},
+{
+"w": "Bart",
+"start": 70.459,
+"end": 70.699
+},
+{
+"w": "loswerden,",
+"start": 70.699,
+"end": 71.29
+},
+{
+"w": "in",
+"start": 71.29,
+"end": 71.437
+},
+{
+"w": "dem",
+"start": 71.437,
+"end": 71.64
+},
+{
+"w": "Günther",
+"start": 71.64,
+"end": 71.991
+},
+{
+"w": "seine",
+"start": 71.991,
+"end": 72.268
+},
+{
+"w": "Nüsse",
+"start": 72.268,
+"end": 72.6
+},
+{
+"w": "versteckt?",
+"start": 72.6,
+"end": 73.058
+}
+]
+},
+{
+"text": "Oder seine Zähne, die er seit fünf Jahren mit einem Stock putzt?",
+"start": 73.088,
+"end": 76.236,
+"words": [
+{
+"w": "Oder",
+"start": 73.088,
+"end": 73.417
+},
+{
+"w": "seine",
+"start": 73.417,
+"end": 73.787
+},
+{
+"w": "Zähne,",
+"start": 73.787,
+"end": 74.213
+},
+{
+"w": "die",
+"start": 74.213,
+"end": 74.343
+},
+{
+"w": "er",
+"start": 74.343,
+"end": 74.491
+},
+{
+"w": "seit",
+"start": 74.491,
+"end": 74.695
+},
+{
+"w": "fünf",
+"start": 74.695,
+"end": 74.935
+},
+{
+"w": "Jahren",
+"start": 74.935,
+"end": 75.269
+},
+{
+"w": "mit",
+"start": 75.269,
+"end": 75.423
+},
+{
+"w": "einem",
+"start": 75.423,
+"end": 75.732
+},
+{
+"w": "Stock",
+"start": 75.732,
+"end": 75.972
+},
+{
+"w": "putzt?",
+"start": 75.972,
+"end": 76.236
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 76.292,
+"end": 77.452,
+"words": [
+{
+"w": "Kommentiert",
+"start": 76.292,
+"end": 76.937
+},
+{
+"w": "ein",
+"start": 76.937,
+"end": 77.164
+},
+{
+"w": "Wort.",
+"start": 77.164,
+"end": 77.452
+}
+]
+}
+],
+"duration": 77.7
+}
