@@ -57,3 +57,5 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - Nur Probleme, die zur Figur passen (Beispiel Nils: Waldmensch hat langen Bart, lange Körperhaare, alte dreckige Kleidung – aber **keine** Pickel).
 - Beispiel von Nils: Mann lebt abgeschottet in einer Hütte im Wald, hat keine Hygieneartikel und baut alles selbst aus der Natur (Zahnbürste aus Ästen/Blättern …), lernt die normale Menschenwelt kennen (erstes Mal in der Mall, braucht Geld, verkauft dafür etwas).
 - Staffel 3 noch nicht entschieden (Ideen im Chat 29.12.); vor dem Bau Figur + Staffelplan mit Nils abstimmen.
+- **Namen (Nils, 29.12.):** Hauptfiguren bekommen immer beliebte Vornamen der Jahrgänge ~2010–2013 (Zielgruppe), damit viele „Ich heiße genauso“ kommentieren – hat bei Daniel/Lena gut geklappt. Schon benutzt: Daniel, Lena, Jonas, Noah (nicht wiederholen).
+- **Staffel 3 = der Waldmann** (Nils, 29.12.): lebt abgeschottet in einer Hütte im Wald, Name/Grund für die 14 Tage/Staffelplan werden im Chat festgelegt.
