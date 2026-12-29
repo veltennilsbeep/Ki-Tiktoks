@@ -1,0 +1,1655 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.03,
+"end": 1.037,
+"words": [
+{
+"w": "Das",
+"start": 0.03,
+"end": 0.3
+},
+{
+"w": "ist",
+"start": 0.3,
+"end": 0.534
+},
+{
+"w": "Michael.",
+"start": 0.534,
+"end": 1.037
+}
+]
+},
+{
+"text": "Michael lächelt gerade seine Ziege an.",
+"start": 1.142,
+"end": 3.111,
+"words": [
+{
+"w": "Michael",
+"start": 1.142,
+"end": 1.513
+},
+{
+"w": "lächelt",
+"start": 1.513,
+"end": 1.881
+},
+{
+"w": "gerade",
+"start": 1.881,
+"end": 2.275
+},
+{
+"w": "seine",
+"start": 2.275,
+"end": 2.569
+},
+{
+"w": "Ziege",
+"start": 2.569,
+"end": 2.918
+},
+{
+"w": "an.",
+"start": 2.918,
+"end": 3.111
+}
+]
+},
+{
+"text": "Die Ziege rennt weg.",
+"start": 3.166,
+"end": 4.402,
+"words": [
+{
+"w": "Die",
+"start": 3.166,
+"end": 3.396
+},
+{
+"w": "Ziege",
+"start": 3.396,
+"end": 3.828
+},
+{
+"w": "rennt",
+"start": 3.828,
+"end": 4.137
+},
+{
+"w": "weg.",
+"start": 4.137,
+"end": 4.402
+}
+]
+},
+{
+"text": "Und das war Michael vor zwei Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 4.503,
+"end": 8.475,
+"words": [
+{
+"w": "Und",
+"start": 4.503,
+"end": 4.709
+},
+{
+"w": "das",
+"start": 4.709,
+"end": 4.896
+},
+{
+"w": "war",
+"start": 4.896,
+"end": 5.065
+},
+{
+"w": "Michael",
+"start": 5.065,
+"end": 5.439
+},
+{
+"w": "vor",
+"start": 5.439,
+"end": 5.608
+},
+{
+"w": "zwei",
+"start": 5.608,
+"end": 5.813
+},
+{
+"w": "Tagen,",
+"start": 5.813,
+"end": 6.299
+},
+{
+"w": "als",
+"start": 6.299,
+"end": 6.467
+},
+{
+"w": "nach",
+"start": 6.467,
+"end": 6.655
+},
+{
+"w": "fünf",
+"start": 6.655,
+"end": 6.879
+},
+{
+"w": "Jahren",
+"start": 6.879,
+"end": 7.253
+},
+{
+"w": "sein",
+"start": 7.253,
+"end": 7.422
+},
+{
+"w": "Handy",
+"start": 7.422,
+"end": 7.759
+},
+{
+"w": "geklingelt",
+"start": 7.759,
+"end": 8.284
+},
+{
+"w": "hat.",
+"start": 8.284,
+"end": 8.475
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 8.5,
+"end": 9.706,
+"words": [
+{
+"w": "Ein",
+"start": 8.5,
+"end": 8.727
+},
+{
+"w": "Match",
+"start": 8.727,
+"end": 9.0
+},
+{
+"w": "mit",
+"start": 9.0,
+"end": 9.234
+},
+{
+"w": "Steffi.",
+"start": 9.234,
+"end": 9.706
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 9.73,
+"end": 10.349,
+"words": [
+{
+"w": "Das",
+"start": 9.73,
+"end": 9.909
+},
+{
+"w": "Problem:",
+"start": 9.909,
+"end": 10.349
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in zwölf Tagen.",
+"start": 10.445,
+"end": 14.579,
+"words": [
+{
+"w": "Michael",
+"start": 10.445,
+"end": 10.816
+},
+{
+"w": "hat",
+"start": 10.816,
+"end": 10.962
+},
+{
+"w": "seit",
+"start": 10.962,
+"end": 11.183
+},
+{
+"w": "fünf",
+"start": 11.183,
+"end": 11.421
+},
+{
+"w": "Jahren",
+"start": 11.421,
+"end": 11.787
+},
+{
+"w": "keinen",
+"start": 11.787,
+"end": 12.154
+},
+{
+"w": "Menschen",
+"start": 12.154,
+"end": 12.482
+},
+{
+"w": "gesehen,",
+"start": 12.482,
+"end": 12.955
+},
+{
+"w": "und",
+"start": 12.955,
+"end": 13.119
+},
+{
+"w": "das",
+"start": 13.119,
+"end": 13.321
+},
+{
+"w": "Date",
+"start": 13.321,
+"end": 13.613
+},
+{
+"w": "ist",
+"start": 13.613,
+"end": 13.777
+},
+{
+"w": "in",
+"start": 13.777,
+"end": 13.941
+},
+{
+"w": "zwölf",
+"start": 13.941,
+"end": 14.18
+},
+{
+"w": "Tagen.",
+"start": 14.18,
+"end": 14.579
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 14.634,
+"end": 16.619,
+"words": [
+{
+"w": "Und",
+"start": 14.634,
+"end": 14.804
+},
+{
+"w": "jetzt",
+"start": 14.804,
+"end": 15.1
+},
+{
+"w": "das,",
+"start": 15.1,
+"end": 15.395
+},
+{
+"w": "was",
+"start": 15.395,
+"end": 15.58
+},
+{
+"w": "knapp",
+"start": 15.58,
+"end": 15.838
+},
+{
+"w": "verloren",
+"start": 15.838,
+"end": 16.354
+},
+{
+"w": "hat:",
+"start": 16.354,
+"end": 16.619
+}
+]
+},
+{
+"text": "Zähne.",
+"start": 16.674,
+"end": 17.138,
+"words": [
+{
+"w": "Zähne.",
+"start": 16.674,
+"end": 17.138
+}
+]
+},
+{
+"text": "Seit fünf Jahren putzt Michael seine Zähne mit einem Stock.",
+"start": 17.228,
+"end": 20.067,
+"words": [
+{
+"w": "Seit",
+"start": 17.228,
+"end": 17.444
+},
+{
+"w": "fünf",
+"start": 17.444,
+"end": 17.687
+},
+{
+"w": "Jahren",
+"start": 17.687,
+"end": 18.024
+},
+{
+"w": "putzt",
+"start": 18.024,
+"end": 18.267
+},
+{
+"w": "Michael",
+"start": 18.267,
+"end": 18.642
+},
+{
+"w": "seine",
+"start": 18.642,
+"end": 18.942
+},
+{
+"w": "Zähne",
+"start": 18.942,
+"end": 19.316
+},
+{
+"w": "mit",
+"start": 19.316,
+"end": 19.485
+},
+{
+"w": "einem",
+"start": 19.485,
+"end": 19.786
+},
+{
+"w": "Stock.",
+"start": 19.786,
+"end": 20.067
+}
+]
+},
+{
+"text": "Sie sind so gelb wie Honig.",
+"start": 20.123,
+"end": 21.584,
+"words": [
+{
+"w": "Sie",
+"start": 20.123,
+"end": 20.292
+},
+{
+"w": "sind",
+"start": 20.292,
+"end": 20.507
+},
+{
+"w": "so",
+"start": 20.507,
+"end": 20.686
+},
+{
+"w": "gelb",
+"start": 20.686,
+"end": 20.938
+},
+{
+"w": "wie",
+"start": 20.938,
+"end": 21.117
+},
+{
+"w": "Honig.",
+"start": 21.117,
+"end": 21.584
+}
+]
+},
+{
+"text": "Und vorne fehlt einer, verloren an einer Walnuss.",
+"start": 21.639,
+"end": 24.139,
+"words": [
+{
+"w": "Und",
+"start": 21.639,
+"end": 21.804
+},
+{
+"w": "vorne",
+"start": 21.804,
+"end": 22.149
+},
+{
+"w": "fehlt",
+"start": 22.149,
+"end": 22.368
+},
+{
+"w": "einer,",
+"start": 22.368,
+"end": 22.721
+},
+{
+"w": "verloren",
+"start": 22.721,
+"end": 23.285
+},
+{
+"w": "an",
+"start": 23.285,
+"end": 23.436
+},
+{
+"w": "einer",
+"start": 23.436,
+"end": 23.701
+},
+{
+"w": "Walnuss.",
+"start": 23.701,
+"end": 24.139
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 24.24,
+"end": 24.898,
+"words": [
+{
+"w": "Erster",
+"start": 24.24,
+"end": 24.677
+},
+{
+"w": "Plan:",
+"start": 24.677,
+"end": 24.898
+}
+]
+},
+{
+"text": "eine Zahnbürste aus einem Zweig und Tannennadeln.",
+"start": 24.96,
+"end": 27.424,
+"words": [
+{
+"w": "eine",
+"start": 24.96,
+"end": 25.255
+},
+{
+"w": "Zahnbürste",
+"start": 25.255,
+"end": 25.821
+},
+{
+"w": "aus",
+"start": 25.821,
+"end": 25.971
+},
+{
+"w": "einem",
+"start": 25.971,
+"end": 26.273
+},
+{
+"w": "Zweig",
+"start": 26.273,
+"end": 26.549
+},
+{
+"w": "und",
+"start": 26.549,
+"end": 26.711
+},
+{
+"w": "Tannennadeln.",
+"start": 26.711,
+"end": 27.424
+}
+]
+},
+{
+"text": "Nach drei Sekunden hat Michael mehr Nadeln im Mund als die Tanne.",
+"start": 27.48,
+"end": 30.517,
+"words": [
+{
+"w": "Nach",
+"start": 27.48,
+"end": 27.668
+},
+{
+"w": "drei",
+"start": 27.668,
+"end": 27.844
+},
+{
+"w": "Sekunden",
+"start": 27.844,
+"end": 28.371
+},
+{
+"w": "hat",
+"start": 28.371,
+"end": 28.534
+},
+{
+"w": "Michael",
+"start": 28.534,
+"end": 28.935
+},
+{
+"w": "mehr",
+"start": 28.935,
+"end": 29.136
+},
+{
+"w": "Nadeln",
+"start": 29.136,
+"end": 29.499
+},
+{
+"w": "im",
+"start": 29.499,
+"end": 29.663
+},
+{
+"w": "Mund",
+"start": 29.663,
+"end": 29.863
+},
+{
+"w": "als",
+"start": 29.863,
+"end": 30.027
+},
+{
+"w": "die",
+"start": 30.027,
+"end": 30.172
+},
+{
+"w": "Tanne.",
+"start": 30.172,
+"end": 30.517
+}
+]
+},
+{
+"text": "Zweiter Plan:",
+"start": 30.59,
+"end": 31.343,
+"words": [
+{
+"w": "Zweiter",
+"start": 30.59,
+"end": 31.033
+},
+{
+"w": "Plan:",
+"start": 31.033,
+"end": 31.343
+}
+]
+},
+{
+"text": "Zahnpasta aus Asche.",
+"start": 31.399,
+"end": 32.69,
+"words": [
+{
+"w": "Zahnpasta",
+"start": 31.399,
+"end": 32.071
+},
+{
+"w": "aus",
+"start": 32.071,
+"end": 32.289
+},
+{
+"w": "Asche.",
+"start": 32.289,
+"end": 32.69
+}
+]
+},
+{
+"text": "Jetzt sind die Zähne nicht mehr gelb, sondern grau.",
+"start": 32.773,
+"end": 35.021,
+"words": [
+{
+"w": "Jetzt",
+"start": 32.773,
+"end": 33.029
+},
+{
+"w": "sind",
+"start": 33.029,
+"end": 33.187
+},
+{
+"w": "die",
+"start": 33.187,
+"end": 33.345
+},
+{
+"w": "Zähne",
+"start": 33.345,
+"end": 33.697
+},
+{
+"w": "nicht",
+"start": 33.697,
+"end": 33.898
+},
+{
+"w": "mehr",
+"start": 33.898,
+"end": 34.105
+},
+{
+"w": "gelb,",
+"start": 34.105,
+"end": 34.387
+},
+{
+"w": "sondern",
+"start": 34.387,
+"end": 34.74
+},
+{
+"w": "grau.",
+"start": 34.74,
+"end": 35.021
+}
+]
+},
+{
+"text": "Dritter Plan:",
+"start": 35.076,
+"end": 35.769,
+"words": [
+{
+"w": "Dritter",
+"start": 35.076,
+"end": 35.447
+},
+{
+"w": "Plan:",
+"start": 35.447,
+"end": 35.769
+}
+]
+},
+{
+"text": "Mundwasser aus Fichtennadel-Tee.",
+"start": 35.825,
+"end": 37.551,
+"words": [
+{
+"w": "Mundwasser",
+"start": 35.825,
+"end": 36.42
+},
+{
+"w": "aus",
+"start": 36.42,
+"end": 36.59
+},
+{
+"w": "Fichtennadel-Tee.",
+"start": 36.59,
+"end": 37.551
+}
+]
+},
+{
+"text": "Michael gurgelt, spuckt aus, und trifft genau Günther.",
+"start": 37.636,
+"end": 40.478,
+"words": [
+{
+"w": "Michael",
+"start": 37.636,
+"end": 38.061
+},
+{
+"w": "gurgelt,",
+"start": 38.061,
+"end": 38.61
+},
+{
+"w": "spuckt",
+"start": 38.61,
+"end": 38.876
+},
+{
+"w": "aus,",
+"start": 38.876,
+"end": 39.175
+},
+{
+"w": "und",
+"start": 39.175,
+"end": 39.349
+},
+{
+"w": "trifft",
+"start": 39.349,
+"end": 39.597
+},
+{
+"w": "genau",
+"start": 39.597,
+"end": 40.019
+},
+{
+"w": "Günther.",
+"start": 40.019,
+"end": 40.478
+}
+]
+},
+{
+"text": "Dann findet er im alten Büro-Rucksack ein Reise-Set.",
+"start": 40.534,
+"end": 43.043,
+"words": [
+{
+"w": "Dann",
+"start": 40.534,
+"end": 40.724
+},
+{
+"w": "findet",
+"start": 40.724,
+"end": 41.021
+},
+{
+"w": "er",
+"start": 41.021,
+"end": 41.16
+},
+{
+"w": "im",
+"start": 41.16,
+"end": 41.318
+},
+{
+"w": "alten",
+"start": 41.318,
+"end": 41.633
+},
+{
+"w": "Büro-Rucksack",
+"start": 41.633,
+"end": 42.338
+},
+{
+"w": "ein",
+"start": 42.338,
+"end": 42.496
+},
+{
+"w": "Reise-Set.",
+"start": 42.496,
+"end": 43.043
+}
+]
+},
+{
+"text": "Noch eingepackt.",
+"start": 43.15,
+"end": 43.913,
+"words": [
+{
+"w": "Noch",
+"start": 43.15,
+"end": 43.386
+},
+{
+"w": "eingepackt.",
+"start": 43.386,
+"end": 43.913
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 44.016,
+"end": 45.112,
+"words": [
+{
+"w": "Verbesserung",
+"start": 44.016,
+"end": 44.581
+},
+{
+"w": "Nummer",
+"start": 44.581,
+"end": 44.849
+},
+{
+"w": "eins:",
+"start": 44.849,
+"end": 45.112
+}
+]
+},
+{
+"text": "eine echte Zahnbürste.",
+"start": 45.239,
+"end": 46.52,
+"words": [
+{
+"w": "eine",
+"start": 45.239,
+"end": 45.544
+},
+{
+"w": "echte",
+"start": 45.544,
+"end": 45.912
+},
+{
+"w": "Zahnbürste.",
+"start": 45.912,
+"end": 46.52
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 46.595,
+"end": 47.675,
+"words": [
+{
+"w": "Verbesserung",
+"start": 46.595,
+"end": 47.148
+},
+{
+"w": "Nummer",
+"start": 47.148,
+"end": 47.413
+},
+{
+"w": "zwei:",
+"start": 47.413,
+"end": 47.675
+}
+]
+},
+{
+"text": "Zahnpasta mit Pfefferminz.",
+"start": 47.761,
+"end": 49.275,
+"words": [
+{
+"w": "Zahnpasta",
+"start": 47.761,
+"end": 48.438
+},
+{
+"w": "mit",
+"start": 48.438,
+"end": 48.62
+},
+{
+"w": "Pfefferminz.",
+"start": 48.62,
+"end": 49.275
+}
+]
+},
+{
+"text": "Michael atmet aus, und die Hühner bekommen Gänsehaut.",
+"start": 49.331,
+"end": 52.191,
+"words": [
+{
+"w": "Michael",
+"start": 49.331,
+"end": 49.75
+},
+{
+"w": "atmet",
+"start": 49.75,
+"end": 50.126
+},
+{
+"w": "aus,",
+"start": 50.126,
+"end": 50.441
+},
+{
+"w": "und",
+"start": 50.441,
+"end": 50.592
+},
+{
+"w": "die",
+"start": 50.592,
+"end": 50.761
+},
+{
+"w": "Hühner",
+"start": 50.761,
+"end": 51.137
+},
+{
+"w": "bekommen",
+"start": 51.137,
+"end": 51.609
+},
+{
+"w": "Gänsehaut.",
+"start": 51.609,
+"end": 52.191
+}
+]
+},
+{
+"text": "Doch Günther klaut die Tube.",
+"start": 52.29,
+"end": 53.691,
+"words": [
+{
+"w": "Doch",
+"start": 52.29,
+"end": 52.47
+},
+{
+"w": "Günther",
+"start": 52.47,
+"end": 52.884
+},
+{
+"w": "klaut",
+"start": 52.884,
+"end": 53.169
+},
+{
+"w": "die",
+"start": 53.169,
+"end": 53.38
+},
+{
+"w": "Tube.",
+"start": 53.38,
+"end": 53.691
+}
+]
+},
+{
+"text": "Jetzt hat Günther Schaum vor dem Mund.",
+"start": 53.797,
+"end": 55.388,
+"words": [
+{
+"w": "Jetzt",
+"start": 53.797,
+"end": 54.057
+},
+{
+"w": "hat",
+"start": 54.057,
+"end": 54.212
+},
+{
+"w": "Günther",
+"start": 54.212,
+"end": 54.578
+},
+{
+"w": "Schaum",
+"start": 54.578,
+"end": 54.825
+},
+{
+"w": "vor",
+"start": 54.825,
+"end": 54.98
+},
+{
+"w": "dem",
+"start": 54.98,
+"end": 55.135
+},
+{
+"w": "Mund.",
+"start": 55.135,
+"end": 55.388
+}
+]
+},
+{
+"text": "Michael denkt, er hat Tollwut.",
+"start": 55.443,
+"end": 56.861,
+"words": [
+{
+"w": "Michael",
+"start": 55.443,
+"end": 55.836
+},
+{
+"w": "denkt,",
+"start": 55.836,
+"end": 56.073
+},
+{
+"w": "er",
+"start": 56.073,
+"end": 56.224
+},
+{
+"w": "hat",
+"start": 56.224,
+"end": 56.399
+},
+{
+"w": "Tollwut.",
+"start": 56.399,
+"end": 56.861
+}
+]
+},
+{
+"text": "Es ist nur Minze.",
+"start": 56.964,
+"end": 57.906,
+"words": [
+{
+"w": "Es",
+"start": 56.964,
+"end": 57.126
+},
+{
+"w": "ist",
+"start": 57.126,
+"end": 57.294
+},
+{
+"w": "nur",
+"start": 57.294,
+"end": 57.518
+},
+{
+"w": "Minze.",
+"start": 57.518,
+"end": 57.906
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 57.961,
+"end": 59.123,
+"words": [
+{
+"w": "Verbesserung",
+"start": 57.961,
+"end": 58.556
+},
+{
+"w": "Nummer",
+"start": 58.556,
+"end": 58.833
+},
+{
+"w": "drei:",
+"start": 58.833,
+"end": 59.123
+}
+]
+},
+{
+"text": "Zahnseide.",
+"start": 59.153,
+"end": 59.862,
+"words": [
+{
+"w": "Zahnseide.",
+"start": 59.153,
+"end": 59.862
+}
+]
+},
+{
+"text": "Zwischen seinen Zähnen findet er Brombeerkerne von zweitausendeinundzwanzig.",
+"start": 59.917,
+"end": 63.644,
+"words": [
+{
+"w": "Zwischen",
+"start": 59.917,
+"end": 60.254
+},
+{
+"w": "seinen",
+"start": 60.254,
+"end": 60.58
+},
+{
+"w": "Zähnen",
+"start": 60.58,
+"end": 60.942
+},
+{
+"w": "findet",
+"start": 60.942,
+"end": 61.268
+},
+{
+"w": "er",
+"start": 61.268,
+"end": 61.431
+},
+{
+"w": "Brombeerkerne",
+"start": 61.431,
+"end": 62.156
+},
+{
+"w": "von",
+"start": 62.156,
+"end": 62.319
+},
+{
+"w": "zweitausendeinundzwanzig.",
+"start": 62.319,
+"end": 63.644
+}
+]
+},
+{
+"text": "Die Hühner stehen schon Schlange.",
+"start": 63.674,
+"end": 65.045,
+"words": [
+{
+"w": "Die",
+"start": 63.674,
+"end": 63.821
+},
+{
+"w": "Hühner",
+"start": 63.821,
+"end": 64.177
+},
+{
+"w": "stehen",
+"start": 64.177,
+"end": 64.478
+},
+{
+"w": "schon",
+"start": 64.478,
+"end": 64.675
+},
+{
+"w": "Schlange.",
+"start": 64.675,
+"end": 65.045
+}
+]
+},
+{
+"text": "Die Lücke bleibt.",
+"start": 65.1,
+"end": 66.112,
+"words": [
+{
+"w": "Die",
+"start": 65.1,
+"end": 65.298
+},
+{
+"w": "Lücke",
+"start": 65.298,
+"end": 65.752
+},
+{
+"w": "bleibt.",
+"start": 65.752,
+"end": 66.112
+}
+]
+},
+{
+"text": "Dafür kann Michael jetzt pfeifen, und die Vögel pfeifen zurück.",
+"start": 66.13,
+"end": 69.138,
+"words": [
+{
+"w": "Dafür",
+"start": 66.13,
+"end": 66.505
+},
+{
+"w": "kann",
+"start": 66.505,
+"end": 66.674
+},
+{
+"w": "Michael",
+"start": 66.674,
+"end": 67.049
+},
+{
+"w": "jetzt",
+"start": 67.049,
+"end": 67.237
+},
+{
+"w": "pfeifen,",
+"start": 67.237,
+"end": 67.655
+},
+{
+"w": "und",
+"start": 67.655,
+"end": 67.805
+},
+{
+"w": "die",
+"start": 67.805,
+"end": 67.974
+},
+{
+"w": "Vögel",
+"start": 67.974,
+"end": 68.387
+},
+{
+"w": "pfeifen",
+"start": 68.387,
+"end": 68.762
+},
+{
+"w": "zurück.",
+"start": 68.762,
+"end": 69.138
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 69.285,
+"end": 69.719,
+"words": [
+{
+"w": "Vorher:",
+"start": 69.285,
+"end": 69.719
+}
+]
+},
+{
+"text": "Zähne wie ein alter Gartenzaun.",
+"start": 69.827,
+"end": 71.555,
+"words": [
+{
+"w": "Zähne",
+"start": 69.827,
+"end": 70.236
+},
+{
+"w": "wie",
+"start": 70.236,
+"end": 70.406
+},
+{
+"w": "ein",
+"start": 70.406,
+"end": 70.577
+},
+{
+"w": "alter",
+"start": 70.577,
+"end": 70.917
+},
+{
+"w": "Gartenzaun.",
+"start": 70.917,
+"end": 71.555
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 71.611,
+"end": 72.085,
+"words": [
+{
+"w": "Jetzt:",
+"start": 71.611,
+"end": 72.085
+}
+]
+},
+{
+"text": "wie frischer Schnee.",
+"start": 72.14,
+"end": 73.176,
+"words": [
+{
+"w": "wie",
+"start": 72.14,
+"end": 72.417
+},
+{
+"w": "frischer",
+"start": 72.417,
+"end": 72.861
+},
+{
+"w": "Schnee.",
+"start": 72.861,
+"end": 73.176
+}
+]
+},
+{
+"text": "Michael lächelt wieder seine Ziege an.",
+"start": 73.242,
+"end": 75.079,
+"words": [
+{
+"w": "Michael",
+"start": 73.242,
+"end": 73.635
+},
+{
+"w": "lächelt",
+"start": 73.635,
+"end": 73.988
+},
+{
+"w": "wieder",
+"start": 73.988,
+"end": 74.247
+},
+{
+"w": "seine",
+"start": 74.247,
+"end": 74.544
+},
+{
+"w": "Ziege",
+"start": 74.544,
+"end": 74.915
+},
+{
+"w": "an.",
+"start": 74.915,
+"end": 75.079
+}
+]
+},
+{
+"text": "Diesmal bleibt sie.",
+"start": 75.135,
+"end": 76.081,
+"words": [
+{
+"w": "Diesmal",
+"start": 75.135,
+"end": 75.581
+},
+{
+"w": "bleibt",
+"start": 75.581,
+"end": 75.884
+},
+{
+"w": "sie.",
+"start": 75.884,
+"end": 76.081
+}
+]
+},
+{
+"text": "Nur fällt jetzt noch mehr auf, wie Michael riecht.",
+"start": 76.133,
+"end": 78.474,
+"words": [
+{
+"w": "Nur",
+"start": 76.133,
+"end": 76.391
+},
+{
+"w": "fällt",
+"start": 76.391,
+"end": 76.6
+},
+{
+"w": "jetzt",
+"start": 76.6,
+"end": 76.828
+},
+{
+"w": "noch",
+"start": 76.828,
+"end": 77.038
+},
+{
+"w": "mehr",
+"start": 77.038,
+"end": 77.303
+},
+{
+"w": "auf,",
+"start": 77.303,
+"end": 77.513
+},
+{
+"w": "wie",
+"start": 77.513,
+"end": 77.76
+},
+{
+"w": "Michael",
+"start": 77.76,
+"end": 78.123
+},
+{
+"w": "riecht.",
+"start": 78.123,
+"end": 78.474
+}
+]
+},
+{
+"text": "Und dass seine Arme haariger sind als Günther.",
+"start": 78.53,
+"end": 80.909,
+"words": [
+{
+"w": "Und",
+"start": 78.53,
+"end": 78.765
+},
+{
+"w": "dass",
+"start": 78.765,
+"end": 78.949
+},
+{
+"w": "seine",
+"start": 78.949,
+"end": 79.262
+},
+{
+"w": "Arme",
+"start": 79.262,
+"end": 79.63
+},
+{
+"w": "haariger",
+"start": 79.63,
+"end": 80.152
+},
+{
+"w": "sind",
+"start": 80.152,
+"end": 80.33
+},
+{
+"w": "als",
+"start": 80.33,
+"end": 80.495
+},
+{
+"w": "Günther.",
+"start": 80.495,
+"end": 80.909
+}
+]
+},
+{
+"text": "Soll Michael sich endlich richtig waschen?",
+"start": 80.964,
+"end": 82.87,
+"words": [
+{
+"w": "Soll",
+"start": 80.964,
+"end": 81.222
+},
+{
+"w": "Michael",
+"start": 81.222,
+"end": 81.524
+},
+{
+"w": "sich",
+"start": 81.524,
+"end": 81.73
+},
+{
+"w": "endlich",
+"start": 81.73,
+"end": 82.106
+},
+{
+"w": "richtig",
+"start": 82.106,
+"end": 82.5
+},
+{
+"w": "waschen?",
+"start": 82.5,
+"end": 82.87
+}
+]
+},
+{
+"text": "Oder soll er seine Körperhaare loswerden?",
+"start": 82.87,
+"end": 84.802,
+"words": [
+{
+"w": "Oder",
+"start": 82.87,
+"end": 83.169
+},
+{
+"w": "soll",
+"start": 83.169,
+"end": 83.338
+},
+{
+"w": "er",
+"start": 83.338,
+"end": 83.449
+},
+{
+"w": "seine",
+"start": 83.449,
+"end": 83.73
+},
+{
+"w": "Körperhaare",
+"start": 83.73,
+"end": 84.309
+},
+{
+"w": "loswerden?",
+"start": 84.309,
+"end": 84.802
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 84.858,
+"end": 86.039,
+"words": [
+{
+"w": "Kommentiert",
+"start": 84.858,
+"end": 85.512
+},
+{
+"w": "ein",
+"start": 85.512,
+"end": 85.704
+},
+{
+"w": "Wort.",
+"start": 85.704,
+"end": 86.039
+}
+]
+}
+],
+"duration": 86.29
+}

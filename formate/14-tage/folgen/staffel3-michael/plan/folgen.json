@@ -33,5 +33,28 @@
    "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt' }) in src/figuren.js"
   },
   "hinweis": "Lauf „Michael Teil 1“ 29.12.: Stimme Richard 1 Take (85,4 s roh → 69,0 s geschnitten), Szenen src/video_f1.js (3 Prüfrunden), Mix 12,0 dB. HQ-Render 2x, 1 Worker seit 29.12. ~18:50 aus Kopie /home/claude/r1, 2070 Bilder."
+ },
+ {
+  "n": 2,
+  "titel": "Tag 2 – ZÄHNE: Ziege flieht vorm Lächeln, Stock/Zweig-Tannennadel-Bürste/Asche-Paste (grau)/Fichtennadel-Tee (spuckt auf Günther) scheitern, Reise-Set aus dem alten Büro-Rucksack (Zahnbürste, Pfefferminz-Zahnpasta, Zahnseide mit Brombeerkernen von 2021), Günther klaut die Tube (Minzschaum, „Tollwut?“), Lücke bleibt → pfeift mit den Vögeln",
+  "abstimmung": "Abstimmung 1 BART/ZÄHNE – Verlierer-Folge (Vorlauf → Option B ZÄHNE laut Staffelplan)",
+  "abstimmung_ende": [
+   "WASCHEN",
+   "KÖRPERHAARE"
+  ],
+  "slot": "2026-12-31 10:00",
+  "status": "skript",
+  "dauer_s": 86.3,
+  "michael_stand_nach": {
+   "bart": "gepflegt (wie nach F1)",
+   "zaehne": "weiß, vorne oben eine Lücke (bleibt, Pfeif-Gag)",
+   "haare": "lang/wild wie F0",
+   "koerperhaare": "wie F0",
+   "kleidung": "Fellweste/Lumpen wie F0",
+   "stink": "Stinkwolke wie F0",
+   "naegel": "lang wie F0",
+   "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }) in src/figuren.js (zahnReihe: Einzelzähne, Lücke per luecke:false entfernbar)"
+  },
+  "hinweis": "Lauf „Michael Teil 2“ 29.12.: Stimme Richard 1 Take (106,4 s roh → 86,3 s geschnitten). Szenen folgen (src/video_f2.js)."
  }
 ]

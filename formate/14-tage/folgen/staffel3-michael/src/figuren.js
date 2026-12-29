@@ -93,6 +93,7 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
     for (let k = 0; k < 9; k++) { const a = Math.PI * (0.15 + 0.7 * k / 8) + Math.PI * (k % 2) + R() * 0.2; const rr = 0.42 + R() * 0.12; const p = new THREE.Mesh(new THREE.SphereGeometry(0.11 + R() * 0.1, 14, 10), sm.clone()); p.position.set(Math.cos(a) * rr, 0.05 + R() * 0.5, -Math.abs(Math.sin(a)) * rr * 0.6); p.userData.ph = R() * 7; p.castShadow = false; SW.add(p); }
     U.setStink = (k) => { SW.visible = k > 0.01; SW.children.forEach(p => p.material.opacity = 0.08 * k); U.stinkMul = k; };
     const upd = U.update; U.update = (t) => { upd(t); SW.children.forEach((p, i) => { p.position.y += Math.sin(t * 0.8 + p.userData.ph) * 0.0008; p.scale.setScalar(1 + 0.08 * Math.sin(t * 1.3 + p.userData.ph)); }); }; }
+  if (o.zaehne) zahnReihe(d, { farbe: o.zaehne, luecke: o.luecke !== false });
   return d;
 }
 // Lathe-Rumpf mit vorne offener Lücke (Weste): eigene Kopie, damit daniel.js-Optionen nicht kollidieren
@@ -218,3 +219,18 @@ export function makeGuenther() {
   return g;
 }
 export { pose };
+
+// ---------- Zähne (Folge 2 „Zähne“, additiv) ----------
+// zahnReihe(d, { farbe: 'gelb'|'grau'|'weiss', luecke: true }) ersetzt den flachen Zahnbalken aus daniel.js durch Einzelzähne (oben 8, unten 6).
+// d.userData.setZahnFarbe('gelb'|'grau'|'weiss'|0xRRGGBB), d.userData.zahnLuecke (Mesh). Ab Folge 2: makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }).
+export const ZAHN_FARBEN = { gelb: 0xd9b23a, grau: 0x7c7a76, weiss: 0xf8f8f2 };
+export function zahnReihe(d, o = {}) { const U = d.userData; if (!U.mouthG) return d; const mg = U.mouthG;
+  if (U.teeth) { U.teeth.visible = false; mg.remove(U.teeth); } mg.children.filter(c => c.isMesh && c !== U.cav && c !== U.lipU && c !== U.lipL && c.position.x > 0.005 && c.position.z > 0.018).forEach(c => mg.remove(c));   // alte Lücke
+  const zm = new THREE.MeshStandardMaterial({ color: ZAHN_FARBEN[o.farbe || 'gelb'], roughness: 0.28, metalness: 0 }); const G = new THREE.Group(); mg.add(G);
+  const tooth = (w, h, x, y, z, ry, dn) => { const g = new THREE.CapsuleGeometry(w * 0.5, h - w, 4, 10); g.scale(1, 1, 0.55); const m = new THREE.Mesh(g, zm); m.position.set(x, y, z); m.rotation.y = ry; if (dn) m.rotation.z = Math.PI; m.castShadow = false; G.add(m); return m; };
+  const N = 8, up = []; for (let i = 0; i < N; i++) { const u = (i + 0.5) / N - 0.5; const x = u * 0.062; const big = Math.abs(u) < 0.15 ? 1.15 : 1; up.push(tooth(0.0078, 0.0145 * big, x, 0.0095 - 0.0012 * big, 0.0215 - 3 * x * x, -x * 9, false)); }
+  for (let i = 0; i < 6; i++) { const u = (i + 0.5) / 6 - 0.5; const x = u * 0.05; tooth(0.0068, 0.012, x, -0.006, 0.019 - 3 * x * x, -x * 9, true); }
+  const gapIdx = 5; up[gapIdx].visible = false; const gap = new THREE.Mesh(new THREE.BoxGeometry(0.007, 0.014, 0.004), new THREE.MeshStandardMaterial({ color: 0x2a0e0c, roughness: 0.9 })); gap.position.copy(up[gapIdx].position).add(new THREE.Vector3(0, 0, -0.003)); G.add(gap);
+  U.zahnLuecke = gap; U.zahnFehlt = up[gapIdx]; const setL = (v) => { gap.visible = v; up[gapIdx].visible = !v; }; setL(o.luecke !== false); U.setZahnLuecke = setL;
+  U.teeth = G; U.zahnMat = zm; U.setZahnFarbe = (c) => zm.color.set(typeof c === 'string' ? ZAHN_FARBEN[c] : c);
+  return d; }
