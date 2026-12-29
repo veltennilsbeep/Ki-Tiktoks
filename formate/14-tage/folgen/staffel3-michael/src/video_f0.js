@@ -58,7 +58,7 @@ const KOM = V(-0.7, HU.FY, -5.82); const schub = new THREE.Group();
   HU.kommode = g; }
 const schubLicht = new THREE.PointLight(0xb8d0ff, 0, 1.5, 2); schubLicht.position.set(0, 0.1, 0.1); schub.add(schubLicht);
 function setSchub(open, shake = 0, t = 0) { schub.position.z = open * 0.32; schub.position.x = shake ? Math.sin(t * 90) * 0.006 * shake : 0; schub.rotation.z = shake ? Math.sin(t * 70) * 0.012 * shake : 0; }
-onHide.push(() => { setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0, 0, 0); axt.visible = false; ruck.visible = false; zunge.visible = false; gu.userData.setPose('sitz'); gu.userData.head.rotation.set(0, 0, 0); gu.userData.arme.forEach((a, i) => a.rotation.set(-0.7, 0, (i ? 1 : -1) * 0.15)); mi.userData.setStink(1); phone.userData.glow.intensity = 0; });
+onHide.push(() => { HU.axt.visible = true; setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0, 0, 0); axt.visible = false; ruck.visible = false; zunge.visible = false; gu.userData.setPose('sitz'); gu.userData.head.rotation.set(0, 0, 0); gu.userData.arme.forEach((a, i) => a.rotation.set(-0.7, 0, (i ? 1 : -1) * 0.15)); mi.userData.setStink(1); phone.userData.glow.intensity = 0; });
 
 // ---------- Schnappschüsse für die Handy-Oberfläche ----------
 const snap = (setup, c, mode) => { hideAll(); setup(); const m = E.setMode('day', mode); E.render(c, m); const cv = document.createElement('canvas'); cv.width = W; cv.height = H; cv.getContext('2d').drawImage(E.renderer.domElement, 0, 0); return cv; };
@@ -97,10 +97,10 @@ function faceCam(d, k, o = {}) { const ty = o.ty ?? 0.1, d0 = o.d0 ?? 1.9, d1 = 
 const SH = [];
 
 // 0 Das ist Michael. – Holz hacken, Günther auf der Schulter
-SH[0] = [(k, t) => { hideAll(); const d = michael([-2.8, 0, 1.35], 0.15, {}, 'smug', t); axt.visible = true; chop(d, k * 0.9 + 0.1); onShoulder(gu2, d, 0.42, -1);
+SH[0] = [(k, t) => { hideAll(); HU.axt.visible = false; const d = michael([-2.8, 0, 1.35], 0.15, {}, 'smug', t); axt.visible = true; chop(d, k * 0.9 + 0.1); onShoulder(gu2, d, 0.42, -1);
   return { c: cam([-2.0, 1.45, 4.6], [-2.3, 1.5, 3.7], [-2.8, 1.25, 1.4], [-2.8, 1.35, 1.4], k, 42, 5), mode: TAG, draw: x => bigLabel(x, '🪓 MICHAEL', [540, 330], since(t, 0.25, 0.25)) }; }];
 // 1 lebt seit fünf Jahren allein im Wald – Drohne über dem Wald
-SH[1] = [(k, t) => { hideAll(); const d = michael([-2.8, 0, 1.35], 0.15, {}, 'neutral', t); axt.visible = true; chop(d, 0.6 + k * 0.4);
+SH[1] = [(k, t) => { hideAll(); HU.axt.visible = false; const d = michael([-2.8, 0, 1.35], 0.15, {}, 'neutral', t); axt.visible = true; chop(d, 0.6 + k * 0.4);
   return { c: cam([4.5, 22, 27], [2.5, 13, 15], [0, 0, -2], [-1, 0.5, 0], k, 50, 30), mode: TAG, draw: x => bigLabel(x, '🌲 SEIT 5 JAHREN ALLEIN', [540, 330], since(t, Ws(1, 'fünf') - 0.1, 0.25)) }; }];
 // 2 Vor fünf Jahren … keine Lust mehr auf seinen Job – Büro (Sepia)
 SH[2] = [(k, t) => { hideAll(); place(bu, [BX, 0, -0.05], Math.PI, { sit: true, seatH: 0.52, typing: true }, 'sad', t);
