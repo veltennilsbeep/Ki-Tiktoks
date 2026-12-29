@@ -59,3 +59,9 @@ Plan, Staffelplan und Skripte: Claude-Doc „Format „14 Tage bis sie kommt“ 
 - Staffel 3 noch nicht entschieden (Ideen im Chat 29.12.); vor dem Bau Figur + Staffelplan mit Nils abstimmen.
 - **Namen (Nils, 29.12.):** Hauptfiguren bekommen immer beliebte Vornamen der Jahrgänge ~2010–2013 (Zielgruppe), damit viele „Ich heiße genauso“ kommentieren – hat bei Daniel/Lena gut geklappt. Schon benutzt: Daniel, Lena, Jonas, Noah (nicht wiederholen).
 - **Staffel 3 = der Waldmann** (Nils, 29.12.): lebt abgeschottet in einer Hütte im Wald, Name/Grund für die 14 Tage/Staffelplan werden im Chat festgelegt.
+
+## Staffel 3: Michael, der Waldmann (Nils, 29.12. – Vorgaben)
+- Namen (Nils' Wahl, geht der Jahrgangs-Regel vor): **Michael** (Waldmann), **Steffi/Stefanie** (die Frau). Waschbär als Running Gag (wohnt bei ihm in der Hütte), mit eigenem Namen.
+- **Welt:** Holzhütte im Wald, **Zaun rundherum**, **Gehege mit ein paar Tieren**, alles, was man zum Leben braucht; draußen eine **provisorische Dusch-Hütte** und eine **Toilette** (Plumpsklo). Rundherum **viele Bäume als Hintergrund** – keine riesige Fläche nötig, aber Hütte + Zaun + Bäume müssen **richtig gut und clean aussehen** (Nils: „lass dir da Zeit“). Welt-Regel gilt: nirgends ein Ende der Welt sichtbar.
+- **Ablauf der Staffel:** erst sein Leben im Wald verbessern (selbstgebaute Lösungen aus der Natur), dann Schritt für Schritt in die normale Menschenwelt (erstes Mal Mall, erster Einkauf – z. B. kauft er sich eine echte Toilette/Dusche). **Eine Folge nur fürs Geldverdienen** (etwas bauen/schnitzen oder gejagtes Fleisch verkaufen).
+- Abstimmungen wie bisher: immer 2 Optionen, eine Folge = Gewinner, die nächste = Verlierer. Wegen Vorlauf gibt **Nils vor, welche Option zuerst** kommt.
