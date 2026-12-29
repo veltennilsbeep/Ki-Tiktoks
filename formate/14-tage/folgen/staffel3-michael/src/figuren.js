@@ -20,9 +20,9 @@ const sphUV = (d, W, H) => { const n = d.clone().normalize(); const th = Math.ac
 export const MICHAEL_TAG0 = { ...TAG1, pickel: 0, fettHaut: 0.35, augenringe: 0.35, blass: 0, muede: 0.3, hautfarbe: 0.22, haarFett: 0.5, frisur: 'ohne', bart: 1, monobraue: 0,
   bauchhaare: 1, rueckenhaare: 1, bauch: 0.25, doppelkinn: 0, buckel: 0.35, fliegen: 0.8, stink: 0.6, zaehne: 1, naegel: 1, flecken: 0, oberteil: 'lumpen', shirtFarbe: '#b4a486',
   hose: 'sack', schuhe: 'barfuss', headset: false, brille: 'keine', falten: 0.8, dreck: 0.8 };
-export const MICHAEL_BUERO = { ...TAG1, pickel: 0, fettHaut: 0.1, augenringe: 0.6, blass: 0.5, muede: 0.6, hautfarbe: 0.05, haarFett: 0, frisur: 'mittelscheitel', bart: 0.15, monobraue: 0,
+export const MICHAEL_BUERO = { ...TAG1, pickel: 0, fettHaut: 0.1, augenringe: 0.6, blass: 0.5, muede: 0.6, hautfarbe: 0.05, haarFett: 0, frisur: 'mittelscheitel', bart: 0, monobraue: 0,
   bauchhaare: 0, rueckenhaare: 0, bauch: 0.3, doppelkinn: 0, buckel: 0.5, fliegen: 0, stink: 0, zaehne: 0, naegel: 0, flecken: 0, oberteil: 'hemd', hose: 'anzug', schuhe: 'sneaker',
-  headset: false, brille: 'keine', falten: 0.3, dreck: 0, haarFarbe: 0x5a4028 };
+  headset: false, brille: 'keine', falten: 0.95, dreck: 0, frisur: 'ohne' };
 export const STEFFI = { ...TAG1, pickel: 0, fettHaut: 0, augenringe: 0.1, blass: 0.15, muede: 0, hautfarbe: 0.06, haarFett: 0, frisur: 'ohne', bart: 0, monobraue: 0, bauchhaare: 0, rueckenhaare: 0,
   bauch: 0.08, doppelkinn: 0, buckel: 0, fliegen: 0, stink: 0, zaehne: 0, naegel: 0, flecken: 0, oberteil: 'bluse', shirtFarbe: '#5f8a6e', hose: 'jeans', schuhe: 'sneaker', headset: false,
   brille: 'keine', augen: 'rund', falten: 0.6, dreck: 0 };
@@ -32,7 +32,7 @@ const HAAR_M = 0x3a2616, GRAU = 0x7a7268;
 // ---------- Michael ----------
 export function makeMichael(state = MICHAEL_TAG0, o = {}) {
   const d = createDaniel(state); d.name = 'Michael'; const U = d.userData; const st = U.state; const H = U.head, T = U.torso;
-  if (o.buero) { addKrawatte(d); return d; }
+  if (o.buero) { addKrawatte(d); bueroLook(d); return d; }
   SEED = 7;
   const mat = hairMat(HAAR_M, { seed: 5 }), matG = hairMat(GRAU, { seed: 8 }), matD = hairMat(0x3a2818, { glanz: false, seed: 4 });
   const add = (par, geo, m = mat) => { const me = new THREE.Mesh(geo, m); me.castShadow = true; me.receiveShadow = true; par.add(me); return me; };
@@ -98,6 +98,24 @@ function torsoGeoLocal(st, y0, y1, off, gap) { const pts = []; const NS = 22, NA
   for (let i = 0; i <= NS; i++) for (let j = 0; j <= NA; j++) { const y = y0 + (y1 - y0) * i / NS, ph = gap + (Math.PI * 2 - 2 * gap) * j / NA; const p = torsoSurface(st, ph, y, off); pos.push(p.x, p.y, p.z); uv.push(j / NA * 3, i / NS * 1.4); }
   for (let i = 0; i < NS; i++) for (let j = 0; j < NA; j++) { const a = i * (NA + 1) + j, b = a + NA + 1; idx.push(a, a + 1, b, b, a + 1, b + 1); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g; }
+// Büro-Michael (Nils 29.12.: nicht wie Daniel): geleckter Seitenscheitel, eckiges Kinn, längere Nase, größere Ohren, graue Schläfen, kräftige gerade Brauen
+function bueroLook(d) { const U = d.userData, H = U.head; SEED = 31; const col = 0x2a1c12; const gel = hairMat(col, { seed: 21 }); const grau = hairMat(0x8a8478, { seed: 22 });
+  const add = (geo, m = gel) => { const me = new THREE.Mesh(geo, m); me.castShadow = true; me.receiveShadow = true; H.add(me); return me; };
+  const line = th => { const f = Math.cos(th); return 0.72 * smooth(0.35, 0.95, f) + 0.12 - 0.5 * smooth(-0.1, -1, f); };   // Geheimratsecken: Stirn höher
+  add(capGeo(0.01, line), hairMat(col, { seed: 23 }));
+  const top = (x, z) => 0.16 + 0.1696 * Math.sqrt(Math.max(0, 1 - (x * x + z * z) / 0.0256));
+  const PX = -0.075;   // Scheitel auf der (vom Betrachter) linken Seite
+  for (let k = 0; k < 7; k++) { const zc = 0.115 - k * 0.032; const pts = [];
+    for (let i = 0; i <= 8; i++) { const x = PX + (0.16 - PX) * i / 8; const xx = Math.min(x, 0.152); const r2 = xx * xx + zc * zc; const y = r2 < 0.0256 ? top(xx, zc) : 0.16; pts.push(V(xx, y + 0.008 + (k === 0 ? 0.018 * Math.sin(i / 8 * Math.PI) : 0), zc - 0.004 * i)); }
+    pts.push(V(0.157, 0.215, zc - 0.03)); add(lockGeo(pts, () => 0.04, s => 0.007 * (1 - 0.5 * smooth(0.85, 1, s)), { u0: k * 0.2, uw: 0.2, ns: 24, nw: 6, normal: p => p.clone().sub(V(0, 0.16, 0)).normalize() })); }
+  for (let k = 0; k < 5; k++) { const zc = 0.1 - k * 0.038; const pts = []; for (let i = 0; i <= 5; i++) { const x = PX - (0.152 + PX) * i / 5; const r2 = x * x + zc * zc; pts.push(V(x, (r2 < 0.0256 ? top(x, zc) : 0.16) + 0.008, zc)); } pts.push(V(-0.157, 0.22, zc - 0.01));
+    add(lockGeo(pts, () => 0.042, () => 0.006, { u0: 0.5 + k * 0.2, uw: 0.2, ns: 16, nw: 6, normal: p => p.clone().sub(V(0, 0.16, 0)).normalize() })); }
+  add(lockGeo([V(PX, top(PX, 0.12) + 0.012, 0.12), V(PX, top(PX, 0) + 0.012, 0), V(PX, top(PX, -0.1) + 0.012, -0.1)], () => 0.004, () => 0.0006, { bulge: 0 }), M({ color: 0x1a120c }));   // Scheitel-Linie
+  for (const sx of [-1, 1]) add(lockGeo([onSkull(sx * 1.35, 0.42, 0.012), onSkull(sx * 1.45, 0.25, 0.012), onSkull(sx * 1.5, 0.08, 0.012)], () => 0.035, () => 0.006, { ns: 10, nw: 4 }), grau);   // graue Schläfen
+  const sch = hairMat(col, { seed: 24 }); for (const sx of [-1, 1]) add(lockGeo([V(sx * 0.003, 0.118, 0.17), V(sx * 0.026, 0.112, 0.167), V(sx * 0.046, 0.1, 0.158), V(sx * 0.054, 0.088, 0.15)], s => 0.022 - 0.008 * smooth(0.6, 1, s), () => 0.009, { normal: p => V(p.x * 0.4, 0.2, 1).normalize(), u0: sx > 0 ? 0.1 : 0.6, uw: 0.2, ns: 12 }), sch);   // gepflegter Schnauzer
+  H.children.forEach(m => { if (!m.isMesh) return; const p = m.position; if (Math.abs(p.x) < 0.01 && Math.abs(p.y - 0.14) < 0.01 && Math.abs(p.z - 0.165) < 0.01) { m.scale.set(0.95, 1.3, 1.25); m.position.y = 0.13; } if (Math.abs(Math.abs(p.x) - 0.158) < 0.01 && Math.abs(p.y - 0.16) < 0.01) m.scale.multiplyScalar(1.3); });
+  U.brows?.forEach(b => b.scale.set(1.25, 1.5, 1.3));
+}
 function addKrawatte(d) { const U = d.userData, st = U.state, T = U.torso; const tm = M({ color: 0x8a1e24, roughness: 0.5 });
   const top = torsoSurface(st, 0, 0.575, 0.03); T.add(box(0.035, 0.03, 0.02, tm, top.x, top.y, top.z + 0.005, 0.006));
   const pts = []; for (let k = 0; k <= 8; k++) { const y = 0.56 - k * 0.055; pts.push(torsoSurface(st, 0, y, 0.026)); }
