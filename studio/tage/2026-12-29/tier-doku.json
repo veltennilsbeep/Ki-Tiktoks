@@ -1,0 +1,17 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-29-tier-doku-wellensittich-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-29-wellensittich-rettung",
+   "titel": "Das gerettete Tier ist ein Wellensittich (Rettungs-Reihe Folge 11)",
+   "slot": "10:00",
+   "status": "in_arbeit",
+   "stand": "code",
+   "fuer": "2026-12-30",
+   "abfrage": "Ratte vs. Leopardgecko",
+   "hinweis_lauf2": "Tierheim-Stand: Sittich-Voliere rechts in der Raummitte (code/sittvol.js, SV x 0,8…1,36, z 0,32…1,32, Dach 1,45, Spielplatz oben bis 1,72), Knabberbaum, Leiter, Pickstein, Freiflug-Spielplatz mit Kolbenhirse, Riegel an der Frettchen-Zaun-Tür (O.boltG). Sittiche code/sittich.js (makeSittichHQ a/b, poseSittich). Ab Folge 12 alles fertig: SV_FERTIG (cloth 0). Intro-Landepunkt S0 = (1,15; 1,62). Telefon Folge 12: neues Paar. Details RETTUNGS-REIHE.md Folge 11.",
+   "skript": "skripte/2026-12-29-tier-doku-wellensittich-rettung.md"
+  }
+ ]
+}
