@@ -177,3 +177,4 @@
 - 27.12. (Lauf B, 06:37): Ziel 28.12. 18:00 schon belegt (F17 Finale, TikTok 485006856 + YouTube 485006746, geprüft) → nichts gebaut. Staffel 2 ist damit komplett eingeplant; Lauf A/B haben ab jetzt kein Ziel, bis Nils entscheidet.
 - 28.12. (Lauf A, 05:37): Ziel 29.12. 10:00 in Metricool frei, Staffel 2 endet aber heute 18:00 mit F17 (eingeplant, geprüft) → laut README nichts gebaut. Ab morgen kommt auf ron.films nichts mehr, bis Nils sagt, wie es weitergeht (Staffel 3?).
 - 28.12. (Lauf B, 06:37): Ziel 29.12. 18:00 in Metricool frei, Staffel 2 ist aber mit F17 (heute 18:00, eingeplant, geprüft) zu Ende → laut README nichts gebaut. Lauf A/B warten auf Nils' Staffel-3-Entscheidung.
+- 29.12. (Lauf A, 05:37): Ziel 30.12. 10:00 in Metricool frei (ron.films 29.–30.12. komplett leer), Staffel 2 ist mit F17 (28.12. 18:00) aber zu Ende und Nils hat noch keine Staffel 3 vorgegeben → laut README nichts gebaut. Nils per PushNotification erinnert.
