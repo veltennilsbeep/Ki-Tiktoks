@@ -113,14 +113,16 @@ const bartP = (d, x = 0.0, y = -0.07, z = 0.2) => wpos(d.userData.head, [x, y, z
 function handAnBart(d, w = 0) { const U = d.userData; U.arms[1].rotation.set(-1.55 + w * 0.08, 0, -0.55); U.elbows[1].rotation.set(-1.75, 0.25, 0); d.updateMatrixWorld(true); }
 function strokeBeard(d, t) { const U = d.userData; U.arms[0].rotation.set(-1.4, 0, 0.5); U.elbows[0].rotation.set(-1.7 - 0.12 * Math.sin(t * 5), -0.2, 0); d.updateMatrixWorld(true); }
 // Sitzen im Schaukelstuhl auf der Veranda mit Suppe (spoon 0 = Schale, 1 = Mund)
-const SITZ = [-3.95, 0, 4.0], SITZ_RY = -0.3;   // auf einem Baumstumpf an der Feuerstelle (Topf über dem Feuer)
+const SITZ = [-3.95, 0, 4.0], SITZ_RY = 0.25;   // auf einem Baumstumpf an der Feuerstelle (Topf über dem Feuer)
 const hocker = stump(0.24, 0.42, SITZ[0], 0, SITZ[2] - 0.08); E.scene.add(hocker);
 const topf = (() => { const g = new THREE.Group(); g.position.set(HU.FEUER.x, 0, HU.FEUER.z); const ei = M({ color: 0x2a2a2e, metalness: 0.6, roughness: 0.45 }); for (const a of [0, 2.1, 4.2]) { const st2 = cyl(0.015, 0.015, 1.05, ei, Math.cos(a) * 0.45, 0.5, Math.sin(a) * 0.45, 6); st2.rotation.set(Math.sin(a) * 0.42, 0, -Math.cos(a) * 0.42); g.add(st2); }
   const pr = []; for (let i = 0; i <= 8; i++) { const k = i / 8; pr.push(new THREE.Vector2(0.1 + 0.08 * Math.sin(k * Math.PI * 0.6), k * 0.2)); } const kt = new THREE.Mesh(new THREE.LatheGeometry(pr, 20), new THREE.MeshStandardMaterial({ color: 0x2a2a2e, metalness: 0.6, roughness: 0.45, side: THREE.DoubleSide })); kt.position.y = 0.42; kt.castShadow = true; g.add(kt); const su = new THREE.Mesh(new THREE.CircleGeometry(0.17, 20), suppeM); su.rotation.x = -Math.PI / 2; su.position.y = 0.6; g.add(su); g.add(cyl(0.004, 0.004, 0.4, ei, 0, 0.82, 0, 4)); return g; })(); E.scene.add(topf);
-function suppe(d, sp, t, o = {}) { const U = d.userData; d.rotation.x = -0.05 + Math.sin(t * 2.2) * 0.02; U.arms[0].rotation.set(-0.85, 0, 0.32); U.elbows[0].rotation.set(-1.0, 0, -0.25);
-  U.arms[1].rotation.set(-0.85 - 1.05 * sp, 0, -0.3 - 0.25 * sp); U.elbows[1].rotation.set(-1.0 - 1.0 * sp, 0.25 * sp, 0); d.updateMatrixWorld(true);
-  const bp = wpos(U.hands[0], [0.0, -0.1, 0.07]); schale.visible = true; schale.position.copy(bp).add(V(0, -0.03, 0)); schale.rotation.set(0, d.rotation.y, 0);
-  const mouth = o.target ?? wpos(U.head, [0, 0.085, 0.24]); const lp = V(bp.x, bp.y + 0.03, bp.z).lerp(mouth, ease(sp)); loeffel.visible = true; loeffel.position.copy(lp); loeffel.rotation.set(0.2 - 0.35 * sp, d.rotation.y + 0.3, 0); return { bp, lp }; }
+function suppe(d, sp, t, o = {}) { const U = d.userData; d.rotation.x = -0.05 + Math.sin(t * 2.2) * 0.02; const e = ease(sp);
+  U.arms[0].rotation.set(-0.75, 0, 0.12); U.elbows[0].rotation.set(-1.15, 0, -0.1);
+  U.arms[1].rotation.set(-0.7 - 1.3 * e, 0, -0.15 - 0.4 * e); U.elbows[1].rotation.set(-1.25 - 0.85 * e, 0.3 * e, 0); d.updateMatrixWorld(true);
+  const bp = wpos(U.hands[0], [0.03, -0.11, 0.06]); schale.visible = true; schale.position.copy(bp).add(V(0, -0.035, 0)); schale.rotation.set(0, d.rotation.y, 0);
+  const hp = wpos(U.hands[1], [0, -0.12, 0.03]); const tip = o.target ?? wpos(U.head, [0, 0.085, 0.22]); const lp = hp.clone().lerp(tip, 0.75 * ease(clamp((sp - 0.55) / 0.45)));
+  loeffel.visible = true; loeffel.position.copy(lp); loeffel.rotation.set(0.2 - 0.35 * sp, d.rotation.y + 0.3, 0); return { bp, lp }; }
 const VOR = [-2.8, 0, 1.35];   // Michael am Hackklotz
 const SH = [];
 
