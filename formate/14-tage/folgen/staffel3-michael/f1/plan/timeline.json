@@ -1,0 +1,1421 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.185
+},
+{
+"w": "ist",
+"start": 0.185,
+"end": 0.407
+},
+{
+"w": "Michael.",
+"start": 0.407,
+"end": 0.889
+}
+]
+},
+{
+"text": "Michael isst gerade Suppe.",
+"start": 1.068,
+"end": 2.444,
+"words": [
+{
+"w": "Michael",
+"start": 1.068,
+"end": 1.455
+},
+{
+"w": "isst",
+"start": 1.455,
+"end": 1.67
+},
+{
+"w": "gerade",
+"start": 1.67,
+"end": 2.095
+},
+{
+"w": "Suppe.",
+"start": 2.095,
+"end": 2.444
+}
+]
+},
+{
+"text": "Die Hälfte davon landet in seinem Bart.",
+"start": 2.499,
+"end": 4.481,
+"words": [
+{
+"w": "Die",
+"start": 2.499,
+"end": 2.659
+},
+{
+"w": "Hälfte",
+"start": 2.659,
+"end": 3.006
+},
+{
+"w": "davon",
+"start": 3.006,
+"end": 3.409
+},
+{
+"w": "landet",
+"start": 3.409,
+"end": 3.718
+},
+{
+"w": "in",
+"start": 3.718,
+"end": 3.883
+},
+{
+"w": "seinem",
+"start": 3.883,
+"end": 4.174
+},
+{
+"w": "Bart.",
+"start": 4.174,
+"end": 4.481
+}
+]
+},
+{
+"text": "Und Günther fischt dort eine Nuss vom letzten Herbst raus.",
+"start": 4.55,
+"end": 7.33,
+"words": [
+{
+"w": "Und",
+"start": 4.55,
+"end": 4.765
+},
+{
+"w": "Günther",
+"start": 4.765,
+"end": 5.199
+},
+{
+"w": "fischt",
+"start": 5.199,
+"end": 5.44
+},
+{
+"w": "dort",
+"start": 5.44,
+"end": 5.632
+},
+{
+"w": "eine",
+"start": 5.632,
+"end": 5.954
+},
+{
+"w": "Nuss",
+"start": 5.954,
+"end": 6.189
+},
+{
+"w": "vom",
+"start": 6.189,
+"end": 6.387
+},
+{
+"w": "letzten",
+"start": 6.387,
+"end": 6.747
+},
+{
+"w": "Herbst",
+"start": 6.747,
+"end": 7.037
+},
+{
+"w": "raus.",
+"start": 7.037,
+"end": 7.33
+}
+]
+},
+{
+"text": "Und das war Michael vor einem Tag, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 7.385,
+"end": 11.276,
+"words": [
+{
+"w": "Und",
+"start": 7.385,
+"end": 7.59
+},
+{
+"w": "das",
+"start": 7.59,
+"end": 7.775
+},
+{
+"w": "war",
+"start": 7.775,
+"end": 7.997
+},
+{
+"w": "Michael",
+"start": 7.997,
+"end": 8.312
+},
+{
+"w": "vor",
+"start": 8.312,
+"end": 8.479
+},
+{
+"w": "einem",
+"start": 8.479,
+"end": 8.812
+},
+{
+"w": "Tag,",
+"start": 8.812,
+"end": 9.127
+},
+{
+"w": "als",
+"start": 9.127,
+"end": 9.331
+},
+{
+"w": "nach",
+"start": 9.331,
+"end": 9.522
+},
+{
+"w": "fünf",
+"start": 9.522,
+"end": 9.738
+},
+{
+"w": "Jahren",
+"start": 9.738,
+"end": 10.072
+},
+{
+"w": "sein",
+"start": 10.072,
+"end": 10.276
+},
+{
+"w": "Handy",
+"start": 10.276,
+"end": 10.572
+},
+{
+"w": "geklingelt",
+"start": 10.572,
+"end": 11.072
+},
+{
+"w": "hat.",
+"start": 11.072,
+"end": 11.276
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 11.39,
+"end": 12.483,
+"words": [
+{
+"w": "Ein",
+"start": 11.39,
+"end": 11.591
+},
+{
+"w": "Match",
+"start": 11.591,
+"end": 11.886
+},
+{
+"w": "mit",
+"start": 11.886,
+"end": 12.069
+},
+{
+"w": "Steffi.",
+"start": 12.069,
+"end": 12.483
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 12.513,
+"end": 13.169,
+"words": [
+{
+"w": "Das",
+"start": 12.513,
+"end": 12.728
+},
+{
+"w": "Problem:",
+"start": 12.728,
+"end": 13.169
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in dreizehn Tagen.",
+"start": 13.54,
+"end": 17.654,
+"words": [
+{
+"w": "Michael",
+"start": 13.54,
+"end": 13.893
+},
+{
+"w": "hat",
+"start": 13.893,
+"end": 14.034
+},
+{
+"w": "seit",
+"start": 14.034,
+"end": 14.25
+},
+{
+"w": "fünf",
+"start": 14.25,
+"end": 14.447
+},
+{
+"w": "Jahren",
+"start": 14.447,
+"end": 14.803
+},
+{
+"w": "keinen",
+"start": 14.803,
+"end": 15.141
+},
+{
+"w": "Menschen",
+"start": 15.141,
+"end": 15.479
+},
+{
+"w": "gesehen,",
+"start": 15.479,
+"end": 15.945
+},
+{
+"w": "und",
+"start": 15.945,
+"end": 16.105
+},
+{
+"w": "das",
+"start": 16.105,
+"end": 16.265
+},
+{
+"w": "Date",
+"start": 16.265,
+"end": 16.584
+},
+{
+"w": "ist",
+"start": 16.584,
+"end": 16.744
+},
+{
+"w": "in",
+"start": 16.744,
+"end": 16.904
+},
+{
+"w": "dreizehn",
+"start": 16.904,
+"end": 17.297
+},
+{
+"w": "Tagen.",
+"start": 17.297,
+"end": 17.654
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 17.737,
+"end": 18.699,
+"words": [
+{
+"w": "Ihr",
+"start": 17.737,
+"end": 17.907
+},
+{
+"w": "habt",
+"start": 17.907,
+"end": 18.114
+},
+{
+"w": "kommentiert:",
+"start": 18.114,
+"end": 18.699
+}
+]
+},
+{
+"text": "Bart.",
+"start": 18.82,
+"end": 19.291,
+"words": [
+{
+"w": "Bart.",
+"start": 18.82,
+"end": 19.291
+}
+]
+},
+{
+"text": "Michael kennt genau ein Werkzeug, die Axt.",
+"start": 19.347,
+"end": 21.688,
+"words": [
+{
+"w": "Michael",
+"start": 19.347,
+"end": 19.766
+},
+{
+"w": "kennt",
+"start": 19.766,
+"end": 20.031
+},
+{
+"w": "genau",
+"start": 20.031,
+"end": 20.447
+},
+{
+"w": "ein",
+"start": 20.447,
+"end": 20.656
+},
+{
+"w": "Werkzeug,",
+"start": 20.656,
+"end": 21.195
+},
+{
+"w": "die",
+"start": 21.195,
+"end": 21.386
+},
+{
+"w": "Axt.",
+"start": 21.386,
+"end": 21.688
+}
+]
+},
+{
+"text": "Günther hält sich die Augen zu.",
+"start": 21.755,
+"end": 23.233,
+"words": [
+{
+"w": "Günther",
+"start": 21.755,
+"end": 22.148
+},
+{
+"w": "hält",
+"start": 22.148,
+"end": 22.316
+},
+{
+"w": "sich",
+"start": 22.316,
+"end": 22.485
+},
+{
+"w": "die",
+"start": 22.485,
+"end": 22.653
+},
+{
+"w": "Augen",
+"start": 22.653,
+"end": 22.989
+},
+{
+"w": "zu.",
+"start": 22.989,
+"end": 23.233
+}
+]
+},
+{
+"text": "Michael holt aus und trifft nur den Hackklotz.",
+"start": 23.289,
+"end": 25.607,
+"words": [
+{
+"w": "Michael",
+"start": 23.289,
+"end": 23.718
+},
+{
+"w": "holt",
+"start": 23.718,
+"end": 23.963
+},
+{
+"w": "aus",
+"start": 23.963,
+"end": 24.227
+},
+{
+"w": "und",
+"start": 24.227,
+"end": 24.436
+},
+{
+"w": "trifft",
+"start": 24.436,
+"end": 24.699
+},
+{
+"w": "nur",
+"start": 24.699,
+"end": 24.926
+},
+{
+"w": "den",
+"start": 24.926,
+"end": 25.134
+},
+{
+"w": "Hackklotz.",
+"start": 25.134,
+"end": 25.607
+}
+]
+},
+{
+"text": "Die Axt steckt fest.",
+"start": 25.72,
+"end": 26.749,
+"words": [
+{
+"w": "Die",
+"start": 25.72,
+"end": 25.93
+},
+{
+"w": "Axt",
+"start": 25.93,
+"end": 26.218
+},
+{
+"w": "steckt",
+"start": 26.218,
+"end": 26.452
+},
+{
+"w": "fest.",
+"start": 26.452,
+"end": 26.749
+}
+]
+},
+{
+"text": "Der Bart ist noch genauso lang.",
+"start": 26.815,
+"end": 28.243,
+"words": [
+{
+"w": "Der",
+"start": 26.815,
+"end": 27.004
+},
+{
+"w": "Bart",
+"start": 27.004,
+"end": 27.238
+},
+{
+"w": "ist",
+"start": 27.238,
+"end": 27.399
+},
+{
+"w": "noch",
+"start": 27.399,
+"end": 27.597
+},
+{
+"w": "genauso",
+"start": 27.597,
+"end": 28.046
+},
+{
+"w": "lang.",
+"start": 28.046,
+"end": 28.243
+}
+]
+},
+{
+"text": "Dann eben mit einem scharfen Stein.",
+"start": 28.319,
+"end": 29.949,
+"words": [
+{
+"w": "Dann",
+"start": 28.319,
+"end": 28.525
+},
+{
+"w": "eben",
+"start": 28.525,
+"end": 28.817
+},
+{
+"w": "mit",
+"start": 28.817,
+"end": 28.982
+},
+{
+"w": "einem",
+"start": 28.982,
+"end": 29.274
+},
+{
+"w": "scharfen",
+"start": 29.274,
+"end": 29.64
+},
+{
+"w": "Stein.",
+"start": 29.64,
+"end": 29.949
+}
+]
+},
+{
+"text": "Nach einer Stunde hat er genau drei Haare geschafft.",
+"start": 30.004,
+"end": 32.506,
+"words": [
+{
+"w": "Nach",
+"start": 30.004,
+"end": 30.196
+},
+{
+"w": "einer",
+"start": 30.196,
+"end": 30.486
+},
+{
+"w": "Stunde",
+"start": 30.486,
+"end": 30.85
+},
+{
+"w": "hat",
+"start": 30.85,
+"end": 30.995
+},
+{
+"w": "er",
+"start": 30.995,
+"end": 31.14
+},
+{
+"w": "genau",
+"start": 31.14,
+"end": 31.541
+},
+{
+"w": "drei",
+"start": 31.541,
+"end": 31.778
+},
+{
+"w": "Haare",
+"start": 31.778,
+"end": 32.105
+},
+{
+"w": "geschafft.",
+"start": 32.105,
+"end": 32.506
+}
+]
+},
+{
+"text": "Dann findet er in der Schublade sein altes Bart-Set aus dem Büro.",
+"start": 32.627,
+"end": 35.529,
+"words": [
+{
+"w": "Dann",
+"start": 32.627,
+"end": 32.812
+},
+{
+"w": "findet",
+"start": 32.812,
+"end": 33.122
+},
+{
+"w": "er",
+"start": 33.122,
+"end": 33.258
+},
+{
+"w": "in",
+"start": 33.258,
+"end": 33.376
+},
+{
+"w": "der",
+"start": 33.376,
+"end": 33.512
+},
+{
+"w": "Schublade",
+"start": 33.512,
+"end": 33.976
+},
+{
+"w": "sein",
+"start": 33.976,
+"end": 34.168
+},
+{
+"w": "altes",
+"start": 34.168,
+"end": 34.474
+},
+{
+"w": "Bart-Set",
+"start": 34.474,
+"end": 34.877
+},
+{
+"w": "aus",
+"start": 34.877,
+"end": 35.013
+},
+{
+"w": "dem",
+"start": 35.013,
+"end": 35.149
+},
+{
+"w": "Büro.",
+"start": 35.149,
+"end": 35.529
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 35.585,
+"end": 36.777,
+"words": [
+{
+"w": "Verbesserung",
+"start": 35.585,
+"end": 36.17
+},
+{
+"w": "Nummer",
+"start": 36.17,
+"end": 36.488
+},
+{
+"w": "eins:",
+"start": 36.488,
+"end": 36.777
+}
+]
+},
+{
+"text": "die Schere.",
+"start": 36.848,
+"end": 37.408,
+"words": [
+{
+"w": "die",
+"start": 36.848,
+"end": 37.01
+},
+{
+"w": "Schere.",
+"start": 37.01,
+"end": 37.408
+}
+]
+},
+{
+"text": "Beim ersten Schnitt fällt ein Vogelnest aus dem Bart.",
+"start": 37.48,
+"end": 39.876,
+"words": [
+{
+"w": "Beim",
+"start": 37.48,
+"end": 37.72
+},
+{
+"w": "ersten",
+"start": 37.72,
+"end": 38.065
+},
+{
+"w": "Schnitt",
+"start": 38.065,
+"end": 38.31
+},
+{
+"w": "fällt",
+"start": 38.31,
+"end": 38.519
+},
+{
+"w": "ein",
+"start": 38.519,
+"end": 38.692
+},
+{
+"w": "Vogelnest",
+"start": 38.692,
+"end": 39.264
+},
+{
+"w": "aus",
+"start": 39.264,
+"end": 39.418
+},
+{
+"w": "dem",
+"start": 39.418,
+"end": 39.591
+},
+{
+"w": "Bart.",
+"start": 39.591,
+"end": 39.876
+}
+]
+},
+{
+"text": "Die Vögel sind beleidigt und ziehen zu Günther.",
+"start": 39.931,
+"end": 41.96,
+"words": [
+{
+"w": "Die",
+"start": 39.931,
+"end": 40.061
+},
+{
+"w": "Vögel",
+"start": 40.061,
+"end": 40.365
+},
+{
+"w": "sind",
+"start": 40.365,
+"end": 40.535
+},
+{
+"w": "beleidigt",
+"start": 40.535,
+"end": 41.047
+},
+{
+"w": "und",
+"start": 41.047,
+"end": 41.199
+},
+{
+"w": "ziehen",
+"start": 41.199,
+"end": 41.467
+},
+{
+"w": "zu",
+"start": 41.467,
+"end": 41.619
+},
+{
+"w": "Günther.",
+"start": 41.619,
+"end": 41.96
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 42.054,
+"end": 43.23,
+"words": [
+{
+"w": "Verbesserung",
+"start": 42.054,
+"end": 42.632
+},
+{
+"w": "Nummer",
+"start": 42.632,
+"end": 42.948
+},
+{
+"w": "zwei:",
+"start": 42.948,
+"end": 43.23
+}
+]
+},
+{
+"text": "der Kamm.",
+"start": 43.285,
+"end": 43.784,
+"words": [
+{
+"w": "der",
+"start": 43.285,
+"end": 43.474
+},
+{
+"w": "Kamm.",
+"start": 43.474,
+"end": 43.784
+}
+]
+},
+{
+"text": "Er findet zwei Blätter, einen Tannenzapfen und drei Nüsse.",
+"start": 43.859,
+"end": 46.841,
+"words": [
+{
+"w": "Er",
+"start": 43.859,
+"end": 44.007
+},
+{
+"w": "findet",
+"start": 44.007,
+"end": 44.36
+},
+{
+"w": "zwei",
+"start": 44.36,
+"end": 44.583
+},
+{
+"w": "Blätter,",
+"start": 44.583,
+"end": 45.032
+},
+{
+"w": "einen",
+"start": 45.032,
+"end": 45.329
+},
+{
+"w": "Tannenzapfen",
+"start": 45.329,
+"end": 46.052
+},
+{
+"w": "und",
+"start": 46.052,
+"end": 46.228
+},
+{
+"w": "drei",
+"start": 46.228,
+"end": 46.469
+},
+{
+"w": "Nüsse.",
+"start": 46.469,
+"end": 46.841
+}
+]
+},
+{
+"text": "Günther nimmt sie sofort zurück.",
+"start": 46.939,
+"end": 48.385,
+"words": [
+{
+"w": "Günther",
+"start": 46.939,
+"end": 47.28
+},
+{
+"w": "nimmt",
+"start": 47.28,
+"end": 47.463
+},
+{
+"w": "sie",
+"start": 47.463,
+"end": 47.646
+},
+{
+"w": "sofort",
+"start": 47.646,
+"end": 48.012
+},
+{
+"w": "zurück.",
+"start": 48.012,
+"end": 48.385
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 48.441,
+"end": 49.52,
+"words": [
+{
+"w": "Verbesserung",
+"start": 48.441,
+"end": 48.993
+},
+{
+"w": "Nummer",
+"start": 48.993,
+"end": 49.258
+},
+{
+"w": "drei:",
+"start": 49.258,
+"end": 49.52
+}
+]
+},
+{
+"text": "Bartöl.",
+"start": 49.637,
+"end": 50.202,
+"words": [
+{
+"w": "Bartöl.",
+"start": 49.637,
+"end": 50.202
+}
+]
+},
+{
+"text": "Zum ersten Mal riecht der Bart nach Wald statt nach Suppe.",
+"start": 50.258,
+"end": 52.939,
+"words": [
+{
+"w": "Zum",
+"start": 50.258,
+"end": 50.479
+},
+{
+"w": "ersten",
+"start": 50.479,
+"end": 50.87
+},
+{
+"w": "Mal",
+"start": 50.87,
+"end": 51.103
+},
+{
+"w": "riecht",
+"start": 51.103,
+"end": 51.317
+},
+{
+"w": "der",
+"start": 51.317,
+"end": 51.476
+},
+{
+"w": "Bart",
+"start": 51.476,
+"end": 51.715
+},
+{
+"w": "nach",
+"start": 51.715,
+"end": 51.905
+},
+{
+"w": "Wald",
+"start": 51.905,
+"end": 52.211
+},
+{
+"w": "statt",
+"start": 52.211,
+"end": 52.389
+},
+{
+"w": "nach",
+"start": 52.389,
+"end": 52.584
+},
+{
+"w": "Suppe.",
+"start": 52.584,
+"end": 52.939
+}
+]
+},
+{
+"text": "Vorher sah Michael aus wie ein Busch.",
+"start": 53.105,
+"end": 54.788,
+"words": [
+{
+"w": "Vorher",
+"start": 53.105,
+"end": 53.493
+},
+{
+"w": "sah",
+"start": 53.493,
+"end": 53.728
+},
+{
+"w": "Michael",
+"start": 53.728,
+"end": 54.022
+},
+{
+"w": "aus",
+"start": 54.022,
+"end": 54.223
+},
+{
+"w": "wie",
+"start": 54.223,
+"end": 54.369
+},
+{
+"w": "ein",
+"start": 54.369,
+"end": 54.552
+},
+{
+"w": "Busch.",
+"start": 54.552,
+"end": 54.788
+}
+]
+},
+{
+"text": "Jetzt hat er einen gepflegten Vollbart.",
+"start": 55.013,
+"end": 57.006,
+"words": [
+{
+"w": "Jetzt",
+"start": 55.013,
+"end": 55.294
+},
+{
+"w": "hat",
+"start": 55.294,
+"end": 55.449
+},
+{
+"w": "er",
+"start": 55.449,
+"end": 55.586
+},
+{
+"w": "einen",
+"start": 55.586,
+"end": 55.933
+},
+{
+"w": "gepflegten",
+"start": 55.933,
+"end": 56.547
+},
+{
+"w": "Vollbart.",
+"start": 56.547,
+"end": 57.006
+}
+]
+},
+{
+"text": "Und die Suppe bleibt endlich im Löffel.",
+"start": 57.101,
+"end": 58.904,
+"words": [
+{
+"w": "Und",
+"start": 57.101,
+"end": 57.262
+},
+{
+"w": "die",
+"start": 57.262,
+"end": 57.408
+},
+{
+"w": "Suppe",
+"start": 57.408,
+"end": 57.773
+},
+{
+"w": "bleibt",
+"start": 57.773,
+"end": 58.036
+},
+{
+"w": "endlich",
+"start": 58.036,
+"end": 58.383
+},
+{
+"w": "im",
+"start": 58.383,
+"end": 58.547
+},
+{
+"w": "Löffel.",
+"start": 58.547,
+"end": 58.904
+}
+]
+},
+{
+"text": "Nur der Rest von Michael riecht immer noch nach Ziege.",
+"start": 58.959,
+"end": 61.2,
+"words": [
+{
+"w": "Nur",
+"start": 58.959,
+"end": 59.117
+},
+{
+"w": "der",
+"start": 59.117,
+"end": 59.277
+},
+{
+"w": "Rest",
+"start": 59.277,
+"end": 59.512
+},
+{
+"w": "von",
+"start": 59.512,
+"end": 59.727
+},
+{
+"w": "Michael",
+"start": 59.727,
+"end": 60.029
+},
+{
+"w": "riecht",
+"start": 60.029,
+"end": 60.227
+},
+{
+"w": "immer",
+"start": 60.227,
+"end": 60.51
+},
+{
+"w": "noch",
+"start": 60.51,
+"end": 60.67
+},
+{
+"w": "nach",
+"start": 60.67,
+"end": 60.831
+},
+{
+"w": "Ziege.",
+"start": 60.831,
+"end": 61.2
+}
+]
+},
+{
+"text": "Und unter seiner Fellweste wächst ein zweites Fell.",
+"start": 61.23,
+"end": 63.726,
+"words": [
+{
+"w": "Und",
+"start": 61.23,
+"end": 61.493
+},
+{
+"w": "unter",
+"start": 61.493,
+"end": 61.759
+},
+{
+"w": "seiner",
+"start": 61.759,
+"end": 62.081
+},
+{
+"w": "Fellweste",
+"start": 62.081,
+"end": 62.665
+},
+{
+"w": "wächst",
+"start": 62.665,
+"end": 62.909
+},
+{
+"w": "ein",
+"start": 62.909,
+"end": 63.079
+},
+{
+"w": "zweites",
+"start": 63.079,
+"end": 63.493
+},
+{
+"w": "Fell.",
+"start": 63.493,
+"end": 63.726
+}
+]
+},
+{
+"text": "Soll Michael sich endlich richtig waschen?",
+"start": 63.781,
+"end": 65.658,
+"words": [
+{
+"w": "Soll",
+"start": 63.781,
+"end": 63.972
+},
+{
+"w": "Michael",
+"start": 63.972,
+"end": 64.327
+},
+{
+"w": "sich",
+"start": 64.327,
+"end": 64.513
+},
+{
+"w": "endlich",
+"start": 64.513,
+"end": 64.886
+},
+{
+"w": "richtig",
+"start": 64.886,
+"end": 65.259
+},
+{
+"w": "waschen?",
+"start": 65.259,
+"end": 65.658
+}
+]
+},
+{
+"text": "Oder soll er seine Körperhaare loswerden?",
+"start": 65.688,
+"end": 67.513,
+"words": [
+{
+"w": "Oder",
+"start": 65.688,
+"end": 65.962
+},
+{
+"w": "soll",
+"start": 65.962,
+"end": 66.088
+},
+{
+"w": "er",
+"start": 66.088,
+"end": 66.195
+},
+{
+"w": "seine",
+"start": 66.195,
+"end": 66.465
+},
+{
+"w": "Körperhaare",
+"start": 66.465,
+"end": 67.024
+},
+{
+"w": "loswerden?",
+"start": 67.024,
+"end": 67.513
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 67.569,
+"end": 68.737,
+"words": [
+{
+"w": "Kommentiert",
+"start": 67.569,
+"end": 68.195
+},
+{
+"w": "ein",
+"start": 68.195,
+"end": 68.423
+},
+{
+"w": "Wort.",
+"start": 68.423,
+"end": 68.737
+}
+]
+}
+],
+"duration": 68.99
+}

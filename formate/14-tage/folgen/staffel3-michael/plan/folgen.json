@@ -10,5 +10,28 @@
   "status": "render",
   "dauer_s": 77.7,
   "hinweis": "29.12. (Chat mit Nils): Stimme Richard 1 Take (98,6 s roh → 77,7 s geschnitten), Szenen folgen. Einplanen erst nach Nils' Okay. Szenen fertig (src/video_f0.js, 3 Prüfrunden), Mix 12,2 dB; HQ-Render 2x, 1 Worker seit 29.12. ~14:05 aus Kopie /home/claude/r0 (Sitzung session_01GKkCBTKcqAQohuwHLVpqNt), ~25 s/Bild, 2331 Bilder."
+ },
+ {
+  "n": 1,
+  "titel": "Tag 1 – BART: Suppe im Bart, Axt/Stein scheitern, altes Bart-Set aus dem Büro (Schere, Kamm, Bartöl), Vogelnest zieht zu Günther → gepflegter Vollbart",
+  "abstimmung": "Abstimmung 1 BART/ZÄHNE – Vorlauf, noch nicht auswertbar → Option A BART (Staffelplan)",
+  "abstimmung_ende": [
+   "WASCHEN",
+   "KÖRPERHAARE"
+  ],
+  "slot": "2026-12-30 18:00",
+  "status": "skript",
+  "dauer_s": 69.0,
+  "michael_stand_nach": {
+   "bart": "gepflegt (kürzer, geformter Vollbart, ohne Blätter/Nuss/Nest, leicht glänzend vom Bartöl)",
+   "haare": "lang/wild wie F0",
+   "koerperhaare": "wie F0",
+   "kleidung": "Fellweste/Lumpen wie F0",
+   "stink": "Stinkwolke wie F0",
+   "zaehne": "gelb wie F0",
+   "naegel": "lang wie F0",
+   "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt' }) in src/figuren.js"
+  },
+  "hinweis": "Lauf „Michael Teil 1“ 29.12.: Stimme Richard 1 Take (85,4 s roh → 69,0 s geschnitten), f1/plan/timeline.json fertig. Szenen folgen."
  }
 ]
