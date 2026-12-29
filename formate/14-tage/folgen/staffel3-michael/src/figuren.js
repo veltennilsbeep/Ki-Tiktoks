@@ -52,8 +52,9 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
     add(HW, lockGeo([onSkull(th, 0.95, 0.008), e, e.clone().addScaledVector(out, 0.07).add(V(0, 0.02, 0)), e.clone().addScaledVector(out, 0.11).add(V(0, -0.02, 0))], s => 0.022 * (1 - 0.7 * s), s => 0.008, { u0: k * 0.3, uw: 0.15, ns: 12 })); }
   for (const sx of [-1.15, 1.05]) { const pts = [onSkull(sx * 0.2, 1.25, 0.008), onSkull(sx * 0.35, 0.95, 0.012), onSkull(sx * 0.42, 0.62, 0.016), onSkull(sx * 0.46, 0.4, 0.02)];
     add(HW, lockGeo(pts, s => 0.04 - 0.025 * smooth(0.7, 1, s), s => 0.012, { u0: (sx + 1) * 0.3, uw: 0.2, ns: 16, curl: (s) => 0.008 * Math.sin(s * 8 + sx * 3) })); }
-  // --- Rauschebart ---
+  // --- Rauschebart (Standard) bzw. gepflegter Vollbart ab Folge 1 (o.bart === 'gepflegt', Nils 29.12.: Bart bleibt, nur gepflegt) ---
   const BG = new THREE.Group(); H.add(BG); U.bart = BG;
+  if (o.bart === 'gepflegt') gepflegterBart(d, BG, mat, matG, matD); else {
   const filler = new THREE.Mesh(new THREE.SphereGeometry(1, 24, 18), matD); filler.scale.set(0.11, 0.17, 0.08); filler.position.set(0, -0.04, 0.09); filler.castShadow = true; BG.add(filler);
   const NB = 15; for (let k = 0; k < NB; k++) { const th = -1.38 + 2.76 * k / (NB - 1); const a = Math.abs(th); const e0 = -0.64 + 0.58 * smooth(0.35, 1.35, a);
     const st0 = onSkull(th, e0, 0.003); const yEnd = -0.22 - 0.08 * Math.cos(th) + (R() - 0.5) * 0.03; const zf = 0.12 + 0.07 * Math.cos(th);
@@ -62,11 +63,12 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
       normal: p => V(p.x, 0, p.z + 0.08).normalize(), curl: (s, q) => 0.01 * Math.sin(s * 10 + k * 1.9) * smooth(0.3, 0.6, s) }), k % 5 === 3 ? matG : mat); }
   for (const sx of [-1, 1]) { const pts = [V(sx * 0.004, 0.117, 0.17), V(sx * 0.028, 0.11, 0.166), V(sx * 0.05, 0.097, 0.156), V(sx * 0.062, 0.072, 0.14)];   // Schnauzer über der Oberlippe
     add(BG, lockGeo(pts, s => 0.022 - 0.012 * smooth(0.6, 1, s), s => 0.01, { normal: p => V(p.x * 0.4, 0.2, 1).normalize(), u0: sx > 0 ? 0.1 : 0.6, uw: 0.2, ns: 14 })); }
-  // Waldfunde im Bart/Haar: Blätter, Zweig, Günthers Nuss
+  }
+  // Waldfunde im Bart/Haar: Blätter, Zweig, Günthers Nuss (gepflegt: nur die Blätter im Kopfhaar bleiben)
   { const leaf = (col) => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.018, 0.02, 0, 0.05); s.quadraticCurveTo(-0.018, 0.02, 0, 0); return new THREE.Mesh(new THREE.ShapeGeometry(s), M({ color: col, side: THREE.DoubleSide, roughness: 0.7 })); };
-    for (const [p, r, c] of [[V(0.05, -0.15, 0.17), [0.4, 0.2, -0.6], 0xa86a2a], [V(-0.1, 0.33, -0.02), [1.2, 0.4, 0.3], 0x6a8a3a], [V(0.16, 0.25, -0.1), [0.3, 1.4, 0.8], 0xc0882a], [V(-0.04, -0.24, 0.17), [0.2, 0, 2.6], 0x8a6a2a]]) { const l = leaf(c); l.position.copy(p); l.rotation.set(...r); H.add(l); }
+    for (const [p, r, c] of [[V(0.05, -0.15, 0.17), [0.4, 0.2, -0.6], 0xa86a2a], [V(-0.1, 0.33, -0.02), [1.2, 0.4, 0.3], 0x6a8a3a], [V(0.16, 0.25, -0.1), [0.3, 1.4, 0.8], 0xc0882a], [V(-0.04, -0.24, 0.17), [0.2, 0, 2.6], 0x8a6a2a]]) { if (o.bart === 'gepflegt' && p.y < 0) continue; const l = leaf(c); l.position.copy(p); l.rotation.set(...r); H.add(l); }
     const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.004, 0.12, 5), M({ color: 0x5a4030 })); tw.position.set(-0.13, 0.27, 0.04); tw.rotation.set(0.3, 0, 1.1); H.add(tw);
-    const nut = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 10), M({ color: 0x9a6a38, roughness: 0.5 })); nut.scale.set(1, 1.15, 1); nut.position.set(-0.05, -0.1, 0.17); H.add(nut); U.nuss = nut; }
+    const nut = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 10), M({ color: 0x9a6a38, roughness: 0.5 })); nut.scale.set(1, 1.15, 1); nut.position.set(-0.05, -0.1, 0.17); H.add(nut); U.nuss = nut; if (o.bart === 'gepflegt') nut.visible = false; }
   U.brows?.forEach(b => { b.scale.set(1.35, 1.9, 1.5); });
   // --- Fellweste, Seil-Gürtel, Brusthaar ---
   { const fc = furCanvas('#7a5a3a', 11, 9, 7000); const fm = new THREE.MeshStandardMaterial({ map: ctex(fc, 3, 2), roughness: 1, side: THREE.DoubleSide });
@@ -77,7 +79,7 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
     T.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rope, true), 80, 0.012, 6, true), rm)); const kn = torsoSurface(st, 0.25, 0.035, 0.045); T.add(sphere(0.02, rm, kn.x, kn.y, kn.z, 10));
     for (const dx of [0, 0.02]) T.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([kn, kn.clone().add(V(dx, -0.08, 0.02)), kn.clone().add(V(dx + 0.01, -0.16, 0.01))]), 12, 0.009, 6), rm));
     for (let k = 0; k < 9; k++) { const ph = (k - 4) * 0.07, y = 0.545 + (k % 3) * 0.012; const p = torsoSurface(st, ph, y, 0.03); const out = V(p.x, 0, p.z).normalize();
-      add(T, lockGeo([p, p.clone().addScaledVector(out, 0.02).add(V(0, 0.02, 0)), p.clone().addScaledVector(out, 0.035).add(V(Math.sin(k) * 0.01, 0.035, 0))], s => 0.016 * (1 - 0.6 * s), s => 0.006, { normal: () => out.clone(), ns: 8, nw: 4, bulge: 0.002 }), matD); } }
+      add(T, lockGeo([p, p.clone().addScaledVector(out, 0.02).add(V(0, 0.02, 0)), p.clone().addScaledVector(out, 0.035).add(V(Math.sin(k) * 0.01, 0.035, 0))], s => 0.016 * (1 - 0.6 * s), s => 0.006, { normal: () => out.clone(), ns: 8, nw: 4, bulge: 0.002 }), matD).visible = o.bart !== 'gepflegt'; } }   // Brust-Büschel: beim kurzen Bart sähen sie wie Zacken aus
   // --- Arm-Haare (Haut-Textur mit Haaren) + Krallen ---
   { const skinM = U.skull.material; const col = new THREE.Color(0xe0a882).lerp(new THREE.Color(0x9a6448), st.hautfarbe || 0); const [c, x] = cv(256, 512); x.fillStyle = '#' + col.getHexString(); x.fillRect(0, 0, 256, 512);
     for (let i = 0; i < 2600; i++) { x.strokeStyle = `rgba(50,30,18,${0.35 + R() * 0.4})`; x.lineWidth = 1.4; const px = R() * 256, py = R() * 512; x.beginPath(); x.moveTo(px, py); x.quadraticCurveTo(px + (R() - 0.5) * 6, py + 6, px + (R() - 0.5) * 8, py + 10 + R() * 8); x.stroke(); }
@@ -98,6 +100,27 @@ function torsoGeoLocal(st, y0, y1, off, gap) { const pts = []; const NS = 22, NA
   for (let i = 0; i <= NS; i++) for (let j = 0; j <= NA; j++) { const y = y0 + (y1 - y0) * i / NS, ph = gap + (Math.PI * 2 - 2 * gap) * j / NA; const p = torsoSurface(st, ph, y, off); pos.push(p.x, p.y, p.z); uv.push(j / NA * 3, i / NS * 1.4); }
   for (let i = 0; i < NS; i++) for (let j = 0; j < NA; j++) { const a = i * (NA + 1) + j, b = a + NA + 1; idx.push(a, a + 1, b, b, a + 1, b + 1); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g; }
+// Gepflegter Vollbart (Folge 1 „Bart“): kurz, geformt, rund ums Kinn, sauberer Rand an den Wangen, Schnauzer gestutzt.
+// U.bartFunde (Gruppe: 2 Blätter, Tannenzapfen, 3 Nüsse im frisch geschnittenen Bart – Kamm-Szene), U.setBartGlanz(0…1) (Bartöl).
+function gepflegterBart(d, BG, mat, matG, matD) { const U = d.userData; const add = (geo, m = mat) => { const me = new THREE.Mesh(geo, m); me.castShadow = true; me.receiveShadow = true; BG.add(me); return me; };
+  const mB = mat.clone(), mG = matG.clone(), mD = matD.clone(); const mats = [mB, mG, mD];
+  const filler = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 20), mD); filler.scale.set(0.112, 0.095, 0.08); filler.position.set(0, 0.04, 0.085); filler.castShadow = true; BG.add(filler);
+  const NB = 19; for (let k = 0; k < NB; k++) { const th = -1.42 + 2.84 * k / (NB - 1); const a = Math.abs(th); const e0 = -0.62 + 0.62 * smooth(0.35, 1.42, a);
+    const st0 = onSkull(th, e0, 0.002); const c = Math.cos(th); const yEnd = -0.015 - 0.06 * smooth(0.15, 1, c); const zf = 0.11 + 0.06 * c;
+    const pts = [st0, onSkull(th, e0 - 0.2, 0.01), V(st0.x * 0.97, Math.min(st0.y - 0.05, 0.05), Math.max(st0.z, 0.05) + 0.025), V(st0.x * 0.78, yEnd * 0.45 + 0.015, zf + 0.008), V(st0.x * 0.5, yEnd, zf - 0.012)];
+    add(lockGeo(pts, s => 0.048 + 0.01 * smooth(0, 0.4, s) - 0.05 * smooth(0.72, 1, s), s => 0.016 * (1 - 0.75 * smooth(0.75, 1, s)), { u0: k * 0.27, uw: 0.27, ns: 22,
+      normal: p => V(p.x, 0, p.z + 0.08).normalize() }), k % 9 === 4 ? mG : mB); }
+  for (const sx of [-1, 1]) { const pts = [V(sx * 0.004, 0.116, 0.171), V(sx * 0.026, 0.111, 0.168), V(sx * 0.046, 0.1, 0.158), V(sx * 0.056, 0.086, 0.15)];   // Schnauzer, gestutzt (Lippe frei)
+    add(lockGeo(pts, s => 0.02 - 0.01 * smooth(0.6, 1, s), s => 0.009, { normal: p => V(p.x * 0.4, 0.2, 1).normalize(), u0: sx > 0 ? 0.1 : 0.6, uw: 0.2, ns: 14 }), mB); }
+  // Fundstücke im frisch gestutzten Bart (Kamm-Szene)
+  const F = new THREE.Group(); BG.add(F); U.bartFunde = F; F.visible = false;
+  const leaf = (col) => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.02, 0.022, 0, 0.055); s.quadraticCurveTo(-0.02, 0.022, 0, 0); return new THREE.Mesh(new THREE.ShapeGeometry(s), M({ color: col, side: THREE.DoubleSide, roughness: 0.7 })); };
+  for (const [p, r, c] of [[V(0.06, -0.04, 0.17), [0.3, 0.3, -0.8], 0xb8742a], [V(-0.07, -0.02, 0.165), [0.2, -0.2, 2.4], 0x7a9a3a]]) { const l = leaf(c); l.position.copy(p); l.rotation.set(...r); F.add(l); }
+  const zm = M({ color: 0x7a5032, roughness: 0.8 }); const zap = new THREE.Group(); zap.position.set(0.0, -0.065, 0.175); zap.rotation.set(0.3, 0, 0.5); F.add(zap); zap.add(sphere(0.016, zm, 0, 0, 0, 10)); zap.children[0].scale.set(1, 1.7, 1);
+  for (let i = 0; i < 12; i++) { const sc = new THREE.Mesh(new THREE.ConeGeometry(0.008, 0.012, 4), zm); const a = i * 2.4, y = -0.02 + (i / 12) * 0.04; sc.position.set(Math.cos(a) * 0.014, y, Math.sin(a) * 0.014); sc.rotation.set(Math.sin(a) * 0.9, 0, -Math.cos(a) * 0.9); zap.add(sc); }
+  const nm = M({ color: 0x9a6a38, roughness: 0.5 }); for (const [x, y, z] of [[-0.035, -0.05, 0.17], [0.075, 0.0, 0.15], [-0.08, 0.02, 0.15]]) { const n = sphere(0.013, nm, x, y, z, 10); n.scale.set(1, 1.15, 1); F.add(n); }
+  U.setBartGlanz = (k) => { mats.forEach(m => { m.roughness = 0.5 - 0.28 * k; m.envMapIntensity = 0.6 + 0.9 * k; m.color.setScalar(1 + 0.12 * k); }); mD.roughness = 0.85 - 0.4 * k; };
+  U.setBartGlanz(0); }
 // Büro-Michael (Nils 29.12.: nicht wie Daniel): geleckter Seitenscheitel, eckiges Kinn, längere Nase, größere Ohren, graue Schläfen, kräftige gerade Brauen
 function bueroLook(d) { const U = d.userData, H = U.head; SEED = 31; const col = 0x2a1c12; const gel = hairMat(col, { seed: 21 }); const grau = hairMat(0x8a8478, { seed: 22 });
   const add = (geo, m = gel) => { const me = new THREE.Mesh(geo, m); me.castShadow = true; me.receiveShadow = true; H.add(me); return me; };
