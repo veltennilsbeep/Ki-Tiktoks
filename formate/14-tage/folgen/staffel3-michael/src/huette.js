@@ -12,7 +12,9 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { T, M, box, cyl, sphere, rng, mesh } from './tex.js';
 
 export const HL = {
-  TAG: { skyTop: 0x4a92e0, skyHor: 0xd4eaf4, fog: 0xc4dccf, fogD: 0.011, key: [0xfff0d6, 2.7, [-0.5, 0.72, 0.48]], hemi: [0xdcecff, 0x6a7a4a, 1.05], fill: 0.32, rim: [0xfff2d8, 0.55], env: 0.7, clouds: true, stars: false, vig: 0.18, bloom: 0.15, exp: 1.0, sat: 1.04, con: 1.07 },
+  // cinematisch (Nils 29.12.): tiefe warme Sonne von links vorne, lange Schatten, kühle Schatten, warmer Dunst, Gegenlicht-Kante
+  TAG: { skyTop: 0x3f78c8, skyHor: 0xf2dcb8, fog: 0xcfc4a4, fogD: 0.019, key: [0xffc98a, 3.9, [-0.72, 0.36, 0.42]], hemi: [0x9ab8e4, 0x30291a, 0.72], fill: 0.14, rim: [0xffd8a0, 1.1], rimDir: [0.6, 0.35, -1], env: 0.42, clouds: true, stars: false, vig: 0.32, bloom: 0.3, exp: 1.12, sat: 1.1, con: 1.12 },
+  TAG_FLACH: { skyTop: 0x4a92e0, skyHor: 0xd4eaf4, fog: 0xc4dccf, fogD: 0.011, key: [0xfff0d6, 2.7, [-0.5, 0.72, 0.48]], hemi: [0xdcecff, 0x6a7a4a, 1.05], fill: 0.32, rim: [0xfff2d8, 0.55], env: 0.7, clouds: true, stars: false, vig: 0.18, bloom: 0.15, exp: 1.0, sat: 1.04, con: 1.07 },
   MORGEN: { skyTop: 0x6a92d8, skyHor: 0xffd8b0, fog: 0xe4d8c4, fogD: 0.016, key: [0xffc890, 2.3, [0.75, 0.32, 0.4]], hemi: [0xe0d8f0, 0x6a6a48, 1.0], fill: 0.3, rim: [0xffd8a8, 0.7], env: 0.6, clouds: true, stars: false, vig: 0.2, bloom: 0.22, exp: 1.0, sat: 1.1, con: 1.05 },
   ABEND: { skyTop: 0x34407a, skyHor: 0xffa070, fog: 0xc89880, fogD: 0.013, key: [0xffa060, 2.1, [0.85, 0.24, -0.4]], hemi: [0xb0a0d0, 0x5a4a38, 0.95], fill: 0.25, rim: [0xffc080, 0.8], env: 0.45, clouds: true, stars: false, vig: 0.24, bloom: 0.3, exp: 1.0, sat: 1.12, con: 1.05 },
   NACHT: { skyTop: 0x070d24, skyHor: 0x1c2850, fog: 0x141c34, fogD: 0.018, key: [0x9ab0ff, 0.9, [0.4, 0.85, -0.3]], hemi: [0x5a6ab8, 0x1a1a24, 0.75], fill: 0.2, rim: [0xa8b8ff, 0.5], env: 0.25, clouds: false, stars: true, vig: 0.28, bloom: 0.38, exp: 1.08, sat: 1.0, con: 1.06 },
@@ -469,6 +471,18 @@ export function buildHuette(E, opt = {}) {
     const farG = new THREE.ConeGeometry(2.2, 9, 7); farG.translate(0, 4.5, 0); const farM = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1 }); const FN = 2600; const far = new THREE.InstancedMesh(farG, farM, FN); far.castShadow = false;
     for (let i = 0; i < FN; i++) { const a = r() * Math.PI * 2, d = 120 + r() * 150; const x = Math.cos(a) * d, z = Math.sin(a) * d; const s = 0.9 + r() * 0.8; m4.compose(new THREE.Vector3(x, -0.5 + Math.max(0, (d - 200) * 0.1), z), q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), r() * 7), new THREE.Vector3(s, s, s)); far.setMatrixAt(i, m4); c.setHSL(0.33, 0.3, 0.12 + r() * 0.04); far.setColorAt(i, c); } add(far);
   }
+
+  // ---------- Lichtstrahlen durch die Bäume (cinematisch) ----------
+  { const [c, x] = cv(64, 256); const g = x.createLinearGradient(0, 0, 0, 256); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(0.25, 'rgba(255,255,255,0.9)'); g.addColorStop(0.8, 'rgba(255,255,255,0.6)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 256);
+    const sg = x.createLinearGradient(0, 0, 64, 0); const [c2, x2] = cv(64, 256); x2.drawImage(c, 0, 0); x2.globalCompositeOperation = 'destination-in'; sg.addColorStop(0, 'rgba(0,0,0,0)'); sg.addColorStop(0.5, 'rgba(0,0,0,1)'); sg.addColorStop(1, 'rgba(0,0,0,0)'); x2.fillStyle = sg; x2.fillRect(0, 0, 64, 256);
+    const tex = new THREE.CanvasTexture(c2); H.strahlen = new THREE.Group(); add(H.strahlen); const dir = new THREE.Vector3(-0.72, 0.36, 0.42).normalize();
+    const spots = [[-9, -4], [-7, 6.5], [7, 0], [-4, -9.5], [9, 9.5], [-11.5, 1], [-7.5, 10.5], [11.5, -6], [3, 13], [-2, 16], [5, 18]];
+    for (const [px, pz] of spots) { const w = 0.9 + r() * 1.6, len = 34; const m = new THREE.MeshBasicMaterial({ map: tex, color: 0xffe2b0, transparent: true, opacity: 0.07 + r() * 0.05, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false });
+      for (let k = 0; k < 2; k++) { const pl = new THREE.Mesh(new THREE.PlaneGeometry(w, len), m); pl.position.set(px, 0, pz).addScaledVector(dir, len / 2 - 1); pl.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir); pl.rotateY(k * Math.PI / 2 + r()); pl.renderOrder = 5; H.strahlen.add(pl); } }
+    H.setStrahlen = (on) => { H.strahlen.visible = on; }; }
+  // Staubkörnchen im Licht
+  { const N = 500, pos = new Float32Array(N * 3); for (let i = 0; i < N; i++) { pos[i * 3] = -12 + r() * 24; pos[i * 3 + 1] = 0.3 + r() * 4; pos[i * 3 + 2] = -11 + r() * 23; } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    H.staub = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xfff0c8, size: 0.025, transparent: true, opacity: 0.7, blending: THREE.AdditiveBlending, depthWrite: false })); add(H.staub); }
 
   // Zielpunkte für Kameras
   H.P = { tor: new THREE.Vector3(0, 0, 11), veranda: new THREE.Vector3(0, FY, zf + 0.9), hof: new THREE.Vector3(0, 0, 4), gehege: new THREE.Vector3(7, 0, 5), feuer: new THREE.Vector3(-4.8, 0, 4.8) };

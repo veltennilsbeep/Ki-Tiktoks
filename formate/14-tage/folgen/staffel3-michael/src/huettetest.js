@@ -23,5 +23,5 @@ const views = [
 ];
 function FYc(y) { return H.FY + y; }
 window.VIEWS = views.map(([n]) => ({ name: n }));
-window.renderView = async (q) => { H.setInnen(false); H.setFeuer(false); const v = views[q][1](); if (v.feuer) H.setFeuer(true); const md = E.setMode('day', v.m); E.render(v.c, md); ox.clearRect(0, 0, E.W, E.H); ox.drawImage(E.renderer.domElement, 0, 0); };
+window.renderView = async (q) => { H.setInnen(false); H.setFeuer(false); H.setStrahlen(true); const v = views[q][1](); if (v.m !== HL.TAG) H.setStrahlen(false); if (v.feuer) H.setFeuer(true); const md = E.setMode('day', v.m); E.render(v.c, md); ox.clearRect(0, 0, E.W, E.H); ox.drawImage(E.renderer.domElement, 0, 0); };
 window.ready = true;
