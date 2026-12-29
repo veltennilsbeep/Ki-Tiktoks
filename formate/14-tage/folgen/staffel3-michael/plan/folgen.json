@@ -2,10 +2,13 @@
  {
   "n": 0,
   "titel": "Vorstellung: Michael lebt seit 5 Jahren im Wald, Handy klingelt, Match mit Steffi, Date in 14 Tagen",
-  "abstimmung_ende": ["BART", "ZÄHNE"],
+  "abstimmung_ende": [
+   "BART",
+   "ZÄHNE"
+  ],
   "slot": null,
-  "status": "skript",
+  "status": "render",
   "dauer_s": 77.7,
-  "hinweis": "29.12. (Chat mit Nils): Stimme Richard 1 Take (98,6 s roh → 77,7 s geschnitten), Szenen folgen. Einplanen erst nach Nils' Okay."
+  "hinweis": "29.12. (Chat mit Nils): Stimme Richard 1 Take (98,6 s roh → 77,7 s geschnitten), Szenen folgen. Einplanen erst nach Nils' Okay. Szenen fertig (src/video_f0.js, 3 Prüfrunden), Mix 12,2 dB; HQ-Render 2x, 1 Worker seit 29.12. ~14:05 aus Kopie /home/claude/r0 (Sitzung session_01GKkCBTKcqAQohuwHLVpqNt), ~25 s/Bild, 2331 Bilder."
  }
 ]
