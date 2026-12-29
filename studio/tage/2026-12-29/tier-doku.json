@@ -6,12 +6,35 @@
    "ordner": "formate/tier-doku/folgen/2026-12-29-wellensittich-rettung",
    "titel": "Das gerettete Tier ist ein Wellensittich (Rettungs-Reihe Folge 11)",
    "slot": "10:00",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "fuer": "2026-12-30",
    "abfrage": "Ratte vs. Leopardgecko",
    "hinweis_lauf2": "Tierheim-Stand: Sittich-Voliere rechts in der Raummitte (code/sittvol.js, SV x 0,8…1,36, z 0,32…1,32, Dach 1,45, Spielplatz oben bis 1,72), Knabberbaum, Leiter, Pickstein, Freiflug-Spielplatz mit Kolbenhirse, Riegel an der Frettchen-Zaun-Tür (O.boltG). Sittiche code/sittich.js (makeSittichHQ a/b, poseSittich). Ab Folge 12 alles fertig: SV_FERTIG (cloth 0). Intro-Landepunkt S0 = (1,15; 1,62). Telefon Folge 12: neues Paar. Details RETTUNGS-REIHE.md Folge 11.",
-   "skript": "skripte/2026-12-29-tier-doku-wellensittich-rettung.md"
+   "skript": "skripte/2026-12-29-tier-doku-wellensittich-rettung.md",
+   "dauer": "50,9 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 11: zum ersten Mal ein Paar – der Wellensittich rupft sich allein die Federn, bekommt eine Partnerin, beide kraulen sich (Herzen)",
+    "Neues Wellensittich-Modell (grün/gelb + himmelblau) mit Wellenmuster, Kehlpunkten, Wangenflecken, ausklappbaren Flügeln; erste echte Flug-Szenen im Tierheim",
+    "Mitbewohner-Konflikte: Sittiche sitzen auf dem Dach der Kanarien-Voliere (Kanarienvogel schreckt auf), Frettchen springt den fliegenden Sittichen nach und wird ins Revier gebracht – Zaun-Tür bekommt einen Riegel",
+    "Vier Bauten: Sittich-Voliere mit Unterschrank und echten Gitterstäben, Knabberbaum + Leiter + Pickstein (nachdem die Sitzstangen angenagt sind, mit Spänen und Bissspuren), Freiflug-Spielplatz mit Kolbenhirse auf dem Dach",
+    "Abend-Stimmung: beide fliegen von selbst zurück, Sternen-Tuch senkt sich über die Voliere",
+    "Caption fängt diesmal mit einem Neugier-Satz an statt mit „Ihr habt kommentiert“ (Plan-Änderung gegen neun gleiche Captions)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras in der Voliere filmten die Vögel von hinten, Baum-Einstellungen klebten am Stamm, Kanarienvogel-Szene ohne Sittiche im Bild, Leiter/Ast im Vordergrund → Kameras vor die Stange bzw. in die Voliere-Ecken, Sittiche aufs hintere Voliere-Dach, Kanarienvogel unter sie gesetzt",
+    "Durchgang 2 (Kontaktblatt um 0,5 s versetzt + Einzelstellen): Name-Einstellungen wurden vom Planer überschrieben, Frettchen-Sprung ohne Vögel im Bild, Rückflug lief durch die Leiter, Keys in falscher Reihenfolge (Sprung beim Landen) → behoben, 0 Kamerasprünge, kürzeste Einstellung 1,0 s",
+    "Durchgang 3 (komplette Vorschau 540×960, Bild für Bild als Blätter + Flacker-/Schwarzbild-Skript): Intro-Staubring zu groß für den Vogel, Einsamkeits-Einstellung zu weit oben, Rupf-Nahaufnahme zu nah → behoben; kein Flackern, keine Schwarzbilder",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1528 Bilder, 0 schwarz/fehlend; veryslow CRF 15 (CRF 12/14 lagen über 95 MB) → 85 MB, bt709, 1080×1920, 30 fps",
+    "Musik 14,6 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-29-tier-doku-wellensittich-rettung.mp4",
+   "upload": {
+    "text": "Allein rupft sich ein Wellensittich die Federn aus 💔 Ihr habt kommentiert – und genau so einer ist jetzt gerettet. Er bekommt eine Partnerin, eine eigene Voliere (Kanarienvögeln beißen Wellensittiche in die Füße!), einen Knabberbaum statt angenagter Sitzstangen und oben drauf einen Freiflug-Spielplatz mit Kolbenhirse. Wen rettest du als Nächstes: Ratte oder Leopardgecko? Schreib es in die Kommentare! #tierarchitekt #wellensittich #tierheim #haustiere #vögel #animation #shorts",
+    "youtube_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
+    "tiktok_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-29-tier-doku-wellensittich-rettung.mp4"
+   }
   }
  ]
 }
