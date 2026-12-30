@@ -44,7 +44,7 @@ const ascheSchale = (() => { const g = new THREE.Group(); const pr = []; for (le
 const D = HU.dusche; const vorhang = D.children.find(c => c.geometry?.type === 'PlaneGeometry' && Math.abs(c.position.y - 1.12) < 0.01);
 const VH0 = vorhang ? [vorhang.position.y, vorhang.scale.y] : null; const stange = D.children.find(c => c !== vorhang && Math.abs(c.position.y - 1.88) < 0.02);
 const DUSCH = wpos(D, [0, 0, 0.05]), DUSCH_RY = D.rotation.y;
-const wasserM = new THREE.MeshPhysicalMaterial({ color: 0xcfe8ff, roughness: 0.05, transmission: 0.6, thickness: 0.01, transparent: true, opacity: 0.55, depthWrite: false });
+const wasserM = new THREE.MeshStandardMaterial({ color: 0xdcefff, roughness: 0.05, metalness: 0.1, transparent: true, opacity: 0.5, depthWrite: false });   // ohne transmission (Render-Zeit halbiert)
 const strahl = new THREE.Group(); D.add(strahl); for (let i = 0; i < 9; i++) { const a = i * 0.7, r = 0.02 + (i % 3) * 0.035; const c = cyl(0.007, 0.012, 0.55, wasserM, Math.cos(a) * r, 1.93, Math.sin(a) * r, 5); strahl.add(c); }
 const tropfen = new THREE.Group(); D.add(tropfen); for (let i = 0; i < 26; i++) { const d = sphere(0.011, wasserM, 0, 0, 0, 6); d.scale.y = 1.8; tropfen.add(d); }
 function wasser(on, t) { strahl.visible = on; tropfen.visible = on; if (!on) return; strahl.children.forEach((c, i) => { c.scale.x = c.scale.z = 1 + 0.25 * Math.sin(t * 30 + i); });
@@ -75,7 +75,7 @@ const armSchaum = [mi, miC].map(d => schaumGruppe(d.userData.elbows[0], 18, i =>
 const kopfSchaum = [mi, miC].map(d => schaumGruppe(d.userData.head, 34, i => { const a = R() * Math.PI * 2, el = 0.75 + R() * 0.8; const rr = 0.24 + R() * 0.05; return sphere(0.028 + R() * 0.025, schaumM, Math.cos(a) * Math.cos(el) * rr, 0.12 + Math.sin(el) * rr, Math.sin(a) * Math.cos(el) * rr * 0.95 - 0.07, 8); }));
 // Fass in der Sonne (Badewanne für Günther)
 const FASS = V(2.2, 0, 6.2);
-const fass = (() => { const g = new THREE.Group(); g.position.copy(FASS); E.scene.add(g); const b = barrel(); b.scale.setScalar(0.85); g.add(b); const wM = new THREE.MeshPhysicalMaterial({ color: 0x7ab0c8, roughness: 0.05, transmission: 0.3, transparent: true, opacity: 0.88 });
+const fass = (() => { const g = new THREE.Group(); g.position.copy(FASS); E.scene.add(g); const b = barrel(); b.scale.setScalar(0.85); g.add(b); const wM = new THREE.MeshStandardMaterial({ color: 0x6aa0b8, roughness: 0.05, metalness: 0.15, transparent: true, opacity: 0.9 });
   const ws = new THREE.Mesh(new THREE.CircleGeometry(0.27, 24), wM); ws.rotation.x = -Math.PI / 2; ws.position.y = 0.66; g.add(ws); const sch = new THREE.Group(); g.add(sch); for (let i = 0; i < 22; i++) { const a = i * 2.4, r = 0.08 + (i % 4) * 0.045; sch.add(sphere(0.02 + (i % 3) * 0.01, schaumM, Math.cos(a) * r, 0.67, Math.sin(a) * r, 8)); }
   g.userData = { ws, sch, top: V(FASS.x, 0.66, FASS.z) }; return g; })();
 // Günthers Beute im Fass: Löffel, Zahnpasta-Tube (F2), Schlüssel, Socke, Nuss
