@@ -1,0 +1,320 @@
+{
+ "datum": "2026-12-30",
+ "stand": "06:10 – Analyse",
+ "zusammenfassung": "ron.films: Lena läuft nach – F16 Abiball ist mit 318k jetzt die stärkste Folge der Staffel, das Finale steht nach 37 h bei 202k. Heute startet Staffel 3 (Michael F0 10:00, F1 18:00), um 06:00 war F0 aber noch nicht in Metricool. Tier-Doku: zweiter Absturz in Folge (Igel 2k, Meerschweinchen 532) – TikTok spielt die Reihe kaum noch aus, vermutlich wegen elf fast gleicher Anfänge; ich brauche dein Okay für einen neuen Einstieg. Frutiger Professor und Tims Haus stehen den zehnten Tag.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage (Staffel 3 Michael startet heute)",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F16 Abiball 318.304 · F15 Parfum 283.624 · F17 Finale 201.869 (37 h) · F8 Kleid 312.458",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "F17 18.309 Likes (9,1 %), 305 Shares · F16 669 Komm., 661 Shares"
+    },
+    {
+     "p": "YouTube",
+     "views": "Tag 13 83.748 · Tag 14 43.827 · Tag 15 49.159 · Der Abiball 30.196 · F17 noch nicht da · Abos 12.200",
+     "wiedergabe": "Ø 30–34 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Lena hat den Kanal groß gemacht, auf YouTube holen die späten Folgen aber nur noch ein Drittel von Tag 4–8. Abos stehen seit 3 Tagen still, weil nichts kommt – Staffel 3 kommt genau richtig.",
+   "aenderung": "Michael F0 heute 10:00, F1 18:00, F2 morgen 10:00 (eigene Läufe). Um 06:00 war noch nichts eingeplant – rutscht F0 nicht rechtzeitig rein, startet die Staffel erst um 18:00. Ab 31.12. 18:00 übernehmen Lauf B/A."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku (Rettungs-Reihe)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Igel 2.048 (21 h) · Meerschweinchen 532 (45 h) · Chinchilla 9.580 · Hamster 10.150 · Degu 24.818",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Igel 156 Likes (7,6 %), 59 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "Chinchilla 1.971 · Hamster 5.431 · Schildkröte 2.069 · Degu 3.362 · Abos 1.190",
+     "wiedergabe": "Ø 19–30 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Zwei klar schlechte Starts in Folge. Wer es sieht, mag es (mehr Likes als beim Chinchilla), aber TikTok verteilt es kaum noch – YouTube läuft normal. Verdacht: elf Folgen mit fast identischem Anfang.",
+   "aenderung": "Caption/Titel/Kommentar-Blasen ab sofort jedes Mal anders. Für den Voice-over-Einstieg brauche ich dein Okay: Notfall-Satz statt „Ihr habt kommentiert“ (Lootbox bleibt). Morgen: Ratte (31.12. 10:00) + Leopardgecko (31.12. 18:00), Telefon Katze vs. Farbmaus."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T6 Fassade 31.223 · T7 Dach 17.891",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T7 40 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T6 28.244 · T7 5.771 · Abos 190",
+     "wiedergabe": "Ø 32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Zehnter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Gondel T1 1.065 · T2 805",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "31 / 8 Likes"
+    },
+    {
+     "p": "YouTube",
+     "views": "Gondel T1 8.276 · T2 3.214 · Hallenbad T1 213.552 · Abos 2.220",
+     "wiedergabe": "Ø 31 / 26 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Seit 20.12. leer. Silvester ist ohne Freigabe nicht mehr machbar.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "–",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-27-14tage-lena-folge15-v2",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Tag 15: Parfum + Anstecker + Generalprobe (v2: Ende LIMOUSINE/FAHRRAD)",
+   "dauer": "64,2 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-27 10:00 (TikTok + YouTube, Metricool 483523481, v2)",
+   "metricool_id": 483523481,
+   "vorschau": "vorschau/2026-12-27-14tage-lena-folge15-v2.mp4",
+   "skript": "skripte/14tage-lena-f15v2.md",
+   "was_neu": [
+    "v2 nach Nils (23.12. abends): letzte Abstimmung LIMOUSINE oder FAHRRAD (Brösel im Korb) statt „Versehen? Ja oder nein?“; A leuchtet bei „Limousine“, B bei „Fahrrad“, am Ende beide",
+    "Jonas klingelt nicht mehr – Chat „stehe vor der aula 😊🌹“ + Einblendung „JONAS WARTET VOR DER AULA“",
+    "Abstimmungs-Bühne: Lena im Ballkleid vor schwarzer Stretch-Limo (Party-Lichter, pinke Schleife) | Lena am mintfarbenen Hollandrad, Brösel im Weidenkorb (src/limo_rad.js)",
+    "Stimme komplett neu (Richard, 1 Take), Brauen höher/auf der Haut (lena_look.js)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen, Ende zeitgenau, 1 Bild/s) – selbst behoben: Limo/Fahrrad anfangs von den Lenas verdeckt, Untertitel über den Köpfen, Windschutzscheibe falsch gedreht, Aula-Einblendung kam erst im letzten Bild",
+    "HQ 2× Supersampling, 0 Schwarz-/Teilschwarzbilder, flimmer.py 0 Ausreißer, −14,0 LUFS / −1,0 dBTP, Musik 15,4 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,1 MB"
+   ]
+  },
+  {
+   "id": "2026-12-27-14tage-lena-folge16",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Folge 16: Der Abiball (Finale 1) – Jonas sagt Wow, dann die Wette hinter der Säule",
+   "dauer": "61,4 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-27 18:00 (TikTok + YouTube, Metricool 483596667)",
+   "metricool_id": 483596667,
+   "vorschau": "vorschau/2026-12-27-14tage-lena-folge16.mp4",
+   "skript": "skripte/14tage-lena-f16.md",
+   "was_neu": [
+    "Gewinner LIMOUSINE (Vorlauf → Plan): Sparschwein zerschlagen, 5 Cent + Knopf → doch Fahrrad (mint Hollandrad aus F14, Brösel im offenen Weidenkorb)",
+    "Neue Welt aula.js: Aula mit Lichterketten, Bühne „ABIBALL 2026“, Punsch-Tisch, Säulen, Tanzfläche mit Gästen; Eingang mit Vordach, rotem Teppich, Schulhof bei Nacht, Straße + Häuser rundum",
+    "Jonas (v2) erkennt sie nicht, Kinnlade + Glas fallen, „Wow“; Wette hinter der Säule mit zwei Kumpels; Gläser fallen, Jonas dreht sich um",
+    "Musik (Nils 23.12.): Animal Crossing → Plattenkratzer beim Lachen hinter der Säule → Cry bis zum Ende",
+    "Jungs 10 % größer als Lena (Nils 23.12.)",
+    "Ende: TANZEN / GEHEN mit Hervorhebung"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden Stills + Kontaktblatt 2 Bilder/s, selbst behoben: Kameras außerhalb des Bildausschnitts (Lena nicht im Bild), Figuren ohne Aula-Versatz, Stuhl/Tastatur in der Sparschwein-Einstellung, parkende Autos vor der Fahrspur, Laternenmast, Beine aus dem Kleid beim Radfahren, Hände nicht am Lenker, Säule vor Jonas' Gesicht",
+    "Finale 2× SS, 1841 Bilder, 0 Schwarzbilder, Flacker 0, −14 LUFS/−1 dBTP, Musik 12,0 dB (Animal Crossing) bzw. 14,2 dB (Cry) unter der Stimme, Ende 0,25 s nach dem letzten Wort, 83,4 MB"
+   ],
+   "upload": {
+    "text": "Der Abiball ist da – Jonas ist sprachlos, sein Glas fällt… und dann hört Lena hinter der Säule, warum er wirklich Ja gesagt hat. 💔 Tanzen oder gehen? Kommentiert ein Wort! #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Der Abiball #shorts"
+   }
+  },
+  {
+   "id": "2026-12-28-14tage-lena-folge17",
+   "format": "14 Tage bis zum Abiball (ron.films)",
+   "titel": "Lena Folge 17: Das Finale (Staffelende) – Noah, „Und ja.“, Walzer, Brösel + Mieze",
+   "dauer": "61,8 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-28 18:00 (TikTok + YouTube, Metricool 483857349)",
+   "metricool_id": 483857349,
+   "vorschau": "vorschau/2026-12-28-14tage-lena-folge17.mp4",
+   "skript": "skripte/14tage-lena-f17.md",
+   "was_neu": [
+    "Gewinner GEHEN (Vorlauf, Nils' Plan); keine Abstimmung am Ende (Staffelende)",
+    "Wimperntusche läuft + Tränen (f17_teile.js), Noahs Chat mit ❤️❤️❤️🥔, Mathe-Rückblende als drei Polaroids",
+    "Noah wird knallrot (Gesicht + Wangen), Noah größer als Lena mit Heels (Nils 23.12.), Jungs 10 % größer wie F16",
+    "Walzer mitten in der Aula mit 8 Gästen, Jonas lässt Glas Nr. 2 fallen (Scherben + Klirren)",
+    "Schluss: Brösel + Mieze (blaugrau, rosa Schleife) auf der Vordach-Ecke unter Lichterketten",
+    "Musik (Nils 23.12.): Cry von Anfang an, ab „Und ja.“ zurück zu Animal Crossing"
+   ],
+   "pruefung": [
+    "3+ Prüfrunden (Stills aller Einstellungen + Kontaktblatt 1 Bild/s), selbst behoben: Katzen hinter dem Banner (→ Vordach-Ecke), Polaroids ohne Köpfe, Jonas von hinten in der Rückblende, Fuß-Einstellung nur Stoff, „Und ja.“ nur Rücken, Laterne vor Noah, Chat vor Lenas Rücken (→ von vorn), Fahrrad wie F16",
+    "Final: 2× Supersampling, 1855 Bilder, 0 Schwarzbilder, Flimmer 0, −14,0 LUFS / −1,0 dBTP, Musikabstand Cry 13,3 dB / Animal Crossing 11,2 dB, Ende 0,25 s nach dem letzten Wort, 75 MB"
+   ],
+   "upload": {
+    "text": "Lena geht – und dann schreibt Noah, der ihr drei Jahre lang seine Chips abgegeben hat. Das große Finale: der schönste Abend ihres Lebens (und Brösel hat auch ein Date). 💙 #14tagebiszumabiball #glowup #abiball #fyp",
+    "youtube_titel": "14 Tage bis zum Abiball – Das Finale #shorts"
+   }
+  },
+  {
+   "id": "2026-12-27-tier-doku-meerschweinchen-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-27-meerschweinchen-rettung",
+   "titel": "Das gerettete Tier ist ein Meerschweinchen (Rettungs-Reihe Folge 9)",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "fuer": "2026-12-28",
+   "abfrage": "Igel vs. Wellensittich",
+   "hinweis_lauf2": "Tierheim-Stand: offenes Meerschweinchen-Gehege in der Raummitte (code/msgehege.js, MG x 0…0,66, z 0,22…1,68, Wände 0,36 m, oben offen) rechts neben dem Kaninchen-Gehege, mit Etage hinten + Rampe, Gemüsebar an der rechten Wand, zwei Häuschen vorne. Zwei Meerschweinchen (code/meersch.js makeGuineaHQ 'tri' + 'gold'). Ab Folge 10 alles fertig: MG_FERTIG, Meerschweinchen z. B. in den Häuschen oder an der Gemüsebar. Kameras im Gehege: Paare entlang z filmen (Hochformat), nie von +x durch die Bar.",
+   "dauer": "47,4 s",
+   "skript": "skripte/2026-12-27-tier-doku-meerschweinchen-rettung.md",
+   "was_neu": [
+    "Rettungs-Reihe Folge 9: zum ersten Mal ZWEI Tiere – das Meerschweinchen sitzt allein und traurig da, ein zweites (goldenes) kommt dazu, Nasenstupser, Herzen und „QUIEK!“",
+    "Neues HQ-Meerschweinchen-Modell (dreifarbig mit Blesse + gold): Blütenblatt-Ohren, Knopfaugen, Schnurrhaare, kann fressen, quieken, erstarren und Popcorn-Sprünge",
+    "Mitbewohner-Story mit dem Kaninchen: es steht auf der Kühlplatte auf und tritt mit den Hinterbeinen → eigenes offenes Gehege mit Abstand (Boden, Wände, Etage mit Rampe, Trinkflasche)",
+    "Gemüsebar: Paprika, Gurke und Kräuter ploppen als „Bestellung“ in der Luft auf und fallen aufs neue Brett unter Heuraufe + rotem Dach; beide fressen Paprika",
+    "Kornnatter hebt den Kopf → zwei Häuschen mit Heu, beide schauen aus dem Eingang; Ende mit Popcornen vor Freude, Telefon Igel vs. Wellensittich"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras zu nah an den Meerschweinchen, Heuraufe stand als flache Heu-Platte quer im Gehege, Rampe zeigte nach unten in den Boden, Bar-Dach zu groß, Kameras durch Bar und Häuschen → behoben",
+    "Durchgang 2: Rückenansichten der Tiere (Kaninchen-, Warte- und Popcorn-Szene) durch Frontkameras ersetzt, Paare im Hochformat hintereinander statt nebeneinander gefilmt, Eingangsöffnung der Häuschen größer (Kopf schaut sauber raus), Heu in den Häuschen sichtbar, B lief die Rampe zu schnell → langsamer",
+    "Durchgang 3 (gezielt + Popcorn mit 4 Bildern/s): Popcorn-Sprünge jetzt gut sichtbar, Heu nicht mehr vor den Raufen-Stäben, Kartonrest am Intro-Ende weg; 0 Kamerasprünge, 0 Tier-Sprünge im Schnitt",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1423 Bilder, 0 schwarz; Export veryslow CRF 12 (74 MB); fertiges Video nochmal im Kontaktblatt geprüft",
+    "Musik 15,4 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-27-tier-doku-meerschweinchen-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Meerschweinchen 🐹 Allein wird es einsam, also kommt ein zweites dazu. Weil das Kaninchen beim Spielen tritt, bekommen die beiden ein eigenes Gehege mit Etage, eine Gemüsebar mit Paprika (Vitamin C!) und zwei Häuschen als Versteck vor der Kornnatter. Und dann: Popcornen vor Freude! Wen rettest du als Nächstes: Igel oder Wellensittich? Schreib es in die Kommentare! #tierarchitekt #meerschweinchen #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
+    "tiktok_titel": "Das gerettete Tier ist ein Meerschweinchen 🐹",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-27-tier-doku-meerschweinchen-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-28 10:00",
+   "metricool_post": 488485071
+  },
+  {
+   "id": "2026-12-28-tier-doku-igel-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-28-igel-rettung",
+   "titel": "Das gerettete Tier ist ein Igel (Rettungs-Reihe Folge 10)",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "fuer": "2026-12-29",
+   "abfrage": "Ratte vs. Leopardgecko",
+   "hinweis_lauf2": "Tierheim-Stand: Igel-Gehege im Mittelgang (code/igelgehege.js, IG x −1,6…0,52, z −0,64…0,12, glatte weiße Wände 0,4 m, Holztür mit Riegel innen+außen), Wühlkiste mit Laub, Igelhaus mit Gang, Futterstelle + Küchenwaage. Igel code/igel.js (makeIgelHQ, IGS 0,85, fat 1). Ab Folge 11 alles fertig: IG_FERTIG, Igel schläft im Igelhaus oder schaut aus dem Gang. Intro-Landepunkt S0 liegt jetzt im Igel-Gehege → für Folge 11 neu wählen. Telefon Folge 11 = dasselbe Paar Ratte vs. Leopardgecko (code/outro_tiere4.js). Details RETTUNGS-REIHE.md Folge 10.",
+   "dauer": "55,0 s",
+   "skript": "skripte/2026-12-28-tier-doku-igel-rettung.md",
+   "was_neu": [
+    "Rettungs-Reihe Folge 10: Fundigel mit echtem Bogen – zu leicht (300 g) → wird jeden Morgen gewogen, Katzenfutter + Rührei, Milch bekommt ein rotes X → drei Wochen später 600 g, sichtbar runder, Winterschlaf im Laubnest",
+    "Neues Igel-Modell: kann sich zur Stachelkugel einrollen, zunehmen, wühlen, fressen, schlafen; Küchenwaage mit echter Anzeige, die mitzählt",
+    "Mitbewohner-Story: Frettchen läuft frei zur Futterschale, Igel rollt sich ein → eigenes Igel-Gehege mit glatten Wänden und Holztür mit Riegel",
+    "Erster Nacht-Abschnitt seit dem Kanarienvogel: Igel läuft nachts weit → Wühlkiste, Laub rieselt hinein, Mehlwürmer (Schnitt zur Bartagame)",
+    "Kanarienvogel singt morgens laut (Noten + Vogelgesang) → Igelhaus mit dicken Wänden und Gang als Eingang; Dach hebt sich zum Reinschauen, Igel schaut am Ende aus dem Gang",
+    "Telefon neu: Ratte oder Leopardgecko?"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras standen im Kaninchen-/Meerschweinchen-Gehege (Gitter/Bretter im Vordergrund), Nacht kaum erkennbar, Wühlkiste zu nah am Gang, Gecko im Telefon zu klein → alles behoben",
+    "Durchgang 2 + 3 (Einstellungsmitten + gezielte Stellen): Waage/Igel-Framing, Milch-X, Tür, Schlaf- und Gang-Einstellung, 3-Wochen-Einstellung nachgesetzt; 0 Kamerasprünge im Schnitt",
+    "Prüfung des fertigen Renders: Türöffnung war nicht ausgeschnitten (Tür steckte in der Wand) → Vorderwand neu gebaut, Riegel auch innen, Tür von innen gefilmt; Hausdach klappte durchs Bild → Dach nur noch an Schnitten auf/zu, Schluss-Einstellung auf den schlafenden Igel; Frettchen lief direkt unter der Kamera → Kamera weiter weg; 2 Bau-Einstellungen zu nah → weiter weg. Betroffene 830 Bilder neu gerendert",
+    "Render 2× Supersampling + 4× MSAA + SMAA, PNG, 1650 Bilder, 0 schwarz, 0 fehlend; Export veryslow CRF 12 (79,8 MB), bt709",
+    "Musik 14,5 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-28-tier-doku-igel-rettung.mp4",
+   "upload": {
+    "text": "Ihr habt kommentiert – und das gerettete Tier ist ein Igel 🦔 Er wiegt nur 300 Gramm, viel zu wenig für den Winter. Also: jeden Morgen auf die Waage, Katzenfutter und Rührei (keine Milch!). Weil das Frettchen mitfressen will, bekommt er ein eigenes Gehege, eine Wühlkiste voller Laub und ein Igelhaus mit Gang. Nach drei Wochen: 600 Gramm! Wen rettest du als Nächstes: Ratte oder Leopardgecko? Schreib es in die Kommentare! #tierarchitekt #igel #tierheim #haustiere #tiertipps #animation #shorts",
+    "youtube_titel": "Das gerettete Tier ist ein Igel 🦔",
+    "tiktok_titel": "Das gerettete Tier ist ein Igel 🦔",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-28-tier-doku-igel-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-29 10:00 (TikTok + YouTube, Metricool 490419474)"
+  },
+  {
+   "id": "2026-12-29-tier-doku-wellensittich-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-29-wellensittich-rettung",
+   "titel": "Das gerettete Tier ist ein Wellensittich (Rettungs-Reihe Folge 11)",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "fuer": "2026-12-30",
+   "abfrage": "Ratte vs. Leopardgecko",
+   "hinweis_lauf2": "Tierheim-Stand: Sittich-Voliere rechts in der Raummitte (code/sittvol.js, SV x 0,8…1,36, z 0,32…1,32, Dach 1,45, Spielplatz oben bis 1,72), Knabberbaum, Leiter, Pickstein, Freiflug-Spielplatz mit Kolbenhirse, Riegel an der Frettchen-Zaun-Tür (O.boltG). Sittiche code/sittich.js (makeSittichHQ a/b, poseSittich). Ab Folge 12 alles fertig: SV_FERTIG (cloth 0). Intro-Landepunkt S0 = (1,15; 1,62). Telefon Folge 12: neues Paar. Details RETTUNGS-REIHE.md Folge 11.",
+   "skript": "skripte/2026-12-29-tier-doku-wellensittich-rettung.md",
+   "dauer": "50,9 s",
+   "was_neu": [
+    "Rettungs-Reihe Folge 11: zum ersten Mal ein Paar – der Wellensittich rupft sich allein die Federn, bekommt eine Partnerin, beide kraulen sich (Herzen)",
+    "Neues Wellensittich-Modell (grün/gelb + himmelblau) mit Wellenmuster, Kehlpunkten, Wangenflecken, ausklappbaren Flügeln; erste echte Flug-Szenen im Tierheim",
+    "Mitbewohner-Konflikte: Sittiche sitzen auf dem Dach der Kanarien-Voliere (Kanarienvogel schreckt auf), Frettchen springt den fliegenden Sittichen nach und wird ins Revier gebracht – Zaun-Tür bekommt einen Riegel",
+    "Vier Bauten: Sittich-Voliere mit Unterschrank und echten Gitterstäben, Knabberbaum + Leiter + Pickstein (nachdem die Sitzstangen angenagt sind, mit Spänen und Bissspuren), Freiflug-Spielplatz mit Kolbenhirse auf dem Dach",
+    "Abend-Stimmung: beide fliegen von selbst zurück, Sternen-Tuch senkt sich über die Voliere",
+    "Caption fängt diesmal mit einem Neugier-Satz an statt mit „Ihr habt kommentiert“ (Plan-Änderung gegen neun gleiche Captions)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 1 Bild/s): Kameras in der Voliere filmten die Vögel von hinten, Baum-Einstellungen klebten am Stamm, Kanarienvogel-Szene ohne Sittiche im Bild, Leiter/Ast im Vordergrund → Kameras vor die Stange bzw. in die Voliere-Ecken, Sittiche aufs hintere Voliere-Dach, Kanarienvogel unter sie gesetzt",
+    "Durchgang 2 (Kontaktblatt um 0,5 s versetzt + Einzelstellen): Name-Einstellungen wurden vom Planer überschrieben, Frettchen-Sprung ohne Vögel im Bild, Rückflug lief durch die Leiter, Keys in falscher Reihenfolge (Sprung beim Landen) → behoben, 0 Kamerasprünge, kürzeste Einstellung 1,0 s",
+    "Durchgang 3 (komplette Vorschau 540×960, Bild für Bild als Blätter + Flacker-/Schwarzbild-Skript): Intro-Staubring zu groß für den Vogel, Einsamkeits-Einstellung zu weit oben, Rupf-Nahaufnahme zu nah → behoben; kein Flackern, keine Schwarzbilder",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1528 Bilder, 0 schwarz/fehlend; veryslow CRF 15 (CRF 12/14 lagen über 95 MB) → 85 MB, bt709, 1080×1920, 30 fps",
+    "Musik 14,6 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "vorschau": "vorschau/2026-12-29-tier-doku-wellensittich-rettung.mp4",
+   "upload": {
+    "text": "Allein rupft sich ein Wellensittich die Federn aus 💔 Ihr habt kommentiert – und genau so einer ist jetzt gerettet. Er bekommt eine Partnerin, eine eigene Voliere (Kanarienvögeln beißen Wellensittiche in die Füße!), einen Knabberbaum statt angenagter Sitzstangen und oben drauf einen Freiflug-Spielplatz mit Kolbenhirse. Wen rettest du als Nächstes: Ratte oder Leopardgecko? Schreib es in die Kommentare! #tierarchitekt #wellensittich #tierheim #haustiere #vögel #animation #shorts",
+    "youtube_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
+    "tiktok_titel": "Warum ein Wellensittich nie allein leben darf 🦜",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-29-tier-doku-wellensittich-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-30 10:00",
+   "metricool_id": 492500001
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – alles in EINEM Video (empfohlen)",
+   "status": "wartet",
+   "hinweis": "Dieselbe Geschichte mit Auflösung in einem Video, ~65–75 s. Bitte nur EINE Fassung freigeben: diese oder die zwei Teile darunter. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-22-achterbahn-ein-video.md"
+  },
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Alternative)",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. Bitte nur eine Fassung freigeben.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ]
+}

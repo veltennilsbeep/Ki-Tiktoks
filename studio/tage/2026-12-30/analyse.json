@@ -1,0 +1,32 @@
+{
+ "zusammenfassung": "ron.films: Lena läuft nach – F16 Abiball ist mit 318k jetzt die stärkste Folge der Staffel, das Finale steht nach 37 h bei 202k. Heute startet Staffel 3 (Michael F0 10:00, F1 18:00), um 06:00 war F0 aber noch nicht in Metricool. Tier-Doku: zweiter Absturz in Folge (Igel 2k, Meerschweinchen 532) – TikTok spielt die Reihe kaum noch aus, vermutlich wegen elf fast gleicher Anfänge; ich brauche dein Okay für einen neuen Einstieg. Frutiger Professor und Tims Haus stehen den zehnten Tag.",
+ "kanaele": [
+  {"name": "ron.films", "format": "14 Tage (Staffel 3 Michael startet heute)", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "F16 Abiball 318.304 · F15 Parfum 283.624 · F17 Finale 201.869 (37 h) · F8 Kleid 312.458", "wiedergabe": "nicht verfügbar", "quote": "F17 18.309 Likes (9,1 %), 305 Shares · F16 669 Komm., 661 Shares"},
+    {"p": "YouTube", "views": "Tag 13 83.748 · Tag 14 43.827 · Tag 15 49.159 · Der Abiball 30.196 · F17 noch nicht da · Abos 12.200", "wiedergabe": "Ø 30–34 s", "quote": "–"}],
+   "urteil": "Lena hat den Kanal groß gemacht, auf YouTube holen die späten Folgen aber nur noch ein Drittel von Tag 4–8. Abos stehen seit 3 Tagen still, weil nichts kommt – Staffel 3 kommt genau richtig.",
+   "aenderung": "Michael F0 heute 10:00, F1 18:00, F2 morgen 10:00 (eigene Läufe). Um 06:00 war noch nichts eingeplant – rutscht F0 nicht rechtzeitig rein, startet die Staffel erst um 18:00. Ab 31.12. 18:00 übernehmen Lauf B/A."},
+  {"name": "Tier Architekt", "format": "Tier-Doku (Rettungs-Reihe)", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Igel 2.048 (21 h) · Meerschweinchen 532 (45 h) · Chinchilla 9.580 · Hamster 10.150 · Degu 24.818", "wiedergabe": "nicht verfügbar", "quote": "Igel 156 Likes (7,6 %), 59 Komm."},
+    {"p": "YouTube", "views": "Chinchilla 1.971 · Hamster 5.431 · Schildkröte 2.069 · Degu 3.362 · Abos 1.190", "wiedergabe": "Ø 19–30 s", "quote": "–"}],
+   "urteil": "Zwei klar schlechte Starts in Folge. Wer es sieht, mag es (mehr Likes als beim Chinchilla), aber TikTok verteilt es kaum noch – YouTube läuft normal. Verdacht: elf Folgen mit fast identischem Anfang.",
+   "aenderung": "Caption/Titel/Kommentar-Blasen ab sofort jedes Mal anders. Für den Voice-over-Einstieg brauche ich dein Okay: Notfall-Satz statt „Ihr habt kommentiert“ (Lootbox bleibt). Morgen: Ratte (31.12. 10:00) + Leopardgecko (31.12. 18:00), Telefon Katze vs. Farbmaus."},
+  {"name": "Ronblox", "format": "Tims Haus", "ampel": "gelb",
+   "plattformen": [
+    {"p": "TikTok", "views": "T6 Fassade 31.223 · T7 Dach 17.891", "wiedergabe": "nicht verfügbar", "quote": "T7 40 Komm."},
+    {"p": "YouTube", "views": "T6 28.244 · T7 5.771 · Abos 190", "wiedergabe": "Ø 32 s", "quote": "–"}],
+   "urteil": "Zehnter leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."},
+  {"name": "Frutiger Professor", "format": "Spielshow / Notfall-Alarm", "ampel": "rot",
+   "plattformen": [
+    {"p": "TikTok", "views": "Gondel T1 1.065 · T2 805", "wiedergabe": "nicht verfügbar", "quote": "31 / 8 Likes"},
+    {"p": "YouTube", "views": "Gondel T1 8.276 · T2 3.214 · Hallenbad T1 213.552 · Abos 2.220", "wiedergabe": "Ø 31 / 26 s", "quote": "–"}],
+   "urteil": "Seit 20.12. leer. Silvester ist ohne Freigabe nicht mehr machbar.",
+   "aenderung": "Achterbahn (ein Video) freigeben – dann baut der nächste Lauf sie."},
+  {"name": "Backrooms Geschichten", "format": "Backrooms (pausiert)", "ampel": "rot",
+   "plattformen": [{"p": "TikTok", "views": "keine neuen Videos", "wiedergabe": "–", "quote": "–"}, {"p": "YouTube", "views": "–", "wiedergabe": "–", "quote": "–"}],
+   "urteil": "Pausiert.", "aenderung": "Pausiert."}
+ ]
+}
