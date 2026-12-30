@@ -9,8 +9,8 @@
   "slot": "2026-12-30 10:00",
   "status": "eingeplant",
   "dauer_s": 77.7,
-  "hinweis": "29.12. (Chat mit Nils): Stimme Richard 1 Take (98,6 s roh → 77,7 s geschnitten), Szenen folgen. Einplanen erst nach Nils' Okay. Szenen fertig (src/video_f0.js, 3 Prüfrunden), Mix 12,2 dB; HQ-Render 2x, 1 Worker seit 29.12. ~14:05 aus Kopie /home/claude/r0 (Sitzung session_01GKkCBTKcqAQohuwHLVpqNt), ~25 s/Bild, 2331 Bilder. Render fertig 30.12. 05:28 (Neustarts nach Sitzungs-Pausen; Handy-Einstellungen s23/24, s26–29, s31b/32 aus Zeitnot in 1,5x SS, Rest 2x). Export crf 15 (93,8 MB; crf 12 = 148 MB), −14,0 LUFS, Peak −0,9 dB, keine Schwarzbilder/Flackern. Eingeplant 30.12. 10:00 TikTok + YouTube ohne Werbung (Metricool 493488524).",
-  "metricool_id": 493488524,
+  "hinweis": "29.12. (Chat mit Nils): Stimme Richard 1 Take (98,6 s roh → 77,7 s geschnitten), Szenen folgen. Einplanen erst nach Nils' Okay. Szenen fertig (src/video_f0.js, 3 Prüfrunden), Mix 12,2 dB; HQ-Render 2x, 1 Worker seit 29.12. ~14:05 aus Kopie /home/claude/r0 (Sitzung session_01GKkCBTKcqAQohuwHLVpqNt), ~25 s/Bild, 2331 Bilder. Render fertig 30.12. 05:28 (Neustarts nach Sitzungs-Pausen; Handy-Einstellungen s23/24, s26–29, s31b/32 aus Zeitnot in 1,5x SS, Rest 2x). Export crf 15 (93,8 MB; crf 12 = 148 MB), −14,0 LUFS, Peak −0,9 dB, keine Schwarzbilder/Flackern. Eingeplant 30.12. 10:00 TikTok + YouTube ohne Werbung (Metricool 493686659).",
+  "metricool_id": 493686659,
   "video": "videos/2026-12-30-14tage-michael-folge0.mp4",
   "musikabstand_db": 15.2
  },
