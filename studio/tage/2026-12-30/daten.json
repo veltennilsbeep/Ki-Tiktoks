@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-30",
- "stand": "17:15 – Lauf „Michael Teil 2“",
+ "stand": "18:15 – Upload",
  "zusammenfassung": "ron.films: Lena läuft nach – F16 Abiball ist mit 318k jetzt die stärkste Folge der Staffel, das Finale steht nach 37 h bei 202k. Heute startet Staffel 3 (Michael F0 10:00, F1 18:00), um 06:00 war F0 aber noch nicht in Metricool. Tier-Doku: zweiter Absturz in Folge (Igel 2k, Meerschweinchen 532) – TikTok spielt die Reihe kaum noch aus, vermutlich wegen elf fast gleicher Anfänge; ich brauche dein Okay für einen neuen Einstieg. Frutiger Professor und Tims Haus stehen den zehnten Tag.",
  "kanaele": [
   {
@@ -332,7 +332,7 @@
    "titel": "Das gerettete Tier ist eine Ratte (Rettungs-Reihe Folge 12)",
    "slot": "10:00",
    "fuer": "2026-12-31",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "abfrage": "Katze vs. Farbmaus",
    "hinweis_lauf2": "Tierheim-Stand: Rattenturm an der Rückwand zwischen Rennmaus-Sideboard und Bartagamen-Terrarium (code/ratturm.js, RT x -0,88…-0,1, z -2,54…-2,04, Schrank 0,45, Boden innen 0,495, Dach 1,22; Etagen ET y 0,75 / 0,98, Leitern, Hängematten HAMK, Buddelkiste DIG, Nage-Äste, Metalldach). Pflanze hinten (-0,55/-2,25) ist weg. Kabel der Schildkrötenlampe mit Metallrohr bis zur Steckdosenleiste am Boden (CABLE, STRIP x 0,04 z -1,78). Ratten: makeRatHQ('a') Agouti = gerettet, makeRatHQ('b') Husky = Freundin (outro_tiere4.js, poseRat). Ab Folge 13 alles fertig: RT_FERTIG; Ratten z. B. zusammen in Hängematte HAMK[0]. Telefon Folge 12 + 13: Katze vs. Farbmaus (code/outro_tiere5.js: makeCat/poseCat, makeMouseHQ/poseMouse). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei.",
@@ -360,7 +360,9 @@
     "youtube_titel": "Warum eine Ratte nie allein leben sollte 🐀",
     "tiktok_titel": "Warum eine Ratte nie allein leben sollte 🐀",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-30-tier-doku-ratte-rettung.mp4"
-   }
+   },
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube)",
+   "metricool_id": 494545902
   },
   {
    "id": "2026-12-30-14tage-michael-teil1",
