@@ -74,11 +74,39 @@
     "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln, Asche und Fichtennadel-Tee gehen schief – bis Günther die Zahnpasta klaut. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
     "youtube_titel": "14 Tage bis zum Date – Tag 2 #shorts"
    }
+  },
+  {
+   "id": "2026-12-31-14tage-michael-teil3",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 3: Waschen – Asche-Seife, eiskalte Regenfass-Dusche, Eier gegen Kernseife, Günther badet im warmen Fass, Weste ist eigentlich weiß",
+   "dauer": "71 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-31 18:00 (TikTok + YouTube, Metricool 495037769)",
+   "metricool_id": 495037769,
+   "vorschau": "vorschau/2026-12-31-14tage-michael-teil3.mp4",
+   "skript": "skripte/michael-f3.md",
+   "was_neu": [
+    "Gewinner-Folge Abstimmung 2 (WASCHEN, Vorlauf → Option A), Ende Abstimmung 3 GELD/FRISEUR",
+    "Neue Orte genutzt: Seifen-Kessel an der Feuerstelle, Regenfass-Dusche (halber Vorhang), Fass in der Sonne, Waschzuber an der Wäscheleine",
+    "Gags: Fliegen fallen in Ohnmacht, Hühner legen vor Schreck Eier, Ei fällt aus den Haaren, Günther wäscht seine Beute (Löffel F1, Zahnpasta F2, Socke), Weste ist eigentlich weiß",
+    "Michael danach sauber: keine Stinkwolke/Fliegen, helle Weste (figuren.js: weste 'sauber')",
+    "Abstimmung mit Karo-Hintergrund ohne Wald (Nils' F0-Feedback)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller 50 Einstellungen ×2 + Kontaktblatt 1 Bild/s), behoben u. a. Kameras in der Dusche (Vorhang/Stange vor dem Gesicht, Hände hinter dem Vorhang), Günther im hohen Gras, Kopfschaum über den Augen, Feuerstellen-Bildausschnitt",
+    "Final 2× SS, 2132 Bilder, 0 Schwarzbilder, 1 Teil-Schwarzblock neu gerendert, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 12,1 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,6 MB (crf 15)"
+   ],
+   "upload": {
+    "text": "Tag 3: Michael wäscht sich seit 5 Jahren nur, wenn es regnet 🌧️ Asche-Seife und eiskalte Regenfass-Dusche gehen schief – und am Ende badet Günther in Michaels warmem Fass. Geld oder Friseur? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 3 #shorts"
+   }
   }
  ],
  "log": [
   "Lauf A 30.12. 05:37: Ziel 31.12. 10:00 = Michael Teil 2 (ZÄHNE), wird im eigenen Lauf „Michael Teil 2“ gebaut (status skript, HQ-Render seit 29.12. ~19:42) → nichts gebaut. Metricool 30.12.–1.1. geprüft: noch nichts eingeplant (F0 30.12. 10:00, F1 30.12. 18:00, F2 31.12. 10:00 rendern noch in ihren Sitzungen, F0 Render-Ende ~06:15). Ab 31.12. 18:00 (Teil 3) übernimmt Lauf B, ab 1.1. 10:00 Lauf A.",
   "Chat 29.12. (Folge 0): Render fertig 05:28, eingeplant 30.12. 10:00 (Metricool 493686659), ohne Werbung.",
-  "Lauf „Michael Teil 2“ 30.12. 17:13: Teil 2 (ZÄHNE) eingeplant 31.12. 10:00 (Metricool 494429493), ohne Werbung."
+  "Lauf „Michael Teil 2“ 30.12. 17:13: Teil 2 (ZÄHNE) eingeplant 31.12. 10:00 (Metricool 494429493), ohne Werbung.",
+  "Lauf B 30.12. 06:37: Teil 3 (WASCHEN, Gewinner Abst. 2, Vorlauf → Option A) gebaut, gerendert (2x, 07:15–22:05) und für 31.12. 18:00 eingeplant (Metricool 495037769)."
  ]
 }

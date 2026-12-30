@@ -75,8 +75,8 @@
    "FRISEUR"
   ],
   "slot": "2026-12-31 18:00",
-  "status": "render",
-  "dauer_s": 71.06,
+  "status": "eingeplant",
+  "dauer_s": 71.1,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
    "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
@@ -87,7 +87,9 @@
    "naegel": "lang wie F0",
    "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber' }) in src/figuren.js"
   },
-  "hinweis": "Lauf B 30.12.: Stimme Richard 1 Take (89,1 s roh → 71,1 s geschnitten). Szenen src/video_f3.js (3 Prüfrunden), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 30.12. ~07:15 aus Kopie /home/claude/r3, 2132 Bilder.",
-  "musikabstand_db": 12.1
+  "hinweis": "Lauf B 30.12.: Stimme Richard 1 Take (89,1 s roh → 71,1 s geschnitten). Szenen src/video_f3.js (3 Prüfrunden + Abstimmung ohne Wald nach Nils' F0-Feedback), Mix 12,1 dB. HQ-Render 2x, 1 Worker 30.12. 07:15–22:05 aus /home/claude/r3 (2132 Bilder, ~25–35 s/Bild; Wasser ohne transmission, sonst ~60 s/Bild), Bild 727 mit schwarzem Block mit +0,2 Bild neu. Export crf 15 (90,6 MB; crf 12 > 130 MB), −14,0 LUFS, −1,0 dBTP. Eingeplant 31.12. 18:00 TikTok + YouTube (Metricool 495037769).",
+  "musikabstand_db": 12.1,
+  "metricool_id": 495037769,
+  "video": "videos/2026-12-31-14tage-michael-teil3.mp4"
  }
 ]
