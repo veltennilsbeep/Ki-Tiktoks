@@ -1,0 +1,12 @@
+{
+ "dateien": [
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/ICObhDxS10rkVSCDifns/7tTQYeShcF3qKWcbE5oa/content.mp3?Expires=1798700400&KeyName=assets-cdn-key-1&Signature=8MDU_KN2D2rguVLdNyjmIpocTSg=",
+   "ziel": "formate/tier-doku/folgen/2026-12-30-ratte-rettung/audio/vo_a.mp3"
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/HL0XYHallISgMsS48ONB/TYkMIlUObXGWfBt7lz5X/content.mp3?Expires=1798700400&KeyName=assets-cdn-key-1&Signature=IHSJ5loFBunilqMxC2X8Ea7hWjM=",
+   "ziel": "formate/tier-doku/folgen/2026-12-30-ratte-rettung/audio/vo_b.mp3"
+  }
+ ]
+}
