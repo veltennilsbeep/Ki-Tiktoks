@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-30",
- "stand": "12:58 – Lauf „Michael Teil 1“",
+ "stand": "17:15 – Lauf „Michael Teil 2“",
  "zusammenfassung": "ron.films: Lena läuft nach – F16 Abiball ist mit 318k jetzt die stärkste Folge der Staffel, das Finale steht nach 37 h bei 202k. Heute startet Staffel 3 (Michael F0 10:00, F1 18:00), um 06:00 war F0 aber noch nicht in Metricool. Tier-Doku: zweiter Absturz in Folge (Igel 2k, Meerschweinchen 532) – TikTok spielt die Reihe kaum noch aus, vermutlich wegen elf fast gleicher Anfänge; ich brauche dein Okay für einen neuen Einstieg. Frutiger Professor und Tims Haus stehen den zehnten Tag.",
  "kanaele": [
   {
@@ -385,6 +385,31 @@
    "upload": {
     "text": "Tag 1: Michaels Bart muss gepflegt werden – Axt und Stein scheitern, dann hilft nur noch sein altes Bart-Set aus dem Büro. Und Günther bekommt neue Mitbewohner. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
     "youtube_titel": "14 Tage bis zum Date – Tag 1 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-31-14tage-michael-teil2",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 2: Zähne – Stock, Tannennadeln, Asche, Fichtennadel-Tee, dann das Reise-Set aus dem Büro-Rucksack",
+   "dauer": "86 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube, Metricool 494429493)",
+   "metricool_id": 494429493,
+   "vorschau": "vorschau/2026-12-31-14tage-michael-teil2.mp4",
+   "skript": "skripte/michael-f2.md",
+   "was_neu": [
+    "Verlierer-Folge Abstimmung 1 (ZÄHNE), Ende Abstimmung 2 WASCHEN/KÖRPERHAARE",
+    "Echte Zahnreihe (Einzelzähne, Lücke, gelb → grau → weiß) in figuren.js für alle Folgen",
+    "Gags: Ziege flieht vorm Lächeln, kahle Tanne, Asche-Grinsen, Spucke trifft Günther, Günther mit Minzschaum („Tollwut?“), Brombeerkerne von 2021, Hühner stehen Schlange, Pfeifen durch die Lücke"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen + 2× Kontaktblatt 1 Bild/s), behoben u. a. Gehege-Kameras, Günther im hohen Gras, Rucksack-Kamera in der Wand, Reise-Set im Tisch-Becher, Axt vor den Vögeln",
+    "Final 2× SS, 2589 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−0,9 dBTP, Musik 14,9 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 86,4 MB (crf 16)"
+   ],
+   "upload": {
+    "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln, Asche und Fichtennadel-Tee gehen schief – bis Günther die Zahnpasta klaut. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 2 #shorts"
    }
   }
  ],
