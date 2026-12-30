@@ -69,7 +69,7 @@
    "FRISEUR"
   ],
   "slot": "2026-12-31 18:00",
-  "status": "skript",
+  "status": "render",
   "dauer_s": 71.06,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
@@ -81,6 +81,7 @@
    "naegel": "lang wie F0",
    "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber' }) in src/figuren.js"
   },
-  "hinweis": "Lauf B 30.12.: Stimme Richard 1 Take (89,1 s roh → 71,1 s geschnitten). Szenen folgen (src/video_f3.js)."
+  "hinweis": "Lauf B 30.12.: Stimme Richard 1 Take (89,1 s roh → 71,1 s geschnitten). Szenen src/video_f3.js (3 Prüfrunden), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 30.12. ~07:15 aus Kopie /home/claude/r3, 2132 Bilder.",
+  "musikabstand_db": 12.1
  }
 ]
