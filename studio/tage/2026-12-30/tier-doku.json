@@ -7,10 +7,35 @@
    "titel": "Das gerettete Tier ist eine Ratte (Rettungs-Reihe Folge 12)",
    "slot": "10:00",
    "fuer": "2026-12-31",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "abfrage": "Katze vs. Farbmaus",
-   "hinweis_lauf2": "Tierheim-Stand: Rattenturm an der Rückwand zwischen Rennmaus-Sideboard und Bartagamen-Terrarium (code/ratturm.js, RT x -0,88…-0,1, z -2,54…-2,04, Schrank 0,45, Boden innen 0,495, Dach 1,22; Etagen ET y 0,75 / 0,98, Leitern, Hängematten HAMK, Buddelkiste DIG, Nage-Äste, Metalldach). Pflanze hinten (-0,55/-2,25) ist weg. Kabel der Schildkrötenlampe mit Metallrohr bis zur Steckdosenleiste am Boden (CABLE, STRIP x 0,04 z -1,78). Ratten: makeRatHQ('a') Agouti = gerettet, makeRatHQ('b') Husky = Freundin (outro_tiere4.js, poseRat). Ab Folge 13 alles fertig: RT_FERTIG; Ratten z. B. zusammen in Hängematte HAMK[0]. Telefon Folge 12 + 13: Katze vs. Farbmaus (code/outro_tiere5.js: makeCat/poseCat, makeMouseHQ/poseMouse). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei."
+   "hinweis_lauf2": "Tierheim-Stand: Rattenturm an der Rückwand zwischen Rennmaus-Sideboard und Bartagamen-Terrarium (code/ratturm.js, RT x -0,88…-0,1, z -2,54…-2,04, Schrank 0,45, Boden innen 0,495, Dach 1,22; Etagen ET y 0,75 / 0,98, Leitern, Hängematten HAMK, Buddelkiste DIG, Nage-Äste, Metalldach). Pflanze hinten (-0,55/-2,25) ist weg. Kabel der Schildkrötenlampe mit Metallrohr bis zur Steckdosenleiste am Boden (CABLE, STRIP x 0,04 z -1,78). Ratten: makeRatHQ('a') Agouti = gerettet, makeRatHQ('b') Husky = Freundin (outro_tiere4.js, poseRat). Ab Folge 13 alles fertig: RT_FERTIG; Ratten z. B. zusammen in Hängematte HAMK[0]. Telefon Folge 12 + 13: Katze vs. Farbmaus (code/outro_tiere5.js: makeCat/poseCat, makeMouseHQ/poseMouse). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei.",
+   "dauer": "54,7 s",
+   "skript": "skripte/2026-12-30-tier-doku-ratte-rettung.md",
+   "vorschau": "vorschau/2026-12-30-tier-doku-ratte-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 12: zwei Ratten – die gerettete frisst allein kaum noch, bekommt eine Freundin, beide putzen sich (Herzen)",
+    "Neuer Rattenturm an der Rückwand, weit weg von der Kornnatter: Unterschrank, echte Gitterstäbe, 2 Etagen mit Leitern, Flasche, Napf",
+    "Erstes Mal wird ein alter Bau zum Problem: das Frettchen kriecht durch seine Röhre aus Folge 1 und beugt sich von der Plattform in den offenen Turm → festes Metalldach",
+    "Hängematten unter jeder Etage + Buddelkiste mit versteckten Leckerlis (Hängematten-Hotel)",
+    "Auslauf: Ratten nagen am Kabel der Schildkrötenlampe → Metallrohr klickt Stück für Stück übers Kabel, dicke Nage-Äste im Turm",
+    "Abends kuscheln beide in der Hängematte; neues Telefon-Paar Katze vs. Farbmaus",
+    "Plan-Änderung gegen die Wiederholung: eigene Kommentar-Blasen im Intro, Caption beginnt mit einem Problem-Satz statt „Ihr habt kommentiert“"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 24 Stellen): Ratten standen beim Bau mitten im Bild, Rattenturm-Name ohne Totale, Frettchen-Blick von innen zeigte nur Bretter, Kabel-/Kabelschutz-Kameras mit Tischbein im Vordergrund → Ratten warten oben auf dem Rennmaus-Sideboard, 2 Totalen beim Namen, Kameras neu",
+    "Durchgang 2 (Kontaktblatt 1 Bild/s): Kamera im Kanarien-Unterschrank (braunes Bild) und in der Zimmertür, Freundin verdeckte die nagende Ratte, Ratten zu nah, Röhren-Ende war zu (Frettchen kam aus einer Kugel) → Kameras versetzt, Röhre offen, Freundin auf die andere Kabelseite",
+    "Durchgang 3 (Kontaktblatt um 0,5 s versetzt + Einzelstellen): Ratten-Köpfe stachen durch die Hängematte, Leiter im Vordergrund, Frettchen schaute nicht hinunter → Hängematte breiter + tiefer, Ratten eingerollt, Frettchen beugt sich über den Plattform-Rand; Schnitt-Check 0 Kamerasprünge, kürzeste Einstellung 0,98 s",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1641 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 70 MB, bt709, 1080×1920, 30 fps; Flacker-Check nur Bewegungskanten",
+    "Musik 15,9 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Diese Ratte saß ganz allein und hat kaum noch gefressen 😢 Ihr habt kommentiert – jetzt ist sie gerettet. Sie bekommt eine Freundin, einen Rattenturm weit weg von der Kornnatter, ein Metalldach gegen das neugierige Frettchen, Hängematten, eine Buddelkiste mit Leckerlis – und ein Metallrohr ums Lampenkabel. Wen rettest du als Nächstes: Katze oder Farbmaus? Schreib es in die Kommentare! #tierarchitekt #ratte #ratten #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum eine Ratte nie allein leben sollte 🐀",
+    "tiktok_titel": "Warum eine Ratte nie allein leben sollte 🐀",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-30-tier-doku-ratte-rettung.mp4"
+   }
   }
  ]
 }
