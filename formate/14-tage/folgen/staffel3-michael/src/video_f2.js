@@ -102,17 +102,29 @@ const phone = (() => { const g = new THREE.Group(); const c = document.createEle
   g.add(box(0.075, 0.155, 0.01, M({ color: 0x1a1a22, roughness: 0.3, metalness: 0.4 }), 0, 0, 0, 0.008)); const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.068, 0.142), new THREE.MeshBasicMaterial({ map: t, toneMapped: false })); scr.position.z = 0.0056; g.add(scr);
   const glow = new THREE.PointLight(0xb8d0ff, 0, 1.4, 2); glow.position.set(0, 0, 0.12); g.add(glow); g.userData = { c, x: c.getContext('2d'), t, glow }; return g; })();
 E.scene.add(phone); prop(phone);
-{ const x = phone.userData.x; const g = x.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, '#ff6a8a'); g.addColorStop(1, '#7a3ad0'); x.fillStyle = g; x.fillRect(0, 0, 270, 560); x.font = '120px "Noto Color Emoji"'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('💚', 135, 250); x.fillStyle = '#fff'; x.font = 'bold 34px Poppins'; x.fillText('1 Nachricht', 135, 380); phone.userData.t.needsUpdate = true; }
+function phoneScreen(mode) { const x = phone.userData.x; if (phone.userData.mode === mode) return; phone.userData.mode = mode;
+  if (mode === 'dating') { x.fillStyle = '#120d16'; x.fillRect(0, 0, 270, 560); x.fillStyle = '#fff'; x.font = 'bold 26px Poppins'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('09:41', 135, 40);
+    const g = x.createLinearGradient(60, 160, 210, 330); g.addColorStop(0, '#ff8a3d'); g.addColorStop(1, '#ff2d6f'); x.fillStyle = g; x.beginPath(); x.roundRect(60, 165, 150, 150, 36); x.fill();
+    x.fillStyle = '#ffd23d'; for (const [fx, fh] of [[105, 46], [135, 62], [165, 46]]) { x.beginPath(); x.moveTo(fx - 14, 236); x.quadraticCurveTo(fx - 16, 236 - fh * 0.6, fx, 236 - fh); x.quadraticCurveTo(fx + 16, 236 - fh * 0.6, fx + 14, 236); x.fill(); }
+    x.fillStyle = '#fff'; x.beginPath(); x.moveTo(135, 292); x.bezierCurveTo(85, 258, 92, 214, 118, 214); x.bezierCurveTo(128, 214, 133, 221, 135, 228); x.bezierCurveTo(137, 221, 142, 214, 152, 214); x.bezierCurveTo(178, 214, 185, 258, 135, 292); x.fill();
+    x.font = 'bold 30px Poppins'; x.fillText('Flammy', 135, 360); x.fillStyle = '#ff5a7a'; x.beginPath(); x.roundRect(40, 400, 190, 70, 20); x.fill(); x.fillStyle = '#fff'; x.font = 'bold 24px Poppins'; x.fillText('1 neues Match 🔥', 135, 435); }
+  else { const g = x.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, '#ff6a8a'); g.addColorStop(1, '#7a3ad0'); x.fillStyle = g; x.fillRect(0, 0, 270, 560); x.font = '120px "Noto Color Emoji"'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('💚', 135, 250); x.fillStyle = '#fff'; x.font = 'bold 34px Poppins'; x.fillText('1 Nachricht', 135, 380); }
+  phone.userData.t.needsUpdate = true; }
+phoneScreen('nachricht');
+if (0) { const x = phone.userData.x; const g = x.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, '#ff6a8a'); g.addColorStop(1, '#7a3ad0'); x.fillStyle = g; x.fillRect(0, 0, 270, 560); x.font = '120px "Noto Color Emoji"'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('💚', 135, 250); x.fillStyle = '#fff'; x.font = 'bold 34px Poppins'; x.fillText('1 Nachricht', 135, 380); phone.userData.t.needsUpdate = true; }
 const KOM = V(-0.7, HU.FY, -5.82); const schub = new THREE.Group();
 { const km = M({ color: 0x6a4a2e, roughness: 0.8 }); const g = new THREE.Group(); g.position.copy(KOM); E.scene.add(g); g.add(box(0.9, 0.78, 0.45, km, 0, 0.39, 0)); g.add(box(0.94, 0.04, 0.48, M({ color: 0x5a3c22 }), 0, 0.8, 0));
   g.add(box(0.84, 0.3, 0.02, M({ color: 0x5a3c22 }), 0, 0.2, 0.226)); g.add(sphere(0.022, M({ color: 0x2a2a2a, metalness: 0.6 }), 0, 0.2, 0.245, 10));
   schub.position.set(0, 0.58, 0); g.add(schub); schub.add(box(0.84, 0.3, 0.02, M({ color: 0x5a3c22 }), 0, 0, 0.226), sphere(0.022, M({ color: 0x2a2a2a, metalness: 0.6 }), 0, 0, 0.245, 10)); schub.add(box(0.8, 0.02, 0.42, km, 0, -0.13, 0.02)); for (const sx of [-0.4, 0.4]) schub.add(box(0.02, 0.24, 0.42, km, sx, -0.02, 0.02)); schub.add(box(0.8, 0.24, 0.02, km, 0, -0.02, -0.19));
   g.add(cyl(0.06, 0.05, 0.12, M({ color: 0xc8b890, roughness: 0.6 }), 0.3, 0.86, -0.05, 12)); g.add(sphere(0.05, M({ color: 0xe8e0c8 }), -0.25, 0.85, 0, 10)); }
+{ const kr = new THREE.Mesh(new THREE.TorusGeometry(0.035, 0.012, 8, 18), M({ color: 0x8a1e24, roughness: 0.5 })); kr.rotation.x = Math.PI / 2; kr.scale.z = 0.4; kr.position.set(0.24, -0.112, -0.05); schub.add(kr);
+  for (let i = 0; i < 3; i++) { const vk = box(0.085, 0.002, 0.05, M({ color: 0xb8b2a6 }), 0.25, -0.118 + i * 0.002, 0.1); vk.rotation.y = i * 0.2; schub.add(vk); }
+  const st2 = cyl(0.006, 0.006, 0.14, M({ color: 0x2a3a8a, roughness: 0.4 }), -0.25, -0.112, 0.08, 8); st2.rotation.set(Math.PI / 2, 0, 0.4); schub.add(st2); for (let i = 0; i < 2; i++) schub.add(box(0.03, 0.004, 0.012, M({ color: 0xb8a878, metalness: 0.7, roughness: 0.3 }), -0.2 + i * 0.03, -0.116, -0.1)); }
 const schubLicht = new THREE.PointLight(0xb8d0ff, 0, 1.5, 2); schubLicht.position.set(0, 0.1, 0.1); schub.add(schubLicht);
 function setSchub(open, shake = 0, t = 0) { schub.position.z = open * 0.34; schub.position.x = shake ? Math.sin(t * 90) * 0.006 * shake : 0; schub.rotation.z = shake ? Math.sin(t * 70) * 0.012 * shake : 0; }
 
 const HUHN0 = HU.huehner.map(h => [h.position.clone(), h.rotation.y]);
-onHide.push(() => { setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0.15, 0, 0);
+onHide.push(() => { HU.root.visible = true; setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0.15, 0, 0);
   HU.huehner.forEach((h, i) => { h.position.copy(HUHN0[i][0]); h.rotation.set(0, HUHN0[i][1], 0); h.scale.setScalar(1); h.userData.head.rotation.set(0, 0, 0); });
   MU.setZahnFarbe('gelb'); MU.setZahnLuecke(true); MU.setStink(1); nadeln.visible = false; asche.visible = false; schaum.visible = false; guSchaum.visible = false; guNass.visible = false; mi.rotation.x = 0; MU.head.rotation.set(0, 0, 0);
   tanne.visible = false; ruck.visible = true; ruck.rotation.z = 0; HU.axt.visible = true; reiseSet.visible = false; schaumKopf.visible = false; phone.userData.glow.intensity = 0;
@@ -180,13 +192,18 @@ SH[1] = [(k, t) => { hideAll(); const d = place(mi, GEH, GEH_RY, {}, 'grin', t);
 SH[2] = [(k, t) => { hideAll(); const d = place(mi, GEH, GEH_RY, {}, 'grin', t); grinsen(d, 0.7); const u = ease(clamp(k * 0.95)); const turn = clamp(k * 4);
   const z = ziegeAt([ZIEGE_VOR[0] - GP[0] * u * 1.0, Math.abs(Math.sin(t * 16)) * 0.09 * (k > 0.1 ? 1 : 0), ZIEGE_VOR[2] - GP[1] * u * 1.0], ZIEGE_RY + turn * Math.PI / 2, 0.3, 0);
   return { c: gehCam(k, 4.3, 1.55, 0.9, 46, 1.3), mode: TAG, draw: x => { bigLabel(x, '🐐💨 WEG!', [540, 330], since(t, Ws(2, 'rennt') - 0.1, 0.2), '#ff6a6a'); } }; }];
-// 3 Rückblende: vor zwei Tagen klingelt das Handy
-SH[3] = [(k, t) => { hideAll(); HU.setInnen(true); setSchub(0, 1, t); schubLicht.intensity = 0.6 + 0.4 * Math.sin(t * 20);
-    return { c: cam([KOM.x + 0.4, KOM.y + 1.2, KOM.z + 1.6], [KOM.x + 0.3, KOM.y + 1.1, KOM.z + 1.3], [KOM.x, KOM.y + 0.55, KOM.z + 0.2], [KOM.x, KOM.y + 0.58, KOM.z + 0.2], k, 44, 3), mode: NACHT_IN, draw: x => { HUD.badge(x, s, '⏪ VOR 2 TAGEN', 1, HUD.COL.lila); bigLabel(x, '📳 BRRRR', [540, 600], since(t, Ws(3, 'handy') - 0.6, 0.15), '#fff'); } }; },
-  (k, t) => { hideAll(); HU.setInnen(true); const d = place(miW, [0.2, HU.FY, -3.8], -0.25, {}, 'shock', t); handsPhone(d); phone.userData.glow.intensity = 0.8; place(gu, [0.62, HU.FY, -3.55], -0.6); gu.userData.head.rotation.set(-0.4, 0.3, 0);
-    return { c: faceCam(d, k, { d0: 2.3, d1: 2.05, sx: 0.3, ty: 0.0, tdy: -0.2, fov: 40 }), mode: NACHT_IN, draw: x => HUD.badge(x, s, '⏪ VOR 2 TAGEN', 1, HUD.COL.lila) }; }];
+// 3 Rückblende (Nils 30.12.): „Und das war Michael vor zwei Tagen“ = Michael selbst (Tag 0, Hütte, Nacht); „als … sein Handy geklingelt hat“ = Schublade halb offen von oben, Handy leuchtet mit Dating-App-Symbol
+const T_ALS = Ws(3, 'als') - 0.06;
+SH[3] = [(k, t) => { hideAll(); HU.setInnen(true);
+  if (t < T_ALS) { const u = clamp((t - S(3) + 0.04) / (T_ALS - S(3) + 0.04)); const d = place(miW, [-0.35, HU.FY, -4.2], 0.25, {}, 'neutral', t); d.userData.setStink(1.4); d.userData.head.rotation.set(0, Math.sin(t * 1.5) * 0.08, 0);
+    return { c: faceCam(d, u, { d0: 2.5, d1: 2.2, sx: 0.25, ty: 0.0, tdy: -0.16, fov: 40 }), mode: NACHT_IN, draw: x => { HUD.badge(x, s, '⏪ VOR 2 TAGEN', 1, HUD.COL.lila); bigLabel(x, '🧔 MICHAEL · TAG 0', [540, 330], since(t, Ws(3, 'michael') - 0.15, 0.2), '#ffd43b'); } }; }
+  const u = clamp((t - T_ALS) / (S(4) - 0.04 - T_ALS)); setSchub(0.75, 0.6, t); schubLicht.intensity = 0.2 + 0.1 * Math.sin(t * 20); schub.parent.updateMatrixWorld(true);
+  phoneScreen('dating'); phone.visible = true; phone.position.copy(wpos(schub, [0.02 + Math.sin(t * 70) * 0.003, -0.112, 0.08])); phone.rotation.set(-Math.PI / 2, 0, 0.25 + Math.sin(t * 60) * 0.02); phone.userData.glow.intensity = 0.2;
+  const pc = wpos(schub, [0.02, -0.11, 0.08]);
+  return { c: cam([pc.x + 0.05, pc.y + 1.05, pc.z + 0.2], [pc.x + 0.03, pc.y + 0.8, pc.z + 0.15], [pc.x - 0.02, pc.y, pc.z - 0.03], [pc.x - 0.01, pc.y, pc.z - 0.02], u, 44, 2), mode: NACHT_IN,
+    draw: x => { HUD.badge(x, s, '⏪ VOR 2 TAGEN', 1, HUD.COL.lila); bigLabel(x, '📳 BRRRR', [540, 330], since(t, T_ALS + 0.1, 0.15), '#fff'); HUD.arrowLabel(x, s, 'DATING-APP 🔥', proj(pc), [760, 1560], since(t, Ws(3, 'handy') - 0.2, 0.25)); } }; }];
 // 4 Ein Match mit Steffi.
-SH[4] = [(k, t) => { hideAll(); HU.setInnen(true); const d = place(miW, [0.2, HU.FY, -3.8], -0.25, {}, 'shock', t); handsPhone(d); phone.userData.glow.intensity = 0.9;
+SH[4] = [(k, t) => { hideAll(); HU.setInnen(true); phoneScreen('dating'); const d = place(miW, [0.2, HU.FY, -3.8], -0.25, {}, 'shock', t); handsPhone(d); phone.userData.glow.intensity = 0.9;
   return { c: faceCam(d, k, { d0: 2.3, d1: 2.15, sx: 0.3, ty: 0.0, tdy: -0.15, fov: 40 }), mode: NACHT_IN, draw: x => { dim(0.4)(x); phoneMatch(x, since(t, S(4) - 0.05, 0.25), since(t, Ws(4, 'steffi') - 0.35, 0.6)); HUD.badge(x, s, '⏪ VOR 2 TAGEN', 1, HUD.COL.lila); } }; }];
 // 5 Das Problem:
 SH[5] = [(k, t) => { hideAll(); HU.setStrahlen(false); place(mi, [0, 0, 5.2], 0, {}, 'sad', t);
@@ -333,7 +350,7 @@ SH[45] = [(k, t) => { hideAll(); const d = place(mi, [-0.15, 0, 4.3], 0.1, {}, '
 const vL = makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }), vR = makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }); const VS = voteSet(vL, vR, ['#3a8ac8', '#8a5a2a']); vL.userData.setBartGlanz(1); vR.userData.setBartGlanz(1);
 const guV = makeGuenther(); VS.g.add(guV); guV.userData.setFace = () => {};
 const VOPTS = [{ wort: 'WASCHEN', zeile: 'Tschüss, Stinkwolke.' }, { wort: 'KÖRPERHAARE', zeile: 'Das zweite Fell muss weg.' }];
-const voteF = (p0, p1, modeOf) => (k, t) => { hideAll(); VS.g.updateMatrixWorld(true); [vL, vR].forEach((d, i) => { d.userData.update(t + i); }); const [mode, t0] = modeOf(t);
+const voteF = (p0, p1, modeOf) => (k, t) => { hideAll(); HU.root.visible = false; VS.g.updateMatrixWorld(true); [vL, vR].forEach((d, i) => { d.userData.update(t + i); }); const [mode, t0] = modeOf(t);
   const aL = mode === 1 ? since(t, t0, 0.2) : 0, aR = mode === 0 ? since(t, t0, 0.2) : 0; vL.scale.setScalar(mode === 0 ? 1.05 : 1); vR.scale.setScalar(mode === 1 ? 1.05 : 1); vL.userData.setFace(mode === 1 ? 'neutral' : 'grin'); vR.userData.setFace(mode === 0 ? 'neutral' : 'grin');
   vL.userData.setStink(2.2); pose(vL, {}); pose(vR, { armsUp: true }); vR.userData.arms.forEach((a, i) => a.rotation.set(-2.6, 0, (i ? -1 : 1) * 0.55)); vR.updateMatrixWorld(true);
   guV.position.set(-0.05, 0, 0.85); guV.rotation.y = 0.15; guV.scale.setScalar(1.1); guV.userData.head.rotation.set(-0.25, Math.sin(t * 1.5) * 0.3, 0); guV.visible = true;
