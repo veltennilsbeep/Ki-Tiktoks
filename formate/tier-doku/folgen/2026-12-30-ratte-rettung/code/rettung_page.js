@@ -580,7 +580,7 @@ function apply(s) {
   window.__hamC = s.ham; window.__sa = s.sa; window.__sb = s.sb;
   const tc = s.tc;
   const intro = tc < C.MAIN, outro = s.time >= OUTRO_T;
-  applyRoomAnimals(s);
+  applyRoomAnimals(s); O.tubes[O.tubes.length - 1].j.visible = false;   // Röhren-Ende offen (Frettchen kommt heraus)
   let cam;
   if (intro) cam = applyIntro(tc);
   else { IS.visible = false; FX.visible = !outro && false; IN.dust.forEach(m => m.visible = false); IN.smoke.forEach(m => m.visible = false); O.room.position.set(0, 0, 0); FRAME_SKY = SKY_ROOM; IN.box.visible = false;
@@ -634,7 +634,7 @@ function sub(g, w, u) { const sc = 1 - 0.16 * Math.exp(-13 * u) * Math.cos(17 * 
 const proj = v => { const p = new THREE.Vector3(...v).project(camera); return [(p.x * 0.5 + 0.5) * OUT_W, (1 - (p.y * 0.5 + 0.5)) * OUT_H]; };
 // stilisierte Kommentar-Blasen (PLATZHALTER: vor dem Upload durch echte Top-Kommentare ersetzen)
 const COMMENTS = ['Bitte die Ratte retten', 'Ratten sind so schlau', 'Team Ratte'];
-const CAT_S = 0.42, MOUSE_S = 1.45;   // Folge 12: Katze (~0,5 m) / Farbmaus
+const CAT_S = 0.5, MOUSE_S = 1.45;   // Folge 12: Katze (~0,5 m) / Farbmaus
 function drawOverlay(g, s) {
   const tc = s.tc, intro = tc < C.MAIN, outro = s.time >= OUTRO_T;
   if (intro && tc < C.BURST) COMMENTS.forEach((txt, k) => { const ta = 0.12 + k * 0.28; const u = clamp01((tc - ta) / 0.25); if (u <= 0) return; const out = clamp01((tc - (C.BURST - 0.2)) / 0.18);

@@ -80,6 +80,7 @@ const RN = ['walk', 'run', 'rear', 'dig', 'sniff', 'look', 'lookUp', 'chew', 'sa
 const RD = { show: 1, sniff: 0.8 };
 const FY = RT.fy, E1 = ET[0].y, E2 = ET[1].y;
 const HM0 = HAMK[0];
+const SBY = { x: -1.06, y: RM.cab, z: -2.18 };            // oben auf dem Rennmaus-Sideboard (frei, Gehege hängt am Wandregal)
 const A_ = [
   K(0, S0.x, 0, S0.z, { rot: 1.0 }),
   // allein: traurig vor dem vollen Napf
@@ -91,17 +92,17 @@ const A_ = [
   // Schlange riecht sie: beide wach, aufgerichtet
   K(T(38), S0.x, 0, S0.z, { tp: true, rot: PX, look: 0.2 }), K(T(44), S0.x, 0, S0.z, { rot: PX + 0.6, rear: 0.9, lookUp: 0.2, look: -0.3, sniff: 1 }), K(T(47) - 0.01, S0.x, 0, S0.z, { rot: PX + 0.6, rear: 0.9, look: 0.2, sniff: 1 }),
   // „ganz nach hinten“: warten im Gang vor der Rückwand (rechts neben dem Turm-Platz), schauen zu
-  K(T(47), 0.05, 0, -1.72, { tp: true, rot: -PI / 2 - 0.5, look: 0.2, sniff: 1 }), K(T(59), 0.05, 0, -1.72, { rot: -PI / 2 - 0.6, rear: 0.5, look: -0.2 }), K(T(65), 0.05, 0, -1.72, { rot: -PI / 2 - 0.4, rear: 0.7, lookUp: 0.3, look: 0.2 }), K(T(70) - 0.01, 0.05, 0, -1.72, { rot: -PI / 2 - 0.5, rear: 0.3 }),
+  K(T(47), SBY.x, SBY.y, SBY.z, { tp: true, rot: PX + 0.2, look: 0.2, sniff: 1 }), K(T(59), SBY.x, SBY.y, SBY.z, { rot: PX + 0.1, rear: 0.5, look: -0.2 }), K(T(65), SBY.x, SBY.y, SBY.z, { rot: PX + 0.2, rear: 0.7, lookUp: 0.3, look: 0.2 }), K(T(70) - 0.01, SBY.x, SBY.y, SBY.z, { rot: PX + 0.1, rear: 0.3 }),
   // „Rattenturm“: A auf Etage 1, schaut nach vorne
   K(T(70), -0.62, E1, -2.2, { tp: true, rot: 0.2, look: 0.2, sniff: 1 }), K(T(74) - 0.01, -0.62, E1, -2.2, { rot: 0.1, look: -0.2, rear: 0.4 }),
   // Frettchen schaut von oben: A unten, aufgerichtet, schaut hoch
-  K(T(74), -0.56, FY, -2.22, { tp: true, rot: 0.3, look: 0.1 }), K(T(80), -0.56, FY, -2.22, { rot: 0.3, look: -0.2 }),
-  K(T(82), -0.56, FY, -2.22, { rot: 0.0, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(90), -0.56, FY, -2.22, { rot: -0.1, rear: 1, lookUp: 1.1, sniff: 1, look: 0.2 }), K(T(94) - 0.01, -0.56, FY, -2.22, { rot: 0.1, rear: 0.3, lookUp: 0.4 }),
+  K(T(74), -0.8, E1, -2.4, { tp: true, rot: 0.3, look: 0.1 }), K(T(80), -0.8, E1, -2.4, { rot: 0.3, look: -0.2 }),
+  K(T(82), -0.8, E1, -2.4, { rot: 0.9, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(90), -0.8, E1, -2.4, { rot: 1.0, rear: 1, lookUp: 1.1, sniff: 1, look: 0.2 }), K(T(94) - 0.01, -0.8, E1, -2.4, { rot: 0.6, rear: 0.3, lookUp: 0.4 }),
   // langweilig: sitzt rum
   K(T(94), -0.5, FY, -2.2, { tp: true, rot: 0.4, sad: 0.6, curl: 0.3, look: -0.3 }), K(T(102) - 0.01, -0.5, FY, -2.2, { rot: 0.4, sad: 0.6, curl: 0.3, look: 0.3 }),
   // Hängematten + Buddelkiste: schaut zu, hüpft in die Hängematte
-  K(T(102), -0.58, FY, -2.15, { tp: true, rot: 0.2, rear: 0.6, lookUp: 0.6, look: 0.2 }), K(T(108) - 0.01, -0.58, FY, -2.15, { rot: 0.2, rear: 0.8, lookUp: 0.8, look: -0.2 }),
-  K(T(108), -0.48, FY, -2.18, { tp: true, rot: PX + 0.3, look: 0.1, sniff: 1 }), K(T(116) - 0.01, -0.45, FY, -2.18, { rot: PX + 0.2, look: 0.3, sniff: 1, rear: 0.3 }),
+  K(T(102), -0.3, E2, -2.36, { tp: true, rot: -0.6, headX: 0.5, look: 0.2 }), K(T(108) - 0.01, -0.3, E2, -2.36, { rot: -0.7, headX: 0.6, look: -0.2 }),
+  K(T(108), -0.74, E1, -2.2, { tp: true, rot: 0.9, look: 0.1, sniff: 1, headX: 0.3 }), K(T(116) - 0.01, -0.74, E1, -2.2, { rot: 1.0, look: 0.3, sniff: 1, headX: 0.35 }),
   // „Hängematten-Hotel“: liegt in der Hängematte
   K(T(116), HM0.x - 0.02, HM0.y, HM0.z, { tp: true, rot: PX + 0.25, lie: 1, curl: 0.3, look: 0.3 }), K(T(120) - 0.01, HM0.x - 0.02, HM0.y, HM0.z, { rot: PX + 0.25, lie: 1, curl: 0.3, look: -0.2 }),
   // Auslauf: nagt am Kabel
@@ -115,7 +116,7 @@ const A_ = [
   // „Kabelschutz“: schnuppert am Rohr, nagt nicht mehr
   K(T(145), 0.12, 0, -1.6, { tp: true, rot: PX, sniff: 1, headX: 0.3 }), K(T(149) - 0.01, 0.13, 0, -1.6, { rot: PX + 0.3, sniff: 1, headX: 0.1, look: 0.3 }),
   // abends: kuscheln in der Hängematte
-  K(T(149), HM0.x - 0.055, HM0.y, HM0.z + 0.01, { tp: true, rot: PX - 0.2, lie: 1, curl: 0.8, sleep: 0.6 }), K(OUTRO_T, HM0.x - 0.055, HM0.y, HM0.z + 0.01, { rot: PX - 0.2, lie: 1, curl: 1, sleep: 1 }),
+  K(T(149), HM0.x - 0.015, HM0.y + 0.02, HM0.z - 0.045, { tp: true, rot: PX + 0.35, curl: 0.9, sleep: 0.6, headX: -0.2 }), K(OUTRO_T, HM0.x - 0.015, HM0.y + 0.02, HM0.z - 0.045, { rot: PX + 0.4, curl: 1, sleep: 1, headX: -0.2 }),
 ];
 const SB = { x: S0.x + 0.25, z: S0.z };
 const B_ = [
@@ -123,21 +124,21 @@ const B_ = [
   K(T(25), 1.62, 0, 1.45, { tp: true, rot: -PI / 2 - 0.35, walk: 1, sniff: 1, show: 1 }), K(T(29), SB.x + 0.04, 0, SB.z - 0.01, { rot: -PI / 2 - 0.1, walk: 1, sniff: 1 }), K(T(31), SB.x, 0, SB.z, { rot: -PI / 2, sniff: 1, look: -0.2 }),
   K(T(34), SB.x, 0, SB.z, { rot: -PI / 2, groom: 1, headX: 0.15, sniff: 1 }), K(T(38) - 0.01, SB.x, 0, SB.z, { rot: -PI / 2, groom: 1, headX: 0.2, sniff: 1, look: -0.15 }),
   K(T(38), SB.x, 0, SB.z, { tp: true, rot: -PI / 2, look: -0.2 }), K(T(44), SB.x, 0, SB.z, { rot: -PI / 2 + 0.5, rear: 0.8, look: 0.3, sniff: 1 }), K(T(47) - 0.01, SB.x, 0, SB.z, { rot: -PI / 2 + 0.5, rear: 0.8, sniff: 1 }),
-  K(T(47), 0.2, 0, -1.68, { tp: true, rot: -PI / 2 - 0.2, look: -0.2, sniff: 1 }), K(T(59), 0.2, 0, -1.68, { rot: -PI / 2 - 0.3, look: 0.2 }), K(T(65), 0.2, 0, -1.68, { rot: -PI / 2 - 0.2, rear: 0.6, lookUp: 0.3 }), K(T(70) - 0.01, 0.2, 0, -1.68, { rot: -PI / 2 - 0.3 }),
+  K(T(47), SBY.x - 0.13, SBY.y, SBY.z - 0.12, { tp: true, rot: PX + 0.5, look: -0.2, sniff: 1 }), K(T(59), SBY.x - 0.13, SBY.y, SBY.z - 0.12, { rot: PX + 0.4, look: 0.2 }), K(T(65), SBY.x - 0.13, SBY.y, SBY.z - 0.12, { rot: PX + 0.5, rear: 0.6, lookUp: 0.3 }), K(T(70) - 0.01, SBY.x - 0.13, SBY.y, SBY.z - 0.12, { rot: PX + 0.4 }),
   K(T(70), -0.3, FY, -2.2, { tp: true, rot: -0.5, rear: 0.6, sniff: 1, look: 0.3 }), K(T(74) - 0.01, -0.3, FY, -2.2, { rot: -0.6, rear: 0.4, sniff: 1 }),
-  K(T(74), -0.4, FY, -2.3, { tp: true, rot: -0.4, look: -0.1 }), K(T(80), -0.4, FY, -2.3, { rot: -0.4, look: 0.2 }),
-  K(T(82), -0.4, FY, -2.3, { rot: -0.6, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(90), -0.4, FY, -2.3, { rot: -0.7, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(94) - 0.01, -0.4, FY, -2.3, { rot: -0.5, rear: 0.3, lookUp: 0.4 }),
+  K(T(74), -0.2, E2, -2.32, { tp: true, rot: -0.4, look: -0.1 }), K(T(80), -0.2, E2, -2.32, { rot: -0.4, look: 0.2 }),
+  K(T(82), -0.2, E2, -2.32, { rot: -1.2, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(90), -0.2, E2, -2.32, { rot: -1.3, rear: 1, lookUp: 1.1, sniff: 1 }), K(T(94) - 0.01, -0.2, E2, -2.32, { rot: -0.9, rear: 0.3, lookUp: 0.4 }),
   K(T(94), -0.7, E1, -2.3, { tp: true, rot: 0.5, lie: 1, sad: 0.6, look: 0.2 }), K(T(102) - 0.01, -0.7, E1, -2.3, { rot: 0.5, lie: 1, sad: 0.6, look: -0.2 }),
-  K(T(102), -0.42, FY, -2.25, { tp: true, rot: -0.5, rear: 0.7, lookUp: 0.7 }), K(T(108) - 0.01, -0.42, FY, -2.25, { rot: -0.4, rear: 0.7, lookUp: 0.6, look: 0.2 }),
-  K(T(108), -0.56, FY, -2.2, { tp: true, rot: PX + 0.1, sniff: 1, look: 0.2 }), K(T(116) - 0.01, -0.53, FY, -2.2, { rot: PX + 0.2, sniff: 1, rear: 0.4 }),
+  K(T(102), -0.78, FY, -2.42, { tp: true, rot: 0.6, rear: 0.7, lookUp: 0.7 }), K(T(108) - 0.01, -0.78, FY, -2.42, { rot: 0.7, rear: 0.7, lookUp: 0.6, look: 0.2 }),
+  K(T(108), -0.42, FY, -2.36, { tp: true, rot: PX + 0.6, sniff: 1, look: 0.2 }), K(T(116) - 0.01, -0.42, FY, -2.36, { rot: PX + 0.7, sniff: 1, rear: 0.4 }),
   // „Hotel“: buddelt in der Kiste
   K(T(116), (DIG.x0 + DIG.x1) / 2, FY + DIG.h - 0.012, (DIG.z0 + DIG.z1) / 2, { tp: true, rot: 0.3, dig: 1, sniff: 1 }), K(T(120) - 0.01, (DIG.x0 + DIG.x1) / 2, FY + DIG.h - 0.012, (DIG.z0 + DIG.z1) / 2, { rot: 0.3, dig: 1, sniff: 1 }),
   // Auslauf: am Kabel weiter hinten
-  K(T(120), 0.33, 0, -1.79, { tp: true, rot: -1.0, sniff: 1, walk: 1 }), K(T(123), 0.29, 0, -1.76, { rot: -1.0, sniff: 1 }), K(T(123) + 0.25, 0.29, 0, -1.76, { rot: -1.05, chew: 1, headX: 0.5, sniff: 0.3 }), K(T(130) - 0.01, 0.29, 0, -1.76, { rot: -1.05, chew: 1, headX: 0.5, sniff: 0.3 }),
+  K(T(120), -0.04, 0, -1.62, { tp: true, rot: 2.2, sniff: 1, walk: 1 }), K(T(123), 0.03, 0, -1.68, { rot: 2.21, sniff: 1 }), K(T(123) + 0.25, 0.03, 0, -1.68, { rot: 2.21, chew: 1, headX: 0.5, sniff: 0.3 }), K(T(130) - 0.01, 0.03, 0, -1.68, { rot: 2.21, chew: 1, headX: 0.5, sniff: 0.3 }),
   K(T(130), -0.02, 0, -1.76, { tp: true, rot: PX + 0.1, rear: 0.4, look: -0.2 }), K(T(137) - 0.01, -0.02, 0, -1.76, { rot: PX + 0.2, rear: 0.6, look: 0.2 }),
   K(T(137), -0.3, E2, -2.35, { tp: true, rot: PI - 0.06, sniff: 1 }), K(T(141) + 0.6, -0.3, E2, -2.35, { rot: PI - 0.06, sniff: 1 }), K(T(141) + 0.8, -0.3, E2, -2.36, { rot: PI - 0.06, chew: 1, headX: 0.4 }), K(T(145) - 0.01, -0.3, E2, -2.36, { rot: PI - 0.06, chew: 1, headX: 0.4 }),
   K(T(145), 0.0, 0, -1.7, { tp: true, rot: PX + 0.2, sniff: 1, look: 0.2 }), K(T(149) - 0.01, 0.0, 0, -1.7, { rot: PX + 0.3, sniff: 1, look: -0.2 }),
-  K(T(149), HM0.x + 0.06, HM0.y, HM0.z - 0.01, { tp: true, rot: -PX + 0.3, lie: 1, curl: 0.8, sleep: 0.6 }), K(OUTRO_T, HM0.x + 0.06, HM0.y, HM0.z - 0.01, { rot: -PX + 0.3, lie: 1, curl: 1, sleep: 1 }),
+  K(T(149), HM0.x + 0.005, HM0.y + 0.02, HM0.z + 0.05, { tp: true, rot: PX - 0.35, curl: 0.9, sleep: 0.6, headX: -0.2 }), K(OUTRO_T, HM0.x + 0.005, HM0.y + 0.02, HM0.z + 0.05, { rot: PX - 0.4, curl: 1, sleep: 1, headX: -0.2 }),
 ];
 export function aAt(t) { const c = animAt(A_, t, RN, RD, 0.3); if (t >= OUTRO_T) c.show = 0; return c; }
 export function bAt(t) { const c = animAt(B_, t, RN, RD, 1.7); if (t >= OUTRO_T) c.show = 0; return c; }
@@ -212,40 +213,40 @@ const MAIN = [
   // allein, frisst kaum
   [MAIN_T, 'ah', FACE(0.34, 0.06, 0.25), 40], [T(18), 'a', [1.62, 0.28, 1.95], 42], [T(20), 'ah', FACE(0.28, 0.03, -0.35), 38], [T(22), [DISH.x, 0.03, DISH.z], [1.5, 0.22, 1.98], 38], [T(23), 'ah', FACE(0.27, 0.08, 0.6), 38],
   // Freundin
-  [T(25), 'ah', FACE(0.32, 0.05, -0.2), 40], [T(27), 'bh', [1.62, 0.3, 1.95], 46], [T(29), 'ab', [1.4, 0.32, 2.05], 42], [T(31), 'ab', [1.27, 0.2, 1.9], 36], [T(34), 'ab', [1.25, 0.16, 1.88], 32], [T(36), 'ab', [1.32, 0.18, 1.4], 34],
+  [T(25), 'ah', FACE(0.32, 0.05, -0.2), 40], [T(27), 'bh', [1.25, 0.28, 1.85], 46], [T(29), 'ab', [1.3, 0.32, 1.36], 42], [T(31), 'ab', [1.1, 0.28, 1.4], 40], [T(34), 'ab', [1.3, 0.2, 1.42], 38], [T(36), 'ab', [1.5, 0.25, 1.36], 38],
   // Kornnatter riecht sie
   [T(38), 'sh', [-1.85, 1.0, 1.75], 40], [T(41), 'sh', [-1.92, 0.92, 1.22], 34], [T(43), 'ab', [1.55, 0.25, 1.95], 42], [T(45), 'sh', [-1.88, 0.95, 1.55], 32],
   // ganz nach hinten, weit weg von der Schlange: leerer Platz an der Rückwand
-  [T(47), [RT.cx, 0.6, RT.cz], [-0.2, 1.45, -0.95], 52], [T(51), 'ab', [0.55, 0.32, -1.45], 44], [T(54), [RT.cx, 0.5, RT.cz], [-1.25, 1.2, -1.6], 50], [T(57), 'ah', [-0.15, 0.25, -1.55], 42],
+  [T(47), [RT.cx, 0.6, RT.cz], [-0.2, 1.45, -0.95], 52], [T(51), 'ab', [-0.45, 0.86, -1.6], 40], [T(54), [RT.cx, 0.5, RT.cz], [-1.25, 1.2, -1.6], 50], [T(55), 'ab', [-0.55, 0.8, -1.72], 38],
   // Bau
   [T(59), CABC, [-0.3, 0.9, -1.55], 48], [T(61), CABC, [-1.2, 0.85, -1.7], 48], [T(62), [RT.cx, 0.55, RT.cz], [0.3, 0.95, -1.7], 48],
   [T(63), RTC, [-0.25, 1.35, -1.0], 54], [T(64) + 0.3, [RT.x0 + 0.1, 0.8, RT.z1], [-1.25, 1.25, -1.65], 46], [T(65), [RT.x1, 0.9, RT.z1], [0.3, 1.2, -1.75], 50],
   [T(66), [-0.6, 0.75, -2.3], [-0.12, 0.85, -2.07], 58], [T(67) + 0.2, [-0.32, 0.98, -2.3], [-0.86, 1.05, -2.07], 58], [T(68) + 0.2, [-0.4, 0.62, -2.44], [-0.14, 0.56, -2.08], 60],
   [T(69) + 0.2, RTC, [-0.3, 1.4, -1.1], 54],
   // „Rattenturm“
-  [T(70), RTC, [-0.55, 1.3, -1.05], 52], [T(72), 'ah', [-0.2, 0.86, -2.07], 52],
+  [T(70), RTC, [-0.45, 1.45, -0.85], 56], [T(72), RTC, [-1.2, 1.15, -1.6], 50],
   // Frettchen
   [T(74), [0.1, 1.42, -2.38], [0.45, 1.55, -1.9], 44], [T(76), 'fh', [0.25, 1.62, -1.95], 46], [T(78), 'fh', [-0.55, 1.6, -1.85], 46], [T(80), 'fh', [-0.1, 1.75, -1.75], 44],
-  [T(82), 'fh', [-0.62, 0.62, -2.1], 56], [T(84), 'ab', [-0.75, 1.15, -2.08], 52], [T(86), 'fh', [-0.8, 0.82, -2.08], 54],
+  [T(82), 'fh', [-0.5, 1.5, -1.6], 45], [T(84), [-0.45, 1.1, -2.3], [-0.3, 1.75, -1.5], 52], [T(86), 'fh', [-0.35, 1.62, -1.6], 46],
   [T(87), [RT.cx, 1.3, RT.cz], [-0.4, 1.75, -1.35], 50], [T(90), [RT.cx, RT.top, RT.cz], [-1.15, 1.6, -1.6], 48], [T(92), 'fh', [0.15, 1.7, -1.75], 44],
   // langweilig
-  [T(94), 'ah', [-0.15, 0.62, -2.08], 54], [T(97), 'bh', [-0.86, 0.95, -2.08], 54], [T(99), 'ah', FACE(0.25, 0.05, 0.3), 46],
+  [T(94), 'ah', [-0.15, 0.62, -2.08], 54], [T(97), 'bh', [-0.86, 0.95, -2.08], 54], [T(99), 'ah', [-0.22, 0.6, -2.4], 50],
   // Hängematten
   [T(102), [-0.5, 0.75, -2.27], [-0.13, 0.6, -2.08], 60], [T(103) + 0.2, [HAMK[0].x, 0.68, HAMK[0].z], [-0.3, 0.6, -2.07], 54], [T(105) + 0.2, [HAMK[1].x, 0.9, HAMK[1].z], [-0.8, 0.84, -2.07], 54],
   // Buddelkiste
   [T(108), [(DIG.x0 + DIG.x1) / 2, FY + 0.05, (DIG.z0 + DIG.z1) / 2], [-0.62, 0.68, -2.08], 54], [T(111), [(DIG.x0 + DIG.x1) / 2, FY + 0.04, (DIG.z0 + DIG.z1) / 2], [-0.18, 0.62, -2.5], 50], [T(113) + 0.2, [(DIG.x0 + DIG.x1) / 2, FY + 0.06, (DIG.z0 + DIG.z1) / 2], [-0.45, 0.66, -2.12], 46],
   // „Hängematten-Hotel“
-  [T(116), RTC, [-0.45, 1.25, -1.15], 50], [T(118), 'ah', [-0.4, 0.74, -2.09], 50],
+  [T(116), RTC, [-0.45, 1.25, -1.15], 50], [T(118), RTC, [-1.2, 1.1, -1.6], 50],
   // Auslauf: Kabel
-  [T(120), GN, [0.62, 0.42, -1.4], 46], [T(122), 'ah', [0.35, 0.14, -1.45], 42], [T(124), GN, [0.05, 0.1, -1.48], 38], [T(126), 'bh', [0.5, 0.16, -1.95], 40], [T(127) + 0.3, [GNAW[0] - 0.02, 0.4, -1.58], [0.7, 0.75, -1.45], 46],
+  [T(120), GN, [0.6, 0.28, -1.76], 46], [T(122), 'ah', [0.55, 0.2, -1.7], 44], [T(124), 'ab', [0.62, 0.45, -1.62], 42], [T(126), 'bh', [0.5, 0.16, -1.95], 40], [T(127) + 0.3, [GNAW[0] - 0.02, 0.3, -1.58], [0.78, 0.6, -1.74], 48],
   // Metallrohr
-  [T(130), [0.22, 0.05, -1.66], [0.62, 0.48, -1.42], 46], [T(133), [0.25, 0.02, -1.64], [0.15, 0.14, -1.47], 40], [T(135), [0.3, 0.15, -1.55], [0.6, 0.35, -1.85], 44],
+  [T(130), [0.22, 0.05, -1.66], [0.62, 0.48, -1.42], 46], [T(133), [0.25, 0.02, -1.64], [0.05, 0.14, -1.56], 40], [T(135), [0.3, 0.15, -1.55], [0.6, 0.35, -1.8], 44],
   // dicke Äste
-  [T(137), [-0.53, 0.6, -2.2], [-0.15, 0.82, -2.07], 54], [T(140), [-0.53, FY + 0.05, -2.12], [-0.25, 0.65, -2.08], 50], [T(142), 'ah', [-0.75, 0.62, -2.08], 46], [T(143) + 0.2, 'bh', [-0.13, 1.12, -2.08], 50],
+  [T(137), [-0.53, 0.6, -2.2], [-0.15, 0.82, -2.07], 54], [T(140), [-0.53, FY + 0.05, -2.12], [-0.25, 0.65, -2.08], 50], [T(142), 'ah', [-0.15, 0.6, -2.1], 46], [T(143) + 0.2, 'bh', [-0.13, 1.12, -2.08], 50],
   // „Kabelschutz“
-  [T(145), [0.22, 0.12, -1.62], [0.65, 0.55, -1.38], 46], [T(147), 'ah', [0.4, 0.12, -1.48], 40],
+  [T(145), [0.24, 0.14, -1.6], [0.75, 0.38, -1.72], 46], [T(147), 'ah', [0.6, 0.3, -1.75], 40],
   // abends
-  [T(149), RTC, [-0.45, 1.3, -1.1], 52], [T(151), [HM0.x, HM0.y + 0.05, HM0.z], [-0.4, 0.74, -2.08], 46], [T(154), [HM0.x, HM0.y + 0.04, HM0.z], [-0.85, 0.72, -2.08], 44],
+  [T(149), RTC, [-0.45, 1.3, -1.1], 52], [T(151), [HM0.x, HM0.y + 0.03, HM0.z], [-0.14, 0.68, -2.12], 40], [T(154), [HM0.x, HM0.y + 0.035, HM0.z], [-0.16, 0.665, -2.24], 34],
 ];
 export const SHOTS = [];
 const TPS = [...A_, ...B_, ...F].filter(k => k.tp && k.t > MAIN_T && k.t < OUTRO_T).map(k => k.t);

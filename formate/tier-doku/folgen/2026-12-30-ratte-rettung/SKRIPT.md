@@ -1,25 +1,26 @@
-# Tier-Doku Rettungs-Reihe Folge 11 – Wellensittich (30.12. 10:00)
+# Tier-Doku Rettungs-Reihe Folge 12 – Ratte (31.12. 10:00)
 
-**Verlierer** der Abstimmung Igel vs. Wellensittich (Folge 8 + 9). 163 Wörter, 50,9 s (Pausen eng geschnitten).
-Telefon am Ende: **Ratte vs. Leopardgecko** (gleiches Paar wie Folge 10) → Folge 12 = Gewinner (nicht auszählbar: Ratte), Folge 13 = Verlierer.
+**Gewinner** der Abstimmung Ratte vs. Leopardgecko (Folge 10 + 11; Kommentare unter dem Wellensittich laufen erst ab 30.12. 10:00 → nicht auszählbar, zuerst genanntes Tier). 176 Wörter, 54,7 s (Pausen eng geschnitten). Take a (114 Hz, 5,19 Halbtöne; b 112 Hz / 5,47).
+Telefon am Ende: **Katze vs. Farbmaus** (neues Paar) → Folge 13 = Leopardgecko (Verlierer), danach Gewinner Katze/Farbmaus.
 
 ## Voice-over
-Ihr habt kommentiert, und das gerettete Tier ist ein Wellensittich. Es zieht in dein Tierheim.
-Doch ein Wellensittich allein wird einsam und rupft sich die Federn. Also holst du ihm eine Partnerin, und die beiden kraulen sich sofort.
-Doch zum Kanarienvogel dürfen sie nicht, denn Wellensittiche beißen ihm in die Füße. Also bekommen sie eine eigene Voliere. Erst der Unterschrank, dann die Gitterwände, dann das Dach. Das ist die Sittich-Voliere.
-Doch Wellensittiche nagen alles an, sogar ihre Sitzstangen. Also kommen frische Äste hinein, eine Leiter und ein Pickstein. Das ist der Knabberbaum.
-Doch jeden Tag wollen sie frei durchs Zimmer fliegen, und das Frettchen springt nach ihnen. Also geht das Frettchen in sein Revier, die Tür wird verriegelt, und oben auf der Voliere wartet ein Landeplatz mit Kolbenhirse. Das ist der Freiflug-Spielplatz.
-Am Abend fliegen beide von selbst zurück, und ein Tuch kommt über die Voliere.
-Das Telefon klingelt erneut. Nur ein Tier kann gerettet werden: Ratte oder Leopardgecko? Schreib es in die Kommentare.
+Ihr habt kommentiert, und das gerettete Tier ist eine Ratte. Sie zieht in dein Tierheim.
+Doch eine Ratte allein wird traurig und frisst kaum noch. Also holst du ihr eine Freundin, und die beiden putzen sich sofort gegenseitig.
+Doch die Kornnatter riecht die Ratten und züngelt schon. Also kommt ihr Zuhause ganz nach hinten, weit weg von der Schlange. Erst der Unterschrank, dann die Gitterwände, dann zwei Etagen mit Leitern. Das ist der Rattenturm.
+Doch das Frettchen kriecht durch seine Röhre und schaut von oben direkt hinein. Also bekommt der Turm ein festes Metalldach.
+Doch Ratten sind schlau und langweilen sich schnell. Also hängen Hängematten unter jede Etage, und unten kommt eine Buddelkiste mit versteckten Leckerlis. Das ist das Hängematten-Hotel.
+Doch beim Auslauf nagen sie sofort am Kabel der Schildkrötenlampe. Also kommt das Kabel in ein Metallrohr, und die Ratten bekommen dicke Äste zum Nagen. Das ist der Kabelschutz.
+Am Abend kuscheln sich beide zusammen in eine Hängematte.
+Das Telefon klingelt erneut. Nur ein Tier kann gerettet werden: Katze oder Farbmaus? Schreib es in die Kommentare.
 
 ## Szenen
 | # | Problem (Bild) | Lösung / Bau | Mitbewohner |
 |---|---|---|---|
-| 0 | Lootbox, Name im 1. Satz, Swoosh ins Tierheim, Sittich flattert zu Boden | – | – |
-| 1 | allein, plustert sich, rupft sich Federn (Federn schweben) | Partnerin (blau) fliegt ein, beide kraulen sich (Herzen) | – |
-| 2 | beide auf dem Dach der Kanarien-Voliere, Kanarienvogel schreckt auf | – | Kanarienvogel |
-| 3 | – | Sittich-Voliere: Unterschrank (Boden, Wände, Deckplatte), Sandwanne, Pfosten, Gitterwände, Tür, Dach, Sitzstangen, Napf | – |
-| 4 | nagen die Holz-Sitzstangen an (Späne, Bissspuren) | Knabberbaum: Stamm, 3 Äste, Blätter; Leiter; Pickstein | – |
-| 5 | Freiflug: Tür auf, Runde durchs Zimmer, Frettchen springt hoch | Frettchen ins Revier, Tür zu + Riegel; Spielplatz auf dem Dach (Wanne, Pfosten, Leiter, Stange, Kolbenhirse) | Frettchen |
-| 6 | Abend: fliegen von selbst zurück | Tür zu, Sternen-Tuch senkt sich über die Voliere | – |
-| 7 | rotes Telefon: Ratte oder Leopardgecko? | – | – |
+| 0 | Lootbox (Kommentar-Blasen: „Bitte die Ratte retten“, „Ratten sind so schlau“, „Team Ratte“), Name im 1. Satz, Swoosh, Ratte fällt auf den Boden | – | – |
+| 1 | allein, traurig vor dem vollen Napf | Freundin (weiß-grau) kommt, beide putzen sich (Herzen) | – |
+| 2 | Kornnatter hebt den Kopf und züngelt | Rattenturm an der Rückwand (weit weg): Unterschrank, Wanne + Einstreu, Pfosten, Gitter, 2 Etagen, 2 Leitern, Flasche, Napf; Ratten warten oben auf dem Rennmaus-Sideboard | Kornnatter |
+| 3 | Frettchen kriecht durch die Röhre auf die Plattform und beugt sich über den Rand in den offenen Turm | festes Metalldach senkt sich | Frettchen |
+| 4 | langweilen sich | 2 Hängematten unter den Etagen, Buddelkiste mit Erde + Leckerlis | – |
+| 5 | Auslauf: nagen am Kabel der Schildkrötenlampe | Metallrohr klickt Stück für Stück übers Kabel, dicke Äste im Turm (Nagespuren) | Schildkröte (Lampe) |
+| 6 | Abend: kuscheln in der Hängematte (Zzz) | – | – |
+| 7 | rotes Telefon: Katze oder Farbmaus? | – | – |

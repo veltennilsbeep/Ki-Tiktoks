@@ -16,7 +16,7 @@ RT.cx = (RT.x0 + RT.x1) / 2; RT.cz = (RT.z0 + RT.z1) / 2;
 export const ET = [{ x0: RT.x0 + 0.012, x1: -0.44, y: 0.75 }, { x0: -0.54, x1: RT.x1 - 0.012, y: 0.98 }];   // Etagen (Oberkante y), volle Tiefe
 export const ETT = 0.018;                                                                                 // Brettdicke
 export const LAD = [{ xa: -0.3, ya: RT.fy, xb: -0.445, yb: ET[0].y, z: -2.44 }, { xa: -0.7, ya: ET[0].y, xb: -0.545, yb: ET[1].y, z: -2.44 }];
-export const HAMK = [{ x: -0.66, z: -2.27, y: 0.635, w: 0.24, d: 0.2 }, { x: -0.3, z: -2.27, y: 0.865, w: 0.24, d: 0.2 }];   // Hängematten (y = tiefster Punkt oben auf dem Stoff)
+export const HAMK = [{ x: -0.66, z: -2.27, y: 0.585, w: 0.32, d: 0.21 }, { x: -0.3, z: -2.27, y: 0.82, w: 0.24, d: 0.2 }];   // Hängematten (y = tiefster Punkt oben auf dem Stoff)
 export const DIG = { x0: -0.3, x1: -0.125, z0: -2.3, z1: -2.075, h: 0.075 };
 export const BOWL = { x: -0.78, z: -2.13 };
 // Kabel der Schildkrötenlampe: vom Tisch hinten rechts runter auf den Boden, zur Steckdosenleiste vor dem Bartagamen-Schrank

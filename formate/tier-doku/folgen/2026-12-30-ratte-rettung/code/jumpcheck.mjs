@@ -1,4 +1,4 @@
-import { SHOTS, toOld, toNew, gaAt, gbAt, kanAt, OUTRO_T, MAIN_T } from './rettung_timeline.js';
+import { SHOTS, toOld, toNew, aAt as gaAt, bAt as gbAt, ferAt as kanAt, OUTRO_T, MAIN_T } from './rettung_timeline.js';
 const shotOf = r => SHOTS.findIndex(s => r >= s.t0 && r < s.t1);
 let p = null, n = 0;
 for (let f = Math.ceil(toNew(MAIN_T) * 30); f < toNew(OUTRO_T) * 30; f++) { const r = toOld(f / 30), si = shotOf(r), a = gaAt(r), b = gbAt(r), k = kanAt(r);

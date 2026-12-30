@@ -49,7 +49,7 @@ export function makeRatHQ(kind = 'a') {
   for (let i = 0; i < 12; i++) { const r = 0.0062 * (1 - i / 14); const s = group(tp, [0, 0, i ? -0.016 : 0]); const cg = new THREE.CylinderGeometry(r * 0.92, r, 0.018, 8); cg.rotateX(PI / 2); cg.translate(0, 0, -0.008);
     add(s, cg, pinkD, [0, 0, 0], 0, 1, Gp); tail.push(s); tp = s; }
   root.userData = { body, neck, head, nose, jaw, eyes, ears, fronts, hinds, tail };
-  if (M) { ears.forEach(e => { e.scale.set(1.75, 1.6, 1.2); e.position.y += 0.004; }); eyes.forEach(({ e }) => e.scale.setScalar(1.45)); head.scale.set(1.05, 1.05, 0.86); tail.forEach(s => s.scale.set(0.8, 0.8, 0.85)); }
+  if (M) { ears.forEach(e => { e.scale.set(1.4, 1.35, 1.1); e.position.y += 0.004; }); eyes.forEach(({ e }) => e.scale.setScalar(1.45)); head.scale.set(1.05, 1.05, 0.86); tail.forEach(s => s.scale.set(0.8, 0.8, 0.85)); }
   return root;
 }
 // p: { x, y, z, rot, show, tf, walk, run, rear, dig, sniff, look, lookUp, chew, sad, sleep, curl, groom, climb, lie, headX, pitch, roll, seed }
