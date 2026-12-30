@@ -49,10 +49,36 @@
     "text": "Tag 1: Michaels Bart muss gepflegt werden – Axt und Stein scheitern, dann hilft nur noch sein altes Bart-Set aus dem Büro. Und Günther bekommt neue Mitbewohner. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
     "youtube_titel": "14 Tage bis zum Date – Tag 1 #shorts"
    }
+  },
+  {
+   "id": "2026-12-31-14tage-michael-teil2",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 2: Zähne – Stock, Tannennadeln, Asche, Fichtennadel-Tee, dann das Reise-Set aus dem Büro-Rucksack",
+   "dauer": "86 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube, Metricool 494429493)",
+   "metricool_id": 494429493,
+   "vorschau": "vorschau/2026-12-31-14tage-michael-teil2.mp4",
+   "skript": "skripte/michael-f2.md",
+   "was_neu": [
+    "Verlierer-Folge Abstimmung 1 (ZÄHNE), Ende Abstimmung 2 WASCHEN/KÖRPERHAARE",
+    "Echte Zahnreihe (Einzelzähne, Lücke, gelb → grau → weiß) in figuren.js für alle Folgen",
+    "Gags: Ziege flieht vorm Lächeln, kahle Tanne, Asche-Grinsen, Spucke trifft Günther, Günther mit Minzschaum („Tollwut?“), Brombeerkerne von 2021, Hühner stehen Schlange, Pfeifen durch die Lücke"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller Einstellungen + 2× Kontaktblatt 1 Bild/s), behoben u. a. Gehege-Kameras, Günther im hohen Gras, Rucksack-Kamera in der Wand, Reise-Set im Tisch-Becher, Axt vor den Vögeln",
+    "Final 2× SS, 2589 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−0,9 dBTP, Musik 14,9 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 86,4 MB (crf 16)"
+   ],
+   "upload": {
+    "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln, Asche und Fichtennadel-Tee gehen schief – bis Günther die Zahnpasta klaut. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 2 #shorts"
+   }
   }
  ],
  "log": [
   "Lauf A 30.12. 05:37: Ziel 31.12. 10:00 = Michael Teil 2 (ZÄHNE), wird im eigenen Lauf „Michael Teil 2“ gebaut (status skript, HQ-Render seit 29.12. ~19:42) → nichts gebaut. Metricool 30.12.–1.1. geprüft: noch nichts eingeplant (F0 30.12. 10:00, F1 30.12. 18:00, F2 31.12. 10:00 rendern noch in ihren Sitzungen, F0 Render-Ende ~06:15). Ab 31.12. 18:00 (Teil 3) übernimmt Lauf B, ab 1.1. 10:00 Lauf A.",
-  "Chat 29.12. (Folge 0): Render fertig 05:28, eingeplant 30.12. 10:00 (Metricool 493686659), ohne Werbung."
+  "Chat 29.12. (Folge 0): Render fertig 05:28, eingeplant 30.12. 10:00 (Metricool 493686659), ohne Werbung.",
+  "Lauf „Michael Teil 2“ 30.12. 17:13: Teil 2 (ZÄHNE) eingeplant 31.12. 10:00 (Metricool 494429493), ohne Werbung."
  ]
 }
