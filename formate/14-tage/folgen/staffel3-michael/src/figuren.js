@@ -71,7 +71,8 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
     const nut = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 10), M({ color: 0x9a6a38, roughness: 0.5 })); nut.scale.set(1, 1.15, 1); nut.position.set(-0.05, -0.1, 0.17); H.add(nut); U.nuss = nut; if (o.bart === 'gepflegt') nut.visible = false; }
   U.brows?.forEach(b => { b.scale.set(1.35, 1.9, 1.5); });
   // --- Fellweste, Seil-Gürtel, Brusthaar ---
-  { const fc = furCanvas('#7a5a3a', 11, 9, 7000); const fm = new THREE.MeshStandardMaterial({ map: ctex(fc, 3, 2), roughness: 1, side: THREE.DoubleSide });
+  { const fc = furCanvas(o.weste ? '#ece2cc' : '#7a5a3a', 11, 9, 7000); const fm = new THREE.MeshStandardMaterial({ map: ctex(fc, 3, 2), roughness: 1, side: THREE.DoubleSide });
+    if (o.weste) { const dirty = new THREE.Color().setRGB(0.23, 0.135, 0.07), clean = new THREE.Color(1, 1, 1); U.setWeste = (k) => fm.color.copy(dirty).lerp(clean, k); U.setWeste(o.weste === 'sauber' ? 1 : 0); U.westeMat = fm; }   // F3: Weste gewaschen → eigentlich cremeweiß (setWeste 0 = braun wie F0, 1 = sauber)
     const ves = new THREE.Mesh(torsoGeoLocal(st, 0.0, 0.585, 0.052, 0.6), fm); ves.castShadow = ves.receiveShadow = true; T.add(ves); U.weste = ves;
     const trim = M({ color: 0xc8b89a, roughness: 1 });
     for (const sg of [-1, 1]) { const pts = []; for (let k = 0; k <= 10; k++) { const y = 0.0 + 0.585 * k / 10; pts.push(torsoSurface(st, sg * 0.6, y, 0.058)); } const tb = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 30, 0.016, 7), trim); tb.castShadow = true; T.add(tb); }
