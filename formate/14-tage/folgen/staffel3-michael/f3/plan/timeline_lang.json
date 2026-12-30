@@ -1,0 +1,1458 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 1.12,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.24
+},
+{
+"w": "ist",
+"start": 0.32,
+"end": 0.48
+},
+{
+"w": "Michael.",
+"start": 0.56,
+"end": 1.12
+}
+]
+},
+{
+"text": "Michael riecht an seiner Weste.",
+"start": 1.52,
+"end": 3.4,
+"words": [
+{
+"w": "Michael",
+"start": 1.52,
+"end": 2.0
+},
+{
+"w": "riecht",
+"start": 2.08,
+"end": 2.32
+},
+{
+"w": "an",
+"start": 2.4,
+"end": 2.48
+},
+{
+"w": "seiner",
+"start": 2.52,
+"end": 2.72
+},
+{
+"w": "Weste.",
+"start": 2.8,
+"end": 3.4
+}
+]
+},
+{
+"text": "Die Fliegen fallen in Ohnmacht.",
+"start": 3.6,
+"end": 5.72,
+"words": [
+{
+"w": "Die",
+"start": 3.6,
+"end": 3.68
+},
+{
+"w": "Fliegen",
+"start": 3.84,
+"end": 4.16
+},
+{
+"w": "fallen",
+"start": 4.32,
+"end": 4.56
+},
+{
+"w": "in",
+"start": 4.64,
+"end": 4.72
+},
+{
+"w": "Ohnmacht.",
+"start": 4.88,
+"end": 5.72
+}
+]
+},
+{
+"text": "Und das war Michael vor drei Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 6.0,
+"end": 10.44,
+"words": [
+{
+"w": "Und",
+"start": 6.0,
+"end": 6.08
+},
+{
+"w": "das",
+"start": 6.2,
+"end": 6.32
+},
+{
+"w": "war",
+"start": 6.4,
+"end": 6.48
+},
+{
+"w": "Michael",
+"start": 6.68,
+"end": 6.88
+},
+{
+"w": "vor",
+"start": 6.96,
+"end": 7.12
+},
+{
+"w": "drei",
+"start": 7.16,
+"end": 7.36
+},
+{
+"w": "Tagen,",
+"start": 7.44,
+"end": 8.0
+},
+{
+"w": "als",
+"start": 8.08,
+"end": 8.16
+},
+{
+"w": "nach",
+"start": 8.24,
+"end": 8.4
+},
+{
+"w": "fünf",
+"start": 8.453,
+"end": 8.64
+},
+{
+"w": "Jahren",
+"start": 8.72,
+"end": 9.04
+},
+{
+"w": "sein",
+"start": 9.12,
+"end": 9.2
+},
+{
+"w": "Handy",
+"start": 9.28,
+"end": 9.52
+},
+{
+"w": "geklingelt",
+"start": 9.6,
+"end": 10.0
+},
+{
+"w": "hat.",
+"start": 10.12,
+"end": 10.44
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 10.64,
+"end": 12.0,
+"words": [
+{
+"w": "Ein",
+"start": 10.64,
+"end": 10.8
+},
+{
+"w": "Match",
+"start": 10.88,
+"end": 11.2
+},
+{
+"w": "mit",
+"start": 11.36,
+"end": 11.44
+},
+{
+"w": "Steffi.",
+"start": 11.52,
+"end": 12.0
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 12.4,
+"end": 13.24,
+"words": [
+{
+"w": "Das",
+"start": 12.4,
+"end": 12.56
+},
+{
+"w": "Problem:",
+"start": 12.8,
+"end": 13.24
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in elf Tagen.",
+"start": 13.44,
+"end": 18.52,
+"words": [
+{
+"w": "Michael",
+"start": 13.44,
+"end": 13.76
+},
+{
+"w": "hat",
+"start": 13.84,
+"end": 13.92
+},
+{
+"w": "seit",
+"start": 14.0,
+"end": 14.16
+},
+{
+"w": "fünf",
+"start": 14.24,
+"end": 14.48
+},
+{
+"w": "Jahren",
+"start": 14.56,
+"end": 14.8
+},
+{
+"w": "keinen",
+"start": 14.96,
+"end": 15.28
+},
+{
+"w": "Menschen",
+"start": 15.32,
+"end": 15.6
+},
+{
+"w": "gesehen,",
+"start": 15.64,
+"end": 16.24
+},
+{
+"w": "und",
+"start": 16.32,
+"end": 16.4
+},
+{
+"w": "das",
+"start": 16.48,
+"end": 16.56
+},
+{
+"w": "Date",
+"start": 16.64,
+"end": 16.88
+},
+{
+"w": "ist",
+"start": 17.04,
+"end": 17.2
+},
+{
+"w": "in",
+"start": 17.28,
+"end": 17.36
+},
+{
+"w": "elf",
+"start": 17.44,
+"end": 17.6
+},
+{
+"w": "Tagen.",
+"start": 17.68,
+"end": 18.52
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 18.96,
+"end": 20.28,
+"words": [
+{
+"w": "Ihr",
+"start": 18.96,
+"end": 19.12
+},
+{
+"w": "habt",
+"start": 19.2,
+"end": 19.32
+},
+{
+"w": "kommentiert:",
+"start": 19.36,
+"end": 20.28
+}
+]
+},
+{
+"text": "Waschen.",
+"start": 20.56,
+"end": 21.2,
+"words": [
+{
+"w": "Waschen.",
+"start": 20.56,
+"end": 21.2
+}
+]
+},
+{
+"text": "Seit fünf Jahren wäscht sich Michael nur, wenn es regnet.",
+"start": 21.44,
+"end": 24.4,
+"words": [
+{
+"w": "Seit",
+"start": 21.44,
+"end": 21.6
+},
+{
+"w": "fünf",
+"start": 21.76,
+"end": 21.92
+},
+{
+"w": "Jahren",
+"start": 22.0,
+"end": 22.32
+},
+{
+"w": "wäscht",
+"start": 22.4,
+"end": 22.64
+},
+{
+"w": "sich",
+"start": 22.693,
+"end": 22.8
+},
+{
+"w": "Michael",
+"start": 23.0,
+"end": 23.2
+},
+{
+"w": "nur,",
+"start": 23.28,
+"end": 23.6
+},
+{
+"w": "wenn",
+"start": 23.627,
+"end": 23.68
+},
+{
+"w": "es",
+"start": 23.76,
+"end": 23.84
+},
+{
+"w": "regnet.",
+"start": 23.92,
+"end": 24.4
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 24.88,
+"end": 25.6,
+"words": [
+{
+"w": "Erster",
+"start": 24.88,
+"end": 25.2
+},
+{
+"w": "Plan:",
+"start": 25.28,
+"end": 25.6
+}
+]
+},
+{
+"text": "Seife selber machen.",
+"start": 25.92,
+"end": 27.2,
+"words": [
+{
+"w": "Seife",
+"start": 25.92,
+"end": 26.32
+},
+{
+"w": "selber",
+"start": 26.4,
+"end": 26.72
+},
+{
+"w": "machen.",
+"start": 26.827,
+"end": 27.2
+}
+]
+},
+{
+"text": "Asche und Tierfett, über dem Feuer gekocht.",
+"start": 27.36,
+"end": 29.88,
+"words": [
+{
+"w": "Asche",
+"start": 27.36,
+"end": 27.68
+},
+{
+"w": "und",
+"start": 27.76,
+"end": 27.84
+},
+{
+"w": "Tierfett,",
+"start": 27.92,
+"end": 28.56
+},
+{
+"w": "über",
+"start": 28.64,
+"end": 28.72
+},
+{
+"w": "dem",
+"start": 28.8,
+"end": 28.88
+},
+{
+"w": "Feuer",
+"start": 28.96,
+"end": 29.2
+},
+{
+"w": "gekocht.",
+"start": 29.28,
+"end": 29.88
+}
+]
+},
+{
+"text": "Leider riecht die Seife schlimmer als Michael.",
+"start": 30.08,
+"end": 32.32,
+"words": [
+{
+"w": "Leider",
+"start": 30.08,
+"end": 30.4
+},
+{
+"w": "riecht",
+"start": 30.48,
+"end": 30.64
+},
+{
+"w": "die",
+"start": 30.68,
+"end": 30.72
+},
+{
+"w": "Seife",
+"start": 30.8,
+"end": 31.12
+},
+{
+"w": "schlimmer",
+"start": 31.2,
+"end": 31.52
+},
+{
+"w": "als",
+"start": 31.6,
+"end": 31.76
+},
+{
+"w": "Michael.",
+"start": 31.84,
+"end": 32.32
+}
+]
+},
+{
+"text": "Zweiter Plan:",
+"start": 32.96,
+"end": 33.84,
+"words": [
+{
+"w": "Zweiter",
+"start": 32.96,
+"end": 33.28
+},
+{
+"w": "Plan:",
+"start": 33.36,
+"end": 33.84
+}
+]
+},
+{
+"text": "die Regenfass-Dusche.",
+"start": 34.0,
+"end": 35.32,
+"words": [
+{
+"w": "die",
+"start": 34.0,
+"end": 34.08
+},
+{
+"w": "Regenfass-Dusche.",
+"start": 34.16,
+"end": 35.32
+}
+]
+},
+{
+"text": "Das Wasser ist eiskalt.",
+"start": 35.52,
+"end": 37.12,
+"words": [
+{
+"w": "Das",
+"start": 35.52,
+"end": 35.68
+},
+{
+"w": "Wasser",
+"start": 35.76,
+"end": 36.08
+},
+{
+"w": "ist",
+"start": 36.16,
+"end": 36.24
+},
+{
+"w": "eiskalt.",
+"start": 36.48,
+"end": 37.12
+}
+]
+},
+{
+"text": "Michael schreit so laut, dass die Hühner vor Schreck Eier legen.",
+"start": 37.44,
+"end": 40.8,
+"words": [
+{
+"w": "Michael",
+"start": 37.44,
+"end": 37.76
+},
+{
+"w": "schreit",
+"start": 37.84,
+"end": 38.08
+},
+{
+"w": "so",
+"start": 38.16,
+"end": 38.32
+},
+{
+"w": "laut,",
+"start": 38.4,
+"end": 38.72
+},
+{
+"w": "dass",
+"start": 38.8,
+"end": 38.88
+},
+{
+"w": "die",
+"start": 38.96,
+"end": 39.04
+},
+{
+"w": "Hühner",
+"start": 39.12,
+"end": 39.36
+},
+{
+"w": "vor",
+"start": 39.44,
+"end": 39.52
+},
+{
+"w": "Schreck",
+"start": 39.6,
+"end": 39.84
+},
+{
+"w": "Eier",
+"start": 39.92,
+"end": 40.16
+},
+{
+"w": "legen.",
+"start": 40.32,
+"end": 40.8
+}
+]
+},
+{
+"text": "Mit den Eiern kauft er im Dorf Kernseife und Shampoo.",
+"start": 40.88,
+"end": 43.96,
+"words": [
+{
+"w": "Mit",
+"start": 40.88,
+"end": 40.96
+},
+{
+"w": "den",
+"start": 41.0,
+"end": 41.04
+},
+{
+"w": "Eiern",
+"start": 41.12,
+"end": 41.44
+},
+{
+"w": "kauft",
+"start": 41.52,
+"end": 41.76
+},
+{
+"w": "er",
+"start": 41.8,
+"end": 41.84
+},
+{
+"w": "im",
+"start": 41.88,
+"end": 41.92
+},
+{
+"w": "Dorf",
+"start": 42.0,
+"end": 42.32
+},
+{
+"w": "Kernseife",
+"start": 42.4,
+"end": 43.04
+},
+{
+"w": "und",
+"start": 43.12,
+"end": 43.2
+},
+{
+"w": "Shampoo.",
+"start": 43.28,
+"end": 43.96
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 44.24,
+"end": 45.6,
+"words": [
+{
+"w": "Verbesserung",
+"start": 44.24,
+"end": 44.72
+},
+{
+"w": "Nummer",
+"start": 44.8,
+"end": 44.96
+},
+{
+"w": "eins:",
+"start": 45.04,
+"end": 45.6
+}
+]
+},
+{
+"text": "echte Kernseife.",
+"start": 45.76,
+"end": 46.84,
+"words": [
+{
+"w": "echte",
+"start": 45.76,
+"end": 46.0
+},
+{
+"w": "Kernseife.",
+"start": 46.08,
+"end": 46.84
+}
+]
+},
+{
+"text": "Der Schaum wird sofort braun.",
+"start": 46.96,
+"end": 48.56,
+"words": [
+{
+"w": "Der",
+"start": 46.96,
+"end": 47.12
+},
+{
+"w": "Schaum",
+"start": 47.2,
+"end": 47.44
+},
+{
+"w": "wird",
+"start": 47.48,
+"end": 47.6
+},
+{
+"w": "sofort",
+"start": 47.68,
+"end": 48.08
+},
+{
+"w": "braun.",
+"start": 48.16,
+"end": 48.56
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 48.96,
+"end": 50.16,
+"words": [
+{
+"w": "Verbesserung",
+"start": 48.96,
+"end": 49.44
+},
+{
+"w": "Nummer",
+"start": 49.52,
+"end": 49.68
+},
+{
+"w": "zwei:",
+"start": 49.76,
+"end": 50.16
+}
+]
+},
+{
+"text": "Shampoo.",
+"start": 50.48,
+"end": 51.12,
+"words": [
+{
+"w": "Shampoo.",
+"start": 50.48,
+"end": 51.12
+}
+]
+},
+{
+"text": "Aus seinen Haaren fällt ein Ei.",
+"start": 51.28,
+"end": 52.88,
+"words": [
+{
+"w": "Aus",
+"start": 51.28,
+"end": 51.36
+},
+{
+"w": "seinen",
+"start": 51.44,
+"end": 51.68
+},
+{
+"w": "Haaren",
+"start": 51.76,
+"end": 52.08
+},
+{
+"w": "fällt",
+"start": 52.16,
+"end": 52.32
+},
+{
+"w": "ein",
+"start": 52.4,
+"end": 52.56
+},
+{
+"w": "Ei.",
+"start": 52.6,
+"end": 52.88
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 53.36,
+"end": 54.88,
+"words": [
+{
+"w": "Verbesserung",
+"start": 53.36,
+"end": 53.92
+},
+{
+"w": "Nummer",
+"start": 54.0,
+"end": 54.16
+},
+{
+"w": "drei:",
+"start": 54.24,
+"end": 54.88
+}
+]
+},
+{
+"text": "warmes Wasser.",
+"start": 54.96,
+"end": 55.96,
+"words": [
+{
+"w": "warmes",
+"start": 54.96,
+"end": 55.36
+},
+{
+"w": "Wasser.",
+"start": 55.44,
+"end": 55.96
+}
+]
+},
+{
+"text": "Michael stellt das Fass in die Sonne.",
+"start": 56.16,
+"end": 58.0,
+"words": [
+{
+"w": "Michael",
+"start": 56.16,
+"end": 56.48
+},
+{
+"w": "stellt",
+"start": 56.56,
+"end": 56.8
+},
+{
+"w": "das",
+"start": 56.88,
+"end": 56.96
+},
+{
+"w": "Fass",
+"start": 57.04,
+"end": 57.28
+},
+{
+"w": "in",
+"start": 57.32,
+"end": 57.36
+},
+{
+"w": "die",
+"start": 57.44,
+"end": 57.48
+},
+{
+"w": "Sonne.",
+"start": 57.52,
+"end": 58.0
+}
+]
+},
+{
+"text": "Nach drei Stunden ist es warm wie eine Badewanne.",
+"start": 58.16,
+"end": 60.8,
+"words": [
+{
+"w": "Nach",
+"start": 58.16,
+"end": 58.32
+},
+{
+"w": "drei",
+"start": 58.36,
+"end": 58.56
+},
+{
+"w": "Stunden",
+"start": 58.64,
+"end": 59.04
+},
+{
+"w": "ist",
+"start": 59.12,
+"end": 59.2
+},
+{
+"w": "es",
+"start": 59.28,
+"end": 59.36
+},
+{
+"w": "warm",
+"start": 59.44,
+"end": 59.68
+},
+{
+"w": "wie",
+"start": 59.76,
+"end": 59.84
+},
+{
+"w": "eine",
+"start": 59.88,
+"end": 60.0
+},
+{
+"w": "Badewanne.",
+"start": 60.08,
+"end": 60.8
+}
+]
+},
+{
+"text": "Doch dann sitzt Günther im Fass und wäscht alles, was er Michael geklaut hat.",
+"start": 60.96,
+"end": 64.88,
+"words": [
+{
+"w": "Doch",
+"start": 60.96,
+"end": 61.12
+},
+{
+"w": "dann",
+"start": 61.16,
+"end": 61.36
+},
+{
+"w": "sitzt",
+"start": 61.44,
+"end": 61.68
+},
+{
+"w": "Günther",
+"start": 61.76,
+"end": 62.08
+},
+{
+"w": "im",
+"start": 62.12,
+"end": 62.16
+},
+{
+"w": "Fass",
+"start": 62.24,
+"end": 62.56
+},
+{
+"w": "und",
+"start": 62.64,
+"end": 62.72
+},
+{
+"w": "wäscht",
+"start": 62.76,
+"end": 63.04
+},
+{
+"w": "alles,",
+"start": 63.12,
+"end": 63.4
+},
+{
+"w": "was",
+"start": 63.44,
+"end": 63.52
+},
+{
+"w": "er",
+"start": 63.6,
+"end": 63.68
+},
+{
+"w": "Michael",
+"start": 63.84,
+"end": 64.0
+},
+{
+"w": "geklaut",
+"start": 64.08,
+"end": 64.48
+},
+{
+"w": "hat.",
+"start": 64.6,
+"end": 64.88
+}
+]
+},
+{
+"text": "Er ist eben ein Waschbär.",
+"start": 65.04,
+"end": 66.32,
+"words": [
+{
+"w": "Er",
+"start": 65.04,
+"end": 65.12
+},
+{
+"w": "ist",
+"start": 65.2,
+"end": 65.36
+},
+{
+"w": "eben",
+"start": 65.44,
+"end": 65.6
+},
+{
+"w": "ein",
+"start": 65.68,
+"end": 65.76
+},
+{
+"w": "Waschbär.",
+"start": 65.84,
+"end": 66.32
+}
+]
+},
+{
+"text": "Zum Schluss wäscht Michael auch seine Weste.",
+"start": 66.8,
+"end": 69.04,
+"words": [
+{
+"w": "Zum",
+"start": 66.8,
+"end": 66.96
+},
+{
+"w": "Schluss",
+"start": 67.04,
+"end": 67.28
+},
+{
+"w": "wäscht",
+"start": 67.36,
+"end": 67.6
+},
+{
+"w": "Michael",
+"start": 67.68,
+"end": 68.0
+},
+{
+"w": "auch",
+"start": 68.08,
+"end": 68.16
+},
+{
+"w": "seine",
+"start": 68.24,
+"end": 68.4
+},
+{
+"w": "Weste.",
+"start": 68.48,
+"end": 69.04
+}
+]
+},
+{
+"text": "Die ist gar nicht braun, sondern weiß.",
+"start": 69.2,
+"end": 71.2,
+"words": [
+{
+"w": "Die",
+"start": 69.2,
+"end": 69.28
+},
+{
+"w": "ist",
+"start": 69.36,
+"end": 69.44
+},
+{
+"w": "gar",
+"start": 69.52,
+"end": 69.6
+},
+{
+"w": "nicht",
+"start": 69.68,
+"end": 69.84
+},
+{
+"w": "braun,",
+"start": 69.92,
+"end": 70.4
+},
+{
+"w": "sondern",
+"start": 70.48,
+"end": 70.72
+},
+{
+"w": "weiß.",
+"start": 70.84,
+"end": 71.2
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 71.68,
+"end": 72.28,
+"words": [
+{
+"w": "Vorher:",
+"start": 71.68,
+"end": 72.28
+}
+]
+},
+{
+"text": "Michael roch wie eine nasse Ziege.",
+"start": 72.48,
+"end": 74.48,
+"words": [
+{
+"w": "Michael",
+"start": 72.48,
+"end": 72.88
+},
+{
+"w": "roch",
+"start": 72.96,
+"end": 73.12
+},
+{
+"w": "wie",
+"start": 73.2,
+"end": 73.28
+},
+{
+"w": "eine",
+"start": 73.32,
+"end": 73.52
+},
+{
+"w": "nasse",
+"start": 73.56,
+"end": 73.84
+},
+{
+"w": "Ziege.",
+"start": 73.92,
+"end": 74.48
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 74.64,
+"end": 75.2,
+"words": [
+{
+"w": "Jetzt:",
+"start": 74.64,
+"end": 75.2
+}
+]
+},
+{
+"text": "wie frische Wäsche.",
+"start": 75.36,
+"end": 76.32,
+"words": [
+{
+"w": "wie",
+"start": 75.36,
+"end": 75.44
+},
+{
+"w": "frische",
+"start": 75.6,
+"end": 75.92
+},
+{
+"w": "Wäsche.",
+"start": 75.96,
+"end": 76.32
+}
+]
+},
+{
+"text": "Die Fliegen ziehen beleidigt zur Ziege.",
+"start": 76.64,
+"end": 78.64,
+"words": [
+{
+"w": "Die",
+"start": 76.64,
+"end": 76.72
+},
+{
+"w": "Fliegen",
+"start": 76.8,
+"end": 77.12
+},
+{
+"w": "ziehen",
+"start": 77.2,
+"end": 77.44
+},
+{
+"w": "beleidigt",
+"start": 77.52,
+"end": 78.0
+},
+{
+"w": "zur",
+"start": 78.04,
+"end": 78.16
+},
+{
+"w": "Ziege.",
+"start": 78.24,
+"end": 78.64
+}
+]
+},
+{
+"text": "Nur hat Michael kein Geld.",
+"start": 78.96,
+"end": 80.72,
+"words": [
+{
+"w": "Nur",
+"start": 78.96,
+"end": 79.2
+},
+{
+"w": "hat",
+"start": 79.28,
+"end": 79.44
+},
+{
+"w": "Michael",
+"start": 79.64,
+"end": 79.84
+},
+{
+"w": "kein",
+"start": 79.88,
+"end": 80.0
+},
+{
+"w": "Geld.",
+"start": 80.08,
+"end": 80.72
+}
+]
+},
+{
+"text": "Und seine Haare sehen aus wie bei einem Höhlenmenschen.",
+"start": 80.8,
+"end": 83.36,
+"words": [
+{
+"w": "Und",
+"start": 80.8,
+"end": 80.88
+},
+{
+"w": "seine",
+"start": 80.92,
+"end": 81.12
+},
+{
+"w": "Haare",
+"start": 81.2,
+"end": 81.52
+},
+{
+"w": "sehen",
+"start": 81.64,
+"end": 81.76
+},
+{
+"w": "aus",
+"start": 81.84,
+"end": 82.08
+},
+{
+"w": "wie",
+"start": 82.16,
+"end": 82.24
+},
+{
+"w": "bei",
+"start": 82.28,
+"end": 82.32
+},
+{
+"w": "einem",
+"start": 82.36,
+"end": 82.56
+},
+{
+"w": "Höhlenmenschen.",
+"start": 82.64,
+"end": 83.36
+}
+]
+},
+{
+"text": "Soll Michael zuerst Geld verdienen?",
+"start": 83.76,
+"end": 85.76,
+"words": [
+{
+"w": "Soll",
+"start": 83.76,
+"end": 83.92
+},
+{
+"w": "Michael",
+"start": 84.0,
+"end": 84.32
+},
+{
+"w": "zuerst",
+"start": 84.4,
+"end": 84.8
+},
+{
+"w": "Geld",
+"start": 84.84,
+"end": 85.04
+},
+{
+"w": "verdienen?",
+"start": 85.12,
+"end": 85.76
+}
+]
+},
+{
+"text": "Oder soll er endlich zum Friseur?",
+"start": 85.84,
+"end": 87.68,
+"words": [
+{
+"w": "Oder",
+"start": 85.84,
+"end": 86.0
+},
+{
+"w": "soll",
+"start": 86.16,
+"end": 86.24
+},
+{
+"w": "er",
+"start": 86.32,
+"end": 86.4
+},
+{
+"w": "endlich",
+"start": 86.48,
+"end": 86.72
+},
+{
+"w": "zum",
+"start": 86.76,
+"end": 86.88
+},
+{
+"w": "Friseur?",
+"start": 86.92,
+"end": 87.68
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 87.76,
+"end": 89.2,
+"words": [
+{
+"w": "Kommentiert",
+"start": 87.76,
+"end": 88.32
+},
+{
+"w": "ein",
+"start": 88.4,
+"end": 88.56
+},
+{
+"w": "Wort.",
+"start": 88.64,
+"end": 89.2
+}
+]
+}
+],
+"duration": 89.45
+}

@@ -59,5 +59,28 @@
    "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }) in src/figuren.js (zahnReihe: Einzelzähne, Lücke per luecke:false entfernbar)"
   },
   "hinweis": "Lauf „Michael Teil 2“ 29.12.: Stimme Richard 1 Take (106,4 s roh → 86,3 s geschnitten). Szenen folgen (src/video_f2.js)."
+ },
+ {
+  "n": 3,
+  "titel": "Tag 3 – WASCHEN: Fliegen fallen in Ohnmacht, Asche-Tierfett-Seife stinkt, Regenfass-Dusche eiskalt (Hühner legen vor Schreck Eier), mit den Eiern Kernseife + Shampoo im Dorf, Ei in den Haaren, Fass in der Sonne = warm, Günther wäscht seine Beute im Fass, Weste ist eigentlich weiß",
+  "abstimmung": "Abstimmung 2 WASCHEN/KÖRPERHAARE – Vorlauf, noch nicht auswertbar → Option A WASCHEN (Staffelplan)",
+  "abstimmung_ende": [
+   "GELD",
+   "FRISEUR"
+  ],
+  "slot": "2026-12-31 18:00",
+  "status": "skript",
+  "dauer_s": 71.06,
+  "michael_stand_nach": {
+   "bart": "gepflegt (wie nach F1)",
+   "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
+   "stink": "weg (keine Stinkwolke, keine Fliegen, kein Dreck)",
+   "kleidung": "Fellweste gewaschen → hell/cremeweiß, Sackhose sauberer",
+   "haare": "lang/wild, aber sauber (nicht fettig)",
+   "koerperhaare": "wie F0",
+   "naegel": "lang wie F0",
+   "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber' }) in src/figuren.js"
+  },
+  "hinweis": "Lauf B 30.12.: Stimme Richard 1 Take (89,1 s roh → 71,1 s geschnitten). Szenen folgen (src/video_f3.js)."
  }
 ]
