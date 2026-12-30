@@ -58,7 +58,7 @@ const KOM = V(-0.7, HU.FY, -5.82); const schub = new THREE.Group();
   HU.kommode = g; }
 const schubLicht = new THREE.PointLight(0xb8d0ff, 0, 1.5, 2); schubLicht.position.set(0, 0.1, 0.1); schub.add(schubLicht);
 function setSchub(open, shake = 0, t = 0) { schub.position.z = open * 0.32; schub.position.x = shake ? Math.sin(t * 90) * 0.006 * shake : 0; schub.rotation.z = shake ? Math.sin(t * 70) * 0.012 * shake : 0; }
-onHide.push(() => { HU.axt.visible = true; setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0, 0, 0); axt.visible = false; ruck.visible = false; zunge.visible = false; gu.userData.setPose('sitz'); gu.userData.head.rotation.set(0, 0, 0); gu.userData.arme.forEach((a, i) => a.rotation.set(-0.7, 0, (i ? 1 : -1) * 0.15)); mi.userData.setStink(1); phone.userData.glow.intensity = 0; });
+onHide.push(() => { HU.root.visible = true; HU.axt.visible = true; setSchub(0); schubLicht.intensity = 0; HU.ziege.position.set(7.0, 0, 4.6); HU.ziege.rotation.set(0, -2.4, 0); HU.ziege.userData.head.rotation.set(0, 0, 0); axt.visible = false; ruck.visible = false; zunge.visible = false; gu.userData.setPose('sitz'); gu.userData.head.rotation.set(0, 0, 0); gu.userData.arme.forEach((a, i) => a.rotation.set(-0.7, 0, (i ? 1 : -1) * 0.15)); mi.userData.setStink(1); phone.userData.glow.intensity = 0; });
 
 // ---------- Schnappschüsse für die Handy-Oberfläche ----------
 const snap = (setup, c, mode) => { hideAll(); setup(); const m = E.setMode('day', mode); E.render(c, m); const cv = document.createElement('canvas'); cv.width = W; cv.height = H; cv.getContext('2d').drawImage(E.renderer.domElement, 0, 0); return cv; };
@@ -103,8 +103,11 @@ SH[0] = [(k, t) => { hideAll(); HU.axt.visible = false; const d = michael([-2.8,
 SH[1] = [(k, t) => { hideAll(); HU.axt.visible = false; const d = michael([-2.8, 0, 1.35], 0.15, {}, 'neutral', t); axt.visible = true; chop(d, 0.6 + k * 0.4);
   return { c: cam([4.5, 22, 27], [2.5, 13, 15], [0, 0, -2], [-1, 0.5, 0], k, 50, 30), mode: TAG, draw: x => bigLabel(x, '🌲 SEIT 5 JAHREN ALLEIN', [540, 330], since(t, Ws(1, 'fünf') - 0.1, 0.25)) }; }];
 // 2 Vor fünf Jahren … keine Lust mehr auf seinen Job – Büro (Sepia)
-SH[2] = [(k, t) => { hideAll(); place(bu, [BX, 0, -0.05], Math.PI, { sit: true, seatH: 0.52, typing: true }, 'sad', t);
-  return { c: cam([BX + 1.2, 1.5, 1.6], [BX + 0.9, 1.45, 1.2], [BX, 1.1, -0.4], [BX, 1.15, -0.4], k, 46, 5), mode: BUERO_L, draw: x => bigLabel(x, '⏪ VOR 5 JAHREN', [540, 330], since(t, S(2), 0.2), '#f4e4c0') }; }];
+// 2 Rückblende (Nils 30.12.): erst von vorne bei der Arbeit (zwei Einstellungen), dann kurz von hinten
+const buero2 = (t) => { const d = place(bu, [BX, 0, -0.05], Math.PI, { sit: true, seatH: 0.52, typing: true }, 'sad', t); const U = d.userData; U.elbows.forEach((e, i) => { e.rotation.x = -0.9 - 0.12 * Math.max(0, Math.sin(t * 18 + i * 1.7)); }); d.updateMatrixWorld(true); return d; };
+const lbl2 = t => x => bigLabel(x, '⏪ VOR 5 JAHREN', [540, 330], since(t, S(2), 0.2), '#f4e4c0');
+SH[2] = [(k, t) => { hideAll(); const d = buero2(t); const h = head(d, 0.12); return { c: cam([h.x + 0.04, h.y + 0.18, h.z - 1.25], [h.x + 0.03, h.y + 0.16, h.z - 1.1], [h.x, h.y - 0.04, h.z], [h.x, h.y - 0.03, h.z], k, 34, 3), mode: BUERO_L, draw: lbl2(t) }; },
+  (k, t) => { hideAll(); buero2(t); return { c: cam([BX + 1.2, 1.5, 1.6], [BX + 1.0, 1.47, 1.35], [BX, 1.1, -0.4], [BX, 1.15, -0.4], k, 46, 5), mode: BUERO_L, draw: lbl2(t) }; }];
 // 3 gekündigt / Handy in die Schublade / in den Wald gezogen
 SH[3] = [(k, t) => { hideAll(); place(bu, [BX, 0, 0.5], 0.0, { armsUp: true }, 'grin', t);
     return { c: cam([BX + 0.3, 1.4, 3.2], [BX + 0.2, 1.4, 2.9], [BX, 1.3, 0.3], [BX, 1.35, 0.3], k, 46, 5), mode: BUERO_L, draw: x => HUD.fixStamp(x, s, W, H, 'GEKÜNDIGT', since(t, Ws(3, 'gekündigt') - 0.1, 0.9)) }; },
@@ -206,7 +209,7 @@ const vL = makeMichael(), vR = makeMichael(); const VS = voteSet(vL, vR, ['#6a4a
 const guV = makeGuenther(); VS.g.add(guV); guV.userData.setFace = () => {};
 const stockV = stock.clone(); stockV.visible = true; stockV.position.set(0.0, 0.085, 0.2); stockV.rotation.set(0, 0, Math.PI / 2); stockV.scale.setScalar(1.6); vR.userData.head.add(stockV);
 const VOPTS = [{ wort: 'BART', zeile: 'Günther muss ausziehen.' }, { wort: 'ZÄHNE', zeile: 'Tschüss, Stock.' }];
-const voteF = (p0, p1, modeOf) => (k, t) => { hideAll(); VS.g.updateMatrixWorld(true); [vL, vR].forEach((d, i) => { d.userData.update(t + i); }); const [mode, t0] = modeOf(t);
+const voteF = (p0, p1, modeOf) => (k, t) => { hideAll(); HU.root.visible = false; VS.g.updateMatrixWorld(true); [vL, vR].forEach((d, i) => { d.userData.update(t + i); }); const [mode, t0] = modeOf(t);
   const aL = mode === 1 ? since(t, t0, 0.2) : 0, aR = mode === 0 ? since(t, t0, 0.2) : 0; vL.scale.setScalar(mode === 0 ? 1.05 : 1); vR.scale.setScalar(mode === 1 ? 1.05 : 1); vL.userData.setFace(mode === 1 ? 'neutral' : 'grin'); vR.userData.setFace(mode === 0 ? 'neutral' : 'grin');
   pose(vR, { drink: true }); vR.userData.arms[1].rotation.set(-1.85, 0, -0.62); vR.userData.elbows[1].rotation.set(-1.9, 0.2, 0); vR.updateMatrixWorld(true); stockV.rotation.set(0, 0, Math.PI / 2 + Math.sin(t * 14) * 0.15); stockV.position.x = Math.sin(t * 14) * 0.02;
   guV.position.set(-1.05, 0, 0.75); guV.rotation.y = 0.5; guV.scale.setScalar(1.15); guV.userData.head.rotation.set(-0.25, -0.3, 0); guV.visible = true;
