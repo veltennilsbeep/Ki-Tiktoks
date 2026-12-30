@@ -23,7 +23,7 @@
    "KÖRPERHAARE"
   ],
   "slot": "2026-12-30 18:00",
-  "status": "render",
+  "status": "eingeplant",
   "dauer_s": 69.0,
   "michael_stand_nach": {
    "bart": "gepflegt (kürzer, geformter Vollbart, ohne Blätter/Nuss/Nest, leicht glänzend vom Bartöl)",
@@ -35,7 +35,10 @@
    "naegel": "lang wie F0",
    "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt' }) in src/figuren.js"
   },
-  "hinweis": "Lauf „Michael Teil 1“ 29.12.: Stimme Richard 1 Take (85,4 s roh → 69,0 s geschnitten), Szenen src/video_f1.js (3 Prüfrunden), Mix 12,0 dB. HQ-Render 2x, 1 Worker seit 29.12. ~18:50 aus Kopie /home/claude/r1, 2070 Bilder."
+  "hinweis": "Lauf „Michael Teil 1“ 29./30.12.: Stimme Richard 1 Take (85,4 s → 69,0 s), Szenen src/video_f1.js, HQ 2x (1 Worker, 29.12. 19:03–30.12. 12:00, ~30 s/Bild), Export crf 15 (crf 12 = 145 MB), eingeplant 30.12. 18:00 TikTok+YouTube (ein Post, keine Werbung).",
+  "metricool_id": 493967830,
+  "musikabstand_db": 14.6,
+  "datei": "videos/2026-12-30-14tage-michael-teil1.mp4"
  },
  {
   "n": 2,
