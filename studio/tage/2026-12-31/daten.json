@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-31",
- "stand": "06:20 – Analyse",
+ "stand": "09:40 – Tier-Doku Lauf 1 (Leopardgecko)",
  "zusammenfassung": "Michael startet holprig: F0 hat 21k nach 21 h, F1 Bart nur 4,8k nach 13 h – Lena lag zur gleichen Zeit beim Zehnfachen. Heute zählen F2 v2 (mit deinen neuen Regeln) und F3. Tier-Doku: dritter Absturz (Wellensittich 446), die neue Caption hat nichts gebracht – ohne dein Okay für einen neuen Video-Einstieg komme ich da nicht weiter; 31.12. 18:00 und 01.01. sind dort noch leer. Frutiger Professor und Tims Haus stehen weiter.",
  "kanaele": [
   {
@@ -353,6 +353,41 @@
    "upload": {
     "text": "Tag 3: Michael wäscht sich seit 5 Jahren nur, wenn es regnet 🌧️ Asche-Seife und eiskalte Regenfass-Dusche gehen schief – und am Ende badet Günther in Michaels warmem Fass. Geld oder Friseur? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
     "youtube_titel": "14 Tage bis zum Date – Tag 3 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-31-tier-doku-leopardgecko-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-31-leopardgecko-rettung",
+   "titel": "Das gerettete Tier ist ein Leopardgecko (Rettungs-Reihe Folge 13)",
+   "slot": "10:00",
+   "fuer": "2027-01-01",
+   "status": "wartet",
+   "stand": "fertig",
+   "abfrage": "Katze vs. Farbmaus",
+   "dauer": "50,5 s",
+   "skript": "skripte/2026-12-31-tier-doku-leopardgecko-rettung.md",
+   "vorschau": "vorschau/2026-12-31-tier-doku-leopardgecko-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 13: der Leopardgecko friert und frisst nicht – bekommt ein Wüstenhaus mit Wärmeplatte (glüht orange, 32 °C)",
+    "Anderes erstes Bild gegen die Wiederholung: Lootbox steht diesmal im Schnee (Flocken, Schneehaube auf dem Karton) – passt zu „er ist ganz kalt“",
+    "Sand-Problem sichtbar: beim Schnappen fliegen Körner mit (rotes X) → Lehm + Steinplatten, Felsen mit Steinbrücke, Gecko klettert hoch",
+    "Häutung mit weißen Hautfetzen an Zehen und Rücken → feuchte Moos-Höhle, alte Haut liegt danach davor",
+    "Mitbewohner: Heimchen springen aus der Dose, das Frettchen jagt sie quer durchs Zimmer → Heimchen-Box mit Deckel; Pinzette, die Bartagame bekommt auch eins",
+    "Ende: abends schlafen alle, der nachtaktive Gecko wird wach und schaut aus seiner Höhle"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s, 2× 24 Stellen): Nahaufnahmen viel zu nah, Kamera in der schwarzen Bodenleiste (schwarzes Bild), Wüstenhaus-Name ohne Totale, Pinzette falsch herum, Futterstation ohne Box im Bild → Kameras neu, Innen-Klemme, Pinzette mit Griff nach oben",
+    "Durchgang 2 (Kontaktblatt + Einzelstellen): Kamera im Kühlschrank und über dem Tisch-Gitter, Napf verdeckte den Gecko, Hautfetzen zu klein, Glanzstreifen zu hell → Hindernisse in camAt, Napf versetzt, Fetzen größer, Glas dezenter",
+    "Durchgang 3 (komplette Vorschau 540×960 + Flacker-/Schwarzbild-Skript): Kamera-Winkel in der Kälte-Szene im Frettchen-Zaun, Häutungs-Nahaufnahme zu nah, Heimchen-Einstellungen neu; 0 Kamerasprünge, kürzeste Einstellung 0,88 s (zwischen harten Schnitten)",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1515 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 53 MB, bt709, 1080×1920, 30 fps; fertiges Video nochmal als Kontaktblatt geprüft",
+    "Musik 14,9 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Er saß in der Kälte und hat nichts mehr gefressen 🥶 Jetzt ist der Leopardgecko gerettet: ein Wüstenhaus mit Wärmeplatte, Lehm statt Sand, eine feuchte Höhle für die Häutung – und eine Heimchen-Box, bevor das Frettchen alle fängt. Wen rettest du als Nächstes: Katze oder Farbmaus? Schreib es in die Kommentare! #tierarchitekt #leopardgecko #gecko #reptilien #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "tiktok_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-31-tier-doku-leopardgecko-rettung.mp4"
    }
   }
  ],
