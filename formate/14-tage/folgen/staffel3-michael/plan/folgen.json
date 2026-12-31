@@ -115,5 +115,28 @@
   },
   "hinweis": "Lauf A 31.12.: Stimme Richard 1 Take (77,8 s roh → 61,4 s geschnitten, 192 Wörter). Szenen src/video_f4.js + src/fell.js (3D-Fell in 18 Rasier-Bändern pro Region, Eichhörnchen), 3 Prüfrunden (Stills + Kontaktblatt 1 Bild/s), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 31.12. ~06:35 aus /home/claude/r4 (1843 Bilder, ~24 s/Bild).",
   "musikabstand_db": 12.1
+ },
+ {
+  "n": 5,
+  "titel": "Tag 5 – GELD: zahlt beim Bäcker mit einer Kartoffel, Wochenmarkt mit Pilzen/Honig/Wildfleisch/Holzfiguren, brüllt „Fleisch!“ (Leute rennen weg), Tipp der Marktfrau: Lächeln, Oma kauft den Honig, Günther-Figuren für die Kinder, Koch kauft die Pilze, Günther verkauft Michaels Socken an einen Touristen (5 €), 60 € = 200 Eier",
+  "abstimmung": "Abstimmung 3 GELD/FRISEUR – Vorlauf, noch nicht auswertbar → Option A GELD (Staffelplan)",
+  "abstimmung_ende": [
+   "MALL",
+   "HANDY"
+  ],
+  "slot": "2027-01-01 18:00",
+  "status": "skript",
+  "dauer_s": 62.0,
+  "michael_stand_nach": {
+   "bart": "gepflegt (wie nach F1)",
+   "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
+   "stink": "weg (wie nach F3)",
+   "kleidung": "Fellweste cremeweiß, Sackhose (wie nach F4)",
+   "haare": "lang/wild, aber sauber",
+   "koerperhaare": "weg (wie nach F4)",
+   "geld": "60 € im Lederbeutel",
+   "code": "wie nach F4"
+  },
+  "hinweis": "Lauf B 31.12.: Stimme Richard 1 Take (80,3 s roh → 64,4 s geschnitten → Satz „Michael hat seit fünf Jahren keinen Euro.“ an der Satzgrenze herausgeschnitten → 62,0 s, 191 Wörter)."
  }
 ]

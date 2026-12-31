@@ -1,0 +1,1234 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 0.985,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.234
+},
+{
+"w": "ist",
+"start": 0.234,
+"end": 0.469
+},
+{
+"w": "Michael.",
+"start": 0.469,
+"end": 0.985
+}
+]
+},
+{
+"text": "Michael will beim Bäcker ein Brötchen kaufen.",
+"start": 1.041,
+"end": 3.091,
+"words": [
+{
+"w": "Michael",
+"start": 1.041,
+"end": 1.467
+},
+{
+"w": "will",
+"start": 1.467,
+"end": 1.616
+},
+{
+"w": "beim",
+"start": 1.616,
+"end": 1.815
+},
+{
+"w": "Bäcker",
+"start": 1.815,
+"end": 2.137
+},
+{
+"w": "ein",
+"start": 2.137,
+"end": 2.304
+},
+{
+"w": "Brötchen",
+"start": 2.304,
+"end": 2.675
+},
+{
+"w": "kaufen.",
+"start": 2.675,
+"end": 3.091
+}
+]
+},
+{
+"text": "Er bezahlt mit einer Kartoffel.",
+"start": 3.128,
+"end": 4.525,
+"words": [
+{
+"w": "Er",
+"start": 3.128,
+"end": 3.28
+},
+{
+"w": "bezahlt",
+"start": 3.28,
+"end": 3.638
+},
+{
+"w": "mit",
+"start": 3.638,
+"end": 3.778
+},
+{
+"w": "einer",
+"start": 3.778,
+"end": 4.019
+},
+{
+"w": "Kartoffel.",
+"start": 4.019,
+"end": 4.525
+}
+]
+},
+{
+"text": "Und das war Michael vor fünf Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 4.58,
+"end": 8.707,
+"words": [
+{
+"w": "Und",
+"start": 4.58,
+"end": 4.795
+},
+{
+"w": "das",
+"start": 4.795,
+"end": 4.986
+},
+{
+"w": "war",
+"start": 4.986,
+"end": 5.214
+},
+{
+"w": "Michael",
+"start": 5.214,
+"end": 5.54
+},
+{
+"w": "vor",
+"start": 5.54,
+"end": 5.737
+},
+{
+"w": "fünf",
+"start": 5.737,
+"end": 5.959
+},
+{
+"w": "Tagen,",
+"start": 5.959,
+"end": 6.451
+},
+{
+"w": "als",
+"start": 6.451,
+"end": 6.624
+},
+{
+"w": "nach",
+"start": 6.624,
+"end": 6.833
+},
+{
+"w": "fünf",
+"start": 6.833,
+"end": 7.079
+},
+{
+"w": "Jahren",
+"start": 7.079,
+"end": 7.461
+},
+{
+"w": "sein",
+"start": 7.461,
+"end": 7.634
+},
+{
+"w": "Handy",
+"start": 7.634,
+"end": 7.978
+},
+{
+"w": "geklingelt",
+"start": 7.978,
+"end": 8.514
+},
+{
+"w": "hat.",
+"start": 8.514,
+"end": 8.707
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 8.73,
+"end": 10.016,
+"words": [
+{
+"w": "Ein",
+"start": 8.73,
+"end": 8.972
+},
+{
+"w": "Match",
+"start": 8.972,
+"end": 9.291
+},
+{
+"w": "mit",
+"start": 9.291,
+"end": 9.496
+},
+{
+"w": "Steffi.",
+"start": 9.496,
+"end": 10.016
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 10.072,
+"end": 10.729,
+"words": [
+{
+"w": "Das",
+"start": 10.072,
+"end": 10.348
+},
+{
+"w": "Problem:",
+"start": 10.348,
+"end": 10.729
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in neun Tagen.",
+"start": 10.75,
+"end": 14.858,
+"words": [
+{
+"w": "Michael",
+"start": 10.75,
+"end": 11.147
+},
+{
+"w": "hat",
+"start": 11.147,
+"end": 11.292
+},
+{
+"w": "seit",
+"start": 11.292,
+"end": 11.494
+},
+{
+"w": "fünf",
+"start": 11.494,
+"end": 11.714
+},
+{
+"w": "Jahren",
+"start": 11.714,
+"end": 12.08
+},
+{
+"w": "keinen",
+"start": 12.08,
+"end": 12.463
+},
+{
+"w": "Menschen",
+"start": 12.463,
+"end": 12.81
+},
+{
+"w": "gesehen,",
+"start": 12.81,
+"end": 13.274
+},
+{
+"w": "und",
+"start": 13.274,
+"end": 13.438
+},
+{
+"w": "das",
+"start": 13.438,
+"end": 13.603
+},
+{
+"w": "Date",
+"start": 13.603,
+"end": 13.93
+},
+{
+"w": "ist",
+"start": 13.93,
+"end": 14.095
+},
+{
+"w": "in",
+"start": 14.095,
+"end": 14.258
+},
+{
+"w": "neun",
+"start": 14.258,
+"end": 14.497
+},
+{
+"w": "Tagen.",
+"start": 14.497,
+"end": 14.858
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 14.914,
+"end": 15.932,
+"words": [
+{
+"w": "Ihr",
+"start": 14.914,
+"end": 15.117
+},
+{
+"w": "habt",
+"start": 15.117,
+"end": 15.312
+},
+{
+"w": "kommentiert:",
+"start": 15.312,
+"end": 15.932
+}
+]
+},
+{
+"text": "Geld.",
+"start": 16.061,
+"end": 16.441,
+"words": [
+{
+"w": "Geld.",
+"start": 16.061,
+"end": 16.441
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 16.519000000000002,
+"end": 17.18,
+"words": [
+{
+"w": "Erster",
+"start": 16.519000000000002,
+"end": 16.884
+},
+{
+"w": "Plan:",
+"start": 16.884,
+"end": 17.18
+}
+]
+},
+{
+"text": "verkaufen, was der Wald hergibt.",
+"start": 17.306,
+"end": 18.838,
+"words": [
+{
+"w": "verkaufen,",
+"start": 17.306,
+"end": 17.862000000000002
+},
+{
+"w": "was",
+"start": 17.862000000000002,
+"end": 18.029
+},
+{
+"w": "der",
+"start": 18.029,
+"end": 18.197
+},
+{
+"w": "Wald",
+"start": 18.197,
+"end": 18.401
+},
+{
+"w": "hergibt.",
+"start": 18.401,
+"end": 18.838
+}
+]
+},
+{
+"text": "Er steht mit Pilzen, Honig, Wildfleisch und Holzfiguren auf dem Wochenmarkt.",
+"start": 18.901,
+"end": 22.998,
+"words": [
+{
+"w": "Er",
+"start": 18.901,
+"end": 19.113
+},
+{
+"w": "steht",
+"start": 19.113,
+"end": 19.332
+},
+{
+"w": "mit",
+"start": 19.332,
+"end": 19.512
+},
+{
+"w": "Pilzen,",
+"start": 19.512,
+"end": 20.095
+},
+{
+"w": "Honig,",
+"start": 20.095,
+"end": 20.605
+},
+{
+"w": "Wildfleisch",
+"start": 20.605,
+"end": 21.077
+},
+{
+"w": "und",
+"start": 21.077,
+"end": 21.259
+},
+{
+"w": "Holzfiguren",
+"start": 21.259,
+"end": 22.021
+},
+{
+"w": "auf",
+"start": 22.021,
+"end": 22.202
+},
+{
+"w": "dem",
+"start": 22.202,
+"end": 22.365000000000002
+},
+{
+"w": "Wochenmarkt.",
+"start": 22.365000000000002,
+"end": 22.998
+}
+]
+},
+{
+"text": "Doch keiner kauft etwas.",
+"start": 23.053,
+"end": 24.355,
+"words": [
+{
+"w": "Doch",
+"start": 23.053,
+"end": 23.259
+},
+{
+"w": "keiner",
+"start": 23.259,
+"end": 23.662
+},
+{
+"w": "kauft",
+"start": 23.662,
+"end": 23.918
+},
+{
+"w": "etwas.",
+"start": 23.918,
+"end": 24.355
+}
+]
+},
+{
+"text": "Michael brüllt:",
+"start": 24.381,
+"end": 25.158,
+"words": [
+{
+"w": "Michael",
+"start": 24.381,
+"end": 24.838
+},
+{
+"w": "brüllt:",
+"start": 24.838,
+"end": 25.158
+}
+]
+},
+{
+"text": "Fleisch!",
+"start": 25.256,
+"end": 26.066,
+"words": [
+{
+"w": "Fleisch!",
+"start": 25.256,
+"end": 26.066
+}
+]
+},
+{
+"text": "Die Leute rennen weg.",
+"start": 26.121,
+"end": 27.129,
+"words": [
+{
+"w": "Die",
+"start": 26.121,
+"end": 26.265
+},
+{
+"w": "Leute",
+"start": 26.265,
+"end": 26.581
+},
+{
+"w": "rennen",
+"start": 26.581,
+"end": 26.952
+},
+{
+"w": "weg.",
+"start": 26.952,
+"end": 27.129
+}
+]
+},
+{
+"text": "Die Marktfrau gibt ihm einen Tipp:",
+"start": 27.329,
+"end": 28.697,
+"words": [
+{
+"w": "Die",
+"start": 27.329,
+"end": 27.472
+},
+{
+"w": "Marktfrau",
+"start": 27.472,
+"end": 27.865000000000002
+},
+{
+"w": "gibt",
+"start": 27.865000000000002,
+"end": 28.043
+},
+{
+"w": "ihm",
+"start": 28.043,
+"end": 28.209
+},
+{
+"w": "einen",
+"start": 28.209,
+"end": 28.467
+},
+{
+"w": "Tipp:",
+"start": 28.467,
+"end": 28.697
+}
+]
+},
+{
+"text": "Lächeln.",
+"start": 28.753,
+"end": 29.206,
+"words": [
+{
+"w": "Lächeln.",
+"start": 28.753,
+"end": 29.206
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 29.261,
+"end": 30.366999999999997,
+"words": [
+{
+"w": "Verbesserung",
+"start": 29.261,
+"end": 29.834000000000003
+},
+{
+"w": "Nummer",
+"start": 29.834000000000003,
+"end": 30.103
+},
+{
+"w": "eins:",
+"start": 30.103,
+"end": 30.366999999999997
+}
+]
+},
+{
+"text": "das Lächeln.",
+"start": 30.497999999999998,
+"end": 31.145000000000003,
+"words": [
+{
+"w": "das",
+"start": 30.497999999999998,
+"end": 30.72
+},
+{
+"w": "Lächeln.",
+"start": 30.72,
+"end": 31.145000000000003
+}
+]
+},
+{
+"text": "Eine Oma kauft den ganzen Honig.",
+"start": 31.201,
+"end": 32.98,
+"words": [
+{
+"w": "Eine",
+"start": 31.201,
+"end": 31.491
+},
+{
+"w": "Oma",
+"start": 31.491,
+"end": 31.817
+},
+{
+"w": "kauft",
+"start": 31.817,
+"end": 32.054
+},
+{
+"w": "den",
+"start": 32.054,
+"end": 32.217
+},
+{
+"w": "ganzen",
+"start": 32.217,
+"end": 32.58
+},
+{
+"w": "Honig.",
+"start": 32.58,
+"end": 32.98
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 33.075,
+"end": 34.2,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.075,
+"end": 33.636
+},
+{
+"w": "Nummer",
+"start": 33.636,
+"end": 33.908
+},
+{
+"w": "zwei:",
+"start": 33.908,
+"end": 34.2
+}
+]
+},
+{
+"text": "die Holzfiguren.",
+"start": 34.256,
+"end": 35.059,
+"words": [
+{
+"w": "die",
+"start": 34.256,
+"end": 34.414
+},
+{
+"w": "Holzfiguren.",
+"start": 34.414,
+"end": 35.059
+}
+]
+},
+{
+"text": "Jede sieht aus wie Günther.",
+"start": 35.115,
+"end": 36.521,
+"words": [
+{
+"w": "Jede",
+"start": 35.115,
+"end": 35.519
+},
+{
+"w": "sieht",
+"start": 35.519,
+"end": 35.73
+},
+{
+"w": "aus",
+"start": 35.73,
+"end": 35.942
+},
+{
+"w": "wie",
+"start": 35.942,
+"end": 36.116
+},
+{
+"w": "Günther.",
+"start": 36.116,
+"end": 36.521
+}
+]
+},
+{
+"text": "Die Kinder lieben sie.",
+"start": 36.601,
+"end": 37.779,
+"words": [
+{
+"w": "Die",
+"start": 36.601,
+"end": 36.801
+},
+{
+"w": "Kinder",
+"start": 36.801,
+"end": 37.21
+},
+{
+"w": "lieben",
+"start": 37.21,
+"end": 37.584
+},
+{
+"w": "sie.",
+"start": 37.584,
+"end": 37.779
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 37.834,
+"end": 38.874,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.834,
+"end": 38.373
+},
+{
+"w": "Nummer",
+"start": 38.373,
+"end": 38.614
+},
+{
+"w": "drei:",
+"start": 38.614,
+"end": 38.874
+}
+]
+},
+{
+"text": "die Pilze.",
+"start": 39.001,
+"end": 39.578,
+"words": [
+{
+"w": "die",
+"start": 39.001,
+"end": 39.165
+},
+{
+"w": "Pilze.",
+"start": 39.165,
+"end": 39.578
+}
+]
+},
+{
+"text": "Ein Koch kauft den ganzen Korb.",
+"start": 39.633,
+"end": 41.271,
+"words": [
+{
+"w": "Ein",
+"start": 39.633,
+"end": 39.844
+},
+{
+"w": "Koch",
+"start": 39.844,
+"end": 40.109
+},
+{
+"w": "kauft",
+"start": 40.109,
+"end": 40.374
+},
+{
+"w": "den",
+"start": 40.374,
+"end": 40.565
+},
+{
+"w": "ganzen",
+"start": 40.565,
+"end": 40.984
+},
+{
+"w": "Korb.",
+"start": 40.984,
+"end": 41.271
+}
+]
+},
+{
+"text": "Dann verkauft Günther heimlich Michaels Socken an einen Touristen.",
+"start": 41.326,
+"end": 44.398,
+"words": [
+{
+"w": "Dann",
+"start": 41.326,
+"end": 41.525
+},
+{
+"w": "verkauft",
+"start": 41.525,
+"end": 41.910000000000004
+},
+{
+"w": "Günther",
+"start": 41.910000000000004,
+"end": 42.294
+},
+{
+"w": "heimlich",
+"start": 42.294,
+"end": 42.716
+},
+{
+"w": "Michaels",
+"start": 42.716,
+"end": 43.119
+},
+{
+"w": "Socken",
+"start": 43.119,
+"end": 43.429
+},
+{
+"w": "an",
+"start": 43.429,
+"end": 43.575
+},
+{
+"w": "einen",
+"start": 43.575,
+"end": 43.848
+},
+{
+"w": "Touristen.",
+"start": 43.848,
+"end": 44.398
+}
+]
+},
+{
+"text": "Für fünf Euro.",
+"start": 44.496,
+"end": 45.477,
+"words": [
+{
+"w": "Für",
+"start": 44.496,
+"end": 44.754
+},
+{
+"w": "fünf",
+"start": 44.754,
+"end": 45.054
+},
+{
+"w": "Euro.",
+"start": 45.054,
+"end": 45.477
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 45.596000000000004,
+"end": 46.108,
+"words": [
+{
+"w": "Vorher:",
+"start": 45.596000000000004,
+"end": 46.108
+}
+]
+},
+{
+"text": "Michael hatte eine Kartoffel.",
+"start": 46.163,
+"end": 47.506,
+"words": [
+{
+"w": "Michael",
+"start": 46.163,
+"end": 46.54
+},
+{
+"w": "hatte",
+"start": 46.54,
+"end": 46.782000000000004
+},
+{
+"w": "eine",
+"start": 46.782000000000004,
+"end": 47.023
+},
+{
+"w": "Kartoffel.",
+"start": 47.023,
+"end": 47.506
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 47.594,
+"end": 48.082,
+"words": [
+{
+"w": "Jetzt:",
+"start": 47.594,
+"end": 48.082
+}
+]
+},
+{
+"text": "sechzig Euro.",
+"start": 48.137,
+"end": 49.245,
+"words": [
+{
+"w": "sechzig",
+"start": 48.137,
+"end": 48.774
+},
+{
+"w": "Euro.",
+"start": 48.774,
+"end": 49.245
+}
+]
+},
+{
+"text": "Michael rechnet um:",
+"start": 49.266,
+"end": 50.196,
+"words": [
+{
+"w": "Michael",
+"start": 49.266,
+"end": 49.648
+},
+{
+"w": "rechnet",
+"start": 49.648,
+"end": 49.987
+},
+{
+"w": "um:",
+"start": 49.987,
+"end": 50.196
+}
+]
+},
+{
+"text": "Das sind zweihundert Eier.",
+"start": 50.262,
+"end": 51.804,
+"words": [
+{
+"w": "Das",
+"start": 50.262,
+"end": 50.469
+},
+{
+"w": "sind",
+"start": 50.469,
+"end": 50.727
+},
+{
+"w": "zweihundert",
+"start": 50.727,
+"end": 51.484
+},
+{
+"w": "Eier.",
+"start": 51.484,
+"end": 51.804
+}
+]
+},
+{
+"text": "Nur trägt Michael immer noch eine Hose aus einem Kartoffelsack.",
+"start": 51.86,
+"end": 54.758,
+"words": [
+{
+"w": "Nur",
+"start": 51.86,
+"end": 52.093
+},
+{
+"w": "trägt",
+"start": 52.093,
+"end": 52.34
+},
+{
+"w": "Michael",
+"start": 52.34,
+"end": 52.631
+},
+{
+"w": "immer",
+"start": 52.631,
+"end": 52.903
+},
+{
+"w": "noch",
+"start": 52.903,
+"end": 53.095
+},
+{
+"w": "eine",
+"start": 53.095,
+"end": 53.367
+},
+{
+"w": "Hose",
+"start": 53.367,
+"end": 53.676
+},
+{
+"w": "aus",
+"start": 53.676,
+"end": 53.831
+},
+{
+"w": "einem",
+"start": 53.831,
+"end": 54.084
+},
+{
+"w": "Kartoffelsack.",
+"start": 54.084,
+"end": 54.758
+}
+]
+},
+{
+"text": "Und Steffi wartet seit fünf Tagen auf eine Antwort.",
+"start": 54.846000000000004,
+"end": 57.424,
+"words": [
+{
+"w": "Und",
+"start": 54.846000000000004,
+"end": 55.042
+},
+{
+"w": "Steffi",
+"start": 55.042,
+"end": 55.411
+},
+{
+"w": "wartet",
+"start": 55.411,
+"end": 55.743
+},
+{
+"w": "seit",
+"start": 55.743,
+"end": 55.946
+},
+{
+"w": "fünf",
+"start": 55.946,
+"end": 56.187
+},
+{
+"w": "Tagen",
+"start": 56.187,
+"end": 56.556
+},
+{
+"w": "auf",
+"start": 56.556,
+"end": 56.704
+},
+{
+"w": "eine",
+"start": 56.704,
+"end": 56.98
+},
+{
+"w": "Antwort.",
+"start": 56.98,
+"end": 57.424
+}
+]
+},
+{
+"text": "Soll Michael in die Mall gehen?",
+"start": 57.479,
+"end": 58.884,
+"words": [
+{
+"w": "Soll",
+"start": 57.479,
+"end": 57.73
+},
+{
+"w": "Michael",
+"start": 57.73,
+"end": 58.016
+},
+{
+"w": "in",
+"start": 58.016,
+"end": 58.160000000000004
+},
+{
+"w": "die",
+"start": 58.160000000000004,
+"end": 58.303
+},
+{
+"w": "Mall",
+"start": 58.303,
+"end": 58.539
+},
+{
+"w": "gehen?",
+"start": 58.539,
+"end": 58.884
+}
+]
+},
+{
+"text": "Oder soll er Steffi endlich schreiben?",
+"start": 58.94,
+"end": 60.486,
+"words": [
+{
+"w": "Oder",
+"start": 58.94,
+"end": 59.227
+},
+{
+"w": "soll",
+"start": 59.227,
+"end": 59.379
+},
+{
+"w": "er",
+"start": 59.379,
+"end": 59.512
+},
+{
+"w": "Steffi",
+"start": 59.512,
+"end": 59.833
+},
+{
+"w": "endlich",
+"start": 59.833,
+"end": 60.117
+},
+{
+"w": "schreiben?",
+"start": 60.117,
+"end": 60.486
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 60.506,
+"end": 61.790000000000006,
+"words": [
+{
+"w": "Kommentiert",
+"start": 60.506,
+"end": 61.205
+},
+{
+"w": "ein",
+"start": 61.205,
+"end": 61.448
+},
+{
+"w": "Wort.",
+"start": 61.448,
+"end": 61.790000000000006
+}
+]
+}
+],
+"duration": 62.041
+}
