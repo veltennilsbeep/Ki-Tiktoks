@@ -1,0 +1,1240 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 1.046,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.279
+},
+{
+"w": "ist",
+"start": 0.279,
+"end": 0.613
+},
+{
+"w": "Michael.",
+"start": 0.613,
+"end": 1.046
+}
+]
+},
+{
+"text": "Michael zieht seine Weste aus.",
+"start": 1.102,
+"end": 2.698,
+"words": [
+{
+"w": "Michael",
+"start": 1.102,
+"end": 1.518
+},
+{
+"w": "zieht",
+"start": 1.518,
+"end": 1.729
+},
+{
+"w": "seine",
+"start": 1.729,
+"end": 2.039
+},
+{
+"w": "Weste",
+"start": 2.039,
+"end": 2.387
+},
+{
+"w": "aus.",
+"start": 2.387,
+"end": 2.698
+}
+]
+},
+{
+"text": "Ein Eichhörnchen hält ihn für einen Baum.",
+"start": 2.728,
+"end": 4.652,
+"words": [
+{
+"w": "Ein",
+"start": 2.728,
+"end": 2.935
+},
+{
+"w": "Eichhörnchen",
+"start": 2.935,
+"end": 3.557
+},
+{
+"w": "hält",
+"start": 3.557,
+"end": 3.764
+},
+{
+"w": "ihn",
+"start": 3.764,
+"end": 3.916
+},
+{
+"w": "für",
+"start": 3.916,
+"end": 4.068
+},
+{
+"w": "einen",
+"start": 4.068,
+"end": 4.371
+},
+{
+"w": "Baum.",
+"start": 4.371,
+"end": 4.652
+}
+]
+},
+{
+"text": "Und das war Michael vor vier Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 4.707,
+"end": 8.748,
+"words": [
+{
+"w": "Und",
+"start": 4.707,
+"end": 4.925
+},
+{
+"w": "das",
+"start": 4.925,
+"end": 5.113
+},
+{
+"w": "war",
+"start": 5.113,
+"end": 5.339
+},
+{
+"w": "Michael",
+"start": 5.339,
+"end": 5.661
+},
+{
+"w": "vor",
+"start": 5.661,
+"end": 5.887
+},
+{
+"w": "vier",
+"start": 5.887,
+"end": 6.076
+},
+{
+"w": "Tagen,",
+"start": 6.076,
+"end": 6.565
+},
+{
+"w": "als",
+"start": 6.565,
+"end": 6.716
+},
+{
+"w": "nach",
+"start": 6.716,
+"end": 6.93
+},
+{
+"w": "fünf",
+"start": 6.93,
+"end": 7.149
+},
+{
+"w": "Jahren",
+"start": 7.149,
+"end": 7.527
+},
+{
+"w": "sein",
+"start": 7.527,
+"end": 7.697
+},
+{
+"w": "Handy",
+"start": 7.697,
+"end": 8.038
+},
+{
+"w": "geklingelt",
+"start": 8.038,
+"end": 8.567
+},
+{
+"w": "hat.",
+"start": 8.567,
+"end": 8.748
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 8.81,
+"end": 9.952,
+"words": [
+{
+"w": "Ein",
+"start": 8.81,
+"end": 9.032
+},
+{
+"w": "Match",
+"start": 9.032,
+"end": 9.327
+},
+{
+"w": "mit",
+"start": 9.327,
+"end": 9.512
+},
+{
+"w": "Steffi.",
+"start": 9.512,
+"end": 9.952
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 9.982,
+"end": 10.648,
+"words": [
+{
+"w": "Das",
+"start": 9.982,
+"end": 10.278
+},
+{
+"w": "Problem:",
+"start": 10.278,
+"end": 10.648
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in zehn Tagen.",
+"start": 10.8,
+"end": 14.994,
+"words": [
+{
+"w": "Michael",
+"start": 10.8,
+"end": 11.194
+},
+{
+"w": "hat",
+"start": 11.194,
+"end": 11.341
+},
+{
+"w": "seit",
+"start": 11.341,
+"end": 11.562
+},
+{
+"w": "fünf",
+"start": 11.562,
+"end": 11.801
+},
+{
+"w": "Jahren",
+"start": 11.801,
+"end": 12.169
+},
+{
+"w": "keinen",
+"start": 12.169,
+"end": 12.536
+},
+{
+"w": "Menschen",
+"start": 12.536,
+"end": 12.885
+},
+{
+"w": "gesehen,",
+"start": 12.885,
+"end": 13.359
+},
+{
+"w": "und",
+"start": 13.359,
+"end": 13.524
+},
+{
+"w": "das",
+"start": 13.524,
+"end": 13.689
+},
+{
+"w": "Date",
+"start": 13.689,
+"end": 14.02
+},
+{
+"w": "ist",
+"start": 14.02,
+"end": 14.222
+},
+{
+"w": "in",
+"start": 14.222,
+"end": 14.387
+},
+{
+"w": "zehn",
+"start": 14.387,
+"end": 14.627
+},
+{
+"w": "Tagen.",
+"start": 14.627,
+"end": 14.994
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 15.074,
+"end": 16.986,
+"words": [
+{
+"w": "Und",
+"start": 15.074,
+"end": 15.248
+},
+{
+"w": "jetzt",
+"start": 15.248,
+"end": 15.539
+},
+{
+"w": "das,",
+"start": 15.539,
+"end": 15.83
+},
+{
+"w": "was",
+"start": 15.83,
+"end": 16.011
+},
+{
+"w": "knapp",
+"start": 16.011,
+"end": 16.265
+},
+{
+"w": "verloren",
+"start": 16.265,
+"end": 16.769
+},
+{
+"w": "hat:",
+"start": 16.769,
+"end": 16.986
+}
+]
+},
+{
+"text": "Körperhaare.",
+"start": 17.115,
+"end": 17.866,
+"words": [
+{
+"w": "Körperhaare.",
+"start": 17.115,
+"end": 17.866
+}
+]
+},
+{
+"text": "Michael ist behaarter als Günther.",
+"start": 17.921,
+"end": 19.66,
+"words": [
+{
+"w": "Michael",
+"start": 17.921,
+"end": 18.374
+},
+{
+"w": "ist",
+"start": 18.374,
+"end": 18.562
+},
+{
+"w": "behaarter",
+"start": 18.562,
+"end": 19.074
+},
+{
+"w": "als",
+"start": 19.074,
+"end": 19.244
+},
+{
+"w": "Günther.",
+"start": 19.244,
+"end": 19.66
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 19.744,
+"end": 20.392,
+"words": [
+{
+"w": "Erster",
+"start": 19.744,
+"end": 20.173
+},
+{
+"w": "Plan:",
+"start": 20.173,
+"end": 20.392
+}
+]
+},
+{
+"text": "Waxing mit Baumharz.",
+"start": 20.498,
+"end": 21.871,
+"words": [
+{
+"w": "Waxing",
+"start": 20.498,
+"end": 21.043
+},
+{
+"w": "mit",
+"start": 21.043,
+"end": 21.231
+},
+{
+"w": "Baumharz.",
+"start": 21.231,
+"end": 21.871
+}
+]
+},
+{
+"text": "Michael reißt ab.",
+"start": 21.927,
+"end": 22.823,
+"words": [
+{
+"w": "Michael",
+"start": 21.927,
+"end": 22.34
+},
+{
+"w": "reißt",
+"start": 22.34,
+"end": 22.6
+},
+{
+"w": "ab.",
+"start": 22.6,
+"end": 22.823
+}
+]
+},
+{
+"text": "Die Haare bleiben dran.",
+"start": 22.914,
+"end": 23.924,
+"words": [
+{
+"w": "Die",
+"start": 22.914,
+"end": 23.063
+},
+{
+"w": "Haare",
+"start": 23.063,
+"end": 23.38
+},
+{
+"w": "bleiben",
+"start": 23.38,
+"end": 23.678
+},
+{
+"w": "dran.",
+"start": 23.678,
+"end": 23.924
+}
+]
+},
+{
+"text": "Das Harz auch.",
+"start": 23.979,
+"end": 24.896,
+"words": [
+{
+"w": "Das",
+"start": 23.979,
+"end": 24.258
+},
+{
+"w": "Harz",
+"start": 24.258,
+"end": 24.577
+},
+{
+"w": "auch.",
+"start": 24.577,
+"end": 24.896
+}
+]
+},
+{
+"text": "Dann setzt sich Günther auf seinen Rücken.",
+"start": 24.952,
+"end": 26.692,
+"words": [
+{
+"w": "Dann",
+"start": 24.952,
+"end": 25.147
+},
+{
+"w": "setzt",
+"start": 25.147,
+"end": 25.364
+},
+{
+"w": "sich",
+"start": 25.364,
+"end": 25.543
+},
+{
+"w": "Günther",
+"start": 25.543,
+"end": 25.884
+},
+{
+"w": "auf",
+"start": 25.884,
+"end": 26.026
+},
+{
+"w": "seinen",
+"start": 26.026,
+"end": 26.348
+},
+{
+"w": "Rücken.",
+"start": 26.348,
+"end": 26.692
+}
+]
+},
+{
+"text": "Jetzt klebt Günther fest.",
+"start": 26.747,
+"end": 28.128,
+"words": [
+{
+"w": "Jetzt",
+"start": 26.747,
+"end": 27.062
+},
+{
+"w": "klebt",
+"start": 27.062,
+"end": 27.348
+},
+{
+"w": "Günther",
+"start": 27.348,
+"end": 27.865
+},
+{
+"w": "fest.",
+"start": 27.865,
+"end": 28.128
+}
+]
+},
+{
+"text": "In der alten Büro-Kiste findet er einen Rasierer mit Batterien von zweitausendeinundzwanzig.",
+"start": 28.183,
+"end": 32.772,
+"words": [
+{
+"w": "In",
+"start": 28.183,
+"end": 28.319
+},
+{
+"w": "der",
+"start": 28.319,
+"end": 28.457
+},
+{
+"w": "alten",
+"start": 28.457,
+"end": 28.75
+},
+{
+"w": "Büro-Kiste",
+"start": 28.75,
+"end": 29.467
+},
+{
+"w": "findet",
+"start": 29.467,
+"end": 29.76
+},
+{
+"w": "er",
+"start": 29.76,
+"end": 29.898
+},
+{
+"w": "einen",
+"start": 29.898,
+"end": 30.173
+},
+{
+"w": "Rasierer",
+"start": 30.173,
+"end": 30.678
+},
+{
+"w": "mit",
+"start": 30.678,
+"end": 30.815
+},
+{
+"w": "Batterien",
+"start": 30.815,
+"end": 31.302
+},
+{
+"w": "von",
+"start": 31.302,
+"end": 31.495
+},
+{
+"w": "zweitausendeinundzwanzig.",
+"start": 31.495,
+"end": 32.772
+}
+]
+},
+{
+"text": "Er brummt noch.",
+"start": 32.89,
+"end": 33.616,
+"words": [
+{
+"w": "Er",
+"start": 32.89,
+"end": 33.078
+},
+{
+"w": "brummt",
+"start": 33.078,
+"end": 33.402
+},
+{
+"w": "noch.",
+"start": 33.402,
+"end": 33.616
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 33.679,
+"end": 34.849,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.679,
+"end": 34.265
+},
+{
+"w": "Nummer",
+"start": 34.265,
+"end": 34.58
+},
+{
+"w": "eins:",
+"start": 34.58,
+"end": 34.849
+}
+]
+},
+{
+"text": "die Arme.",
+"start": 34.983,
+"end": 35.567,
+"words": [
+{
+"w": "die",
+"start": 34.983,
+"end": 35.187
+},
+{
+"w": "Arme.",
+"start": 35.187,
+"end": 35.567
+}
+]
+},
+{
+"text": "Unter dem Fell findet Michael seine alte Armbanduhr.",
+"start": 35.643,
+"end": 38.295,
+"words": [
+{
+"w": "Unter",
+"start": 35.643,
+"end": 35.935
+},
+{
+"w": "dem",
+"start": 35.935,
+"end": 36.098
+},
+{
+"w": "Fell",
+"start": 36.098,
+"end": 36.371
+},
+{
+"w": "findet",
+"start": 36.371,
+"end": 36.696
+},
+{
+"w": "Michael",
+"start": 36.696,
+"end": 37.058
+},
+{
+"w": "seine",
+"start": 37.058,
+"end": 37.383
+},
+{
+"w": "alte",
+"start": 37.383,
+"end": 37.708
+},
+{
+"w": "Armbanduhr.",
+"start": 37.708,
+"end": 38.295
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 38.351,
+"end": 39.56,
+"words": [
+{
+"w": "Verbesserung",
+"start": 38.351,
+"end": 38.938
+},
+{
+"w": "Nummer",
+"start": 38.938,
+"end": 39.259
+},
+{
+"w": "zwei:",
+"start": 39.259,
+"end": 39.56
+}
+]
+},
+{
+"text": "Brust und Bauch.",
+"start": 39.616,
+"end": 40.643,
+"words": [
+{
+"w": "Brust",
+"start": 39.616,
+"end": 39.98
+},
+{
+"w": "und",
+"start": 39.98,
+"end": 40.262
+},
+{
+"w": "Bauch.",
+"start": 40.262,
+"end": 40.643
+}
+]
+},
+{
+"text": "Die Haare reichen für ein ganzes Kissen.",
+"start": 40.698,
+"end": 42.596,
+"words": [
+{
+"w": "Die",
+"start": 40.698,
+"end": 40.847
+},
+{
+"w": "Haare",
+"start": 40.847,
+"end": 41.205
+},
+{
+"w": "reichen",
+"start": 41.205,
+"end": 41.544
+},
+{
+"w": "für",
+"start": 41.544,
+"end": 41.686
+},
+{
+"w": "ein",
+"start": 41.686,
+"end": 41.846
+},
+{
+"w": "ganzes",
+"start": 41.846,
+"end": 42.241
+},
+{
+"w": "Kissen.",
+"start": 42.241,
+"end": 42.596
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 42.651,
+"end": 43.767,
+"words": [
+{
+"w": "Verbesserung",
+"start": 42.651,
+"end": 43.232
+},
+{
+"w": "Nummer",
+"start": 43.232,
+"end": 43.502
+},
+{
+"w": "drei:",
+"start": 43.502,
+"end": 43.767
+}
+]
+},
+{
+"text": "der Rücken.",
+"start": 43.86,
+"end": 44.436,
+"words": [
+{
+"w": "der",
+"start": 43.86,
+"end": 44.027
+},
+{
+"w": "Rücken.",
+"start": 44.027,
+"end": 44.436
+}
+]
+},
+{
+"text": "Da hilft die Ziege.",
+"start": 44.492,
+"end": 45.536,
+"words": [
+{
+"w": "Da",
+"start": 44.492,
+"end": 44.711
+},
+{
+"w": "hilft",
+"start": 44.711,
+"end": 44.945
+},
+{
+"w": "die",
+"start": 44.945,
+"end": 45.142
+},
+{
+"w": "Ziege.",
+"start": 45.142,
+"end": 45.536
+}
+]
+},
+{
+"text": "Sie hält die Haare für Heu.",
+"start": 45.655,
+"end": 46.926,
+"words": [
+{
+"w": "Sie",
+"start": 45.655,
+"end": 45.841
+},
+{
+"w": "hält",
+"start": 45.841,
+"end": 46.022
+},
+{
+"w": "die",
+"start": 46.022,
+"end": 46.167
+},
+{
+"w": "Haare",
+"start": 46.167,
+"end": 46.528
+},
+{
+"w": "für",
+"start": 46.528,
+"end": 46.691
+},
+{
+"w": "Heu.",
+"start": 46.691,
+"end": 46.926
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 47.055,
+"end": 47.575,
+"words": [
+{
+"w": "Vorher:",
+"start": 47.055,
+"end": 47.575
+}
+]
+},
+{
+"text": "Michael sah aus wie ein Bär.",
+"start": 47.631,
+"end": 49.184,
+"words": [
+{
+"w": "Michael",
+"start": 47.631,
+"end": 48.079
+},
+{
+"w": "sah",
+"start": 48.079,
+"end": 48.264
+},
+{
+"w": "aus",
+"start": 48.264,
+"end": 48.504
+},
+{
+"w": "wie",
+"start": 48.504,
+"end": 48.671
+},
+{
+"w": "ein",
+"start": 48.671,
+"end": 48.893
+},
+{
+"w": "Bär.",
+"start": 48.893,
+"end": 49.184
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 49.239,
+"end": 49.735,
+"words": [
+{
+"w": "Jetzt:",
+"start": 49.239,
+"end": 49.735
+}
+]
+},
+{
+"text": "wie ein Mensch.",
+"start": 49.791,
+"end": 50.464,
+"words": [
+{
+"w": "wie",
+"start": 49.791,
+"end": 49.977
+},
+{
+"w": "ein",
+"start": 49.977,
+"end": 50.163
+},
+{
+"w": "Mensch.",
+"start": 50.163,
+"end": 50.464
+}
+]
+},
+{
+"text": "Das Eichhörnchen zieht beleidigt aus.",
+"start": 50.52,
+"end": 52.502,
+"words": [
+{
+"w": "Das",
+"start": 50.52,
+"end": 50.728
+},
+{
+"w": "Eichhörnchen",
+"start": 50.728,
+"end": 51.354
+},
+{
+"w": "zieht",
+"start": 51.354,
+"end": 51.576
+},
+{
+"w": "beleidigt",
+"start": 51.576,
+"end": 52.165
+},
+{
+"w": "aus.",
+"start": 52.165,
+"end": 52.502
+}
+]
+},
+{
+"text": "Nur hat Michael immer noch kein Geld.",
+"start": 52.557,
+"end": 54.256,
+"words": [
+{
+"w": "Nur",
+"start": 52.557,
+"end": 52.724
+},
+{
+"w": "hat",
+"start": 52.724,
+"end": 52.892
+},
+{
+"w": "Michael",
+"start": 52.892,
+"end": 53.322
+},
+{
+"w": "immer",
+"start": 53.322,
+"end": 53.603
+},
+{
+"w": "noch",
+"start": 53.603,
+"end": 53.772
+},
+{
+"w": "kein",
+"start": 53.772,
+"end": 53.977
+},
+{
+"w": "Geld.",
+"start": 53.977,
+"end": 54.256
+}
+]
+},
+{
+"text": "Und seine Haare sehen aus wie bei einem Höhlenmenschen.",
+"start": 54.312,
+"end": 56.708,
+"words": [
+{
+"w": "Und",
+"start": 54.312,
+"end": 54.473
+},
+{
+"w": "seine",
+"start": 54.473,
+"end": 54.752
+},
+{
+"w": "Haare",
+"start": 54.752,
+"end": 55.05
+},
+{
+"w": "sehen",
+"start": 55.05,
+"end": 55.348
+},
+{
+"w": "aus",
+"start": 55.348,
+"end": 55.534
+},
+{
+"w": "wie",
+"start": 55.534,
+"end": 55.665
+},
+{
+"w": "bei",
+"start": 55.665,
+"end": 55.795
+},
+{
+"w": "einem",
+"start": 55.795,
+"end": 56.056
+},
+{
+"w": "Höhlenmenschen.",
+"start": 56.056,
+"end": 56.708
+}
+]
+},
+{
+"text": "Soll Michael zuerst Geld verdienen?",
+"start": 56.764,
+"end": 58.496,
+"words": [
+{
+"w": "Soll",
+"start": 56.764,
+"end": 56.979
+},
+{
+"w": "Michael",
+"start": 56.979,
+"end": 57.381
+},
+{
+"w": "zuerst",
+"start": 57.381,
+"end": 57.693
+},
+{
+"w": "Geld",
+"start": 57.693,
+"end": 57.931
+},
+{
+"w": "verdienen?",
+"start": 57.931,
+"end": 58.496
+}
+]
+},
+{
+"text": "Oder soll er endlich zum Friseur?",
+"start": 58.51,
+"end": 60.016,
+"words": [
+{
+"w": "Oder",
+"start": 58.51,
+"end": 58.787
+},
+{
+"w": "soll",
+"start": 58.787,
+"end": 58.965
+},
+{
+"w": "er",
+"start": 58.965,
+"end": 59.124
+},
+{
+"w": "endlich",
+"start": 59.124,
+"end": 59.423
+},
+{
+"w": "zum",
+"start": 59.423,
+"end": 59.602
+},
+{
+"w": "Friseur?",
+"start": 59.602,
+"end": 60.016
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 60.03,
+"end": 61.171,
+"words": [
+{
+"w": "Kommentiert",
+"start": 60.03,
+"end": 60.653
+},
+{
+"w": "ein",
+"start": 60.653,
+"end": 60.882
+},
+{
+"w": "Wort.",
+"start": 60.882,
+"end": 61.171
+}
+]
+}
+],
+"duration": 61.42
+}

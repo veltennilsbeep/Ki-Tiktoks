@@ -91,5 +91,28 @@
   "musikabstand_db": 12.1,
   "metricool_id": 495037769,
   "video": "videos/2026-12-31-14tage-michael-teil3.mp4"
+ },
+ {
+  "n": 4,
+  "titel": "Tag 4 – KÖRPERHAARE: Eichhörnchen hält Michael für einen Baum, Baumharz-Waxing (Haare + Harz bleiben, Günther klebt am Rücken), Rasierer aus der Büro-Kiste (Batterien 2021), Arme (alte Armbanduhr), Brust/Bauch (Haare reichen für ein Kissen), Rücken (Ziege hält die Haare für Heu)",
+  "abstimmung": "Abstimmung 2 WASCHEN/KÖRPERHAARE – Verlierer-Folge (Vorlauf → Option B KÖRPERHAARE laut Staffelplan)",
+  "abstimmung_ende": [
+   "GELD",
+   "FRISEUR"
+  ],
+  "slot": "2027-01-01 10:00",
+  "status": "skript",
+  "dauer_s": 61.4,
+  "michael_stand_nach": {
+   "bart": "gepflegt (wie nach F1)",
+   "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
+   "stink": "weg (wie nach F3)",
+   "kleidung": "Fellweste cremeweiß (wie nach F3), Sackhose",
+   "haare": "lang/wild, aber sauber (wie nach F3)",
+   "koerperhaare": "weg (Arme, Brust, Bauch, Rücken rasiert)",
+   "naegel": "lang wie F0",
+   "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false }) in src/figuren.js"
+  },
+  "hinweis": "Lauf A 31.12.: Stimme Richard 1 Take (77,8 s roh → 61,4 s geschnitten, 192 Wörter). Szenen folgen (src/video_f4.js)."
  }
 ]
