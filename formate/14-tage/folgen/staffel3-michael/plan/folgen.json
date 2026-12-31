@@ -125,7 +125,7 @@
    "HANDY"
   ],
   "slot": "2027-01-01 18:00",
-  "status": "render",
+  "status": "eingeplant",
   "dauer_s": 62.0,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
@@ -137,7 +137,9 @@
    "geld": "60 € im Lederbeutel",
    "code": "wie nach F4"
   },
-  "hinweis": "Lauf B 31.12.: Stimme Richard 1 Take (80,3 s roh → 64,4 s geschnitten → Satz „Michael hat seit fünf Jahren keinen Euro.“ an der Satzgrenze herausgeschnitten → 62,0 s, 191 Wörter). Szenen src/video_f5.js + Wochenmarkt src/markt.js + Dorfleute src/dorfleute.js, 3 Prüfrunden (Stills, 2× Kontaktblatt 1 Bild/s), Mix 11,9 dB. HQ-Render 2x, 1 Worker seit 31.12. (1861 Bilder, ~13 s/Bild).",
-  "musikabstand_db": 11.9
+  "hinweis": "Lauf B 31.12.: Stimme Richard 1 Take (80,3 s roh → 64,4 s geschnitten → Satz „Michael hat seit fünf Jahren keinen Euro.“ an der Satzgrenze herausgeschnitten → 62,0 s, 191 Wörter). Szenen src/video_f5.js + Wochenmarkt src/markt.js + Dorfleute src/dorfleute.js, 3 Prüfrunden (Stills, 2× Kontaktblatt 1 Bild/s), Mix 11,9 dB. HQ-Render 2x, 1 Worker seit 31.12. (1861 Bilder, ~13 s/Bild). Hook mit Herzen über Michael nachträglich (Nils 31.12. mittags, nur Bilder 0–92 neu). Export crf 14 (88,8 MB), −14,0 LUFS, −1,0 dBTP, Musik 14,5 dB unter Stimme+SFX (musikpegel.py), 0 Schwarzbilder/Ausreißer. Eingeplant 01.01. 18:00 TikTok + YouTube (Metricool 496242772).",
+  "musikabstand_db": 14.5,
+  "metricool_id": 496242772,
+  "video": "videos/2027-01-01-14tage-michael-teil5.mp4"
  }
 ]

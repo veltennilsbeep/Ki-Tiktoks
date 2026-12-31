@@ -112,6 +112,9 @@ function emoRise(x, p, t, e = '🕸️', px = 60, n = 1, spread = 0) { if (!p) r
 function emoRain(x, t, t0, e = '🥚', n = 18) { if (t < t0) return; x.save(); x.font = `${70 * s}px "Noto Color Emoji"`; x.textAlign = 'center'; for (let i = 0; i < n; i++) { const st0 = t0 + (i % 6) * 0.12 + Math.floor(i / 6) * 0.05; const f = (t - st0) / 1.3; if (f < 0) continue; const X = ((i * 397) % 1000) / 1000 * W, Y = -80 * s + f * (H + 160 * s) * (0.7 + ((i * 7) % 5) * 0.08);
     x.save(); x.translate(X, Y); x.rotate(f * 3 + i); x.fillText(e, 0, 0); x.restore(); } x.restore(); }
 function shout(x, p, t, t0) { if (!p || t < t0) return; x.save(); x.strokeStyle = '#ffffff'; x.lineCap = 'round'; for (let i = 0; i < 9; i++) { const a = -Math.PI / 2 + (i - 4) * 0.32; const f = ((t - t0) * 3 + i * 0.13) % 1; const r0 = (90 + f * 160) * s, r1 = r0 + 50 * s; x.globalAlpha = 1 - f; x.lineWidth = 9 * s; x.beginPath(); x.moveTo(p[0] + Math.cos(a) * r0, p[1] + Math.sin(a) * r0); x.lineTo(p[0] + Math.cos(a) * r1, p[1] + Math.sin(a) * r1); x.stroke(); } x.restore(); }
+// Herzen über dem Kopf (er denkt an Steffi) – Hook-Widerspruch (Nils 31.12. mittags)
+function herzen(x, p, t, n = 6) { if (!p) return; x.save(); for (let i = 0; i < n; i++) { const f = (t * 0.55 + i / n) % 1; const X = p[0] + (i % 2 ? 1 : -1) * (120 + (i % 3) * 35) * s + Math.sin(i * 2.3 + t * 2) * 18 * s, Y = p[1] + 60 * s - f * 170 * s; const sz = (44 + (i % 3) * 14) * s * (0.7 + 0.3 * Math.sin(f * Math.PI));
+    x.globalAlpha = Math.min(1, Math.sin(f * Math.PI) * 1.4); x.fillStyle = ['#ff4d6d', '#ff8ac8', '#ff2d55'][i % 3]; x.strokeStyle = 'rgba(40,10,20,0.55)'; x.lineWidth = 3 * s; x.beginPath(); x.moveTo(X, Y + sz * 0.35); x.bezierCurveTo(X - sz, Y - sz * 0.35, X - sz * 0.45, Y - sz, X, Y - sz * 0.45); x.bezierCurveTo(X + sz * 0.45, Y - sz, X + sz, Y - sz * 0.35, X, Y + sz * 0.35); x.fill(); x.stroke(); } x.restore(); }
 // Geld-Zähler oben rechts (Verkäufe ab Satz 20)
 const GELD = [[0, 0], [Ws(20, 'honig') + 0.1, 24], [Ws(24, 'lieben') - 0.2, 39], [Ws(27, 'korb') - 0.1, 55], [Ws(29, 'euro') - 0.2, 60]];
 const geldAt = t => { let v = 0, t0 = -9; for (const [tt, g] of GELD) if (t >= tt) { v = g; t0 = tt; } return [v, t0]; };
@@ -144,11 +147,11 @@ function handsPhone(d) { const U = d.userData; U.arms.forEach((a, i) => { a.rota
 const SH = [];
 // 0 Das ist Michael. – Markt, Michael schlendert zum Bäckerstand
 SH[0] = [(k, t) => { hideAll(); markt(); hintergrund(t); const d = place(mi, [BK.x - 0.6 + k * 0.3, 0, BK.z + 0.9 - k * 0.3], BK_RY + Math.PI * 0.85, { walk: t * 7, amp: 0.4 }, 'smug', t);
-  return { c: frontCam(d, k, { y: 1.15, d0: 3.6, d1: 3.2, sx: 0.4, fov: 44, ang: -0.2 }), mode: MT, draw: x => bigLabel(x, '🧔 MICHAEL', [540, 330], since(t, 0.15, 0.25)) }; }];
+  return { c: frontCam(d, k, { y: 1.15, d0: 3.6, d1: 3.2, sx: 0.4, fov: 44, ang: -0.2 }), mode: MT, draw: x => { herzen(x, proj(head(d, 0.28)), t); bigLabel(x, '🧔 MICHAEL', [540, 330], since(t, 0.15, 0.25)); } }; }];
 // 1 Michael will beim Bäcker ein Brötchen kaufen. – am Stand, zeigt auf die Brötchen
 SH[1] = [(k, t) => { hideAll(); markt(); hintergrund(t, [ba]); const d = place(mi, [BK.x, 0, BK.z], BK_RY, {}, 'grin', t); const hp = handVor(d, 1, 0.1); const b = SW(STB, 0, 0, -0.75); place(ba, [b.x, 0, b.z], 0.18, {}, 'neutral', t); ba.userData.laecheln?.();
   const bp = SW(STB, -0.2, TOP + 0.12, 0.1); return { c: (() => { const c0 = SW(STB, 0.55, 1.85, -2.5), c1 = SW(STB, 0.5, 1.82, -2.3), tg = SW(STB, 0.1, 1.45, 0.9); return cam(c0.toArray(), c1.toArray(), tg.toArray(), tg.toArray(), k, 44, 4); })(), mode: MT,
-    draw: x => { bigLabel(x, '🥖 BRÖTCHEN', [540, 330], since(t, Ws(1, 'brötchen') - 0.3, 0.2), '#ffd43b'); HUD.arrowLabel(x, s, 'BÄCKER 🧑‍🍳', proj(head(ba, 0.2)), [780, 560], since(t, Ws(1, 'bäcker') - 0.2, 0.25)); } }; }];
+    draw: x => { herzen(x, proj(head(d, 0.28)), t, 4); bigLabel(x, '🥖 BRÖTCHEN', [540, 330], since(t, Ws(1, 'brötchen') - 0.3, 0.2), '#ffd43b'); HUD.arrowLabel(x, s, 'BÄCKER 🧑‍🍳', proj(head(ba, 0.2)), [780, 560], since(t, Ws(1, 'bäcker') - 0.2, 0.25)); } }; }];
 // 2 Er bezahlt mit einer Kartoffel. – Kartoffel auf die Theke, Bäcker schockiert
 SH[2] = [(k, t) => { hideAll(); markt(); hintergrund(t, [ba]); const d = place(mi, [BK.x, 0, BK.z], BK_RY, {}, 'smug', t); const u = since(t, Ws(2, 'kartoffel') - 0.5, 0.4); const hp = handVor(d, 1, 0.05); kart.visible = true; kart.position.copy(hp.clone().lerp(SW(STB, 0.1, TOP + 0.06, 0.3), ease(u)));
   const b = SW(STB, 0, 0, -0.75); place(ba, [b.x, 0, b.z], 0.18, {}, u > 0.6 ? 'shock' : 'neutral', t); ba.userData.setMouthOpen(u > 0.6 ? 0.7 : 0); ba.userData.head.rotation.set(u > 0.6 ? 0.25 : 0, 0, 0);
