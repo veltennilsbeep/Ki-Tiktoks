@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mix für Tier-Doku Rettungs-Reihe #12 (Ratten): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
+"""Mix für Tier-Doku Rettungs-Reihe #13 (Leopardgecko): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
 usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
 Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
 Keine ElevenLabs-SFX: Trommelwirbel/Loot-Ticken/Loot-Knall/Klingel synthetisch, Loot-Riser/-Jingle/-Glitzer/-Erscheinen = Mixkit 869/952/867/2350 (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
@@ -15,7 +15,7 @@ def N(t):
     for (a0, b0), (a1, b1) in zip(K, K[1:]):
         if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
 DUR = round(W2[-1][2] + 0.27, 3)
-# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Wellensittich“
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Leopardgecko“
 BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
 io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
 ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
@@ -46,15 +46,15 @@ ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]  
 # Bauten (Roh-Zeit), genau wie in rettung_timeline.js (stateAt)
 TW = lambda i: W1[i][1]
 M = lambda a, b: a + 0.6 * (b - a)                                                                          # Pop, wenn das Teil fast steht
-raw = [M(TW(60) - 0.05, TW(61) + 0.1)]                                                                      # Schrank-Boden
-raw += [M(TW(61) + k * 0.08, TW(61) + 0.45 + k * 0.08) for k in (0, 2)] + [M(TW(61) + 0.55, TW(62) + 0.05)]      # Wände, Deckplatte
-raw += [M(TW(62), TW(63) + 0.05)] + [M(TW(63) + k * 0.07, TW(64) + 0.15 + k * 0.07) for k in (0, 2)]             # Wanne, Pfosten
-raw += [M(TW(64) + k * 0.12, TW(64) + 0.55 + k * 0.12) for k in (0, 2)]                                      # Gitter
-raw += [M(TW(66), TW(67) + 0.1), M(TW(67), TW(68) + 0.1), M(TW(68), TW(69) + 0.1), M(TW(68) + 0.2, TW(69) + 0.3), M(TW(69) + 0.15, TW(70)), M(TW(69) + 0.3, TW(70) + 0.1)]   # Etagen, Leitern, Flasche, Napf
-raw += [TW(93) + 0.25]                                                                                       # Metalldach liegt auf
-raw += [M(TW(103), TW(105)), M(TW(105) + 0.1, TW(107) + 0.1), M(TW(110), TW(112)), M(TW(114), TW(115) + 0.1)]  # Hängematten, Buddelkiste, Leckerlis
-raw += [TW(133) + (TW(137) + 0.1 - TW(133)) * (0.15 + 0.2 * k) for k in range(5)]                           # Metallrohr klickt Stück für Stück
-raw += [TW(141) + 0.05, TW(142) + 0.2]                                                                       # Äste fallen
+raw = [M(TW(39) - 0.1, TW(40) + 0.05), M(TW(40), TW(41) + 0.1), M(TW(40) + 0.1, TW(41) + 0.25), M(TW(40) + 0.2, TW(41) + 0.35), M(TW(41), TW(42))]   # Bodenrahmen, Rückwand, Glasseiten, Leiste
+raw += [M(TW(43), TW(44) + 0.1), M(TW(44) - 0.05, TW(44) + 0.35)]                                                        # Schiebetüren
+raw += [M(TW(46), TW(47) + 0.25), M(TW(50) + 0.1, TW(51) + 0.1), M(TW(51) + 0.05, TW(52))]                               # Wärmeplatte, Thermometer, Deckel
+raw += [TW(56) + 0.05]                                                                                                     # Sandsack
+raw += [M(TW(64), TW(66) + 0.2)] + [TW(68) - 0.1 + (TW(70) + 0.3 - TW(68) + 0.1) * (k * 0.7 / 9 + 0.18) for k in (0, 3, 6, 8)]  # Lehm, Steinplatten
+raw += [M(TW(71), TW(72)), M(TW(71) + 0.25, TW(72) + 0.3), M(TW(72) + 0.2, TW(73)), M(TW(73) + 0.15, TW(74))]             # Felsen, Brücke, Vorsprünge
+raw += [M(TW(90), TW(91)), M(TW(91) - 0.05, TW(92) + 0.1), M(TW(92) + 0.05, TW(93)), M(TW(93), TW(94) + 0.2)]              # Höhle: Boden, Wände, Dach, Moos
+raw += [TW(101) + 0.05]                                                                                                    # Dosen-Deckel springt ab
+raw += [M(TW(118), TW(119) + 0.15), M(TW(120), TW(121) + 0.1)]                                                             # Heimchen-Box, Deckel
 raw.sort()
 ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
 # Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button

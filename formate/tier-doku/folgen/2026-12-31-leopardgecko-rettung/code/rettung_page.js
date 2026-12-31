@@ -47,8 +47,9 @@ O.ra = makeRatHQ('a'); scene.add(O.ra); O.rb = makeRatHQ('b'); scene.add(O.rb);
 O.leo = makeLeo(); scene.add(O.leo);
 // alte Haut an Zehen + Rücken (Häutung): helle Fetzen an den Unterschenkeln und auf dem Rücken
 O.leoShed = []; { const sm = new THREE.MeshLambertMaterial({ color: '#f4eee0' }); const u = O.leo.userData;
-  u.legs.forEach(lg => { const { sx, low } = lg.userData; for (let f = -1; f <= 1; f++) { const m = add(low, new THREE.SphereGeometry(1, 8, 6), sm, [sx * 0.002 + f * 0.004, -0.0165, 0.006], [0, 0, 0], [0.0034, 0.0024, 0.0045], { group: 'leo', cast: false }); O.leoShed.push(m); } });
-  for (const [i, x, z] of [[2, 0.008, 0.004], [3, -0.01, -0.002], [4, 0.006, 0.0]]) O.leoShed.push(add(u.segs[i], new THREE.SphereGeometry(1, 10, 6), sm, [x, 0.014, z], [0, 0, 0], [0.009, 0.004, 0.011], { group: 'leo', cast: false })); }
+  u.legs.forEach(lg => { const { sx, low } = lg.userData; for (let f = -1; f <= 1; f++) { const m = add(low, new THREE.SphereGeometry(1, 8, 6), sm, [sx * 0.002 + f * 0.0045, -0.0155, 0.006], [0, 0, 0], [0.0042, 0.0032, 0.0058], { group: 'leo', cast: false }); O.leoShed.push(m); } });
+  for (const [i, x, z, r] of [[1, 0.006, 0.004, 0.011], [2, -0.009, 0.0, 0.012], [3, 0.008, -0.002, 0.012], [4, -0.006, 0.0, 0.011], [6, 0.004, 0.0, 0.008], [7, -0.003, 0.0, 0.007]]) O.leoShed.push(add(u.segs[i], new THREE.SphereGeometry(1, 10, 6), sm, [x, 0.0125, z], [0, 0, 0], [r, r * 0.45, r * 1.2], { group: 'leo', cast: false }));
+  for (const [x, z] of [[0.012, 0.0], [-0.01, 0.012]]) O.leoShed.push(add(u.head, new THREE.SphereGeometry(1, 8, 6), sm, [x, 0.017, z], [0, 0, 0], [0.008, 0.0035, 0.008], { group: 'leo', cast: false })); }
 // Napf mit Heimchen vor dem frierenden Gecko (er frisst nicht)
 O.dish = group(scene, [DISH.x, 0, DISH.z]); add(O.dish, new THREE.CylinderGeometry(0.042, 0.034, 0.026, 18).translate(0, 0.013, 0), mat('#7fb6d6'), [0, 0, 0], [0, 0, 0], 1, { group: 'dish' });
 add(O.dish, new THREE.CylinderGeometry(0.036, 0.036, 0.004, 18), mat('#eef2f4'), [0, 0.021, 0], [0, 0, 0], 1, { group: 'dishF' });
@@ -96,6 +97,14 @@ function buildIntro() {
   // Fußmatte
   const matT = canvasTex(256, 128, (g, w, h) => { g.fillStyle = '#7a5a3a'; g.fillRect(0, 0, w, h); g.strokeStyle = '#5a3e24'; g.lineWidth = 6; g.strokeRect(10, 10, w - 20, h - 20); g.fillStyle = '#4a321c'; g.font = '800 34px Poppins'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('HALLO', w / 2, h / 2 + 2); });
   add(IS, boxB(0.9, 0.012, 0.55), [mat('#6a4a30'), mat('#6a4a30'), mat('#ffffff', { map: matT }), mat('#6a4a30'), mat('#6a4a30'), mat('#6a4a30')], [0, 0.006, -0.35], [0, 0, 0], 1, { group: 'mat', cast: false });
+  // Folge 13: Winter – Schnee auf der Veranda, Schneeflocken (der Gecko saß draußen in der Kälte)
+  const snowT = canvasTex(512, 512, (g, w, h) => { g.clearRect(0, 0, w, h); const r = rng(17); g.fillStyle = '#f4f8fc';
+    for (let i = 0; i < 70; i++) { const x = r() * w, y = r() * h, rr = 18 + r() * 46; g.beginPath(); g.ellipse(x, y, rr * 1.4, rr, r() * 3, 0, 7); g.fill(); } });
+  add(IS, new THREE.PlaneGeometry(6, 3.4).rotateX(-PI / 2), new THREE.MeshLambertMaterial({ map: snowT, transparent: true, alphaTest: 0.5 }), [0, 0.007, 0.9], [0, 0, 0], 1, { cast: false, group: 'snowG', noPass: true });
+  add(IS, boxB(6, 0.02, 1.2), mat('#f2f6fa'), [0, 0.0, 3.2], [0, 0, 0], 1, { cast: false, group: 'snowStep' });
+  for (const [x, z] of [[-1.15, -0.75], [1.2, -0.75]]) add(IS, new THREE.CylinderGeometry(0.2, 0.2, 0.02, 16), mat('#f2f6fa'), [x, 0.425, z], [0, 0, 0], 1, { group: 'snowK', cast: false });
+  add(IS, boxB(1.3, 0.02, 0.4), mat('#f2f6fa'), [0, 0.06, -0.95], [0, 0, 0], 1, { group: 'snowSill', cast: false });
+  IN.flakes = []; { const r = rng(29), fm = new THREE.MeshBasicMaterial({ color: '#ffffff' }); for (let k = 0; k < 170; k++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.006 + r() * 0.005, 6, 4), fm); m.userData = { x: (r() - 0.5) * 2.4, z: -1.0 + r() * 2.6, y0: r() * 2.2, v: 0.25 + r() * 0.2, ph: r() * 6 }; m.userData.noPass = true; IS.add(m); IN.flakes.push(m); } }
   // Karton mit Luftlöchern + Stülpdeckel
   const W = 0.44, D = 0.32, H = 0.26;
   IN.box = group(FX, [0, 0.016, -0.35]); IN.body = group(IN.box);
@@ -113,6 +122,8 @@ function buildIntro() {
   add(IN.lid, boxB(W + 0.02, 0.006, D + 0.02), cb, [0, 0.042, 0], [0, 0, 0], 1, { group: 'lid' });
   for (const s of [-1, 1]) { add(IN.lid, boxB(W + 0.02, 0.048, 0.006), cb2, [0, 0, s * (D / 2 + 0.007)], [0, 0, 0], 1, { group: 'lid' }); add(IN.lid, boxB(0.006, 0.048, D + 0.008), cb2, [s * (W / 2 + 0.007), 0, 0], [0, 0, 0], 1, { group: 'lid' }); }
   add(IN.lid, boxB(0.06, 0.002, D + 0.022), mat('#e6d3a6'), [0, 0.048, 0], [0, 0, 0], 1, { group: 'tape', cast: false });
+  // Schneehaube auf dem Deckel
+  { const sm = mat('#f4f8fc'); add(IN.lid, boxB(W - 0.02, 0.008, D - 0.03), sm, [0, 0.05, 0], [0, 0, 0], 1, { group: 'lidSnow', cast: false }); const r = rng(31); for (let k = 0; k < 9; k++) add(IN.lid, new THREE.SphereGeometry(1, 10, 6, 0, PI * 2, 0, PI / 2), sm, [(r() - 0.5) * (W - 0.1), 0.056, (r() - 0.5) * (D - 0.1)], [0, r() * 3, 0], [0.05 + r() * 0.03, 0.012, 0.04 + r() * 0.02], { group: 'lidSnow', cast: false }); }
   // Lichtspalt zwischen Deckel und Karton
   IN.seamM = new THREE.MeshBasicMaterial({ color: '#ffe08a', transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
   IN.seam = add(IN.box, boxB(W + 0.03, 0.02, D + 0.03), IN.seamM, [0, H - 0.035, 0], [0, 0, 0], 1, { group: 'seam', cast: false, noPass: true });
@@ -310,6 +321,7 @@ function applyIntro(tc) {
     m.position.set(ox + vx * drag / 2.2, 0.27 + oy + vy * drag / 2.2 - 0.55 * u * u, -0.35 + oz + vz * drag / 2.2); const [a1, a2, a3] = m.userData.s; m.rotation.set(a1 * u + k, a2 * u, a3 * u); });
   IN.spark.forEach((m, k) => { const u = tc - burst - 0.2 - k * 0.05; m.visible = u > 0 && tc < C.SW[0]; if (!m.visible) return; const ph = (u * 1.3) % 1, a2 = k * 2.4; m.position.set(Math.cos(a2) * (0.22 + 0.05 * (k % 3)), 0.35 + Math.sin(a2) * 0.18, -0.25); m.scale.setScalar(Math.sin(ph * PI) * 1.2 + 0.001); m.rotation.y = u * 3; });
   IN.dust.forEach((m, k) => { const u = (tc - C.DROP[1]) / 0.5; m.visible = u > 0 && u < 1; if (!m.visible) return; const a2 = m.userData.a; m.position.set(S0.x + Math.cos(a2) * (0.03 + u * 0.06), 0.008 + u * 0.012, S0.z + Math.sin(a2) * (0.025 + u * 0.05)); m.scale.setScalar(0.006 + u * 0.006); m.material.opacity = 0.6 * (1 - u); });
+  IN.flakes.forEach(m => { const d = m.userData, y = ((d.y0 - tc * d.v) % 2.2 + 2.2) % 2.2; m.position.set(d.x + Math.sin(tc * 1.3 + d.ph) * 0.04, y, d.z); });
   // Kulissen-Wechsel (Swoosh nach links)
   const sw = smooth(U(tc, C.SW[0], C.SW[1]));
   { const p0 = RO(0, 0.35); IS.position.set(p0[0] - sw * SHIFT * RIGHT[0], 0, p0[1] - sw * SHIFT * RIGHT[1]); } IS.visible = sw < 0.999;
@@ -661,9 +673,6 @@ function drawOverlay(g, s) {
     const b = easeOutBack(clamp01((u - 0.12) / 0.3)); if (b > 0) { g.save(); g.translate(0, -125); g.scale(b, b); g.fillStyle = '#7ed957'; g.strokeStyle = INK; g.lineWidth = 8; g.beginPath(); g.roundRect(-190, -40, 380, 80, 40); g.fill(); g.stroke();
       g.fillStyle = '#ffffff'; g.font = '800 46px Poppins'; g.lineWidth = 10; g.strokeText('GERETTET!', 0, 3); g.fillText('GERETTET!', 0, 3); g.restore(); }
     g.restore(); for (let i = 0; i < 3; i++) { const sk = easeOutBack(clamp01((u - 0.2 - i * 0.08) / 0.25)); if (sk > 0) star(g, OUT_W / 2 + (i - 1) * 110 - sw * 900, y + 120, 34 * sk, u * 2 + i); } }
-  // Zittern: kleine blaue Kälte-Striche neben dem Kopf
-  if (!intro && !outro && (s.shiver || 0) > 0.3 && s.time < MAIN_T + 4) { const hp = leoHead(s.leo), [hx, hy] = proj(hp), rr = Math.abs(proj([hp[0], hp[1] + 0.03, hp[2]])[1] - hy); if (hx > -100 && hx < OUT_W + 100) { g.save(); g.lineCap = 'round';
-      for (const sd of [-1, 1]) for (let i = 0; i < 3; i++) { const j = Math.sin(s.tf * 40 + i * 2 + sd) * 6, x = hx + sd * (rr * 1.5 + 50 + i * 26) + j, y = hy - rr * 0.6 - 30 + i * 34; g.strokeStyle = INK; g.lineWidth = 16; g.beginPath(); g.moveTo(x, y - 18); g.lineTo(x + sd * 10, y + 18); g.stroke(); g.strokeStyle = '#7fd0ff'; g.lineWidth = 8; g.stroke(); } g.restore(); } }
   // Labels (Tierheim-Teil)
   if (!intro && !outro) s.labels.forEach(L => { const [x, y] = L.screen; g.globalAlpha = L.alpha ?? 1; const sc2 = L.scale ?? 1; outlined(g, L.text, x, y, 64 * sc2, L.color || '#ffc531'); if (L.sub) outlined(g, L.sub, x, y + 64 * sc2, 42 * sc2, L.color || '#ffc531', INK, 700); g.globalAlpha = 1; });
   // Herzen über den beiden (zu zweit) + QUIEK-Blasen

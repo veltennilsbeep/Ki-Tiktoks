@@ -42,7 +42,7 @@ function glassPane(parent, w, h, key, handle = 0) {
   const g = group(parent), edge = mat('#2f333b');
   for (const [px, py, pw, ph] of [[-w / 2 + 0.004, 0, 0.008, h], [w / 2 - 0.004, 0, 0.008, h], [0, h - 0.008, w, 0.008], [0, 0, w, 0.008]]) add(g, boxB(pw, ph, 0.005), edge, [px, py, 0], 0, 1, { group: key + 'E', cast: false });
   if (handle) add(g, new THREE.CylinderGeometry(0.008, 0.008, 0.006, 12).rotateX(PI / 2), edge, [handle * (w / 2 - 0.04), h * 0.5, 0.005], 0, 1, { group: key + 'G', cast: false });
-  const sh = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.26, depthWrite: false, side: THREE.DoubleSide });
+  const sh = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.17, depthWrite: false, side: THREE.DoubleSide });
   for (const [o, ww] of [[-0.3, 0.03], [-0.2, 0.012], [0.24, 0.024]]) add(g, new THREE.PlaneGeometry(ww, h * 0.78).translate(0, h * 0.5, 0), sh, [o * w, 0, 0.003], [0, 0, 0.35], 1, { group: 'shine', cast: false, noPass: true });
   return g;
 }

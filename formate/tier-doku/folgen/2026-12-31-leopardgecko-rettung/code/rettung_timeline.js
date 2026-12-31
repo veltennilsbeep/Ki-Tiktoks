@@ -86,8 +86,8 @@ const FEED = { x: -1.36, z: -2.1 };
 const L_ = [
   K(0, S0.x, 0, S0.z, { rot: 1.0 }),
   // kalt, frisst nicht: zittert vor dem Heimchen-Napf
-  K(T(15), S0.x, 0, S0.z, { tp: true, rot: 1.0, shiver: 1, look: 0.1, sleep: 0.3 }), K(T(22), S0.x, 0, S0.z, { rot: 1.0, shiver: 1, look: -0.25, sleep: 0.45, curl: 0.3 }),
-  K(T(25), S0.x, 0, S0.z, { rot: 1.0, shiver: 1, look: 0.15, sleep: 0.55, curl: 0.4 }), K(T(30) - 0.01, S0.x, 0, S0.z, { rot: 1.0, shiver: 1, look: -0.1, sleep: 0.6, curl: 0.45 }),
+  K(T(15), S0.x, 0, S0.z, { tp: true, rot: PX, shiver: 1, look: 0.1, sleep: 0.3 }), K(T(22), S0.x, 0, S0.z, { rot: PX, shiver: 1, look: -0.25, sleep: 0.45, curl: 0.3 }),
+  K(T(25), S0.x, 0, S0.z, { rot: PX, shiver: 1, look: 0.15, sleep: 0.55, curl: 0.4 }), K(T(30) - 0.01, S0.x, 0, S0.z, { rot: PX, shiver: 1, look: -0.1, sleep: 0.6, curl: 0.45 }),
   // wartet vor dem Sideboard und schaut zu
   K(T(30), WAIT.x, 0, WAIT.z, { tp: true, rot: PI - 0.25, shiver: 0.6, lookUp: 0.35, look: 0.2 }), K(T(39), WAIT.x, 0, WAIT.z, { rot: PI - 0.15, shiver: 0.5, lookUp: 0.45, look: -0.15 }),
   K(T(45), WAIT.x, 0, WAIT.z, { rot: PI - 0.2, shiver: 0.4, lookUp: 0.5, look: 0.25 }), K(T(52) - 0.01, WAIT.x, 0, WAIT.z, { rot: PI - 0.2, shiver: 0.3, lookUp: 0.45, look: 0.0 }),
@@ -124,7 +124,7 @@ const L_ = [
 export function leoAt(t) { const c = animAt(L_, t, LN, LD, 0.3); if (c.fl) c.y += floorH(t, c.x); c.scale = LS; if (t >= OUTRO_T) c.show = 0; return c; }
 export function leoHead(c) { const f = 0.04 * LS; return [c.x + Math.sin(c.rot) * f, c.y + 0.026 * LS, c.z + Math.cos(c.rot) * f]; }
 // Heimchen-Napf vor dem frierenden Gecko (Abschnitt 1)
-export const DISH = { x: S0.x + Math.sin(1.0) * 0.17, z: S0.z + Math.cos(1.0) * 0.17, show: t => t >= MAIN_T && t < T(30) };
+export const DISH = { x: S0.x + 0.12, z: S0.z + 0.11, show: t => t >= MAIN_T && t < T(30) };
 
 // ---------- Heimchen ----------
 // 0: auf dem Sand (wird geschnappt); 1–5: hüpfen aus der Dose, vom Sideboard auf den Boden und quer durchs Zimmer
@@ -149,10 +149,10 @@ export function twAt(t) {
   if (t >= T(122) - 0.1 && t < T(128)) { const c = leoAt(T(125)), h = leoHead(c); const tip = [h[0] + Math.sin(c.rot) * 0.05, h[1] + 0.005, h[2] + Math.cos(c.rot) * 0.05];
     const inn = R(t, T(122) - 0.1, T(124)), out = R(t, T(126) + 0.3, T(128));
     const p = [tip[0] + 0.02 * (1 - inn) + out * 0.03, tip[1] + 0.06 * (1 - inn) + out * 0.08, tip[2] + 0.28 * (1 - inn) + out * 0.25];
-    return { p, rot: PI + 0.3, tilt: 0.5, crick: t < T(126) + 0.08 }; }
+    return { p, rot: PI + 0.3, tilt: 1.0, crick: t < T(126) + 0.08 }; }
   if (t >= T(128) && t < T(133)) { const D = DRAG(), y0 = BT.cab + 0.004 + 0.114 + 0.026, inn = R(t, T(128), T(130)), out = R(t, T(131) + 0.3, T(133));
     const tip = [D.x - 0.2, y0 + 0.08, D.z + 0.08];
-    return { p: [tip[0] + 0.03 * (1 - inn) + out * 0.03, tip[1] + 0.08 * (1 - inn) + out * 0.08, tip[2] + 0.3 * (1 - inn) + out * 0.3], rot: PI + 0.35, tilt: 0.45, crick: t < T(131) + 0.05 }; }
+    return { p: [tip[0] + 0.03 * (1 - inn) + out * 0.03, tip[1] + 0.08 * (1 - inn) + out * 0.08, tip[2] + 0.3 * (1 - inn) + out * 0.3], rot: PI + 0.35, tilt: 0.85, crick: t < T(131) + 0.05 }; }
   return null;
 }
 export const dragHead = () => { const D = DRAG(); return [D.x - 0.15, BT.cab + 0.004 + 0.114 + 0.026 + 0.07, D.z + 0.04]; };
@@ -231,11 +231,11 @@ const GTC = [GT.cx, 0.76, GT.cz], GTL = [GT.cx - 0.18, 0.66, GT.cz], SBC = [GT.c
 const BXC = [BOXP.x, SB + 0.05, BOXP.z];
 const MAIN = [
   // kalt, frisst nicht
-  [MAIN_T, 'gh', FACE(0.48, 0.1, 0.3), 40], [T(18), 'g', [1.62, 0.36, 2.05], 40], [T(20), 'gh', FACE(0.42, 0.07, -0.45), 38], [T(23), [DISH.x - 0.05, 0.03, DISH.z - 0.03], [1.56, 0.3, 2.08], 40], [T(26), 'gh', FACE(0.4, 0.09, 0.6), 38],
+  [MAIN_T, 'gh', FACE(0.5, 0.1, 0.12), 40], [T(18), 'g', [1.5, 0.34, 1.25], 40], [T(20), 'gh', FACE(0.42, 0.07, -0.12), 38], [T(23), [DISH.x - 0.08, 0.03, DISH.z], [1.62, 0.3, 1.8], 40], [T(26), 'gh', FACE(0.44, 0.09, 0.15), 38],
   // Terrarium kommt: leeres Sideboard, Gecko schaut hoch
-  [T(30), SBC, [-1.35, 1.1, -1.25], 50], [T(33), 'gh', [-1.42, 0.16, -1.62], 40], [T(35), SBC, [-0.85, 0.95, -1.62], 50],
+  [T(30), 'gh', [-2.0, 0.22, -1.2], 54], [T(33), 'gh', [-1.42, 0.16, -1.58], 40], [T(35), 'gh', [-1.2, 0.26, -1.52], 56],
   // Bau
-  [T(39), SBC, [-1.3, 1.15, -1.3], 52], [T(40) + 0.25, [GT.x0 + 0.1, 0.75, GT.cz], [-1.05, 0.95, -1.72], 50], [T(41) + 0.1, GTC, [-1.6, 1.4, -1.05], 54],
+  [T(39), SBC, [-2.08, 0.98, -1.38], 54], [T(40) + 0.25, [GT.x0 + 0.1, 0.75, GT.cz], [-1.05, 0.95, -1.72], 50], [T(41) + 0.1, GTC, [-1.6, 1.4, -1.05], 54],
   [T(42) + 0.1, [GT.cx + 0.2, 0.72, GT.z1], [-1.0, 0.85, -1.62], 48], [T(44), GTC, [-2.0, 1.05, -1.6], 50],
   [T(45) + 0.1, GTL, [-1.5, 1.2, -1.55], 52], [T(47), [MAT.x0 + 0.15, GT.fy, GT.cz], [-1.62, 0.92, -1.72], 46], [T(48) + 0.2, [(MAT.x0 + MAT.x1) / 2, GT.fy + 0.05, GT.cz], [-1.48, 0.8, -2.02], 54], [T(50) + 0.1, GTC, [-1.25, 1.15, -1.5], 52],
   // „Wüstenhaus“
@@ -243,30 +243,30 @@ const MAIN = [
   // Sand
   [T(56), [GT.cx, GT.fy + 0.12, GT.cz], [-1.2, 0.98, -1.68], 52], [T(58) + 0.1, 'gh', [-1.35, 0.68, -2.02], 46], [T(60), 'gh', FACE(0.3, 0.08, 0.6), 42], [T(61) + 0.15, 'gh', FACE(0.28, 0.07, -0.5), 40],
   // Lehm + Steinplatten
-  [T(63), GTC, [-1.3, 1.15, -1.55], 52], [T(65), [GT.cx - 0.05, GT.fy + 0.02, GT.cz], [-1.3, 1.05, -1.62], 52], [T(67) + 0.2, GTC, [-1.95, 1.1, -1.65], 50], [T(69), [GT.cx, GY, -2.18], [-1.62, 0.84, -1.75], 52],
+  [T(63), [GT.cx, GT.fy, GT.cz], [-1.22, 0.93, -2.03], 58], [T(65), [GT.cx - 0.05, GT.fy + 0.02, GT.cz], [-1.3, 1.22, -1.55], 52], [T(67) + 0.2, [GT.cx, GT.fy, GT.cz - 0.03], [-1.96, 0.92, -2.03], 58], [T(69), [GT.cx + 0.05, GY, -2.15], [-1.28, 0.84, -2.03], 56],
   // Felsen
   [T(71), [GT.cx - 0.05, GY + 0.06, GT.cz], [-1.25, 0.92, -1.75], 50], [T(72) + 0.3, [RK0.x, GY + 0.08, RK0.z], [-1.65, 0.75, -2.02], 54], [T(73) + 0.3, 'gh', [-1.3, 0.72, -2.06], 50],
   // Häutung
-  [T(75), 'gh', FACE(0.34, 0.08, 0.4), 42], [T(77), 'g', [-1.45, 0.66, -2.02], 44], [T(79), [-1.6, GY + 0.01, -2.09], [-1.52, 0.625, -2.02], 40], [T(81) + 0.1, 'gh', FACE(0.3, 0.06, -0.5), 40], [T(83) + 0.1, [-1.66, GY + 0.01, -2.1], [-1.75, 0.625, -2.02], 40],
+  [T(75), 'gh', [-1.36, 0.7, -2.02], 46], [T(77), 'g', [-1.4, 0.7, -2.02], 46], [T(79), [-1.62, GY + 0.01, -2.1], [-1.42, 0.7, -2.03], 46], [T(81) + 0.1, 'g', [-1.98, 0.74, -2.02], 50], [T(83) + 0.1, [-1.66, GY + 0.01, -2.1], [-1.76, 0.64, -2.02], 44],
   // Höhle
-  [T(86), [CAVE.x, GY + 0.05, CAVE.z], [-1.15, 0.85, -1.72], 48], [T(88), [CAVE.x, GY + 0.04, CAVE.z], [-1.45, 0.72, -2.01], 54], [T(90), [CAVE.x, GY + 0.04, CAVE.z], [-1.3, 0.68, -2.02], 52], [T(92) + 0.1, [CAVE.x, GY + 0.06, CAVE.z], [-1.18, 0.75, -2.03], 50],
+  [T(86), 'g', [-1.22, 0.78, -2.03], 54], [T(88), [CAVE.x, GY + 0.04, CAVE.z], [-1.45, 0.76, -2.02], 54], [T(90), [CAVE.x, GY + 0.04, CAVE.z], [-1.3, 0.68, -2.02], 52], [T(92) + 0.1, [CAVE.x, GY + 0.06, CAVE.z], [-1.18, 0.75, -2.03], 50],
   // „Häutungshöhle“
   [T(95), GTC, [-1.25, 1.2, -1.4], 54], [T(97), [CAVE.x, GY + 0.04, CAVE.z + 0.04], [-1.34, 0.66, -2.03], 46],
   // Heimchen hüpfen aus der Dose
-  [T(99), BXC, [-0.86, 0.82, -1.7], 44], [T(101) + 0.1, BXC, [-1.08, 0.74, -1.84], 40], [T(103), 'cr', [-0.85, 0.4, -1.55], 50], [T(105), 'cr', [-0.55, 0.25, -1.55], 50],
+  [T(99), BXC, [-0.86, 0.82, -1.7], 44], [T(101) + 0.1, BXC, [-0.97, 0.76, -1.64], 34], [T(103), 'cr', [0.2, 0.28, -1.66], 48], [T(105), 'cr', [-0.3, 0.32, -1.58], 50],
   // Frettchen jagt sie
   [T(107), 'fh', [-0.55, 0.32, -1.55], 50], [T(109), 'cr', [-0.1, 0.22, -1.6], 48], [T(111), 'fh', [-1.15, 0.38, -1.55], 50], [T(112) + 0.1, 'cr', [0.45, 0.32, -1.62], 50],
   // Box mit Deckel
-  [T(114), BXC, [-0.82, 0.8, -1.75], 46], [T(117), BXC, [-1.05, 0.72, -1.88], 40], [T(119) + 0.1, BXC, [-0.88, 0.78, -1.92], 40],
+  [T(114), BXC, [-0.8, 0.84, -1.78], 44], [T(117), BXC, [-0.86, 0.78, -1.9], 42], [T(119) + 0.1, BXC, [-1.0, 0.82, -1.86], 42],
   // Pinzette
-  [T(122), 'gh', [-1.3, 0.66, -2.02], 46], [T(124), 'gh', FACE(0.3, 0.07, 0.75), 42], [T(126) - 0.1, 'gh', FACE(0.28, 0.06, -0.65), 40],
+  [T(122), 'gh', [-1.17, 0.76, -2.28], 54], [T(124), 'gh', [-1.62, 0.7, -2.03], 44], [T(126) - 0.1, 'gh', [-1.2, 0.68, -2.2], 40],
   // Bartagame
-  [T(128), 'dh', [0.75, 0.86, -1.9], 46], [T(130), 'dh', [0.62, 0.8, -2.05], 40], [T(131) + 0.15, 'dh', [0.75, 0.78, -2.05], 38],
+  [T(128), 'dh', [0.75, 0.95, -1.55], 46], [T(130), 'dh', [0.5, 0.86, -1.62], 40], [T(131) + 0.15, 'dh', [0.82, 0.84, -1.65], 38],
   // „Futterstation“
-  [T(133), [GT.cx + 0.2, 0.7, GT.cz], [-0.95, 1.35, -1.05], 50], [T(135), [GT.cx + 0.3, 0.68, GT.cz], [-0.72, 1.02, -1.62], 50],
+  [T(133), [GT.cx + 0.25, 0.72, GT.cz], [-0.95, 1.32, -1.05], 52], [T(135), [GT.cx + 0.35, 0.68, GT.cz], [-1.0, 1.05, -1.5], 52],
   // Abend: alle schlafen, er wird wach
-  [T(137), [0.2, 0.7, -0.4], [2.2, 1.85, 1.9], 52], [T(139), [1.08, 1.0, PERCH[0].z], [1.3, 1.18, 1.0], 48], [T(140) + 0.2, [HM0.x, HM0.y + 0.03, HM0.z], [-0.14, 0.68, -2.12], 42],
-  [T(142), [CAVE.x, GY + 0.05, CAVE.z + 0.02], [-1.36, 0.7, -2.02], 58], [T(144) + 0.1, 'gh', [-1.2, 0.66, -2.02], 52], [T(147), 'gh', [-1.34, 0.65, -2.02], 50],
+  [T(137), [0.2, 0.7, -0.4], [2.2, 1.85, 1.9], 52], [T(139), [HM0.x, HM0.y + 0.03, HM0.z], [-0.14, 0.68, -2.12], 42],
+  [T(143), [CAVE.x, GY + 0.04, CAVE.z + 0.03], [-1.24, 0.76, -1.82], 40], [T(147), 'gh', [-1.36, 0.66, -2.02], 50],
 ];
 export const SHOTS = [];
 const TPS = [...L_, ...F].filter(k => k.tp && k.t > MAIN_T && k.t < OUTRO_T).map(k => k.t);
@@ -313,6 +313,8 @@ export function camAt(t) {
   if (!inS && gt.base > 0.5 && pos[0] > GT.x0 - 0.03 && pos[0] < GT.x1 + 0.03 && pos[2] > GT.z0 - 0.03 && pos[2] < GT.z1 + 0.03 && pos[1] < GT.top + 0.05) pos[2] = GT.z1 + 0.03;
   if (pos[0] > RM.x0 - 0.03 && pos[0] < RM.x1 + 0.03 && pos[2] < RM.z1 + 0.03 && pos[1] < RM.cab + 0.03) pos[2] = RM.z1 + 0.03;
   if (pos[0] > RT.x0 - 0.04 && pos[0] < RT.x1 + 0.04 && pos[2] > RT.z0 - 0.04 && pos[2] < RT.z1 + 0.04 && pos[1] < RT.top + 0.06) pos[2] = RT.z1 + 0.04;
+  if (pos[0] > FR.x - FR.w / 2 - 0.04 && pos[0] < FR.x + FR.w / 2 + 0.04 && pos[2] > FR.z - FR.d / 2 - 0.04 && pos[2] < FR.z + FR.d / 2 + 0.04) pos[1] = Math.max(pos[1], FR.h + 0.2);
+  if (pos[0] > TB.x0 - 0.03 && pos[0] < TB.x1 + 0.03 && pos[2] > TB.z0 - 0.03 && pos[2] < TB.z1 + 0.03) pos[1] = Math.max(pos[1], 0.9);
   if (pos[0] < CT.x1 + 0.04 && pos[2] > CT.z0 - 0.04 && pos[2] < CT.z1 + 0.04 && pos[1] < CT.top + 0.06) pos[0] = CT.x1 + 0.04;
   if (pos[0] < AQ.x1 + 0.04 && pos[2] > AQ.z0 - 0.04 && pos[2] < AQ.z1 + 0.04 && pos[1] < AQ.stand + AQ.h + 0.05) pos[0] = AQ.x1 + 0.04;
   if (pos[0] > DG.x0 - 0.04 && pos[0] < DG.x1 + 0.04 && pos[2] > DG.z0 - 0.04 && pos[2] < DG.z1 + 0.04 && pos[1] < DG.cab + DG.h + 0.05) pos[0] = DG.x0 - 0.04;
@@ -373,7 +375,7 @@ export function stateAt(t, s, words) {
   const RED = '#ff6b5e', BLUE = '#7fd0ff', GRN = '#a6e06a', ORA = '#ffb347', PINK = '#ff9cc2', GOLD = '#ffc531', GREY = '#c9ced6', SANDC = '#f4dc9a', Fp = [540, 640];
   lab(T(17), T(21), { text: 'kalt', screen: Fp, color: BLUE, scale: 1.5 }); lab(T(21), T(24), { text: 'frisst nicht', screen: Fp, color: RED, scale: 1.15 }); lab(T(25), T(30), { text: 'ohne Wärme', sub: 'keine Verdauung', screen: Fp, color: ORA, scale: 1.1 });
   lab(T(40), T(42), { text: 'Glaswände', screen: Fp, color: BLUE, scale: 1.2 }); lab(T(43), T(45), { text: 'Schiebetüren', screen: Fp, color: BLUE, scale: 1.1 }); lab(T(47), T(52), { text: 'Wärmeplatte', sub: '32 °C', screen: Fp, color: ORA, scale: 1.15 });
-  lab(T(57), T(61), { text: 'Sand', screen: Fp, color: SANDC, scale: 1.5 }); lab(T(61), T(63), { text: 'verschluckt!', screen: Fp, color: RED, scale: 1.15 });
+  lab(T(57), T(61), { text: 'Sand', screen: Fp, color: GOLD, scale: 1.5 }); lab(T(61), T(63), { text: 'verschluckt!', screen: Fp, color: RED, scale: 1.15 });
   lab(T(68), T(71), { text: 'Lehm', sub: '+ Steinplatten', screen: Fp, color: '#e0a878', scale: 1.3 }); lab(T(72), T(75), { text: 'Felsen', sub: 'zum Klettern', screen: Fp, color: '#d8c2a0', scale: 1.3 });
   lab(T(77), T(82), { text: 'Häutung', screen: Fp, color: '#f2ead8', scale: 1.3 }); lab(T(82), T(86), { text: 'Haut bleibt hängen', screen: Fp, color: RED, scale: 1.0 });
   lab(T(91), T(95), { text: 'feucht', sub: 'mit Moos', screen: Fp, color: GRN, scale: 1.3 });
