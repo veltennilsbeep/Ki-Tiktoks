@@ -7,10 +7,34 @@
    "titel": "Das gerettete Tier ist ein Leopardgecko (Rettungs-Reihe Folge 13)",
    "slot": "10:00",
    "fuer": "2027-01-01",
-   "status": "in_arbeit",
-   "stand": "code",
+   "status": "wartet",
+   "stand": "fertig",
    "abfrage": "Katze vs. Farbmaus",
-   "hinweis_lauf2": "Tierheim-Stand: Leopardgecko-Wüstenhaus auf dem Rennmaus-Sideboard (code/geckoterra.js, GT x -2,04…-1,12, z -2,5…-1,98, Boden 0,552, Glas bis 1,0; Gitterdeckel; Wärmeplatte links; Lehm + Steinplatten (GY), 2 Felsen + Steinbrücke (ROCKS), feuchte Höhle rechts hinten (CAVE x -1,28, z -2,365), Heimchen-Box mit grünem Deckel rechts daneben auf dem Sideboard (BOXP x -1,01, z -2,28)). Gecko: makeLeo/poseLeo aus outro_tiere4.js, Skalierung 1,0. Ab Folge 14 alles fertig: applyGeckoTerra(O, GT_FERTIG, …); Gecko z. B. oben auf dem warmen Felsen (ROCKS[0], y GY + 0,124) oder Kopf aus der Höhle. Ratten dösen in Hängematte HAMK[0]. Telefon Folge 13 + 14: Katze vs. Farbmaus (outro_tiere5.js). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei. Sideboard-Oberfläche nicht mehr als Warteplatz nutzen."
+   "hinweis_lauf2": "Tierheim-Stand: Leopardgecko-Wüstenhaus auf dem Rennmaus-Sideboard (code/geckoterra.js, GT x -2,04…-1,12, z -2,5…-1,98, Boden 0,552, Glas bis 1,0; Gitterdeckel; Wärmeplatte links; Lehm + Steinplatten (GY), 2 Felsen + Steinbrücke (ROCKS), feuchte Höhle rechts hinten (CAVE x -1,28, z -2,365), Heimchen-Box mit grünem Deckel rechts daneben auf dem Sideboard (BOXP x -1,01, z -2,28)). Gecko: makeLeo/poseLeo aus outro_tiere4.js, Skalierung 1,0. Ab Folge 14 alles fertig: applyGeckoTerra(O, GT_FERTIG, …); Gecko z. B. oben auf dem warmen Felsen (ROCKS[0], y GY + 0,124) oder Kopf aus der Höhle. Ratten dösen in Hängematte HAMK[0]. Telefon Folge 13 + 14: Katze vs. Farbmaus (outro_tiere5.js). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei. Sideboard-Oberfläche nicht mehr als Warteplatz nutzen.",
+   "dauer": "50,5 s",
+   "skript": "skripte/2026-12-31-tier-doku-leopardgecko-rettung.md",
+   "vorschau": "vorschau/2026-12-31-tier-doku-leopardgecko-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 13: der Leopardgecko friert und frisst nicht – bekommt ein Wüstenhaus mit Wärmeplatte (glüht orange, 32 °C)",
+    "Anderes erstes Bild gegen die Wiederholung: Lootbox steht diesmal im Schnee (Flocken, Schneehaube auf dem Karton) – passt zu „er ist ganz kalt“",
+    "Sand-Problem sichtbar: beim Schnappen fliegen Körner mit (rotes X) → Lehm + Steinplatten, Felsen mit Steinbrücke, Gecko klettert hoch",
+    "Häutung mit weißen Hautfetzen an Zehen und Rücken → feuchte Moos-Höhle, alte Haut liegt danach davor",
+    "Mitbewohner: Heimchen springen aus der Dose, das Frettchen jagt sie quer durchs Zimmer → Heimchen-Box mit Deckel; Pinzette, die Bartagame bekommt auch eins",
+    "Ende: abends schlafen alle, der nachtaktive Gecko wird wach und schaut aus seiner Höhle"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s, 2× 24 Stellen): Nahaufnahmen viel zu nah, Kamera in der schwarzen Bodenleiste (schwarzes Bild), Wüstenhaus-Name ohne Totale, Pinzette falsch herum, Futterstation ohne Box im Bild → Kameras neu, Innen-Klemme, Pinzette mit Griff nach oben",
+    "Durchgang 2 (Kontaktblatt + Einzelstellen): Kamera im Kühlschrank und über dem Tisch-Gitter, Napf verdeckte den Gecko, Hautfetzen zu klein, Glanzstreifen zu hell → Hindernisse in camAt, Napf versetzt, Fetzen größer, Glas dezenter",
+    "Durchgang 3 (komplette Vorschau 540×960 + Flacker-/Schwarzbild-Skript): Kamera-Winkel in der Kälte-Szene im Frettchen-Zaun, Häutungs-Nahaufnahme zu nah, Heimchen-Einstellungen neu; 0 Kamerasprünge, kürzeste Einstellung 0,88 s (zwischen harten Schnitten)",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1515 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 53 MB, bt709, 1080×1920, 30 fps; fertiges Video nochmal als Kontaktblatt geprüft",
+    "Musik 14,9 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Er saß in der Kälte und hat nichts mehr gefressen 🥶 Jetzt ist der Leopardgecko gerettet: ein Wüstenhaus mit Wärmeplatte, Lehm statt Sand, eine feuchte Höhle für die Häutung – und eine Heimchen-Box, bevor das Frettchen alle fängt. Wen rettest du als Nächstes: Katze oder Farbmaus? Schreib es in die Kommentare! #tierarchitekt #leopardgecko #gecko #reptilien #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "tiktok_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-31-tier-doku-leopardgecko-rettung.mp4"
+   }
   }
  ]
 }
