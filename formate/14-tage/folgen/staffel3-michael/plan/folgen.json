@@ -125,7 +125,7 @@
    "HANDY"
   ],
   "slot": "2027-01-01 18:00",
-  "status": "skript",
+  "status": "render",
   "dauer_s": 62.0,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
@@ -137,6 +137,7 @@
    "geld": "60 € im Lederbeutel",
    "code": "wie nach F4"
   },
-  "hinweis": "Lauf B 31.12.: Stimme Richard 1 Take (80,3 s roh → 64,4 s geschnitten → Satz „Michael hat seit fünf Jahren keinen Euro.“ an der Satzgrenze herausgeschnitten → 62,0 s, 191 Wörter)."
+  "hinweis": "Lauf B 31.12.: Stimme Richard 1 Take (80,3 s roh → 64,4 s geschnitten → Satz „Michael hat seit fünf Jahren keinen Euro.“ an der Satzgrenze herausgeschnitten → 62,0 s, 191 Wörter). Szenen src/video_f5.js + Wochenmarkt src/markt.js + Dorfleute src/dorfleute.js, 3 Prüfrunden (Stills, 2× Kontaktblatt 1 Bild/s), Mix 11,9 dB. HQ-Render 2x, 1 Worker seit 31.12. (1861 Bilder, ~13 s/Bild).",
+  "musikabstand_db": 11.9
  }
 ]
