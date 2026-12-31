@@ -147,6 +147,40 @@ function phoneMatch(x, k, mk) { if (k <= 0) return; const a = ease(Math.min(1, k
   x.restore(); x.restore(); }
 function handsPhone(d) { const U = d.userData; U.arms.forEach((a, i) => { a.rotation.set(-0.75, 0, (i ? -1 : 1) * 0.22); U.elbows[i].rotation.set(-1.25, 0, (i ? 1 : -1) * 0.35); }); d.updateMatrixWorld(true); const a = wpos(U.hands[0], [0, -0.05, 0]), b = wpos(U.hands[1], [0, -0.05, 0]); const m = a.clone().add(b).multiplyScalar(0.5); phone.visible = true; phone.position.copy(m).add(V(0, 0.02, 0)); phone.lookAt(head(d, 0.05)); return m; }
 
+// ---------- Saubere Ecke in der Hütte (Nils 31.12.: Hook vor hellem, ordentlichem Hintergrund, damit das Ungepflegte rausknallt) ----------
+const ECKE = (() => { const g = new THREE.Group(); const FYh = HU.FY; g.position.set(3.28, FYh, -2.45); E.scene.add(g);
+  const kc = document.createElement('canvas'); kc.width = 512; kc.height = 512; { const x = kc.getContext('2d'); x.fillStyle = '#efe7da'; x.fillRect(0, 0, 512, 512); let sd = 5; const r = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647; };
+    for (let i = 0; i < 900; i++) { x.fillStyle = `rgba(${r() < 0.5 ? '180,160,130' : '255,255,250'},${0.05 + r() * 0.06})`; const w = 8 + r() * 40; x.fillRect(r() * 512, r() * 512, w, w * 0.4); } }
+  const kt = new THREE.CanvasTexture(kc); kt.colorSpace = THREE.SRGBColorSpace; kt.wrapS = kt.wrapT = THREE.RepeatWrapping; kt.repeat.set(2, 2);
+  const wand = new THREE.Mesh(new THREE.PlaneGeometry(2.9, 2.3), new THREE.MeshStandardMaterial({ map: kt, roughness: 0.95 })); wand.rotation.y = -Math.PI / 2; wand.position.set(0, 1.15, 0); wand.receiveShadow = true; g.add(wand);
+  const leiste = M({ color: 0xb8865a, roughness: 0.6 }); g.add(box(0.03, 0.08, 2.9, leiste, -0.015, 0.04, 0)); g.add(box(0.03, 0.05, 2.9, leiste, -0.015, 2.28, 0));
+  // Teppich (gestreift)
+  const tc = document.createElement('canvas'); tc.width = 256; tc.height = 128; { const x = tc.getContext('2d'); const cols = ['#c9584a', '#f1e3c8', '#3d6a8a', '#f1e3c8']; for (let i = 0; i < 16; i++) { x.fillStyle = cols[i % 4]; x.fillRect(i * 16, 0, 16, 128); } x.strokeStyle = 'rgba(0,0,0,0.12)'; for (let i = 0; i < 128; i += 4) { x.beginPath(); x.moveTo(0, i); x.lineTo(256, i); x.stroke(); } }
+  const tt = new THREE.CanvasTexture(tc); tt.colorSpace = THREE.SRGBColorSpace; const tep = box(1.5, 0.012, 2.2, new THREE.MeshStandardMaterial({ map: tt, roughness: 1 }), -0.95, 0.008, 0, 0.004); g.add(tep);
+  // Regal mit gefalteter Wäsche, Büchern, Glas mit Blumen
+  const holzH = M({ color: 0xc49a6a, roughness: 0.55 }); for (const y of [1.35, 1.75]) g.add(box(0.26, 0.035, 1.0, holzH, -0.14, y, -0.75));
+  const tuch = [0xf4f0e6, 0x9cc0d8, 0xe8c8a0]; for (let i = 0; i < 3; i++) g.add(box(0.2, 0.05, 0.3, M({ color: tuch[i], roughness: 0.9 }), -0.14, 1.395 + i * 0.05, -1.0));
+  const buch = [0x8a3a3a, 0x2f5a7a, 0x3a6a3a, 0xc8a040, 0x6a4a8a]; for (let i = 0; i < 5; i++) { const b = box(0.18, 0.22 - (i % 2) * 0.03, 0.04, M({ color: buch[i], roughness: 0.6 }), -0.14, 1.88 - (i % 2) * 0.015, -0.55 + i * 0.05); g.add(b); }
+  const vase = cyl(0.05, 0.04, 0.16, new THREE.MeshStandardMaterial({ color: 0xbfe0e8, roughness: 0.1, transparent: true, opacity: 0.7 }), -0.14, 1.45, -0.5, 14); g.add(vase);
+  for (let i = 0; i < 5; i++) { const st2 = cyl(0.004, 0.004, 0.2, M({ color: 0x4a7a3a }), -0.14 + Math.cos(i * 1.3) * 0.02, 1.6, -0.5 + Math.sin(i * 1.3) * 0.02, 4); g.add(st2); g.add(sphere(0.022, M({ color: [0xf0c040, 0xf6f2ea, 0xe86a8a][i % 3], roughness: 0.6 }), -0.14 + Math.cos(i * 1.3) * 0.04, 1.72, -0.5 + Math.sin(i * 1.3) * 0.04, 8)); }
+  // runder Spiegel + Bilderrahmen (Wald-Aquarell)
+  const sp = new THREE.Mesh(new THREE.CircleGeometry(0.24, 32), new THREE.MeshStandardMaterial({ color: 0xcfe0ea, metalness: 0.9, roughness: 0.08 })); sp.rotation.y = -Math.PI / 2; sp.position.set(-0.02, 1.62, 0.55); g.add(sp);
+  const rr = new THREE.Mesh(new THREE.TorusGeometry(0.245, 0.02, 8, 32), holzH); rr.rotation.y = -Math.PI / 2; rr.position.copy(sp.position); g.add(rr);
+  const bc = document.createElement('canvas'); bc.width = 128; bc.height = 160; { const x = bc.getContext('2d'); const gr = x.createLinearGradient(0, 0, 0, 160); gr.addColorStop(0, '#bfe0f0'); gr.addColorStop(1, '#f6efe0'); x.fillStyle = gr; x.fillRect(0, 0, 128, 160); x.fillStyle = '#5a8a5a'; for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(10 + i * 20, 130); x.lineTo(20 + i * 20, 60 + (i % 3) * 12); x.lineTo(30 + i * 20, 130); x.fill(); } }
+  const bt = new THREE.CanvasTexture(bc); bt.colorSpace = THREE.SRGBColorSpace; const bild = box(0.02, 0.4, 0.32, [holzH, holzH, holzH, holzH, holzH, holzH], -0.02, 1.25, 1.0); g.add(bild); const bp = new THREE.Mesh(new THREE.PlaneGeometry(0.27, 0.34), new THREE.MeshStandardMaterial({ map: bt, roughness: 0.8 })); bp.rotation.y = -Math.PI / 2; bp.position.set(-0.035, 1.25, 1.0); g.add(bp);
+  // Pflanze im Topf auf dem Boden + kleine Lampe
+  const tp = cyl(0.14, 0.11, 0.26, M({ color: 0xd8c8b0, roughness: 0.7 }), -0.3, 0.13, 1.15, 16); g.add(tp); for (let i = 0; i < 9; i++) { const bl = new THREE.Mesh(new THREE.SphereGeometry(0.09, 10, 8), M({ color: 0x4a8a4a, roughness: 0.6 })); bl.scale.set(0.45, 1.3, 0.2); bl.position.set(-0.3 + Math.cos(i * 0.7) * 0.07, 0.42 + (i % 3) * 0.07, 1.15 + Math.sin(i * 0.7) * 0.07); bl.rotation.set(Math.sin(i) * 0.4, i * 0.7, Math.cos(i) * 0.4); g.add(bl); }
+  const lampe = new THREE.PointLight(0xffe2b8, 0, 4.5, 1.6); lampe.position.set(-1.3, 2.0, 0.2); g.add(lampe); g.userData.lampe = lampe;
+  g.traverse(o => { if (o.isMesh) { o.castShadow = o.receiveShadow = true; } }); wand.castShadow = false; g.visible = false; return g; })();
+prop(ECKE);
+const ECKE_P = [2.45, HU.FY, -2.4], ECKE_RY = -Math.PI / 2;
+const ECKE_L = { ...HL.INNEN, exp: 1.18, hemi: [0xfff4e6, 0x9a7a58, 1.15], fill: 0.5, vig: 0.18, sat: 1.05 };
+const inEcke = (d, face, t) => { HU.setInnen(true); ECKE.visible = true; ECKE.userData.lampe.intensity = 2.4; return place(d, ECKE_P, ECKE_RY, {}, face, t); };
+const eckeCam = (k, o = {}) => { const b = V(...ECKE_P); const y = HU.FY + (o.y ?? 1.25), dd0 = o.d0 ?? 3.0, dd1 = o.d1 ?? 2.6, sx = o.sx ?? 0.15; const at = (dd) => V(b.x - dd, HU.FY + (o.ch ?? (o.y ?? 1.25) + 0.15), b.z - sx); return { pos: at(dd0).lerp(at(dd1), ease(k)), target: V(b.x, y, b.z), fov: o.fov ?? 42, shadow: 4 }; };
+// Herzen über dem Kopf (er denkt an Steffi) – absurder Widerspruch zum Waldschrat-Look
+function herzen(x, p, t, n = 6) { if (!p) return; x.save(); for (let i = 0; i < n; i++) { const f = (t * 0.55 + i / n) % 1; const X = p[0] + (i % 2 ? 1 : -1) * (120 + (i % 3) * 35) * s + Math.sin(i * 2.3 + t * 2) * 18 * s, Y = p[1] + 60 * s - f * 170 * s; const sz = (44 + (i % 3) * 14) * s * (0.7 + 0.3 * Math.sin(f * Math.PI));
+    x.globalAlpha = Math.min(1, Math.sin(f * Math.PI) * 1.4); x.fillStyle = ['#ff4d6d', '#ff8ac8', '#ff2d55'][i % 3]; x.strokeStyle = 'rgba(40,10,20,0.55)'; x.lineWidth = 3 * s; x.beginPath(); x.moveTo(X, Y + sz * 0.35); x.bezierCurveTo(X - sz, Y - sz * 0.35, X - sz * 0.45, Y - sz, X, Y - sz * 0.45); x.bezierCurveTo(X + sz * 0.45, Y - sz, X + sz, Y - sz * 0.35, X, Y + sz * 0.35); x.fill(); x.stroke(); } x.restore(); }
+const HOOK2 = true;   // Nils 31.12.: neuer Hook in der sauberen Ecke
 const SH = [];
 // 0 Das ist Michael. – Hof, sauber nach Tag 3, weiße Weste
 SH[0] = [(k, t) => { hideAll(); const d = place(mi, VNP, 0.1, {}, 'smug', t);
@@ -310,7 +344,24 @@ SH[36] = [voteF([-300, 2.0, 8.4], [-300, 2.0, 8.1], () => [0, S(36) - 0.04])];
 SH[37] = [voteF([-300, 2.0, 8.1], [-300, 2.0, 7.8], () => [1, S(37) - 0.04])];
 SH[38] = [voteF([-300, 2.0, 7.8], [-300, 2.0, 7.5], () => [2, 0])];
 
-K.finish(SH, { KEY: { michael: 'gelb', weste: 'gelb', eichhörnchen: 'rot', baum: 'gruen', tagen: 'gelb', fünf: 'gelb', '5': 'gelb', handy: 'lila', match: 'pink', steffi: 'pink', problem: 'rot', menschen: 'rot', date: 'pink', '10': 'gelb', zehn: 'gelb',
+if (HOOK2) {
+  SH[0] = [(k, t) => { hideAll(); const d = inEcke(mi, 'grin', t); d.userData.head.rotation.set(0, 0, 0.08 * Math.sin(t * 3));
+      return { c: eckeCam(k, { y: 1.2, d0: 3.3, d1: 2.6, sx: 0.1 }), mode: ECKE_L, draw: x => { herzen(x, proj(head(d, 0.28)), t); bigLabel(x, '🧔 MICHAEL', [540, 330], since(t, 0.1, 0.2)); } }; }];
+  SH[1] = [(k, t) => { hideAll();
+    if (t < T_AUS) { const d = inEcke(mi, 'smug', t); const U = d.userData; U.arms.forEach((a, i) => { a.rotation.set(-0.9, 0, (i ? -1 : 1) * 0.1); U.elbows[i].rotation.set(-1.9, (i ? 1 : -1) * 0.4, 0); }); d.updateMatrixWorld(true);
+      return { c: eckeCam(k, { y: 1.3, d0: 2.4, d1: 2.2, sx: 0.12 }), mode: ECKE_L, draw: x => herzen(x, proj(head(d, 0.28)), t, 4) }; }
+    const u = clamp((t - T_AUS) / 0.5); const d = inEcke(miF, 'grin', t); F.all(1); const U = d.userData; U.arms[1].rotation.set(-1.0 + u * 0.6, 0, -0.5 - u * 0.2); U.elbows[1].rotation.set(-0.4, 0, 0); d.updateMatrixWorld(true);
+    const hp = wpos(U.hands[1], [0, -0.08, 0]); const fu = clamp((t - T_AUS) / 0.7); westeLos.visible = true; westeLos.scale.setScalar(0.8); westeLos.position.copy(hp).add(V(0.05, -0.3 - (hp.y - HU.FY - 0.35) * fu * fu, 0.12 + 0.25 * fu)); westeLos.rotation.set(-0.2 - fu * 1.2, -1.2, 0.4 + fu * 0.8);
+    const zk = ease(clamp((t - T_AUS) / 0.35)); return { c: eckeCam(zk, { y: 1.2, d0: 2.8, d1: 2.45, sx: 0.12 }), mode: ECKE_L, draw: x => { flash(x, proj(wpos(U.torso, [0, 0.3, 0.2])), t, 7, 220); bigLabel(x, '🐻 FELL!', [540, 330], since(t, T_AUS + 0.05, 0.2), '#ffd43b'); } }; }];
+  SH[2] = [(k, t) => { hideAll(); const d = inEcke(miF, 'neutral', t); F.all(1); const t0 = S(2) - 0.04; const u = clamp((t - t0) / 0.9);
+    let p; if (u < 1) { const g0 = V(ECKE_P[0] - 0.5, HU.FY, ECKE_P[2] + 1.0); const sh = wpos(d.userData.arms[0], [0, 0.065, -0.01]); const via = V(ECKE_P[0] - 0.12, HU.FY + 0.8, ECKE_P[2] + 0.3); const uu = ease(u);
+        p = uu < 0.5 ? g0.clone().lerp(via, uu * 2) : via.clone().lerp(sh, (uu - 0.5) * 2); eiPlace(p, Math.PI + 0.3 - uu * 1.6); ei.userData.setPose('lauf'); ei.userData.nuss.visible = false; }
+    else { p = aufSchulter(d, t); d.userData.setFace(t > t0 + 1.3 ? 'shock' : 'neutral'); d.userData.head.rotation.set(0, 0.35, 0); }
+    const b = V(...ECKE_P); return { c: { pos: V(b.x - 1.9, HU.FY + 1.62, b.z + 0.85), target: V(b.x, HU.FY + 1.48, b.z + 0.05), fov: 40, shadow: 3 }, mode: ECKE_L,
+      draw: x => { herzen(x, proj(head(d, 0.28)), t, 4); bigLabel(x, '🐿️ = 🌳 ?', [540, 330], since(t, Ws(2, 'baum') - 0.35, 0.2), '#ffd43b'); } }; }];
+}
+
+K.finish(SH, { KEY: { michael: 'gelb', weste: 'gelb', eichhörnchen: 'rot', baum: 'gelb', tagen: 'gelb', fünf: 'gelb', '5': 'gelb', handy: 'lila', match: 'pink', steffi: 'pink', problem: 'rot', menschen: 'rot', date: 'pink', '10': 'gelb', zehn: 'gelb',
     knapp: 'gelb', verloren: 'rot', körperhaare: 'rot', behaarter: 'rot', günther: 'gelb', plan: 'gelb', erster: 'gelb', waxing: 'gelb', baumharz: 'gelb', reißt: 'rot', haare: 'rot', dran: 'rot', harz: 'gelb', rücken: 'gelb', klebt: 'rot', fest: 'rot',
     'büro-kiste': 'blau', rasierer: 'gruen', batterien: 'gelb', '2021': 'gelb', brummt: 'gruen', verbesserung: 'gruen', '1': 'gruen', '2': 'gruen', '3': 'gruen', arme: 'gruen', armbanduhr: 'blau', brust: 'gruen', bauch: 'gruen', kissen: 'gelb', ziege: 'gelb', heu: 'gelb',
     vorher: 'rot', bär: 'rot', jetzt: 'gruen', mensch: 'gruen', beleidigt: 'rot', geld: 'gelb', höhlenmenschen: 'rot', friseur: 'lila', wort: 'gelb' },
