@@ -392,25 +392,26 @@
   {
    "id": "2026-12-31-14tage-michael-teil2",
    "format": "14 Tage bis zum Date (ron.films)",
-   "titel": "Michael Tag 2: Zähne – Stock, Tannennadeln, Asche, Fichtennadel-Tee, dann das Reise-Set aus dem Büro-Rucksack",
-   "dauer": "86 s",
+   "titel": "Michael Tag 2: Zähne (v2, 63 s) – Stock, Tannennadeln, Asche, dann das Reise-Set aus dem Büro-Rucksack",
+   "dauer": "63 s",
    "slot": "10:00",
    "status": "eingeplant",
-   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube, Metricool 494429493)",
-   "metricool_id": 494429493,
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube, Metricool 495314983, v2)",
+   "metricool_id": 495314983,
    "vorschau": "vorschau/2026-12-31-14tage-michael-teil2.mp4",
    "skript": "skripte/michael-f2.md",
    "was_neu": [
-    "Verlierer-Folge Abstimmung 1 (ZÄHNE), Ende Abstimmung 2 WASCHEN/KÖRPERHAARE",
-    "Echte Zahnreihe (Einzelzähne, Lücke, gelb → grau → weiß) in figuren.js für alle Folgen",
-    "Gags: Ziege flieht vorm Lächeln, kahle Tanne, Asche-Grinsen, Spucke trifft Günther, Günther mit Minzschaum („Tollwut?“), Brombeerkerne von 2021, Hühner stehen Schlange, Pfeifen durch die Lücke"
+    "v2 nach Nils (31.12. nachts): auf 62,9 s gekürzt – Günther-Tollwut, Tee-Plan, Gänsehaut, Hühner-Schlange, Pfeifen raus",
+    "Neue Rückblende: Michael (Tag 0) selbst, dann Schublade von oben, Handy leuchtet mit Dating-App „Flammy“ 🔥",
+    "Abstimmung vor Karo ohne Bäume/Stinkwolke",
+    "Echte Zahnreihe (gelb → grau → weiß)"
    ],
    "pruefung": [
-    "3 Prüfrunden (Stills aller Einstellungen + 2× Kontaktblatt 1 Bild/s), behoben u. a. Gehege-Kameras, Günther im hohen Gras, Rucksack-Kamera in der Wand, Reise-Set im Tisch-Becher, Axt vor den Vögeln",
-    "Final 2× SS, 2589 Bilder, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−0,9 dBTP, Musik 14,9 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 86,4 MB (crf 16)"
+    "3 Prüfrunden v1 + Kontaktblatt 1 Bild/s v2, Schnittstellen einzeln geprüft",
+    "2× SS, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort, 91,7 MB (crf 13)"
    ],
    "upload": {
-    "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln, Asche und Fichtennadel-Tee gehen schief – bis Günther die Zahnpasta klaut. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln und Asche gehen schief – dann findet er ein Reise-Set aus seinem alten Büro. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
     "youtube_titel": "14 Tage bis zum Date – Tag 2 #shorts"
    }
   },

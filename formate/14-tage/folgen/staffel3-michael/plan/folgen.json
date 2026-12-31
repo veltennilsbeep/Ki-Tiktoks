@@ -50,10 +50,10 @@
   ],
   "slot": "2026-12-31 10:00",
   "status": "eingeplant",
-  "dauer_s": 86.3,
+  "dauer_s": 62.9,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
-   "zaehne": "weiß, vorne oben eine Lücke (bleibt, Pfeif-Gag)",
+   "zaehne": "weiß, vorne oben eine Lücke (in v2 nicht mehr angesprochen, kann später gefüllt werden)",
    "haare": "lang/wild wie F0",
    "koerperhaare": "wie F0",
    "kleidung": "Fellweste/Lumpen wie F0",
@@ -61,10 +61,10 @@
    "naegel": "lang wie F0",
    "code": "makeMichael(MICHAEL_TAG0, { bart: 'gepflegt', zaehne: 'weiss' }) in src/figuren.js (zahnReihe: Einzelzähne, Lücke per luecke:false entfernbar)"
   },
-  "hinweis": "Lauf „Michael Teil 2“ 29./30.12.: Stimme Richard 1 Take (106,4 s roh → 86,3 s), Szenen src/video_f2.js (3 Prüfrunden), Mix f2/mix.py. HQ-Render 2x, 1 Worker 29.12. 19:42 – 30.12. 16:05 (2589 Bilder, Ø ~28 s/Bild), 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−0,9 dBTP, Musik 14,9 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort. Export crf 16 (crf 12 = 156 MB, crf 14 = 115 MB), 86,4 MB. Eingeplant 31.12. 10:00 TikTok + YouTube (ein Post, keine Werbung).",
-  "metricool_id": 494429493,
-  "musikabstand_db": 14.9,
-  "video": "videos/2026-12-31-14tage-michael-teil2.mp4"
+  "hinweis": "Lauf „Michael Teil 2“ 29./30.12.: Stimme Richard 1 Take (106,4 s roh → 86,3 s), Szenen src/video_f2.js (3 Prüfrunden), Mix f2/mix.py. HQ-Render 2x, 1 Worker 29.12. 19:42 – 30.12. 16:05 (2589 Bilder, Ø ~28 s/Bild), 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−0,9 dBTP, Musik 14,9 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort. Export crf 16 (crf 12 = 156 MB, crf 14 = 115 MB), 86,4 MB. Eingeplant 31.12. 10:00 TikTok + YouTube (ein Post, keine Werbung). | v2 (Nils 31.12. nachts): auf 62,9 s gekürzt (f2/schnitt_v2.py: Stock-Satz, Tee-Plan, „Noch eingepackt“, Gänsehaut, Günther-Tollwut, Hühner-Schlange, Lücke/Pfeifen raus), Rückblende neu (Michael Tag 0 + Schublade von oben mit Dating-App „Flammy“), Abstimmung vor Karo ohne Welt/Stinkwolke. Nur Rückblende + Abstimmung neu gerendert (281 Bilder), Rest per Bild-Zuordnung aus dem fertigen Render. crf 13, 91,7 MB, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort. Metricool-Post auf v2 umgestellt (ID 494429493 → 495314983).",
+  "metricool_id": 495314983,
+  "musikabstand_db": 15.2,
+  "video": "videos/2026-12-31-14tage-michael-teil2-v2.mp4"
  },
  {
   "n": 3,
