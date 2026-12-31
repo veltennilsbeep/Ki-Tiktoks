@@ -1,0 +1,16 @@
+{
+ "videos": [
+  {
+   "id": "2026-12-31-tier-doku-leopardgecko-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-31-leopardgecko-rettung",
+   "titel": "Das gerettete Tier ist ein Leopardgecko (Rettungs-Reihe Folge 13)",
+   "slot": "10:00",
+   "fuer": "2027-01-01",
+   "status": "in_arbeit",
+   "stand": "code",
+   "abfrage": "Katze vs. Farbmaus",
+   "hinweis_lauf2": "Tierheim-Stand: Leopardgecko-Wüstenhaus auf dem Rennmaus-Sideboard (code/geckoterra.js, GT x -2,04…-1,12, z -2,5…-1,98, Boden 0,552, Glas bis 1,0; Gitterdeckel; Wärmeplatte links; Lehm + Steinplatten (GY), 2 Felsen + Steinbrücke (ROCKS), feuchte Höhle rechts hinten (CAVE x -1,28, z -2,365), Heimchen-Box mit grünem Deckel rechts daneben auf dem Sideboard (BOXP x -1,01, z -2,28)). Gecko: makeLeo/poseLeo aus outro_tiere4.js, Skalierung 1,0. Ab Folge 14 alles fertig: applyGeckoTerra(O, GT_FERTIG, …); Gecko z. B. oben auf dem warmen Felsen (ROCKS[0], y GY + 0,124) oder Kopf aus der Höhle. Ratten dösen in Hängematte HAMK[0]. Telefon Folge 13 + 14: Katze vs. Farbmaus (outro_tiere5.js). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei. Sideboard-Oberfläche nicht mehr als Warteplatz nutzen."
+  }
+ ]
+}
