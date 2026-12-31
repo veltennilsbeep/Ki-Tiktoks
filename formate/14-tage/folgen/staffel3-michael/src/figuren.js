@@ -85,7 +85,7 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
   { const skinM = U.skull.material; const col = new THREE.Color(0xe0a882).lerp(new THREE.Color(0x9a6448), st.hautfarbe || 0); const [c, x] = cv(256, 512); x.fillStyle = '#' + col.getHexString(); x.fillRect(0, 0, 256, 512);
     for (let i = 0; i < 2600; i++) { x.strokeStyle = `rgba(50,30,18,${0.35 + R() * 0.4})`; x.lineWidth = 1.4; const px = R() * 256, py = R() * 512; x.beginPath(); x.moveTo(px, py); x.quadraticCurveTo(px + (R() - 0.5) * 6, py + 6, px + (R() - 0.5) * 8, py + 10 + R() * 8); x.stroke(); }
     const ham = new THREE.MeshStandardMaterial({ map: ctex(c), roughness: 0.6 });
-    [...U.arms, ...U.elbows].forEach(g => g.children.forEach(ch => { if (ch.isMesh && ch.geometry.type === 'CapsuleGeometry' && !ch.material.map) ch.material = ham; }));
+    if (o.armhaare !== false) [...U.arms, ...U.elbows].forEach(g => g.children.forEach(ch => { if (ch.isMesh && ch.geometry.type === 'CapsuleGeometry' && !ch.material.map) ch.material = ham; }));
     const nm = M({ color: 0xd8c070, roughness: 0.4 });
     U.hands.forEach((h, i) => { const s = i ? -1 : 1; for (let f = 0; f < 4; f++) { const g = new THREE.Group(); g.position.set((f - 1.5) * 0.018 * -s, -0.122, 0.02); g.rotation.x = 0.55; h.add(g);
       const n = new THREE.Mesh(new THREE.CylinderGeometry(0.006, 0.009, 0.04, 6), nm); n.scale.z = 0.45; n.position.y = -0.018; g.add(n); const tip = new THREE.Mesh(new THREE.ConeGeometry(0.006, 0.014, 6), nm); tip.scale.z = 0.45; tip.position.y = -0.045; tip.rotation.x = Math.PI; g.add(tip); } }); }
