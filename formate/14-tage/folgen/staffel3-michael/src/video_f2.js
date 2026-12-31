@@ -352,7 +352,7 @@ const guV = makeGuenther(); VS.g.add(guV); guV.userData.setFace = () => {};
 const VOPTS = [{ wort: 'WASCHEN', zeile: 'Tschüss, Stinkwolke.' }, { wort: 'KÖRPERHAARE', zeile: 'Das zweite Fell muss weg.' }];
 const voteF = (p0, p1, modeOf) => (k, t) => { hideAll(); HU.root.visible = false; VS.g.updateMatrixWorld(true); [vL, vR].forEach((d, i) => { d.userData.update(t + i); }); const [mode, t0] = modeOf(t);
   const aL = mode === 1 ? since(t, t0, 0.2) : 0, aR = mode === 0 ? since(t, t0, 0.2) : 0; vL.scale.setScalar(mode === 0 ? 1.05 : 1); vR.scale.setScalar(mode === 1 ? 1.05 : 1); vL.userData.setFace(mode === 1 ? 'neutral' : 'grin'); vR.userData.setFace(mode === 0 ? 'neutral' : 'grin');
-  vL.userData.setStink(2.2); pose(vL, {}); pose(vR, { armsUp: true }); vR.userData.arms.forEach((a, i) => a.rotation.set(-2.6, 0, (i ? -1 : 1) * 0.55)); vR.updateMatrixWorld(true);
+  vL.userData.setStink(0); vR.userData.setStink(0); pose(vL, {}); pose(vR, { armsUp: true }); vR.userData.arms.forEach((a, i) => a.rotation.set(-2.6, 0, (i ? -1 : 1) * 0.55)); vR.updateMatrixWorld(true);
   guV.position.set(-0.05, 0, 0.85); guV.rotation.y = 0.15; guV.scale.setScalar(1.1); guV.userData.head.rotation.set(-0.25, Math.sin(t * 1.5) * 0.3, 0); guV.visible = true;
   return { c: cam(p0, p1, [-300, 1.1, 0], [-300, 1.1, 0], k, 33, 3), mode: STUDIO, draw: x => { HUD.voteOverlay(x, s, W, H, VOPTS, { t, titel: 'ABSTIMMUNG', unter: 'MICHAEL MACHT, WAS IHR WÄHLT →' }); VSD(0, aL)(x); VSD(1, aR)(x); } }; };
 SH[46] = [voteF([-300, 2.0, 8.4], [-300, 2.0, 8.1], () => [0, S(46) - 0.04])];
