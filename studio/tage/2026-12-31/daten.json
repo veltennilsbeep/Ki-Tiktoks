@@ -1,7 +1,7 @@
 {
  "datum": "2026-12-31",
- "stand": "09:40 – Tier-Doku Lauf 1 (Leopardgecko)",
- "zusammenfassung": "Michael startet holprig: F0 hat 21k nach 21 h, F1 Bart nur 4,8k nach 13 h – Lena lag zur gleichen Zeit beim Zehnfachen. Heute zählen F2 v2 (mit deinen neuen Regeln) und F3. Tier-Doku: dritter Absturz (Wellensittich 446), die neue Caption hat nichts gebracht – ohne dein Okay für einen neuen Video-Einstieg komme ich da nicht weiter; 31.12. 18:00 und 01.01. sind dort noch leer. Frutiger Professor und Tims Haus stehen weiter.",
+ "stand": "18:12 – Upload",
+ "zusammenfassung": "Eingeplant für Neujahr: Tier-Doku Leopardgecko 10:00, Michael Tag 5 um 18:00 (14 Tage). Michael Tag 4 (01.01. 10:00) rendert noch, Tier-Doku 18:00 ist leer. Michael startet holprig: F0 hat 21k nach 21 h, F1 Bart nur 4,8k nach 13 h – Lena lag zur gleichen Zeit beim Zehnfachen. Heute zählen F2 v2 (mit deinen neuen Regeln) und F3. Tier-Doku: dritter Absturz (Wellensittich 446), die neue Caption hat nichts gebracht – ohne dein Okay für einen neuen Video-Einstieg komme ich da nicht weiter; 31.12. 18:00 und 01.01. sind dort noch leer. Frutiger Professor und Tims Haus stehen weiter.",
  "kanaele": [
   {
    "name": "ron.films",
@@ -362,7 +362,7 @@
    "titel": "Das gerettete Tier ist ein Leopardgecko (Rettungs-Reihe Folge 13)",
    "slot": "10:00",
    "fuer": "2027-01-01",
-   "status": "wartet",
+   "status": "eingeplant",
    "stand": "fertig",
    "abfrage": "Katze vs. Farbmaus",
    "dauer": "50,5 s",
@@ -388,6 +388,34 @@
     "youtube_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
     "tiktok_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
     "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-31-tier-doku-leopardgecko-rettung.mp4"
+   },
+   "geplant_fuer": "2027-01-01 10:00 (TikTok + YouTube, Metricool 496514389)",
+   "metricool_id": 496514389
+  },
+  {
+   "id": "2027-01-01-14tage-michael-teil5",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 5 – Geld: Kartoffel beim Bäcker, Wochenmarkt, „Fleisch!“, Lächeln, Holz-Günther, Socken an Touristen, 60 € = 200 Eier",
+   "dauer": "62 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-01 18:00",
+   "metricool_id": 496242772,
+   "vorschau": "vorschau/2027-01-01-14tage-michael-teil5.mp4",
+   "skript": "skripte/michael-f5.md",
+   "was_neu": [
+    "Abstimmung 3 noch nicht auswertbar (Vorlauf) → Option A GELD",
+    "neue Welt: Dorfplatz mit Wochenmarkt (Fachwerkhäuser, Kirche, Brunnen, 7 Stände)",
+    "neue Dorfleute: Marktfrau, Bäcker, Oma, Koch, Tourist, Kinder",
+    "Geld-Zähler oben rechts, Herzen im Hook (Nils 31.12.)"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills + 2 Kontaktblätter 1 Bild/s, ~20 Kameras korrigiert (Hochformat: Zweier über die Schulter)",
+    "Final: −14 LUFS, −1 dBTP, Musik 14,5 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder, 88,8 MB"
+   ],
+   "upload": {
+    "text": "Tag 5: Michael bezahlt beim Bäcker mit einer Kartoffel 🥔 … Mall oder Handy? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 5 #shorts"
    }
   }
  ],
