@@ -18,6 +18,8 @@
 | 28.12. | Gondel T1 / T2 | TikTok / YouTube | 1.058 / 802 · YouTube 8.236 / 3.184 | Ø 31 / 26 s | – | Stand 28.12.; Abos 2.220 → 2.210, achter leerer Tag, bis 05.01. nichts eingeplant |
 | 29.12. | Gondel T1 / T2 | TikTok / YouTube | 1.058 / 802 · YouTube 8.236 / 3.184 | Ø 31 / 26 s | – | Stand 29.12.; unverändert, Abos 2.210, neunter leerer Tag, bis 10.01. nichts eingeplant |
 | 30.12. | Gondel T1 / T2 | TikTok / YouTube | 1.065 / 805 · YouTube 8.276 / 3.214 | Ø 31 / 26 s | – | Stand 30.12.; zehnter leerer Tag, Abos 2.220, bis 11.01. nichts eingeplant; Silvester-Folge gestrichen (keine Freigabe) |
+| 31.12. | Gondel T1 / T2 | TikTok / YouTube | 1.069 / 806 · YouTube 8.309 / 3.240 | Ø 31 / 26 s | – | Stand 31.12.; elfter leerer Tag, Abos 2.210, bis 11.01. nichts eingeplant, Achterbahn weiter nicht freigegeben |
+- 31.12. (Analyse): Elfter leerer Tag, Abos leicht rückläufig (2.220 → 2.210). Nächste machbare Folge frühestens 02.01., wenn Nils heute freigibt.
 
 - 23.12. (Analyse): **Erstes echtes Signal: Gondel T1 nur 6,2k auf YouTube (Ø 31 s), T2 2,1k** – ein Bruchteil der Notfall-Alarm-Teil-1-Starts (Skilehrer 66,6k, Hallenbad 207k). Die Haltezeit ist fast gleich (Ø 31 vs. 32–33 s), also liegt es am Einstieg/Thema, nicht am Erzählen. Ehrlich: Spielshow ist bisher schwächer als Notfall-Alarm. Kanal seit 21.12. leer, Teil 3 liegt fertig.
 
