@@ -1,0 +1,17 @@
+{
+ "videos": [
+  {
+   "id": "2027-01-01-tier-doku-farbmaus-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2027-01-01-farbmaus-rettung",
+   "titel": "Das gerettete Tier ist eine Farbmaus (Rettungs-Reihe Folge 14)",
+   "slot": "10:00",
+   "fuer": "2027-01-02",
+   "status": "in Arbeit",
+   "stand": "code",
+   "abfrage": "Nymphensittich vs. Kampffisch",
+   "hinweis_lauf2": "Tierheim-Stand: Mäusehaus hoch an der rechten Wand über dem Hamster-Gehege (code/mausglas.js, MH x 2,40…2,94, z 1,80…2,50, Wandregal y 1,30, Glasboden innen 1,32, Einstreu bis 1,47 (MH.sy), Glas bis 1,74; Gitterdeckel mit Scharnier an der Wand + Riegel vorne; Gänge + Heu-Nest hinter der Frontscheibe (MTUN), 2 Etagen an der Rückwand (METAGE), Leiter, Seil, rosa Laufrad r 0,12 (MWHEEL x 2,73, z 2,33), Napf, Flasche). Drei Farbmäuse makeRatHQ('m'/'m2'/'m3') aus outro_tiere4.js, Skalierung MS 0,4. Ab Folge 15 alles fertig: applyMausGlas(O, MH_FERTIG); Mäuse z. B. auf den Etagen oder zu dritt im Laufrad. Kameras im Becken: clampMH; außen bleibt außen (x < MH.x0 - 0,03). Gecko liegt auf dem warmen Felsen (leoAt). Telefon Folge 14 + 15: Nymphensittich vs. Kampffisch (code/outro_tiere6.js: makeNymph/poseNymph = makeSittichHQ('n'), buildBetta/poseBetta). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei.",
+   "skript": "skripte/2027-01-01-tier-doku-farbmaus-rettung.md"
+  }
+ ]
+}
