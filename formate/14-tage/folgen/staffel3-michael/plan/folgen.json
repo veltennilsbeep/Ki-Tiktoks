@@ -176,9 +176,20 @@
    "ESSEN"
   ],
   "slot": "2027-01-02 18:00",
-  "status": "rendert",
+  "status": "eingeplant",
   "dauer_s": 61.0,
-  "hinweis": "Lauf B 01.01.: Stimme Richard, Take 1 (200 Wörter) nur 58,8 s → 3 kurze Sätze ergänzt, Take 2 (210 Wörter) 77,0 s roh → 61,0 s geschnitten. Neue Welt src/mall.js (Stadtgalerie mit Glasdach, x = 800). Szenen src/video_f7.js (aus video_f7.tpl.js), 3 Prüfrunden (Stills, alle Einstellungen), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 01.01. ~08:10 (1829 Bilder).",
-  "musikabstand_db": 12.1
+  "hinweis": "Lauf B 01.01.: Stimme Richard, Take 1 (200 Wörter) nur 58,8 s → 3 kurze Sätze ergänzt, Take 2 (210 Wörter) 77,0 s roh → 61,0 s geschnitten. Neue Welt src/mall.js (Stadtgalerie mit Glasdach, x = 800). Szenen src/video_f7.js (aus video_f7.tpl.js), 3 Prüfrunden (Stills, alle Einstellungen), Mix 12,1 dB. HQ-Render 2x, 1 Worker 01.01. ~07:10–15:45 (1829 Bilder). Final: −14,0 LUFS, −1,0 dBTP, 0 Schwarzbilder, 0 Flackern, Ende 0,25 s nach dem letzten Wort, crf 14 (crf 12 = 110 MB zu groß) → 83,8 MB. Eingeplant 02.01. 18:00 (TikTok + YouTube, ein Post, keine Werbung).",
+  "musikabstand_db": 12.1,
+  "metricool_id": 497851258,
+  "datei": "videos/2027-01-02-14tage-michael-teil7.mp4",
+  "michael_stand_nach": {
+   "bart": "gepflegt, kurz gestutzt (wie nach F6)",
+   "zaehne": "weiß, Lücke vorne oben",
+   "haare": "kurz, verwuschelter Seitenscheitel",
+   "kleidung": "rot kariertes Holzfällerhemd (karoTex aus src/mall.js), Jeans, weiße Sneaker; Fellweste in Rente, Seilgürtel weg",
+   "koerperhaare": "weg",
+   "geld": "aufgebraucht (Bargeld hat genau gereicht)",
+   "code": "outfit(3) in src/video_f7.tpl.js: makeMichael({...ST5, hose:'jeans', oberteil:'hemd', shirtFarbe:'#b8262a', schuhe:'sneaker'}, {bart:'gepflegt', zaehne:'weiss', weste:'sauber', armhaare:false, haare:'scheitel', bartKurz:1}) + U.shirtMat.map = karoTex() + westeAus(d) + Gürtel (0xa8905a) aus, Kragen/Manschetten dunkelrot"
+  }
  }
 ]
