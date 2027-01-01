@@ -40,7 +40,7 @@ const gu = makeGuenther(); person(gu); gu.userData.setFace = () => {};
 for (const m of [mi, miW]) { m.userData.setBartGlanz?.(1); m.userData.setStink(0); for (const f of m.userData.feet) { const hm = M({ color: 0x2a1a10 }); for (let i = 0; i < 14; i++) { const h = cyl(0.0012, 0.0012, 0.022, hm, (i % 5 - 2) * 0.018, 0.012, 0.13 + Math.floor(i / 5) * 0.03, 3); h.rotation.set(0.6 + (i % 3) * 0.3, 0, (i % 2 ? 1 : -1) * 0.4); f.add(h); } } }
 miW.userData.setStink(1.4); miW.userData.setBartGlanz = undefined;
 const mia = person(makeFrau({ shirtFarbe: '#2a2a30', oberteil: 'bluse', hose: 'jeans', bauch: 0.15 }, { haar: 0x9a3a2a, stil: 'dutt', alt: 0 })); schuerze(mia, 0x1e1e22);   // Friseurin Mia
-const fahrer = person(makeMann({ shirtFarbe: '#a8c8e8', oberteil: 'hemd', hose: 'anzug', bauch: 0.55, haarFarbe: 0x5a5048 }, { schnurrbart: 0x5a5048 })); muetze(fahrer, 0x2a3a5a);   // Busfahrer
+const fahrer = person(makeMann({ shirtFarbe: '#a8c8e8', oberteil: 'hemd', hose: 'anzug', bauch: 0.55, frisur: 'mittelscheitel', haarFarbe: 0x5a5048 }, { schnurrbart: 0x5a5048 }));    // Busfahrer (ohne Mütze: Haare stachen durch)
 const p1 = person(makeMann({ shirtFarbe: '#3a6a4a', oberteil: 'hoodie', hose: 'jeans', frisur: 'mittelscheitel', haarFarbe: 0x3a2416 })), p2 = person(makeFrau({ shirtFarbe: '#d8b040', oberteil: 'bluse', hose: 'jeans' }, { haar: 0x2a1a12, stil: 'offen' }));
 const p3 = person(makeMann({ shirtFarbe: '#5a6ad0', oberteil: 'hemd', hose: 'anzug', bauch: 0.5, haarFarbe: 0x8a8680 })), p4 = person(makeFrau({ shirtFarbe: '#3aa0a0', oberteil: 'bluse', hose: 'jeans' }, { haar: 0xb8743a, stil: 'dutt' }));
 const BGP = [[p3, [-12.0, 0, 6.4], -Math.PI / 2], [p4, [12.0, 0, 5.6], Math.PI / 2], [p1, [-1.6, 0, 2.0], 2.4], [p2, [4.8, 0, 4.2], -2.2]];
@@ -276,7 +276,7 @@ SH[16] = [(k, t) => { hideAll(); markt(); hintergrund(t); const p = SW(0.3, 0, 4
 // 17 Verbesserung Nummer eins: – Mia mit Schere
 const schereHand = (t, hoch = 0.9, on = true) => { const hp = miaHand(1, hoch); schere.visible = true; schere.position.copy(hp).add(V(0, 0.02, 0)); schere.lookAt(head(mi, 0.1)); schere.rotateY(Math.PI / 2); setSchere(t, on); return hp; };
 SH[17] = [(k, t) => { hideAll(); imStuhl('neutral', t); miaBei('grin', t, { lach: 1 }); schereHand(t, 1.1, false);
-  return { c: salonCam(k, { x0: 2.7, x1: 2.5, y0: 1.55, y1: 1.55, z0: 0.3, z1: 0.2, ty: 0.05, fov: 42 }), mode: SALON_L, draw: x => bigLabel(x, '1️⃣ VERBESSERUNG', [540, 330], since(t, S(17), 0.2), '#3ddc84') }; }];
+  const c0 = SW(-2.1, 1.95, 2.1), c1 = SW(-1.8, 1.85, 1.8), tg = SW(0.7, 1.15, -0.6); return { c: cam(c0.toArray(), c1.toArray(), tg.toArray(), tg.toArray(), k, 50, 6), mode: SALON_L, draw: x => bigLabel(x, '1️⃣ VERBESSERUNG', [540, 330], since(t, S(17), 0.2), '#3ddc84') }; }];
 // 18 die Länge. – Stempel
 SH[18] = [(k, t) => { hideAll(); imStuhl('angst', t); miaBei('grin', t); schereHand(t, 0.8);
   return { c: salonCam(k, { x0: 2.0, x1: 1.9, y0: 1.5, y1: 1.5, z0: 0.6, z1: 0.55, ty: -0.05, fov: 42 }), mode: SALON_L, draw: x => HUD.fixStamp(x, s, W, H, 'LÄNGE', clamp((t - S(18) + 0.05) / 1.0)) }; }];
@@ -286,7 +286,7 @@ SH[19] = [(k, t) => { hideAll(); const u = clamp((t - S(19)) / (T_AB - S(19) + 0
     return { c: salonCam(k, { x0: 1.5, x1: 1.4, y0: 1.75, y1: 1.72, z0: 1.75, z1: 1.6, ty: 0.0, tdy: -0.25, fov: 46 }), mode: SALON_L, draw: x => { if (u > 0.85) flash(x, proj(head(d, 0.1)), t, 6, 150); bigLabel(x, '✂️ −40 CM', [540, 330], since(t, Ws(19, 'vierzig') - 0.2, 0.2), '#ff6a6a', 'rgba(14,16,24,0.9)', 70); } }; }];
 // 20 Verbesserung Nummer zwei: – Mia mit Kamm, Haare kurz
 SH[20] = [(k, t) => { hideAll(); const d = imStuhl('grin', t, 'kurz'); SA.haufen(1); miaBei('grin', t); const hp = miaHand(1, 1.0); kamm.visible = true; kamm.position.copy(wpos(d.userData.head, [0.04, 0.34, 0.02])); kamm.rotation.set(0, d.rotation.y, 0.1);
-  return { c: salonCam(k, { x0: 2.5, x1: 2.3, y0: 1.6, y1: 1.6, ty: 0.05, fov: 40 }), mode: SALON_L, draw: x => bigLabel(x, '2️⃣ VERBESSERUNG', [540, 330], since(t, S(20), 0.2), '#3ddc84') }; }];
+  const hh = head(d, 0.1); const c0 = SW(1.25, 2.35, 0.75), c1 = SW(1.15, 2.3, 0.65); return { c: cam(c0.toArray(), c1.toArray(), hh.toArray(), hh.toArray(), k, 44, 3), mode: SALON_L, draw: x => bigLabel(x, '2️⃣ VERBESSERUNG', [540, 330], since(t, S(20), 0.2), '#3ddc84') }; }];
 // 21 der Scheitel. – Stempel, Scheitel entsteht
 SH[21] = [(k, t) => { hideAll(); const sc = t > S(21) + 0.3; const d = imStuhl('grin', t, sc ? 'scheitel' : 'kurz'); SA.haufen(1); miaBei('grin', t); kamm.visible = true; const kk = clamp((t - S(21)) / 0.4); kamm.position.copy(wpos(d.userData.head, [-0.07, 0.34, 0.14 - kk * 0.26])); kamm.rotation.set(Math.PI / 2, d.rotation.y, 0);
   return { c: faceCam(d, k, { d0: 1.6, d1: 1.5, sx: 0.0, ty: 0.15, tdy: -0.02, fov: 36, ang: 0.15 }), mode: SALON_L, draw: x => { if (sc) flash(x, proj(head(d, 0.25)), t, 5, 110); HUD.fixStamp(x, s, W, H, 'SCHEITEL', clamp((t - S(21) + 0.05) / 1.0)); } }; }];
@@ -299,12 +299,14 @@ SH[23] = [(k, t) => { hideAll(); const d = imStuhl('grin', t, 'scheitel'); SA.ha
 // 24 Verbesserung Nummer drei: – Trimmer
 const trimmerHand = (t, an = false) => { trimmer.visible = true; const hb = wpos(mi.userData.head, [0.07 + (an ? Math.sin(t * 20) * 0.012 : 0), -0.03, 0.2]); trimmer.position.copy(hb); trimmer.lookAt(head(mi, 0.0)); trimmer.rotateX(Math.PI / 2); return hb; };
 SH[24] = [(k, t) => { hideAll(); imStuhl('neutral', t, 'scheitel'); SA.haufen(1); miaBei('grin', t); const hp = miaHand(1, 0.9); trimmer.visible = true; trimmer.position.copy(hp).add(V(0, 0.05, 0)); trimmer.rotation.set(0, 0, 0.2);
-  return { c: salonCam(k, { x0: 2.6, x1: 2.4, y0: 1.5, y1: 1.5, z0: 0.35, z1: 0.3, ty: 0.0, fov: 42 }), mode: SALON_L, draw: x => bigLabel(x, '3️⃣ VERBESSERUNG', [540, 330], since(t, S(24), 0.2), '#3ddc84') }; }];
+  return { c: salonCam(k, { x0: 2.2, x1: 2.05, y0: 1.25, y1: 1.3, z0: 1.3, z1: 1.2, ty: 0.0, fov: 44 }), mode: SALON_L, draw: x => bigLabel(x, '3️⃣ VERBESSERUNG', [540, 330], since(t, S(24), 0.2), '#3ddc84') }; }];
 // 25 der Bart. – Stempel
 SH[25] = [(k, t) => { hideAll(); const d = imStuhl('neutral', t, 'scheitel'); SA.haufen(1); miaBei('neutral', t); trimmerHand(t, true);
-  return { c: faceCam(d, k, { d0: 1.55, d1: 1.45, sx: 0.1, ty: -0.05, tdy: -0.06, fov: 36, ang: 0.05 }), mode: SALON_L, draw: x => HUD.fixStamp(x, s, W, H, 'BART', clamp((t - S(25) + 0.05) / 1.0)) }; }];
+  return { c: faceCam(d, k, { d0: 1.9, d1: 1.75, sx: 0.1, ty: -0.05, tdy: -0.06, fov: 36, ang: 0.05 }), mode: SALON_L, draw: x => HUD.fixStamp(x, s, W, H, 'BART', clamp((t - S(25) + 0.05) / 1.0)) }; }];
 // 26 Mia stutzt ihn passend zur Frisur. – Bart wird kürzer
-SH[26] = [(k, t) => { hideAll(); const u = clamp((t - S(26)) / (S(27) - S(26) - 0.3)); const d = imStuhl('neutral', t, 'scheitel', ease(u)); SA.haufen(1); miaBei('grin', t); if (u < 0.95) trimmerHand(t, true);
+SH[26] = [(k, t) => { hideAll(); const u = clamp((t - S(26)) / (S(27) - S(26) - 0.3)); const d = imStuhl('neutral', t, 'scheitel', ease(u)); SA.haufen(1); miaBei('grin', t); trimmerHand(t, true); const hh = head(d, -0.05);
+  const c0 = SW(1.45, 1.5, 0.95), c1 = SW(1.4, 1.5, 0.85); return { c: cam(c0.toArray(), c1.toArray(), hh.toArray(), hh.toArray(), k, 38, 3), mode: SALON_L, draw: x => bigLabel(x, '🧔 PASSEND GESTUTZT', [540, 330], since(t, Ws(26, 'stutzt') - 0.2, 0.2), '#3ddc84') }; },
+  (k, t) => { hideAll(); const u = clamp((t - S(26)) / (S(27) - S(26) - 0.3)); const d = imStuhl('neutral', t, 'scheitel', ease(u)); SA.haufen(1); miaBei('grin', t); if (u < 0.95) trimmerHand(t, true);
   return { c: salonCam(k, { x0: 2.0, x1: 1.9, y0: 1.58, y1: 1.58, z0: -0.2, z1: -0.25, ty: 0.0, fov: 36 }), mode: SALON_L, draw: x => { bigLabel(x, '🧔 PASSEND GESTUTZT', [540, 330], since(t, Ws(26, 'stutzt') - 0.2, 0.2), '#3ddc84'); if (u > 0.9) flash(x, proj(head(d, -0.05)), t, 6, 120); } }; }];
 // 27 Günther will auch geföhnt werden. – Günther auf der Ablage, Mia mit Föhn
 const GU_ABL = () => SW(2.2, 0.91, -1.1);

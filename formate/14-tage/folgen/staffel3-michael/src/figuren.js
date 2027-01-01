@@ -122,9 +122,9 @@ function kurzHaar(d, scheitel) { const U = d.userData, H = U.head; SEED = scheit
   for (let k = 0; k < 7; k++) { const zc = 0.115 - k * 0.036; const pts = []; for (let i = 0; i <= 5; i++) { const x = PX - (0.138 + PX) * i / 5; const r2 = x * x + zc * zc; pts.push(V(x, (r2 < 0.0256 ? top(x, zc) : 0.16) + 0.01 + 0.012 * Math.sin(i / 5 * Math.PI) + (R() - 0.5) * 0.006 * wir, zc)); }
      add(lockGeo(pts, () => 0.044, () => 0.009, { u0: 0.5 + k * 0.2, uw: 0.2, ns: 18, nw: 6, normal: NRM })); }
   // verwuschelte Spitzen, die vorne/oben abstehen
-  for (let k = 0; k < (scheitel ? 6 : 11); k++) { const x = PX + 0.02 + R() * 0.12 * (scheitel ? 1 : 0.9) - (scheitel ? 0 : 0.06), z = 0.11 - R() * 0.2; const y = top(Math.min(Math.abs(x), 0.15), z) + 0.03;
+  for (let k = 0; k < (scheitel ? 4 : 6); k++) { const x = PX + 0.02 + R() * 0.12 * (scheitel ? 1 : 0.9) - (scheitel ? 0 : 0.06), z = 0.11 - R() * 0.2; const y = top(Math.min(Math.abs(x), 0.15), z) + 0.03;
     const dir = V(0.4 + (R() - 0.5) * 0.6 * wir, 0.35 + R() * 0.3, (R() - 0.2) * 0.6).normalize();
-    add(lockGeo([V(x, y - 0.012, z), V(x, y, z).addScaledVector(dir, 0.025), V(x, y, z).addScaledVector(dir, 0.045 + R() * 0.02)], s => 0.024 * (1 - 0.7 * s), () => 0.007, { ns: 8, nw: 4, normal: () => V(0, 1, 0) })); }
+    add(lockGeo([V(x, y - 0.012, z), V(x, y, z).addScaledVector(dir, 0.018), V(x, y, z).addScaledVector(dir, 0.03 + R() * 0.01)], s => 0.026 * (1 - 0.6 * s), () => 0.007, { ns: 8, nw: 4, normal: () => V(0, 1, 0) })); }
   // Seiten + Hinterkopf kurz (über den Ohren, Nacken)
   const NL = 22; for (let k = 0; k < NL; k++) { const th = 1.45 + (Math.PI * 2 - 2.9) * k / (NL - 1); const gap = 0.004 + (k % 2) * 0.002;
     const bk = smooth(0.1, 0.9, -Math.cos(th)); const e1 = 0.3 - 0.32 * bk; const pts = []; for (let i = 0; i <= 3; i++) { const v = i / 3; pts.push(onSkull(th, 0.95 + (e1 - 0.95) * v, gap + 0.003 * Math.sin(v * Math.PI))); }

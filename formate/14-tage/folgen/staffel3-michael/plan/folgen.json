@@ -153,9 +153,9 @@
    "HANDY"
   ],
   "slot": "2027-01-02 10:00",
-  "status": "skript",
+  "status": "rendert",
   "dauer_s": 62.1,
-  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen folgen (src/video_f6.js).",
+  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen src/video_f6.js (aus video_f6.tpl.js), Landstraße/Bus src/bus.js, Salon src/salon.js, 3 Prüfrunden (Stills + 2× Kontaktblatt 1 Bild/s), Mix 12,2 dB. HQ-Render 2x, 1 Worker seit 01.01. ~07:35 aus /home/claude/r6 (1869 Bilder, ~20 s/Bild).",
   "michael_stand_nach": {
    "bart": "gepflegt, etwas kürzer gestutzt (setBartKurz(1))",
    "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
