@@ -101,7 +101,7 @@
    "FRISEUR"
   ],
   "slot": "2027-01-01 10:00",
-  "status": "render",
+  "status": "eingeplant",
   "dauer_s": 61.4,
   "michael_stand_nach": {
    "bart": "gepflegt (wie nach F1)",
@@ -113,8 +113,10 @@
    "naegel": "lang wie F0",
    "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false }) in src/figuren.js"
   },
-  "hinweis": "Lauf A 31.12.: Stimme Richard 1 Take (77,8 s roh → 61,4 s geschnitten, 192 Wörter). Szenen src/video_f4.js + src/fell.js (3D-Fell in 18 Rasier-Bändern pro Region, Eichhörnchen), 3 Prüfrunden (Stills + Kontaktblatt 1 Bild/s), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 31.12. ~06:35 aus /home/claude/r4 (1843 Bilder, ~24 s/Bild).",
-  "musikabstand_db": 12.1
+  "hinweis": "Lauf A 31.12.: Stimme Richard 1 Take (77,8 s roh → 61,4 s geschnitten, 192 Wörter). Szenen src/video_f4.js + src/fell.js (3D-Fell in 18 Rasier-Bändern pro Region, Eichhörnchen), 3 Prüfrunden (Stills + Kontaktblatt 1 Bild/s), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 31.12. ~06:35 aus /home/claude/r4 (1843 Bilder, ~24 s/Bild). Render fertig 01.01. 00:35 (nach einem Sitzungs-Neustart 08:41 fortgesetzt, 17–50 s/Bild, Fell-Nahaufnahmen am teuersten), 0 Schwarzbilder/Flackern, −14,0 LUFS/−1,0 dBTP, Ende 0,25 s nach dem letzten Wort. Export crf 15 (85 MB; crf 14 > 100 MB). Eingeplant 01.01. 10:00 TikTok + YouTube (Metricool 497060199). Hook: alter Hof-Hook (Nils' Ecke-Hook HOOK2 als Entwurf gebaut, ohne sein Okay nicht gerendert).",
+  "musikabstand_db": 12.1,
+  "metricool_id": 497060199,
+  "video": "videos/2027-01-01-14tage-michael-teil4.mp4"
  },
  {
   "n": 5,

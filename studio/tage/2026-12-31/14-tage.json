@@ -1,6 +1,33 @@
 {
  "videos": [
   {
+   "id": "2027-01-01-14tage-michael-teil4",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 4 – Körperhaare: Eichhörnchen hält ihn für einen Baum, Baumharz-Waxing (Günther klebt fest), Rasierer von 2021, alte Armbanduhr unterm Fell, Haar-Kissen, Ziege frisst die Rückenhaare",
+   "dauer": "61 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-01 10:00",
+   "metricool_id": 497060199,
+   "vorschau": "vorschau/2027-01-01-14tage-michael-teil4.mp4",
+   "skript": "skripte/michael-f4.md",
+   "was_neu": [
+    "Verlierer-Folge Abstimmung 2 (Vorlauf → KÖRPERHAARE)",
+    "neues 3D-Fell (Arme, Brust/Bauch, Rücken), wird beim Rasieren in Bändern weniger",
+    "neue Figur: Eichhörnchen",
+    "Länge 61 s (Nils' Regel 1:00–1:08)",
+    "Rückblende mit Michael selbst + Schublade von oben (Flammy), Abstimmung vor Karo ohne Welt"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills aller Einstellungen + Kontaktblatt 1 Bild/s, ~25 Kameras/Stagings korrigiert (Harz-Szenen, Ziege auf Strohballen, Batterien, Kissen)",
+    "Final 2× Supersampling: −14,0 LUFS, −1,0 dBTP, Musik 12,1 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder, 0 Flackern, crf 15, 85 MB"
+   ],
+   "upload": {
+    "text": "Tag 4: Michael zieht seine Weste aus – und ein Eichhörnchen hält ihn für einen Baum 🐿️🌳 … Geld oder Friseur? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 4 #shorts"
+   }
+  },
+  {
    "id": "2027-01-01-14tage-michael-teil5",
    "format": "14 Tage bis zum Date (ron.films)",
    "titel": "Michael Tag 5 – Geld: Kartoffel beim Bäcker, Wochenmarkt, „Fleisch!“, Lächeln, Holz-Günther, Socken an Touristen, 60 € = 200 Eier",

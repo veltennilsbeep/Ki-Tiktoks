@@ -180,7 +180,7 @@ const eckeCam = (k, o = {}) => { const b = V(...ECKE_P); const y = HU.FY + (o.y 
 // Herzen über dem Kopf (er denkt an Steffi) – absurder Widerspruch zum Waldschrat-Look
 function herzen(x, p, t, n = 6) { if (!p) return; x.save(); for (let i = 0; i < n; i++) { const f = (t * 0.55 + i / n) % 1; const X = p[0] + (i % 2 ? 1 : -1) * (120 + (i % 3) * 35) * s + Math.sin(i * 2.3 + t * 2) * 18 * s, Y = p[1] + 60 * s - f * 170 * s; const sz = (44 + (i % 3) * 14) * s * (0.7 + 0.3 * Math.sin(f * Math.PI));
     x.globalAlpha = Math.min(1, Math.sin(f * Math.PI) * 1.4); x.fillStyle = ['#ff4d6d', '#ff8ac8', '#ff2d55'][i % 3]; x.strokeStyle = 'rgba(40,10,20,0.55)'; x.lineWidth = 3 * s; x.beginPath(); x.moveTo(X, Y + sz * 0.35); x.bezierCurveTo(X - sz, Y - sz * 0.35, X - sz * 0.45, Y - sz, X, Y - sz * 0.45); x.bezierCurveTo(X + sz * 0.45, Y - sz, X + sz, Y - sz * 0.35, X, Y + sz * 0.35); x.fill(); x.stroke(); } x.restore(); }
-const HOOK2 = true;   // Nils 31.12.: neuer Hook in der sauberen Ecke
+const HOOK2 = false;   // Nils 31.12.: neuer Hook in der sauberen Ecke – für Tag 4 nicht gerendert (kein Okay vor dem Render), Vorlage für nächste Folgen (true setzen)
 const SH = [];
 // 0 Das ist Michael. – Hof, sauber nach Tag 3, weiße Weste
 SH[0] = [(k, t) => { hideAll(); const d = place(mi, VNP, 0.1, {}, 'smug', t);
