@@ -102,3 +102,6 @@
 - Teil 1 bekommt Musik „Day“ und wird in Maximal-Qualität neu gerendert (v1–v6 waren noch Vorschau-Qualität).
 - Render-Lehre (19.12.): Zwei Worker mit 2× Supersampling + 4× MSAA sprengen den Speicher (8 GB), nach 3 Grafik-Abstürzen sperrt Chrome WebGL. Lösung: nur das RenderPass-Ziel mit MSAA (renderTarget2 ohne), bei Kontextverlust den ganzen Browser neu starten (render.mjs). Danach liefen 2 Worker ohne Absturz (~9–14 s/Bild). Abschnitte so wählen, dass ein Hintergrund-Job < 2 h bleibt (≈ 10,5 s Video pro Abschnitt).
 - Fertig: Teil 1 v7 (Maximal-Qualität, Musik „Day“), Teil 2 v2, Teil 3 – alle drei bereit zum Hochladen.
+
+| 01.01. | Gondel T1 / T2 | TikTok / YouTube | 1.071 / 806 · YouTube 8.309 / 3.240 | Ø 31 / 26 s | – | Stand 01.01.; zwölfter leerer Tag, Abos 2.210, bis 08.01. nichts eingeplant |
+- 01.01. (Analyse): Zwölfter leerer Tag. Achterbahn weiter ohne Freigabe (DB `skripte` leer seit 15.12.), Abos stehen bei 2.210. Frühester Post 03.01., wenn Nils heute freigibt.

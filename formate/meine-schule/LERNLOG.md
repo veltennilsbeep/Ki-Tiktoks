@@ -165,3 +165,4 @@ Nächste Folge: A nicht „Durchhalten“, F nicht „Opfer“, D/E wechseln (ni
 - roblox-schule-video (06.12., als neue SKILL.md an Nils geschickt): Stimme = Adam normal ohne Pitch (Nils: alle Pitch-/Voice-Design-Hörproben schlecht, „bleiben bei dem, was wir bisher gemacht haben“); Pausenliste vor jedem Schnitt frisch erzeugen + `check_cut.py`.
 
 - 31.12. (Analyse): Elfter leerer Tag (Tims Haus), Zahlen eingefroren (T6 31,3k / T7 18,0k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
+- 01.01. (Analyse): Zwölfter leerer Tag (Tims Haus), Zahlen eingefroren (T6 31,4k / T7 18,1k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
