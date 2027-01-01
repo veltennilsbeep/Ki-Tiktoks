@@ -534,3 +534,4 @@ export function chicken(col = 0xf4f0e8) { const g = new THREE.Group(); const fm 
   for (let i = 0; i < 3; i++) head.add(sphere(0.018, red, 0, 0.06, -0.02 + i * 0.022, 6)); head.add(sphere(0.016, red, 0, -0.04, 0.05, 6)); for (const s of [-1, 1]) head.add(sphere(0.01, M({ color: 0x101010 }), s * 0.05, 0.012, 0.03, 6));
   for (const s of [-1, 1]) { g.add(cyl(0.008, 0.008, 0.12, yel, s * 0.05, 0.07, 0.01, 5)); const f = box(0.04, 0.008, 0.05, yel, s * 0.05, 0.005, 0.03); g.add(f); const w = sphere(0.08, fm, s * 0.1, 0.23, -0.02, 10); w.scale.set(0.3, 0.7, 1.1); g.add(w); }
   g.traverse(o => { if (o.isMesh) o.castShadow = true; }); return g; }
+export { firGeo, barkTex, birchCrown, birkeTex, fernGeo, rock, logX, floorTile };   // Folge 6: Landstraße (bus.js)

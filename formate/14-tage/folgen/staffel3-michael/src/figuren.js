@@ -114,22 +114,22 @@ function kurzHaar(d, scheitel) { const U = d.userData, H = U.head; SEED = scheit
   const PX = scheitel ? -0.07 : 0.0; const wir = scheitel ? 0.5 : 1.0; const NRM = p => p.clone().sub(V(0, 0.16, 0)).normalize();
   // Oberkopf: Strähnen vom Scheitel zur rechten Seite (Volumen, Spitzen verwuschelt)
   for (let k = 0; k < 9; k++) { const zc = 0.128 - k * 0.03; const pts = []; const n = 8;
-    for (let i = 0; i <= n; i++) { const x = PX + (0.15 - PX) * i / n; const xx = Math.min(x, 0.15); const r2 = xx * xx + zc * zc; const y = r2 < 0.0256 ? top(xx, zc) : 0.16; const vol = 0.022 * Math.sin(i / n * Math.PI) * (1 - 0.3 * k / 8) + (k === 0 ? 0.02 * Math.sin(i / n * Math.PI) : 0);
+    for (let i = 0; i <= n; i++) { const x = PX + (0.138 - PX) * i / n; const xx = Math.min(x, 0.138); const r2 = xx * xx + zc * zc; const y = r2 < 0.0256 ? top(xx, zc) : 0.16; const vol = 0.022 * Math.sin(i / n * Math.PI) * (1 - 0.3 * k / 8) + (k === 0 ? 0.02 * Math.sin(i / n * Math.PI) : 0);
       pts.push(V(xx, y + 0.01 + vol + (R() - 0.5) * 0.008 * wir, zc - 0.003 * i + (R() - 0.5) * 0.01 * wir)); }
-    const e = pts[pts.length - 1]; pts.push(V(0.161, e.y - 0.045, e.z - 0.01 + (R() - 0.5) * 0.02 * wir));
+    
     add(lockGeo(pts, s => 0.042 - 0.015 * smooth(0.8, 1, s), s => 0.011 * (1 - 0.5 * smooth(0.85, 1, s)), { u0: k * 0.2, uw: 0.22, ns: 24, nw: 6, normal: NRM, curl: (s) => 0.006 * wir * Math.sin(s * 9 + k * 1.7) * smooth(0.4, 0.9, s) })); }
   // Oberkopf: kürzere Seite links vom Scheitel
-  for (let k = 0; k < 7; k++) { const zc = 0.115 - k * 0.036; const pts = []; for (let i = 0; i <= 5; i++) { const x = PX - (0.15 + PX) * i / 5; const r2 = x * x + zc * zc; pts.push(V(x, (r2 < 0.0256 ? top(x, zc) : 0.16) + 0.01 + 0.012 * Math.sin(i / 5 * Math.PI) + (R() - 0.5) * 0.006 * wir, zc)); }
-    const e = pts[pts.length - 1]; pts.push(V(-0.159, e.y - 0.045, e.z - 0.01)); add(lockGeo(pts, () => 0.044, () => 0.009, { u0: 0.5 + k * 0.2, uw: 0.2, ns: 18, nw: 6, normal: NRM })); }
+  for (let k = 0; k < 7; k++) { const zc = 0.115 - k * 0.036; const pts = []; for (let i = 0; i <= 5; i++) { const x = PX - (0.138 + PX) * i / 5; const r2 = x * x + zc * zc; pts.push(V(x, (r2 < 0.0256 ? top(x, zc) : 0.16) + 0.01 + 0.012 * Math.sin(i / 5 * Math.PI) + (R() - 0.5) * 0.006 * wir, zc)); }
+     add(lockGeo(pts, () => 0.044, () => 0.009, { u0: 0.5 + k * 0.2, uw: 0.2, ns: 18, nw: 6, normal: NRM })); }
   // verwuschelte Spitzen, die vorne/oben abstehen
   for (let k = 0; k < (scheitel ? 6 : 11); k++) { const x = PX + 0.02 + R() * 0.12 * (scheitel ? 1 : 0.9) - (scheitel ? 0 : 0.06), z = 0.11 - R() * 0.2; const y = top(Math.min(Math.abs(x), 0.15), z) + 0.03;
     const dir = V(0.4 + (R() - 0.5) * 0.6 * wir, 0.35 + R() * 0.3, (R() - 0.2) * 0.6).normalize();
     add(lockGeo([V(x, y - 0.012, z), V(x, y, z).addScaledVector(dir, 0.025), V(x, y, z).addScaledVector(dir, 0.045 + R() * 0.02)], s => 0.024 * (1 - 0.7 * s), () => 0.007, { ns: 8, nw: 4, normal: () => V(0, 1, 0) })); }
   // Seiten + Hinterkopf kurz (über den Ohren, Nacken)
-  const NL = 20; for (let k = 0; k < NL; k++) { const th = 1.45 + (Math.PI * 2 - 2.9) * k / (NL - 1); const gap = 0.006 + (k % 2) * 0.003;
-    const bk = smooth(0.1, 0.9, -Math.cos(th)); const e1 = 0.1 - 0.12 * bk; const pts = []; for (let i = 0; i <= 3; i++) { const v = i / 3; pts.push(onSkull(th, 0.95 + (e1 - 0.95) * v, gap + 0.003 * Math.sin(v * Math.PI))); }
+  const NL = 22; for (let k = 0; k < NL; k++) { const th = 1.45 + (Math.PI * 2 - 2.9) * k / (NL - 1); const gap = 0.004 + (k % 2) * 0.002;
+    const bk = smooth(0.1, 0.9, -Math.cos(th)); const e1 = 0.3 - 0.32 * bk; const pts = []; for (let i = 0; i <= 3; i++) { const v = i / 3; pts.push(onSkull(th, 0.95 + (e1 - 0.95) * v, gap + 0.003 * Math.sin(v * Math.PI))); }
     if (bk > 0.02) { const e = pts[3], out = V(e.x, 0, e.z).normalize(); const Lb = 0.14 * bk; pts.push(V(e.x, e.y - Lb * 0.5, e.z).addScaledVector(out, 0.002), V(e.x * 0.88, e.y - Lb, e.z * 0.88)); }
-    add(lockGeo(pts, s => 0.06 - 0.02 * smooth(0.8, 1, s), s => 0.009 * (1 - 0.6 * smooth(0.8, 1, s)), { u0: k * 0.31, uw: 0.25, ns: 14, nw: 6 }), k % 7 === 3 ? grau : mat); }
+    add(lockGeo(pts, s => 0.055 - 0.02 * smooth(0.8, 1, s), s => 0.007 * (1 - 0.6 * smooth(0.8, 1, s)), { u0: k * 0.31, uw: 0.25, ns: 14, nw: 6 }), k % 7 === 3 ? grau : mat); }
   for (const sx of [-1, 1]) add(lockGeo([onSkull(sx * 1.32, 0.45, 0.013), onSkull(sx * 1.42, 0.26, 0.013), onSkull(sx * 1.48, 0.08, 0.012)], () => 0.034, () => 0.006, { ns: 10, nw: 4 }), grau);   // graue Schläfen
   if (scheitel) add(lockGeo([V(PX, top(PX, 0.125) + 0.013, 0.125), V(PX, top(PX, 0.02) + 0.013, 0.02), V(PX, top(PX, -0.09) + 0.013, -0.09)], () => 0.0035, () => 0.0006, { bulge: 0 }), M({ color: 0x1a120c }));
   return g; }
@@ -147,8 +147,8 @@ function ranke(d) { const U = d.userData, H = U.head; const g = new THREE.Group(
   // Blüten (weiß-rosa, mit gelber Mitte), wachsen mit setBluete
   const B = new THREE.Group(); g.add(B); const pm = [M({ color: 0xfff4f6, roughness: 0.6 }), M({ color: 0xffb8d0, roughness: 0.6 }), M({ color: 0xfff08a, roughness: 0.6 })], cm = M({ color: 0xf0b820, roughness: 0.5 });
   for (let i = 0; i < 13; i++) { const u = (i + 0.5) / 13; const p = cur.getPoint(u); const n = p.clone().sub(V(0, 0.16, 0)).normalize(); const f = new THREE.Group(); f.position.copy(p).addScaledVector(n, 0.012); f.lookAt(p.clone().addScaledVector(n, 1)); const m = pm[i % 3];
-    for (let k = 0; k < 5; k++) { const pe = new THREE.Mesh(new THREE.SphereGeometry(0.013, 10, 6), m); pe.scale.set(1, 0.55, 0.3); const a = k / 5 * Math.PI * 2; pe.position.set(Math.cos(a) * 0.013, Math.sin(a) * 0.013, 0); pe.rotation.z = a; f.add(pe); }
-    f.add(sphere(0.007, cm, 0, 0, 0.004, 8)); f.userData.ph = i * 0.07; B.add(f); }
+    for (let k = 0; k < 5; k++) { const pe = new THREE.Mesh(new THREE.SphereGeometry(0.019, 10, 6), m); pe.scale.set(1, 0.55, 0.3); const a = k / 5 * Math.PI * 2; pe.position.set(Math.cos(a) * 0.019, Math.sin(a) * 0.019, 0); pe.rotation.z = a; f.add(pe); }
+    f.add(sphere(0.01, cm, 0, 0, 0.005, 8)); f.userData.ph = i * 0.07; B.add(f); }
   g.userData.setBluete = (k) => B.children.forEach(f => { const v = Math.max(0, Math.min(1, (k - f.userData.ph * 0.5) * 1.6)); f.visible = v > 0.01; f.scale.setScalar(Math.max(0.001, v)); });
   g.traverse(o => { if (o.isMesh) o.castShadow = true; }); g.visible = false; return g; }
 // Lathe-Rumpf mit vorne offener Lücke (Weste): eigene Kopie, damit daniel.js-Optionen nicht kollidieren
