@@ -203,7 +203,7 @@ function buildOutro() {
   // Tiere: Nymphensittich links (auf einem Ast), Kampffisch rechts (schwebt im Wasser-Feld)
   OU.sWrap = group(OU.bub, [-0.15, -0.19, 0.05], [0.1, 0.45, 0]); OU.nym = makeNymph(); OU.sWrap.add(OU.nym);
   add(OU.sWrap, new THREE.CylinderGeometry(0.006, 0.006, 0.11, 10).rotateZ(PI / 2), mat('#a0764a'), [0, -0.002, 0.005], [0, 0, 0], 1, { group: 'nymPerch' });
-  OU.cWrap = group(OU.bub, [0.15, -0.06, 0.05], [0, -0.9, 0]); OU.fish = buildBetta('blue'); OU.cWrap.add(OU.fish);
+  OU.cWrap = group(OU.bub, [0.15, -0.06, 0.05], [0, -1.35, 0]); OU.fish = buildBetta('blue'); OU.cWrap.add(OU.fish);
 
 }
 buildOutro();
@@ -341,7 +341,7 @@ function applyOutro(tc) {
   OU.bub.visible = tc >= BUB; OU.bub.scale.setScalar(Math.max(0.001, bk)); OU.bub.position.set(0.02 - (1 - bk) * 0.2, 0.52 + (1 - bk) * 0.15, -0.35);
   const pa = easeOutBack(clamp01((tc - OPT_A + 0.05) / 0.35)), pb = easeOutBack(clamp01((tc - OPT_B + 0.05) / 0.35));
   OU.sWrap.visible = pa > 0.01; OU.sWrap.scale.setScalar(NYM_S * Math.max(0.001, pa)); { const up = UD(tc, OPT_A, OPT_A + 0.15, OPT_A + 0.7, OPT_A + 0.9); poseNymph(OU.nym, { x: 0, y: 0, z: 0, rot: 0, tf: tc, look: Math.sin(tc * 1.3) * 0.3 * (1 - up), tiltH: 0.3 * up, puff: 0.2 * up, ph: 0.4 }); if (OU.nym.userData.crest) OU.nym.userData.crest.rotation.x = 0.35 * up; }
-  OU.cWrap.visible = pb > 0.01; OU.cWrap.scale.setScalar(FISH_S * Math.max(0.001, pb)); { const up = UD(tc, OPT_B, OPT_B + 0.15, OPT_B + 0.7, OPT_B + 0.9); poseBetta(OU.fish, { tm: tc, swim: 0.3 + 0.4 * up, flare: up }); OU.cWrap.position.y = -0.06 + Math.sin(tc * 1.7) * 0.006; OU.cWrap.rotation.y = -0.9 + Math.sin(tc * 0.9) * 0.25; }
+  OU.cWrap.visible = pb > 0.01; OU.cWrap.scale.setScalar(FISH_S * Math.max(0.001, pb)); { const up = UD(tc, OPT_B, OPT_B + 0.15, OPT_B + 0.7, OPT_B + 0.9); poseBetta(OU.fish, { tm: tc, swim: 0.3 + 0.4 * up, flare: up }); OU.cWrap.position.y = -0.06 + Math.sin(tc * 1.7) * 0.006; OU.cWrap.rotation.y = -1.35 + Math.sin(tc * 0.9) * 0.15; }
   const zo = smooth(U(tc, PICK - 0.1, BUB + 0.45));
   const cp = [lerp(0.1, 0.0, zo) + Math.sin(tc * 0.7) * 0.01, lerp(0.42, 0.55, zo), lerp(0.62, 1.25, zo)], ct = [0, lerp(0.1, 0.36, zo), lerp(-0.3, -0.33, zo)];
   const cs = r * 0.0025;
