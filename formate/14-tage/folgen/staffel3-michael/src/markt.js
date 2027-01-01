@@ -20,15 +20,15 @@ function ctex(c, rx = 1, ry = 1) { const t = new THREE.CanvasTexture(c); t.color
 const hex = (n) => '#' + n.toString(16).padStart(6, '0');
 
 // ---------- Texturen ----------
-function pflaster() { const [c, x] = cv(1024); const r = rng(31); x.fillStyle = '#7a746a'; x.fillRect(0, 0, 1024, 1024);
+export function pflaster() { const [c, x] = cv(1024); const r = rng(31); x.fillStyle = '#7a746a'; x.fillRect(0, 0, 1024, 1024);
   const n = 16, s = 1024 / n; for (let j = 0; j < n * 2; j++) for (let i = -1; i <= n; i++) { const ox = (j % 2) * s / 2; const px = i * s + ox, py = j * s / 2; const l = 0.75 + r() * 0.35, w = s * (0.84 + r() * 0.08), h = s / 2 * (0.8 + r() * 0.1);
     const g = x.createRadialGradient(px + w / 2 - 6, py + h / 2 - 5, 2, px + w / 2, py + h / 2, w * 0.7); const b = [150, 142, 128].map(v => v * l | 0); g.addColorStop(0, `rgb(${b[0] + 18},${b[1] + 16},${b[2] + 14})`); g.addColorStop(1, `rgb(${b[0] - 20},${b[1] - 20},${b[2] - 20})`);
     x.fillStyle = g; x.beginPath(); x.roundRect(px + 3, py + 3, w, h, 10); x.fill(); }
   for (let i = 0; i < 30000; i++) { x.fillStyle = r() < 0.5 ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.04)'; x.fillRect(r() * 1024, r() * 1024, 2, 2); }
   for (let i = 0; i < 40; i++) { const px = r() * 1024, py = r() * 1024, rr = 20 + r() * 60; const g = x.createRadialGradient(px, py, 0, px, py, rr); g.addColorStop(0, 'rgba(40,34,24,0.12)'); g.addColorStop(1, 'rgba(40,34,24,0)'); x.fillStyle = g; x.fillRect(px - rr, py - rr, rr * 2, rr * 2); }
   return ctex(c, 1, 1); }
-function asphalt() { const [c, x] = cv(512); const r = rng(12); x.fillStyle = '#4e5056'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 26000; i++) { const v = r(); x.fillStyle = v < 0.5 ? 'rgba(0,0,0,0.12)' : 'rgba(255,255,255,0.07)'; x.fillRect(r() * 512, r() * 512, 2, 2); } return ctex(c, 1, 1); }
-function gehweg() { const [c, x] = cv(512); const r = rng(14); x.fillStyle = '#a8a296'; x.fillRect(0, 0, 512, 512); for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { x.fillStyle = `rgba(${r() < 0.5 ? '255,255,255' : '0,0,0'},${r() * 0.06})`; x.fillRect(i * 64 + 1, j * 64 + 1, 62, 62); }
+export function asphalt() { const [c, x] = cv(512); const r = rng(12); x.fillStyle = '#4e5056'; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 26000; i++) { const v = r(); x.fillStyle = v < 0.5 ? 'rgba(0,0,0,0.12)' : 'rgba(255,255,255,0.07)'; x.fillRect(r() * 512, r() * 512, 2, 2); } return ctex(c, 1, 1); }
+export function gehweg() { const [c, x] = cv(512); const r = rng(14); x.fillStyle = '#a8a296'; x.fillRect(0, 0, 512, 512); for (let j = 0; j < 8; j++) for (let i = 0; i < 8; i++) { x.fillStyle = `rgba(${r() < 0.5 ? '255,255,255' : '0,0,0'},${r() * 0.06})`; x.fillRect(i * 64 + 1, j * 64 + 1, 62, 62); }
   x.strokeStyle = 'rgba(70,64,56,0.5)'; x.lineWidth = 2; for (let i = 0; i <= 8; i++) { x.beginPath(); x.moveTo(i * 64, 0); x.lineTo(i * 64, 512); x.stroke(); x.beginPath(); x.moveTo(0, i * 64); x.lineTo(512, i * 64); x.stroke(); } return ctex(c, 1, 1); }
 function stripes(a, b, n = 8) { const [c, x] = cv(256, 64); for (let i = 0; i < n; i++) { x.fillStyle = i % 2 ? a : b; x.fillRect(i * 256 / n, 0, 256 / n + 1, 64); } for (let i = 0; i < 2000; i++) { x.fillStyle = 'rgba(0,0,0,0.04)'; x.fillRect(Math.random() * 256, Math.random() * 64, 2, 2); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; return t; }
 function holzTex(col = '#8a5a32', seed = 3) { const [c, x] = cv(256); const r = rng(seed); x.fillStyle = col; x.fillRect(0, 0, 256, 256); for (let i = 0; i < 120; i++) { x.strokeStyle = `rgba(40,20,8,${0.08 + r() * 0.15})`; x.lineWidth = 1 + r() * 2; const py = r() * 256; x.beginPath(); x.moveTo(0, py); x.bezierCurveTo(80, py + r() * 8 - 4, 170, py + r() * 8 - 4, 256, py + r() * 6 - 3); x.stroke(); } return ctex(c); }
@@ -70,7 +70,7 @@ function fassadeTex(w, h, o, r) { const PX = 96; const [c, x] = cv(Math.round(w 
   return { tex: ctex(c), fl, nf, EG, FH, fw, fh }; }
 
 // Haus: Breite w (entlang der Front), Tiefe d, Traufhöhe h, Giebel zur Front. Front zeigt lokal nach +z, Ursprung = Mitte der Frontunterkante.
-function haus(w, d, h, o, r) { const g = new THREE.Group(); const F = fassadeTex(w, h, o, r);
+export function haus(w, d, h, o, r) { const g = new THREE.Group(); const F = fassadeTex(w, h, o, r);
   const putzM = new THREE.MeshStandardMaterial({ color: new THREE.Color(o.putz), roughness: 0.92 }); const frontM = new THREE.MeshStandardMaterial({ map: F.tex, roughness: 0.9 });
   const body = box(w, h, d, [putzM, putzM, putzM, putzM, frontM, putzM], 0, h / 2, -d / 2); g.add(body);
   // Giebel (Putz/Fachwerk) + Dach mit Überstand
@@ -95,17 +95,17 @@ function haus(w, d, h, o, r) { const g = new THREE.Group(); const F = fassadeTex
   g.traverse(k => { if (k.isMesh) { k.castShadow = true; k.receiveShadow = true; } }); return g; }
 
 // einfache Hinterhäuser (weit weg / zweite Reihe): Box + Dach, Fenster per Textur
-function hinterhaus(w, d, h, putz, dach, r) { const g = new THREE.Group(); const [c, x] = cv(256, 256); x.fillStyle = putz; x.fillRect(0, 0, 256, 256); x.fillStyle = '#3a4a58'; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { x.fillRect(20 + i * 60, 24 + j * 60, 28, 36); x.fillStyle = 'rgba(255,255,255,0.6)'; x.fillRect(18 + i * 60, 60 + j * 60, 32, 3); x.fillStyle = '#3a4a58'; }
+export function hinterhaus(w, d, h, putz, dach, r) { const g = new THREE.Group(); const [c, x] = cv(256, 256); x.fillStyle = putz; x.fillRect(0, 0, 256, 256); x.fillStyle = '#3a4a58'; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { x.fillRect(20 + i * 60, 24 + j * 60, 28, 36); x.fillStyle = 'rgba(255,255,255,0.6)'; x.fillRect(18 + i * 60, 60 + j * 60, 32, 3); x.fillStyle = '#3a4a58'; }
   const t = ctex(c, Math.max(1, w / 6), Math.max(1, h / 7)); const wm = new THREE.MeshStandardMaterial({ map: t, roughness: 0.92 }); g.add(box(w, h, d, wm, 0, h / 2, -d / 2));
   const gh = w * 0.45; const L = Math.hypot(w / 2, gh) + 0.4; const dm = new THREE.MeshStandardMaterial({ map: T.roof(dach, 3, 3), roughness: 0.85 }); for (const s of [-1, 1]) { const sl = box(L, 0.15, d + 0.5, dm, s * (w / 4 + 0.1), h + gh / 2, -d / 2); sl.rotation.z = -s * Math.atan2(gh, w / 2); g.add(sl); }
   const gs = new THREE.Shape(); gs.moveTo(-w / 2, 0); gs.lineTo(w / 2, 0); gs.lineTo(0, gh); gs.closePath(); const gg = new THREE.ExtrudeGeometry(gs, { depth: d, bevelEnabled: false }); gg.translate(0, h, -d); const gi = new THREE.Mesh(gg, M({ color: new THREE.Color(putz), roughness: 0.92 })); g.add(gi);
   g.traverse(k => { if (k.isMesh) { k.castShadow = true; k.receiveShadow = true; } }); return g; }
 
-function linde(r, s = 1) { const g = new THREE.Group(); const bark = new THREE.MeshStandardMaterial({ map: T.bark(0x5a4634, 1, 3), roughness: 0.95 }); g.add(cyl(0.2 * s, 0.32 * s, 3.4 * s, bark, 0, 1.7 * s, 0, 10));
+export function linde(r, s = 1) { const g = new THREE.Group(); const bark = new THREE.MeshStandardMaterial({ map: T.bark(0x5a4634, 1, 3), roughness: 0.95 }); g.add(cyl(0.2 * s, 0.32 * s, 3.4 * s, bark, 0, 1.7 * s, 0, 10));
   for (const [a, l] of [[0.5, 1.6], [2.4, 1.4], [4.2, 1.5]]) { const b = cyl(0.08 * s, 0.13 * s, l * s, bark, Math.cos(a) * 0.4 * s, 3.6 * s, Math.sin(a) * 0.4 * s, 7); b.rotation.set(Math.sin(a) * 0.6, 0, -Math.cos(a) * 0.6); g.add(b); }
   const lm = new THREE.MeshStandardMaterial({ map: T.leaves(0x4f8a34), roughness: 0.85 }); for (let i = 0; i < 11; i++) { const a = r() * 7, d = r() * 1.6 * s; const b = new THREE.Mesh(new THREE.IcosahedronGeometry((1.1 + r() * 0.6) * s, 2), lm); b.position.set(Math.cos(a) * d, (4.6 + r() * 2.2) * s, Math.sin(a) * d); b.scale.y = 0.85; g.add(b); }
   g.traverse(k => { if (k.isMesh) { k.castShadow = true; k.receiveShadow = true; } }); return g; }
-function laterne() { const g = new THREE.Group(); const m = M({ color: 0x24282c, roughness: 0.4, metalness: 0.6 }); g.add(cyl(0.07, 0.1, 3.6, m, 0, 1.8, 0, 10), cyl(0.16, 0.2, 0.3, m, 0, 0.15, 0, 12));
+export function laterne() { const g = new THREE.Group(); const m = M({ color: 0x24282c, roughness: 0.4, metalness: 0.6 }); g.add(cyl(0.07, 0.1, 3.6, m, 0, 1.8, 0, 10), cyl(0.16, 0.2, 0.3, m, 0, 0.15, 0, 12));
   g.add(cyl(0.2, 0.12, 0.5, M({ color: 0xf4ecd0, emissive: 0xffe6a0, emissiveIntensity: 0.15, roughness: 0.3 }), 0, 3.85, 0, 8), cyl(0.05, 0.28, 0.22, m, 0, 4.2, 0, 8)); g.traverse(k => { if (k.isMesh) k.castShadow = true; }); return g; }
 
 // ---------- Marktstand ----------

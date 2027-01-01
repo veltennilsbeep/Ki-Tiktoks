@@ -176,8 +176,9 @@
    "ESSEN"
   ],
   "slot": "2027-01-02 18:00",
-  "status": "skript",
+  "status": "rendert",
   "dauer_s": 61.0,
-  "hinweis": "Lauf B 01.01.: Stimme Richard, Take 1 (200 Wörter) nur 58,8 s → 3 kurze Sätze ergänzt, Take 2 (210 Wörter) 77,0 s roh → 61,0 s geschnitten. Neue Welt src/mall.js (Stadtgalerie mit Glasdach, x = 800)."
+  "hinweis": "Lauf B 01.01.: Stimme Richard, Take 1 (200 Wörter) nur 58,8 s → 3 kurze Sätze ergänzt, Take 2 (210 Wörter) 77,0 s roh → 61,0 s geschnitten. Neue Welt src/mall.js (Stadtgalerie mit Glasdach, x = 800). Szenen src/video_f7.js (aus video_f7.tpl.js), 3 Prüfrunden (Stills, alle Einstellungen), Mix 12,1 dB. HQ-Render 2x, 1 Worker seit 01.01. ~08:10 (1829 Bilder).",
+  "musikabstand_db": 12.1
  }
 ]
