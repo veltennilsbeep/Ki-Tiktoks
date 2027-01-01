@@ -66,8 +66,8 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
   }
   // Waldfunde im Bart/Haar: Blätter, Zweig, Günthers Nuss (gepflegt: nur die Blätter im Kopfhaar bleiben)
   { const leaf = (col) => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.018, 0.02, 0, 0.05); s.quadraticCurveTo(-0.018, 0.02, 0, 0); return new THREE.Mesh(new THREE.ShapeGeometry(s), M({ color: col, side: THREE.DoubleSide, roughness: 0.7 })); };
-    for (const [p, r, c] of [[V(0.05, -0.15, 0.17), [0.4, 0.2, -0.6], 0xa86a2a], [V(-0.1, 0.33, -0.02), [1.2, 0.4, 0.3], 0x6a8a3a], [V(0.16, 0.25, -0.1), [0.3, 1.4, 0.8], 0xc0882a], [V(-0.04, -0.24, 0.17), [0.2, 0, 2.6], 0x8a6a2a]]) { if (o.bart === 'gepflegt' && p.y < 0) continue; const l = leaf(c); l.position.copy(p); l.rotation.set(...r); H.add(l); }
-    const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.004, 0.12, 5), M({ color: 0x5a4030 })); tw.position.set(-0.13, 0.27, 0.04); tw.rotation.set(0.3, 0, 1.1); H.add(tw);
+    for (const [p, r, c] of [[V(0.05, -0.15, 0.17), [0.4, 0.2, -0.6], 0xa86a2a], [V(-0.1, 0.33, -0.02), [1.2, 0.4, 0.3], 0x6a8a3a], [V(0.16, 0.25, -0.1), [0.3, 1.4, 0.8], 0xc0882a], [V(-0.04, -0.24, 0.17), [0.2, 0, 2.6], 0x8a6a2a]]) { if (o.bart === 'gepflegt' && p.y < 0) continue; const l = leaf(c); l.position.copy(p); l.rotation.set(...r); (p.y > 0 ? HW : H).add(l); }
+    const tw = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.004, 0.12, 5), M({ color: 0x5a4030 })); tw.position.set(-0.13, 0.27, 0.04); tw.rotation.set(0.3, 0, 1.1); HW.add(tw);
     const nut = new THREE.Mesh(new THREE.SphereGeometry(0.016, 12, 10), M({ color: 0x9a6a38, roughness: 0.5 })); nut.scale.set(1, 1.15, 1); nut.position.set(-0.05, -0.1, 0.17); H.add(nut); U.nuss = nut; if (o.bart === 'gepflegt') nut.visible = false; }
   U.brows?.forEach(b => { b.scale.set(1.35, 1.9, 1.5); });
   // --- Fellweste, Seil-Gürtel, Brusthaar ---
@@ -95,8 +95,62 @@ export function makeMichael(state = MICHAEL_TAG0, o = {}) {
     U.setStink = (k) => { SW.visible = k > 0.01; SW.children.forEach(p => p.material.opacity = 0.08 * k); U.stinkMul = k; };
     const upd = U.update; U.update = (t) => { upd(t); SW.children.forEach((p, i) => { p.position.y += Math.sin(t * 0.8 + p.userData.ph) * 0.0008; p.scale.setScalar(1 + 0.08 * Math.sin(t * 1.3 + p.userData.ph)); }); }; }
   if (o.zaehne) zahnReihe(d, { farbe: o.zaehne, luecke: o.luecke !== false });
+  // --- Folge 6 (Friseur): Kurzhaar-Varianten + Ranke + Bart stutzen. U.setFrisur('wild'|'kurz'|'scheitel'), U.setRanke(0|1, blüte 0…1), U.setBartKurz(0…1) ---
+  { const KZ = kurzHaar(d, false), SC = kurzHaar(d, true); U.haareKurz = KZ; U.haareScheitel = SC;
+    U.setFrisur = (m) => { HW.visible = m === 'wild'; KZ.visible = m === 'kurz'; SC.visible = m === 'scheitel'; U.frisur = m; };
+    U.setFrisur(o.haare ?? 'wild');
+    const RK = ranke(d); U.ranke = RK; U.setRanke = (on, bl = 0) => { RK.visible = !!on; RK.userData.setBluete(bl); }; U.setRanke(0);
+    U.setBartKurz = (k) => { BG.scale.set(1 - 0.03 * k, 1 - 0.14 * k, 1 - 0.05 * k); BG.position.set(0, 0.012 * k, 0); };
+    U.setBartKurz(o.bartKurz ?? 0); }
   return d;
 }
+// Kurzhaar (Folge 6, Nils' Endlook: verwuschelter Seitenscheitel). scheitel=false: frisch abgeschnitten, kurz und wirr (vor dem Stylen).
+function kurzHaar(d, scheitel) { const U = d.userData, H = U.head; SEED = scheitel ? 41 : 43; const g = new THREE.Group(); H.add(g); g.visible = false;
+  const mat = hairMat(HAAR_M, { seed: scheitel ? 45 : 46 }), grau = hairMat(GRAU, { seed: 47 }), capM = hairMat(HAAR_M, { seed: 48 });
+  const add = (geo, m = mat) => { const me = new THREE.Mesh(geo, m); me.castShadow = true; me.receiveShadow = true; g.add(me); return me; };
+  const line = th => { const f = Math.cos(th); return 0.58 * smooth(0.35, 0.95, f) + 0.1 - 0.8 * smooth(0.15, 0.95, -f); };
+  add(capGeo(0.008, line), capM);
+  const top = (x, z) => 0.16 + 0.1696 * Math.sqrt(Math.max(0, 1 - (x * x + z * z) / 0.0256));
+  const PX = scheitel ? -0.07 : 0.0; const wir = scheitel ? 0.5 : 1.0; const NRM = p => p.clone().sub(V(0, 0.16, 0)).normalize();
+  // Oberkopf: Strähnen vom Scheitel zur rechten Seite (Volumen, Spitzen verwuschelt)
+  for (let k = 0; k < 9; k++) { const zc = 0.128 - k * 0.03; const pts = []; const n = 8;
+    for (let i = 0; i <= n; i++) { const x = PX + (0.15 - PX) * i / n; const xx = Math.min(x, 0.15); const r2 = xx * xx + zc * zc; const y = r2 < 0.0256 ? top(xx, zc) : 0.16; const vol = 0.022 * Math.sin(i / n * Math.PI) * (1 - 0.3 * k / 8) + (k === 0 ? 0.02 * Math.sin(i / n * Math.PI) : 0);
+      pts.push(V(xx, y + 0.01 + vol + (R() - 0.5) * 0.008 * wir, zc - 0.003 * i + (R() - 0.5) * 0.01 * wir)); }
+    const e = pts[pts.length - 1]; pts.push(V(0.161, e.y - 0.045, e.z - 0.01 + (R() - 0.5) * 0.02 * wir));
+    add(lockGeo(pts, s => 0.042 - 0.015 * smooth(0.8, 1, s), s => 0.011 * (1 - 0.5 * smooth(0.85, 1, s)), { u0: k * 0.2, uw: 0.22, ns: 24, nw: 6, normal: NRM, curl: (s) => 0.006 * wir * Math.sin(s * 9 + k * 1.7) * smooth(0.4, 0.9, s) })); }
+  // Oberkopf: kürzere Seite links vom Scheitel
+  for (let k = 0; k < 7; k++) { const zc = 0.115 - k * 0.036; const pts = []; for (let i = 0; i <= 5; i++) { const x = PX - (0.15 + PX) * i / 5; const r2 = x * x + zc * zc; pts.push(V(x, (r2 < 0.0256 ? top(x, zc) : 0.16) + 0.01 + 0.012 * Math.sin(i / 5 * Math.PI) + (R() - 0.5) * 0.006 * wir, zc)); }
+    const e = pts[pts.length - 1]; pts.push(V(-0.159, e.y - 0.045, e.z - 0.01)); add(lockGeo(pts, () => 0.044, () => 0.009, { u0: 0.5 + k * 0.2, uw: 0.2, ns: 18, nw: 6, normal: NRM })); }
+  // verwuschelte Spitzen, die vorne/oben abstehen
+  for (let k = 0; k < (scheitel ? 6 : 11); k++) { const x = PX + 0.02 + R() * 0.12 * (scheitel ? 1 : 0.9) - (scheitel ? 0 : 0.06), z = 0.11 - R() * 0.2; const y = top(Math.min(Math.abs(x), 0.15), z) + 0.03;
+    const dir = V(0.4 + (R() - 0.5) * 0.6 * wir, 0.35 + R() * 0.3, (R() - 0.2) * 0.6).normalize();
+    add(lockGeo([V(x, y - 0.012, z), V(x, y, z).addScaledVector(dir, 0.025), V(x, y, z).addScaledVector(dir, 0.045 + R() * 0.02)], s => 0.024 * (1 - 0.7 * s), () => 0.007, { ns: 8, nw: 4, normal: () => V(0, 1, 0) })); }
+  // Seiten + Hinterkopf kurz (über den Ohren, Nacken)
+  const NL = 20; for (let k = 0; k < NL; k++) { const th = 1.45 + (Math.PI * 2 - 2.9) * k / (NL - 1); const gap = 0.006 + (k % 2) * 0.003;
+    const bk = smooth(0.1, 0.9, -Math.cos(th)); const e1 = 0.1 - 0.12 * bk; const pts = []; for (let i = 0; i <= 3; i++) { const v = i / 3; pts.push(onSkull(th, 0.95 + (e1 - 0.95) * v, gap + 0.003 * Math.sin(v * Math.PI))); }
+    if (bk > 0.02) { const e = pts[3], out = V(e.x, 0, e.z).normalize(); const Lb = 0.14 * bk; pts.push(V(e.x, e.y - Lb * 0.5, e.z).addScaledVector(out, 0.002), V(e.x * 0.88, e.y - Lb, e.z * 0.88)); }
+    add(lockGeo(pts, s => 0.06 - 0.02 * smooth(0.8, 1, s), s => 0.009 * (1 - 0.6 * smooth(0.8, 1, s)), { u0: k * 0.31, uw: 0.25, ns: 14, nw: 6 }), k % 7 === 3 ? grau : mat); }
+  for (const sx of [-1, 1]) add(lockGeo([onSkull(sx * 1.32, 0.45, 0.013), onSkull(sx * 1.42, 0.26, 0.013), onSkull(sx * 1.48, 0.08, 0.012)], () => 0.034, () => 0.006, { ns: 10, nw: 4 }), grau);   // graue Schläfen
+  if (scheitel) add(lockGeo([V(PX, top(PX, 0.125) + 0.013, 0.125), V(PX, top(PX, 0.02) + 0.013, 0.02), V(PX, top(PX, -0.09) + 0.013, -0.09)], () => 0.0035, () => 0.0006, { bulge: 0 }), M({ color: 0x1a120c }));
+  return g; }
+// Ranke als Haarband rund um den Kopf (hält die langen Haare zusammen), mit Blättern und Blüten (setBluete 0…1)
+function ranke(d) { const U = d.userData, H = U.head; const g = new THREE.Group(); H.add(g); SEED = 51;
+  const gm = M({ color: 0x3f7a2a, roughness: 0.6 }), lm = M({ color: 0x5a9a34, roughness: 0.55, side: THREE.DoubleSide });
+  const pts = []; for (let i = 0; i < 24; i++) { const th = i / 24 * Math.PI * 2; pts.push(onSkull(th, 0.42 - 0.22 * (1 - Math.cos(th)) / 2 + 0.02 * Math.sin(th * 5), 0.05)); }
+  const tube = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 96, 0.008, 6, true), gm); tube.castShadow = true; g.add(tube);
+  const tw = []; for (let i = 0; i < 24; i++) { const th = i / 24 * Math.PI * 2 + 0.13; tw.push(onSkull(th, 0.42 - 0.22 * (1 - Math.cos(th)) / 2 + 0.028 * Math.sin(th * 7 + 1), 0.053)); }
+  g.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(tw, true), 96, 0.005, 5, true), gm));
+  const leaf = () => { const s = new THREE.Shape(); s.moveTo(0, 0); s.quadraticCurveTo(0.022, 0.02, 0, 0.05); s.quadraticCurveTo(-0.022, 0.02, 0, 0); return new THREE.Mesh(new THREE.ShapeGeometry(s), lm); };
+  const cur = new THREE.CatmullRomCurve3(pts, true); for (let i = 0; i < 16; i++) { const u = i / 16 + 0.02; const p = cur.getPoint(u); const n = p.clone().sub(V(0, 0.16, 0)).normalize(); const l = leaf(); l.position.copy(p).addScaledVector(n, 0.004); l.lookAt(p.clone().addScaledVector(n, 1)); l.rotateZ(R() * 6); l.rotateX(-0.4); g.add(l); }
+  // Knoten hinten mit zwei losen Enden
+  const kp = cur.getPoint(0.5); g.add(sphere(0.016, gm, kp.x, kp.y, kp.z - 0.005, 10)); for (const sx of [-1, 1]) { const e = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([kp, kp.clone().add(V(sx * 0.03, -0.06, -0.03)), kp.clone().add(V(sx * 0.04, -0.13, -0.05))]), 16, 0.006, 5), gm); g.add(e); }
+  // Blüten (weiß-rosa, mit gelber Mitte), wachsen mit setBluete
+  const B = new THREE.Group(); g.add(B); const pm = [M({ color: 0xfff4f6, roughness: 0.6 }), M({ color: 0xffb8d0, roughness: 0.6 }), M({ color: 0xfff08a, roughness: 0.6 })], cm = M({ color: 0xf0b820, roughness: 0.5 });
+  for (let i = 0; i < 13; i++) { const u = (i + 0.5) / 13; const p = cur.getPoint(u); const n = p.clone().sub(V(0, 0.16, 0)).normalize(); const f = new THREE.Group(); f.position.copy(p).addScaledVector(n, 0.012); f.lookAt(p.clone().addScaledVector(n, 1)); const m = pm[i % 3];
+    for (let k = 0; k < 5; k++) { const pe = new THREE.Mesh(new THREE.SphereGeometry(0.013, 10, 6), m); pe.scale.set(1, 0.55, 0.3); const a = k / 5 * Math.PI * 2; pe.position.set(Math.cos(a) * 0.013, Math.sin(a) * 0.013, 0); pe.rotation.z = a; f.add(pe); }
+    f.add(sphere(0.007, cm, 0, 0, 0.004, 8)); f.userData.ph = i * 0.07; B.add(f); }
+  g.userData.setBluete = (k) => B.children.forEach(f => { const v = Math.max(0, Math.min(1, (k - f.userData.ph * 0.5) * 1.6)); f.visible = v > 0.01; f.scale.setScalar(Math.max(0.001, v)); });
+  g.traverse(o => { if (o.isMesh) o.castShadow = true; }); g.visible = false; return g; }
 // Lathe-Rumpf mit vorne offener Lücke (Weste): eigene Kopie, damit daniel.js-Optionen nicht kollidieren
 function torsoGeoLocal(st, y0, y1, off, gap) { const pts = []; const NS = 22, NA = 40; const pos = [], uv = [], idx = [];
   for (let i = 0; i <= NS; i++) for (let j = 0; j <= NA; j++) { const y = y0 + (y1 - y0) * i / NS, ph = gap + (Math.PI * 2 - 2 * gap) * j / NA; const p = torsoSurface(st, ph, y, off); pos.push(p.x, p.y, p.z); uv.push(j / NA * 3, i / NS * 1.4); }

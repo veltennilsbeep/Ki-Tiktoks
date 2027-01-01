@@ -1,0 +1,20 @@
+// Prüfseite Folge 6 Frisuren: node scripts/still.mjs frisurtest.html out/fr 540 960
+import * as THREE from 'three';
+import { createEngine } from './engine.js';
+import { buildHuette, HL } from './huette.js';
+import { makeMichael, MICHAEL_TAG0 } from './figuren.js';
+const E = await createEngine(); const Hh = buildHuette(E);
+const out = document.createElement('canvas'); out.id = 'out'; out.width = E.W; out.height = E.H; document.body.prepend(out); const ox = out.getContext('2d');
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const ST = { ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 };
+const mi = makeMichael(ST, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false }); mi.position.set(0, 0, 4.5); E.scene.add(mi); mi.userData.setStink(0); mi.userData.setBartGlanz(1); mi.userData.update(1.2);
+const C = (p, t, fov = 30, shadow = 3) => ({ pos: V(...p), target: V(...t), fov, shadow });
+const views = [];
+for (const [fr, bk] of [['wild', 0], ['kurz', 0], ['scheitel', 1]]) for (const [n, ry] of [['vorne', 0.15], ['dreiv', 0.7], ['seite', 1.57], ['hinten', 3.14]]) views.push([`${fr}_${n}`, () => { mi.userData.setFrisur(fr); mi.userData.setBartKurz(bk); mi.userData.setRanke(0); mi.rotation.y = ry; mi.userData.setFace('grin'); return C([0, 1.62, 6.1], [0, 1.52, 4.5]); }]);
+views.push(['ranke_vorne', () => { mi.userData.setFrisur('wild'); mi.userData.setRanke(1, 0); mi.rotation.y = 0.3; return C([0, 1.62, 6.1], [0, 1.52, 4.5]); }]);
+views.push(['ranke_bluete', () => { mi.userData.setFrisur('wild'); mi.userData.setRanke(1, 1); mi.rotation.y = 0.5; return C([0, 1.62, 6.1], [0, 1.52, 4.5]); }]);
+views.push(['ranke_hinten', () => { mi.userData.setFrisur('wild'); mi.userData.setRanke(1, 1); mi.rotation.y = 2.6; return C([0, 1.62, 6.1], [0, 1.52, 4.5]); }]);
+views.push(['scheitel_ganz', () => { mi.userData.setFrisur('scheitel'); mi.userData.setBartKurz(1); mi.userData.setRanke(0); mi.rotation.y = 0.2; return C([0, 1.3, 8.4], [0, 1.05, 4.5], 32, 5); }]);
+window.VIEWS = views.map(([n]) => ({ name: n }));
+window.renderView = async (q) => { const c = views[q][1](); mi.updateMatrixWorld(true); const md = E.setMode('day', HL.TAG); E.render(c, md); ox.clearRect(0, 0, E.W, E.H); ox.drawImage(E.renderer.domElement, 0, 0); };
+window.ready = true;

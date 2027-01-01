@@ -155,6 +155,16 @@
   "slot": "2027-01-02 10:00",
   "status": "skript",
   "dauer_s": 62.1,
-  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen folgen (src/video_f6.js)."
+  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen folgen (src/video_f6.js).",
+  "michael_stand_nach": {
+   "bart": "gepflegt, etwas kürzer gestutzt (setBartKurz(1))",
+   "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
+   "stink": "weg",
+   "kleidung": "Fellweste cremeweiß, Sackhose (Kartoffelsack) wie nach F5",
+   "haare": "kurz, verwuschelter Seitenscheitel (Scheitel links vom Betrachter), graue Schläfen",
+   "koerperhaare": "weg",
+   "geld": "Rest der 60 € (Bus + Friseur bezahlt)",
+   "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false, haare: 'scheitel', bartKurz: 1 }) in src/figuren.js"
+  }
  }
 ]
