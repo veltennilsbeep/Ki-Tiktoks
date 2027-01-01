@@ -153,9 +153,9 @@
    "HANDY"
   ],
   "slot": "2027-01-02 10:00",
-  "status": "rendert",
-  "dauer_s": 62.1,
-  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen src/video_f6.js (aus video_f6.tpl.js), Landstraße/Bus src/bus.js, Salon src/salon.js, 3 Prüfrunden (Stills + 2× Kontaktblatt 1 Bild/s), Mix 12,2 dB. HQ-Render 2x, 1 Worker seit 01.01. ~07:35 aus /home/claude/r6 (1869 Bilder, ~20 s/Bild).",
+  "status": "eingeplant",
+  "dauer_s": 62.3,
+  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen src/video_f6.js (aus video_f6.tpl.js + f6/baue_js.py), Landstraße/Bus src/bus.js, Salon Mia src/salon.js, Kurzhaar/Ranke/Bart stutzen in figuren.js. 3 Prüfrunden (Stills + 2× Kontaktblatt 1 Bild/s). HQ-Render 2x, 1 Worker 01.01. 06:25–17:27 aus /home/claude/r6 (1869 Bilder, 10–27 s/Bild), Bild 73 mit schwarzem Block mit +0,2 Bild neu. Export veryslow crf 13 (90,9 MB; crf 14 = 79 MB), −14,0 LUFS / −1,0 dBTP, Musik 12,2 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 0 Schwarzbilder/Ausreißer. Eingeplant 02.01. 10:00 TikTok + YouTube (Metricool 498004109).",
   "michael_stand_nach": {
    "bart": "gepflegt, etwas kürzer gestutzt (setBartKurz(1))",
    "zaehne": "weiß, Lücke vorne oben (wie nach F2)",
@@ -165,7 +165,10 @@
    "koerperhaare": "weg",
    "geld": "Rest der 60 € (Bus + Friseur bezahlt)",
    "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false, haare: 'scheitel', bartKurz: 1 }) in src/figuren.js"
-  }
+  },
+  "metricool_id": 498004109,
+  "musikabstand_db": 12.2,
+  "video": "videos/2027-01-02-14tage-michael-teil6.mp4"
  },
  {
   "n": 7,
