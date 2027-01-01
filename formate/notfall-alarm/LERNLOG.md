@@ -218,3 +218,5 @@ Probleme v1: Stimmen eine Zeile zu früh (atrim nach amix schnitt die Vorlauf-St
 
 
 - 31.12. (Produktion Lauf 1): **Bis 6:35 kein Video gebaut** – Achterbahn weiter nicht freigegeben (DB `skripte` ohne Eintrag, Karten vom 21., 24. und 27.12. ohne Antwort). ElevenLabs aktiv (~166k Zeichen frei), nichts generiert, kein weiteres Skript und keine neue Karte angelegt (die vom 27.12. gilt weiter). In Metricool ist für Brand 8578997 vom 31.12. bis 08.01. nichts eingeplant.
+
+- 01.01. (Produktion Lauf 1): **Bis 6:40 kein Video gebaut** – Achterbahn weiter nicht freigegeben (DB `skripte` ohne Eintrag, Karten vom 21., 24. und 27.12. ohne Antwort). Nichts generiert, kein weiteres Skript und keine neue Karte angelegt (die vom 27.12. gilt weiter). In Metricool ist für Brand 8578997 vom 01.01. bis 10.01. nichts eingeplant.
