@@ -166,5 +166,18 @@
    "geld": "Rest der 60 € (Bus + Friseur bezahlt)",
    "code": "makeMichael({ ...MICHAEL_TAG0, stink: 0, fliegen: 0, dreck: 0, haarFett: 0, bauchhaare: 0, rueckenhaare: 0 }, { bart: 'gepflegt', zaehne: 'weiss', weste: 'sauber', armhaare: false, haare: 'scheitel', bartKurz: 1 }) in src/figuren.js"
   }
+ },
+ {
+  "n": 7,
+  "titel": "Tag 7 – MALL: Kind fragt, ob er aus dem Zoo ausgebrochen ist, Farnblätter-Hose (Ziege frisst sie), Drehtür 3× im Kreis, Rolltreppe mit Reh-Sprung, Günther fährt seit einer Stunde Rolltreppe, Modeladen KARO & CO: Jeans, rot kariertes Holzfällerhemd (Fellweste in Rente), erste Schuhe; Handy an der Kasse ist aus, Bargeld reicht",
+  "abstimmung": "Abstimmung 4 MALL/HANDY – Gewinner-Folge, Vorlauf (F6 läuft erst 02.01. 10:00) → Option A MALL laut Staffelplan",
+  "abstimmung_ende": [
+   "BAUMARKT",
+   "ESSEN"
+  ],
+  "slot": "2027-01-02 18:00",
+  "status": "skript",
+  "dauer_s": 61.0,
+  "hinweis": "Lauf B 01.01.: Stimme Richard, Take 1 (200 Wörter) nur 58,8 s → 3 kurze Sätze ergänzt, Take 2 (210 Wörter) 77,0 s roh → 61,0 s geschnitten. Neue Welt src/mall.js (Stadtgalerie mit Glasdach, x = 800)."
  }
 ]

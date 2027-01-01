@@ -1,0 +1,1330 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.035,
+"end": 0.889,
+"words": [
+{
+"w": "Das",
+"start": 0.035,
+"end": 0.239
+},
+{
+"w": "ist",
+"start": 0.239,
+"end": 0.452
+},
+{
+"w": "Michael.",
+"start": 0.452,
+"end": 0.889
+}
+]
+},
+{
+"text": "Michael geht zum ersten Mal seit fünf Jahren in eine Mall.",
+"start": 1.054,
+"end": 3.928,
+"words": [
+{
+"w": "Michael",
+"start": 1.054,
+"end": 1.451
+},
+{
+"w": "geht",
+"start": 1.451,
+"end": 1.63
+},
+{
+"w": "zum",
+"start": 1.63,
+"end": 1.819
+},
+{
+"w": "ersten",
+"start": 1.819,
+"end": 2.186
+},
+{
+"w": "Mal",
+"start": 2.186,
+"end": 2.412
+},
+{
+"w": "seit",
+"start": 2.412,
+"end": 2.628
+},
+{
+"w": "fünf",
+"start": 2.628,
+"end": 2.872
+},
+{
+"w": "Jahren",
+"start": 2.872,
+"end": 3.239
+},
+{
+"w": "in",
+"start": 3.239,
+"end": 3.4
+},
+{
+"w": "eine",
+"start": 3.4,
+"end": 3.694
+},
+{
+"w": "Mall.",
+"start": 3.694,
+"end": 3.928
+}
+]
+},
+{
+"text": "Ein Kind fragt seine Mama, ob er aus dem Zoo ausgebrochen ist.",
+"start": 4.05,
+"end": 6.932,
+"words": [
+{
+"w": "Ein",
+"start": 4.05,
+"end": 4.218
+},
+{
+"w": "Kind",
+"start": 4.218,
+"end": 4.415
+},
+{
+"w": "fragt",
+"start": 4.415,
+"end": 4.631
+},
+{
+"w": "seine",
+"start": 4.631,
+"end": 4.923
+},
+{
+"w": "Mama,",
+"start": 4.923,
+"end": 5.289
+},
+{
+"w": "ob",
+"start": 5.289,
+"end": 5.429
+},
+{
+"w": "er",
+"start": 5.429,
+"end": 5.561
+},
+{
+"w": "aus",
+"start": 5.561,
+"end": 5.711
+},
+{
+"w": "dem",
+"start": 5.711,
+"end": 5.918
+},
+{
+"w": "Zoo",
+"start": 5.918,
+"end": 6.124
+},
+{
+"w": "ausgebrochen",
+"start": 6.124,
+"end": 6.753
+},
+{
+"w": "ist.",
+"start": 6.753,
+"end": 6.932
+}
+]
+},
+{
+"text": "Und das war Michael vor sieben Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 7.078,
+"end": 10.889,
+"words": [
+{
+"w": "Und",
+"start": 7.078,
+"end": 7.237
+},
+{
+"w": "das",
+"start": 7.237,
+"end": 7.453
+},
+{
+"w": "war",
+"start": 7.453,
+"end": 7.605
+},
+{
+"w": "Michael",
+"start": 7.605,
+"end": 7.972
+},
+{
+"w": "vor",
+"start": 7.972,
+"end": 8.133
+},
+{
+"w": "sieben",
+"start": 8.133,
+"end": 8.445
+},
+{
+"w": "Tagen,",
+"start": 8.445,
+"end": 8.887
+},
+{
+"w": "als",
+"start": 8.887,
+"end": 9.057
+},
+{
+"w": "nach",
+"start": 9.057,
+"end": 9.236
+},
+{
+"w": "fünf",
+"start": 9.236,
+"end": 9.452
+},
+{
+"w": "Jahren",
+"start": 9.452,
+"end": 9.774
+},
+{
+"w": "sein",
+"start": 9.774,
+"end": 9.944
+},
+{
+"w": "Handy",
+"start": 9.944,
+"end": 10.237
+},
+{
+"w": "geklingelt",
+"start": 10.237,
+"end": 10.719
+},
+{
+"w": "hat.",
+"start": 10.719,
+"end": 10.889
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 11.025,
+"end": 12.038,
+"words": [
+{
+"w": "Ein",
+"start": 11.025,
+"end": 11.226
+},
+{
+"w": "Match",
+"start": 11.226,
+"end": 11.475
+},
+{
+"w": "mit",
+"start": 11.475,
+"end": 11.651
+},
+{
+"w": "Steffi.",
+"start": 11.651,
+"end": 12.038
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 12.156,
+"end": 12.711,
+"words": [
+{
+"w": "Das",
+"start": 12.156,
+"end": 12.332
+},
+{
+"w": "Problem:",
+"start": 12.332,
+"end": 12.711
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen und das Date ist in sieben Tagen.",
+"start": 12.884,
+"end": 17.06,
+"words": [
+{
+"w": "Michael",
+"start": 12.884,
+"end": 13.27
+},
+{
+"w": "hat",
+"start": 13.27,
+"end": 13.422
+},
+{
+"w": "seit",
+"start": 13.422,
+"end": 13.629
+},
+{
+"w": "fünf",
+"start": 13.629,
+"end": 13.864
+},
+{
+"w": "Jahren",
+"start": 13.864,
+"end": 14.233
+},
+{
+"w": "keinen",
+"start": 14.233,
+"end": 14.583
+},
+{
+"w": "Menschen",
+"start": 14.583,
+"end": 14.914
+},
+{
+"w": "gesehen",
+"start": 14.914,
+"end": 15.382
+},
+{
+"w": "und",
+"start": 15.382,
+"end": 15.525
+},
+{
+"w": "das",
+"start": 15.525,
+"end": 15.695
+},
+{
+"w": "Date",
+"start": 15.695,
+"end": 16.066
+},
+{
+"w": "ist",
+"start": 16.066,
+"end": 16.227
+},
+{
+"w": "in",
+"start": 16.227,
+"end": 16.388
+},
+{
+"w": "sieben",
+"start": 16.388,
+"end": 16.71
+},
+{
+"w": "Tagen.",
+"start": 16.71,
+"end": 17.06
+}
+]
+},
+{
+"text": "Ihr habt kommentiert:",
+"start": 17.105,
+"end": 18.092,
+"words": [
+{
+"w": "Ihr",
+"start": 17.105,
+"end": 17.303
+},
+{
+"w": "habt",
+"start": 17.303,
+"end": 17.508
+},
+{
+"w": "kommentiert:",
+"start": 17.508,
+"end": 18.092
+}
+]
+},
+{
+"text": "Mall.",
+"start": 18.283,
+"end": 18.671,
+"words": [
+{
+"w": "Mall.",
+"start": 18.283,
+"end": 18.671
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 18.813,
+"end": 19.404,
+"words": [
+{
+"w": "Erster",
+"start": 18.813,
+"end": 19.176
+},
+{
+"w": "Plan:",
+"start": 19.176,
+"end": 19.404
+}
+]
+},
+{
+"text": "eine Hose aus Farnblättern.",
+"start": 19.575,
+"end": 20.902,
+"words": [
+{
+"w": "eine",
+"start": 19.575,
+"end": 19.84
+},
+{
+"w": "Hose",
+"start": 19.84,
+"end": 20.163
+},
+{
+"w": "aus",
+"start": 20.163,
+"end": 20.357
+},
+{
+"w": "Farnblättern.",
+"start": 20.357,
+"end": 20.902
+}
+]
+},
+{
+"text": "Die Ziege frisst sie auf.",
+"start": 21.029,
+"end": 22.159,
+"words": [
+{
+"w": "Die",
+"start": 21.029,
+"end": 21.207
+},
+{
+"w": "Ziege",
+"start": 21.207,
+"end": 21.571
+},
+{
+"w": "frisst",
+"start": 21.571,
+"end": 21.776
+},
+{
+"w": "sie",
+"start": 21.776,
+"end": 21.963
+},
+{
+"w": "auf.",
+"start": 21.963,
+"end": 22.159
+}
+]
+},
+{
+"text": "Also ab in die Mall.",
+"start": 22.27,
+"end": 23.456,
+"words": [
+{
+"w": "Also",
+"start": 22.27,
+"end": 22.728
+},
+{
+"w": "ab",
+"start": 22.728,
+"end": 22.903
+},
+{
+"w": "in",
+"start": 22.903,
+"end": 23.059
+},
+{
+"w": "die",
+"start": 23.059,
+"end": 23.224
+},
+{
+"w": "Mall.",
+"start": 23.224,
+"end": 23.456
+}
+]
+},
+{
+"text": "Die Drehtür dreht ihn dreimal im Kreis.",
+"start": 23.535,
+"end": 25.544,
+"words": [
+{
+"w": "Die",
+"start": 23.535,
+"end": 23.716
+},
+{
+"w": "Drehtür",
+"start": 23.716,
+"end": 24.217
+},
+{
+"w": "dreht",
+"start": 24.217,
+"end": 24.44
+},
+{
+"w": "ihn",
+"start": 24.44,
+"end": 24.635
+},
+{
+"w": "dreimal",
+"start": 24.635,
+"end": 25.062
+},
+{
+"w": "im",
+"start": 25.062,
+"end": 25.238
+},
+{
+"w": "Kreis.",
+"start": 25.238,
+"end": 25.544
+}
+]
+},
+{
+"text": "Die Rolltreppe nimmt er mit einem Sprung, wie ein Reh.",
+"start": 25.715,
+"end": 27.854,
+"words": [
+{
+"w": "Die",
+"start": 25.715,
+"end": 25.848
+},
+{
+"w": "Rolltreppe",
+"start": 25.848,
+"end": 26.354
+},
+{
+"w": "nimmt",
+"start": 26.354,
+"end": 26.52
+},
+{
+"w": "er",
+"start": 26.52,
+"end": 26.639
+},
+{
+"w": "mit",
+"start": 26.639,
+"end": 26.787
+},
+{
+"w": "einem",
+"start": 26.787,
+"end": 27.062
+},
+{
+"w": "Sprung,",
+"start": 27.062,
+"end": 27.348
+},
+{
+"w": "wie",
+"start": 27.348,
+"end": 27.504
+},
+{
+"w": "ein",
+"start": 27.504,
+"end": 27.67
+},
+{
+"w": "Reh.",
+"start": 27.67,
+"end": 27.854
+}
+]
+},
+{
+"text": "Günther fährt einfach immer weiter.",
+"start": 27.945,
+"end": 29.599,
+"words": [
+{
+"w": "Günther",
+"start": 27.945,
+"end": 28.344
+},
+{
+"w": "fährt",
+"start": 28.344,
+"end": 28.569
+},
+{
+"w": "einfach",
+"start": 28.569,
+"end": 28.949
+},
+{
+"w": "immer",
+"start": 28.949,
+"end": 29.265
+},
+{
+"w": "weiter.",
+"start": 29.265,
+"end": 29.599
+}
+]
+},
+{
+"text": "Seit einer Stunde.",
+"start": 29.99,
+"end": 30.651,
+"words": [
+{
+"w": "Seit",
+"start": 29.99,
+"end": 30.157
+},
+{
+"w": "einer",
+"start": 30.157,
+"end": 30.394
+},
+{
+"w": "Stunde.",
+"start": 30.394,
+"end": 30.651
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 30.798,
+"end": 31.861,
+"words": [
+{
+"w": "Verbesserung",
+"start": 30.798,
+"end": 31.355
+},
+{
+"w": "Nummer",
+"start": 31.355,
+"end": 31.646
+},
+{
+"w": "eins:",
+"start": 31.646,
+"end": 31.861
+}
+]
+},
+{
+"text": "die Hose.",
+"start": 32.047,
+"end": 32.515,
+"words": [
+{
+"w": "die",
+"start": 32.047,
+"end": 32.193
+},
+{
+"w": "Hose.",
+"start": 32.193,
+"end": 32.515
+}
+]
+},
+{
+"text": "Eine Jeans statt Kartoffelsack.",
+"start": 32.663,
+"end": 34.09,
+"words": [
+{
+"w": "Eine",
+"start": 32.663,
+"end": 32.963
+},
+{
+"w": "Jeans",
+"start": 32.963,
+"end": 33.228
+},
+{
+"w": "statt",
+"start": 33.228,
+"end": 33.428
+},
+{
+"w": "Kartoffelsack.",
+"start": 33.428,
+"end": 34.09
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 34.215,
+"end": 35.259,
+"words": [
+{
+"w": "Verbesserung",
+"start": 34.215,
+"end": 34.757
+},
+{
+"w": "Nummer",
+"start": 34.757,
+"end": 35.045
+},
+{
+"w": "zwei:",
+"start": 35.045,
+"end": 35.259
+}
+]
+},
+{
+"text": "das Hemd.",
+"start": 35.447,
+"end": 35.906,
+"words": [
+{
+"w": "das",
+"start": 35.447,
+"end": 35.653
+},
+{
+"w": "Hemd.",
+"start": 35.653,
+"end": 35.906
+}
+]
+},
+{
+"text": "Ein rot kariertes Holzfällerhemd.",
+"start": 36.075,
+"end": 37.698,
+"words": [
+{
+"w": "Ein",
+"start": 36.075,
+"end": 36.264
+},
+{
+"w": "rot",
+"start": 36.264,
+"end": 36.474
+},
+{
+"w": "kariertes",
+"start": 36.474,
+"end": 36.986
+},
+{
+"w": "Holzfällerhemd.",
+"start": 36.986,
+"end": 37.698
+}
+]
+},
+{
+"text": "Die Fellweste geht in Rente.",
+"start": 37.85,
+"end": 39.179,
+"words": [
+{
+"w": "Die",
+"start": 37.85,
+"end": 38.005
+},
+{
+"w": "Fellweste",
+"start": 38.005,
+"end": 38.55
+},
+{
+"w": "geht",
+"start": 38.55,
+"end": 38.717
+},
+{
+"w": "in",
+"start": 38.717,
+"end": 38.865
+},
+{
+"w": "Rente.",
+"start": 38.865,
+"end": 39.179
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 39.299,
+"end": 40.323,
+"words": [
+{
+"w": "Verbesserung",
+"start": 39.299,
+"end": 39.844
+},
+{
+"w": "Nummer",
+"start": 39.844,
+"end": 40.111
+},
+{
+"w": "drei:",
+"start": 40.111,
+"end": 40.323
+}
+]
+},
+{
+"text": "die Schuhe.",
+"start": 40.501,
+"end": 40.942,
+"words": [
+{
+"w": "die",
+"start": 40.501,
+"end": 40.647
+},
+{
+"w": "Schuhe.",
+"start": 40.647,
+"end": 40.942
+}
+]
+},
+{
+"text": "Die ersten Schuhe seit fünf Jahren.",
+"start": 41.077,
+"end": 42.909,
+"words": [
+{
+"w": "Die",
+"start": 41.077,
+"end": 41.262
+},
+{
+"w": "ersten",
+"start": 41.262,
+"end": 41.66
+},
+{
+"w": "Schuhe",
+"start": 41.66,
+"end": 42.03
+},
+{
+"w": "seit",
+"start": 42.03,
+"end": 42.271
+},
+{
+"w": "fünf",
+"start": 42.271,
+"end": 42.53
+},
+{
+"w": "Jahren.",
+"start": 42.53,
+"end": 42.909
+}
+]
+},
+{
+"text": "An der Kasse hält er sein Handy hin, wie die Frau vor ihm.",
+"start": 42.985,
+"end": 45.387,
+"words": [
+{
+"w": "An",
+"start": 42.985,
+"end": 43.115
+},
+{
+"w": "der",
+"start": 43.115,
+"end": 43.269
+},
+{
+"w": "Kasse",
+"start": 43.269,
+"end": 43.596
+},
+{
+"w": "hält",
+"start": 43.596,
+"end": 43.759
+},
+{
+"w": "er",
+"start": 43.759,
+"end": 43.886
+},
+{
+"w": "sein",
+"start": 43.886,
+"end": 44.049
+},
+{
+"w": "Handy",
+"start": 44.049,
+"end": 44.357
+},
+{
+"w": "hin,",
+"start": 44.357,
+"end": 44.551
+},
+{
+"w": "wie",
+"start": 44.551,
+"end": 44.687
+},
+{
+"w": "die",
+"start": 44.687,
+"end": 44.832
+},
+{
+"w": "Frau",
+"start": 44.832,
+"end": 45.042
+},
+{
+"w": "vor",
+"start": 45.042,
+"end": 45.223
+},
+{
+"w": "ihm.",
+"start": 45.223,
+"end": 45.387
+}
+]
+},
+{
+"text": "Es ist aus.",
+"start": 45.508,
+"end": 46.076,
+"words": [
+{
+"w": "Es",
+"start": 45.508,
+"end": 45.673
+},
+{
+"w": "ist",
+"start": 45.673,
+"end": 45.879
+},
+{
+"w": "aus.",
+"start": 45.879,
+"end": 46.076
+}
+]
+},
+{
+"text": "Zum Glück reicht sein Bargeld.",
+"start": 46.238,
+"end": 47.616,
+"words": [
+{
+"w": "Zum",
+"start": 46.238,
+"end": 46.458
+},
+{
+"w": "Glück",
+"start": 46.458,
+"end": 46.731
+},
+{
+"w": "reicht",
+"start": 46.731,
+"end": 46.975
+},
+{
+"w": "sein",
+"start": 46.975,
+"end": 47.182
+},
+{
+"w": "Bargeld.",
+"start": 47.182,
+"end": 47.616
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 47.785,
+"end": 48.151,
+"words": [
+{
+"w": "Vorher:",
+"start": 47.785,
+"end": 48.151
+}
+]
+},
+{
+"text": "Michael sah aus wie ein Waldschrat.",
+"start": 48.315,
+"end": 50.075,
+"words": [
+{
+"w": "Michael",
+"start": 48.315,
+"end": 48.765
+},
+{
+"w": "sah",
+"start": 48.765,
+"end": 48.978
+},
+{
+"w": "aus",
+"start": 48.978,
+"end": 49.183
+},
+{
+"w": "wie",
+"start": 49.183,
+"end": 49.35
+},
+{
+"w": "ein",
+"start": 49.35,
+"end": 49.553
+},
+{
+"w": "Waldschrat.",
+"start": 49.553,
+"end": 50.075
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 50.222,
+"end": 50.591,
+"words": [
+{
+"w": "Jetzt:",
+"start": 50.222,
+"end": 50.591
+}
+]
+},
+{
+"text": "wie ein Mann, der zum Date kann.",
+"start": 50.768,
+"end": 52.229,
+"words": [
+{
+"w": "wie",
+"start": 50.768,
+"end": 50.969
+},
+{
+"w": "ein",
+"start": 50.969,
+"end": 51.153
+},
+{
+"w": "Mann,",
+"start": 51.153,
+"end": 51.356
+},
+{
+"w": "der",
+"start": 51.356,
+"end": 51.53
+},
+{
+"w": "zum",
+"start": 51.53,
+"end": 51.723
+},
+{
+"w": "Date",
+"start": 51.723,
+"end": 52.026
+},
+{
+"w": "kann.",
+"start": 52.026,
+"end": 52.229
+}
+]
+},
+{
+"text": "Nur im Wald hat er immer noch ein Plumpsklo.",
+"start": 52.317,
+"end": 54.056,
+"words": [
+{
+"w": "Nur",
+"start": 52.317,
+"end": 52.469
+},
+{
+"w": "im",
+"start": 52.469,
+"end": 52.613
+},
+{
+"w": "Wald",
+"start": 52.613,
+"end": 52.84
+},
+{
+"w": "hat",
+"start": 52.84,
+"end": 52.984
+},
+{
+"w": "er",
+"start": 52.984,
+"end": 53.119
+},
+{
+"w": "immer",
+"start": 53.119,
+"end": 53.36
+},
+{
+"w": "noch",
+"start": 53.36,
+"end": 53.504
+},
+{
+"w": "ein",
+"start": 53.504,
+"end": 53.648
+},
+{
+"w": "Plumpsklo.",
+"start": 53.648,
+"end": 54.056
+}
+]
+},
+{
+"text": "Und Brathähnchen isst er mit den Händen.",
+"start": 54.219,
+"end": 55.952,
+"words": [
+{
+"w": "Und",
+"start": 54.219,
+"end": 54.385
+},
+{
+"w": "Brathähnchen",
+"start": 54.385,
+"end": 55.025
+},
+{
+"w": "isst",
+"start": 55.025,
+"end": 55.185
+},
+{
+"w": "er",
+"start": 55.185,
+"end": 55.309
+},
+{
+"w": "mit",
+"start": 55.309,
+"end": 55.451
+},
+{
+"w": "den",
+"start": 55.451,
+"end": 55.612
+},
+{
+"w": "Händen.",
+"start": 55.612,
+"end": 55.952
+}
+]
+},
+{
+"text": "Soll Michael in den Baumarkt gehen?",
+"start": 56.0,
+"end": 57.559,
+"words": [
+{
+"w": "Soll",
+"start": 56.0,
+"end": 56.196
+},
+{
+"w": "Michael",
+"start": 56.196,
+"end": 56.568
+},
+{
+"w": "in",
+"start": 56.568,
+"end": 56.692
+},
+{
+"w": "den",
+"start": 56.692,
+"end": 56.873
+},
+{
+"w": "Baumarkt",
+"start": 56.873,
+"end": 57.272
+},
+{
+"w": "gehen?",
+"start": 57.272,
+"end": 57.559
+}
+]
+},
+{
+"text": "Oder soll er lernen, im Restaurant zu essen?",
+"start": 57.72,
+"end": 59.557,
+"words": [
+{
+"w": "Oder",
+"start": 57.72,
+"end": 58.002
+},
+{
+"w": "soll",
+"start": 58.002,
+"end": 58.147
+},
+{
+"w": "er",
+"start": 58.147,
+"end": 58.273
+},
+{
+"w": "lernen,",
+"start": 58.273,
+"end": 58.581
+},
+{
+"w": "im",
+"start": 58.581,
+"end": 58.707
+},
+{
+"w": "Restaurant",
+"start": 58.707,
+"end": 59.16
+},
+{
+"w": "zu",
+"start": 59.16,
+"end": 59.295
+},
+{
+"w": "essen?",
+"start": 59.295,
+"end": 59.557
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 59.678,
+"end": 60.729,
+"words": [
+{
+"w": "Kommentiert",
+"start": 59.678,
+"end": 60.287
+},
+{
+"w": "ein",
+"start": 60.287,
+"end": 60.494
+},
+{
+"w": "Wort.",
+"start": 60.494,
+"end": 60.729
+}
+]
+}
+],
+"duration": 60.98
+}
