@@ -143,5 +143,18 @@
   "musikabstand_db": 14.5,
   "metricool_id": 496242772,
   "video": "videos/2027-01-01-14tage-michael-teil5.mp4"
+ },
+ {
+  "n": 6,
+  "titel": "Tag 6 – FRISEUR: Haare mit Ranke zusammengebunden (Ranke blüht), Fischgräten-Kamm bleibt stecken, erste Busfahrt seit 5 Jahren (will mit Eiern zahlen, zahlt mit den 60 €), Salon: Friseurin Mia findet Tannenzapfen, Kronkorken und Günther in den Haaren, 40 cm ab, verwuschelter Seitenscheitel, Bart gestutzt, Günther geföhnt (doppelt so dick)",
+  "abstimmung": "Abstimmung 3 GELD/FRISEUR – Verlierer-Folge (Vorlauf → Option B FRISEUR laut Staffelplan)",
+  "abstimmung_ende": [
+   "MALL",
+   "HANDY"
+  ],
+  "slot": "2027-01-02 10:00",
+  "status": "skript",
+  "dauer_s": 62.1,
+  "hinweis": "Lauf A 01.01.: Stimme Richard 1 Take (77,6 s roh → 62,1 s geschnitten, 205 Wörter). Szenen folgen (src/video_f6.js)."
  }
 ]

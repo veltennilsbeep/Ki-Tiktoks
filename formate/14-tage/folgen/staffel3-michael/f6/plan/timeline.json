@@ -1,0 +1,1298 @@
+{
+"provisional": false,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.04,
+"end": 0.963,
+"words": [
+{
+"w": "Das",
+"start": 0.04,
+"end": 0.261
+},
+{
+"w": "ist",
+"start": 0.261,
+"end": 0.484
+},
+{
+"w": "Michael.",
+"start": 0.484,
+"end": 0.963
+}
+]
+},
+{
+"text": "Michael bindet seine Haare mit einer Ranke zusammen.",
+"start": 1.037,
+"end": 3.413,
+"words": [
+{
+"w": "Michael",
+"start": 1.037,
+"end": 1.38
+},
+{
+"w": "bindet",
+"start": 1.38,
+"end": 1.695
+},
+{
+"w": "seine",
+"start": 1.695,
+"end": 1.973
+},
+{
+"w": "Haare",
+"start": 1.973,
+"end": 2.27
+},
+{
+"w": "mit",
+"start": 2.27,
+"end": 2.418
+},
+{
+"w": "einer",
+"start": 2.418,
+"end": 2.659
+},
+{
+"w": "Ranke",
+"start": 2.659,
+"end": 2.974
+},
+{
+"w": "zusammen.",
+"start": 2.974,
+"end": 3.413
+}
+]
+},
+{
+"text": "Am nächsten Morgen blüht die Ranke.",
+"start": 3.468,
+"end": 5.142,
+"words": [
+{
+"w": "Am",
+"start": 3.468,
+"end": 3.617
+},
+{
+"w": "nächsten",
+"start": 3.617,
+"end": 3.988
+},
+{
+"w": "Morgen",
+"start": 3.988,
+"end": 4.376
+},
+{
+"w": "blüht",
+"start": 4.376,
+"end": 4.598
+},
+{
+"w": "die",
+"start": 4.598,
+"end": 4.746
+},
+{
+"w": "Ranke.",
+"start": 4.746,
+"end": 5.142
+}
+]
+},
+{
+"text": "Und das war Michael vor sechs Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 5.198,
+"end": 9.176,
+"words": [
+{
+"w": "Und",
+"start": 5.198,
+"end": 5.409
+},
+{
+"w": "das",
+"start": 5.409,
+"end": 5.597
+},
+{
+"w": "war",
+"start": 5.597,
+"end": 5.821
+},
+{
+"w": "Michael",
+"start": 5.821,
+"end": 6.14
+},
+{
+"w": "vor",
+"start": 6.14,
+"end": 6.309
+},
+{
+"w": "sechs",
+"start": 6.309,
+"end": 6.552
+},
+{
+"w": "Tagen,",
+"start": 6.552,
+"end": 7.0
+},
+{
+"w": "als",
+"start": 7.0,
+"end": 7.169
+},
+{
+"w": "nach",
+"start": 7.169,
+"end": 7.356
+},
+{
+"w": "fünf",
+"start": 7.356,
+"end": 7.581
+},
+{
+"w": "Jahren",
+"start": 7.581,
+"end": 7.955
+},
+{
+"w": "sein",
+"start": 7.955,
+"end": 8.124
+},
+{
+"w": "Handy",
+"start": 8.124,
+"end": 8.462
+},
+{
+"w": "geklingelt",
+"start": 8.462,
+"end": 8.987
+},
+{
+"w": "hat.",
+"start": 8.987,
+"end": 9.176
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 9.231,
+"end": 10.45,
+"words": [
+{
+"w": "Ein",
+"start": 9.231,
+"end": 9.46
+},
+{
+"w": "Match",
+"start": 9.46,
+"end": 9.767
+},
+{
+"w": "mit",
+"start": 9.767,
+"end": 10.0
+},
+{
+"w": "Steffi.",
+"start": 10.0,
+"end": 10.45
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 10.505,
+"end": 11.182,
+"words": [
+{
+"w": "Das",
+"start": 10.505,
+"end": 10.684
+},
+{
+"w": "Problem:",
+"start": 10.684,
+"end": 11.182
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in acht Tagen.",
+"start": 11.238,
+"end": 15.23,
+"words": [
+{
+"w": "Michael",
+"start": 11.238,
+"end": 11.632
+},
+{
+"w": "hat",
+"start": 11.632,
+"end": 11.775
+},
+{
+"w": "seit",
+"start": 11.775,
+"end": 11.954
+},
+{
+"w": "fünf",
+"start": 11.954,
+"end": 12.189
+},
+{
+"w": "Jahren",
+"start": 12.189,
+"end": 12.548
+},
+{
+"w": "keinen",
+"start": 12.548,
+"end": 12.888
+},
+{
+"w": "Menschen",
+"start": 12.888,
+"end": 13.228
+},
+{
+"w": "gesehen,",
+"start": 13.228,
+"end": 13.672
+},
+{
+"w": "und",
+"start": 13.672,
+"end": 13.832
+},
+{
+"w": "das",
+"start": 13.832,
+"end": 13.993
+},
+{
+"w": "Date",
+"start": 13.993,
+"end": 14.314
+},
+{
+"w": "ist",
+"start": 14.314,
+"end": 14.475
+},
+{
+"w": "in",
+"start": 14.475,
+"end": 14.692
+},
+{
+"w": "acht",
+"start": 14.692,
+"end": 14.871
+},
+{
+"w": "Tagen.",
+"start": 14.871,
+"end": 15.23
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 15.298,
+"end": 17.132,
+"words": [
+{
+"w": "Und",
+"start": 15.298,
+"end": 15.465
+},
+{
+"w": "jetzt",
+"start": 15.465,
+"end": 15.752
+},
+{
+"w": "das,",
+"start": 15.752,
+"end": 16.002
+},
+{
+"w": "was",
+"start": 16.002,
+"end": 16.178
+},
+{
+"w": "knapp",
+"start": 16.178,
+"end": 16.428
+},
+{
+"w": "verloren",
+"start": 16.428,
+"end": 16.919
+},
+{
+"w": "hat:",
+"start": 16.919,
+"end": 17.132
+}
+]
+},
+{
+"text": "Friseur.",
+"start": 17.285,
+"end": 17.819,
+"words": [
+{
+"w": "Friseur.",
+"start": 17.285,
+"end": 17.819
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 17.875,
+"end": 18.565,
+"words": [
+{
+"w": "Erster",
+"start": 17.875,
+"end": 18.255
+},
+{
+"w": "Plan:",
+"start": 18.255,
+"end": 18.565
+}
+]
+},
+{
+"text": "ein Kamm aus einer Fischgräte.",
+"start": 18.62,
+"end": 20.108,
+"words": [
+{
+"w": "ein",
+"start": 18.62,
+"end": 18.804
+},
+{
+"w": "Kamm",
+"start": 18.804,
+"end": 19.045
+},
+{
+"w": "aus",
+"start": 19.045,
+"end": 19.212
+},
+{
+"w": "einer",
+"start": 19.212,
+"end": 19.509
+},
+{
+"w": "Fischgräte.",
+"start": 19.509,
+"end": 20.108
+}
+]
+},
+{
+"text": "Der Kamm bleibt stecken.",
+"start": 20.164,
+"end": 21.116,
+"words": [
+{
+"w": "Der",
+"start": 20.164,
+"end": 20.328
+},
+{
+"w": "Kamm",
+"start": 20.328,
+"end": 20.534
+},
+{
+"w": "bleibt",
+"start": 20.534,
+"end": 20.74
+},
+{
+"w": "stecken.",
+"start": 20.74,
+"end": 21.116
+}
+]
+},
+{
+"text": "Also fährt er zum ersten Mal seit fünf Jahren Bus.",
+"start": 21.184,
+"end": 23.799,
+"words": [
+{
+"w": "Also",
+"start": 21.184,
+"end": 21.55
+},
+{
+"w": "fährt",
+"start": 21.55,
+"end": 21.743
+},
+{
+"w": "er",
+"start": 21.743,
+"end": 21.88
+},
+{
+"w": "zum",
+"start": 21.88,
+"end": 22.111
+},
+{
+"w": "ersten",
+"start": 22.111,
+"end": 22.46
+},
+{
+"w": "Mal",
+"start": 22.46,
+"end": 22.672
+},
+{
+"w": "seit",
+"start": 22.672,
+"end": 22.883
+},
+{
+"w": "fünf",
+"start": 22.883,
+"end": 23.132
+},
+{
+"w": "Jahren",
+"start": 23.132,
+"end": 23.518
+},
+{
+"w": "Bus.",
+"start": 23.518,
+"end": 23.799
+}
+]
+},
+{
+"text": "Er will mit Eiern bezahlen.",
+"start": 23.855,
+"end": 25.068,
+"words": [
+{
+"w": "Er",
+"start": 23.855,
+"end": 24.008
+},
+{
+"w": "will",
+"start": 24.008,
+"end": 24.169
+},
+{
+"w": "mit",
+"start": 24.169,
+"end": 24.311
+},
+{
+"w": "Eiern",
+"start": 24.311,
+"end": 24.583
+},
+{
+"w": "bezahlen.",
+"start": 24.583,
+"end": 25.068
+}
+]
+},
+{
+"text": "Der Busfahrer schaut ihn nur an.",
+"start": 25.124,
+"end": 26.486,
+"words": [
+{
+"w": "Der",
+"start": 25.124,
+"end": 25.262
+},
+{
+"w": "Busfahrer",
+"start": 25.262,
+"end": 25.777
+},
+{
+"w": "schaut",
+"start": 25.777,
+"end": 25.973
+},
+{
+"w": "ihn",
+"start": 25.973,
+"end": 26.114
+},
+{
+"w": "nur",
+"start": 26.114,
+"end": 26.31
+},
+{
+"w": "an.",
+"start": 26.31,
+"end": 26.486
+}
+]
+},
+{
+"text": "Zum Glück hat er jetzt sechzig Euro.",
+"start": 26.541,
+"end": 28.248,
+"words": [
+{
+"w": "Zum",
+"start": 26.541,
+"end": 26.727
+},
+{
+"w": "Glück",
+"start": 26.727,
+"end": 26.97
+},
+{
+"w": "hat",
+"start": 26.97,
+"end": 27.12
+},
+{
+"w": "er",
+"start": 27.12,
+"end": 27.27
+},
+{
+"w": "jetzt",
+"start": 27.27,
+"end": 27.476
+},
+{
+"w": "sechzig",
+"start": 27.476,
+"end": 27.888
+},
+{
+"w": "Euro.",
+"start": 27.888,
+"end": 28.248
+}
+]
+},
+{
+"text": "Im Salon findet Friseurin Mia in seinen Haaren einen Tannenzapfen, zwei Kronkorken und Günther.",
+"start": 28.304,
+"end": 33.473,
+"words": [
+{
+"w": "Im",
+"start": 28.304,
+"end": 28.452
+},
+{
+"w": "Salon",
+"start": 28.452,
+"end": 28.829
+},
+{
+"w": "findet",
+"start": 28.829,
+"end": 29.15
+},
+{
+"w": "Friseurin",
+"start": 29.15,
+"end": 29.696
+},
+{
+"w": "Mia",
+"start": 29.696,
+"end": 29.959
+},
+{
+"w": "in",
+"start": 29.959,
+"end": 30.128
+},
+{
+"w": "seinen",
+"start": 30.128,
+"end": 30.468
+},
+{
+"w": "Haaren",
+"start": 30.468,
+"end": 30.882
+},
+{
+"w": "einen",
+"start": 30.882,
+"end": 31.203
+},
+{
+"w": "Tannenzapfen,",
+"start": 31.203,
+"end": 31.976
+},
+{
+"w": "zwei",
+"start": 31.976,
+"end": 32.202
+},
+{
+"w": "Kronkorken",
+"start": 32.202,
+"end": 32.856
+},
+{
+"w": "und",
+"start": 32.856,
+"end": 33.063
+},
+{
+"w": "Günther.",
+"start": 33.063,
+"end": 33.473
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 33.528,
+"end": 34.642,
+"words": [
+{
+"w": "Verbesserung",
+"start": 33.528,
+"end": 34.107
+},
+{
+"w": "Nummer",
+"start": 34.107,
+"end": 34.377
+},
+{
+"w": "eins:",
+"start": 34.377,
+"end": 34.642
+}
+]
+},
+{
+"text": "die Länge.",
+"start": 34.73,
+"end": 35.265,
+"words": [
+{
+"w": "die",
+"start": 34.73,
+"end": 34.902
+},
+{
+"w": "Länge.",
+"start": 34.902,
+"end": 35.265
+}
+]
+},
+{
+"text": "Mia schneidet vierzig Zentimeter ab.",
+"start": 35.32,
+"end": 37.085,
+"words": [
+{
+"w": "Mia",
+"start": 35.32,
+"end": 35.564
+},
+{
+"w": "schneidet",
+"start": 35.564,
+"end": 35.926
+},
+{
+"w": "vierzig",
+"start": 35.926,
+"end": 36.288
+},
+{
+"w": "Zentimeter",
+"start": 36.288,
+"end": 36.9
+},
+{
+"w": "ab.",
+"start": 36.9,
+"end": 37.085
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 37.19,
+"end": 38.226,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.19,
+"end": 37.745
+},
+{
+"w": "Nummer",
+"start": 37.745,
+"end": 38.013
+},
+{
+"w": "zwei:",
+"start": 38.013,
+"end": 38.226
+}
+]
+},
+{
+"text": "der Scheitel.",
+"start": 38.363,
+"end": 38.977,
+"words": [
+{
+"w": "der",
+"start": 38.363,
+"end": 38.524
+},
+{
+"w": "Scheitel.",
+"start": 38.524,
+"end": 38.977
+}
+]
+},
+{
+"text": "Seitenscheitel wie im Büro.",
+"start": 39.033,
+"end": 40.3,
+"words": [
+{
+"w": "Seitenscheitel",
+"start": 39.033,
+"end": 39.687
+},
+{
+"w": "wie",
+"start": 39.687,
+"end": 39.84
+},
+{
+"w": "im",
+"start": 39.84,
+"end": 39.981
+},
+{
+"w": "Büro.",
+"start": 39.981,
+"end": 40.3
+}
+]
+},
+{
+"text": "Nur lockerer.",
+"start": 40.386,
+"end": 41.124,
+"words": [
+{
+"w": "Nur",
+"start": 40.386,
+"end": 40.625
+},
+{
+"w": "lockerer.",
+"start": 40.625,
+"end": 41.124
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 41.197,
+"end": 42.303,
+"words": [
+{
+"w": "Verbesserung",
+"start": 41.197,
+"end": 41.769
+},
+{
+"w": "Nummer",
+"start": 41.769,
+"end": 42.038
+},
+{
+"w": "drei:",
+"start": 42.038,
+"end": 42.303
+}
+]
+},
+{
+"text": "der Bart.",
+"start": 42.391,
+"end": 42.993,
+"words": [
+{
+"w": "der",
+"start": 42.391,
+"end": 42.617
+},
+{
+"w": "Bart.",
+"start": 42.617,
+"end": 42.993
+}
+]
+},
+{
+"text": "Mia stutzt ihn passend zur Frisur.",
+"start": 43.048,
+"end": 44.876,
+"words": [
+{
+"w": "Mia",
+"start": 43.048,
+"end": 43.323
+},
+{
+"w": "stutzt",
+"start": 43.323,
+"end": 43.622
+},
+{
+"w": "ihn",
+"start": 43.622,
+"end": 43.839
+},
+{
+"w": "passend",
+"start": 43.839,
+"end": 44.228
+},
+{
+"w": "zur",
+"start": 44.228,
+"end": 44.404
+},
+{
+"w": "Frisur.",
+"start": 44.404,
+"end": 44.876
+}
+]
+},
+{
+"text": "Günther will auch geföhnt werden.",
+"start": 44.932,
+"end": 46.338,
+"words": [
+{
+"w": "Günther",
+"start": 44.932,
+"end": 45.292
+},
+{
+"w": "will",
+"start": 45.292,
+"end": 45.454
+},
+{
+"w": "auch",
+"start": 45.454,
+"end": 45.672
+},
+{
+"w": "geföhnt",
+"start": 45.672,
+"end": 46.014
+},
+{
+"w": "werden.",
+"start": 46.014,
+"end": 46.338
+}
+]
+},
+{
+"text": "Jetzt ist er doppelt so dick.",
+"start": 46.419,
+"end": 47.86,
+"words": [
+{
+"w": "Jetzt",
+"start": 46.419,
+"end": 46.699
+},
+{
+"w": "ist",
+"start": 46.699,
+"end": 46.913
+},
+{
+"w": "er",
+"start": 46.913,
+"end": 47.09
+},
+{
+"w": "doppelt",
+"start": 47.09,
+"end": 47.463
+},
+{
+"w": "so",
+"start": 47.463,
+"end": 47.621
+},
+{
+"w": "dick.",
+"start": 47.621,
+"end": 47.86
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 47.965,
+"end": 48.473,
+"words": [
+{
+"w": "Vorher:",
+"start": 47.965,
+"end": 48.473
+}
+]
+},
+{
+"text": "Michael sah aus wie ein Höhlenmensch.",
+"start": 48.529,
+"end": 50.288,
+"words": [
+{
+"w": "Michael",
+"start": 48.529,
+"end": 48.928
+},
+{
+"w": "sah",
+"start": 48.928,
+"end": 49.118
+},
+{
+"w": "aus",
+"start": 49.118,
+"end": 49.327
+},
+{
+"w": "wie",
+"start": 49.327,
+"end": 49.48
+},
+{
+"w": "ein",
+"start": 49.48,
+"end": 49.633
+},
+{
+"w": "Höhlenmensch.",
+"start": 49.633,
+"end": 50.288
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 50.343,
+"end": 50.838,
+"words": [
+{
+"w": "Jetzt:",
+"start": 50.343,
+"end": 50.838
+}
+]
+},
+{
+"text": "wie ein Mann mit einem Date.",
+"start": 50.894,
+"end": 52.238,
+"words": [
+{
+"w": "wie",
+"start": 50.894,
+"end": 51.049
+},
+{
+"w": "ein",
+"start": 51.049,
+"end": 51.244
+},
+{
+"w": "Mann",
+"start": 51.244,
+"end": 51.439
+},
+{
+"w": "mit",
+"start": 51.439,
+"end": 51.598
+},
+{
+"w": "einem",
+"start": 51.598,
+"end": 51.877
+},
+{
+"w": "Date.",
+"start": 51.877,
+"end": 52.238
+}
+]
+},
+{
+"text": "Nur trägt Michael immer noch eine Hose aus einem Kartoffelsack.",
+"start": 52.294,
+"end": 55.119,
+"words": [
+{
+"w": "Nur",
+"start": 52.294,
+"end": 52.529
+},
+{
+"w": "trägt",
+"start": 52.529,
+"end": 52.774
+},
+{
+"w": "Michael",
+"start": 52.774,
+"end": 53.061
+},
+{
+"w": "immer",
+"start": 53.061,
+"end": 53.329
+},
+{
+"w": "noch",
+"start": 53.329,
+"end": 53.5
+},
+{
+"w": "eine",
+"start": 53.5,
+"end": 53.75
+},
+{
+"w": "Hose",
+"start": 53.75,
+"end": 54.055
+},
+{
+"w": "aus",
+"start": 54.055,
+"end": 54.207
+},
+{
+"w": "einem",
+"start": 54.207,
+"end": 54.457
+},
+{
+"w": "Kartoffelsack.",
+"start": 54.457,
+"end": 55.119
+}
+]
+},
+{
+"text": "Und Steffi wartet seit sechs Tagen auf eine Antwort.",
+"start": 55.174,
+"end": 57.742,
+"words": [
+{
+"w": "Und",
+"start": 55.174,
+"end": 55.371
+},
+{
+"w": "Steffi",
+"start": 55.371,
+"end": 55.739
+},
+{
+"w": "wartet",
+"start": 55.739,
+"end": 56.09
+},
+{
+"w": "seit",
+"start": 56.09,
+"end": 56.274
+},
+{
+"w": "sechs",
+"start": 56.274,
+"end": 56.514
+},
+{
+"w": "Tagen",
+"start": 56.514,
+"end": 56.882
+},
+{
+"w": "auf",
+"start": 56.882,
+"end": 57.036
+},
+{
+"w": "eine",
+"start": 57.036,
+"end": 57.306
+},
+{
+"w": "Antwort.",
+"start": 57.306,
+"end": 57.742
+}
+]
+},
+{
+"text": "Soll Michael in die Mall gehen?",
+"start": 57.798,
+"end": 59.178,
+"words": [
+{
+"w": "Soll",
+"start": 57.798,
+"end": 58.051
+},
+{
+"w": "Michael",
+"start": 58.051,
+"end": 58.335
+},
+{
+"w": "in",
+"start": 58.335,
+"end": 58.477
+},
+{
+"w": "die",
+"start": 58.477,
+"end": 58.619
+},
+{
+"w": "Mall",
+"start": 58.619,
+"end": 58.853
+},
+{
+"w": "gehen?",
+"start": 58.853,
+"end": 59.178
+}
+]
+},
+{
+"text": "Oder soll er Steffi endlich schreiben?",
+"start": 59.234,
+"end": 60.769,
+"words": [
+{
+"w": "Oder",
+"start": 59.234,
+"end": 59.488
+},
+{
+"w": "soll",
+"start": 59.488,
+"end": 59.658
+},
+{
+"w": "er",
+"start": 59.658,
+"end": 59.79
+},
+{
+"w": "Steffi",
+"start": 59.79,
+"end": 60.129
+},
+{
+"w": "endlich",
+"start": 60.129,
+"end": 60.412
+},
+{
+"w": "schreiben?",
+"start": 60.412,
+"end": 60.769
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 60.849,
+"end": 62.055,
+"words": [
+{
+"w": "Kommentiert",
+"start": 60.849,
+"end": 61.494
+},
+{
+"w": "ein",
+"start": 61.494,
+"end": 61.726
+},
+{
+"w": "Wort.",
+"start": 61.726,
+"end": 62.055
+}
+]
+}
+],
+"duration": 62.3
+}
