@@ -217,5 +217,18 @@
    "handy": "geladen (Solar-Powerbank), kann schreiben, Chat mit Steffi läuft",
    "code": "outfit(3) wie in src/video_f7.tpl.js"
   }
+ },
+ {
+  "n": 9,
+  "titel": "Tag 9 – BAUMARKT: Günther sitzt im Plumpsklo und liest Zeitung, alte Bankkarte aus der Schublade (letztes Gehalt von vor 5 Jahren), Baumarkt: echtes Klo mit Spülung (Günther spült Michaels Löffel runter), Dusche mit Solar-Boiler (Hühner duschen mit), Hütte neu gestrichen, Blumenkästen, Lichterkette (Günther streicht sich selbst an)",
+  "abstimmung": "Abstimmung 5 BAUMARKT/ESSEN – Gewinner-Folge, Vorlauf (F7 läuft erst 02.01. 18:00) → Option A BAUMARKT laut Staffelplan",
+  "abstimmung_ende": [
+   "REDEN",
+   "DUFT"
+  ],
+  "slot": "2027-01-03 18:00",
+  "status": "skript",
+  "dauer_s": 62.9,
+  "hinweis": "Lauf B 02.01.: Stimme Richard 1 Take (214 Wörter, 84,1 s roh → 68,2 s geschnitten → 3 Sätze raus: „Seit einer Stunde.“, „Den Einkaufswagen schiebt er wie eine Schubkarre.“, „Zum ersten Mal warmes Wasser.“ → 62,9 s, 29 Sätze)."
  }
 ]
