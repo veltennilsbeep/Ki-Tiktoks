@@ -1,0 +1,110 @@
+{
+ "zusammenfassung": "Staffel 3 (Michael) steckt bei 4–5k pro Folge fest – auch mit deinen Regeln vom 31.12. (Lena lag bei 50–300k), Kommentare fast null. Tier-Doku rutscht weiter (Leopardgecko 1,6k), nur die Kommentar-Quote ist gut; 18-Uhr-Slot wieder leer, dein Okay zum neuen Einstieg fehlt. Frutiger Professor und Tims Haus stehen seit fast 2 Wochen.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage (Staffel 3 Michael)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F0 24.710 · F1 6.594 · F2 v2 4.388 · F3 4.694 · F4 3.841 (21 h) · F5 4.261 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Likes 5–6 %, 12–20 Komm./Folge"
+    },
+    {
+     "p": "YouTube",
+     "views": "F0 12.772 · Tag 1 9.336 · Tag 2 5.932 · Tag 3 1.993 · Abos 12.200",
+     "wiedergabe": "Ø 25–30 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Plateau bei ~4–5k, ein Zehntel von Lena. Länge ist gefixt, Reichweite nicht – Michael baut wenig Bindung auf, die Abstimmung zieht kaum. Bisher nur Pflege-Kleinkram, bei Lena zündeten die Story-Höhepunkte.",
+   "aenderung": "Heute F6 Friseur 10:00 + F7 Mall 18:00, F8 Handy ist vertont. Lass uns über mehr Story reden: die Frau/das Date früh zeigen, Komplikation, größere Verwandlungen."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku (Rettungs-Reihe)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Leopardgecko 1.575 (21 h) · Ratte 3.079 · Wellensittich 701 · Igel 2.514 · Chinchilla 9.788 · Degu 24.976",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Gecko 70 Komm. (4,4 %)"
+    },
+    {
+     "p": "YouTube",
+     "views": "Ratte 1.550 · Wellensittich 2.507 · Igel 2.431 · Meerschweinchen 4.160 · Abos 1.220",
+     "wiedergabe": "Ø 17–22 s (< 45 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Vierter schwacher Start in fünf Tagen – auch das neue Winter-Intro beim Gecko hat nichts gebracht. Gleich bleibt der gesprochene Einstieg in 13 Folgen. Wer bleibt, kommentiert fleißig.",
+   "aenderung": "Brauche dein Okay: Voice-over startet mit dem Notfall-Satz statt „Ihr habt kommentiert“. Heute 18:00 leer. Für 03.01.: Katze 10:00, Nymphensittich 18:00."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T6 Fassade 31.525 · T7 Dach 18.260",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T7 41 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T6 28.249 · T7 5.772 · Abos 190",
+     "wiedergabe": "Ø 32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "13. leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Gondel T1 1.073 · T2 807",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "32 / 8 Likes"
+    },
+    {
+     "p": "YouTube",
+     "views": "Gondel T1 8.328 · T2 3.255 · Abos 2.210",
+     "wiedergabe": "Ø 31 / 26 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Seit 20.12. leer, Abos stehen.",
+   "aenderung": "Achterbahn freigeben → läuft frühestens 04.01."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "–",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "datum": "2027-01-02",
+ "stand": "05:58 – Analyse",
+ "zusammenfassung": "Staffel 3 (Michael) steckt bei 4–5k pro Folge fest – auch mit deinen Regeln vom 31.12. (Lena lag bei 50–300k), Kommentare fast null. Tier-Doku rutscht weiter (Leopardgecko 1,6k), nur die Kommentar-Quote ist gut; 18-Uhr-Slot wieder leer, dein Okay zum neuen Einstieg fehlt. Frutiger Professor und Tims Haus stehen seit fast 2 Wochen.",
+ "kanaele": [
+  {
+   "name": "ron.films",
+   "format": "14 Tage (Staffel 3 Michael)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "F0 24.710 · F1 6.594 · F2 v2 4.388 · F3 4.694 · F4 3.841 (21 h) · F5 4.261 (13 h)",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Likes 5–6 %, 12–20 Komm./Folge"
+    },
+    {
+     "p": "YouTube",
+     "views": "F0 12.772 · Tag 1 9.336 · Tag 2 5.932 · Tag 3 1.993 · Abos 12.200",
+     "wiedergabe": "Ø 25–30 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Plateau bei ~4–5k, ein Zehntel von Lena. Länge ist gefixt, Reichweite nicht – Michael baut wenig Bindung auf, die Abstimmung zieht kaum. Bisher nur Pflege-Kleinkram, bei Lena zündeten die Story-Höhepunkte.",
+   "aenderung": "Heute F6 Friseur 10:00 + F7 Mall 18:00, F8 Handy ist vertont. Lass uns über mehr Story reden: die Frau/das Date früh zeigen, Komplikation, größere Verwandlungen."
+  },
+  {
+   "name": "Tier Architekt",
+   "format": "Tier-Doku (Rettungs-Reihe)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Leopardgecko 1.575 (21 h) · Ratte 3.079 · Wellensittich 701 · Igel 2.514 · Chinchilla 9.788 · Degu 24.976",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "Gecko 70 Komm. (4,4 %)"
+    },
+    {
+     "p": "YouTube",
+     "views": "Ratte 1.550 · Wellensittich 2.507 · Igel 2.431 · Meerschweinchen 4.160 · Abos 1.220",
+     "wiedergabe": "Ø 17–22 s (< 45 %)",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Vierter schwacher Start in fünf Tagen – auch das neue Winter-Intro beim Gecko hat nichts gebracht. Gleich bleibt der gesprochene Einstieg in 13 Folgen. Wer bleibt, kommentiert fleißig.",
+   "aenderung": "Brauche dein Okay: Voice-over startet mit dem Notfall-Satz statt „Ihr habt kommentiert“. Heute 18:00 leer. Für 03.01.: Katze 10:00, Nymphensittich 18:00."
+  },
+  {
+   "name": "Ronblox",
+   "format": "Tims Haus",
+   "ampel": "gelb",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "T6 Fassade 31.525 · T7 Dach 18.260",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "T7 41 Komm."
+    },
+    {
+     "p": "YouTube",
+     "views": "T6 28.249 · T7 5.772 · Abos 190",
+     "wiedergabe": "Ø 32 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "13. leerer Tag seit T7, Zahlen eingefroren.",
+   "aenderung": "T8 nur aus dem Chat – beim Neustart frische Abstimmung."
+  },
+  {
+   "name": "Frutiger Professor",
+   "format": "Spielshow / Notfall-Alarm",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "Gondel T1 1.073 · T2 807",
+     "wiedergabe": "nicht verfügbar",
+     "quote": "32 / 8 Likes"
+    },
+    {
+     "p": "YouTube",
+     "views": "Gondel T1 8.328 · T2 3.255 · Abos 2.210",
+     "wiedergabe": "Ø 31 / 26 s",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Seit 20.12. leer, Abos stehen.",
+   "aenderung": "Achterbahn freigeben → läuft frühestens 04.01."
+  },
+  {
+   "name": "Backrooms Geschichten",
+   "format": "Backrooms (pausiert)",
+   "ampel": "rot",
+   "plattformen": [
+    {
+     "p": "TikTok",
+     "views": "keine neuen Videos",
+     "wiedergabe": "–",
+     "quote": "–"
+    },
+    {
+     "p": "YouTube",
+     "views": "–",
+     "wiedergabe": "–",
+     "quote": "–"
+    }
+   ],
+   "urteil": "Pausiert.",
+   "aenderung": "Pausiert."
+  }
+ ],
+ "videos": [
+  {
+   "id": "2026-12-30-14tage-michael-folge0",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Folge 0 – Vorstellung: 5 Jahre im Wald, Match mit Steffi",
+   "dauer": "78 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-30 10:00",
+   "metricool_id": 493686659,
+   "vorschau": "vorschau/2026-12-30-14tage-michael-folge0.mp4",
+   "skript": "skripte/michael-f0.md",
+   "was_neu": [
+    "Start Staffel 3: Michael, der Waldmann (Nils 29.12.)",
+    "neue Welt: Blockhütte im Wald, cinematisches Licht",
+    "Figuren Michael, Steffi, Günther (Waschbär), Büro-Michael nach Nils' Feedback"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Kontaktblätter, Gesichtskamera neu, Ziegen-/Lecken-/Abstimmungs-Einstellungen korrigiert",
+    "Final: −14 LUFS, Musik 15,2 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder"
+   ],
+   "upload": {
+    "text": "Michael lebt seit 5 Jahren allein im Wald – und plötzlich hat er ein Date. In 14 Tagen. Bart oder Zähne? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Folge 0 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-30-tier-doku-ratte-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-30-ratte-rettung",
+   "titel": "Das gerettete Tier ist eine Ratte (Rettungs-Reihe Folge 12)",
+   "slot": "10:00",
+   "fuer": "2026-12-31",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "abfrage": "Katze vs. Farbmaus",
+   "hinweis_lauf2": "Tierheim-Stand: Rattenturm an der Rückwand zwischen Rennmaus-Sideboard und Bartagamen-Terrarium (code/ratturm.js, RT x -0,88…-0,1, z -2,54…-2,04, Schrank 0,45, Boden innen 0,495, Dach 1,22; Etagen ET y 0,75 / 0,98, Leitern, Hängematten HAMK, Buddelkiste DIG, Nage-Äste, Metalldach). Pflanze hinten (-0,55/-2,25) ist weg. Kabel der Schildkrötenlampe mit Metallrohr bis zur Steckdosenleiste am Boden (CABLE, STRIP x 0,04 z -1,78). Ratten: makeRatHQ('a') Agouti = gerettet, makeRatHQ('b') Husky = Freundin (outro_tiere4.js, poseRat). Ab Folge 13 alles fertig: RT_FERTIG; Ratten z. B. zusammen in Hängematte HAMK[0]. Telefon Folge 12 + 13: Katze vs. Farbmaus (code/outro_tiere5.js: makeCat/poseCat, makeMouseHQ/poseMouse). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei.",
+   "dauer": "54,7 s",
+   "skript": "skripte/2026-12-30-tier-doku-ratte-rettung.md",
+   "vorschau": "vorschau/2026-12-30-tier-doku-ratte-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 12: zwei Ratten – die gerettete frisst allein kaum noch, bekommt eine Freundin, beide putzen sich (Herzen)",
+    "Neuer Rattenturm an der Rückwand, weit weg von der Kornnatter: Unterschrank, echte Gitterstäbe, 2 Etagen mit Leitern, Flasche, Napf",
+    "Erstes Mal wird ein alter Bau zum Problem: das Frettchen kriecht durch seine Röhre aus Folge 1 und beugt sich von der Plattform in den offenen Turm → festes Metalldach",
+    "Hängematten unter jeder Etage + Buddelkiste mit versteckten Leckerlis (Hängematten-Hotel)",
+    "Auslauf: Ratten nagen am Kabel der Schildkrötenlampe → Metallrohr klickt Stück für Stück übers Kabel, dicke Nage-Äste im Turm",
+    "Abends kuscheln beide in der Hängematte; neues Telefon-Paar Katze vs. Farbmaus",
+    "Plan-Änderung gegen die Wiederholung: eigene Kommentar-Blasen im Intro, Caption beginnt mit einem Problem-Satz statt „Ihr habt kommentiert“"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 24 Stellen): Ratten standen beim Bau mitten im Bild, Rattenturm-Name ohne Totale, Frettchen-Blick von innen zeigte nur Bretter, Kabel-/Kabelschutz-Kameras mit Tischbein im Vordergrund → Ratten warten oben auf dem Rennmaus-Sideboard, 2 Totalen beim Namen, Kameras neu",
+    "Durchgang 2 (Kontaktblatt 1 Bild/s): Kamera im Kanarien-Unterschrank (braunes Bild) und in der Zimmertür, Freundin verdeckte die nagende Ratte, Ratten zu nah, Röhren-Ende war zu (Frettchen kam aus einer Kugel) → Kameras versetzt, Röhre offen, Freundin auf die andere Kabelseite",
+    "Durchgang 3 (Kontaktblatt um 0,5 s versetzt + Einzelstellen): Ratten-Köpfe stachen durch die Hängematte, Leiter im Vordergrund, Frettchen schaute nicht hinunter → Hängematte breiter + tiefer, Ratten eingerollt, Frettchen beugt sich über den Plattform-Rand; Schnitt-Check 0 Kamerasprünge, kürzeste Einstellung 0,98 s",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1641 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 70 MB, bt709, 1080×1920, 30 fps; Flacker-Check nur Bewegungskanten",
+    "Musik 15,9 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Diese Ratte saß ganz allein und hat kaum noch gefressen 😢 Ihr habt kommentiert – jetzt ist sie gerettet. Sie bekommt eine Freundin, einen Rattenturm weit weg von der Kornnatter, ein Metalldach gegen das neugierige Frettchen, Hängematten, eine Buddelkiste mit Leckerlis – und ein Metallrohr ums Lampenkabel. Wen rettest du als Nächstes: Katze oder Farbmaus? Schreib es in die Kommentare! #tierarchitekt #ratte #ratten #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum eine Ratte nie allein leben sollte 🐀",
+    "tiktok_titel": "Warum eine Ratte nie allein leben sollte 🐀",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-30-tier-doku-ratte-rettung.mp4"
+   },
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube)",
+   "metricool_id": 494545902
+  },
+  {
+   "id": "2026-12-30-14tage-michael-teil1",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 1 – Bart: Axt & Stein scheitern, Bart-Set aus dem Büro, Vogelnest zieht zu Günther",
+   "dauer": "69 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-30 18:00",
+   "metricool_id": 493967830,
+   "vorschau": "vorschau/2026-12-30-14tage-michael-teil1.mp4",
+   "skript": "skripte/michael-f1.md",
+   "was_neu": [
+    "Abstimmung 1 noch nicht auswertbar (Vorlauf) → Option A BART laut Staffelplan",
+    "Ergebnis: gepflegter, geformter Vollbart (nicht rasiert, Nils mag den Bart)",
+    "Suppen-Hook an der Feuerstelle, Vogelnest-Gag mit Günther, Vorher/Nachher-Wisch + Regler"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Kameras an Veranda/Ziege neu, Werkzeuge (Schere/Kamm/Stein) sichtbar gemacht, Suppen-Haltung neu, Kontaktblatt 1/s",
+    "Final: −14,0 LUFS, Musik 14,6 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder (1 verlorenes Bild nachgerendert), crf 15 (92,8 MB)"
+   ],
+   "upload": {
+    "text": "Tag 1: Michaels Bart muss gepflegt werden – Axt und Stein scheitern, dann hilft nur noch sein altes Bart-Set aus dem Büro. Und Günther bekommt neue Mitbewohner. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 1 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-31-14tage-michael-teil2",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 2: Zähne (v2, 63 s) – Stock, Tannennadeln, Asche, dann das Reise-Set aus dem Büro-Rucksack",
+   "dauer": "63 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-31 10:00 (TikTok + YouTube, Metricool 495314983, v2)",
+   "metricool_id": 495314983,
+   "vorschau": "vorschau/2026-12-31-14tage-michael-teil2.mp4",
+   "skript": "skripte/michael-f2.md",
+   "was_neu": [
+    "v2 nach Nils (31.12. nachts): auf 62,9 s gekürzt – Günther-Tollwut, Tee-Plan, Gänsehaut, Hühner-Schlange, Pfeifen raus",
+    "Neue Rückblende: Michael (Tag 0) selbst, dann Schublade von oben, Handy leuchtet mit Dating-App „Flammy“ 🔥",
+    "Abstimmung vor Karo ohne Bäume/Stinkwolke",
+    "Echte Zahnreihe (gelb → grau → weiß)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden v1 + Kontaktblatt 1 Bild/s v2, Schnittstellen einzeln geprüft",
+    "2× SS, 0 Schwarzbilder, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 15,2 dB unter der Stimme, Ende 0,26 s nach dem letzten Wort, 91,7 MB (crf 13)"
+   ],
+   "upload": {
+    "text": "Tag 2: Michael putzt seit 5 Jahren mit einem Stock 🪵 Tannennadeln und Asche gehen schief – dann findet er ein Reise-Set aus seinem alten Büro. Waschen oder Körperhaare? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 2 #shorts"
+   }
+  },
+  {
+   "id": "2026-12-31-tier-doku-leopardgecko-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2026-12-31-leopardgecko-rettung",
+   "titel": "Das gerettete Tier ist ein Leopardgecko (Rettungs-Reihe Folge 13)",
+   "slot": "10:00",
+   "fuer": "2027-01-01",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "abfrage": "Katze vs. Farbmaus",
+   "hinweis_lauf2": "Tierheim-Stand: Leopardgecko-Wüstenhaus auf dem Rennmaus-Sideboard (code/geckoterra.js, GT x -2,04…-1,12, z -2,5…-1,98, Boden 0,552, Glas bis 1,0; Gitterdeckel; Wärmeplatte links; Lehm + Steinplatten (GY), 2 Felsen + Steinbrücke (ROCKS), feuchte Höhle rechts hinten (CAVE x -1,28, z -2,365), Heimchen-Box mit grünem Deckel rechts daneben auf dem Sideboard (BOXP x -1,01, z -2,28)). Gecko: makeLeo/poseLeo aus outro_tiere4.js, Skalierung 1,0. Ab Folge 14 alles fertig: applyGeckoTerra(O, GT_FERTIG, …); Gecko z. B. oben auf dem warmen Felsen (ROCKS[0], y GY + 0,124) oder Kopf aus der Höhle. Ratten dösen in Hängematte HAMK[0]. Telefon Folge 13 + 14: Katze vs. Farbmaus (outro_tiere5.js). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei. Sideboard-Oberfläche nicht mehr als Warteplatz nutzen.",
+   "dauer": "50,5 s",
+   "skript": "skripte/2026-12-31-tier-doku-leopardgecko-rettung.md",
+   "vorschau": "vorschau/2026-12-31-tier-doku-leopardgecko-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 13: der Leopardgecko friert und frisst nicht – bekommt ein Wüstenhaus mit Wärmeplatte (glüht orange, 32 °C)",
+    "Anderes erstes Bild gegen die Wiederholung: Lootbox steht diesmal im Schnee (Flocken, Schneehaube auf dem Karton) – passt zu „er ist ganz kalt“",
+    "Sand-Problem sichtbar: beim Schnappen fliegen Körner mit (rotes X) → Lehm + Steinplatten, Felsen mit Steinbrücke, Gecko klettert hoch",
+    "Häutung mit weißen Hautfetzen an Zehen und Rücken → feuchte Moos-Höhle, alte Haut liegt danach davor",
+    "Mitbewohner: Heimchen springen aus der Dose, das Frettchen jagt sie quer durchs Zimmer → Heimchen-Box mit Deckel; Pinzette, die Bartagame bekommt auch eins",
+    "Ende: abends schlafen alle, der nachtaktive Gecko wird wach und schaut aus seiner Höhle"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblätter 1 Bild/s, 2× 24 Stellen): Nahaufnahmen viel zu nah, Kamera in der schwarzen Bodenleiste (schwarzes Bild), Wüstenhaus-Name ohne Totale, Pinzette falsch herum, Futterstation ohne Box im Bild → Kameras neu, Innen-Klemme, Pinzette mit Griff nach oben",
+    "Durchgang 2 (Kontaktblatt + Einzelstellen): Kamera im Kühlschrank und über dem Tisch-Gitter, Napf verdeckte den Gecko, Hautfetzen zu klein, Glanzstreifen zu hell → Hindernisse in camAt, Napf versetzt, Fetzen größer, Glas dezenter",
+    "Durchgang 3 (komplette Vorschau 540×960 + Flacker-/Schwarzbild-Skript): Kamera-Winkel in der Kälte-Szene im Frettchen-Zaun, Häutungs-Nahaufnahme zu nah, Heimchen-Einstellungen neu; 0 Kamerasprünge, kürzeste Einstellung 0,88 s (zwischen harten Schnitten)",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1515 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 53 MB, bt709, 1080×1920, 30 fps; fertiges Video nochmal als Kontaktblatt geprüft",
+    "Musik 14,9 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Er saß in der Kälte und hat nichts mehr gefressen 🥶 Jetzt ist der Leopardgecko gerettet: ein Wüstenhaus mit Wärmeplatte, Lehm statt Sand, eine feuchte Höhle für die Häutung – und eine Heimchen-Box, bevor das Frettchen alle fängt. Wen rettest du als Nächstes: Katze oder Farbmaus? Schreib es in die Kommentare! #tierarchitekt #leopardgecko #gecko #reptilien #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "tiktok_titel": "Warum ein Leopardgecko keinen Sand braucht 🦎",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2026-12-31-tier-doku-leopardgecko-rettung.mp4"
+   },
+   "geplant_fuer": "2027-01-01 10:00 (TikTok + YouTube, Metricool 496514389)",
+   "metricool_id": 496514389
+  },
+  {
+   "id": "2026-12-31-14tage-michael-teil3",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 3: Waschen – Asche-Seife, eiskalte Regenfass-Dusche, Eier gegen Kernseife, Günther badet im warmen Fass, Weste ist eigentlich weiß",
+   "dauer": "71 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2026-12-31 18:00 (TikTok + YouTube, Metricool 495037769)",
+   "metricool_id": 495037769,
+   "vorschau": "vorschau/2026-12-31-14tage-michael-teil3.mp4",
+   "skript": "skripte/michael-f3.md",
+   "was_neu": [
+    "Gewinner-Folge Abstimmung 2 (WASCHEN, Vorlauf → Option A), Ende Abstimmung 3 GELD/FRISEUR",
+    "Neue Orte genutzt: Seifen-Kessel an der Feuerstelle, Regenfass-Dusche (halber Vorhang), Fass in der Sonne, Waschzuber an der Wäscheleine",
+    "Gags: Fliegen fallen in Ohnmacht, Hühner legen vor Schreck Eier, Ei fällt aus den Haaren, Günther wäscht seine Beute (Löffel F1, Zahnpasta F2, Socke), Weste ist eigentlich weiß",
+    "Michael danach sauber: keine Stinkwolke/Fliegen, helle Weste (figuren.js: weste 'sauber')",
+    "Abstimmung mit Karo-Hintergrund ohne Wald (Nils' F0-Feedback)"
+   ],
+   "pruefung": [
+    "3 Prüfrunden (Stills aller 50 Einstellungen ×2 + Kontaktblatt 1 Bild/s), behoben u. a. Kameras in der Dusche (Vorhang/Stange vor dem Gesicht, Hände hinter dem Vorhang), Günther im hohen Gras, Kopfschaum über den Augen, Feuerstellen-Bildausschnitt",
+    "Final 2× SS, 2132 Bilder, 0 Schwarzbilder, 1 Teil-Schwarzblock neu gerendert, Flacker 0, −14,0 LUFS/−1,0 dBTP, Musik 12,1 dB unter der Stimme, Ende 0,25 s nach dem letzten Wort, 90,6 MB (crf 15)"
+   ],
+   "upload": {
+    "text": "Tag 3: Michael wäscht sich seit 5 Jahren nur, wenn es regnet 🌧️ Asche-Seife und eiskalte Regenfass-Dusche gehen schief – und am Ende badet Günther in Michaels warmem Fass. Geld oder Friseur? Kommentiert ein Wort! #14tagebiszumdate #glowup #waldmann #fyp",
+    "youtube_titel": "14 Tage bis zum Date – Tag 3 #shorts"
+   }
+  },
+  {
+   "id": "2027-01-01-14tage-michael-teil4",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 4 – Körperhaare: Eichhörnchen hält ihn für einen Baum, Baumharz-Waxing (Günther klebt fest), Rasierer von 2021, alte Armbanduhr unterm Fell, Haar-Kissen, Ziege frisst die Rückenhaare",
+   "dauer": "61 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-01 10:00",
+   "metricool_id": 497060199,
+   "vorschau": "vorschau/2027-01-01-14tage-michael-teil4.mp4",
+   "skript": "skripte/michael-f4.md",
+   "was_neu": [
+    "Verlierer-Folge Abstimmung 2 (Vorlauf → KÖRPERHAARE)",
+    "neues 3D-Fell (Arme, Brust/Bauch, Rücken), wird beim Rasieren in Bändern weniger",
+    "neue Figur: Eichhörnchen",
+    "Länge 61 s (Nils' Regel 1:00–1:08)",
+    "Rückblende mit Michael selbst + Schublade von oben (Flammy), Abstimmung vor Karo ohne Welt"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills aller Einstellungen + Kontaktblatt 1 Bild/s, ~25 Kameras/Stagings korrigiert (Harz-Szenen, Ziege auf Strohballen, Batterien, Kissen)",
+    "Final 2× Supersampling: −14,0 LUFS, −1,0 dBTP, Musik 12,1 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder, 0 Flackern, crf 15, 85 MB"
+   ],
+   "upload": {
+    "text": "Tag 4: Michael zieht seine Weste aus – und ein Eichhörnchen hält ihn für einen Baum 🐿️🌳 … Geld oder Friseur? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 4 #shorts"
+   }
+  },
+  {
+   "id": "2027-01-01-14tage-michael-teil5",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 5 – Geld: Kartoffel beim Bäcker, Wochenmarkt, „Fleisch!“, Lächeln, Holz-Günther, Socken an Touristen, 60 € = 200 Eier",
+   "dauer": "62 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-01 18:00",
+   "metricool_id": 496242772,
+   "vorschau": "vorschau/2027-01-01-14tage-michael-teil5.mp4",
+   "skript": "skripte/michael-f5.md",
+   "was_neu": [
+    "Abstimmung 3 noch nicht auswertbar (Vorlauf) → Option A GELD",
+    "neue Welt: Dorfplatz mit Wochenmarkt (Fachwerkhäuser, Kirche, Brunnen, 7 Stände)",
+    "neue Dorfleute: Marktfrau, Bäcker, Oma, Koch, Tourist, Kinder",
+    "Geld-Zähler oben rechts, Herzen im Hook (Nils 31.12.)"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills + 2 Kontaktblätter 1 Bild/s, ~20 Kameras korrigiert (Hochformat: Zweier über die Schulter)",
+    "Final: −14 LUFS, −1 dBTP, Musik 14,5 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder, 88,8 MB"
+   ],
+   "upload": {
+    "text": "Tag 5: Michael bezahlt beim Bäcker mit einer Kartoffel 🥔 … Mall oder Handy? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 5 #shorts"
+   }
+  },
+  {
+   "id": "2027-01-01-tier-doku-farbmaus-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2027-01-01-farbmaus-rettung",
+   "titel": "Das gerettete Tier ist eine Farbmaus (Rettungs-Reihe Folge 14)",
+   "slot": "10:00",
+   "fuer": "2027-01-02",
+   "status": "eingeplant",
+   "stand": "fertig",
+   "abfrage": "Nymphensittich vs. Kampffisch",
+   "hinweis_lauf2": "Tierheim-Stand: Mäusehaus hoch an der rechten Wand über dem Hamster-Gehege (code/mausglas.js, MH x 2,40…2,94, z 1,80…2,50, Wandregal y 1,30, Glasboden innen 1,32, Einstreu bis 1,47 (MH.sy), Glas bis 1,74; Gitterdeckel mit Scharnier an der Wand + Riegel vorne; Gänge + Heu-Nest hinter der Frontscheibe (MTUN), 2 Etagen an der Rückwand (METAGE), Leiter, Seil, rosa Laufrad r 0,12 (MWHEEL x 2,73, z 2,33), Napf, Flasche). Drei Farbmäuse makeRatHQ('m'/'m2'/'m3') aus outro_tiere4.js, Skalierung MS 0,4. Ab Folge 15 alles fertig: applyMausGlas(O, MH_FERTIG); Mäuse z. B. auf den Etagen oder zu dritt im Laufrad. Kameras im Becken: clampMH; außen bleibt außen (x < MH.x0 - 0,03). Gecko liegt auf dem warmen Felsen (leoAt). Telefon Folge 14 + 15: Nymphensittich vs. Kampffisch (code/outro_tiere6.js: makeNymph/poseNymph = makeSittichHQ('n'), buildBetta/poseBetta). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei.",
+   "skript": "skripte/2027-01-01-tier-doku-farbmaus-rettung.md",
+   "dauer": "50,8 s",
+   "vorschau": "vorschau/2027-01-01-tier-doku-farbmaus-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 14: erste Folge mit einem Konflikt, der den Standort bestimmt – die Kornnatter hebt den Kopf, die Maus erstarrt (‚Mäuse = Futter‘), darum kommt das Mäusehaus ganz nach rechts",
+    "Neuer Bauort: Wandregal hoch über dem Hamster-Gehege (‚Nager-Hochhaus‘) statt noch ein Gehege auf dem Boden",
+    "Graben sichtbar: Maus scharrt vergeblich auf dem Glasboden, dann rieselt Einstreu und sie gräbt sich hinter der Scheibe durch den Gang zum Heu-Nest",
+    "‚Nie allein‘ wie bei Ratte/Meerschweinchen (die meisten Kommentare): zwei Freundinnen landen, alle drei kuscheln (Herzen)",
+    "Frettchen richtet sich am Hamster-Gehege auf → Messing-Riegel am Deckel; Etagen, Seil und rosa Laufrad, abends rennen die drei zusammen im Rad",
+    "Telefon mit neuem Paar: Nymphensittich (neues Modell mit Haube) vs. Kampffisch"
+   ],
+   "pruefung": [
+    "Durchgang 1 (3 Kontaktblätter aus Einzelbildern): Intro-Kamera zu weit weg, Lauf-Einstellungen durch Voliere/Mülleimer verdeckt, Bau-Totalen nur Wand, Laufrad-Mäuse übereinander → Kameras neu, Rad größer, Mäuse auf dem Bogen verteilt",
+    "Durchgang 2 (Einzelstellen): Riegel nicht zu sehen (Einstellung wurde übersprungen), Deckel-Rahmen im Bild, Freundinnen/Etagen-Kamera mit Mäusen direkt vor der Linse, Mäusehaus-Totale übersprungen → Riegel-Nahaufnahme, Einstellungen umgebaut",
+    "Durchgang 3 (komplette Vorschau 540×960, Kontaktblatt 0,6 s + Flacker-Skript): Frettchen-Totale zeigte das Frettchen nicht, Kamera in der Etagen-Szene zu nah, Fisch im Telefon zu flach von vorne → korrigiert und erneut geprüft",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1525 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 67 MB, bt709, 1080×1920, 30 fps; fertiges Video nochmal als Kontaktblatt (1 Bild/s) geprüft",
+    "Musik 14,7 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Sie saß ganz allein – und die Kornnatter hat sie schon gesehen 🐭 Jetzt ist die Farbmaus gerettet: ein Mäusehaus hoch an der Wand, dicke Einstreu zum Graben, zwei Freundinnen zum Kuscheln und ein Riegel gegen das Frettchen. Wen rettest du als Nächstes: Nymphensittich oder Kampffisch? Schreib es in die Kommentare! #tierarchitekt #farbmaus #maus #mäuse #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Warum eine Farbmaus nie allein leben darf 🐭",
+    "tiktok_titel": "Warum eine Farbmaus nie allein leben darf 🐭",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2027-01-01-tier-doku-farbmaus-rettung.mp4"
+   },
+   "geplant_fuer": "2027-01-02 10:00",
+   "metricool_id": 498025259
+  },
+  {
+   "id": "2027-01-02-14tage-michael-teil7",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 7 – Mall: Kind fragt, ob er aus dem Zoo ausgebrochen ist, Farn-Hose (Ziege frisst sie), Drehtür 3×, Reh-Sprung auf die Rolltreppe, Günther fährt seit einer Stunde Rolltreppe, Jeans + Holzfällerhemd + erste Schuhe, Handy an der Kasse ist aus",
+   "dauer": "61 s",
+   "slot": "18:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-02 18:00",
+   "metricool_id": 497851258,
+   "vorschau": "vorschau/2027-01-02-14tage-michael-teil7.mp4",
+   "skript": "skripte/michael-f7.md",
+   "was_neu": [
+    "Gewinner-Folge Abstimmung 4 (Vorlauf → Option A MALL)",
+    "neue Welt: Einkaufszentrum „Stadtgalerie“ mit Glasdach, Fliesen, 2 Etagen, Rolltreppen, Drehtür, Platz davor (Nils 31.12.: Mall extra neu bauen)",
+    "Modeladen KARO & CO mit Jeans-Wand, Hemden-Stange, Schuh-Wand, Umkleide, Kasse",
+    "Michael im Endlook-Outfit: rot kariertes Holzfällerhemd + Jeans + Sneaker",
+    "Hook vor sauberem Mall-Hintergrund + Herzen"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills aller 48 Einstellungen, ~30 Kameras/Stagings korrigiert (Rolltreppe, Drehtür, Kasse, Günther, Blickrichtungen im Laden)",
+    "Final 2× Supersampling: −14,0 LUFS, −1,0 dBTP, Musik 12,1 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder, 0 Flackern, crf 14, 83,8 MB, Kontaktblatt 1 Bild/s"
+   ],
+   "upload": {
+    "text": "Tag 7: Michael zum ersten Mal seit 5 Jahren in der Mall 🏬 … Baumarkt oder Essen? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 7 #shorts"
+   }
+  },
+  {
+   "id": "2027-01-02-14tage-michael-teil6",
+   "format": "14 Tage bis zum Date (ron.films)",
+   "titel": "Michael Tag 6 – Friseur: Ranke blüht, Fischgräten-Kamm, erste Busfahrt (Eier statt Geld), Salon Mia findet Tannenzapfen, Kronkorken und Günther, verwuschelter Seitenscheitel, Günther geföhnt",
+   "dauer": "62 s",
+   "slot": "10:00",
+   "status": "eingeplant",
+   "geplant_fuer": "2027-01-02 10:00",
+   "metricool_id": 498004109,
+   "vorschau": "vorschau/2027-01-02-14tage-michael-teil6.mp4",
+   "skript": "skripte/michael-f6.md",
+   "was_neu": [
+    "Abstimmung 3 Verlierer-Folge (Vorlauf → Option B FRISEUR)",
+    "Hook in der hellen Ecke mit Herzen + Ranke, die über Nacht blüht",
+    "neue Welten: Landstraße im Wald mit Bushaltestelle + Linienbus mit Innenraum, „Salon Mia“ am Dorfplatz (Schaufenster zeigt den echten Markt)",
+    "Michaels neue Frisur: kurzer, verwuschelter Seitenscheitel (Nils' Endlook), Bart passend gestutzt",
+    "mehr Schnitte/Perspektiven im Salon (Totale, von oben, Profil)"
+   ],
+   "pruefung": [
+    "Durchgang 1–3: Stills + 2 Kontaktblätter 1 Bild/s; Bus-Kameras neu (Niederflur-Boden, Fahrer über die Schulter), Fischgräte sichtbar, Kurzhaar-Seiten gekürzt, Umhang kleiner, Salon-Perspektiven variiert",
+    "Final: −14 LUFS, −1 dBTP, Musik 12,2 dB unter Stimme, Ende 0,25 s nach letztem Wort, 0 Schwarzbilder (Bild 73 neu), 90,9 MB"
+   ],
+   "upload": {
+    "text": "Tag 6: Michael bindet seine Haare mit einer Ranke zusammen – am nächsten Morgen blüht sie 🌸 … Mall oder Handy? Kommentiert ein Wort!",
+    "youtube_titel": "14 Tage bis zum Date – Tag 6 #shorts"
+   }
+  }
+ ],
+ "skripte": [
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – alles in EINEM Video (empfohlen)",
+   "status": "wartet",
+   "hinweis": "Dieselbe Geschichte mit Auflösung in einem Video, ~65–75 s. Bitte nur EINE Fassung freigeben: diese oder die zwei Teile darunter. Ohne Freigabe keine Stimmen, kein Render.",
+   "skript": "skripte/2026-12-22-achterbahn-ein-video.md"
+  },
+  {
+   "format": "Notfall-Alarm (Frutiger Professor)",
+   "titel": "Die Achterbahn – Teil 1 + 2 (Alternative)",
+   "status": "wartet",
+   "hinweis": "Neue Miniserie, du-Form + Gefahr ab Bild 1: die Achterbahn bleibt ganz oben stehen, ein falscher Techniker schließt deinen Bügel auf – weil man von oben den Einbruch ins Kassenhaus sieht. Auflösung: die Frau im Bären-Maskottchen ist Polizistin. Ohne Freigabe keine Stimmen, kein Render. Wartet seit 16.12. Bitte nur eine Fassung freigeben.",
+   "skript": "skripte/2026-12-17-achterbahn.md"
+  }
+ ]
+}

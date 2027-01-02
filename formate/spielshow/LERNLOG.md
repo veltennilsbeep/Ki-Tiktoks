@@ -105,3 +105,5 @@
 
 | 01.01. | Gondel T1 / T2 | TikTok / YouTube | 1.071 / 806 · YouTube 8.309 / 3.240 | Ø 31 / 26 s | – | Stand 01.01.; zwölfter leerer Tag, Abos 2.210, bis 08.01. nichts eingeplant |
 - 01.01. (Analyse): Zwölfter leerer Tag. Achterbahn weiter ohne Freigabe (DB `skripte` leer seit 15.12.), Abos stehen bei 2.210. Frühester Post 03.01., wenn Nils heute freigibt.
+| 02.01. | Gondel T1 / T2 | TikTok / YouTube | 1.073 / 807 · YouTube 8.328 / 3.255 | Ø 31 / 26 s | – | Stand 02.01.; 13. leerer Tag, Abos 2.210, bis 09.01. nichts eingeplant |
+- 02.01. (Analyse): 13. leerer Tag. Achterbahn weiter ohne Freigabe; frühester Post 04.01., wenn Nils heute freigibt.

@@ -166,3 +166,4 @@ Nächste Folge: A nicht „Durchhalten“, F nicht „Opfer“, D/E wechseln (ni
 
 - 31.12. (Analyse): Elfter leerer Tag (Tims Haus), Zahlen eingefroren (T6 31,3k / T7 18,0k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
 - 01.01. (Analyse): Zwölfter leerer Tag (Tims Haus), Zahlen eingefroren (T6 31,4k / T7 18,1k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
+- 02.01. (Analyse): 13. leerer Tag (Tims Haus), Zahlen eingefroren (T6 31,5k / T7 18,3k TikTok, YouTube 28,2k / 5,8k, Abos 190). T8 nur aus dem Chat.
