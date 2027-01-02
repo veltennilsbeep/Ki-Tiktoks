@@ -1,0 +1,16 @@
+{
+ "videos": [
+  {
+   "id": "2027-01-02-tier-doku-katze-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2027-01-02-katze-rettung",
+   "titel": "Das gerettete Tier ist eine Katze (Rettungs-Reihe Folge 15)",
+   "slot": "10:00",
+   "fuer": "2027-01-03",
+   "status": "in_arbeit",
+   "stand": "code",
+   "abfrage": "Nymphensittich vs. Kampffisch",
+   "hinweis_lauf2": "Tierheim-Stand nach Folge 15: code/katzbaum.js (buildKatz/applyKatz, KB_FERTIG). Kratzbaum vorne links (KB x -2,24…-1,80, z 2,04…2,52, bis y 2,62 = knapp unter der Decke): 2 Pfosten mit Sisal (POSTS), Höhle auf dem Sockel, 4 Plattformen (PLATS, die oberste y 2,0 reicht bis zur Wand), Hängematte oben zwischen den Pfosten (HAMK y 2,42). Katzenhochweg an der linken Wand x -3,0…-2,72: BOARDS y 2,0/2,12/2,24/2,24, Hängebrücke z 0,34…0,84, Aussichtsbrett z -0,18…0,34 mit Napf (NAPF). Katzenklo mit Deckel vorne neben dem Sessel (KLO x -0,55, z 2,27; Pflanze -0,8/2,3 ist weg). Kratzspuren an der rechten Sessel-Armlehne. Katze makeCat/poseCat aus outro_tiere5.js (in rettung_page.js O.cat) – ab Folge 16 z. B. schlafend in der Hängematte (catAt-Keys HAMP) oder sitzend auf dem Aussichtsbrett; hwAt(u) = Pfad über den Hochweg. Wellensittiche haben jetzt eine Katze über sich (Nymphensittich-Folge: Konflikt Katze!). Intro-Landepunkt S0 = (1,15; 1,62) weiter frei. Telefon Folge 15 + 16: Nymphensittich vs. Kampffisch (outro_tiere6.js)."
+  }
+ ]
+}
