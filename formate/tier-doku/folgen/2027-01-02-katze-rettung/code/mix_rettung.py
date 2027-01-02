@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mix für Tier-Doku Rettungs-Reihe #14 (Farbmaus): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
+"""Mix für Tier-Doku Rettungs-Reihe #15 (Katze): geschnittene Stimme + Musik (ab Sekunde 0) + SFX.
 usage: MVOL=1.0 python3 mix_rettung.py <video_silent.mp4> <out.mp4>   (im code/-Ordner)
 Bau-Zeiten in Roh-Zeit (words.json) -> N() auf den Schnitt; Intro/Outro direkt in Schnitt-Zeit.
 Keine ElevenLabs-SFX: Trommelwirbel/Loot-Ticken/Loot-Knall/Klingel synthetisch, Loot-Riser/-Jingle/-Glitzer/-Erscheinen = Mixkit 869/952/867/2350 (intro-outro/code/sfx_synth.py), Pop + Whoosh aus der Bibliothek."""
@@ -15,7 +15,7 @@ def N(t):
     for (a0, b0), (a1, b1) in zip(K, K[1:]):
         if a0 <= t <= a1: return b0 + (b1 - b0) * (t - a0) / (a1 - a0) if a1 > a0 else b0
 DUR = round(W2[-1][2] + 0.27, 3)
-# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Farbmaus“
+# Intro-Zeiten wie in rettung_timeline.js (C): Knall auf „Katze“
 BURST = W2[9][1]; SW0 = BURST + 0.4; LIFT0 = BURST + 0.72; DROP1 = BURST + 1.28
 io = next(i for i, w in enumerate(W2) if w[0] == 'Telefon') - 1; O0 = W2[io][1]
 ow = {w[0].strip('.,!?:'): w[1] for w in W2[io:]}
@@ -46,13 +46,13 @@ ev += [('pop.mp3', LIFT0, G('pop.mp3', -4)), ('pop.mp3', DROP1, G('pop.mp3'))]  
 # Bauten (Roh-Zeit), genau wie in rettung_timeline.js (stateAt)
 TW = lambda i: W1[i][1]
 M = lambda a, b: a + 0.6 * (b - a)                                                                          # Pop, wenn das Teil fast steht
-raw = [M(TW(47) - 0.15, TW(48)), M(TW(47), TW(48) + 0.15), M(TW(48), TW(50) + 0.1)]                                      # Konsolen, Wandregal
-raw += [M(TW(51), TW(52) + 0.1), M(TW(53) - 0.05, TW(54)), M(TW(53) + 0.05, TW(54) + 0.1), M(TW(54), TW(55) + 0.05), M(TW(54) + 0.1, TW(55) + 0.15)]   # Boden, Glaswände
-raw += [M(TW(57), TW(58) + 0.15)]                                                                                          # Gitterdeckel
-raw += [M(TW(70), TW(73) + 0.1), M(TW(74), TW(75)), M(TW(75), TW(76) + 0.15), M(TW(76), TW(77))]                          # Einstreu, Napf, Heu-Nest, Flasche
-raw += [TW(91), TW(91) + 0.35]                                                                                             # Freundinnen landen
-raw += [M(TW(113), TW(115))]                                                                                               # Riegel
-raw += [M(TW(127) - 0.05, TW(128)), M(TW(127) + 0.2, TW(128) + 0.25), M(TW(128), TW(129)), M(TW(129) - 0.05, TW(130) + 0.05), M(TW(132), TW(133) + 0.1)]   # Etagen, Leiter, Seil, Laufrad
+raw = [M(TW(43), TW(44)), M(TW(44), TW(45)), M(TW(45), TW(47))]                                                           # Sockel, Höhle, Pfosten
+raw += [M(TW(46), TW(47)), M(TW(47), TW(48)), M(TW(48), TW(49)), M(TW(49), TW(50) + 0.1), M(TW(50), TW(50) + 0.35), M(TW(50) + 0.15, TW(51) + 0.05)]   # Plattformen, Deckenplatte, Hängematte
+raw += [M(TW(52) - 0.05, TW(53)), M(TW(53), TW(54) + 0.1), M(TW(54), TW(55) + 0.15), M(TW(56), TW(57) + 0.05)]          # Wandbretter
+raw += [TW(57) + (TW(58) + 0.3 - TW(57)) * k for k in (0.3, 0.6, 0.9)]                                                  # Brücke (Latten)
+raw += [M(TW(89), TW(91) + 0.3), M(TW(90), TW(92) + 0.2)]                                                                # Sisal
+raw += [M(TW(105), TW(106) + 0.05)]                                                                                       # Napf oben
+raw += [M(TW(126), TW(127)), M(TW(127), TW(128) + 0.1), M(TW(128), TW(129) + 0.15)]                                       # Katzenklo
 raw.sort()
 ev += [('pop.mp3', N(t), G('pop.mp3', 0 if i % 2 == 0 else -3)) for i, t in enumerate(raw)]
 # Outro: Klingeln (leise), Abheben, Sprechblase, Optionen, Button

@@ -7,9 +7,9 @@ const add = (p, g, m, pos = [0, 0, 0], rot = [0, 0, 0], scl = 1, opts = {}) => a
 const boxB = (w, h, d) => { const g = new THREE.BoxGeometry(w, h, d); g.translate(0, h / 2, 0); return g; };
 const PI = Math.PI;
 
-export const KB = { x0: -2.24, x1: -1.8, z0: 2.04, z1: 2.52, top: 2.62 };
+export const KB = { x0: -2.24, x1: -1.8, z0: 2.04, z1: 2.52, top: 2.72 };
 KB.cx = (KB.x0 + KB.x1) / 2; KB.cz = (KB.z0 + KB.z1) / 2;
-export const POSTS = [{ x: -2.13, z: 2.4 }, { x: -1.9, z: 2.16 }];
+export const POSTS = [{ x: -2.18, z: 2.45 }, { x: -1.86, z: 2.11 }];
 export const PR = 0.055, SR = 0.066;                   // Pfosten-Radius (Holz), Sisal-Radius
 export const CAVE = { x: KB.cx, z: KB.cz, w: 0.36, d: 0.34, h: 0.3, y: 0.05 };   // Höhle auf dem Sockel, Loch nach +x
 // Plattformen (Oberkante y); k=3 reicht bis zur Wand (Anschluss an den Hochweg)
@@ -19,7 +19,7 @@ export const PLATS = [
   { x: -2.1, z: 2.34, r: 0.19, y: 1.55, round: true },
   { x0: -2.72, x1: -1.82, z0: 2.08, z1: 2.5, y: 2.0 },
 ];
-export const HAMK = { x: (POSTS[0].x + POSTS[1].x) / 2, z: (POSTS[0].z + POSTS[1].z) / 2, y: 2.42, r: 0.17 };    // Hängematte oben zwischen den Pfosten
+export const HAMK = { x: (POSTS[0].x + POSTS[1].x) / 2, z: (POSTS[0].z + POSTS[1].z) / 2, y: 2.46, r: 0.2 };    // Hängematte oben zwischen den Pfosten
 // Wandbretter an der linken Wand (x = -3,0), Tiefe 0,28
 export const WB = { x0: -3.0, x1: -2.72 };
 export const BOARDS = [{ z0: 2.08, z1: 2.5, y: 2.0 }, { z0: 1.44, z1: 1.93, y: 2.12 }, { z0: 0.84, z1: 1.32, y: 2.24 }, { z0: -0.18, z1: 0.34, y: 2.24 }];
@@ -80,13 +80,11 @@ export function buildKatz(R, O) {
   // --- Deckenplatte oben (Pfosten enden knapp unter der Decke) ------------------------------------------------------------
   D.topP = group(R, [KB.cx - 0.01, KB.top, KB.cz]); add(D.topP, boxB(0.42, 0.03, 0.42), woodD, [0, 0, 0], [0, 0.78, 0], 1, { group: 'kbTop' });
   // --- Hängematte: Stoffschale zwischen zwei Querstangen ---------------------------------------------------------------------
-  { const a = Math.atan2(POSTS[1].z - POSTS[0].z, POSTS[1].x - POSTS[0].x), L = Math.hypot(POSTS[1].x - POSTS[0].x, POSTS[1].z - POSTS[0].z) - 0.1;
+  { const a = Math.atan2(POSTS[1].z - POSTS[0].z, POSTS[1].x - POSTS[0].x), L = 0.43, W = 0.3;
     D.hamk = group(R, [HAMK.x, HAMK.y, HAMK.z], [0, -a, 0]);
-    for (const s of [-1, 1]) add(D.hamk, new THREE.CylinderGeometry(0.008, 0.008, 0.34, 8).rotateX(PI / 2), metal, [s * (L / 2 + 0.02), 0.0, 0], 0, 1, { group: 'kbHbar' });
-    const cloth = new THREE.CylinderGeometry(HAMK.r, HAMK.r, L, 28, 1, true, PI, PI).rotateZ(PI / 2);   // Halbschale, offen nach oben
-    add(D.hamk, cloth, new THREE.MeshLambertMaterial({ color: '#c96a5a', side: THREE.DoubleSide }), [0, 0.0, 0], 0, [1, 0.62, 1], { group: 'kbHam' });
-    const rim = new THREE.MeshLambertMaterial({ color: '#f3e7d6' });
-    for (const s of [-1, 1]) add(D.hamk, new THREE.BoxGeometry(L, 0.012, 0.012), rim, [0, 0, s * HAMK.r], 0, 1, { group: 'kbHamR' }); }
+    for (const s of [-1, 1]) add(D.hamk, new THREE.CylinderGeometry(0.009, 0.009, W + 0.04, 8).rotateX(PI / 2), metal, [s * L / 2, 0.0, 0], 0, 1, { group: 'kbHbar' });
+    const cloth = new THREE.CylinderGeometry(L / 2, L / 2, W, 32, 1, true, -PI / 2, PI).rotateX(PI / 2);   // Stoff hängt zwischen den Stangen durch
+    add(D.hamk, cloth, new THREE.MeshLambertMaterial({ color: '#c96a5a', side: THREE.DoubleSide }), [0, 0.0, 0], 0, [1, 0.55, 1], { group: 'kbHam' }); }
   // --- Wandbretter + Konsolen ------------------------------------------------------------------------------------------------
   D.boards = BOARDS.map((b, k) => { const d = b.z1 - b.z0, g = group(R, [(WB.x0 + WB.x1) / 2, b.y, (b.z0 + b.z1) / 2]);
     add(g, boxB(WB.x1 - WB.x0, 0.032, d).translate(0, -0.044, 0), woodD, [0, 0, 0], 0, 1, { group: 'kbB' + k });
@@ -137,7 +135,7 @@ export function buildKatz(R, O) {
     add(D.klo.scoop, boxB(0.07, 0.012, 0.09), mat('#5d8f9a'), [0, 0, 0], 0, 1, { group: 'kloS' }); add(D.klo.scoop, boxB(0.02, 0.012, 0.11), mat('#5d8f9a'), [0, 0.004, 0.1], 0, 1, { group: 'kloS' }); }
   // --- Kratzspuren am Sessel (linke Armlehne) --------------------------------------------------------------------------------
   { const ax = -1.3, az = 2.12, ra = 0.25; D.scr = group(R, [ax, 0, az], [0, ra, 0]);
-    for (let i = 0; i < 4; i++) add(D.scr, new THREE.BoxGeometry(0.004, 0.13, 0.008), mat('#6e5234'), [-0.381, 0.35 + (i % 2) * 0.02, -0.16 + i * 0.022], [0.15, 0, 0], 1, { group: 'scr', cast: false }); }
+    for (let i = 0; i < 4; i++) add(D.scr, new THREE.BoxGeometry(0.004, 0.13, 0.008), mat('#6e5234'), [0.382, 0.36 + (i % 2) * 0.03, -0.12 + i * 0.024], [0.15, 0, 0], 1, { group: 'scr', cast: false }); }
   return D;
 }
 
