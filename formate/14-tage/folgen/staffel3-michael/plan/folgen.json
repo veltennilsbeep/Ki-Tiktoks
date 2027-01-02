@@ -227,8 +227,8 @@
    "DUFT"
   ],
   "slot": "2027-01-03 18:00",
-  "status": "skript",
+  "status": "rendert",
   "dauer_s": 62.9,
-  "hinweis": "Lauf B 02.01.: Stimme Richard 1 Take (214 Wörter, 84,1 s roh → 68,2 s geschnitten → 3 Sätze raus: „Seit einer Stunde.“, „Den Einkaufswagen schiebt er wie eine Schubkarre.“, „Zum ersten Mal warmes Wasser.“ → 62,9 s, 29 Sätze)."
+  "hinweis": "Lauf B 02.01.: Stimme Richard 1 Take (214 Wörter, 84,1 s roh → 68,2 s geschnitten → 3 Sätze raus: „Seit einer Stunde.“, „Den Einkaufswagen schiebt er wie eine Schubkarre.“, „Zum ersten Mal warmes Wasser.“ → 62,9 s, 29 Sätze). Neue Welt src/baumarkt.js (WERKHOF, x = 1200), Umbau src/reno.js (gilt ab jetzt: Schwedenrot, Klo, Solar-Dusche, Blumenkästen, Lichterkette). Szenen src/video_f9.js (aus video_f9.tpl.js + f9/baue_js.py), 3 Prüfrunden (Stills + Kontaktblatt 1 Bild/s), Mix f9/mix.py (12,1 dB). HQ-Render 2x, 1 Worker seit 02.01. ~06:17 UTC (1887 Bilder)."
  }
 ]
