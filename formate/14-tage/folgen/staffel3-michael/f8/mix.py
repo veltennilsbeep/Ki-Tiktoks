@@ -1,4 +1,4 @@
-# Mix 14 Tage – Staffel 3 Michael, Folge 7 (Mall) (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
+# Mix 14 Tage – Staffel 3 Michael, Folge 8 (Handy) (Vorlage Meine Schule / Noten-Geld): Stimme -16 LUFS, Musik "Fallen Down" -26 LUFS (Nils 05.12.: leiser, eine Version für TikTok + YouTube) (geduckt, EQ-Mulde), SFX als einzelne Ereignisse (keine Atmo-Loops, Ian 01.12.)
 # Effekte: Spitzenpegel auf -6 dBFS normieren (kein loudnorm), relative Gains; Effekt-Bus ohne harten Begrenzer;
 # Zwischenmix mit Reserve (x0.5, alimiter 0.7 ohne Pegelanhebung) als 32-bit-WAV, danach -14 LUFS / TP -1.
 import json, os, re, subprocess, sys
@@ -47,38 +47,42 @@ DIRS = DIRS + [B2 + 'tier-doku/Videos/02 Meerschweinchen/audio/sfx/', B2 + 'mein
 DIRS = DIRS + [B2 + 'meine-schule/folgen/2026-12-08-notengeld/sfx/']
 # --- Folge 6 Friseur ---
 DIRS = DIRS + [B2 + 'in-dieser-stadt/folgen/simon/audio/sfx/', B2 + 'frutiger-aero/Plastikhaus vd3/sfx/', B2 + 'meine-schule/folgen/2026-12-10-drachenrennen/sfx/']
-# --- Folge 7 Mall ---
-q('people_indoor.mp3', 0.0, 0.05, length=7.0, lp=4000); q('funkeln.mp3', 0.1, 0.1, lp=7000); q('pop_klick.mp3', 0.15, 0.1)
-q('hoch_whoosh.mp3', S(1) - 0.1, 0.1, lp=6000); q('choir.mp3', shot(1, 1, 2)[0], 0.05, length=1.5, lp=5000); q('glitzer.mp3', shot(1, 1, 2)[0] + 0.1, 0.08, lp=7000)
-q('giggle_kid.mp3', Ws(2, 'kind') - 0.1, 0.07, length=1.0, lp=6000); q('boing.mp3', Ws(2, 'zoo') - 0.1, 0.08, lp=5000)
+T3 = S(13) - 0.1
+def Wsx(i, w, d=0.0): return Ws(i, w) + d
+T_KLAU = Ws(29, 'handy') + 0.1; T_300 = Ws(29, 'macht') - 0.1
+# --- Folge 8 Handy ---
+DIRS = DIRS + [B2 + 'in-dieser-stadt/folgen/fototag/audio/sfx/', B2 + 'frutiger-aero/Picturephone vd4/sfx/']
+q('funkeln.mp3', 0.1, 0.1, lp=7000); q('pop_klick.mp3', 0.15, 0.1)
+q('pop_klick.mp3', Ws(1, 'anrufen') - 0.5, 0.1); q('glitzer.mp3', Ws(1, 'anrufen') - 0.3, 0.06, lp=7000)
+q('boing.mp3', Ws(2, 'verkehrt') - 0.2, 0.08, lp=5000); q('fail_ton.mp3', Ws(2, 'ohr') + 0.1, 0.06, lp=5000)
 q('uebergang_swoosh.mp3', S(3) - 0.2, 0.16, length=1.0); T_ALS = Ws(3, 'als') - 0.06; q('wecker_piep.mp3', T_ALS + 0.1, 0.08, length=1.4, lp=900)
 q('funkeln.mp3', Ws(4, 'steffi') - 0.3, 0.16, lp=7000); q('glitzer.mp3', Ws(4, 'steffi'), 0.1, lp=7000)
 q('uebergang_swoosh.mp3', S(5) - 0.2, 0.14, length=1.0); q('fail_ton.mp3', S(5) + 0.05, 0.08, lp=5000)
-q('pop_whoosh.mp3', Ws(6, 'sieben') - 0.25, 0.14)
-q('popup_karte.mp3', S(7) + 0.05, 0.2); q('pop_klick.mp3', S(8) - 0.05, 0.14); q('boing.mp3', S(8) + 0.2, 0.06, lp=5000)
-q('uebergang_swoosh.mp3', S(9) - 0.15, 0.12, length=0.9); q('laub.mp3', S(9) + 0.05, 0.08, length=1.0, lp=5000)
-q('pop_klick.mp3', Ws(10, 'farnblättern') - 0.3, 0.1); q('ding.mp3', Ws(10, 'hose') - 0.1, 0.07, lp=6000)
-q('knabbern.mp3', S(11) + 0.15, 0.12, length=1.1, lp=5000); q('fail_ton.mp3', S(12) - 0.35, 0.07, lp=5000)
-q('uebergang_swoosh.mp3', S(12) - 0.15, 0.12, length=0.9); q('city.mp3', S(12), 0.06, length=1.4, lp=4500)
-q('whoosh_fast.mp3', S(13) + 0.1, 0.1, lp=5000); q('whoosh_fast2.mp3', S(13) + 0.75, 0.1, lp=5000); q('whoosh_fast.mp3', S(13) + 1.35, 0.1, lp=5000); q('boing.mp3', S(14) - 0.3, 0.06, lp=5000)
-q('machine_loop.mp3', S(14), 0.04, length=4.0, lp=2500); q('renn_whoosh.mp3', S(14) + 0.25, 0.1, lp=5000); q('hoch_whoosh.mp3', S(14) + 0.35, 0.1, lp=6000); q('thud.mp3', S(14) + 0.95, 0.1, lp=3000)
-q('pop_klick.mp3', Ws(15, 'günther') - 0.15, 0.1); q('party_jubel.mp3', Ws(15, 'weiter') - 0.2, 0.04, length=1.0, lp=5000)
-q('clock_tick.mp3', S(16), 0.07, length=0.9, lp=4500); q('pling.mp3', S(16) + 0.35, 0.08, lp=6000)
-q('shopbell.mp3', S(17) + 0.05, 0.09, lp=6000); q('pop_klick.mp3', S(17) + 0.05, 0.1); q('stempel.mp3', S(18) - 0.02, 0.3)
-q('whoosh.mp3', S(19) + 0.1, 0.1, lp=5000); q('bump.mp3', S(19) + 0.7, 0.1, lp=3500); q('funkeln.mp3', shot(19, 1, 2)[0] + 0.05, 0.1, lp=7000)
-q('pop_klick.mp3', S(20) + 0.05, 0.1); q('stempel.mp3', S(21) - 0.02, 0.3)
-q('magic_trans.mp3', S(22) - 0.05, 0.08, length=1.2, lp=6000); q('glitzer.mp3', Ws(22, 'holzfällerhemd') - 0.1, 0.1, lp=7000)
-q('snore.mp3', S(23) + 0.2, 0.08, length=1.3, lp=5000)
-q('pop_klick.mp3', S(24) + 0.05, 0.1); q('stempel.mp3', S(25) - 0.02, 0.3)
-q('poof.mp3', S(26) + 0.05, 0.1, lp=6000); q('funkeln.mp3', S(26) + 0.2, 0.1, lp=7000); q('steps_stone.mp3', shot(26, 1, 2)[0], 0.06, length=0.9, lp=4500)
-q('modern_beep.mp3', S(27) + 0.55, 0.08, lp=6000); q('pop_klick.mp3', Ws(27, 'frau') - 0.3, 0.08)
-q('device_fail.mp3', S(28) + 0.05, 0.07, lp=5000); q('fail_ton.mp3', Ws(28, 'aus') + 0.05, 0.06, lp=5000)
-q('muenzen.mp3', S(29) + 0.2, 0.1, lp=6000); q('register_ding.mp3', Ws(29, 'bargeld') + 0.1, 0.08, lp=6000)
-q('uebergang_swoosh.mp3', S(30) - 0.15, 0.14, length=0.9); q('fail_ton.mp3', Ws(31, 'waldschrat') - 0.2, 0.08, lp=5000)
-q('uebergang_swoosh.mp3', S(32) - 0.1, 0.16, length=0.9); q('funkeln.mp3', S(32) + 0.35, 0.14, lp=7000); q('glitzer.mp3', Ws(33, 'date') - 0.2, 0.1, lp=7000)
-q('swoosh_kurz.mp3', S(34) - 0.05, 0.12); q('fliegen.mp3', S(34) + 0.2, 0.05, length=1.5, lp=4000); q('fail_ton.mp3', Ws(34, 'plumpsklo') + 0.05, 0.06, lp=5000)
-q('swoosh_kurz.mp3', S(35) - 0.05, 0.1); q('knabbern.mp3', S(35) + 0.2, 0.08, length=1.2, lp=5000); q('gasp_female.mp3', Ws(35, 'händen') - 0.3, 0.05, lp=5000)
-q('uebergang_swoosh.mp3', S(36) - 0.15, 0.16, length=1.0); q('pop_klick.mp3', S(36) - 0.04, 0.12); q('pop_klick.mp3', S(37) - 0.04, 0.12); q('pop_cluster.mp3', S(38) - 0.05, 0.12)
+q('pop_whoosh.mp3', Ws(6, 'sechs') - 0.25, 0.14)
+q('popup_karte.mp3', S(7) + 0.05, 0.2); q('pop_klick.mp3', S(8) - 0.05, 0.14); q('nachricht.mp3', S(8) + 0.1, 0.07, lp=6000)
+q('uebergang_swoosh.mp3', S(9) - 0.15, 0.12, length=0.9); q('device_fail.mp3', Ws(9, 'leer') - 0.3, 0.07, lp=5000); q('swoosh_kurz.mp3', shot(9, 1, 2)[0], 0.1)
+q('pop_klick.mp3', S(10) + 0.05, 0.1); q('knipser_klick.mp3', S(11) + 0.2, 0.08, lp=6000)
+q('power_up.mp3', S(12) + 0.05, 0.08, lp=6000); q('sparks.mp3', S(12) + 0.1, 0.05, length=0.8, lp=5000); q('ding.mp3', Ws(12, 'an') - 0.05, 0.07, lp=6000)
+q('uhr_tick.mp3', T3 + 0.0, 0.08, length=1.0, lp=5000); q('device_fail.mp3', T3 + 0.95, 0.07, lp=5000)
+q('knabbern.mp3', S(14) + 0.15, 0.12, length=1.3, lp=5000); q('fail_ton.mp3', S(15) - 0.35, 0.06, lp=5000)
+q('uebergang_swoosh.mp3', S(15) - 0.15, 0.12, length=0.9); q('leute_innen.mp3', S(15), 0.04, length=3.5, lp=4000)
+q('pop_klick.mp3', S(16) + 0.05, 0.1); q('stempel.mp3', S(16) + 0.02, 0.3)
+q('glitzer.mp3', Ws(17, 'powerbank') - 0.2, 0.1, lp=7000); q('funkeln.mp3', Ws(17, 'solarzelle') - 0.2, 0.08, lp=7000)
+q('pop_klick.mp3', S(18) + 0.1, 0.08); q('register_ding.mp3', Ws(18, 'eiern') + 0.05, 0.08, lp=6000)
+q('uebergang_swoosh.mp3', S(19) - 0.15, 0.12, length=0.9); q('power_up.mp3', S(19) + 0.3, 0.05, lp=5000); q('pop_klick.mp3', S(19) + 0.05, 0.1); q('stempel.mp3', S(20) - 0.02, 0.3)
+q('keypad.mp3', S(21) + 0.1, 0.06, length=1.6, lp=6000); q('keypad.mp3', S(22) + 0.2, 0.05, length=2.0, lp=6000); q('uhr_tick.mp3', S(22), 0.06, length=2.2, lp=5000)
+q('pop_klick.mp3', S(23) + 0.05, 0.1); q('stempel.mp3', S(24) - 0.02, 0.3)
+q('shutter.mp3', S(26) - 0.18, 0.12, lp=7000); q('fail_ton.mp3', Ws(26, 'nasenloch') + 0.05, 0.06, lp=5000)
+q('shutter.mp3', S(28) - 0.18, 0.12, lp=7000); q('boing.mp3', Ws(28, 'hintergrund') - 0.2, 0.07, lp=5000)
+q('whoosh_fast.mp3', T_KLAU - 0.2, 0.1, lp=5000)
+for kk in range(7): q('shutter.mp3', T_300 + 0.05 + kk * 0.17, 0.06, lp=7000)
+q('pop_klick.mp3', S(30) + 0.05, 0.08); q('swoosh_kurz.mp3', Ws(30, 'eins') - 0.1, 0.1)
+q('nachricht.mp3', S(31) - 0.1, 0.12, lp=6000); q('nachricht.mp3', S(32) - 0.1, 0.1, lp=6000); q('funkeln.mp3', S(32) + 0.2, 0.12, lp=7000)
+q('uebergang_swoosh.mp3', S(33) - 0.15, 0.14, length=0.9); q('fail_ton.mp3', Ws(34, 'verkehrt') - 0.2, 0.08, lp=5000)
+q('uebergang_swoosh.mp3', S(35) - 0.1, 0.16, length=0.9); q('funkeln.mp3', S(35) + 0.35, 0.14, lp=7000); q('glitzer.mp3', Ws(36, 'steffi') - 0.2, 0.1, lp=7000)
+q('swoosh_kurz.mp3', S(37) - 0.05, 0.12); q('fliegen.mp3', S(37) + 0.2, 0.05, length=1.5, lp=4000); q('fail_ton.mp3', Ws(37, 'plumpsklo') + 0.05, 0.06, lp=5000)
+q('swoosh_kurz.mp3', S(38) - 0.05, 0.1); q('knabbern.mp3', S(38) + 0.2, 0.08, length=1.2, lp=5000); q('gasp_female.mp3', Ws(38, 'händen') - 0.3, 0.05, lp=5000)
+q('uebergang_swoosh.mp3', S(39) - 0.15, 0.16, length=1.0); q('pop_klick.mp3', S(39) - 0.04, 0.12); q('pop_klick.mp3', S(40) - 0.04, 0.12); q('pop_cluster.mp3', S(41) - 0.05, 0.12)
 MUSIK = [('animal_crossing_6am.mp3', 0.0, None, 0.0, 0.0, 0.25, -27.0)]
 
 def lufs(f):

@@ -243,3 +243,4 @@ export function buildMarkt(E, opt = {}) {
   MK.P = { platz: new THREE.Vector3(X, 0, 0), michael: new THREE.Vector3(X, 0, 2.2), brunnen: new THREE.Vector3(X, 0, -8) };
   MK.W = (x, y, z) => new THREE.Vector3(X + x, y, z);   // lokal → Welt
   return MK; }
+export { stand, stripes, holzTex };   // Folge 8: Technik-Stand
