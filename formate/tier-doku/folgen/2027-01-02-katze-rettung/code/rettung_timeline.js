@@ -224,7 +224,7 @@ const TREEC = [KB.cx, 1.3, KB.cz], HAMC = [HAMP.x, HAMP.y + 0.08, HAMP.z];
 const HAMV = [-2.66, 2.72, 1.6];
 const MAIN = [
   // Jäger
-  [MAIN_T, 'ch', [1.52, 0.3, 1.33], 44], [T(17), [1.12, 0.45, 1.2], [1.5, 0.55, 2.2], 60],
+  [MAIN_T, 'ch', [1.52, 0.3, 1.33], 44], [T(17), [1.1, 0.55, 1.1], [1.55, 0.42, 2.05], 62],
   // Sprung aufs Dach
   [T(19), 'c', [1.72, 0.9, 2.05], 56], [T(22) + 0.1, 'ch', [1.58, 1.82, 1.5], 44],
   // Panik in der Voliere
@@ -355,7 +355,7 @@ export function stateAt(t, s, words) {
   const RED = '#ff6b5e', BLUE = '#7fd0ff', GRN = '#a6e06a', ORA = '#ffb347', PINK = '#ff9cc2', GOLD = '#ffc531', GREY = '#c9ced6', BRN = '#e0b27a', Fp = [540, 640];
   lab(T(16), T(19), { text: 'Jäger', screen: Fp, color: ORA, scale: 1.5 }); lab(T(29), T(33), { text: 'Panik', screen: Fp, color: RED, scale: 1.5 });
   lab(T(38), T(43), { text: 'eigener Weg', sub: 'hoch oben', screen: Fp, color: GRN, scale: 1.2 });
-  lab(T(45), T(51), { text: 'Kratzbaum', sub: '2,6 m', screen: Fp, color: BRN, scale: 1.3 }); lab(T(52), T(56), { text: 'Wandbretter', screen: Fp, color: BRN, scale: 1.2 }); lab(T(57), T(59), { text: 'Brücke', screen: Fp, color: GOLD, scale: 1.3 });
+  lab(T(45), T(51), { text: 'Kratzbaum', sub: '2,7 m', screen: Fp, color: BRN, scale: 1.3 }); lab(T(52), T(56), { text: 'Wandbretter', screen: Fp, color: BRN, scale: 1.2 }); lab(T(57), T(59), { text: 'Brücke', screen: Fp, color: GOLD, scale: 1.3 });
   lab(T(64), T(69), { text: 'Überblick', screen: Fp, color: BLUE, scale: 1.3 }); lab(T(70), T(76), { text: 'kein Gehege', sub: 'in Reichweite', screen: Fp, color: GRN, scale: 1.15 });
   lab(T(80), T(86), { text: 'Kratzspuren', screen: Fp, color: RED, scale: 1.2 }); lab(T(90), T(93), { text: 'Sisal', screen: Fp, color: GOLD, scale: 1.5 });
   lab(T(95), T(99), { text: 'Futterdieb', screen: Fp, color: ORA, scale: 1.3 }); lab(T(106), T(111), { text: 'nur für sie', sub: 'erreichbar', screen: Fp, color: GRN, scale: 1.2 });

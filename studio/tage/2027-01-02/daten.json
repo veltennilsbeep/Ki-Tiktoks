@@ -1,6 +1,6 @@
 {
  "datum": "2027-01-02",
- "stand": "05:58 – Analyse",
+ "stand": "09:42 – Tier-Doku Produktion (Lauf 1)",
  "zusammenfassung": "Staffel 3 (Michael) steckt bei 4–5k pro Folge fest – auch mit deinen Regeln vom 31.12. (Lena lag bei 50–300k), Kommentare fast null. Tier-Doku rutscht weiter (Leopardgecko 1,6k), nur die Kommentar-Quote ist gut; 18-Uhr-Slot wieder leer, dein Okay zum neuen Einstieg fehlt. Frutiger Professor und Tims Haus stehen seit fast 2 Wochen.",
  "kanaele": [
   {
@@ -433,6 +433,41 @@
    "upload": {
     "text": "Tag 6: Michael bindet seine Haare mit einer Ranke zusammen – am nächsten Morgen blüht sie 🌸 … Mall oder Handy? Kommentiert ein Wort!",
     "youtube_titel": "14 Tage bis zum Date – Tag 6 #shorts"
+   }
+  },
+  {
+   "id": "2027-01-02-tier-doku-katze-rettung",
+   "format": "Tier-Doku",
+   "ordner": "formate/tier-doku/folgen/2027-01-02-katze-rettung",
+   "titel": "Das gerettete Tier ist eine Katze (Rettungs-Reihe Folge 15)",
+   "slot": "10:00",
+   "fuer": "2027-01-03",
+   "status": "wartet",
+   "stand": "fertig",
+   "abfrage": "Nymphensittich vs. Kampffisch",
+   "skript": "skripte/2027-01-02-tier-doku-katze-rettung.md",
+   "dauer": "49,1 s",
+   "vorschau": "vorschau/2027-01-02-tier-doku-katze-rettung.mp4",
+   "was_neu": [
+    "Rettungs-Reihe Folge 15: erstes frei laufendes Tier – statt Gehege ein eigener ‚Katzenhochweg‘ hoch über allen Gehegen",
+    "Großer Bau: Kratzbaum bis knapp unter die Decke (Höhle, 4 Plattformen, Hängematte), Wandbretter an der linken Wand, Hängebrücke, Aussichtsbrett",
+    "Neuer Blickwinkel: Überblick über das ganze Tierheim von oben, aus Sicht der Katze",
+    "Drei Mitbewohner-Konflikte: Katze springt aufs Dach der Sittich-Voliere (Panik), Frettchen klaut ihr Futter (Napf fliegt hoch aufs Brett), sie scharrt im Meerschweinchen-Gehege (QUIEK → Katzenklo mit Deckel)",
+    "Kratzspuren am Sessel → Sisal wächst an den Pfosten hoch; Ende: schnurrt oben in der Hängematte",
+    "Kürzer und dichter: 49 s (Plan: Tiername + Problem früh, erster Bau nach ~13 s)"
+   ],
+   "pruefung": [
+    "Durchgang 1 (Kontaktblatt 0,75 s über den ganzen Hauptteil): Kameras in der Kanarien-Voliere, im Sessel, durchs Kaninchen-Gitter, Pfosten vor der Hängematte, Katze vor dem Kratzbaum-Platz im Sessel → Kameras + Warteplatz neu",
+    "Durchgang 2 (Einzelstellen + Teil-Vorschau 540×960 von Intro und Sessel/Sisal/Frettchen): Hängematte hing quer (Katze lag obendrauf) → Stoff hängt jetzt zwischen zwei Stangen durch, Pfosten weiter auseinander; Klo-Kameras durch die Voliere → von links; Kratzspuren saßen an der falschen Armlehne",
+    "Durchgang 3 (fertiger HQ-Render, Kontaktblatt 0,5 s): Jäger-Einstellung zeigte die Katze kaum → neu gerendert; Label ‚2,6 m‘ → ‚2,7 m‘ neu gerendert",
+    "Final: 2× Supersampling + 4× MSAA + SMAA, PNG, 1473 Bilder, 0 schwarz/fehlend; veryslow CRF 12 → 82 MB, bt709, 1080×1920, 30 fps",
+    "Musik 14,8 dB unter der Stimme, Video endet 0,27 s nach dem letzten Wort"
+   ],
+   "upload": {
+    "text": "Sie ist ein Jäger – und im Tierheim wohnen Vögel, Mäuse und Meerschweinchen 🐱 Also bekommt die Katze ihren eigenen Weg hoch über allen Gehegen: Kratzbaum bis unter die Decke, Wandbretter, Hängebrücke, Napf ganz oben und ein Katzenklo mit Deckel. Wen rettest du als Nächstes: Nymphensittich oder Kampffisch? Schreib es in die Kommentare! #tierarchitekt #katze #katzen #kratzbaum #tierheim #haustiere #animation #shorts",
+    "youtube_titel": "Diese Katze bekommt einen Weg über allen Gehegen 🐱",
+    "tiktok_titel": "Diese Katze bekommt einen Weg über allen Gehegen 🐱",
+    "media": "https://raw.githubusercontent.com/veltennilsbeep/ki-tiktoks-uploads/main/videos/2027-01-02-tier-doku-katze-rettung.mp4"
    }
   }
  ],
