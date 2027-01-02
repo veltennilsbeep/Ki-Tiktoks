@@ -1,0 +1,1380 @@
+{
+"provisional": true,
+"fps": 30,
+"sentences": [
+{
+"text": "Das ist Michael.",
+"start": 0.0,
+"end": 1.24,
+"words": [
+{
+"w": "Das",
+"start": 0.0,
+"end": 0.24
+},
+{
+"w": "ist",
+"start": 0.32,
+"end": 0.48
+},
+{
+"w": "Michael.",
+"start": 0.56,
+"end": 1.24
+}
+]
+},
+{
+"text": "Michael will Steffi zum ersten Mal anrufen.",
+"start": 1.44,
+"end": 4.24,
+"words": [
+{
+"w": "Michael",
+"start": 1.44,
+"end": 1.84
+},
+{
+"w": "will",
+"start": 1.92,
+"end": 2.08
+},
+{
+"w": "Steffi",
+"start": 2.16,
+"end": 2.48
+},
+{
+"w": "zum",
+"start": 2.52,
+"end": 2.72
+},
+{
+"w": "ersten",
+"start": 2.8,
+"end": 3.04
+},
+{
+"w": "Mal",
+"start": 3.12,
+"end": 3.36
+},
+{
+"w": "anrufen.",
+"start": 3.44,
+"end": 4.24
+}
+]
+},
+{
+"text": "Er hält das Handy verkehrt herum ans Ohr.",
+"start": 4.28,
+"end": 6.48,
+"words": [
+{
+"w": "Er",
+"start": 4.28,
+"end": 4.32
+},
+{
+"w": "hält",
+"start": 4.4,
+"end": 4.48
+},
+{
+"w": "das",
+"start": 4.56,
+"end": 4.64
+},
+{
+"w": "Handy",
+"start": 4.72,
+"end": 4.96
+},
+{
+"w": "verkehrt",
+"start": 5.08,
+"end": 5.44
+},
+{
+"w": "herum",
+"start": 5.52,
+"end": 5.68
+},
+{
+"w": "ans",
+"start": 5.8,
+"end": 5.92
+},
+{
+"w": "Ohr.",
+"start": 5.96,
+"end": 6.48
+}
+]
+},
+{
+"text": "Und das war Michael vor acht Tagen, als nach fünf Jahren sein Handy geklingelt hat.",
+"start": 6.8,
+"end": 11.28,
+"words": [
+{
+"w": "Und",
+"start": 6.8,
+"end": 6.96
+},
+{
+"w": "das",
+"start": 7.08,
+"end": 7.2
+},
+{
+"w": "war",
+"start": 7.28,
+"end": 7.36
+},
+{
+"w": "Michael",
+"start": 7.56,
+"end": 7.76
+},
+{
+"w": "vor",
+"start": 7.84,
+"end": 8.0
+},
+{
+"w": "acht",
+"start": 8.12,
+"end": 8.24
+},
+{
+"w": "Tagen,",
+"start": 8.36,
+"end": 8.8
+},
+{
+"w": "als",
+"start": 8.88,
+"end": 8.96
+},
+{
+"w": "nach",
+"start": 9.04,
+"end": 9.2
+},
+{
+"w": "fünf",
+"start": 9.28,
+"end": 9.52
+},
+{
+"w": "Jahren",
+"start": 9.6,
+"end": 9.84
+},
+{
+"w": "sein",
+"start": 9.92,
+"end": 10.08
+},
+{
+"w": "Handy",
+"start": 10.16,
+"end": 10.4
+},
+{
+"w": "geklingelt",
+"start": 10.48,
+"end": 10.88
+},
+{
+"w": "hat.",
+"start": 11.0,
+"end": 11.28
+}
+]
+},
+{
+"text": "Ein Match mit Steffi.",
+"start": 11.44,
+"end": 12.64,
+"words": [
+{
+"w": "Ein",
+"start": 11.44,
+"end": 11.6
+},
+{
+"w": "Match",
+"start": 11.68,
+"end": 11.92
+},
+{
+"w": "mit",
+"start": 12.0,
+"end": 12.16
+},
+{
+"w": "Steffi.",
+"start": 12.24,
+"end": 12.64
+}
+]
+},
+{
+"text": "Das Problem:",
+"start": 13.04,
+"end": 13.88,
+"words": [
+{
+"w": "Das",
+"start": 13.04,
+"end": 13.2
+},
+{
+"w": "Problem:",
+"start": 13.44,
+"end": 13.88
+}
+]
+},
+{
+"text": "Michael hat seit fünf Jahren keinen Menschen gesehen, und das Date ist in sechs Tagen.",
+"start": 14.08,
+"end": 19.2,
+"words": [
+{
+"w": "Michael",
+"start": 14.08,
+"end": 14.4
+},
+{
+"w": "hat",
+"start": 14.48,
+"end": 14.64
+},
+{
+"w": "seit",
+"start": 14.68,
+"end": 14.8
+},
+{
+"w": "fünf",
+"start": 14.96,
+"end": 15.2
+},
+{
+"w": "Jahren",
+"start": 15.28,
+"end": 15.6
+},
+{
+"w": "keinen",
+"start": 15.68,
+"end": 16.0
+},
+{
+"w": "Menschen",
+"start": 16.08,
+"end": 16.4
+},
+{
+"w": "gesehen,",
+"start": 16.44,
+"end": 17.04
+},
+{
+"w": "und",
+"start": 17.08,
+"end": 17.12
+},
+{
+"w": "das",
+"start": 17.24,
+"end": 17.36
+},
+{
+"w": "Date",
+"start": 17.52,
+"end": 17.68
+},
+{
+"w": "ist",
+"start": 17.84,
+"end": 17.92
+},
+{
+"w": "in",
+"start": 18.0,
+"end": 18.08
+},
+{
+"w": "sechs",
+"start": 18.16,
+"end": 18.4
+},
+{
+"w": "Tagen.",
+"start": 18.48,
+"end": 19.2
+}
+]
+},
+{
+"text": "Und jetzt das, was knapp verloren hat:",
+"start": 19.28,
+"end": 21.4,
+"words": [
+{
+"w": "Und",
+"start": 19.28,
+"end": 19.36
+},
+{
+"w": "jetzt",
+"start": 19.44,
+"end": 19.68
+},
+{
+"w": "das,",
+"start": 19.8,
+"end": 20.0
+},
+{
+"w": "was",
+"start": 20.08,
+"end": 20.16
+},
+{
+"w": "knapp",
+"start": 20.24,
+"end": 20.48
+},
+{
+"w": "verloren",
+"start": 20.56,
+"end": 20.88
+},
+{
+"w": "hat:",
+"start": 20.96,
+"end": 21.4
+}
+]
+},
+{
+"text": "Handy.",
+"start": 21.6,
+"end": 22.2,
+"words": [
+{
+"w": "Handy.",
+"start": 21.6,
+"end": 22.2
+}
+]
+},
+{
+"text": "Der Akku ist leer, und in der Hütte gibt es keinen Strom.",
+"start": 22.4,
+"end": 25.44,
+"words": [
+{
+"w": "Der",
+"start": 22.4,
+"end": 22.48
+},
+{
+"w": "Akku",
+"start": 22.56,
+"end": 22.8
+},
+{
+"w": "ist",
+"start": 22.88,
+"end": 22.96
+},
+{
+"w": "leer,",
+"start": 23.04,
+"end": 23.44
+},
+{
+"w": "und",
+"start": 23.48,
+"end": 23.52
+},
+{
+"w": "in",
+"start": 23.6,
+"end": 23.64
+},
+{
+"w": "der",
+"start": 23.68,
+"end": 23.76
+},
+{
+"w": "Hütte",
+"start": 23.8,
+"end": 24.08
+},
+{
+"w": "gibt",
+"start": 24.16,
+"end": 24.24
+},
+{
+"w": "es",
+"start": 24.32,
+"end": 24.4
+},
+{
+"w": "keinen",
+"start": 24.48,
+"end": 24.72
+},
+{
+"w": "Strom.",
+"start": 24.8,
+"end": 25.44
+}
+]
+},
+{
+"text": "Erster Plan:",
+"start": 25.68,
+"end": 26.56,
+"words": [
+{
+"w": "Erster",
+"start": 25.68,
+"end": 26.0
+},
+{
+"w": "Plan:",
+"start": 26.08,
+"end": 26.56
+}
+]
+},
+{
+"text": "ein Akku aus Kartoffeln.",
+"start": 26.72,
+"end": 28.32,
+"words": [
+{
+"w": "ein",
+"start": 26.72,
+"end": 26.8
+},
+{
+"w": "Akku",
+"start": 26.96,
+"end": 27.2
+},
+{
+"w": "aus",
+"start": 27.28,
+"end": 27.36
+},
+{
+"w": "Kartoffeln.",
+"start": 27.44,
+"end": 28.32
+}
+]
+},
+{
+"text": "Zwölf Kartoffeln, Nägel und ein Draht.",
+"start": 28.4,
+"end": 30.92,
+"words": [
+{
+"w": "Zwölf",
+"start": 28.4,
+"end": 28.64
+},
+{
+"w": "Kartoffeln,",
+"start": 28.72,
+"end": 29.44
+},
+{
+"w": "Nägel",
+"start": 29.52,
+"end": 29.92
+},
+{
+"w": "und",
+"start": 30.08,
+"end": 30.16
+},
+{
+"w": "ein",
+"start": 30.24,
+"end": 30.32
+},
+{
+"w": "Draht.",
+"start": 30.36,
+"end": 30.92
+}
+]
+},
+{
+"text": "Das Handy geht an.",
+"start": 31.12,
+"end": 32.28,
+"words": [
+{
+"w": "Das",
+"start": 31.12,
+"end": 31.28
+},
+{
+"w": "Handy",
+"start": 31.4,
+"end": 31.56
+},
+{
+"w": "geht",
+"start": 31.6,
+"end": 31.76
+},
+{
+"w": "an.",
+"start": 31.84,
+"end": 32.28
+}
+]
+},
+{
+"text": "Für drei Sekunden.",
+"start": 32.48,
+"end": 33.6,
+"words": [
+{
+"w": "Für",
+"start": 32.48,
+"end": 32.56
+},
+{
+"w": "drei",
+"start": 32.64,
+"end": 32.8
+},
+{
+"w": "Sekunden.",
+"start": 32.88,
+"end": 33.6
+}
+]
+},
+{
+"text": "Dann isst Günther den Akku auf.",
+"start": 33.76,
+"end": 35.4,
+"words": [
+{
+"w": "Dann",
+"start": 33.76,
+"end": 33.92
+},
+{
+"w": "isst",
+"start": 34.0,
+"end": 34.16
+},
+{
+"w": "Günther",
+"start": 34.24,
+"end": 34.48
+},
+{
+"w": "den",
+"start": 34.56,
+"end": 34.64
+},
+{
+"w": "Akku",
+"start": 34.72,
+"end": 34.88
+},
+{
+"w": "auf.",
+"start": 34.96,
+"end": 35.4
+}
+]
+},
+{
+"text": "Also ab ins Dorf.",
+"start": 35.6,
+"end": 36.96,
+"words": [
+{
+"w": "Also",
+"start": 35.6,
+"end": 35.92
+},
+{
+"w": "ab",
+"start": 36.16,
+"end": 36.32
+},
+{
+"w": "ins",
+"start": 36.4,
+"end": 36.48
+},
+{
+"w": "Dorf.",
+"start": 36.56,
+"end": 36.96
+}
+]
+},
+{
+"text": "Verbesserung Nummer eins:",
+"start": 37.36,
+"end": 38.56,
+"words": [
+{
+"w": "Verbesserung",
+"start": 37.36,
+"end": 37.84
+},
+{
+"w": "Nummer",
+"start": 37.92,
+"end": 38.08
+},
+{
+"w": "eins:",
+"start": 38.16,
+"end": 38.56
+}
+]
+},
+{
+"text": "der Strom.",
+"start": 38.8,
+"end": 39.44,
+"words": [
+{
+"w": "der",
+"start": 38.8,
+"end": 38.88
+},
+{
+"w": "Strom.",
+"start": 38.96,
+"end": 39.44
+}
+]
+},
+{
+"text": "Eine Powerbank mit Solarzelle.",
+"start": 39.76,
+"end": 41.56,
+"words": [
+{
+"w": "Eine",
+"start": 39.76,
+"end": 39.92
+},
+{
+"w": "Powerbank",
+"start": 40.0,
+"end": 40.56
+},
+{
+"w": "mit",
+"start": 40.64,
+"end": 40.72
+},
+{
+"w": "Solarzelle.",
+"start": 40.92,
+"end": 41.56
+}
+]
+},
+{
+"text": "Bezahlt mit zwanzig Eiern.",
+"start": 41.68,
+"end": 43.52,
+"words": [
+{
+"w": "Bezahlt",
+"start": 41.68,
+"end": 42.16
+},
+{
+"w": "mit",
+"start": 42.24,
+"end": 42.4
+},
+{
+"w": "zwanzig",
+"start": 42.48,
+"end": 42.8
+},
+{
+"w": "Eiern.",
+"start": 42.96,
+"end": 43.52
+}
+]
+},
+{
+"text": "Verbesserung Nummer zwei:",
+"start": 43.76,
+"end": 44.96,
+"words": [
+{
+"w": "Verbesserung",
+"start": 43.76,
+"end": 44.24
+},
+{
+"w": "Nummer",
+"start": 44.32,
+"end": 44.48
+},
+{
+"w": "zwei:",
+"start": 44.56,
+"end": 44.96
+}
+]
+},
+{
+"text": "das Schreiben.",
+"start": 45.2,
+"end": 45.92,
+"words": [
+{
+"w": "das",
+"start": 45.2,
+"end": 45.36
+},
+{
+"w": "Schreiben.",
+"start": 45.44,
+"end": 45.92
+}
+]
+},
+{
+"text": "Michael tippt mit einem Finger.",
+"start": 46.24,
+"end": 48.0,
+"words": [
+{
+"w": "Michael",
+"start": 46.24,
+"end": 46.64
+},
+{
+"w": "tippt",
+"start": 46.72,
+"end": 46.96
+},
+{
+"w": "mit",
+"start": 47.04,
+"end": 47.12
+},
+{
+"w": "einem",
+"start": 47.28,
+"end": 47.52
+},
+{
+"w": "Finger.",
+"start": 47.6,
+"end": 48.0
+}
+]
+},
+{
+"text": "Für „Hallo Steffi“ braucht er zehn Minuten.",
+"start": 48.24,
+"end": 50.88,
+"words": [
+{
+"w": "Für",
+"start": 48.24,
+"end": 48.48
+},
+{
+"w": "„Hallo",
+"start": 48.72,
+"end": 48.96
+},
+{
+"w": "Steffi“",
+"start": 49.04,
+"end": 49.6
+},
+{
+"w": "braucht",
+"start": 49.64,
+"end": 49.84
+},
+{
+"w": "er",
+"start": 49.92,
+"end": 50.08
+},
+{
+"w": "zehn",
+"start": 50.16,
+"end": 50.32
+},
+{
+"w": "Minuten.",
+"start": 50.4,
+"end": 50.88
+}
+]
+},
+{
+"text": "Verbesserung Nummer drei:",
+"start": 51.36,
+"end": 52.6,
+"words": [
+{
+"w": "Verbesserung",
+"start": 51.36,
+"end": 51.84
+},
+{
+"w": "Nummer",
+"start": 51.92,
+"end": 52.08
+},
+{
+"w": "drei:",
+"start": 52.16,
+"end": 52.6
+}
+]
+},
+{
+"text": "das Selfie.",
+"start": 52.72,
+"end": 53.44,
+"words": [
+{
+"w": "das",
+"start": 52.72,
+"end": 52.88
+},
+{
+"w": "Selfie.",
+"start": 52.96,
+"end": 53.44
+}
+]
+},
+{
+"text": "Erstes Foto:",
+"start": 53.76,
+"end": 54.56,
+"words": [
+{
+"w": "Erstes",
+"start": 53.76,
+"end": 54.08
+},
+{
+"w": "Foto:",
+"start": 54.16,
+"end": 54.56
+}
+]
+},
+{
+"text": "nur ein Nasenloch.",
+"start": 54.88,
+"end": 56.08,
+"words": [
+{
+"w": "nur",
+"start": 54.88,
+"end": 55.04
+},
+{
+"w": "ein",
+"start": 55.2,
+"end": 55.36
+},
+{
+"w": "Nasenloch.",
+"start": 55.44,
+"end": 56.08
+}
+]
+},
+{
+"text": "Zweites Foto:",
+"start": 56.4,
+"end": 57.36,
+"words": [
+{
+"w": "Zweites",
+"start": 56.4,
+"end": 56.8
+},
+{
+"w": "Foto:",
+"start": 57.0,
+"end": 57.36
+}
+]
+},
+{
+"text": "Günther im Hintergrund.",
+"start": 57.52,
+"end": 58.76,
+"words": [
+{
+"w": "Günther",
+"start": 57.52,
+"end": 57.84
+},
+{
+"w": "im",
+"start": 57.88,
+"end": 57.92
+},
+{
+"w": "Hintergrund.",
+"start": 58.0,
+"end": 58.76
+}
+]
+},
+{
+"text": "Dann klaut Günther das Handy und macht dreihundert Selfies von sich.",
+"start": 58.96,
+"end": 62.44,
+"words": [
+{
+"w": "Dann",
+"start": 58.96,
+"end": 59.12
+},
+{
+"w": "klaut",
+"start": 59.2,
+"end": 59.44
+},
+{
+"w": "Günther",
+"start": 59.52,
+"end": 59.76
+},
+{
+"w": "das",
+"start": 59.84,
+"end": 59.92
+},
+{
+"w": "Handy",
+"start": 60.0,
+"end": 60.24
+},
+{
+"w": "und",
+"start": 60.32,
+"end": 60.48
+},
+{
+"w": "macht",
+"start": 60.52,
+"end": 60.72
+},
+{
+"w": "dreihundert",
+"start": 60.8,
+"end": 61.28
+},
+{
+"w": "Selfies",
+"start": 61.36,
+"end": 61.76
+},
+{
+"w": "von",
+"start": 61.84,
+"end": 61.92
+},
+{
+"w": "sich.",
+"start": 62.0,
+"end": 62.44
+}
+]
+},
+{
+"text": "Michael schickt trotzdem eins.",
+"start": 62.64,
+"end": 64.16,
+"words": [
+{
+"w": "Michael",
+"start": 62.64,
+"end": 63.04
+},
+{
+"w": "schickt",
+"start": 63.12,
+"end": 63.28
+},
+{
+"w": "trotzdem",
+"start": 63.36,
+"end": 63.76
+},
+{
+"w": "eins.",
+"start": 63.8,
+"end": 64.16
+}
+]
+},
+{
+"text": "Süßer Waschbär.",
+"start": 64.48,
+"end": 65.6,
+"words": [
+{
+"w": "Süßer",
+"start": 64.48,
+"end": 64.88
+},
+{
+"w": "Waschbär.",
+"start": 64.96,
+"end": 65.6
+}
+]
+},
+{
+"text": "Und du auch.",
+"start": 65.76,
+"end": 66.68,
+"words": [
+{
+"w": "Und",
+"start": 65.76,
+"end": 65.84
+},
+{
+"w": "du",
+"start": 65.92,
+"end": 66.0
+},
+{
+"w": "auch.",
+"start": 66.08,
+"end": 66.68
+}
+]
+},
+{
+"text": "Vorher:",
+"start": 66.96,
+"end": 67.44,
+"words": [
+{
+"w": "Vorher:",
+"start": 66.96,
+"end": 67.44
+}
+]
+},
+{
+"text": "Michael hielt das Handy verkehrt herum.",
+"start": 67.76,
+"end": 69.68,
+"words": [
+{
+"w": "Michael",
+"start": 67.76,
+"end": 68.16
+},
+{
+"w": "hielt",
+"start": 68.24,
+"end": 68.4
+},
+{
+"w": "das",
+"start": 68.48,
+"end": 68.56
+},
+{
+"w": "Handy",
+"start": 68.64,
+"end": 68.8
+},
+{
+"w": "verkehrt",
+"start": 68.88,
+"end": 69.28
+},
+{
+"w": "herum.",
+"start": 69.36,
+"end": 69.68
+}
+]
+},
+{
+"text": "Jetzt:",
+"start": 70.0,
+"end": 70.4,
+"words": [
+{
+"w": "Jetzt:",
+"start": 70.0,
+"end": 70.4
+}
+]
+},
+{
+"text": "schreibt er mit Steffi.",
+"start": 70.64,
+"end": 71.8,
+"words": [
+{
+"w": "schreibt",
+"start": 70.64,
+"end": 70.88
+},
+{
+"w": "er",
+"start": 70.96,
+"end": 71.04
+},
+{
+"w": "mit",
+"start": 71.08,
+"end": 71.12
+},
+{
+"w": "Steffi.",
+"start": 71.2,
+"end": 71.8
+}
+]
+},
+{
+"text": "Nur im Wald hat er immer noch ein Plumpsklo.",
+"start": 72.0,
+"end": 74.0,
+"words": [
+{
+"w": "Nur",
+"start": 72.0,
+"end": 72.16
+},
+{
+"w": "im",
+"start": 72.24,
+"end": 72.32
+},
+{
+"w": "Wald",
+"start": 72.36,
+"end": 72.64
+},
+{
+"w": "hat",
+"start": 72.72,
+"end": 72.8
+},
+{
+"w": "er",
+"start": 72.84,
+"end": 72.88
+},
+{
+"w": "immer",
+"start": 72.96,
+"end": 73.04
+},
+{
+"w": "noch",
+"start": 73.12,
+"end": 73.2
+},
+{
+"w": "ein",
+"start": 73.28,
+"end": 73.32
+},
+{
+"w": "Plumpsklo.",
+"start": 73.36,
+"end": 74.0
+}
+]
+},
+{
+"text": "Und Brathähnchen isst er mit den Händen.",
+"start": 74.24,
+"end": 76.36,
+"words": [
+{
+"w": "Und",
+"start": 74.24,
+"end": 74.32
+},
+{
+"w": "Brathähnchen",
+"start": 74.4,
+"end": 75.12
+},
+{
+"w": "isst",
+"start": 75.2,
+"end": 75.36
+},
+{
+"w": "er",
+"start": 75.4,
+"end": 75.44
+},
+{
+"w": "mit",
+"start": 75.48,
+"end": 75.52
+},
+{
+"w": "den",
+"start": 75.6,
+"end": 75.68
+},
+{
+"w": "Händen.",
+"start": 75.76,
+"end": 76.36
+}
+]
+},
+{
+"text": "Soll Michael in den Baumarkt gehen?",
+"start": 76.64,
+"end": 78.56,
+"words": [
+{
+"w": "Soll",
+"start": 76.64,
+"end": 76.8
+},
+{
+"w": "Michael",
+"start": 77.0,
+"end": 77.2
+},
+{
+"w": "in",
+"start": 77.24,
+"end": 77.28
+},
+{
+"w": "den",
+"start": 77.36,
+"end": 77.44
+},
+{
+"w": "Baumarkt",
+"start": 77.52,
+"end": 77.92
+},
+{
+"w": "gehen?",
+"start": 77.96,
+"end": 78.56
+}
+]
+},
+{
+"text": "Oder soll er lernen, im Restaurant zu essen?",
+"start": 78.6,
+"end": 80.76,
+"words": [
+{
+"w": "Oder",
+"start": 78.6,
+"end": 78.8
+},
+{
+"w": "soll",
+"start": 78.88,
+"end": 78.96
+},
+{
+"w": "er",
+"start": 79.04,
+"end": 79.12
+},
+{
+"w": "lernen,",
+"start": 79.28,
+"end": 79.48
+},
+{
+"w": "im",
+"start": 79.52,
+"end": 79.6
+},
+{
+"w": "Restaurant",
+"start": 79.84,
+"end": 80.08
+},
+{
+"w": "zu",
+"start": 80.16,
+"end": 80.24
+},
+{
+"w": "essen?",
+"start": 80.32,
+"end": 80.76
+}
+]
+},
+{
+"text": "Kommentiert ein Wort.",
+"start": 80.96,
+"end": 82.48,
+"words": [
+{
+"w": "Kommentiert",
+"start": 80.96,
+"end": 81.52
+},
+{
+"w": "ein",
+"start": 81.68,
+"end": 81.84
+},
+{
+"w": "Wort.",
+"start": 81.92,
+"end": 82.48
+}
+]
+}
+],
+"duration": 82.73
+}

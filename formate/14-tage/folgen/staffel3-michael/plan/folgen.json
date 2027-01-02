@@ -194,5 +194,28 @@
    "geld": "aufgebraucht (Bargeld hat genau gereicht)",
    "code": "outfit(3) in src/video_f7.tpl.js: makeMichael({...ST5, hose:'jeans', oberteil:'hemd', shirtFarbe:'#b8262a', schuhe:'sneaker'}, {bart:'gepflegt', zaehne:'weiss', weste:'sauber', armhaare:false, haare:'scheitel', bartKurz:1}) + U.shirtMat.map = karoTex() + westeAus(d) + Gürtel (0xa8905a) aus, Kragen/Manschetten dunkelrot"
   }
+ },
+ {
+  "n": 8,
+  "titel": "Tag 8 – HANDY: hält das Handy verkehrt herum ans Ohr, Kartoffel-Akku (3 s an, Günther isst ihn), Solar-Powerbank bezahlt mit 20 Eiern, tippt 10 Minuten für „Hallo Steffi“, Selfie: Nasenloch, Günther im Hintergrund, Günther macht 300 Selfies, Steffi: „Süßer Waschbär 😍 Und du auch“",
+  "abstimmung": "Abstimmung 4 MALL/HANDY – Verlierer-Folge (Vorlauf → Option B HANDY laut Staffelplan)",
+  "abstimmung_ende": [
+   "BAUMARKT",
+   "ESSEN"
+  ],
+  "slot": "2027-01-03 10:00",
+  "status": "skript",
+  "dauer_s": 62.4,
+  "hinweis": "Lauf A 02.01.: Stimme Richard 1 Take (213 Wörter, 82,4 s roh → 65,6 s geschnitten → 2 Sätze raus → 62,4 s).",
+  "michael_stand_nach": {
+   "bart": "gepflegt, kurz gestutzt (wie nach F6)",
+   "zaehne": "weiß, Lücke vorne oben",
+   "haare": "kurz, verwuschelter Seitenscheitel",
+   "kleidung": "rot kariertes Holzfällerhemd, Jeans, weiße Sneaker (wie nach F7)",
+   "koerperhaare": "weg",
+   "geld": "keins (Powerbank mit 20 Eiern bezahlt)",
+   "handy": "geladen (Solar-Powerbank), kann schreiben, Chat mit Steffi läuft",
+   "code": "outfit(3) wie in src/video_f7.tpl.js"
+  }
  }
 ]
