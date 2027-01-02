@@ -1,0 +1,12 @@
+{
+  "dateien": [
+    {
+      "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/eObXarONsFTKBoN9oTNf/Je01vd2XNJVSpq6kwqBS/content.mp3?Expires=1798959600&KeyName=assets-cdn-key-1&Signature=41jXSu6VLwF3jNhied68fGY1qWA=",
+      "ziel": "formate/tier-doku/folgen/2027-01-02-katze-rettung/audio/vo_a.mp3"
+    },
+    {
+      "url": "https://elevenlabsusercontent.com/database/workspace/b51e074841ca4ab78ba8dd9f2e4617b6/content_generation/Uc26g8h5PNPWMhbbrU3w/nVX9NaJB6POQ2odkwcqD/content.mp3?Expires=1798959600&KeyName=assets-cdn-key-1&Signature=AxtnDyE5VMXOcI12t5ALw_4EkT0=",
+      "ziel": "formate/tier-doku/folgen/2027-01-02-katze-rettung/audio/vo_b.mp3"
+    }
+  ]
+}
